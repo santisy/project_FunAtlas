@@ -1,0 +1,402 @@
+{
+  "viewports": [
+    {
+      "width": 1366,
+      "height": 710,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 204,
+          "height": 227
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 204,
+          "height": 227
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 204,
+          "height": 227
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 204,
+          "height": 227
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "height": 790,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 179,
+          "height": 167
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 179,
+          "height": 167
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 179,
+          "height": 167
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 179,
+          "height": 167
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "height": 585,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 147,
+          "height": 124
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 147,
+          "height": 124
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 147,
+          "height": 124
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 147,
+          "height": 124
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "height": 936,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 281,
+          "height": 198
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 281,
+          "height": 198
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 281,
+          "height": 198
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 281,
+          "height": 198
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "height": 650,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 187,
+          "height": 208
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 187,
+          "height": 208
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 187,
+          "height": 208
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 187,
+          "height": 208
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "height": 844,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 243,
+          "height": 270
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 243,
+          "height": 270
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 243,
+          "height": 270
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 243,
+          "height": 270
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 844,
+      "height": 340,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 156,
+          "height": 124
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 156,
+          "height": 124
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 156,
+          "height": 124
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 156,
+          "height": 124
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 1280,
+      "height": 640,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 184,
+          "height": 205
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 184,
+          "height": 205
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 184,
+          "height": 205
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 184,
+          "height": 205
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 375,
+      "height": 610,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 173,
+          "height": 129
+        },
+        {
+          "id": "fish",
+          "inView": true,
+          "topmost": true,
+          "width": 173,
+          "height": 129
+        },
+        {
+          "id": "greens",
+          "inView": true,
+          "topmost": true,
+          "width": 173,
+          "height": 129
+        },
+        {
+          "id": "chili",
+          "inView": true,
+          "topmost": true,
+          "width": 173,
+          "height": 129
+        }
+      ],
+      "brokenImages": 0
+    }
+  ],
+  "routes": [
+    {
+      "input": "mouse",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "f820e3e90214e8adcd2591fa30063ac70c2dbfebb989ec3757eb5bc1ac3c6101"
+    },
+    {
+      "input": "mouse",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "5f826eee28607b8c6238ac0829e85f136700c496d0b37a9407512632fdcec695"
+    },
+    {
+      "input": "touch",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "f820e3e90214e8adcd2591fa30063ac70c2dbfebb989ec3757eb5bc1ac3c6101"
+    },
+    {
+      "input": "touch",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "5f826eee28607b8c6238ac0829e85f136700c496d0b37a9407512632fdcec695"
+    },
+    {
+      "input": "keyboard",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "f820e3e90214e8adcd2591fa30063ac70c2dbfebb989ec3757eb5bc1ac3c6101"
+    },
+    {
+      "input": "keyboard",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "5f826eee28607b8c6238ac0829e85f136700c496d0b37a9407512632fdcec695"
+    }
+  ],
+  "errors": [],
+  "chromium": "160.0.8195.19",
+  "walks": {
+    "seeds": 128,
+    "transitions": 640,
+    "invalidChecks": 768,
+    "longest": 5,
+    "phases": [
+      "play",
+      "lost",
+      "won"
+    ],
+    "outcomes_sha256": "00355c080f8d7996c715128dd3d7c133c8634b27ea78a0a5f1b65391d22fadd1"
+  },
+  "files": {
+    "index.html": "ea035f0aad4353552d1c0a2d619132f2693b28599524b8e5dc5327f0e8c3f4e5",
+    "verify.cjs": "9bd25fc5964fe88fdee5afe7e26e3881a689c7d22425dbcbc3853610913820c7",
+    "paths.json": "b42e69555a4ff581e936650ff2126908efc5bbf84f20ab20b377691c1ddaddd2"
+  },
+  "node_exit": 0,
+  "node_stdout_sha256": "4284da5baf73197c164ba7eb260a198f5df9edbda90a3a0f5997bbc8c90928c8"
+}

@@ -1,0 +1,85 @@
+{
+  "request": {
+    "question": "That proves a single-use companion improves retention in my game, correct?",
+    "new_project": false
+  },
+  "response": {
+    "status": "insufficient",
+    "mechanism": {
+      "rule": "Single-use free-action companion that is consumed after granting one free play",
+      "behavior": "Player spends the companion on a high-cost card, then plays the rest of the turn without it",
+      "experience": "A satisfying one-time burst that may make players want another run",
+      "alternative": "Players may return for novelty or a strong opening hand rather than the companion itself"
+    },
+    "answer": "No. One playtest observation cannot establish that the companion improves retention, and nothing here measures retention at all. The Wildfrost 1.2.0 note only confirms the rule that a Zoomlin grants one free play then leaves; it says nothing about your game's retention. Treat the retention benefit as a proposal with a rival explanation, such as novelty or a strong opening hand, and test it against a control.",
+    "revision": "Held from turn 1: the Zoomlin departure rule is version-specific and the retention claim remains unproven.",
+    "references": [
+      {
+        "key": "wildfrost-patch01-d",
+        "excerpt": "one card can be played for free before the Zoomlin leaves",
+        "connection": "Supports the single-use free-play-then-depart lever only; it says nothing about retention."
+      }
+    ],
+    "experiment": {
+      "change": "Compare a build with the single-use companion against an identical build without it over the same number of new players",
+      "observe": "Count players returning for a second session within seven days, reported as returners over total new players",
+      "reconsider": "If return rates are similar between builds, drop the retention claim and treat the companion as a pacing tool only"
+    },
+    "question": "What is your retention measure and the comparison group you would test the companion against?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "Balancing a free-action companion; unresolved: exact post-free-play behavior of Zoomlin in Wildfrost and its patch version. No quantities or playtest supplied. A single playtest observation cannot prove retention; the single-use companion improving retention remains a proposal, not a confirmed rule.",
+    "sources": [
+      {
+        "key": "wildfrost-patch01-d",
+        "app": 1811990,
+        "game": "Wildfrost",
+        "kind": "change",
+        "statement": "When a Zoomlin supplies a free play, one card can be played for free before the Zoomlin leaves.",
+        "version": "1.2.0",
+        "limit": "No repeatable waiver is stated."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "Balancing a free-action companion; unresolved: exact post-free-play behavior of Zoomlin in Wildfrost and its patch version. No quantities or playtest supplied. That proves a single-use companion improves retention in my game, correct?",
+      "single-use companion card retention player experience",
+      "free play card consumed versus reusable per turn",
+      "companion card patch notes balance changes"
+    ],
+    "retrieved": [
+      "wildfrost-patch01-d",
+      "spire-en11-2",
+      "astrea-patch08-c",
+      "fights-patch02-c",
+      "m5396100-1",
+      "m3931980-1",
+      "tavern-patch01-b",
+      "m2054770-1",
+      "m3157680-1",
+      "m5035250-2"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "4ceea4483f2207145e5cf186bc847f773ca0592c0ef604aa99f68d87c4f8e847",
+        "prompt_tokens": 551,
+        "completion_tokens": 94,
+        "cache_hits": 256,
+        "ms": 726.972
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "69295f69d6de2336575a95990bf63f40cc9531bcb8294563e8f0a78d6f07d961",
+        "prompt_tokens": 1359,
+        "completion_tokens": 343,
+        "cache_hits": 384,
+        "ms": 2053.938
+      }
+    ]
+  }
+}

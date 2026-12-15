@@ -1,0 +1,333 @@
+{
+  "viewports": [
+    {
+      "width": 1366,
+      "height": 710,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "cook0",
+          "inView": true,
+          "topmost": true,
+          "width": 181,
+          "height": 218
+        },
+        {
+          "id": "cook1",
+          "inView": true,
+          "topmost": true,
+          "width": 174,
+          "height": 212
+        },
+        {
+          "id": "cook2",
+          "inView": true,
+          "topmost": true,
+          "width": 174,
+          "height": 212
+        },
+        {
+          "id": "cook3",
+          "inView": true,
+          "topmost": true,
+          "width": 181,
+          "height": 218
+        },
+        {
+          "id": "refresh",
+          "inView": true,
+          "topmost": true,
+          "width": 142,
+          "height": 59
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "height": 790,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "cook0",
+          "inView": true,
+          "topmost": true,
+          "width": 90,
+          "height": 148
+        },
+        {
+          "id": "cook1",
+          "inView": true,
+          "topmost": true,
+          "width": 90,
+          "height": 148
+        },
+        {
+          "id": "cook2",
+          "inView": true,
+          "topmost": true,
+          "width": 90,
+          "height": 148
+        },
+        {
+          "id": "cook3",
+          "inView": true,
+          "topmost": true,
+          "width": 90,
+          "height": 148
+        },
+        {
+          "id": "refresh",
+          "inView": true,
+          "topmost": true,
+          "width": 123,
+          "height": 57
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "height": 585,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "cook0",
+          "inView": true,
+          "topmost": true,
+          "width": 74,
+          "height": 122
+        },
+        {
+          "id": "cook1",
+          "inView": true,
+          "topmost": true,
+          "width": 74,
+          "height": 122
+        },
+        {
+          "id": "cook2",
+          "inView": true,
+          "topmost": true,
+          "width": 74,
+          "height": 122
+        },
+        {
+          "id": "cook3",
+          "inView": true,
+          "topmost": true,
+          "width": 74,
+          "height": 122
+        },
+        {
+          "id": "refresh",
+          "inView": true,
+          "topmost": true,
+          "width": 101,
+          "height": 42
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "height": 936,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "cook0",
+          "inView": true,
+          "topmost": true,
+          "width": 177,
+          "height": 206
+        },
+        {
+          "id": "cook1",
+          "inView": true,
+          "topmost": true,
+          "width": 177,
+          "height": 206
+        },
+        {
+          "id": "cook2",
+          "inView": true,
+          "topmost": true,
+          "width": 177,
+          "height": 206
+        },
+        {
+          "id": "cook3",
+          "inView": true,
+          "topmost": true,
+          "width": 177,
+          "height": 206
+        },
+        {
+          "id": "refresh",
+          "inView": true,
+          "topmost": true,
+          "width": 242,
+          "height": 67
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "height": 650,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "cook0",
+          "inView": true,
+          "topmost": true,
+          "width": 165,
+          "height": 196
+        },
+        {
+          "id": "cook1",
+          "inView": true,
+          "topmost": true,
+          "width": 159,
+          "height": 191
+        },
+        {
+          "id": "cook2",
+          "inView": true,
+          "topmost": true,
+          "width": 159,
+          "height": 191
+        },
+        {
+          "id": "cook3",
+          "inView": true,
+          "topmost": true,
+          "width": 165,
+          "height": 196
+        },
+        {
+          "id": "refresh",
+          "inView": true,
+          "topmost": true,
+          "width": 130,
+          "height": 47
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "height": 844,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "cook0",
+          "inView": true,
+          "topmost": true,
+          "width": 215,
+          "height": 259
+        },
+        {
+          "id": "cook1",
+          "inView": true,
+          "topmost": true,
+          "width": 207,
+          "height": 252
+        },
+        {
+          "id": "cook2",
+          "inView": true,
+          "topmost": true,
+          "width": 207,
+          "height": 252
+        },
+        {
+          "id": "cook3",
+          "inView": true,
+          "topmost": true,
+          "width": 215,
+          "height": 259
+        },
+        {
+          "id": "refresh",
+          "inView": true,
+          "topmost": true,
+          "width": 169,
+          "height": 65
+        }
+      ],
+      "brokenImages": 0
+    }
+  ],
+  "routes": [
+    {
+      "input": "mouse",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 21,
+      "trace_sha256": "10ccc45f5a9793cadb97b4e8ee6f55c47c24448e358d3a918226bd4afc516a0e"
+    },
+    {
+      "input": "mouse",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 19,
+      "trace_sha256": "f096cae3527c98780dd2e4ed553c32c16ce2595c40a011bc3c99cb93c99a3fe2"
+    },
+    {
+      "input": "touch",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 21,
+      "trace_sha256": "10ccc45f5a9793cadb97b4e8ee6f55c47c24448e358d3a918226bd4afc516a0e"
+    },
+    {
+      "input": "touch",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 19,
+      "trace_sha256": "f096cae3527c98780dd2e4ed553c32c16ce2595c40a011bc3c99cb93c99a3fe2"
+    },
+    {
+      "input": "keyboard",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 21,
+      "trace_sha256": "10ccc45f5a9793cadb97b4e8ee6f55c47c24448e358d3a918226bd4afc516a0e"
+    },
+    {
+      "input": "keyboard",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 19,
+      "trace_sha256": "f096cae3527c98780dd2e4ed553c32c16ce2595c40a011bc3c99cb93c99a3fe2"
+    }
+  ],
+  "errors": [],
+  "chromium": "160.0.8195.19",
+  "walks": {
+    "seeds": 128,
+    "transitions": 1213,
+    "invalidChecks": 1341,
+    "longest": 22,
+    "phases": [
+      "play",
+      "lost",
+      "reward"
+    ],
+    "outcomes_sha256": "e9f37fcadd0ab70dd314cdee337fef9b8d1490f49340ccc73896f09c06a18c86"
+  },
+  "files": {
+    "index.html": "3810ac7e74e8db390ea2ae280ba952f0f9cd243bfe95389b3411c0b6ff0b5216",
+    "verify.cjs": "8cb1ebdb185de5dfad7f9e56c0f22118bdca6b8f16ea12d9c1ae070aa813274d",
+    "paths.json": "13b2f3ee430717f5e3b814682eb3d4d03ec8cceab0b90cb513a46676fb857286"
+  },
+  "node_exit": 0,
+  "node_stdout_sha256": "ba95e7fc5fab916dcddbc4ebee290cb184f617783f2d45e9b22dcca564f76f64"
+}

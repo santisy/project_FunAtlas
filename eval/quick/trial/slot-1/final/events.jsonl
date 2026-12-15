@@ -1,0 +1,38 @@
+{"kind": "userMessage", "time": "2026-12-15T09:59:56.981439+00:00", "content_sha256": "64bc4e1a1f5ad9b41da02b0e76f94c5562a1c1f70f722ba2f59c6a5e49e3deda"}
+{"kind": "agentMessage", "time": "2026-12-15T10:00:02.871130+00:00", "message_sha256": "31cc60a1eb8d6fe3bf45dca96e1d3c2a0b353b29339785377bd7510a535826fe"}
+{"kind": "commandExecution", "time": "2026-12-15T10:00:03.619497+00:00", "command_sha256": "41beaeab5b7b1bbdf16422d3ed16930e4a101d1a5ba35b1ce4ed7e096a6a4b9a", "status": "completed", "exit_code": 0}
+{"kind": "mcpToolCall", "time": "2026-12-15T10:00:09.374093+00:00", "server": "codex", "tool": "list_mcp_resources", "category": "discovery", "arguments": {}, "status": "completed", "error": false, "reply_sha256": "ec675148e813da24e1de3725be5d3624cc6cd0d54191bb28ad1edd4b46e364c5", "duration_ms": 0}
+{"kind": "mcpToolCall", "time": "2026-12-15T10:00:09.375882+00:00", "server": "codex", "tool": "list_mcp_resource_templates", "category": "discovery", "arguments": {}, "status": "completed", "error": false, "reply_sha256": "5f96719a74db16e204f8cdadd78d387914fc00ed0ead606b5174d030700579ab", "duration_ms": 0}
+{"kind": "commandExecution", "time": "2026-12-15T10:00:09.453870+00:00", "command_sha256": "89c99b2afdbea1093678b5655f8415da94bb6a5ea6b2dd8bcc0129bb8613d32b", "status": "completed", "exit_code": 0}
+{"kind": "agentMessage", "time": "2026-12-15T10:01:36.024768+00:00", "message_sha256": "89959ad93003296c21adc31672fd6cba359b05e2a823761f73ed8ae4f9c99b15"}
+{"kind": "agentMessage", "time": "2026-12-15T10:02:54.609652+00:00", "message_sha256": "f8194aa3ae222074d73b068fbc633c9265387ba8697558dbce7a0a815ed9adbe"}
+{"kind": "commandExecution", "time": "2026-12-15T10:04:37.028859+00:00", "command_sha256": "37a323e48806b86526f2db8cfd240809b6006ef037a52058ab53733e32eb2288", "status": "completed", "exit_code": 0}
+{"kind": "dynamicToolCall", "time": "2026-12-15T10:04:44.120647+00:00", "tool": "preview_game", "status": "completed", "arguments": {"width": 1366, "height": 710}}
+{"kind": "commandExecution", "time": "2026-12-15T10:04:46.770135+00:00", "command_sha256": "a59ba447592fd35b7544a4acc30a2c5c4a1bf38f2144a95078e9433e01507be4", "status": "completed", "exit_code": 0}
+{"kind": "commandExecution", "time": "2026-12-15T10:04:50.294899+00:00", "command_sha256": "6ba3869635b09479a323f18fc3e1ba8c62ce7cc4b53a35d7ded10684924396de", "status": "completed", "exit_code": 0}
+{"kind": "commandExecution", "time": "2026-12-15T10:04:53.455661+00:00", "command_sha256": "749a58086858f7bcd367f3ae69553e6a30a21dbed955f67b510371aa4d27e849", "status": "completed", "exit_code": 0}
+{"kind": "dynamicToolCall", "time": "2026-12-15T10:04:59.679031+00:00", "tool": "preview_game", "status": "completed", "arguments": {"width": 1366, "height": 710}}
+{"kind": "agentMessage", "time": "2026-12-15T10:05:21.108030+00:00", "message_sha256": "97d6739b85ce9335d899970e56f0bf582b1642a00eb7803a52e85aea6ba2b70a"}
+{"kind": "commandExecution", "time": "2026-12-15T10:05:50.523572+00:00", "command_sha256": "b5f1251b34ad51a73116889842883fb5b622f18bd18a52e828f7cb81cb4f8eac", "status": "completed", "exit_code": 0}
+{"kind": "dynamicToolCall", "time": "2026-12-15T10:05:56.583674+00:00", "tool": "preview_game", "status": "completed", "arguments": {"width": 320, "height": 585, "actions": ["noodles"]}}
+{"kind": "commandExecution", "time": "2026-12-15T10:06:01.255167+00:00", "command_sha256": "3938062279695d294103ff31dac073912dab5735b1c5d9b848c8ee2030fc91a5", "status": "completed", "exit_code": 0}
+{"kind": "commandExecution", "time": "2026-12-15T10:06:27.679369+00:00", "command_sha256": "ac8d3ccf64749cfae481831b99458ac90e44b8e31630b01ef39bcd617825f9da", "status": "completed", "exit_code": 0}
+{"kind": "agentMessage", "time": "2026-12-15T10:06:32.218627+00:00", "message_sha256": "d173cb385a6fb8563d2cd25cbec6142a1a1191f2a72954c06780727ce5c8995d"}
+{"kind": "commandExecution", "time": "2026-12-15T10:06:50.155689+00:00", "command_sha256": "b44242ac8d1b12b03bfe09380715c4bc4665842bc00390d184d32a9dbf36fd8e", "status": "failed", "exit_code": 1}
+{"kind": "commandExecution", "time": "2026-12-15T10:07:01.580427+00:00", "command_sha256": "04859d02aadf048c6c84d58673c1534ad0217709c46a9af7f19df3b0fbecbcf0", "status": "completed", "exit_code": 0}
+{"kind": "commandExecution", "time": "2026-12-15T10:07:17.758065+00:00", "command_sha256": "05112e339cc4dd636cb7361bc832ffb9df17a2f8f361e81e1971fe3158343dcf", "status": "completed", "exit_code": 0}
+{"kind": "commandExecution", "time": "2026-12-15T10:07:33.081155+00:00", "command_sha256": "9a628fb9ad005877f325d0beee7b63003707ae5598eeec1838f7e6f55c94fd8e", "status": "completed", "exit_code": 0}
+{"kind": "agentMessage", "time": "2026-12-15T10:07:39.196092+00:00", "message_sha256": "36b90c3264adb3a3e2f1771f227df107d6498f597d146e726c8ddfaccd863e5f"}
+{"kind": "userMessage", "time": "2026-12-15T10:07:39.308749+00:00", "content_sha256": "ae0e8c56913752c502b71011c915e2eedc4af523f793fd09f9c3fdc67ff55c23"}
+{"kind": "agentMessage", "time": "2026-12-15T10:07:42.792285+00:00", "message_sha256": "30aa12d3e8e81840c9d2a2f52e7790803de1adace803ee4e2dbed90a9af0543c"}
+{"kind": "commandExecution", "time": "2026-12-15T10:07:44.202172+00:00", "command_sha256": "81e2c48ba888821dba7b78b9c7813cdeaa2c1f7310b689854324632437d7b2b1", "status": "completed", "exit_code": 0}
+{"kind": "mcpToolCall", "time": "2026-12-15T10:07:52.908225+00:00", "server": "codex", "tool": "list_mcp_resources", "category": "discovery", "arguments": {}, "status": "completed", "error": false, "reply_sha256": "ec675148e813da24e1de3725be5d3624cc6cd0d54191bb28ad1edd4b46e364c5", "duration_ms": 0}
+{"kind": "mcpToolCall", "time": "2026-12-15T10:07:52.910677+00:00", "server": "codex", "tool": "list_mcp_resource_templates", "category": "discovery", "arguments": {}, "status": "completed", "error": false, "reply_sha256": "5f96719a74db16e204f8cdadd78d387914fc00ed0ead606b5174d030700579ab", "duration_ms": 0}
+{"kind": "dynamicToolCall", "time": "2026-12-15T10:07:55.150501+00:00", "tool": "preview_game", "status": "completed", "arguments": {"width": 320, "height": 585, "seed": 733, "actions": ["noodles", "egg"]}}
+{"kind": "commandExecution", "time": "2026-12-15T10:08:13.104536+00:00", "command_sha256": "334234fd11ae4350b5041ed3a6523a01a7e5688b3df1eee7ffa0a204d5efc996", "status": "completed", "exit_code": 0}
+{"kind": "agentMessage", "time": "2026-12-15T10:08:40.453206+00:00", "message_sha256": "abcbc96545f6f7c009eb85fe6d8cab4f85698c00134f3b80419a205218227700"}
+{"kind": "fileChange", "time": "2026-12-15T10:08:51.544991+00:00", "status": "completed", "changes_sha256": "4632d1441bb2c8998a70a631a0f7a65a987e7b9ea384f640a103a37d82cff65b"}
+{"kind": "fileChange", "time": "2026-12-15T10:09:02.745886+00:00", "status": "completed", "changes_sha256": "faa456525355bcd36b8a02350682287882372364f2de6f8347d23a648bbc875e"}
+{"kind": "commandExecution", "time": "2026-12-15T10:09:03.383194+00:00", "command_sha256": "9c03e0598f6735c3731586013da66ba78d0844fdef89cc4e63a3434d3469d8d3", "status": "completed", "exit_code": 0}
+{"kind": "dynamicToolCall", "time": "2026-12-15T10:09:07.743066+00:00", "tool": "preview_game", "status": "completed", "arguments": {"width": 320, "height": 585, "seed": 733, "actions": ["noodles", "egg"]}}
+{"kind": "agentMessage", "time": "2026-12-15T10:09:13.421878+00:00", "message_sha256": "db4ebca86cec2b8e5db93632ebf74f8c5a718feb75849735afa931a4730256e4"}

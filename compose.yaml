@@ -1,0 +1,20 @@
+name: funatlas
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg17@sha256:40b404964359299eefdd5f8518facf1886c562848cf4de13b6eaf91cb70c2b87
+    ports:
+      - "127.0.0.1:55432:5432"
+    environment:
+      POSTGRES_DB: funatlas
+      POSTGRES_PASSWORD: ${FUNATLAS_ADMIN_PASSWORD:?Set FUNATLAS_ADMIN_PASSWORD for the local database}
+      FUNATLAS_PASSWORD: ${PGPASSWORD:?Set PGPASSWORD for the local application role}
+    volumes:
+      - db:/var/lib/postgresql/data
+      - ./scripts/bootstrap-postgres.sql:/docker-entrypoint-initdb.d/01-funatlas.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -q -h 127.0.0.1 -U postgres -d funatlas"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+volumes:
+  db:

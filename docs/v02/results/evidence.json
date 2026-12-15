@@ -1,0 +1,811 @@
+{
+  "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+  "query_sha256": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "items": 844,
+  "scope": "Authored known-item retrieval. Every fourth note and every eightieth lead starting at offset four. No scope hints. Other correct examples may exist. No claim of external validity.",
+  "summary": {
+    "all": {
+      "lexical": {
+        "n": 41,
+        "hit1": 24,
+        "hit5": 30,
+        "reciprocal_rank_at_5": 0.6431
+      },
+      "vector": {
+        "n": 41,
+        "hit1": 30,
+        "hit5": 39,
+        "reciprocal_rank_at_5": 0.8085
+      },
+      "fusion": {
+        "n": 41,
+        "hit1": 31,
+        "hit5": 38,
+        "reciprocal_rank_at_5": 0.8159
+      },
+      "service": {
+        "n": 41,
+        "hit1": 30,
+        "hit5": 37,
+        "reciprocal_rank_at_5": 0.7829
+      }
+    },
+    "player": {
+      "lexical": {
+        "n": 20,
+        "hit1": 8,
+        "hit5": 12,
+        "reciprocal_rank_at_5": 0.485
+      },
+      "vector": {
+        "n": 20,
+        "hit1": 13,
+        "hit5": 18,
+        "reciprocal_rank_at_5": 0.735
+      },
+      "fusion": {
+        "n": 20,
+        "hit1": 12,
+        "hit5": 17,
+        "reciprocal_rank_at_5": 0.6808
+      },
+      "service": {
+        "n": 20,
+        "hit1": 12,
+        "hit5": 16,
+        "reciprocal_rank_at_5": 0.6617
+      }
+    },
+    "change": {
+      "lexical": {
+        "n": 12,
+        "hit1": 12,
+        "hit5": 12,
+        "reciprocal_rank_at_5": 1.0
+      },
+      "vector": {
+        "n": 12,
+        "hit1": 9,
+        "hit5": 12,
+        "reciprocal_rank_at_5": 0.8292
+      },
+      "fusion": {
+        "n": 12,
+        "hit1": 12,
+        "hit5": 12,
+        "reciprocal_rank_at_5": 1.0
+      },
+      "service": {
+        "n": 12,
+        "hit1": 11,
+        "hit5": 12,
+        "reciprocal_rank_at_5": 0.9444
+      }
+    },
+    "lead": {
+      "lexical": {
+        "n": 9,
+        "hit1": 4,
+        "hit5": 6,
+        "reciprocal_rank_at_5": 0.5185
+      },
+      "vector": {
+        "n": 9,
+        "hit1": 8,
+        "hit5": 9,
+        "reciprocal_rank_at_5": 0.9444
+      },
+      "fusion": {
+        "n": 9,
+        "hit1": 7,
+        "hit5": 9,
+        "reciprocal_rank_at_5": 0.8704
+      },
+      "service": {
+        "n": 9,
+        "hit1": 7,
+        "hit5": 9,
+        "reciprocal_rank_at_5": 0.837
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "p01",
+      "key": "spire-en11-2",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 1,
+        "fusion": 4,
+        "service": null
+      },
+      "first": {
+        "lexical": "m2054770-1",
+        "vector": "spire-en11-2",
+        "fusion": "diceomancer-zh01-3",
+        "service": "m4996300-1"
+      }
+    },
+    {
+      "id": "p02",
+      "key": "wildfrost-en18-4",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 3,
+        "fusion": null,
+        "service": null
+      },
+      "first": {
+        "lexical": "wildfrost-patch01-d",
+        "vector": "spire-en11-2",
+        "fusion": "m3929330-1",
+        "service": "m3929330-1"
+      }
+    },
+    {
+      "id": "p03",
+      "key": "hellcard-en12-8",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "hellcard-en12-8",
+        "vector": "hellcard-en12-8",
+        "fusion": "hellcard-en12-8",
+        "service": "hellcard-en12-8"
+      }
+    },
+    {
+      "id": "p04",
+      "key": "vault-en09-2",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 1,
+        "fusion": 3,
+        "service": 3
+      },
+      "first": {
+        "lexical": "banners-zh02-2",
+        "vector": "vault-en09-2",
+        "fusion": "banners-zh02-2",
+        "service": "spire-patch02-e"
+      }
+    },
+    {
+      "id": "p05",
+      "key": "spire2-en09-1",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "spire2-en09-1",
+        "vector": "spire2-en09-1",
+        "fusion": "spire2-en09-1",
+        "service": "spire2-en09-1"
+      }
+    },
+    {
+      "id": "p06",
+      "key": "obelisk-en16-8",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": null,
+        "fusion": 5,
+        "service": null
+      },
+      "first": {
+        "lexical": "m1380650-1",
+        "vector": "m2071430-1",
+        "fusion": "cobalt-patch01-b",
+        "service": "cobalt-patch01-b"
+      }
+    },
+    {
+      "id": "p07",
+      "key": "roguebook-en01-2",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "roguebook-en01-2",
+        "vector": "roguebook-en01-2",
+        "fusion": "roguebook-en01-2",
+        "service": "roguebook-en01-2"
+      }
+    },
+    {
+      "id": "p08",
+      "key": "chrono-en05-4",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 2,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "gordian-patch01-c",
+        "vector": "chrono-en05-4",
+        "fusion": "chrono-en05-4",
+        "service": "chrono-en05-4"
+      }
+    },
+    {
+      "id": "p09",
+      "key": "starvaders-en16-5",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "starvaders-en16-5",
+        "vector": "starvaders-en16-5",
+        "fusion": "starvaders-en16-5",
+        "service": "starvaders-en16-5"
+      }
+    },
+    {
+      "id": "p10",
+      "key": "fights-zh14-3",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 3,
+        "fusion": null,
+        "service": null
+      },
+      "first": {
+        "lexical": "tavern-patch01-b",
+        "vector": "spire-en11-2",
+        "fusion": "tavern-patch01-b",
+        "service": "tavern-patch01-b"
+      }
+    },
+    {
+      "id": "p11",
+      "key": "dice-zh10-1",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "dice-zh10-1",
+        "vector": "dice-zh10-1",
+        "fusion": "dice-zh10-1",
+        "service": "dice-zh10-1"
+      }
+    },
+    {
+      "id": "p12",
+      "key": "spell-en02-20",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 3,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "train-patch04-f",
+        "vector": "m2686020-2",
+        "fusion": "spell-en02-20",
+        "service": "spell-en02-20"
+      }
+    },
+    {
+      "id": "p13",
+      "key": "pirates-en03-9",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "pirates-en03-9",
+        "vector": "pirates-en03-9",
+        "fusion": "pirates-en03-9",
+        "service": "pirates-en03-9"
+      }
+    },
+    {
+      "id": "p14",
+      "key": "ring-zh18-1",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 5,
+        "fusion": 2,
+        "service": 1
+      },
+      "first": {
+        "lexical": "m4439050-1",
+        "vector": "m2632650-1",
+        "fusion": "m4439050-1",
+        "service": "ring-zh18-1"
+      }
+    },
+    {
+      "id": "p15",
+      "key": "alina-zh08-1",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 2,
+        "vector": 2,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "tavern-patch01-b",
+        "vector": "m3682910-1",
+        "fusion": "alina-zh08-1",
+        "service": "alina-zh08-1"
+      }
+    },
+    {
+      "id": "p16",
+      "key": "diceomancer-zh16-3",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 1,
+        "fusion": null,
+        "service": 5
+      },
+      "first": {
+        "lexical": "m1585910-1",
+        "vector": "diceomancer-zh16-3",
+        "fusion": "m3820810-1",
+        "service": "m1585910-1"
+      }
+    },
+    {
+      "id": "p17",
+      "key": "hands-zh10-14",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "hands-zh10-14",
+        "vector": "hands-zh10-14",
+        "fusion": "hands-zh10-14",
+        "service": "hands-zh10-14"
+      }
+    },
+    {
+      "id": "p18",
+      "key": "keepers-en10-3",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "keepers-en10-3",
+        "vector": "keepers-en10-3",
+        "fusion": "keepers-en10-3",
+        "service": "keepers-en10-3"
+      }
+    },
+    {
+      "id": "p19",
+      "key": "backdraft-en09-3",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 2,
+        "vector": null,
+        "fusion": 3,
+        "service": 5
+      },
+      "first": {
+        "lexical": "balatro-patch02-h",
+        "vector": "bayou-en04-10",
+        "fusion": "banners-en15-6",
+        "service": "balatro-patch02-h"
+      }
+    },
+    {
+      "id": "p20",
+      "key": "grid-zh12-5",
+      "group": "player",
+      "rank_at_5": {
+        "lexical": 5,
+        "vector": 1,
+        "fusion": 1,
+        "service": 2
+      },
+      "first": {
+        "lexical": "cobalt-patch01-b",
+        "vector": "grid-zh12-5",
+        "fusion": "grid-zh12-5",
+        "service": "m1380650-1"
+      }
+    },
+    {
+      "id": "c01",
+      "key": "spire-patch02-g",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "spire-patch02-g",
+        "vector": "spire-patch02-g",
+        "fusion": "spire-patch02-g",
+        "service": "spire-patch02-g"
+      }
+    },
+    {
+      "id": "c02",
+      "key": "wildfrost-patch01-d",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "wildfrost-patch01-d",
+        "vector": "wildfrost-patch01-d",
+        "fusion": "wildfrost-patch01-d",
+        "service": "wildfrost-patch01-d"
+      }
+    },
+    {
+      "id": "c03",
+      "key": "hellcard-patch03-a",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "hellcard-patch03-a",
+        "vector": "hellcard-patch03-a",
+        "fusion": "hellcard-patch03-a",
+        "service": "hellcard-patch03-a"
+      }
+    },
+    {
+      "id": "c04",
+      "key": "cobalt-patch01-b",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "cobalt-patch01-b",
+        "vector": "cobalt-patch01-b",
+        "fusion": "cobalt-patch01-b",
+        "service": "cobalt-patch01-b"
+      }
+    },
+    {
+      "id": "c05",
+      "key": "spire2-patch03-d",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "spire2-patch03-d",
+        "vector": "spire2-patch03-d",
+        "fusion": "spire2-patch03-d",
+        "service": "spire2-patch03-d"
+      }
+    },
+    {
+      "id": "c06",
+      "key": "chrono-patch05-b",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "chrono-patch05-b",
+        "vector": "chrono-patch05-b",
+        "fusion": "chrono-patch05-b",
+        "service": "chrono-patch05-b"
+      }
+    },
+    {
+      "id": "c07",
+      "key": "dice-patch02-a",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "dice-patch02-a",
+        "vector": "dice-patch02-a",
+        "fusion": "dice-patch02-a",
+        "service": "dice-patch02-a"
+      }
+    },
+    {
+      "id": "c08",
+      "key": "tavern-patch01-b",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "tavern-patch01-b",
+        "vector": "tavern-patch01-b",
+        "fusion": "tavern-patch01-b",
+        "service": "tavern-patch01-b"
+      }
+    },
+    {
+      "id": "c09",
+      "key": "ring-patch04-b",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 5,
+        "fusion": 1,
+        "service": 3
+      },
+      "first": {
+        "lexical": "ring-patch04-b",
+        "vector": "m3449690-1",
+        "fusion": "ring-patch04-b",
+        "service": "m1879270-2"
+      }
+    },
+    {
+      "id": "c10",
+      "key": "gordian-patch01-c",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "gordian-patch01-c",
+        "vector": "gordian-patch01-c",
+        "fusion": "gordian-patch01-c",
+        "service": "gordian-patch01-c"
+      }
+    },
+    {
+      "id": "c11",
+      "key": "keepers-patch03-a",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 4,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "keepers-patch03-a",
+        "vector": "m2992190-1",
+        "fusion": "keepers-patch03-a",
+        "service": "keepers-patch03-a"
+      }
+    },
+    {
+      "id": "c12",
+      "key": "bayou-patch03-a",
+      "group": "change",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 2,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "bayou-patch03-a",
+        "vector": "m2095290-1",
+        "fusion": "bayou-patch03-a",
+        "service": "bayou-patch03-a"
+      }
+    },
+    {
+      "id": "l01",
+      "key": "m1811990-1",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "m1811990-1",
+        "vector": "m1811990-1",
+        "fusion": "m1811990-1",
+        "service": "m1811990-1"
+      }
+    },
+    {
+      "id": "l02",
+      "key": "m930780-1",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "m930780-1",
+        "vector": "m930780-1",
+        "fusion": "m930780-1",
+        "service": "m930780-1"
+      }
+    },
+    {
+      "id": "l03",
+      "key": "m2452820-2",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 1,
+        "fusion": 3,
+        "service": 5
+      },
+      "first": {
+        "lexical": "m5035250-2",
+        "vector": "m2452820-2",
+        "fusion": "m5035250-2",
+        "service": "m5035250-2"
+      }
+    },
+    {
+      "id": "l04",
+      "key": "m3656720-1",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "m3656720-1",
+        "vector": "m3656720-1",
+        "fusion": "m3656720-1",
+        "service": "m3656720-1"
+      }
+    },
+    {
+      "id": "l05",
+      "key": "m3799560-1",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "m1073320-2",
+        "vector": "m3799560-1",
+        "fusion": "m3799560-1",
+        "service": "m3799560-1"
+      }
+    },
+    {
+      "id": "l06",
+      "key": "m5307640-1",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": 3,
+        "vector": 2,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "hellcard-patch03-b",
+        "vector": "m2605600-1",
+        "fusion": "m5307640-1",
+        "service": "m5307640-1"
+      }
+    },
+    {
+      "id": "l07",
+      "key": "m1322100-1",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": 3,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "chrono-patch05-b",
+        "vector": "m1322100-1",
+        "fusion": "m1322100-1",
+        "service": "m1322100-1"
+      }
+    },
+    {
+      "id": "l08",
+      "key": "m4556750-1",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": 1,
+        "vector": 1,
+        "fusion": 1,
+        "service": 1
+      },
+      "first": {
+        "lexical": "m4556750-1",
+        "vector": "m4556750-1",
+        "fusion": "m4556750-1",
+        "service": "m4556750-1"
+      }
+    },
+    {
+      "id": "l09",
+      "key": "m2798690-1",
+      "group": "lead",
+      "rank_at_5": {
+        "lexical": null,
+        "vector": 1,
+        "fusion": 2,
+        "service": 3
+      },
+      "first": {
+        "lexical": "m2054770-1",
+        "vector": "m2798690-1",
+        "fusion": "m5035250-2",
+        "service": "m5035250-2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "files": {
+    "index.html": "ea035f0aad4353552d1c0a2d619132f2693b28599524b8e5dc5327f0e8c3f4e5",
+    "assets/cards.png": "e7c344e0a600d19e404d9a9d65a551b4b11a1576da1cdf7956880491b6b5e2d4",
+    "assets/hero.png": "7bba033bf371f51f832e831ef8b7313f7ec641842fa5608e59fc91badf8e6c97",
+    "assets/scene.png": "0738eb470446e18cb5e875158ae67784ff7eb05ba583610f557e07fd27aad616"
+  },
+  "seed": 733,
+  "traceHash": "053efb528adf6eed29fe7f7a067a08a2dce960594d9d6514414d8d58321a879d",
+  "reviewHash": "daedcf9751fef6cc192af307f5feb6c95fbede113def9263f66ffad7b52f5338",
+  "step": 5,
+  "before": "1305b0084bd75deed3b25838ec3614160eafd8837efab0d26d249e04158f247d",
+  "choices": [
+    {
+      "action": "chili",
+      "label": "1. Give Chili to Miso and Egg to Nori, then swap cards 1 and 2. This is an extra for Miso. This is too many extras for Nori.",
+      "after": "914ae3b331954b9a79778e36686f93441e5669b28c6228470981348cb47816f1",
+      "phase": "lost"
+    },
+    {
+      "action": "egg",
+      "label": "2. Give Egg to Miso and Scallion to Nori, then swap cards 2 and 3. This is an extra for Miso. This is too many extras for Nori.",
+      "after": "1d1dcfce04a0e55be4709bd4dcac13c397130c44429ffe765d1a6b005ce23f47",
+      "phase": "lost"
+    },
+    {
+      "action": "greens",
+      "label": "3. Give Scallion to Miso and Fish cake to Nori, then swap cards 3 and 4. This is an extra for Miso. This is too many extras for Nori.",
+      "after": "d6f5e87343a359af871b5c170222bc3fd7d1489651189d67c5ecb403b05858b4",
+      "phase": "lost"
+    },
+    {
+      "action": "fish",
+      "label": "4. Give Fish cake to Miso and Chili to Nori, then swap cards 4 and 1. This is an extra for Miso.",
+      "after": "62021ce275da8fbf10860e606a589707d7f5b58441d32c92c643347481031891",
+      "phase": "won"
+    }
+  ]
+}

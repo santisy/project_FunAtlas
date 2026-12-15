@@ -1,0 +1,402 @@
+{
+  "viewports": [
+    {
+      "width": 1366,
+      "height": 710,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 229,
+          "height": 228
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 229,
+          "height": 228
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 229,
+          "height": 228
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 229,
+          "height": 228
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "height": 790,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 93,
+          "height": 194
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 93,
+          "height": 194
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 93,
+          "height": 194
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 93,
+          "height": 194
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 320,
+      "height": 585,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 76,
+          "height": 160
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 76,
+          "height": 160
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 76,
+          "height": 160
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 76,
+          "height": 160
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 768,
+      "height": 936,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 182,
+          "height": 271
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 182,
+          "height": 271
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 182,
+          "height": 271
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 182,
+          "height": 271
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 1024,
+      "height": 650,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 210,
+          "height": 209
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 210,
+          "height": 209
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 210,
+          "height": 209
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 210,
+          "height": 209
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 1440,
+      "height": 844,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 272,
+          "height": 270
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 272,
+          "height": 270
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 272,
+          "height": 270
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 272,
+          "height": 270
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 844,
+      "height": 340,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 186,
+          "height": 94
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 186,
+          "height": 94
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 186,
+          "height": 94
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 186,
+          "height": 94
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 1280,
+      "height": 640,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 207,
+          "height": 206
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 207,
+          "height": 206
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 207,
+          "height": 206
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 207,
+          "height": 206
+        }
+      ],
+      "brokenImages": 0
+    },
+    {
+      "width": 375,
+      "height": 610,
+      "overflowX": 0,
+      "overflowY": 0,
+      "controls": [
+        {
+          "id": "noodles",
+          "inView": true,
+          "topmost": true,
+          "width": 89,
+          "height": 175
+        },
+        {
+          "id": "egg",
+          "inView": true,
+          "topmost": true,
+          "width": 89,
+          "height": 175
+        },
+        {
+          "id": "cake",
+          "inView": true,
+          "topmost": true,
+          "width": 89,
+          "height": 175
+        },
+        {
+          "id": "scallion",
+          "inView": true,
+          "topmost": true,
+          "width": 89,
+          "height": 175
+        }
+      ],
+      "brokenImages": 0
+    }
+  ],
+  "routes": [
+    {
+      "input": "mouse",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "66a7ddaf6cd173c336f3ef08ff2573c1408f43479a29ab54988bfeb68b9da30a"
+    },
+    {
+      "input": "mouse",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "3456ff3d485eb9e2aa2b66dd25cb8b5a574f689c1366980497026db10d35165c"
+    },
+    {
+      "input": "touch",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "66a7ddaf6cd173c336f3ef08ff2573c1408f43479a29ab54988bfeb68b9da30a"
+    },
+    {
+      "input": "touch",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "3456ff3d485eb9e2aa2b66dd25cb8b5a574f689c1366980497026db10d35165c"
+    },
+    {
+      "input": "keyboard",
+      "outcome": "win",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "66a7ddaf6cd173c336f3ef08ff2573c1408f43479a29ab54988bfeb68b9da30a"
+    },
+    {
+      "input": "keyboard",
+      "outcome": "loss",
+      "seed": 733,
+      "actions": 5,
+      "trace_sha256": "3456ff3d485eb9e2aa2b66dd25cb8b5a574f689c1366980497026db10d35165c"
+    }
+  ],
+  "errors": [],
+  "chromium": "160.0.8195.19",
+  "walks": {
+    "seeds": 128,
+    "transitions": 640,
+    "invalidChecks": 768,
+    "longest": 5,
+    "phases": [
+      "play",
+      "lost",
+      "won"
+    ],
+    "outcomes_sha256": "738cd258da15ff21f68d84be1e1a1d4839a1d4c772d56737d15da894c0b98498"
+  },
+  "files": {
+    "index.html": "d7fb9be781dc648431217f86315f9096a9409406af02b56e41dd2996a20b697e",
+    "verify.cjs": "cc6297d24e689ccd1fc6b455e52819910d7a49ccdf620d9e532ff9358133e8d6",
+    "paths.json": "2962565228737e2a8db61132e91770b74747153790a1c2f71b95b1f959659226"
+  },
+  "node_exit": 0,
+  "node_stdout_sha256": "4308e88191291dd5f39fe33de7704c98f7acd16a86e111880e8b7a82f3ed8ce8"
+}

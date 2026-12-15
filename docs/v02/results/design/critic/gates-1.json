@@ -1,0 +1,110 @@
+{
+  "request": {
+    "question": "In my courier deckbuilder the road feels empty between checkpoints. What kind of decision could make the ride itself matter in a four-minute session?",
+    "new_project": true
+  },
+  "response": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "One optional roadside stop per stretch, with checkpoint reward scaling by road left untouched",
+      "behavior": "Player skips or takes a stop and watches the checkpoint payout change",
+      "experience": "Tension between greed and safety on the road itself",
+      "alternative": "Players may skip stops simply because the stop's card is weak, not because the tradeoff felt meaningful"
+    },
+    "answer": "Make the road a spend-or-save decision: each stretch between checkpoints offers one optional roadside stop that costs time or a card, and the checkpoint reward scales with how much road you left untouched. The ride then asks a question every few seconds rather than being a gap.",
+    "revision": null,
+    "references": [
+      {
+        "key": "m5379690-1",
+        "excerpt": "Pick a road and decide where to stop",
+        "connection": "Roadside stop choice as a decision point transfers, but that lead gives no distance or cost rule so the tradeoff must be designed here."
+      },
+      {
+        "key": "grid-patch05-c",
+        "excerpt": "A tool can also defer the benefit",
+        "connection": "Deferring a benefit to a later fight is the same spend-or-save shape, but it is a stated intention with unmeasured deck dependence."
+      }
+    ],
+    "experiment": {
+      "change": "Run two builds of one stretch: stops cost nothing versus stops cost time that lowers checkpoint reward",
+      "observe": "Count stops taken per stretch and whether players pause before choosing, over at least ten stretches per build",
+      "reconsider": "If stop-taking rate is identical and no player hesitates, the cost is not registering and the lever should change"
+    },
+    "question": "What does a checkpoint currently reward, and is there any time or resource cost on the road today?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "Courier deckbuilder, four-minute sessions; playtest reports the road feels empty between checkpoints. Open question: what decision makes the ride itself matter? No mechanics proposed or confirmed yet.",
+    "sources": [
+      {
+        "key": "m5379690-1",
+        "app": 5379690,
+        "game": "Slay the Tire",
+        "kind": "lead",
+        "statement": "Pick a road and decide where to stop, including motels and fuel stations.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      },
+      {
+        "key": "grid-patch05-c",
+        "app": 2576200,
+        "game": "Into The Grid",
+        "kind": "change",
+        "statement": "When a player uses a Bootstrap Node, the next fight gains starting Clock and draw. A tool can also defer the benefit.",
+        "version": "0.3.7",
+        "limit": "Reducing first-turn variance is a stated intention that depends on the deck and costs."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "In my courier deckbuilder the road feels empty between checkpoints. What kind of decision could make the ride itself matter in a four-minute session?",
+      "travel segment decisions between encounters in deckbuilder roguelikes",
+      "route choice versus random encounter pacing in short runs",
+      "patch notes reducing empty downtime between combat nodes"
+    ],
+    "retrieved": [
+      "gordian-patch01-c",
+      "hands-en12-6",
+      "m1201540-1",
+      "m2785570-1",
+      "keepers-zh05-9",
+      "m5379690-1",
+      "grid-patch05-c",
+      "m2775160-1",
+      "m1016730-2",
+      "m1724390-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "47612a0e615cdfa747d2baae0b61cb161d80ec445d3afd7a1138814a95341b7d",
+        "prompt_tokens": 406,
+        "completion_tokens": 83,
+        "cache_hits": 256,
+        "ms": 787.633
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "b2d78b1ca17987d0d92c68ad941e4e838db03f0080b5d97a5be0c54179e9490b",
+        "prompt_tokens": 1243,
+        "completion_tokens": 348,
+        "cache_hits": 384,
+        "ms": 1974.557
+      },
+      {
+        "stage": "check",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "e2e0996d3186d1d3240995e2d839b151aba68ff6bce8a5de76cefc387f312d17",
+        "prompt_tokens": 459,
+        "completion_tokens": 10,
+        "cache_hits": 0,
+        "ms": 412.054
+      }
+    ],
+    "source_correction": null
+  }
+}

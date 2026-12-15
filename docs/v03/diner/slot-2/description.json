@@ -1,0 +1,18 @@
+{
+  "name": "Time the last scoop",
+  "mechanic": "Pick an ingredient. It cooks for both cats in recipe order. Your previous card cooks again for free. In shift three both bowls must finish on the same play.",
+  "deck": "Your first ingredient shapes the pair upgrades. A guaranteed opening gives each cat an immediate match. You can refresh once per shift. The maker credited those safeguards to research and described the ladle as its own idea.",
+  "decision": {
+    "step": 22,
+    "basis": "The first answer suggested a two-token pot. The maker pointed out the tight play budget and the next answer dropped the threshold. Later, the maker challenged a request for a clearer final warning. The existing cards already predicted both outcomes. The useful question was what to prepare earlier.",
+    "before": "Before move 19 on the draft trial, Noodles and Egg + Noodles both said “Ladle only.” Neither advanced a bowl immediately.",
+    "after": "Egg + Noodles now says “Prep for Yuki.” The hint explains how Broth can add Egg next. Plain Noodles still says “Ladle only.” The same three-card finish worked in both versions.",
+    "limit": "The consultation affected how a choice is explained. This test establishes visibility, not whether a person will discover or enjoy the combination. The final automated run lost. Open Runs to compare it with a winning alternative."
+  },
+  "evidence": [
+    "dice-patch02-a",
+    "grid-patch02-v3-07"
+  ],
+  "sha256": "3810ac7e74e8db390ea2ae280ba952f0f9cd243bfe95389b3411c0b6ff0b5216",
+  "draft": "4b6db59310688cb93f19c26b77436d3bb0688c5d5910d30a55928525e3a205d5"
+}

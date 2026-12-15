@@ -1,0 +1,90 @@
+{
+  "request": {
+    "question": "My player lacks chips for an insurance card. How is that different? Find a published precedent for that failure and say what it does not establish.",
+    "new_project": false
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "They differ in what fails. In Chrono Ark 1.0.14 the ticket is spent and the failure is the reward, so the fix is a gold refund. In Dungeons & Degenerate Gamblers v1.2.2 the failure is affordability: the Insurance Card cannot incur debt, and neither card nor chips are consumed. That is a published precedent for a no-debt, no-consumption rule, not for a refund. It does not establish that players find the block fair, that other payment paths behave the same, or that the rule improves retention.",
+    "revision": "Held: the Chrono Ark refund covers a spent ticket with no item, while the chip shortfall is an affordability block with no consumption.",
+    "references": [
+      {
+        "key": "tavern-patch01-b",
+        "excerpt": "the card cannot incur debt",
+        "connection": "Direct precedent for blocking an unaffordable Insurance Card without debt. Limit: other payment paths may differ."
+      },
+      {
+        "key": "chrono-patch05-b",
+        "excerpt": "the game refunds the gold",
+        "connection": "Contrast case: the ticket is spent and the reward fails, so the remedy is a refund. Limit: unwanted items are separate."
+      }
+    ],
+    "experiment": null,
+    "question": null,
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "User asks how a player lacking chips for an insurance card differs from Chrono Ark's DLC Special Ticket granting no item, and wants a published precedent for that failure plus what it does not establish. Prior lookup: Chrono Ark 1.0.14 refunds gold when a DLC Special Ticket awards no item; later patches and unwanted-item cases unconfirmed. No game design, goals, or playtest data supplied. Unresolved: whether the chip shortfall is a distinct failure and what the precedent proves.",
+    "sources": [
+      {
+        "key": "tavern-patch01-b",
+        "app": 2400510,
+        "game": "Dungeons & Degenerate Gamblers",
+        "kind": "change",
+        "statement": "When a player lacks the chips for Insurance Card, the card cannot incur debt. Neither a card nor chips are consumed on failure.",
+        "version": "v1.2.2",
+        "limit": "Other payment paths may behave differently."
+      },
+      {
+        "key": "chrono-patch05-b",
+        "app": 1188930,
+        "game": "Chrono Ark",
+        "kind": "change",
+        "statement": "When DLC Special Ticket awards no item, the game refunds the gold.",
+        "version": "1.0.14",
+        "limit": "Receiving an unwanted item is a separate outcome."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "User asks how Chrono Ark handled a DLC Special Ticket granting no item, wanting the exact change and version. No game design, goals, or playtest data supplied; this is a patch-note lookup, not a mechanic design question. Unresolved: which p My player lacks chips for an insurance card. How is that different? Find a published precedent for that failure and say what it does not establish.",
+      "roguelike deckbuilder insufficient currency purchase failure refund",
+      "deckbuilder card shop cannot afford card alternative mechanic",
+      "patch note reward grant failure compensation currency"
+    ],
+    "retrieved": [
+      "tavern-patch01-b",
+      "chrono-patch05-b",
+      "spire-en11-2",
+      "m2924580-1",
+      "chrono-zh12-1",
+      "m801210-1",
+      "banners-patch05-a",
+      "pirates-zh06-2",
+      "m1866630-2",
+      "roguebook-zh15-4"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "eb9eb338077643630866e35abad43808891c2d420f1233adb2225b4503219142",
+        "prompt_tokens": 583,
+        "completion_tokens": 147,
+        "cache_hits": 256,
+        "ms": 948.656
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "da873098c11d5b23108db9d7bb22d5a00ad5d7bc932f678d2094bd40f55128b2",
+        "prompt_tokens": 1408,
+        "completion_tokens": 267,
+        "cache_hits": 384,
+        "ms": 2323.274
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "contexts": [
+    {
+      "geometry": {
+        "width": 1366,
+        "height": 768,
+        "overflow": 0,
+        "unclipped": true,
+        "separate": true
+      },
+      "input": "click",
+      "vote": "A",
+      "isolated": true,
+      "preservedOnSwitch": true,
+      "exportChecked": true,
+      "restoredReveal": true,
+      "build": "5d1f17d5c75c0566955eada1a61860da4283981ebedbba31e4cf23502b50433c"
+    },
+    {
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "unclipped": true,
+        "separate": true
+      },
+      "input": "tap",
+      "vote": "B",
+      "isolated": true,
+      "preservedOnSwitch": true,
+      "exportChecked": true,
+      "restoredReveal": true,
+      "build": "5d1f17d5c75c0566955eada1a61860da4283981ebedbba31e4cf23502b50433c"
+    },
+    {
+      "geometry": {
+        "width": 320,
+        "height": 640,
+        "overflow": 0,
+        "unclipped": true,
+        "separate": true
+      },
+      "input": "tap",
+      "vote": "tie",
+      "isolated": true,
+      "preservedOnSwitch": true,
+      "exportChecked": true,
+      "restoredReveal": true,
+      "build": "5d1f17d5c75c0566955eada1a61860da4283981ebedbba31e4cf23502b50433c"
+    },
+    {
+      "geometry": {
+        "width": 1024,
+        "height": 768,
+        "overflow": 0,
+        "unclipped": true,
+        "separate": true
+      },
+      "input": "click",
+      "vote": "neither",
+      "isolated": true,
+      "preservedOnSwitch": true,
+      "exportChecked": true,
+      "restoredReveal": true,
+      "build": "5d1f17d5c75c0566955eada1a61860da4283981ebedbba31e4cf23502b50433c"
+    }
+  ],
+  "problems": [],
+  "chromium": "160.0.8195.19",
+  "passed": true
+}

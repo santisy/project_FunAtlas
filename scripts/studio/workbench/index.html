@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>FunAtlas · Game design studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230c2227'/%3E%3Cpath d='M20 3L25 15L37 20L25 25L20 37L15 25L3 20L15 15Z' fill='%23efc780'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/studio.css">
+<script src="/studio.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a id="home" href="/studio" aria-label="FunAtlas studio home">
+      <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="19" fill="none" stroke="#80b4ab" stroke-dasharray="22 8"/>
+        <path d="M24 2Q26 22 43 24Q26 26 24 46Q22 26 5 24Q22 22 24 2Z" fill="#ffd799"/>
+        <circle cx="24" cy="24" r="4" fill="#112c32"/>
+      </svg>FunAtlas<sup>v0.2</sup>
+    </a>
+    <nav aria-label="Workspace">
+      <button data-tab="data">Dataset</button>
+      <button data-tab="engine" aria-current="page">Design engine</button>
+      <button data-tab="play">Playtest &amp; report</button>
+    </nav>
+    <a class="return" href="/">Open Wispwood <span>↗</span></a>
+  </div>
+</header>
+<main>
+  <div id="alert" role="alert" hidden></div>
+  <section id="engine" aria-labelledby="designTitle">
+    <div class="studio">
+      <div class="main-column">
+        <div class="top">
+          <div><p class="overline">Design engine</p>
+            <h1 id="designTitle">What does the player decide?</h1>
+          </div>
+          <button id="new" class="quiet" hidden>New thread</button>
+        </div>
+        <p class="intro" id="intro">Describe a mechanic or challenge a design choice. Bring a constraint, a moment of play or an observation from a test.</p>
+        <div id="thread"></div>
+        <p id="waiting" role="status" hidden></p>
+        <form id="ask">
+          <label class="sr" for="question">Your design question</label>
+          <textarea id="question" minlength="2" maxlength="2200" rows="4" placeholder="What are you building, and where does play break down?" required></textarea>
+          <div id="included"></div>
+          <div class="row submit">
+            <button type="button" id="attach" class="light">＋ Evidence</button>
+            <span id="remaining"></span>
+            <button class="primary" type="submit" id="send" disabled>Ask FunAtlas <span>↑</span></button>
+          </div>
+        </form>
+        <p id="terms" class="fine">Sending shares this thread, context and retrieved notes with DeepSeek Flash. Metered API. Your thread stays in this tab.</p>
+        <div id="ideas">
+          <p class="overline">Try a starting point</p>
+          <button class="starter"><b>Interaction</b><span>Should enemy intent stay visible while I drag a card over a target?</span><i>↗</i></button>
+          <button class="starter"><b>Pacing</b><span>My courier deckbuilder has long, empty stretches. What decision could make travel interesting?</span><i>↗</i></button>
+          <button class="starter"><b>Evidence</b><span>How can I tell whether players are pausing to plan or struggling to find the next action?</span><i>↗</i></button>
+        </div>
+      </div>
+      <aside>
+        <div class="project">
+          <p class="overline">Project context</p>
+          <label for="brief">Game rules &amp; constraints</label>
+          <textarea id="brief" rows="4" maxlength="1600" placeholder="Optional. What must stay unchanged?"></textarea>
+          <label for="note">Playtest observation</label>
+          <textarea id="note" rows="3" maxlength="1000" placeholder="Optional. One event or player comment."></textarea>
+          <div class="line-heading"><h2>Pinned evidence</h2><button id="browse" class="link">Browse →</button></div>
+          <div id="pins"></div>
+          <p id="pinHint" class="fine">Choose up to three source notes to include with your question.</p>
+        </div>
+        <div class="scope">
+          <p class="overline">Current library</p>
+          <h3>Roguelike deckbuilders</h3>
+          <p id="coverage"></p>
+          <p class="fine" id="edition"></p>
+        </div>
+        <a class="art" href="/" aria-label="Play Wispwood"><img src="/courier.png" alt=""><span>Play Wispwood ↗</span></a>
+      </aside>
+    </div>
+  </section>
+  <section id="data" hidden aria-labelledby="dataTitle">
+    <div class="top">
+      <div><p class="overline">Dataset · Steam</p><h1 id="dataTitle">Roguelike deckbuilders</h1></div>
+      <button class="outline" id="toEngine">Use in chat <span id="pinCount">0 / 3</span> →</button>
+    </div>
+    <div class="measures" id="scope"></div>
+    <details class="method"><summary>How the evidence is built</summary>
+      <p>Each game starts with a Steam catalog entry. A screened store description records an advertised mechanic. Reviewed notes describe individual player reports or dated developer changes. Some games have both. A listing alone licenses no claim about play.</p>
+      <p>The index links each note to a source, capture date and content digest. Reviews can be selective or reflect an older build. Counts measure coverage and say nothing about popularity or enjoyment. The edition stays fixed during a conversation. Playtest observations stay separate.</p>
+      <code id="editionFull"></code>
+    </details>
+    <div class="filters">
+      <div class="segmented"><button id="titles" aria-pressed="true">Games</button><button id="passages" aria-pressed="false">Evidence</button></div>
+      <form id="find">
+        <input id="query" type="search" aria-label="Search titles" maxlength="140" placeholder="Search games by title…">
+        <select id="depth" aria-label="Coverage">
+          <option value="any">All games</option><option value="focus">Focus games</option>
+          <option value="screened">Screened descriptions</option><option value="catalog_only">Catalog only</option>
+        </select>
+        <select id="kind" aria-label="Source role" hidden>
+          <option value="">All roles</option><option value="change">Developer change</option>
+          <option value="lead">Store description</option><option value="report">Player report</option>
+          <option value="reaction">Player reaction</option><option value="attribution">Player explanation</option>
+        </select>
+        <select id="topic" aria-label="Mechanic"><option value="">All topics</option></select>
+        <button class="primary" type="submit">Search</button>
+      </form>
+    </div>
+    <div class="browser">
+      <div>
+        <p class="overline" id="matches" role="status"></p>
+        <div id="list"></div>
+        <div class="row" id="pager"><button id="prev" class="quiet">← Previous</button><span id="range"></span><button id="next" class="quiet">Next →</button></div>
+      </div>
+      <div id="detail" tabindex="-1"></div>
+    </div>
+  </section>
+  <section id="play" hidden aria-labelledby="playTitle">
+    <p class="overline">Playtest &amp; report</p>
+    <h1 id="playTitle">Two journeys through Wispwood</h1>
+    <div class="banner">
+      <img src="/courier.png" alt="A little fox carrying the last living light">
+      <div>
+        <p class="overline">Independent browser builds</p>
+        <h2>Carry a light through three forest gates.</h2>
+        <p>Play both games. Switch at any time without losing your place. Vote to see the build timelines, research exchanges and playtest findings.</p>
+        <div class="row"><a href="/" class="primary">Play both games ↗</a><a href="/original" class="light">Original pair</a></div>
+      </div>
+    </div>
+    <div class="steps">
+      <article><p class="overline">01 · Build</p><h3>Same starting materials</h3><p>Compare the exact instructions, reference art and recorded actions on each side. A shared brief leaves room for different layouts and rules.</p></article>
+      <article><p class="overline">02 · Check</p><h3>Follow a real run</h3><p>A separate player can click through an approved build, then replay those moves to check each state. Automated checks cannot decide which game you enjoy.</p></article>
+      <article><p class="overline">03 · Review</p><h3>Question the result</h3><p>The report separates your vote from observed moves and design hypotheses. You can bring a finding back to the design engine without sharing it automatically.</p></article>
+    </div>
+  </section>
+</main>
+<noscript>Enable JavaScript to use the studio.</noscript>
+</body>
+</html>

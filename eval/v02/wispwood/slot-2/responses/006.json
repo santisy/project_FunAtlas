@@ -1,0 +1,22 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"edition\": \"b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161\",\n  \"match\": \"anchored\",\n  \"apps\": [],\n  \"no_match\": [],\n  \"results\": [],\n  \"guidance\": \"Term matches only. Read the cited statement and its limit. A historical change cannot confirm the present build. A reported experience cannot establish prevalence. Unmatched titles or terms may fall outside this edition. Use browse_games for exact AppIDs.\"\n}"
+    }
+  ],
+  "structuredContent": {
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "match": "anchored",
+    "apps": [],
+    "no_match": [],
+    "results": [],
+    "guidance": "Term matches only. Read the cited statement and its limit. A historical change cannot confirm the present build. A reported experience cannot establish prevalence. Unmatched titles or terms may fall outside this edition. Use browse_games for exact AppIDs."
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.2.0"
+    }
+  }
+}

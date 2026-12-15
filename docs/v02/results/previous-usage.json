@@ -1,0 +1,32 @@
+{
+  "n": 1229,
+  "ends": {
+    "stop": 1225,
+    "length": 4
+  },
+  "estimated_cny": 1.296156,
+  "tariff_date": "2026-12-14",
+  "total": {
+    "models": {
+      "deepseek-flash": 1229
+    },
+    "fingerprints": {
+      "73542ed2c8053d571c85d712aa4ac397": 1229
+    },
+    "prompt_tokens": 402319,
+    "completion_tokens": 250711,
+    "cache_hits": 111232,
+    "off_peak_cny": 1.29615564,
+    "peak_cny": 2.59231128,
+    "timing": {
+      "n": 1229,
+      "p50_ms": 879.075,
+      "p95_ms": 3386.5039999999967
+    },
+    "start": "2026-12-14T17:48:44.843513+00:00",
+    "last": "2026-12-14T18:50:17.176008+00:00"
+  },
+  "files": 14,
+  "source_sha256": "eb4231ac89226e89a5965924e8aed392af967595b5ee2b5307099390e25355c8",
+  "scope": "Recorded requests from the previous prototype. Excludes unrelated account activity. Provider rounding and other calls may change the invoice."
+}

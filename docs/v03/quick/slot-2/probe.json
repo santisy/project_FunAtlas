@@ -1,0 +1,82 @@
+{
+  "description": "Choose Egg, then Scallion. On the third play compare Egg and Fish cake before clicking. Check what happens to Nori\u2019s remaining room for extras.",
+  "path": [
+    "egg",
+    "greens"
+  ],
+  "choices": null,
+  "branches": {},
+  "seed": 733,
+  "draft": "66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f",
+  "before": {
+    "stage": 1,
+    "turn": 3,
+    "plays": 3,
+    "progress": [
+      [
+        "egg",
+        "chili"
+      ],
+      [
+        "fish",
+        "greens"
+      ]
+    ],
+    "summary": "Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. 3 left. Miso got Scallion, Nori got Chili. Cards 3 and 4 swapped. Miso still needs Egg, Chili. Nori still needs Fish cake, Scallion.",
+    "screen": "Midnight Noodle Club Miso Nori Fill both orders! Pick a card for Miso. Nori gets the next card (4 \u2192 1). The two cards swap. Extras are OK. 3 plays left 1 Miso Fish cake Nori Egg 2 Miso Egg Nori Chili 3 Miso Chili Nori Scallion 4 Miso Scallion Nori Fish cake",
+    "choices": {
+      "fish": {
+        "label": "1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.",
+        "text": "1 Miso Fish cake Nori Egg"
+      },
+      "egg": {
+        "label": "2. Give Egg to Miso and Chili to Nori, then swap cards 2 and 3.",
+        "text": "2 Miso Egg Nori Chili"
+      },
+      "chili": {
+        "label": "3. Give Chili to Miso and Scallion to Nori, then swap cards 3 and 4.",
+        "text": "3 Miso Chili Nori Scallion"
+      },
+      "greens": {
+        "label": "4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.",
+        "text": "4 Miso Scallion Nori Fish cake"
+      }
+    }
+  },
+  "final": "ea035f0aad4353552d1c0a2d619132f2693b28599524b8e5dc5327f0e8c3f4e5",
+  "after": {
+    "stage": 1,
+    "turn": 3,
+    "plays": 3,
+    "progress": [
+      [
+        "egg",
+        "chili"
+      ],
+      [
+        "fish",
+        "greens"
+      ]
+    ],
+    "summary": "Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Max 1 extra per cat. 3 left. Miso got Scallion, Nori got Chili. Cards 3 and 4 swapped. Miso still needs Egg, Chili. Nori still needs Fish cake, Scallion.",
+    "screen": "Midnight Noodle Club Miso Nori Fill both orders! Pick a card for Miso. Nori gets the next card (4 \u2192 1). The two cards swap. Max 1 extra per cat. 3 plays left Extra for both 1 Miso Fish cake Nori Egg Extra for Nori 2 Miso Egg Nori Chili 3 Miso Chili Nori Scallion Extra for Miso 4 Miso Scallion Nori Fish cake",
+    "choices": {
+      "fish": {
+        "label": "1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2. This is an extra for Miso. This is an extra for Nori.",
+        "text": "Extra for both 1 Miso Fish cake Nori Egg"
+      },
+      "egg": {
+        "label": "2. Give Egg to Miso and Chili to Nori, then swap cards 2 and 3. This is an extra for Nori.",
+        "text": "Extra for Nori 2 Miso Egg Nori Chili"
+      },
+      "chili": {
+        "label": "3. Give Chili to Miso and Scallion to Nori, then swap cards 3 and 4.",
+        "text": "3 Miso Chili Nori Scallion"
+      },
+      "greens": {
+        "label": "4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1. This is an extra for Miso.",
+        "text": "Extra for Miso 4 Miso Scallion Nori Fish cake"
+      }
+    }
+  }
+}

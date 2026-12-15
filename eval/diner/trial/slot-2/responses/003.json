@@ -1,0 +1,98 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"edition\": \"5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52\",\n  \"match\": \"semantic\",\n  \"apps\": [],\n  \"no_match\": [],\n  \"results\": [\n    {\n      \"key\": \"sushiamo-patch01-v3-06\",\n      \"app\": 4555040,\n      \"game\": \"Sushiamo\",\n      \"kind\": \"change\",\n      \"statement\": \"A shared shop sequence limits how much different purchases and rerolls can change the set of offers seen over a run.\",\n      \"version\": \"Announcement 2026-12-04\",\n      \"limit\": \"A similar set of offers does not guarantee identical choices or ordering.\"\n    },\n    {\n      \"key\": \"starvaders-patch04-v3-26\",\n      \"app\": 2097570,\n      \"game\": \"StarVaders\",\n      \"kind\": \"change\",\n      \"statement\": \"A fix addresses encounter rerolls that reproduced the same choices at the start of an act.\",\n      \"version\": \"Announcement 2025-05-22\",\n      \"limit\": \"Only act-start encounter rerolls.\"\n    },\n    {\n      \"key\": \"grid-patch02-v3-07\",\n      \"app\": 2576200,\n      \"game\": \"Into The Grid\",\n      \"kind\": \"change\",\n      \"statement\": \"Intel buys one reroll per Card or Driver reward.\",\n      \"version\": \"Announcement 2026-10-01\",\n      \"limit\": \"Limited to one re-roll per reward.\"\n    },\n    {\n      \"key\": \"balatro-patch02-h\",\n      \"app\": 2379780,\n      \"game\": \"Balatro\",\n      \"kind\": \"change\",\n      \"statement\": \"When the first shop generates its packs, one option is always a normal Buffoon pack.\",\n      \"version\": \"1.0.1f\",\n      \"limit\": \"The contents, affordability and eventual purchase remain open.\"\n    },\n    {\n      \"key\": \"sushiamo-patch05-v3-15\",\n      \"app\": 4555040,\n      \"game\": \"Sushiamo\",\n      \"kind\": \"change\",\n      \"statement\": \"The initial boss reroll is free. A second reroll carries a cost.\",\n      \"version\": \"Announcement 2026-10-07\",\n      \"limit\": \"First boss reroll only.\"\n    },\n    {\n      \"key\": \"pirates-patch02-b\",\n      \"app\": 1046300,\n      \"game\": \"Pirates Outlaws\",\n      \"kind\": \"change\",\n      \"statement\": \"When a Caravan item is purchased in the Arena, the patch lists repeated purchases as a fixed bug.\",\n      \"version\": \"V2.30\",\n      \"limit\": \"The notice covers inventory in one mode and source.\"\n    },\n    {\n      \"key\": \"alina-patch06-b\",\n      \"app\": 1668690,\n      \"game\": \"Alina of the Arena\",\n      \"kind\": \"change\",\n      \"statement\": \"When Combust resolves, an unintended trigger of Ember was fixed.\",\n      \"version\": \"v1.0.6\",\n      \"limit\": \"Other effect pairs need separate verification.\"\n    },\n    {\n      \"key\": \"dice-patch02-a\",\n      \"app\": 861540,\n      \"game\": \"Dicey Dungeons\",\n      \"kind\": \"change\",\n      \"statement\": \"When multiple upgraded Equipment? copies are present in Jester Reunion, every copy starts in the hand.\",\n      \"version\": \"v2.0.1\",\n      \"limit\": \"This specific episode and card need separate handling from a uniform random draw.\"\n    }\n  ],\n  \"guidance\": \"These are ranked similarities. Inspect the actual trigger, resource and scope before drawing a comparison.\",\n  \"status\": \"neighbors\",\n  \"related\": [],\n  \"exact_count\": 0\n}"
+    }
+  ],
+  "structuredContent": {
+    "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+    "match": "semantic",
+    "apps": [],
+    "no_match": [],
+    "results": [
+      {
+        "key": "sushiamo-patch01-v3-06",
+        "app": 4555040,
+        "game": "Sushiamo",
+        "kind": "change",
+        "statement": "A shared shop sequence limits how much different purchases and rerolls can change the set of offers seen over a run.",
+        "version": "Announcement 2026-12-04",
+        "limit": "A similar set of offers does not guarantee identical choices or ordering."
+      },
+      {
+        "key": "starvaders-patch04-v3-26",
+        "app": 2097570,
+        "game": "StarVaders",
+        "kind": "change",
+        "statement": "A fix addresses encounter rerolls that reproduced the same choices at the start of an act.",
+        "version": "Announcement 2025-05-22",
+        "limit": "Only act-start encounter rerolls."
+      },
+      {
+        "key": "grid-patch02-v3-07",
+        "app": 2576200,
+        "game": "Into The Grid",
+        "kind": "change",
+        "statement": "Intel buys one reroll per Card or Driver reward.",
+        "version": "Announcement 2026-10-01",
+        "limit": "Limited to one re-roll per reward."
+      },
+      {
+        "key": "balatro-patch02-h",
+        "app": 2379780,
+        "game": "Balatro",
+        "kind": "change",
+        "statement": "When the first shop generates its packs, one option is always a normal Buffoon pack.",
+        "version": "1.0.1f",
+        "limit": "The contents, affordability and eventual purchase remain open."
+      },
+      {
+        "key": "sushiamo-patch05-v3-15",
+        "app": 4555040,
+        "game": "Sushiamo",
+        "kind": "change",
+        "statement": "The initial boss reroll is free. A second reroll carries a cost.",
+        "version": "Announcement 2026-10-07",
+        "limit": "First boss reroll only."
+      },
+      {
+        "key": "pirates-patch02-b",
+        "app": 1046300,
+        "game": "Pirates Outlaws",
+        "kind": "change",
+        "statement": "When a Caravan item is purchased in the Arena, the patch lists repeated purchases as a fixed bug.",
+        "version": "V2.30",
+        "limit": "The notice covers inventory in one mode and source."
+      },
+      {
+        "key": "alina-patch06-b",
+        "app": 1668690,
+        "game": "Alina of the Arena",
+        "kind": "change",
+        "statement": "When Combust resolves, an unintended trigger of Ember was fixed.",
+        "version": "v1.0.6",
+        "limit": "Other effect pairs need separate verification."
+      },
+      {
+        "key": "dice-patch02-a",
+        "app": 861540,
+        "game": "Dicey Dungeons",
+        "kind": "change",
+        "statement": "When multiple upgraded Equipment? copies are present in Jester Reunion, every copy starts in the hand.",
+        "version": "v2.0.1",
+        "limit": "This specific episode and card need separate handling from a uniform random draw."
+      }
+    ],
+    "guidance": "These are ranked similarities. Inspect the actual trigger, resource and scope before drawing a comparison.",
+    "status": "neighbors",
+    "related": [],
+    "exact_count": 0
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.3.0"
+    }
+  }
+}

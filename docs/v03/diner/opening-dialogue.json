@@ -1,0 +1,192 @@
+[
+  {
+    "request": {
+      "question": "Should I guarantee an opening combo in a small deck so the player can choose between making progress and protecting their light, or leave the opening hand random?"
+    },
+    "response": {
+      "status": "proposal",
+      "mechanism": {
+        "rule": "Guarantee a fixed opening combo in the starting hand",
+        "behavior": "Player sees both progress and light-protection options on turn one and chooses one",
+        "experience": "A clear early tradeoff and sense of agency",
+        "alternative": "Players may choose protection because the combo is weak or because light loss is punishing, not because the choice is meaningful"
+      },
+      "answer": "Guarantee the opening combo only if the light-protection choice is real on turn one. Otherwise randomize. A guaranteed combo makes the tradeoff legible immediately, but it can also make the opening feel scripted and hide whether the deck itself supports the choice. Test one fixed opening against random draws in the same build and compare whether players actually choose protection over progress.",
+      "revision": null,
+      "references": [
+        {
+          "key": "grid-patch05-c",
+          "excerpt": "the next fight gains starting Clock and draw",
+          "connection": "Does reducing first-turn variance in your game also preserve a real choice between progress and protection?"
+        },
+        {
+          "key": "roguebook-zh15-4",
+          "excerpt": "key enablers hard to guarantee",
+          "connection": "Would guaranteeing the combo solve a similar enabler problem in your deck, or would it remove the deckbuilding tension?"
+        }
+      ],
+      "experiment": {
+        "change": "Compare a guaranteed opening combo against a random opening hand in the same build",
+        "observe": "Count how many of the first ten turns per run include a protection choice and how often players pick protection over progress",
+        "reconsider": "If players rarely face a genuine choice or the guaranteed opening makes runs feel identical, return to random opening hands"
+      },
+      "question": "What are the deck size, hand size, and the exact cards in the proposed opening combo?",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "turn": 1,
+      "memory": "Undecided: guarantee an opening combo in a small deck so the player chooses between progress and protecting their light, versus leaving the opening hand random. No deck size, hand size, or card counts supplied; no playtest observation yet. Treat guaranteed-combo as a proposal, not a rule.",
+      "sources": [
+        {
+          "key": "grid-patch05-c",
+          "app": 2576200,
+          "game": "Into The Grid",
+          "kind": "change",
+          "statement": "When a player uses a Bootstrap Node, the next fight gains starting Clock and draw. A tool can also defer the benefit.",
+          "version": "0.3.7",
+          "limit": "Reducing first-turn variance is a stated intention that depends on the deck and costs."
+        },
+        {
+          "key": "roguebook-zh15-4",
+          "app": 1076200,
+          "game": "Roguebook",
+          "kind": "reaction",
+          "statement": "The reviewer felt encouraged to build a thick deck but found exploration costly and key enablers hard to guarantee.",
+          "version": null,
+          "limit": "The proposed interaction has not been independently verified."
+        }
+      ],
+      "calculation": null,
+      "searches": [
+        "Should I guarantee an opening combo in a small deck so the player can choose between making progress and protecting their light, or leave the opening hand random?",
+        "deckbuilder opening hand mulligan guaranteed combo vs random draw",
+        "roguelike deckbuilder resource protection versus progress choice",
+        "deckbuilder small deck consistency patch notes opening hand"
+      ],
+      "retrieved": [
+        "dice-patch02-a",
+        "griftlands-patch06-a",
+        "roguebook-zh15-4",
+        "m1880310-1",
+        "balatro-patch06-v3-27",
+        "banners-zh02-2",
+        "grid-patch05-c",
+        "m3402160-1",
+        "bayou-en07-36",
+        "pirates-patch04-a"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "2ef87a349eacdb62ead77363a97bcb648edd55f83641c88b639871602506583c",
+          "prompt_tokens": 406,
+          "completion_tokens": 107,
+          "cache_hits": 256,
+          "ms": 985.69
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "68fff159f8224197edf21413a449a11865217d22c54d1cce2310b85300b244ff",
+          "prompt_tokens": 1594,
+          "completion_tokens": 349,
+          "cache_hits": 640,
+          "ms": 2260.55
+        }
+      ],
+      "source_correction": null,
+      "transfer_questions": true
+    }
+  },
+  {
+    "request": {
+      "question": "For 10 cards, five drawn, three energy, two one-cost setup cards and two two-cost payoff cards, could a full hand still fail if order or earlier spending blocks the payoff?"
+    },
+    "response": {
+      "status": "explanation",
+      "mechanism": null,
+      "answer": "Yes. A full hand can still fail. With 10 cards, 5 drawn, 3 energy, two 1-cost setups and two 2-cost payoffs, the supplied calculation gives 146 payable hands over 252 equally likely hands as a uniform baseline. That count assumes the payoff is payable from the opening hand alone. It does not cover draw order, spending before the payoff, or whether a setup must resolve first. So the count is a ceiling on opening-hand payability, not proof that play succeeds.",
+      "revision": "The new 10-card, 5-draw, 3-energy setup changes the question from whether to guarantee a combo to whether the opening hand can even pay for one, and the supplied count answers only the static case.",
+      "references": [],
+      "experiment": null,
+      "question": "Does a payoff require its setup card to be played first, or can it be paid directly from the opening hand?",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "turn": 2,
+      "memory": "Undecided: guarantee an opening combo in a small deck so the player chooses between progress and protecting their light, versus leaving the opening hand random. Guaranteed-combo remains a proposal, not a rule. New setup: 10-card deck, draw 5, 3 energy, two 1-cost setup cards and two 2-cost payoff cards. Open question: can a full hand still fail if draw order or earlier spending blocks the payoff? No playtest observation yet.",
+      "sources": [],
+      "calculation": {
+        "spec": {
+          "sampling": "uniform_without_replacement",
+          "deck": 10,
+          "hand": 5,
+          "goal": "pair",
+          "a": 2,
+          "b": 2,
+          "flex": 0,
+          "cost_a": 1,
+          "cost_b": 2,
+          "cost_flex": 1,
+          "energy": 3,
+          "fixed": {
+            "a": 0,
+            "b": 0,
+            "flex": 0,
+            "other": 0
+          }
+        },
+        "equally_likely_hands": "252",
+        "available_hands": "146",
+        "payable_hands": "146",
+        "available": 0.5793650793650794,
+        "playable": 0.5793650793650794,
+        "blocked_by_cost": 0.0,
+        "missing": 0.42063492063492064,
+        "example_blocked": null,
+        "example_required_energy": null
+      },
+      "searches": [
+        "Undecided: guarantee an opening combo in a small deck so the player chooses between progress and protecting their light, versus leaving the opening hand random. No deck size, hand size, or card counts supplied; no playtest observation yet.  For 10 cards, five drawn, three energy, two one-cost setup cards and two two-cost payoff cards, could a full hand still fail if order or earlier spending blocks the payoff?",
+        "opening hand combo consistency versus random draw in deckbuilders",
+        "energy sequencing and spending order blocking payoff cards",
+        "mulligan or guaranteed starter hand tradeoffs in roguelike deckbuilders"
+      ],
+      "retrieved": [
+        "hellcard-patch03-b",
+        "m1419510-1",
+        "vault-en09-2",
+        "starvaders-patch08-v3-02",
+        "m1880310-1",
+        "backpack-patch01-v3-09",
+        "balatro-patch06-v3-27",
+        "grid-patch05-c",
+        "dice-patch02-a",
+        "spire-patch02-e"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "c0609ed3eeda2e80bf6626e89ea16e18f2152690ef5ee311a2d98af647ea11ec",
+          "prompt_tokens": 585,
+          "completion_tokens": 178,
+          "cache_hits": 256,
+          "ms": 954.905
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "0275c84c5b887af93db176acee0a63d28de9c4ab56178ae6591cab4f40daf773",
+          "prompt_tokens": 1907,
+          "completion_tokens": 203,
+          "cache_hits": 640,
+          "ms": 1306.586
+        }
+      ],
+      "source_correction": null,
+      "transfer_questions": true
+    }
+  }
+]

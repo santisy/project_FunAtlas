@@ -1,0 +1,86 @@
+{
+  "request": {
+    "question": "In my courier deckbuilder the road feels empty between checkpoints. What kind of decision could make the ride itself matter in a four-minute session?",
+    "new_project": true
+  },
+  "response": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Each road leg presents two route options drawn from the courier deck, each trading travel time against a fight modifier or a deck edit.",
+      "behavior": "The player picks a route, sees the leg resolve, and arrives at the checkpoint with a changed deck or a modified next encounter.",
+      "experience": "The road feels like part of the run rather than dead time between fights.",
+      "alternative": "Players may pick routes purely to reach the next fight faster, treating the choice as a skip button rather than a decision."
+    },
+    "answer": "Make the road a sequence of small, committed choices rather than a timer. Each leg offers two route cards drawn from your deck: one shortens the leg but adds a hazard to the next fight, one is longer but lets you shed a card or bank a resource. The ride then becomes a deck-shaping decision every 30 to 40 seconds, so the four-minute session has three or four meaningful beats between checkpoints.",
+    "revision": null,
+    "references": [
+      {
+        "key": "m5379690-1",
+        "excerpt": "Pick a road and decide where to stop",
+        "connection": "Shows road-level stop choices as a design lever. Boundary: a store lead with no distance or timing rule, so it does not establish that the choice is meaningful in a four-minute session."
+      }
+    ],
+    "experiment": {
+      "change": "Run two versions of the same four-minute route: one with the route-card choice per leg, one with a fixed road and no choice.",
+      "observe": "Count how many legs per session the player changes their route pick after reading the options, and how many sessions end with a deck edit made on the road, over total sessions.",
+      "reconsider": "If players pick the first option almost every time or never edit the deck on the road, the choice is not doing work and the road needs a different lever."
+    },
+    "question": "How long is a single leg between checkpoints in your current build, in seconds?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "Courier deckbuilder, four-minute sessions; playtest reports the road feels empty between checkpoints. Open question: what decision makes the ride itself matter? No mechanics proposed or confirmed yet.",
+    "sources": [
+      {
+        "key": "m5379690-1",
+        "app": 5379690,
+        "game": "Slay the Tire",
+        "kind": "lead",
+        "statement": "Pick a road and decide where to stop, including motels and fuel stations.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "In my courier deckbuilder the road feels empty between checkpoints. What kind of decision could make the ride itself matter in a four-minute session?",
+      "deckbuilder travel phase between nodes meaningful decisions",
+      "roguelike deckbuilder route choice versus encounter pacing",
+      "deckbuilder resource management during travel not just combat"
+    ],
+    "retrieved": [
+      "gordian-patch01-c",
+      "hands-en12-6",
+      "m1201540-1",
+      "m2785570-1",
+      "keepers-zh05-9",
+      "m5379690-1",
+      "grid-patch05-c",
+      "griftlands-patch06-a",
+      "m1535100-1",
+      "m1322100-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "47612a0e615cdfa747d2baae0b61cb161d80ec445d3afd7a1138814a95341b7d",
+        "prompt_tokens": 406,
+        "completion_tokens": 81,
+        "cache_hits": 256,
+        "ms": 737.79
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d37a7523f57083a68c456a132395bb71166f7df9391c88032018d6114adb5bbe",
+        "prompt_tokens": 1274,
+        "completion_tokens": 405,
+        "cache_hits": 384,
+        "ms": 2303.195
+      }
+    ],
+    "source_correction": null
+  }
+}

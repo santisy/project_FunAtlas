@@ -1,0 +1,209 @@
+{
+  "engine": "webkit",
+  "version": "27.2",
+  "sample": {
+    "brief": "My roguelike deckbuilder shows three rewards. One paid reroll is available. A choice commits the card immediately.",
+    "observation": "A single player took 17 seconds at the first reward and described the screen as stressful.",
+    "questions": [
+      "Should I offer a free reroll or preview how each reward affects the deck? Give two plausible explanations for that pause and identify what the patch evidence can actually support.",
+      "The same player now takes 20 seconds even with the full preview, names each card correctly, and says they enjoy planning. A reroll would cost their only coin for the next shop. What do you change about your recommendation and what would you observe instead of time?"
+    ]
+  },
+  "turns": [
+    {
+      "status": "proposal",
+      "mechanism": {
+        "rule": "Show each reward's effect on the current deck before the committing choice.",
+        "behavior": "Player compares three cards' deck impact and commits without spending the paid reroll.",
+        "experience": "Less stress at the commitment point.",
+        "alternative": "The pause came from deciding whether to spend the paid reroll, not from missing deck information."
+      },
+      "answer": "Try the preview first. A free reroll gives another draw from the same pool, so it does not tell the player what a card does to the deck. Preview targets the stated stress at the moment of commitment. Two explanations for the 17-second pause: the player was weighing deck impact without information, or was weighing whether to spend the paid reroll. The patch evidence only shows that other games changed reroll rules at stated times; it cannot show that rerolls reduce stress or that this player's pause was about rerolls.",
+      "revision": null,
+      "references": [
+        {
+          "key": "grid-patch02-v3-07",
+          "excerpt": "Intel buys one reroll per Card or Driver reward.",
+          "connection": "Does your paid reroll draw from the same reward pool as the initial three?"
+        },
+        {
+          "key": "sushiamo-patch05-v3-15",
+          "excerpt": "The initial boss reroll is free. A second reroll carries a cost.",
+          "connection": "Is your paid reroll meant to be a fallback after a bad first look or a routine part of each reward?"
+        }
+      ],
+      "experiment": {
+        "change": "Add deck-impact preview to the three rewards for one session, keeping the paid reroll unchanged.",
+        "observe": "Time from reward display to commit across all reward screens in that session, and whether the paid reroll was used.",
+        "reconsider": "If commit times stay long and the reroll is rarely used, the pause was likely about deck impact rather than reroll cost."
+      },
+      "question": "Does the paid reroll draw from the same pool as the initial three rewards?",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "turn": 1,
+      "memory": "Roguelike deckbuilder: three rewards shown; one paid reroll; choosing commits the card immediately. Open decision: offer a free reroll or preview each reward's deck impact. A single playtest observation: one player paused 17 seconds at the first reward and called the screen stressful. Both options are proposals, not rules; the pause has competing explanations.",
+      "sources": [
+        {
+          "key": "grid-patch02-v3-07",
+          "app": 2576200,
+          "game": "Into The Grid",
+          "kind": "change",
+          "statement": "Intel buys one reroll per Card or Driver reward.",
+          "version": "Announcement 2026-10-01",
+          "limit": "Limited to one re-roll per reward."
+        },
+        {
+          "key": "sushiamo-patch05-v3-15",
+          "app": 4555040,
+          "game": "Sushiamo",
+          "kind": "change",
+          "statement": "The initial boss reroll is free. A second reroll carries a cost.",
+          "version": "Announcement 2026-10-07",
+          "limit": "First boss reroll only."
+        }
+      ],
+      "calculation": null,
+      "searches": [
+        "My roguelike deckbuilder shows three rewards. One paid reroll is available. A choice commits the card immediately. Should I offer a free reroll or preview how each reward affects the deck? Give two plausible explanations for that pause and identify what the patch evidence can actually support.",
+        "reward choice hesitation deckbuilder reroll versus card preview",
+        "deckbuilder reward screen decision paralysis commit immediately",
+        "patch notes reward reroll preview deck impact changes"
+      ],
+      "retrieved": [
+        "grid-patch02-v3-07",
+        "cobalt-patch02-v3-26",
+        "cobalt-patch03-v3-09",
+        "landlord-patch07-v3-04",
+        "sushiamo-patch05-v3-15",
+        "starvaders-patch04-v3-26",
+        "grid-patch02-v3-28",
+        "backpack-patch01-v3-09",
+        "m5285090-1",
+        "pirates-zh06-2"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "42d8acceda3fa7ac3800ad18eddc7bbb636175b63e40ea421d3440dd23d42c92",
+          "prompt_tokens": 452,
+          "completion_tokens": 117,
+          "cache_hits": 256,
+          "ms": 904.926
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "d02de13e56399a10d58a822732f3ffb3e4a60b9228890ebac8f9be59ce746389",
+          "prompt_tokens": 1733,
+          "completion_tokens": 369,
+          "cache_hits": 768,
+          "ms": 2081.175
+        }
+      ],
+      "source_correction": null,
+      "transfer_questions": true,
+      "citation_mode": "record"
+    },
+    {
+      "status": "proposal",
+      "mechanism": {
+        "rule": "Show a deck-impact preview on each of the three rewards while leaving the paid reroll as the only reroll.",
+        "behavior": "The player reads the preview, names the card, and commits to one reward without spending the coin.",
+        "experience": "Confident, informed commitment rather than rushed choice.",
+        "alternative": "The player may still pause because the preview is hard to parse, not because they lack a reroll."
+      },
+      "answer": "Keep the preview and drop the free reroll from the recommendation. The 20-second pause with correct card names and stated enjoyment of planning now fits deliberate evaluation, not uncertainty or reroll anxiety, so a free reroll would not address it and would dilute the coin decision. Instead observe what the player does after previewing: which card they commit to and whether they mention deck fit. If they still hesitate, the gap is likely in how the preview communicates impact, not in reroll access.",
+      "revision": "The new observation weakens the stress explanation and points to deliberate evaluation, so the recommendation shifts from adding a free reroll to keeping the preview and measuring choice quality rather than time.",
+      "references": [
+        {
+          "key": "grid-patch02-v3-07",
+          "excerpt": "Intel buys one reroll per Card or Driver reward.",
+          "connection": "Does your paid reroll buy a fresh draw from the same reward pool or something else?"
+        },
+        {
+          "key": "pirates-zh06-2",
+          "excerpt": "With a working build, the player reported paying for rerolls to find a reward they could skip.",
+          "connection": "Would a player in your game ever pay to reroll toward a card they intend to skip?"
+        }
+      ],
+      "experiment": {
+        "change": "Keep the preview on all three rewards and leave the paid reroll unchanged for one run.",
+        "observe": "For each reward screen, record which card was committed and whether the player named a deck reason, over total reward screens.",
+        "reconsider": "If players still pause long after previewing and say the preview does not clarify impact, revisit how the preview is presented before touching reroll cost."
+      },
+      "question": "Does your preview show the card's effect on the deck as text, numbers, or a visual comparison?",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "turn": 2,
+      "memory": "Roguelike deckbuilder: three rewards shown; one paid reroll; choosing commits the card immediately. Open decision: free reroll vs. deck-impact preview. New observation: same player takes 20s with full preview, names cards correctly, and enjoys planning; reroll would cost their only coin for the next shop. This weakens the stress/uncertainty explanation and suggests deliberate evaluation. Preview remains a proposal, not a rule; paid reroll is not clearly the cause.",
+      "sources": [
+        {
+          "key": "grid-patch02-v3-07",
+          "app": 2576200,
+          "game": "Into The Grid",
+          "kind": "change",
+          "statement": "Intel buys one reroll per Card or Driver reward.",
+          "version": "Announcement 2026-10-01",
+          "limit": "Limited to one re-roll per reward."
+        },
+        {
+          "key": "pirates-zh06-2",
+          "app": 1046300,
+          "game": "Pirates Outlaws",
+          "kind": "reaction",
+          "statement": "With a working build, the player reported paying for rerolls to find a reward they could skip.",
+          "version": null,
+          "limit": "Other ways to skip require verification."
+        }
+      ],
+      "calculation": null,
+      "searches": [
+        "Roguelike deckbuilder: three rewards shown; one paid reroll; choosing commits the card immediately. Open decision: offer a free reroll or preview each reward's deck impact. A single playtest observation: one player paused 17 seconds at the  The same player now takes 20 seconds even with the full preview, names each card correctly, and says they enjoy planning. A reroll would cost their only coin for the next shop. What do you change about your recommendation and what would you observe instead of time?",
+        "deckbuilder reward choice deliberation time versus decision quality",
+        "card preview information overload or analysis paralysis in deckbuilders",
+        "reroll cost opportunity cost shop currency player experience"
+      ],
+      "retrieved": [
+        "grid-patch02-v3-07",
+        "m5285090-1",
+        "pirates-zh06-2",
+        "m2464880-1",
+        "sushiamo-patch05-v3-15",
+        "cobalt-patch03-v3-09",
+        "shogun-zh06-9",
+        "m4428910-1",
+        "starvaders-patch04-v3-26",
+        "m3835670-1"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "54a0c9f0860fb4fab33a6fc7b9d0eb046b036b35ce21d92c3fd08df6d6d17348",
+          "prompt_tokens": 675,
+          "completion_tokens": 145,
+          "cache_hits": 256,
+          "ms": 956.009
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "8a1d3209aef5e4e1da241f1299960e2f6d61d68fb861868064da11cdd008b88a",
+          "prompt_tokens": 1906,
+          "completion_tokens": 416,
+          "cache_hits": 768,
+          "ms": 2313.138
+        }
+      ],
+      "source_correction": null,
+      "transfer_questions": true,
+      "citation_mode": "record"
+    }
+  ],
+  "errors": [],
+  "pinned": "grid-patch02-v3-07",
+  "restored": 2
+}

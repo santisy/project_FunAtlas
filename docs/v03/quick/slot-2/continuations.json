@@ -1,0 +1,26 @@
+{
+  "sha256": "ea035f0aad4353552d1c0a2d619132f2693b28599524b8e5dc5327f0e8c3f4e5",
+  "seed": 733,
+  "prefix": [
+    "egg",
+    "greens"
+  ],
+  "followups": {
+    "fish": {
+      "won": 2,
+      "lost": 14
+    },
+    "egg": {
+      "won": 0,
+      "lost": 16
+    },
+    "chili": {
+      "won": 3,
+      "lost": 13
+    },
+    "greens": {
+      "won": 0,
+      "lost": 16
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "request": {
+    "question": "Did any game shorten dungeons late in a campaign? Give me the patch context and separate the intended goal from actual effects.",
+    "new_project": true
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "Yes. Gordian Quest's 1.1 bleeding-edge preview notice says acts two through four load with shortened dungeons, stated intent being reduced campaign length. That is the designer's goal, not a measured outcome. The notice reports no completion times, so actual effects on pacing, difficulty or player experience are unestablished. No other supplied evidence addresses late-campaign dungeon shortening.",
+    "revision": null,
+    "references": [
+      {
+        "key": "gordian-patch01-c",
+        "excerpt": "dungeons were shortened with the intent of reducing campaign length",
+        "connection": "Direct match for late-campaign shortening with a stated goal. Boundary: intent only, no observed effect on length or play."
+      }
+    ],
+    "experiment": null,
+    "question": null,
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "User asks whether any game shortened dungeons late in a campaign, wanting patch context and intended goal separated from actual effects. No game, playtest note, or prior memory supplied; no quantities or proposals to preserve. Unresolved: which game and patch to examine, and whether shortening was a deliberate design goal or a side effect.",
+    "sources": [
+      {
+        "key": "gordian-patch01-c",
+        "app": 981430,
+        "game": "Gordian Quest",
+        "kind": "change",
+        "statement": "When acts two through four load in the preview branch, dungeons were shortened with the intent of reducing campaign length.",
+        "version": "1.1 bleeding-edge",
+        "limit": "The notice gives no observed completion times for this branch."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "Did any game shorten dungeons late in a campaign? Give me the patch context and separate the intended goal from actual effects.",
+      "roguelike deckbuilder patch notes shortened dungeon late game campaign",
+      "dungeon length reduction patch intended goal versus player experience",
+      "late-run dungeon compression pacing versus content cut complaints"
+    ],
+    "retrieved": [
+      "gordian-patch01-c",
+      "dice-en12-11",
+      "m1793250-1",
+      "crypt-zh04-1",
+      "fights-en11-3",
+      "m2026820-2",
+      "dice-zh13-3",
+      "m3402160-1",
+      "m317820-1",
+      "shogun-en13-2"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "5f2deb2f2830133c006c3ba9638f9aea2646dcb43939183771817a564ddfe603",
+        "prompt_tokens": 401,
+        "completion_tokens": 115,
+        "cache_hits": 256,
+        "ms": 974.099
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "e21d7978c65b2ae632fb860f559bc82b58298e5c7fd595c0a0c7587fd2c8afcb",
+        "prompt_tokens": 1264,
+        "completion_tokens": 162,
+        "cache_hits": 384,
+        "ms": 886.233
+      }
+    ],
+    "source_correction": null
+  }
+}

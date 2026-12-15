@@ -1,0 +1,236 @@
+{
+  "pack": "deckbuilding",
+  "cutoff": "2026-12-14T16:00:00Z",
+  "languages": [
+    "english",
+    "schinese"
+  ],
+  "reviews_per_language": 18,
+  "announcements_per_game": 8,
+  "games": [
+    {
+      "key": "spire",
+      "app_id": 646570,
+      "name": "Slay the Spire",
+      "alias": "StS",
+      "news_before": "2020-12-15"
+    },
+    {
+      "key": "train",
+      "app_id": 1102190,
+      "name": "Monster Train",
+      "alias": "Monster Train",
+      "news_before": "2021-02-15"
+    },
+    {
+      "key": "wildfrost",
+      "app_id": 1811990,
+      "name": "Wildfrost",
+      "alias": "Wildfrost",
+      "news_before": "2024-07-15"
+    },
+    {
+      "key": "balatro",
+      "app_id": 2379780,
+      "name": "Balatro",
+      "alias": "Balatro",
+      "news_before": "2024-06-01"
+    },
+    {
+      "key": "hellcard",
+      "app_id": 1201540,
+      "name": "HELLCARD",
+      "alias": "HELLCARD",
+      "news_before": "2024-03-20"
+    },
+    {
+      "key": "vault",
+      "app_id": 1135810,
+      "name": "Vault of the Void",
+      "alias": "Vault of the Void",
+      "news_before": "2024-08-15"
+    },
+    {
+      "key": "spire2",
+      "app_id": 2868840,
+      "name": "Slay the Spire 2",
+      "alias": "StS2",
+      "news_before": "2026-10-15"
+    },
+    {
+      "key": "train2",
+      "app_id": 2742830,
+      "name": "Monster Train 2",
+      "alias": "Monster Train 2",
+      "news_before": "2025-08-01"
+    },
+    {
+      "key": "obelisk",
+      "app_id": 1385380,
+      "name": "Across the Obelisk",
+      "alias": "AtO",
+      "news_before": "2023-02-01"
+    },
+    {
+      "key": "cobalt",
+      "app_id": 2179850,
+      "name": "Cobalt Core",
+      "alias": "Cobalt Core",
+      "news_before": "2024-02-01"
+    },
+    {
+      "key": "roguebook",
+      "app_id": 1076200,
+      "name": "Roguebook",
+      "alias": "Roguebook",
+      "news_before": "2022-04-01"
+    },
+    {
+      "key": "griftlands",
+      "app_id": 601840,
+      "name": "Griftlands",
+      "alias": "Griftlands",
+      "news_before": "2021-08-15"
+    },
+    {
+      "key": "chrono",
+      "app_id": 1188930,
+      "name": "Chrono Ark",
+      "alias": "Chrono Ark",
+      "news_before": "2024-08-01"
+    },
+    {
+      "key": "starvaders",
+      "app_id": 2097570,
+      "name": "StarVaders",
+      "alias": "StarVaders",
+      "news_before": "2025-07-15"
+    },
+    {
+      "key": "fights",
+      "app_id": 1265820,
+      "name": "Fights in Tight Spaces",
+      "alias": "Fights in Tight Spaces",
+      "news_before": "2022-05-01"
+    },
+    {
+      "key": "shogun",
+      "app_id": 2084000,
+      "name": "Shogun Showdown",
+      "alias": "Shogun Showdown",
+      "news_before": "2024-12-31"
+    },
+    {
+      "key": "dice",
+      "app_id": 861540,
+      "name": "Dicey Dungeons",
+      "alias": "Dicey Dungeons",
+      "news_before": "2022-12-31"
+    },
+    {
+      "key": "astrea",
+      "app_id": 1755830,
+      "name": "Astrea: Six-Sided Oracles",
+      "alias": "Astrea",
+      "news_before": "2024-04-01"
+    },
+    {
+      "key": "spell",
+      "app_id": 1990110,
+      "name": "SpellRogue",
+      "alias": "SpellRogue",
+      "news_before": "2025-10-01"
+    },
+    {
+      "key": "tavern",
+      "app_id": 2400510,
+      "name": "Dungeons & Degenerate Gamblers",
+      "alias": "Dungeons and Degenerate Gamblers",
+      "news_before": "2024-12-31"
+    },
+    {
+      "key": "pirates",
+      "app_id": 1046300,
+      "name": "Pirates Outlaws",
+      "alias": "Pirates Outlaws",
+      "news_before": "2023-08-01"
+    },
+    {
+      "key": "ring",
+      "app_id": 998740,
+      "name": "Ring of Pain",
+      "alias": "Ring of Pain",
+      "news_before": "2021-12-31"
+    },
+    {
+      "key": "banners",
+      "app_id": 1075740,
+      "name": "Banners of Ruin",
+      "alias": "Banners of Ruin",
+      "news_before": "2022-06-01"
+    },
+    {
+      "key": "alina",
+      "app_id": 1668690,
+      "name": "Alina of the Arena",
+      "alias": "Alina of the Arena",
+      "news_before": "2023-05-01"
+    },
+    {
+      "key": "gordian",
+      "app_id": 981430,
+      "name": "Gordian Quest",
+      "alias": "Gordian Quest",
+      "news_before": "2022-09-15"
+    },
+    {
+      "key": "diceomancer",
+      "app_id": 2501600,
+      "name": "DICEOMANCER",
+      "alias": "DICEOMANCER",
+      "news_before": "2025-01-01"
+    },
+    {
+      "key": "hands",
+      "app_id": 2423290,
+      "name": "Handmancers",
+      "alias": "Handmancers",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "crypt",
+      "app_id": 1879270,
+      "name": "Into the Crypt",
+      "alias": "Into the Crypt",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "keepers",
+      "app_id": 4225280,
+      "name": "Corpus et Spiritus",
+      "alias": "Corpus et Spiritus",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "backdraft",
+      "app_id": 2218060,
+      "name": "Backdraft",
+      "alias": "Backdraft",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "bayou",
+      "app_id": 2190400,
+      "name": "Toads of the Bayou",
+      "alias": "Toads of the Bayou",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "grid",
+      "app_id": 2576200,
+      "name": "Into The Grid",
+      "alias": "Into the Grid",
+      "news_before": "2026-12-14"
+    }
+  ]
+}

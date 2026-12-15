@@ -1,0 +1,95 @@
+{
+  "cases": [
+    {
+      "width": 1300,
+      "height": 870,
+      "input": "mouse",
+      "seed": 733,
+      "key": "desktop",
+      "trace": [],
+      "issues": [],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "seed": 733,
+      "key": "phone",
+      "trace": [],
+      "issues": [],
+      "passed": false
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "input": "touch",
+      "seed": 712,
+      "key": "compact",
+      "trace": [],
+      "issues": [],
+      "passed": false
+    },
+    {
+      "width": 1024,
+      "height": 720,
+      "input": "keyboard",
+      "seed": 0,
+      "key": "keys",
+      "trace": [],
+      "issues": [],
+      "passed": false
+    },
+    {
+      "width": 824,
+      "height": 420,
+      "input": "mouse",
+      "seed": 4294967295,
+      "key": "wide",
+      "trace": [],
+      "issues": [],
+      "passed": false
+    }
+  ],
+  "failures": [
+    {
+      "key": "desktop",
+      "reason": "page.evaluate: Error: Clipped or hidden card",
+      "at": "at visible (/qa/browser.cjs:18:21)"
+    },
+    {
+      "key": "phone",
+      "reason": "page.evaluate: Error: Clipped or hidden card",
+      "at": "at visible (/qa/browser.cjs:18:21)"
+    },
+    {
+      "key": "compact",
+      "reason": "page.evaluate: Error: Clipped or hidden card",
+      "at": "at visible (/qa/browser.cjs:18:21)"
+    },
+    {
+      "key": "keys",
+      "reason": "page.evaluate: Error: Clipped or hidden card",
+      "at": "at visible (/qa/browser.cjs:18:21)"
+    },
+    {
+      "key": "wide",
+      "reason": "page.evaluate: Error: Clipped or hidden card",
+      "at": "at visible (/qa/browser.cjs:18:21)"
+    },
+    {
+      "reason": "No complete delivery path verified"
+    },
+    {
+      "reason": "Missing blocked-cost coverage"
+    }
+  ],
+  "browser": "160.0.8195.19",
+  "gpu": {
+    "gpu_compositing": "disabled_software",
+    "rasterization": "disabled_software",
+    "webgl": "disabled_off",
+    "vulkan": "disabled_off"
+  },
+  "passed": false
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "case": "dialogue-1",
+    "original_sha256": "997736c0315e526f4defc047235d9fff602d07affa12b4b8500138380891d09d",
+    "concern": {
+      "quote": "The strongest applicable record is grid-patch02-v3-28, where declining a reward yields Intel: that shows a reroll only helps if the player can also walk away.",
+      "reason": "The proposal cites a record that is not in the provided prior or prior_memory, and the observation does not establish that declining a reward yields Intel or that walking away is available. This unsupported record is used to justify the reroll comparison.",
+      "question": "What evidence in the provided designer messages or observations supports the claim that declining a reward yields Intel and that the player can walk away?"
+    },
+    "receipts": [
+      {
+        "stage": "rules",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "59bc099f98fc900811d9971e27772d7a3cfe0b4f28cc235c53b300f6d7b5c310",
+        "prompt_tokens": 598,
+        "completion_tokens": 124,
+        "cache_hits": 0,
+        "ms": 1000.54
+      }
+    ]
+  },
+  {
+    "case": "dialogue-2",
+    "original_sha256": "81f460a34b7f8a2174d345c9110bd71b8a5733ac808b39066bda01e78b55077f",
+    "concern": {
+      "quote": "compare it with a version where the reroll is free for that one screen",
+      "reason": "The proposal says to keep the paid reroll as the only alternative and not add a free reroll, but the experiment assumes a free-reroll version exists to compare against; the game currently offers only one paid reroll.",
+      "question": "Is a free-reroll variant actually available to test, or should the experiment compare only the existing paid-reroll screen?"
+    },
+    "receipts": [
+      {
+        "stage": "rules",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "f4e29d388ec2c02335994da172adf6c3bace3a5e2803f48de4a364b8387426c4",
+        "prompt_tokens": 806,
+        "completion_tokens": 100,
+        "cache_hits": 128,
+        "ms": 1083.359
+      }
+    ]
+  },
+  {
+    "case": "checked-1",
+    "original_sha256": "c9306a329875b75e283316ed50584b839f8285bca727e63fd110dc3e7568c451",
+    "concern": {
+      "quote": "If previews leave commit time and reroll use unchanged, the pause is likely trade-off cost and a free reroll becomes the better test",
+      "reason": "Unchanged commit time and reroll use after previews would not establish that the pause reflects trade-off cost; it could also reflect stress, UI friction, or other causes, and the proposal itself says the single pause cannot identify the dominant cause.",
+      "question": "What additional evidence would distinguish trade-off cost from other causes if previews leave commit time and reroll use unchanged?"
+    },
+    "receipts": [
+      {
+        "stage": "rules",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6e807e301d1b032c9015ccec3328446d6f2b6e25ec409dfb4f0faf2938ee66f6",
+        "prompt_tokens": 573,
+        "completion_tokens": 113,
+        "cache_hits": 128,
+        "ms": 972.658
+      }
+    ]
+  },
+  {
+    "case": "checked-2",
+    "original_sha256": "5cbed634d45b1af7874f887d3156289d4f34896c5c01da9409571098c83c586b",
+    "concern": {
+      "quote": "Count rerolls per reward screen, how many rerolled runs still afford the next shop, and how often players report regretting the committed card.",
+      "reason": "The proposal assumes the reroll's coin cost and the next-shop budget can be displayed and measured, but the game description only establishes that one paid reroll is available and that a choice commits immediately; it does not establish that the next shop's affordability is known at the reward screen or that regret is observable.",
+      "question": "Does the reward screen already know the next shop's prices or budget, and is there an existing way to capture player regret after commitment?"
+    },
+    "receipts": [
+      {
+        "stage": "rules",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "ebc6e2814004653b861370d43ccf77d6bdf8ef126213a5b39a4b5b01bbd9c560",
+        "prompt_tokens": 813,
+        "completion_tokens": 133,
+        "cache_hits": 128,
+        "ms": 1074.96
+      }
+    ]
+  },
+  {
+    "case": "priority-1",
+    "original_sha256": "d6d3ae77c4a2c414f063d8c6454320248cd385f340ff8f48badd74ae101d8da4",
+    "concern": null,
+    "receipts": [
+      {
+        "stage": "rules",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "87a293aa3fe2b795780f3685b1a6fde3ec5a75dfb9e04a3f38274882c01a8c62",
+        "prompt_tokens": 652,
+        "completion_tokens": 6,
+        "cache_hits": 128,
+        "ms": 421.417
+      }
+    ]
+  },
+  {
+    "case": "priority-2",
+    "original_sha256": "9d97d64ea44b9df7a50329b08c217d43550abcc872ce1b35f4ea15114525f1da",
+    "concern": {
+      "quote": "Run the same reward screen with the reroll free for one reward, then compare with the paid version across several reward screens.",
+      "reason": "The experiment assumes the player can be compared on both the free and paid versions across several reward screens, but the game gives only one paid reroll and the player has only one coin for the next shop; the proposal does not establish that the paid version can be observed again after the free version or across multiple screens.",
+      "question": "How can the paid version be observed again across several reward screens if the player has only one coin and one paid reroll available?"
+    },
+    "receipts": [
+      {
+        "stage": "rules",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6f7198307668e4fc53c70be6b4f6db4515572fcbfd842a6daa231d93285844c9",
+        "prompt_tokens": 821,
+        "completion_tokens": 127,
+        "cache_hits": 128,
+        "ms": 938.641
+      }
+    ]
+  },
+  {
+    "case": "scope-1",
+    "original_sha256": "dd42d9a9e67eccfc090c2b89f79fdeeab9397574342a5c36f8d05a9d3bb61e2a",
+    "concern": null,
+    "receipts": [
+      {
+        "stage": "rules",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "756ffaf056c03682b2a5081c6f7e1bbb00e54c3faf7fc184409151f44ecd4095",
+        "prompt_tokens": 641,
+        "completion_tokens": 6,
+        "cache_hits": 128,
+        "ms": 474.074
+      }
+    ]
+  },
+  {
+    "case": "scope-2",
+    "original_sha256": "52bff5a23c71bc1c43de397e3bd7dfc53ffe3e4a3687f92e3154dac3a7eac435",
+    "concern": {
+      "quote": "If the player spends the coin on most screens or skips often despite correct card naming, revisit the reroll cost or offer a free reroll.",
+      "reason": "The proposal says the player has only one coin, so they cannot spend it on most screens; the experiment's coin-spend count cannot reach that threshold.",
+      "question": "How many coins will the player have during the experiment, or should the reconsideration trigger be based on the single available coin being spent?"
+    },
+    "receipts": [
+      {
+        "stage": "rules",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "4741000fcce03fe0809f1b41465796b35eb42f4f3d396fa8ebd0fe02270c77f1",
+        "prompt_tokens": 767,
+        "completion_tokens": 101,
+        "cache_hits": 128,
+        "ms": 924.381
+      }
+    ]
+  }
+]

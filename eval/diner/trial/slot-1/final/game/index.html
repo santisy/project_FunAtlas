@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Midnight Noodle Club</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#14272c;--warm:#fff1cb;--paper:#ffefc9;--honey:#ffca68;--red:#b73923;--green:#08655c;--card:min(13.5vw,23.8vh);--rail:calc(var(--card)*1.28);--cat:min(25vw,45vh);--rim:calc(100% - var(--rail) - 4vh)}
+body{margin:0;background:#1c1516;color:var(--warm);font: bold 16px "Trebuchet MS",Arial,sans-serif}
+button{cursor:pointer;font:inherit;color:inherit;border:0;background:transparent;padding:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .14s,filter .14s}
+button:focus-visible{outline:3px solid #ffda45;outline-offset:2px;z-index:8}
+button:disabled{cursor:default}
+button:active:enabled{transform:translateY(3px) scale(.98)}
+@media(hover:hover){button:enabled:hover{filter:brightness(1.16);transform:translateY(-3px)}}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.serif,.cardName{font-family:Georgia,"DejaVu Serif",serif;font-weight:900}
+svg{width:1.25em;height:1.25em;flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#shop,.sky,#rain,main{position:absolute;inset:0;overflow:hidden}
+.sky{background:linear-gradient(#1c0c1399,transparent 19%,transparent 65%,#2c0c0455 100%),url("assets/scene.png") center top/100% 100% no-repeat}
+#rain{top:20%;height:46%;left:10%;right:10%;pointer-events:none}
+#rain i{position:absolute;top:-20%;height:12%;width:1px;background:linear-gradient(transparent,#eafbff99);animation:rain .9s linear infinite}
+@keyframes rain{to{transform:translate(-12px,65vh)}}
+header{display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:5;top:0;left:0;width:100%;height:11vh;padding:0 2.5vw}
+h1{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:min(3.6vw,6.3vh);letter-spacing:-.055em;color:#fff0c2;-webkit-text-stroke:.11em #471a13;paint-order:stroke fill;text-shadow:0 .09em #4d160f,0 .13em .16em #2a0b08}
+h1:before,h1:after{content:'✦';display:inline-block;font-size:.6em;margin:0 .56em;vertical-align:middle;color:#ffce68}
+nav,#shift,.goal,.dark,.cardActions,.utility,.strip,.ticketTop,.lid,.tag,.option,.badge{display:flex;align-items:center;justify-content:center}
+nav{gap:.62vw}
+nav button,#shift,.dark,.goal,.lid,.tag{background:#10292cf7;border:2px solid #301c13;box-shadow:inset 0 0 0 1.5px #eabb72,0 3px 0 #34190ea1,0 4px 10px #160e0e55}
+nav button{border-radius:50%;width:min(6.4vh,4vw);aspect-ratio:1;font-size:min(1.6vw,3vh)}
+#shift{border-radius:40px;gap:.6em;padding:.5em 1em .5em .8em;font-size:min(1.55vw,2.65vh)}
+#shift svg{color:var(--honey);fill:#ffd072;stroke-width:1.3}
+#shift b{color:#ffce71}
+.goal{position:absolute;top:11.5vh;left:50%;transform:translateX(-50%);font-size:min(1.55vw,2.7vh);border-radius:40px;white-space:nowrap;padding:.5em 1.15em;gap:.7em}
+.goal strong{color:#ffd47c;display:flex;align-items:center;gap:.28em;border-left:1px solid #fad38480;padding-left:.7em}
+.goal.danger strong{color:#ff9577}
+.goal svg{color:#ffb633}
+.guest{position:absolute;top:var(--rim);left:50%;width:var(--cat);height:var(--cat);transform:translate(-50%,-105%)}
+.left{margin-left:calc(-.5 * var(--cat) - 10.6vw)}
+.right{margin-left:calc(.5 * var(--cat) + 10.6vw)}
+.portrait{position:absolute;inset:0;background-image:url("assets/hero.png");background-size:200% 200%;background-position:var(--pos);animation:breathe 4s ease-in-out infinite;transform-origin:50% 95%;filter:drop-shadow(0 5px 3px #2c130d66)}
+.right .portrait{animation-delay:-1.8s}
+@keyframes breathe{50%{transform:scale(1.012,.985) rotate(.65deg)}}
+@keyframes bounce{30%{transform:translateY(-5%) rotate(-3deg)}70%{transform:rotate(2deg)}}
+@keyframes wobble{30%{transform:translateX(-5%)}60%{transform:translateX(4%)}}
+.react{position:absolute;inset:0;animation:bounce .45s ease-out}
+.miss{animation-name:wobble}
+.heart{position:absolute;left:74%;top:8%;font-size:calc(var(--cat)*.148);color:#ff6952;-webkit-text-stroke:2px #602214;text-shadow:2px 3px #ffe5aa;animation:heart 1.3s ease-in-out infinite;z-index:3}
+@keyframes heart{50%{transform:translateY(-15%) scale(1.14) rotate(10deg)}}
+.paper{color:#391f17;background:radial-gradient(ellipse at 42% 22%,#fff9df,#ffebbf 80%,#f4d493);border:2px solid #442315;box-shadow:0 3px 0 #955527,0 5px 1px #331c16,0 9px 15px #220c0970,inset 0 0 0 3px #ffeaba,inset 0 0 0 4px #d59b5c}
+.ticket{position:absolute;top:22%;width:min(15.3vw,26vh);border-radius:1em;padding:.65em .65em .85em;font-size:min(1.28vw,2.35vh);z-index:2}
+.left .ticket{right:94%;transform:rotate(-2deg)}
+.right .ticket{left:94%;transform:rotate(2deg)}
+.ticket:before{content:"";position:absolute;width:1em;height:1em;top:35%;background:#ffefc8;transform:rotate(45deg);border:2px solid #442315}
+.left .ticket:before{right:-.53em;border-left:0;border-bottom:0}
+.right .ticket:before{left:-.53em;border-right:0;border-top:0}
+.ticketTop{gap:.55em;padding-bottom:.35em;border-bottom:1px dashed #be8049;margin-bottom:.4em}
+.ticketTop h2{font-size:1.36em;color:var(--red);letter-spacing:-.04em}
+.right h2{color:var(--green)}
+.badge{font-size:.86em;padding:.24em .53em;border-radius:2em;background:#e6c997;color:#573426;white-space:nowrap}
+.wishes{display:grid;grid-template-columns:1fr 1fr;gap:.32em 0}
+.wish{display:flex;align-items:center;flex-direction:column;gap:.15em;position:relative;font-size:.81em;white-space:nowrap}
+.art{background:url("assets/cards.png");background-size:300% 200%;background-position:var(--pos)}
+.wish .art,.mini{width:3.3em;aspect-ratio:1;border-radius:50%;border:2px solid #6c351e;box-shadow:0 2px 0 #fff5d4}
+.checked:after{content:'✓';position:absolute;top:.07em;right:6%;font-size:1.12em;color:#fffadc;background:var(--green);border:1px solid #fff4d5;border-radius:50%;width:1.4em;line-height:1.4em;text-align:center}
+.checked .art{opacity:.5}
+.checked{color:var(--green)}
+.bowl{position:absolute;width:63%;left:18%;bottom:-9%;filter:drop-shadow(0 4px 2px #32170d80)}
+.bowl svg,.spoon svg{width:100%;height:auto;display:block;stroke:none;overflow:visible}
+.steam{animation:steam 2s linear infinite;transform-origin:center}
+@keyframes steam{0%{opacity:0;transform:translateY(10px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-19px)}}
+.center{position:absolute;top:20%;bottom:calc(var(--rail) + 5vh);width:21vw;left:39.5vw;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:min(1.27vw,2.29vh);filter:drop-shadow(0 3px 4px #051316ad)}
+.spoon{width:min(14vw,24vh);position:relative}
+.spoon svg{transform:rotate(-6deg)}
+.spoon .art,.wild{position:absolute;top:51%;left:12%;width:39%;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 3px #ffe6a9,0 0 0 6px #371914;animation:pop .28s ease-out}
+.wild{background:var(--green);display:grid;place-items:center;color:#ffdb74;font-size:2.2em}
+.lid{border-radius:2em;padding:.34em .9em;gap:.45em;margin-top:-.15em;font-size:1.06em;white-space:nowrap}
+.lid b{color:var(--honey)}
+.hint{width:93%;padding:.5em .55em;line-height:1.3;background:#082228eb;border-radius:12px;margin-top:.5em;text-wrap:balance}
+.hint b{color:#ffce68}
+.strip{position:absolute;bottom:2.2vh;left:0;right:0;gap:calc(var(--card)*.07);height:var(--rail);align-items:flex-end}
+.card{width:var(--card);font-size:calc(var(--card)*.10);padding:.46em;border-radius:.76em;position:relative;text-align:center;flex:none;animation:deal .32s ease-out backwards}
+@keyframes deal{from{transform:translateY(3%) scale(.97);opacity:.45}}
+@keyframes pop{from{transform:scale(.5) rotate(25deg)}}
+.card>.art{height:7.02em;background-size:300% auto;background-position:var(--cx) var(--cy);border-radius:.44em;border:1.5px solid #663426}
+.cardName{font-size:1.21em;line-height:1.78;letter-spacing:-.055em;white-space:nowrap}
+.cardActions{gap:.26em}
+.serve{position:relative;height:2.72em;display:flex;align-items:center;justify-content:center;gap:.27em;flex:1;min-width:0;background:linear-gradient(#cf4a2d,#a72c1a);color:#fff5d8;box-shadow:inset 0 0 0 1px #ffffff4a,0 2px #642211;border:1px solid #76200e;border-radius:.5em;font-size:.86em;white-space:nowrap}
+.serve.b{background:linear-gradient(#128477,#096056);border-color:#194836;box-shadow:inset 0 0 0 1px #ffffff44,0 2px #143e32}
+.serve.no{color:#5e4936;background:#e7cf9f;border-color:#ae8856;box-shadow:0 2px #a27c52}
+.serve:disabled{background:#e0c79a;color:#715033;border-color:#9d7749;box-shadow:none}
+.serve strong{font-size:1.13em}
+.serve.combo strong{color:#ffe376}
+.serve.loss{background:#5c2621;color:#ffe6c9}
+.ribbon{position:absolute;left:0;top:.78em;padding:.3em .6em;background:#192f33;border:1px solid #ffdb8c;color:#ffdc81;border-radius:0 .5em .5em 0;font-size:.77em}
+.utility{position:absolute;bottom:2.2vh;height:var(--rail);width:100%;pointer-events:none;gap:calc(var(--card)*5.52);font-size:min(1.23vw,2.55vh)}
+.tools{display:grid;gap:.75em;width:min(11.5vw,20vh);pointer-events:auto}
+.dark{padding:.7em .6em;gap:.45em;border-radius:.78em;white-space:nowrap}
+.dark svg{color:#ffce78}
+.dark:disabled{color:#d4b892;background:#422a1dcc;box-shadow:inset 0 0 0 1px #c19458,0 2px #421a0b}
+.dark:disabled svg{color:inherit}
+.toolInfo{text-align:center;text-shadow:0 1px 3px #210d07,1px 1px #33180b;font-size:.89em}
+#shade,.overlay{position:absolute;inset:0;background:#06141794;display:flex;align-items:center;justify-content:center;z-index:10}
+#shade[hidden]{display:none}
+#shade{z-index:25}
+#panel,.result{border-radius:20px;position:relative;text-align:center;width:min(92vw,510px);max-height:95%;padding:1.6em;overflow:auto}
+#panel h2,.result h2{font-size:1.7em;letter-spacing:-.05em;color:#962f1b;margin-bottom:.5em}
+#panel p,.result p{font-weight:normal;line-height:1.42;margin:.65em 0}
+#panel p{text-align:left}
+#panel b{color:#076252}
+#panel .close{position:absolute;top:.8em;right:.8em}
+#panel .dark,.result .dark,.overlay .dark{color:var(--warm);margin:.8em auto 0;padding:.7em 1.4em}
+input{font:inherit;width:9em;padding:.4em;border:2px solid #805330;background:#fffae8;border-radius:7px}
+.deckrow{display:flex;align-items:center;text-align:left;gap:.8em;margin:.6em auto}
+.deckrow .mini{width:2.65em;flex:none}
+.deckrow small{display:block;font-weight:normal}
+.overlay{z-index:4;top:11vh;flex-direction:column;text-align:center;background:linear-gradient(transparent,#03182091 16%,#081b1cac)}
+.reward{background:#10292cf7;box-shadow:0 4px 8px #0c111578;border:2px solid #e9c17a;border-radius:22px;padding:1.1em 1.5em;width:min(95vw,790px);font-size:min(2.45vh,1.65vw)}
+.reward h2{letter-spacing:-.04em;font-size:1.85em}
+.reward p{margin:.48em auto;line-height:1.35}
+.reward b{color:#ffce7d}
+.options{display:flex;gap:.8em;margin:1.1em auto .65em}
+.option{flex:1;flex-direction:column;justify-content:space-between;gap:.5em;border-radius:.8em;padding:.85em}
+.option .art{width:76%;aspect-ratio:1;border-radius:.6em;border:2px solid #763b1b}
+.option h3{font-size:1.07em;letter-spacing:-.05em}
+.option small{font-size:.9em;line-height:1.27;font-weight:bold}
+.option span{margin-top:auto;background:#ac3822;color:#fff6d4;padding:.45em .8em;border-radius:2em}
+.result .portrait{position:relative;display:inline-block;width:min(25vw,18vh);aspect-ratio:1}
+.result .pair{margin-bottom:.6em}
+@media(max-aspect-ratio: 3/2) and (min-aspect-ratio: 6/5){
+:root{--cat:25vw;--rail:calc(var(--card)*1.28);--rim:69%}
+.strip,.utility{bottom:4vh}
+.ticket{top:10%}
+}
+
+.sky{--edge:calc(var(--rim) - var(--cat)*.15);background-size:100% 100%,100% calc(var(--edge)*1.49)}
+.sky:after{content:'';position:absolute;top:calc(var(--edge)*1.18);bottom:0;width:100%;background:linear-gradient(transparent,#42100688),url("assets/scene.png") center bottom/100% 480%}
+.serve{letter-spacing:-.045em;gap:.18em}
+.serve strong{font-size:1.05em}
+@media(max-aspect-ratio: 6/5){
+ :root{--card:min(31.5vw,22.5vh);--rail:40vh;--cat:min(48vw,24vh);--rim:48.5%}
+ .sky{background-size:100% 100%,max(100%,80vh) 66.7vh}
+ .sky:after{top:53vh;background-size:100% 100%,max(100%,80vh) 475%}
+ header{padding:0 1.5vw;height:7vh}
+ h1{position:static;transform:none;font-size:min(5.56vw,3.8vh);letter-spacing:-.075em}
+ h1:before,h1:after{display:none}
+ nav{gap:.7vw}
+ nav button{width:min(9.7vw,6vh);font-size:min(4.6vw,2.9vh)}
+ #shift,.goal{position:absolute;top:7.2vh;font-size:min(3.31vw,2.15vh);padding:.35em .55em;gap:.28em;height:5vh}
+ #shift{left:1.8vw}
+ .goal{left:auto;right:1.8vw;transform:none;gap:.44em}
+ .goal strong{gap:.15em;padding-left:.42em} #shift svg{display:none}
+ .guest{transform:translate(-50%,-107%)}
+ .left{margin-left:-24vw}
+ .right{margin-left:24vw}
+ .ticket,.left .ticket,.right .ticket{top:auto;bottom:calc(25.5vh - var(--cat)*.07);left:50%;right:auto;transform:translateX(-50%);font-size:min(3.5vw,1.93vh);padding:.3em .5em .45em;width:min(47vw,33vh);height:10vh;border-radius:.9em}
+ .ticket:before{display:none}
+ .ticketTop{padding:0;margin:0 0 .2em;border:none}
+ .ticketTop h2{font-size:1.26em}
+ .wishes{display:flex;justify-content:space-evenly}
+ .wish{font-size:min(3vw,1.53vh)}
+ .wish .art{width:3.15em;border-width:1px}
+ .wish span{display:none}
+ .checked:after{right:-5%;font-size:1.4em}
+ .center{left:1vw;top:49.8vh;width:98vw;height:8.3vh;background:#0d292bf7;border-radius:10px;flex-direction:row;gap:1vw;font-size:min(3.45vw,1.94vh);padding:0 1vw;filter:none;border:1px solid #e1a663}
+ .spoon{width:14%;flex:none}
+ .lid{background:none;box-shadow:none;border:none;flex-direction:column;gap:.18em;margin:0;padding:0 .38em 0 0;min-width:21%;font-size:1em}
+ .hint{background:none;margin:0;padding:0 0 0 .55em;text-align:left;border-left:1px solid #ffd99f99;border-radius:0;line-height:1.15;text-wrap:pretty}
+ .spoon .art,.wild{box-shadow:0 0 0 1px #ffe6a9;left:8%;top:43%;width:59%;font-size:1.1em}
+ .strip{bottom:1.35vh;display:grid;grid-template-columns:repeat(3,var(--card));grid-template-rows:repeat(2,19vh);gap:1.5vh min(1.25vw,1.3vh)}
+ .card{height:19vh;padding:min(1.1vw,.6vh);font-size:min(3.2vw,1.95vh);box-shadow:0 2px 0 #955527,0 3px #331c16,inset 0 0 0 1px #edbd78;display:flex;flex-direction:column}
+ .card>.art{height:auto;min-height:0;flex:1;background-position:var(--cx) calc(var(--cy) * .78 + 11%)}
+ .cardName{line-height:1.45;font-size:1.23em}
+ .cardActions{gap:.16em}
+ .serve{height:5.65vh;font-size:1.1em;letter-spacing:-.03em;gap:0;flex-direction:column;line-height:1.1}
+ .serve strong{font-size:1em}
+ .ribbon{font-size:1em;top:.6em}
+ .utility{bottom:1.35vh;left:calc(50% + var(--card)*.5 + min(1.25vw,1.3vh));width:var(--card);display:grid;height:19vh;gap:.38vh;grid-template-rows:2fr 1fr;font-size:min(3.62vw,2.14vh)}
+ .tools{width:var(--card);gap:.38vh;height:100%}
+ .utility .dark{padding:0;gap:.26em}
+ .reward{font-size:min(4vw,2.38vh);padding:.8em .55em}
+ .reward h2{font-size:1.4em}
+ .options{flex-direction:column;gap:1.25vh}
+ .option{display:grid;grid-template-columns:21% 1fr 21%;grid-template-rows:auto auto;gap:.1em .5em;padding:.6em;text-align:left}
+ .option .art{grid-row:1/3;width:100%}
+ .option h3{grid-column:2;font-size:1em}
+ .option span{grid-column:3;grid-row:1/3;text-align:center;margin:auto 0;padding:.65em 0;font-size:.82em}
+ .option small{grid-column:2}
+ .overlay{top:8vh}
+ #panel,.result{padding:1.4em 1.1em;font-size:min(4.2vw,2.65vh)}
+ #panel h2,.result h2{font-size:1.32em}
+}
+@media(min-aspect-ratio: 4/5) and (max-aspect-ratio:6/5){
+ .left{margin-left:-20vw}.right{margin-left:20vw}
+ .spoon{width:9vh}
+ .center{left:10vw;width:80vw}
+ .goal{right:10vw}#shift{left:10vw}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.special{background:#351911d9;color:#fff1ce;border-radius:10px;font-size:.87em;text-align:center;line-height:1.35;padding:.45em .55em;text-wrap:balance}
+.special b{color:#ffcd78}
+.openingNote{display:none}
+@media(max-aspect-ratio:6/5){
+ .special{display:none}
+ .openingNote{display:block;color:#ffce68;font-size:.92em}
+}
+.inspect{position:absolute;inset:2% 3.5% 24%;border-radius:.45em;cursor:zoom-in}
+.inspect[aria-pressed=true]{outline:3px solid #ffca3b;cursor:zoom-out;box-shadow:0 0 14px 4px #ffc536}
+.ribbon,.cardName{pointer-events:none}
+.forecast{display:flex;align-items:center;justify-content:center;gap:.25em;font-size:.9em;white-space:nowrap}
+.forecastTitle{font-size:.91em;margin-bottom:.15em}
+.previewItem{width:1.72em;aspect-ratio:1;border-radius:50%;border:1px solid var(--warm)}
+.quote{position:absolute;top:106%;left:-2%;width:104%;color:#fff1ce;background:#14272cf2;border:1px solid #ffce78;border-radius:1em;padding:.4em 0;font-size:.92em;text-align:center;animation:pop .22s ease-out}
+@media(max-aspect-ratio:6/5){
+ .quote{display:none}
+ .inspect{bottom:32%}
+ .forecastTitle{font-size:.88em;margin:0}
+ .previewItem{width:1.49em}
+ .hint:has(.forecast){font-size:.92em}
+ .forecast{justify-content:flex-start}
+}
+@media(min-aspect-ratio:6/5){
+ .hint:has(.forecast){width:99%}
+}
+.ribbon{display:flex;align-items:center;gap:.32em;line-height:1.3}
+.ribbon.side{background:#074d46;color:#fff3c7}
+.bonusItem{width:1.53em;aspect-ratio:1;border:1px solid #ffe1a6;border-radius:50%}
+.ribbon.inactive{background:#453629;color:#ffe8c8}
+.wish.justAdded:after{background:#007963;box-shadow:0 0 0 2px #eca437;animation:pop .25s ease-out}
+.wish.projected .art{outline:3px solid #df431e;outline-offset:1px;box-shadow:0 0 .65em #ff8c00}
+.utility .dark small{font-size:.77em;background:#fff1c324;color:#ffdc8b;min-width:1.37em;height:1.37em;line-height:1.37em;border-radius:50%}
+.utility .dark:disabled small{color:inherit}
+@media(max-aspect-ratio:6/5){
+ .utility .dark{gap:.2em;font-size:.93em}
+ .ribbon{padding:.2em .38em}
+ .hint:has(.forecast){font-size:.88em}
+}
+</style>
+</head>
+<body>
+<div id="shop">
+<div class="sky"></div><div id="rain"></div>
+<header>
+<div id="shift"></div>
+<h1>Midnight Noodle Club</h1>
+<nav>
+<button id="audio" aria-label="Turn sound on"></button>
+<button id="help" aria-label="How to play"></button>
+<button id="restart" aria-label="Restart or change seed"></button>
+</nav>
+</header>
+<main id="counter"></main>
+<div id="live" role="status" class="sr"></div>
+<div id="shade" hidden><section role="dialog" aria-modal="true" aria-labelledby="dialogTitle" id="panel"></section></div>
+</div>
+<script id="rules">
+"use strict";
+const ingredients=['Noodles','Broth','Egg','Fish cake','Scallion','Chili'];
+const cats=['Miso','Pip','Yuki','Dot'];
+const powers={
+  side:{name:'Shared',effect:'Also fills the first missing item in the other bowl.'},
+  lucky:{name:'Lucky',effect:'Makes the next ladle wild. Play first for a wild scoop now too.'},
+  quick:{name:'Quick',effect:'Costs no plays.'}
+};
+const base=id=>Number(id[0]);
+const power=id=>id.slice(1);
+function cardName(id){
+ const item=ingredients[base(id)],kind=power(id);
+ return kind?powers[kind].name+' '+(item==='Fish cake'?'Fish Cake':item):item;
+}
+const freshDeck=()=>Array.from({length:12},(_,i)=>String(i%6));
+function start(seed) {
+  const s={seed:seed>>>0,rng:seed>>>0,stage:1,turn:1,deck:freshDeck(),served:0};
+  openShift(s,orders(s));
+  return s;
+}
+function shuffle(s,cards) {
+  const a=cards.slice();
+  for(let i=a.length-1;i>0;i--){
+    s.rng=(Math.imul(s.rng,1664525)+1013904223)>>>0;
+    const j=Math.floor((s.rng/4294967296)*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+function orders(s,stage=s.stage) {
+  if(stage===1)return [[0,2,4,5],[1,3,2,0]];
+  const [a,b,c,d,e,f]=shuffle(s,[0,1,2,3,4,5]);
+  return [[a,c,d,b],[e,b,a,f]];
+}
+function openShift(s,needs){
+  const pair=s.stage===1?[0,1]:s.stage===2?[2,3]:shuffle(s,[0,1,2,3]).slice(0,2);
+  // Deal one full set before repeats so every request is in reach.
+  const first=s.stage===1?s.deck.slice(0,6):shuffle(s,s.deck.slice(0,6));
+  const stack=first.concat(shuffle(s,s.deck.slice(6)));
+  Object.assign(s,{phase:'play',pair,needs,filled:[[],[]],ladle:null,prev:null,
+    plays:8-s.stage,canRefresh:true,undo:null,usedUndo:false,
+    hand:stack.splice(0,5),stack,used:[],offers:[],next:null,last:null});
+}
+// Your opening unupgraded ingredient is guaranteed a Quick offer.
+const opener=s=>s.used.find(id=>!power(id));
+function chooseRewards(s){
+  s.phase='reward';
+  s.next=orders(s,s.stage+1);
+  const available=shuffle(s,s.deck.slice(0,6).filter(id=>!power(id)).map(base));
+  const quick=base(opener(s));
+  const other=available.filter(v=>v!==quick);
+  const shared=v=>s.next.every(row=>row.includes(v));
+  const lucky=other.find(v=>!shared(v));
+  const side=other.find(shared)??other.find(v=>v!==lucky);
+  s.offers=[side+'side',lucky+'lucky',quick+'quick'];
+  s.undo=null;
+}
+const done=(s,i)=>s.filled[i].length===4;
+const allowed=(s,i)=>!done(s,i)&&(s.stage!==3||s.prev!==i||done(s,1-i));
+function actions(s){
+  if(s.phase==='reward')return s.offers.map(power);
+  if(s.phase!=='play')return [];
+  const ids=[];
+  s.hand.forEach((id,k)=>[0,1].forEach(i=>{if(allowed(s,i))ids.push('lr'[i]+k)}));
+  if(s.canRefresh&&s.stack.length)ids.push('refresh');
+  if(s.undo)ids.push('undo');
+  return ids;
+}
+// Compute matches once for both the preview and the committed move.
+function predict(s,action){
+  const side=action[0]==='l'?0:1;
+  const k=Number(action[1]), id=s.hand[k],item=base(id),kind=power(id);
+  const gains=[[],[]];
+  function wants(i,v){return s.needs[i].includes(v)&&!s.filled[i].includes(v)&&!gains[i].includes(v)}
+  if(wants(side,item))gains[side].push(item);
+  if(kind==='side'&&!done(s,1-side))gains[1-side].push(remaining(s,1-side)[0]);
+  const double=s.ladle===item;
+  // Refresh doesn't touch the ladle. A Lucky opening still works after it.
+  const luckyStart=kind==='lucky'&&s.ladle===null;
+  const wild=double||s.ladle==='wild'||luckyStart;
+  const extra=wild?s.needs[side].find(v=>wants(side,v)):s.ladle;
+  if(wants(side,extra))gains[side].push(extra);
+  const cost=kind==='quick'?0:1;
+  const complete=gains.map((g,i)=>s.filled[i].length+g.length===s.needs[i].length);
+  const finishes=complete.every(Boolean);
+  const loses=!finishes&&s.plays===cost;
+  // A Shared card may finish the other bowl, even if that cat must wait.
+  let nextSide=null;
+  if(!finishes&&!loses){
+    if(complete[1-side])nextSide=side;
+    else if(complete[side]||s.stage===3)nextSide=1-side;
+  }
+  const count=gains[0].length+gains[1].length;
+  return {side,k,id,gains,count,double,cost,finishes,loses,nextSide,
+    ladle:kind==='lucky'?'wild':item};
+}
+function move(s,id){
+  if(!actions(s).includes(id))return false;
+  s.turn++;
+  if(s.phase==='reward'){
+    const chosen=s.offers.find(card=>power(card)===id);
+    s.deck=s.deck.map(card=>base(card)===base(chosen)?chosen:card);
+    s.served+=2;
+    s.stage++;
+    openShift(s,s.next);
+  }else if(id==='undo'){
+    Object.assign(s,s.undo,{undo:null,usedUndo:true,turn:s.turn});
+  }else{
+    if(!s.usedUndo)s.undo=JSON.parse(JSON.stringify({...s,undo:null}));
+    if(id==='refresh'){
+      s.stack.push(...s.hand);
+      s.hand=s.stack.splice(0,5);
+      s.canRefresh=false;
+      s.last={refresh:true};
+    }else{
+      const p=predict(s,id);
+      s.last=p;
+      s.plays-=p.cost;
+      s.prev=p.side;
+      s.ladle=p.ladle;
+      p.gains.forEach((gain,i)=>s.filled[i].push(...gain));
+      s.used.push(p.id);
+      if(s.stack.length)s.hand[p.k]=s.stack.shift();else s.hand.splice(p.k,1);
+      if(p.finishes){
+        if(s.stage===3)s.phase='won';else chooseRewards(s);
+      }else if(!s.plays||!s.hand.length)s.phase='lost';
+    }
+  }
+  return true;
+}
+const ladleName=s=>s.ladle===null?'Empty':s.ladle==='wild'?'Wild':ingredients[s.ladle];
+const remaining=(s,i)=>s.needs[i].filter(v=>!s.filled[i].includes(v));
+const names=values=>values.map(v=>ingredients[v]).join(', ');
+function allPlaysLose(s){
+  return s.phase==='play'&&s.plays===1&&actions(s)
+    .filter(id=>/^[lr]\d$/.test(id)).every(id=>predict(s,id).loses);
+}
+function snapshot(s){
+  const legal=actions(s);
+  const status=s.pair.map((cat,i)=>cats[cat]+(done(s,i)?' is served':' needs '+names(remaining(s,i)).toLowerCase())).join('. ');
+  const turnRule=s.stage!==3||done(s,0)||done(s,1)?'':
+    s.prev===null?'Alternate bowls while both are open. ':cats[s.pair[1-s.prev]]+' goes next. ';
+  const summary='Shift '+s.stage+' of 3. '+(s.phase==='play'?
+    'Finish both bowls in '+s.plays+' more play'+(s.plays===1?'':'s')+'. '+status+'. Ladle: '+ladleName(s)+'. '+
+    turnRule+
+    (allPlaysLose(s)?'Every card in this hand ends the run. ':'')+
+    'Choose a bowl for '+s.hand.map(cardName).join(', ')+'.'+(legal.includes('refresh')?' Refresh available.':'')+(s.undo?' Undo available.':''):
+    s.phase==='reward'?'Both bowls served. Upgrade both copies of one card for the next shift: '+s.offers.map(cardName).join(', ')+'.':
+    s.phase==='won'?'All six bowls served. The club is closing for the night.':'Out of plays. '+status+'.');
+  const {seed,phase,stage,turn,plays,deck,needs,hand,filled,ladle,offers,next,used,prev}=s;
+  const previews={};
+  for(const id of legal)if(/^[lr]\d$/.test(id))previews[id]=predict(s,id);
+  return JSON.parse(JSON.stringify({seed,phase,stage,turn,actions:legal,summary,plays,deck,hand,
+    customers:s.pair.map(i=>cats[i]),needs,filled,ladle,opener:opener(s)??null,drawCount:s.stack.length,used,prev,
+    served:s.served+s.filled.filter(row=>row.length===4).length,offers,nextOrders:next,previews}));
+}
+</script>
+<script>
+let game;
+window.gameQA={
+ reset(seed=733){game=start(seed);closePanel();render()},
+ state(){return snapshot(game)},
+ act(id){
+   if(!move(game,id))return false;
+   closePanel();
+   render(id);
+   if(game.phase==='lost')ring([294,196]);
+   else if(game.phase!=='play')ring([440,554,660,880]);
+   else ring(game.last?.count>1?[523,784]:[392]);
+   return true;
+ }
+};
+const $=id=>document.getElementById(id);
+const icons={
+ audio:'M11 5 6 9H3v6h3l5 4z M16 9l6 6m0-6-6 6',
+ sound:'M11 5 6 9H3v6h3l5 4z M16 8q4 4 0 8 M19 5q7 7 0 14',
+ help:'M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0 M9 9a3 3 0 1 1 5 2.25Q12 12 12 14m0 3v.1',
+ restart:'M4 5v6h6 M4.5 10a8 8 0 1 1 1 7',
+ refresh:'M3 4v6h6 M21 20v-6h-6 M4 9a8.5 8.5 0 0 1 15-2 M20 15a8.5 8.5 0 0 1-15 2',
+ deck:'M8 3h11v14H8z M5 6H4v15h12v-1 M12 10l1.5-2 1.5 2-1.5 2z',
+ undo:'M9 5 2 12l7 7 M3 12h10q7 0 8 7',
+ moon:'M19.5 15A9 9 0 0 1 9 3a9.25 9.25 0 1 0 10.5 12Z M18 3v6m-3-3h6',
+ fire:'M12 2c2 5-6 7-3 12q-3-1-3-5c-7 13 13 18 13 5q0-4-3-7 0 3-1 4 1-5-3-9z',
+ close:'M5 5l14 14M19 5 5 19',
+ lock:'M5 10h14v11H5z M8 10V7a4 4 0 0 1 8 0v3',
+ check:'M4 12l5 5L20 6'
+};
+function icon(key){return `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[key]}"/></svg>`}
+function art(v,classes=''){
+ const x=v%3*50,y=v>2?100:0;
+ return `<div class="art ${classes}" style="--pos:${x}% ${y}%;--cx:${x}%;--cy:${y?91:9}%" role="img" aria-label="${ingredients[v]}"></div>`;
+}
+const portrait=i=>`<div class="portrait" style="--pos:${i%2*100}% ${i>1?100:0}%" role="img" aria-label="${cats[i]}"></div>`;
+function toppings(items){
+ const paths=[
+   Array.from({length:7},(_,i)=>`<path d="M${32+i*2} ${31+i*3}q16 -12 32 -3t37 -1t46 0t31 -2" stroke="#ffcf61" stroke-width="2.7" fill="none"/>`).join(''),
+   '<g fill="#ffe89b"><ellipse cx="40" cy="30" rx="6" ry="2"/><circle cx="67" cy="44" r="3"/><circle cx="119" cy="19" r="3"/></g>',
+   '<g transform="rotate(-19 74 26)"><ellipse cx="74" cy="26" rx="26" ry="17" fill="#ffefc1" stroke="#a15721" stroke-width="2"/><ellipse cx="70" cy="28" rx="14" ry="10" fill="#ff9100"/><ellipse cx="66" cy="24" rx="6" ry="2" fill="#ffdc4c"/></g>',
+   '<g transform="translate(136 29) rotate(16)"><ellipse rx="22" ry="15" fill="#fff2db" stroke="#eab38b" stroke-width="2"/><path d="M0 0q-4-4-6 0c-3 8 19 7 15-2s-30-8-22 6q7 9 22 4" fill="none" stroke="#f5686a" stroke-width="4"/></g>',
+   Array.from({length:14},(_,i)=>`<ellipse cx="${85+i*47%51}" cy="${21+i*23%26}" rx="5" ry="3" fill="#7abd37" stroke="#265623" stroke-width="2"/>`).join(''),
+   '<path d="M105 18q6-16 17-6t53 23Q134 32 105 18" fill="#ed3319" stroke="#901f0d" stroke-width="2"/><path d="M109 15l-9-8" stroke="#43602b" stroke-width="5"/>'
+ ];
+ return paths.filter((_,i)=>items.includes(i)).join('');
+}
+function bowl(items,i){
+ let c=i?'#0e7977':'#bd321d',d=i?'#063744':'#651817';
+ return `<div class="bowl"><svg viewBox="0 0 212 107" aria-hidden="true">
+ <defs>
+ <linearGradient id="gl${i}"><stop stop-color="${d}"/><stop offset=".26" stop-color="${c}"/><stop offset=".48" stop-color="${c}"/><stop offset="1" stop-color="${d}"/></linearGradient>
+ <radialGradient id="soup${i}"><stop stop-color="${items.includes(1)?'#ffb22c':'#ffd785'}"/><stop offset="1" stop-color="${items.includes(1)?'#b0390e':'#b86626'}"/></radialGradient>
+ <clipPath id="top${i}"><ellipse cx="106" cy="32" rx="95" ry="23"/></clipPath>
+ </defs>
+ <ellipse cx="106" cy="98" rx="77" ry="8" fill="#240f0e66"/>
+ <path d="M68 84v14q37 10 76 0V84" fill="${d}" stroke="#351514" stroke-width="3"/>
+ <path d="M6 31Q23 101 106 95Q190 100 206 31" fill="url(#gl${i})" stroke="#351514" stroke-width="3"/>
+ <path d="M10 42C28 77 185 77 202 42 M28 67Q96 107 184 67" stroke="#f1ad53" stroke-width="2.3" fill="none"/>
+ <ellipse cx="106" cy="31" rx="100" ry="26" fill="#fff2ce" stroke="#391717" stroke-width="3"/>
+ <g clip-path="url(#top${i})">
+ <ellipse cx="106" cy="34" rx="95" ry="25" fill="#bb8357"/>
+ <ellipse cx="106" cy="39" rx="92" ry="24" fill="url(#soup${i})"/>
+ ${toppings(items)}
+ </g>
+ <path d="M55 69l10 3m81 0 10-3" stroke="#ffeb9a" stroke-width="3"/>
+ <g fill="#ffdd8e"><path d="M92 78q14-1 14-10 1 9 14 10-13 2-14 11-1-9-14-11"/><circle cx="85" cy="77" r="2.5"/><circle cx="127" cy="77" r="2.5"/></g>
+ <g class="steam" fill="none" stroke="#ffefd2" stroke-width="4"><path d="M81 10q8-8 0-17t4-18M107 12q10-11 0-23t2-20M132 9q7-8 0-14t4-16"/></g>
+ </svg></div>`;
+}
+function spoon(s){
+ return `<div class="spoon"><svg viewBox="0 0 160 136" aria-hidden="true">
+ <path d="M27 69Q46 61 65 63Q88 66 134 10Q148 -2 153 15Q154 21 141 32L101 74Q91 84 89 99Q88 128 51 129C5 130-9 85 27 69" fill="#cf7034" stroke="#30171b" stroke-width="6"/>
+ <path d="M25 66Q44 57 65 61Q90 59 133 8Q144 -1 150 10Q154 17 140 28L97 70Q91 75 88 94Q84 120 48 119C7 119-8 80 25 66" fill="#ffdf99" stroke="#602716" stroke-width="3"/>
+ <path d="M21 82C30 63 86 61 81 87C75 116 7 111 21 82" fill="#84351d"/><path d="M23 90Q26 70 55 73Q74 73 78 90Q58 114 23 90" fill="#bc6130"/>
+ <path d="M21 75Q33 62 54 64M90 58L127 22" stroke="#fffada" stroke-width="4"/>
+ <path d="M113 29L126 42L148 20Q157 10 145 5Q141 2 132 10Z" fill="#ba321c" stroke="#571b14" stroke-width="2"/>
+ <path d="M117 26l12 12m-8-16 12 12" stroke="#ffc35c" stroke-width="2"/>
+ </svg>${s.ladle===null?'':s.ladle==='wild'?'<div class="wild">✦</div>':art(s.ladle)}</div>`;
+}
+function comment(cat,served,hit){
+ if(served)return ['Just like home!','Quite exquisite.','I’m purring!','Rain? What rain?'][cat];
+ if(hit===2)return ['A double scoop!','Two in one!','Oh, lovely!','Lucky me!'][cat];
+ return '';
+}
+function guest(s,i){
+ const cat=s.pair[i],served=done(s,i),last=s.last;
+ const hit=last?.gains?.[i].length,miss=last?.side===i&&!last.count;
+ const reaction=hit||served?'♥':miss?'?':'';
+ const quote=comment(cat,served,hit);
+ return `<section class="guest ${i?'right':'left'}">
+ <div class="${hit?'react':miss?'react miss':''}">${portrait(cat)}${reaction?`<span class="heart">${reaction}</span>`:''}</div>
+ <div class="ticket paper">
+ <div class="ticketTop"><h2>${cats[cat]}</h2><span class="badge">${served?'Served':s.filled[i].length+' / 4'}</span></div>
+ <div class="wishes">${s.needs[i].map(v=>`<div data-request="${i}-${v}" class="wish ${s.filled[i].includes(v)?'checked':''} ${last?.gains?.[i].includes(v)?'justAdded':''}">${art(v)}<span>${ingredients[v]}</span></div>`).join('')}</div>
+ ${quote?'<div class="quote">“'+quote+'”</div>':''}
+ </div>${bowl(s.filled[i],i)}</section>`;
+}
+function playButton(s,k,i){
+ const id='lr'[i]+k,name=cats[s.pair[i]],cls='serve '+(i?'b':'a');
+ if(!allowed(s,i))return `<button class="${cls}" disabled aria-label="${name} ${done(s,i)?'is served':'must wait'}">${name} ${icon(done(s,i)?'check':'lock')}</button>`;
+ const p=predict(s,id);
+ const details=p.gains.map((a,j)=>a.length?names(a)+' for '+cats[s.pair[j]]:'').filter(Boolean).join(' and ')||'no matches';
+ const turn=p.nextSide===null?'':' '+cats[s.pair[p.nextSide]]+' goes next.';
+ const label=`Give ${cardName(p.id)} to ${name} for ${p.cost?'one play':'free'}. ${p.count?'Adds '+details:'Fills no requests'}. ${p.ladle==='wild'?'Makes the ladle wild':'Leaves '+ingredients[p.ladle].toLowerCase()+' in the ladle'}.${p.loses?' Ends the run in a loss.':p.finishes?' Finishes both bowls.':turn}`;
+ return `<button class="${cls} ${p.gains[i].length>1?'combo':!p.count?'no':''} ${p.loses?'loss':''}" data-action="${id}" aria-label="${label}" title="${label}">${name} <strong>+${p.gains[i].length}</strong></button>`;
+}
+function ribbon(s,id,k){
+ const type=power(id);
+ if(!type)return '';
+ let label=type==='quick'?'Free play':s.ladle===null?'Wild twice':'Wild next';
+ if(type==='side'){
+   const targets=[0,1].filter(i=>allowed(s,i));
+   if(targets.length===2)label='Other cat +1';
+   else{
+     const other=1-targets[0];
+     const bonus=predict(s,'lr'[targets[0]]+k).gains[other];
+     if(!bonus.length)return '<div class="ribbon inactive">No share</div>';
+     label=cats[s.pair[other]]+' +1 '+art(bonus[0],'bonusItem');
+   }
+ }
+ return `<div class="ribbon ${type}">${label}</div>`;
+}
+function card(s,id,k){
+ return `<div class="card paper">${art(base(id))}
+ <button class="inspect" data-peek="${k}" aria-pressed="false" aria-label="Preview ${cardName(id)} for each cat"></button>
+ ${ribbon(s,id,k)}
+ <div class="cardName">${ingredients[base(id)]}</div><div class="cardActions">${playButton(s,k,0)}${playButton(s,k,1)}</div></div>`;
+}
+// Inspection is entirely local to the view. The two serving buttons stay active.
+function inspect(btn){
+ const hintBox=document.querySelector('.hint');
+ const opening=btn.getAttribute('aria-pressed')!=='true';
+ for(const other of document.querySelectorAll('.inspect'))other.setAttribute('aria-pressed','false');
+ for(const wish of document.querySelectorAll('.projected'))wish.classList.remove('projected');
+ btn.setAttribute('aria-pressed',String(opening));
+ if(!opening){hintBox.innerHTML=hint(game);return}
+ const k=Number(btn.dataset.peek);
+ const matches=vs=>vs.map(v=>art(v,'previewItem')).join('');
+ const single=allowed(game,0)!==allowed(game,1);
+ const lines=game.pair.map((cat,i)=>{
+   if(!allowed(game,i))return '';
+   const p=predict(game,'lr'[i]+k);
+   if(single){
+     p.gains.forEach((gain,j)=>gain.forEach(v=>{
+       document.querySelector(`[data-request="${j}-${v}"]`).classList.add('projected');
+     }));
+   }
+   const extra=p.gains[1-i];
+   const other=extra.length?' + '+cats[game.pair[1-i]]+' '+matches(extra):'';
+   const main=matches(p.gains[i])||(extra.length?'—':'No matches');
+   const effect=p.loses?'Loss':p.finishes?'Both served!':
+     p.nextSide===null?'':cats[game.pair[p.nextSide]]+(single?' goes next':' next');
+   return `<div class="forecast"><b>${cats[cat]}</b> ${main}${other}${single||!effect?'':' · '+effect}</div>`+
+     (single&&effect?'<b>'+effect+'</b>':'');
+ });
+ const cost=power(game.hand[k])==='quick'?'Free':'1 play';
+ hintBox.innerHTML='<div class="forecastTitle">'+cardName(game.hand[k])+' · '+cost+'</div>'+lines.join('');
+}
+function special(s){
+ if(s.stage===3)return '';
+ return opener(s)?'<b>Quick offer</b><br>'+cardName(opener(s)):'Your first basic card can be free next shift.';
+}
+function toolsBar(s){
+ const list=actions(s);
+ function once(id,label,desc){
+  const can=list.includes(id),left=id==='undo'?!s.usedUndo:can;
+  return `<button class="dark" ${can?'data-action="'+id+'"':'disabled'} aria-label="${desc}" title="${desc}">${icon(id)} ${label}<small>${left?'1':'0'}</small></button>`;
+ }
+ return `<div class="utility"><div class="tools">
+ <button class="dark" id="deck" aria-label="Inspect your deck. ${s.stack.length} cards left to draw.">${icon('deck')} Deck · ${s.stack.length}</button>
+ ${once('refresh','Refresh','Replace your hand from the draw pile for free, once per shift.')}
+ </div><div class="tools">
+ ${once('undo','Undo','Undo your last move for free, once per shift.')}
+ ${special(s)?'<div class="special">'+special(s)+'</div>':''}
+ </div></div>`;
+}
+function hint(s){
+ if(allPlaysLose(s)){
+   const options=actions(s),undo=options.includes('undo'),fresh=options.includes('refresh');
+   const advice=undo&&fresh?'Undo or refresh.':undo?'Try Undo.':fresh?'Try Refresh.':'';
+   return '<b>Playing any card now loses the game.</b> '+advice;
+ }
+ if(s.plays===1){
+   if(s.stage===3&&s.prev!==null&&done(s,1-s.prev)&&!done(s,s.prev)){
+     return cats[s.pair[1-s.prev]]+' is served. <b>'+cats[s.pair[s.prev]]+' goes again!</b> Finish this bowl.';
+   }
+   return '<b>Last play!</b> Finish both bowls or the night ends.';
+ }
+ if(s.ladle===null&&s.hand.some(id=>power(id)==='lucky')){
+   return 'Open with <b>Lucky</b> for a wild scoop now and on your next play.';
+ }
+ if(s.last?.refresh)return 'Fresh hand! <b>No plays spent.</b>';
+ if(s.ladle===null){
+   if(s.stage===1)return 'Tap a name. <b>+1 fills one item.</b> The ladle repeats your card.<span class="openingNote">Your first card can become free.</span>';
+   if(s.stage===2)return 'Tap a picture to <b>preview</b> what each cat gets.';
+   return 'Take turns until one cat is served. <b>Finish both bowls.</b>';
+ }
+ if(s.last?.double)return '<b>Double dip!</b> The repeat made the ladle wild for that play.';
+ if(s.ladle==='wild')return 'The ladle fills another <b>missing item</b> on your next play.';
+ if(s.stage===3&&!done(s,0)&&!done(s,1)&&s.hand.some(id=>power(id)==='side')){
+   return '<b>'+cats[s.pair[s.prev]]+' can still get a share.</b> Tap a picture to preview.';
+ }
+ if(s.hand.some(id=>base(id)===s.ladle))return 'Repeat <b>'+ladleName(s).toLowerCase()+'</b> to make the ladle wild.';
+ const who=s.pair.filter((cat,i)=>allowed(s,i)&&remaining(s,i).includes(s.ladle));
+ if(who.length===1)return 'Serve <b>'+cats[who[0]]+'</b> to add '+ladleName(s).toLowerCase()+' too. Tap a picture to preview.';
+ return 'Your next card also adds <b>'+ladleName(s).toLowerCase()+'</b> if needed.';
+}
+function playScreen(s){
+ const plays=s.plays+' play'+(s.plays===1?'':'s')+' left';
+ const last=s.plays===1;
+ const goal=s.stage===3&&!s.filled.some(b=>b.length===4)?(s.prev===null?'Alternate cats':cats[s.pair[1-s.prev]]+' goes next'):'Finish both bowls';
+ return `<div class="goal ${last?'danger':''}">${goal}<strong>${icon('fire')}${plays}</strong></div>
+ ${guest(s,0)}${guest(s,1)}
+ <div class="center">${spoon(s)}<div class="lid">Ladle <b>${ladleName(s)}</b></div><div class="hint" aria-live="polite">${hint(s)}</div></div>
+ <div class="strip">${s.hand.map((id,k)=>card(s,id,k)).join('')}</div>${toolsBar(s)}`;
+}
+function rewardScreen(s){
+ const comments=['That hit the spot!','Just what I needed.','Warm all the way to my whiskers!','Worth the walk in the rain!'];
+ return `<div class="overlay"><section class="reward">
+ <p><b>${cats[s.pair[1]]}</b> “${comments[s.pair[1]]}”</p>
+ <h2>Shift ${s.stage} complete!</h2>
+ <p>Upgrade both copies of one ingredient for the rest of the night.</p>
+ <div class="options">${s.offers.map(id=>`<button class="option paper" data-action="${power(id)}" aria-label="Upgrade both copies to ${cardName(id)} for free. ${powers[power(id)].effect} Start shift ${s.stage+1}.">
+ ${art(base(id))}<h3>${cardName(id)}</h3><small>${powers[power(id)].effect}</small><span>Choose</span></button>`).join('')}</div>
+ <p><b>Next shift · ${7-s.stage} plays</b> ${s.stage===2?'Alternate cats until one bowl is done.':'Match all eight requests.'}</p>
+ <p>${s.next.map(names).join(' &nbsp; / &nbsp; ')}</p>
+ </section></div>`;
+}
+function resultScreen(s){
+ const won=s.phase==='won';
+ return `<div class="overlay"><section class="result paper"><div class="pair">${s.pair.map(portrait).join('')}</div>
+ <h2>${won?'Six bowls served!':'Out of plays'}</h2>
+ <b>${snapshot(s).served} of 6 bowls served · Seed ${s.seed}</b>
+ <p>${won?'A chorus of purrs follows you down the river.':s.pair.map((cat,i)=>done(s,i)?'':cats[cat]+' still needed '+names(remaining(s,i)).toLowerCase()+'.').join(' ')}</p>
+ ${won?'':'<p>Pass shared ingredients between cats. A Shared card can finish the other bowl while that cat waits.</p>'}
+ <button class="dark" id="new">New night</button><button class="dark" id="again">Replay this seed</button></section></div>`;
+}
+function render(action){
+ const s=game,root=$('counter'),focused=document.activeElement?.dataset?.action;
+ const oldCards=[...root.querySelectorAll('.card')];
+ const oldCats=[...root.querySelectorAll('.portrait')];
+ $('shift').innerHTML=icon('moon')+' Shift '+s.stage+' <b>/ 3</b>';
+ root.innerHTML=s.phase==='play'?playScreen(s):s.phase==='reward'?rewardScreen(s):resultScreen(s);
+ if(action&&s.phase==='play'&&oldCards.length){
+  root.querySelectorAll('.card').forEach((el,k)=>{if(action!=='refresh'&&Number(action[1])!==k)el.style.animation='none'});
+  root.querySelectorAll('.portrait').forEach((el,k)=>{if(oldCats[k])el.replaceWith(oldCats[k])});
+ }
+ $('live').textContent=snapshot(s).summary;
+ if(focused&&action){
+   (root.querySelector('[data-action="'+focused+'"]')||root.querySelector('[data-action],#new'))?.focus({preventScroll:true});
+ }
+}
+let muted=true,audioCtx,returnTo;
+function ring(notes){
+ if(muted||!window.AudioContext)return;
+ try{
+  audioCtx ||= new AudioContext();
+  if(audioCtx.state==='suspended')audioCtx.resume();
+  notes.forEach((f,i)=>{
+   const node=audioCtx.createOscillator(),gain=audioCtx.createGain(),t=audioCtx.currentTime+i*.08;
+   node.frequency.value=f;node.type='sine';gain.gain.setValueAtTime(.001,t);
+   gain.gain.exponentialRampToValueAtTime(.105,t+.014);gain.gain.exponentialRampToValueAtTime(.001,t+.43);
+   node.connect(gain).connect(audioCtx.destination);node.start(t);node.stop(t+.46);
+  });
+ }catch{}
+}
+function closePanel(){
+ if($('shade').hidden)return;
+ $('shade').hidden=true;
+ $('counter').inert=false;
+ document.querySelector('header').inert=false;
+ returnTo?.focus({preventScroll:true});
+}
+function panel(title,html){
+ returnTo=document.activeElement;
+ $('panel').className='paper';
+ $('panel').innerHTML=`<button class="close" id="close" aria-label="Close">${icon('close')}</button><h2 id="dialogTitle">${title}</h2>${html}`;
+ $('shade').hidden=false;
+ $('counter').inert=true;
+ document.querySelector('header').inert=true;
+ $('close').focus();
+}
+function how(){
+ panel('How to play',`<p>Serve two cats each shift for three shifts. Fill every request before you run out of plays.</p>
+ <p><b>Tap a cat’s name on a card.</b> The number shows how many items go to that cat. A Shared card also fills one request for the other cat, even while they wait. Tap the picture to preview them. Each card costs one play unless marked free. Extras never hurt a bowl.</p>
+ <p><b>The ladle saves your last ingredient.</b> Your next cat gets that too. Try passing noodles from Miso to Pip. A wild ladle fills the first unmet request after the card. Lucky leaves the ladle wild for your next play. If it’s the first card of the shift, you also get a wild scoop immediately.</p>
+ <p><b>Once per shift</b> you can undo one move and refresh your hand for free. Refresh puts your cards under the draw pile. You can’t undo after a shift ends.</p>
+ <p>The first basic ingredient you play gets a Quick upgrade offer. Pick one upgrade to change both copies. In the last shift, alternate cats until one is served.</p>
+ <p>Use Tab and Enter, or press 1–5 for the left cat and Shift + 1–5 for the right. Press R to refresh or U to undo.</p>`);
+}
+function deckPanel(){
+ panel('Your deck',`<p><b>${game.stack.length} to draw · ${game.used.length} played · ${game.hand.length} in hand</b></p>`+game.deck.slice(0,6).map(id=>`<div class="deckrow">${art(base(id),'mini')}<div>2 × ${cardName(id)}<small>${power(id)?powers[power(id)].effect:''}</small></div></div>`).join('')+`<p>All 12 cards return each shift. Seed ${game.seed}.</p>`);
+}
+function restart(){
+ panel('Start over?',`<p>This ends your current night. Keep the seed to replay it, or enter a different number.</p><label>Seed <input id="seed" type="number" min="0" max="4294967295" required value="${game.seed}"></label><button class="dark" id="chosen">Start this seed</button><button id="new" class="dark">New night</button>`);
+}
+['audio','help','restart'].forEach(id=>$(id).innerHTML=icon(id));
+$('rain').innerHTML=Array.from({length:65},(_,i)=>`<i style="left:${i*37%100}%;animation-duration:${.6+.07*(i%9)}s;animation-delay:-${i*.173}s;opacity:${.25+.1*(i%5)}"></i>`).join('');
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('button');
+ if(e.target===$('shade'))closePanel();
+ if(!btn||btn.disabled)return;
+ if(btn.dataset.peek!==undefined){inspect(btn);return}
+ if(btn.dataset.action){gameQA.act(btn.dataset.action);return}
+ switch(btn.id){
+ case 'help':how();break;
+ case 'deck':deckPanel();break;
+ case 'restart':restart();break;
+ case 'audio':
+   muted=!muted;btn.innerHTML=icon(muted?'audio':'sound');
+   btn.setAttribute('aria-label',muted?'Turn sound on':'Mute sound');ring([440,660]);break;
+ case 'close':closePanel();break;
+ case 'chosen':if($('seed').reportValidity())gameQA.reset(Number($('seed').value));break;
+ case 'new':gameQA.reset((game.seed+1)>>>0);break;
+ case 'again':gameQA.reset(game.seed);break;
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(!$('shade').hidden){
+   if(e.key==='Escape')closePanel();
+   if(e.key==='Enter'&&e.target.id==='seed')$('chosen').click();
+   return;
+ }
+ if(e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
+ if(e.key==='?')how();
+ const k=Number(e.code.replace('Digit',''))-1;
+ const action=k>=0&&k<5?(game.phase==='reward'?game.offers[k]?.slice(1):(e.shiftKey?'r':'l')+k):({r:'refresh',u:'undo'})[e.key];
+ if(action&&gameQA.act(action))e.preventDefault();
+});
+gameQA.reset(Number(new URLSearchParams(location.search).get('seed')??733));
+</script>
+</body>
+</html>

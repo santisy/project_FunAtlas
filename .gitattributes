@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.woff2 binary
+# Preserve exact bytes in the recorded maker summaries, including Markdown line breaks.
+eval/**/summary.md -text whitespace=-blank-at-eol

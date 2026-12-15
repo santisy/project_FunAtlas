@@ -1,0 +1,277 @@
+{
+  "dataset": "7777308cbe43752cff910052629322aeb72b1af21b37c8d07320c9cdda1ec65a",
+  "discovery": {
+    "search_pages": 26,
+    "reported_total": 2592,
+    "app_slots": 2592,
+    "non_apps": 0,
+    "duplicates": 59,
+    "distinct": 2533,
+    "excluded": {
+      "no_date": 717,
+      "future": 572
+    },
+    "released": 1244,
+    "placeholder_titles": 9,
+    "cue_apps": 1214,
+    "facets": {
+      "Puzzle": 102,
+      "Card Game": 901,
+      "Co-op": 31,
+      "Roguelike": 1087,
+      "Dungeon Crawler": 200,
+      "Turn-Based Strategy": 500,
+      "Board Game": 144,
+      "Roguelite": 944,
+      "Chess": 17,
+      "City Builder": 27,
+      "Poker": 34,
+      "Dice": 80,
+      "Resource Management": 111,
+      "Trading Card Game": 57,
+      "Solitaire": 48,
+      "Turn-Based Tactics": 367,
+      "Strategy RPG": 70,
+      "Tactical RPG": 58,
+      "Deckbuilding": 1109,
+      "Action Roguelike": 81,
+      "Traditional Roguelike": 26,
+      "Card Battler": 704,
+      "Auto Battler": 144,
+      "Roguelike Deckbuilder": 1244
+    }
+  },
+  "usage": {
+    "all": {
+      "requests": 485,
+      "finish": {
+        "length": 1,
+        "stop": 484
+      },
+      "prompt_tokens": 346045,
+      "cache_hits": 78464,
+      "completion_tokens": 49096,
+      "peak_cny": 0.93106856
+    },
+    "model": "deepseek-flash",
+    "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+    "first_utc": "2026-12-15T02:03:36.563037+00:00",
+    "last_utc": "2026-12-15T02:57:33.053602+00:00",
+    "cap_cny": 1.3,
+    "extract": {
+      "requests": 168,
+      "finish": {
+        "stop": 168
+      },
+      "prompt_tokens": 114638,
+      "cache_hits": 36224,
+      "completion_tokens": 35811,
+      "peak_cny": 0.44476496
+    },
+    "judge": {
+      "requests": 159,
+      "finish": {
+        "stop": 159
+      },
+      "prompt_tokens": 123157,
+      "cache_hits": 20224,
+      "completion_tokens": 7921,
+      "peak_cny": 0.27004296
+    },
+    "gate": {
+      "requests": 79,
+      "finish": {
+        "stop": 79
+      },
+      "prompt_tokens": 80505,
+      "cache_hits": 9984,
+      "completion_tokens": 4459,
+      "peak_cny": 0.17711336
+    },
+    "route": {
+      "requests": 48,
+      "finish": {
+        "stop": 48
+      },
+      "prompt_tokens": 20722,
+      "cache_hits": 12032,
+      "completion_tokens": 623,
+      "peak_cny": 0.02284528
+    },
+    "concern": {
+      "requests": 31,
+      "finish": {
+        "length": 1,
+        "stop": 30
+      },
+      "prompt_tokens": 7023,
+      "cache_hits": 0,
+      "completion_tokens": 282,
+      "peak_cny": 0.016302
+    }
+  },
+  "coverage": {
+    "catalog": 1244,
+    "cross_tag": 955,
+    "catalog_cues": 5231,
+    "screened_apps": 678,
+    "screened_units": 717,
+    "focus": 32,
+    "sources": 1388,
+    "anchors": 127,
+    "changes": 49,
+    "player_notes": 78,
+    "studies": 19,
+    "topics": 10,
+    "evidence_apps": 683,
+    "overlap": 27,
+    "catalog_only": 561,
+    "depth_by_review_count": {
+      "under_25": {
+        "catalog": 671,
+        "screened_apps": 364,
+        "focus": 0
+      },
+      "25_to_249": {
+        "catalog": 353,
+        "screened_apps": 191,
+        "focus": 6
+      },
+      "250_to_2499": {
+        "catalog": 166,
+        "screened_apps": 83,
+        "focus": 3
+      },
+      "2500_or_more": {
+        "catalog": 54,
+        "screened_apps": 40,
+        "focus": 23
+      }
+    },
+    "source_batches": 128,
+    "received": 1392,
+    "rejected": {
+      "empty": 3,
+      "newer": 1
+    },
+    "retained_by_stream": {
+      "announcement": 256,
+      "english": 574,
+      "listing": 32,
+      "schinese": 526
+    },
+    "notes_by_kind": {
+      "attribution": 4,
+      "change": 49,
+      "reaction": 60,
+      "report": 14
+    },
+    "cited_source_versions": 111,
+    "distinct_notes_in_studies": 75,
+    "distinct_games_in_studies": 32,
+    "new_fetch_checks": 9,
+    "new_fetch_marks": {
+      "verified": 10
+    },
+    "editorial_exclusions": {
+      "marketing": 4,
+      "unclear": 6,
+      "repeat": 3,
+      "unsafe": 1
+    },
+    "topic_edits": 42,
+    "role_edits": 20,
+    "by_topic": {
+      "draft": {
+        "catalog_cues": 250,
+        "leads": 75,
+        "lead_apps": 75,
+        "focus_apps": 20,
+        "changes": 6,
+        "player_notes": 20,
+        "studies": 3
+      },
+      "draw": {
+        "catalog_cues": 165,
+        "leads": 38,
+        "lead_apps": 38,
+        "focus_apps": 19,
+        "changes": 7,
+        "player_notes": 19,
+        "studies": 6
+      },
+      "synergy": {
+        "catalog_cues": 786,
+        "leads": 68,
+        "lead_apps": 68,
+        "focus_apps": 22,
+        "changes": 18,
+        "player_notes": 17,
+        "studies": 8
+      },
+      "economy": {
+        "catalog_cues": 628,
+        "leads": 157,
+        "lead_apps": 157,
+        "focus_apps": 18,
+        "changes": 15,
+        "player_notes": 14,
+        "studies": 6
+      },
+      "agency": {
+        "catalog_cues": 440,
+        "leads": 118,
+        "lead_apps": 118,
+        "focus_apps": 18,
+        "changes": 10,
+        "player_notes": 15,
+        "studies": 8
+      },
+      "scaling": {
+        "catalog_cues": 761,
+        "leads": 71,
+        "lead_apps": 71,
+        "focus_apps": 19,
+        "changes": 9,
+        "player_notes": 16,
+        "studies": 3
+      },
+      "clarity": {
+        "catalog_cues": 111,
+        "leads": 27,
+        "lead_apps": 27,
+        "focus_apps": 14,
+        "changes": 11,
+        "player_notes": 5,
+        "studies": 5
+      },
+      "loss": {
+        "catalog_cues": 798,
+        "leads": 56,
+        "lead_apps": 56,
+        "focus_apps": 18,
+        "changes": 9,
+        "player_notes": 12,
+        "studies": 3
+      },
+      "variety": {
+        "catalog_cues": 847,
+        "leads": 45,
+        "lead_apps": 45,
+        "focus_apps": 20,
+        "changes": 6,
+        "player_notes": 25,
+        "studies": 5
+      },
+      "position": {
+        "catalog_cues": 445,
+        "leads": 62,
+        "lead_apps": 62,
+        "focus_apps": 13,
+        "changes": 6,
+        "player_notes": 15,
+        "studies": 3
+      }
+    }
+  }
+}

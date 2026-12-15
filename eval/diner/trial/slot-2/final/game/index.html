@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Midnight Noodle Club</title>
+<style>
+*{box-sizing:border-box}
+:root{--cream:#ffefc6;--ink:#251c1a;--red:#b1321d;--jade:#116656;--gold:#ffc767;--dark:#14252a;--line:#d38c44;--serif:Georgia,'DejaVu Serif',serif;--unit:min(1vh,0.61vw);--cardH:29.5vh;--cardW:min(24vh,15.2vw)}
+body{margin:0;background:#171612;color:var(--cream);font: bold clamp(13px,2vh,22px)/1.3 'Trebuchet MS','DejaVu Sans',sans-serif;user-select:none}
+h1,h2,h3,p{margin:0}
+button{font:inherit;line-height:1.15;cursor:pointer;touch-action:manipulation;padding:0;color:inherit;border:0;background:none;-webkit-tap-highlight-color:transparent;transition:transform .14s,filter .18s}
+button:focus-visible{outline:3px solid #5dfce3;outline-offset:3px;z-index:10}
+button:active:not(:disabled){transform:scale(.95)}
+button:disabled{cursor:default;opacity:.52}
+svg{display:block;overflow:visible}
+.symbol{width:1.4em;height:1.4em;vertical-align:middle;flex-shrink:0}
+#game{isolation:isolate;position:relative;width:100vw;height:100vh;overflow:hidden}
+.sky,.wood,.rain,.shade{position:absolute;pointer-events:none;z-index:-1}
+.sky,.wood{background-image:url("assets/scene.png");left:50%;transform:translateX(-50%);width:max(100%,110vh)}
+.sky{height:86%;top:-10%;background-size:100% 100%}
+.wood{height:52%;bottom:0;background-position:center bottom;background-size:100% 311%}
+.shade{inset:0;background:linear-gradient(#12050377,transparent 18%,transparent 47%,#36120708 52%,#3210086b 72%,#1b0a07a1),radial-gradient(ellipse at center,transparent 55%,#1209094a)}
+.rain{inset:9% 11% 52%;overflow:hidden;mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent)}
+.rain i{position:absolute;height:12%;width:1px;background:linear-gradient(transparent,#effbff94);animation:rain 1.3s linear infinite;opacity:.6}
+@keyframes rain{from{transform:translate(0,-12vh) rotate(5deg)}to{transform:translate(-5vh,44vh) rotate(5deg)}}
+header{display:flex;align-items:center;justify-content:space-between;position:absolute;inset:0 2vw auto;height:10.5%;z-index:4}
+.brand{display:flex;align-items:center;gap:1vw}
+.brand svg{width:min(5vw,8.3vh);height:auto;filter:drop-shadow(1px 3px 2px #180802)}
+h1{font:900 min(2.25vw,4.3vh)/1.09 var(--serif);letter-spacing:-.05em;color:#fff4d0;text-shadow:0 3px 0 #411308,0 1px 6px #100404,1px 0 7px #100404}
+.tools{display:flex;align-items:center;gap:.65vw}
+.round,.darkbtn{border-radius:50%;background:linear-gradient(#24373a,#0e1d22);box-shadow:0 3px 0 #311207,0 4px 7px #24100b77,inset 0 0 0 2px #151513;border:1.7px solid #dfa55d;display:flex;align-items:center;justify-content:center}
+.round{width:min(6.5vh,4vw);aspect-ratio:1;font-size:min(2.35vh,1.65vw)}
+.goal{position:absolute;top:1.8%;left:50%;transform:translateX(-50%);text-align:center;z-index:2;display:flex;align-items:center;gap:1.2vw;white-space:nowrap;border:2px solid #daa35f;background:linear-gradient(#20363b,#101f23);padding:1.2vh 1.6vw;box-shadow:0 3px #421906,0 6px 9px #15060966,inset 0 0 0 3px #122327,inset 0 0 0 4px #f2c5884a;border-radius:16px}
+.shift{text-transform:uppercase;letter-spacing:.1em;color:#ffce7c;font-size:min(1.1vw,1.92vh);display:grid;gap:.15vh;justify-items:center}
+.shift b{font-size:1.35em;letter-spacing:0;color:#fff2cb}
+.goal h2{font:900 min(1.82vw,3.05vh)/1.2 var(--serif);letter-spacing:-.04em}
+.goal>div+div{border-left:1px solid #e19d4a77;padding-left:1.2vw}
+.plays{display:flex;justify-content:center;align-items:center;gap:.55vw;margin-top:.5vh;font-size:min(1.17vw,2.1vh);color:#ffda8d}
+.flames{display:flex;gap:.12em}
+.flames svg{width:1em;height:1.2em;filter:drop-shadow(0 0 4px #ff69047a)}
+.flames .spent{filter:grayscale(1);opacity:.27}
+.play{position:absolute;inset:0}
+.seat{position:absolute;top:0;height:100%;width:50%}
+.seat.right{right:0}
+.cat{position:absolute;width:min(43vh,24vw);aspect-ratio:1;background-image:url("assets/hero.png");background-size:200% 200%;bottom:49.4%;filter:drop-shadow(0 5px 2px #37140499);animation:breathe 4.4s ease-in-out infinite;transform-origin:50% 95%}
+.seat.left .cat,.seat.left .dish{left:70%;translate:-50% 0}
+.seat.right .cat,.seat.right .dish{left:30%;translate:-50% 0}
+.c1{background-position:100% 0}.c2{background-position:0 100%}.c3{background-position:100% 100%}
+.right .cat{animation-delay:-2s}
+@keyframes breathe{50%{transform:scaleY(.985) rotate(.65deg)}}
+@keyframes nod{30%{transform:translateY(-5%) rotate(-3deg)}67%{transform:translateY(1%) rotate(1deg)}}
+.cat.happy{animation:nod .5s ease,breathe 4s .55s infinite}
+.heart{position:absolute;top:5%;right:4%;font-size:5vh;color:#fd5445;text-shadow:0 2px #8d2414,0 0 5px #ffe595;animation:float 1.9s ease-in-out infinite;-webkit-text-stroke:1.3px #ffde9c}
+@keyframes float{50%{transform:translateY(-20%) rotate(8deg)}}
+.bubble,.paper{background:radial-gradient(ellipse at 42% 30%,#fff9de,#ffedc4 76%,#f7d597);box-shadow:0 4px 0 #762f17,0 7px 11px #24120988,inset 0 0 0 3px #fff3cc,inset 0 0 0 4px #c679386b;color:var(--ink);border:2px solid #592610}
+.bubble{position:absolute;top:28%;translate:0 -50%;width:42.5%;padding:2.8vh .88vw 1.9vh;border-radius:22px;text-align:center}
+.left .bubble{right:56.3%}.right .bubble{left:56.3%}
+.bubble:after{content:'';position:absolute;top:46%;width:1.52vw;height:1.7vw;background:#ffefc7;clip-path:polygon(0 0,100% 75%,0 100%);left:99%}
+.right .bubble:after{left:auto;right:99%;transform:scaleX(-1)}
+.tag{position:absolute;display:flex;align-items:center;justify-content:center;gap:.48em;top:0;left:50%;translate:-50% -50%;border:2px solid #ffdc95;border-radius:18px 5px 18px 5px;background:linear-gradient(#cf4224,#991e13);padding:.42vh 1.35vw;color:#fff3cc;font:900 min(1.56vw,2.85vh) var(--serif);box-shadow:0 2px 0 #812713,0 3px 4px #39120655;white-space:nowrap}
+.right .tag{background:linear-gradient(#157463,#094538)}
+.tag svg{color:#ffdc95;width:1em;height:1em}
+.quote{font: bold min(1.12vw,2vh)/1.3 var(--serif);letter-spacing:-.035em;min-height:1.3em}
+.order{display:flex;align-items:start;justify-content:space-around;gap:.3vw}
+.bubble .order{margin-top:1.3vh}
+.step{flex:1;max-width:24%;display:flex;flex-direction:column;align-items:center;gap:.6vh;position:relative;font-size:min(.88vw,1.64vh);letter-spacing:-.055em;white-space:nowrap}
+.art{background-image:url("assets/cards.png");background-size:300% 200%;background-position:var(--x) var(--y);display:block;position:relative}
+.step .art{border-radius:50%;width:84%;aspect-ratio:1;box-shadow:0 0 0 1.5px #683a20,0 3px 1px #9c552a77}
+.step.next{color:#ac2616}
+.next .art{box-shadow:0 0 0 2px #fff4cb,0 0 0 5px #c5381e,0 4px 4px #57100688}
+.done .art:after{position:absolute;inset:0;background:#105944bf;color:#fff6df;content:'✓';display:grid;place-items:center;font-size:2.25em;border-radius:50%}
+.done{color:#176959}
+.five .step{font-size:min(.79vw,1.45vh)}
+.dish{position:absolute;width:min(23vh,14.5vw);top:44%;filter:drop-shadow(0 5px 3px #431b0ebb)}
+.dish svg{width:100%;height:auto}
+.steam{animation:steam 2.6s ease-out infinite;stroke:#fff4cf;fill:none;stroke-width:3;stroke-linecap:round}
+@keyframes steam{0%{opacity:0;transform:translate(0,10px)}40%{opacity:.75}100%{opacity:0;transform:translate(4px,-11px)}}
+.bump{animation:bump .42s}
+@keyframes bump{40%{transform:translateY(-6px) scale(1.04)}}
+.ladle{position:absolute;left:50%;top:45.7%;translate:-50% -50%;text-align:center;display:flex;flex-direction:column;align-items:center;width:14vw;color:#fff1c7;text-shadow:0 2px #32140a;font-size:min(2vh,1.2vw)}
+.spoon{width:min(11vw,16vh);position:relative;filter:drop-shadow(1px 4px 2px #130c04b3)}
+.spoon>svg{width:100%;height:auto}
+.spoon .art{position:absolute;left:15%;bottom:9%;width:47%;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 2px #fed782;transform:scaleY(.82)}
+.spoon .art+.art{left:39%;bottom:19%;width:34%}
+.ladleName{border-radius:15px;color:#ffe8b7;background:#201712ed;padding:.45em .9em;box-shadow:0 2px 3px #33130a88;border:1px solid #db9850;margin-top:.2vh}
+.ladleName small{display:block;text-transform:uppercase;letter-spacing:.15em;font-size:.76em;color:var(--gold)}
+.hint{position:absolute;left:50%;translate:-50% -50%;top:63.1%;display:flex;align-items:center;text-align:center;justify-content:center;background:linear-gradient(90deg,transparent,#2d130df7 7% 93%,transparent);padding:.65vh 4.8vw;white-space:nowrap;gap:.7em;text-shadow:0 1px #261004;font-size:min(1.32vw,2.22vh)}
+.hint b{color:#ffcc6f}
+.hint:before,.hint:after{content:'✦';color:var(--gold)}
+.hand{display:flex;gap:min(1.25vw,2.1vh);position:absolute;bottom:2.5%;left:50%;translate:-50% 0;align-items:center;justify-content:center}
+.card{height:var(--cardH);width:var(--cardW);padding:1.2vh .78vh 1.05vh;border-radius:1.75vh;box-shadow:0 3px 0 #e09f5c,0 5px 0 #713015,0 8px 11px #1d0b08aa,inset 0 0 0 3px #ffeab6,inset 0 0 0 4.5px #ad642b91;display:flex;flex-direction:column;align-items:center;position:relative;transform:rotate(var(--tilt));border:2px solid #4b1e11}
+.card:nth-child(1){--tilt:-3deg}.card:nth-child(2){--tilt:-1deg;top:-.8vh}.card:nth-child(3){--tilt:1deg;top:-.8vh}.card:nth-child(4){--tilt:3deg}
+.picture{display:flex;width:95%;height:60%;border-radius:1vh;overflow:hidden;border:2px solid #682e18;position:relative}
+.picture .art{width:100%;background-size:300% 200%}
+.picture.dual .art{background-size:510% 200%}
+.picture.dual .art+.art{border-left:2px solid #fff0bc}
+.key{display:grid;place-items:center;background:#261713;color:#ffd996;position:absolute;left:-.38em;top:-.38em;height:1.85em;width:1.85em;font-size:min(1.85vh,1.18vw);border-radius:50%;border:2px solid #ffd984;box-shadow:0 2px 2px #3c190f88}
+.card h3{font:900 min(2.8vh,1.63vw)/1.06 var(--serif);letter-spacing:-.055em;flex:1;display:grid;place-items:center}
+.card.paired h3{font-size:min(2.06vh,1.29vw)}
+.effect{min-height:17%;width:95%;display:flex;align-items:center;justify-content:center;gap:.34em;border-radius:.75vh;font-size:min(1.87vh,1.13vw);background:#e6ca96;color:#603617;letter-spacing:-.035em;box-shadow:inset 0 1px 3px #88360040}
+.effect.good{background:linear-gradient(#177663,#095342);color:#fff5cf;box-shadow:0 2px 0 #052c27}
+.effect.prep{color:#fff7d7;background:linear-gradient(#38648e,#213d66);box-shadow:0 2px 0 #14213e}
+.effect.bad{background:#a72c19;color:#fff2c2}
+.effect.split{flex-direction:column;gap:0;line-height:1.08;font-size:min(1.76vh,1.04vw)}
+.effect svg{height:1.15em;width:1.15em}
+.card.useful{border-color:#ffe7a9;box-shadow:0 3px 0 #e09f5c,0 6px 0 #713015,0 8px 11px #1d0b08aa,inset 0 0 0 2px #f5dfaa,inset 0 0 0 4px #a86325,0 0 16px #ffa532a6}
+.card.new{animation:deal .3s ease-out}
+@keyframes deal{from{transform:translate(6%,-10%) rotate(6deg);filter:brightness(1.6)}}
+.deck,.actions{bottom:17%;translate:-50% 50%;position:absolute;display:flex;align-items:center;flex-direction:column}
+.deck{left:calc(50% - var(--cardW)*2.58 - 4vw);gap:1.6vh;font-size:min(2.23vh,1.36vw);text-shadow:0 2px 3px #1c0804}
+.back{position:relative;display:grid;place-items:center;height:min(15vh,10.6vw);aspect-ratio:.74;border:3px solid #ffda93;outline:2px solid #6b2f18;border-radius:1vh;background:repeating-radial-gradient(circle at 50% 50%,transparent 0 6px,#f79f443b 6px 7px),#912516;box-shadow:inset 0 0 0 3px #ac351c,inset 0 0 0 4px #e7ad60,0 3px #6e361b,0 5px #ffe3a3,0 7px #793011,0 10px #edbf7d,0 14px 8px #441e0e;transform:rotate(-7deg)}
+.back svg{width:85%}
+.actions{left:calc(50% + var(--cardW)*2.58 + 3vw);gap:1.35vh;width:min(13vw,20vh)}
+.darkbtn,.primary{display:flex;align-items:center;justify-content:center;gap:.52em;border-radius:1.55vh;font-weight:bold;padding:.65em .86em}
+.primary{background:linear-gradient(#ce4a27,#a82b16);border:2px solid #ffda8f;color:#fff3d4;box-shadow:0 3px #662110,0 5px 8px #381b1466}
+.actions button{width:100%;font-size:min(1.24vw,2.25vh);padding:.82em .25em}
+.actions small{display:block;font-size:.73em;color:#ffcf81;margin-top:.25em}
+@media(hover:hover){
+button:hover:not(:disabled){filter:brightness(1.15)}
+.card:hover{transform:translateY(-1.5vh) rotate(0);filter:brightness(1.04)!important}
+}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.cat{width:min(40vh,24vw)}
+.goal{padding:.9vh 1.2vw}
+.goal h2{font-size:min(1.68vw,2.95vh)}
+.goal>div+div{padding-left:1vw}
+.left .bubble{right:54.7%}.right .bubble{left:54.7%}
+.effect.both{white-space:pre-wrap;font-size:min(1.67vh,1.02vw)}
+.step{min-width:0}
+.step .art{width:80%}
+@media(max-aspect-ratio: 8/5) and (min-aspect-ratio: 6/5){
+  .card{height:min(29vh,21vw)}
+  .hand{bottom:16%;translate:-50% 50%}
+  .deck{left:7.6vw}.actions{left:91.5vw}
+  .step .art{width:78%}
+}
+@media(max-aspect-ratio: 6/5){
+  :root{--cardW:min(23vw,19vh);--cardH:min(22vh,38vw)}
+  .sky{height:61%;top:-6%;width:max(100%,83vh)}
+  .wood{height:65%;width:100%;background-size:auto 311%}
+  header{height:7.4%}
+  .brand svg{width:min(9vw,5.6vh)}
+  .tools{gap:1vw}
+  h1{font-size:min(4.45vw,3.1vh)}
+  .round{width:min(9.5vw,5.6vh);font-size:min(3.55vw,2.4vh)}
+  .goal{top:7.8%;height:6.5vh;padding:.6vh 2.6vw;gap:2vw;border-radius:10px;border-width:1px}
+  .goal>div+div{display:flex;align-items:center;gap:2vw;padding-left:2vw}
+  .goal h2{font-size:min(4.15vw,2.5vh)}
+  .shift{font-size:min(2.35vw,1.6vh);line-height:1.05}
+  .plays{flex-direction:column-reverse;margin:0;gap:0;font-size:min(3.1vw,2vh);line-height:1.05}
+  .flames{font-size:.8em}
+  .seat:is(.left,.right) .cat,.seat:is(.left,.right) .dish{left:50%}
+  .cat{width:min(40vw,22.3vh);bottom:63.6%}
+  .dish{top:32.2%;width:min(24vw,14vh)}
+  .seat:is(.left,.right) .bubble{translate:-50% -50%;left:50%;right:auto;width:97%;top:49.5%;padding:1.6vh .95vw 1.15vh;border-radius:12px}
+  .bubble:after{display:none}
+  .tag{font-size:min(3.8vw,2.1vh);padding:.25vh 2vw}
+  .quote{font-size:min(3vw,1.72vh)}
+  .bubble .order{margin-top:1vh;gap:0}
+  .step .art{width:min(81%,5.2vh)}
+  .step.next .art{box-shadow:0 0 0 1px #fff4cb,0 0 0 3px #c5381e}
+  .step span{display:none}
+  .step{font-size:1.48vh}
+  .heart{font-size:3vh}
+  .ladle{top:31%;width:25%;font-size:min(3.3vw,1.8vh)}
+  .ladleName{padding:.35em .53em;line-height:1.1;border-radius:7px}
+  .spoon{width:min(15vw,9vh)}
+  .hint{top:61%;width:100%;padding:.4vh 2vw;background:#25150eda;white-space:normal;font-size:min(3.28vw,1.88vh);line-height:1.25;letter-spacing:-.025em}
+  .hint:before,.hint:after{display:none}
+  .hand{bottom:22%;translate:-50% 50%;gap:min(1.2vw,1.2vh)}
+  .card,.card:nth-child(n){--tilt:0deg;top:0;padding:.8vw;border-radius:1.25vh;justify-content:space-between}
+  .picture{width:100%;height:50%;border-width:1px}
+  .key,.effect svg{display:none}
+  .card h3{font-size:min(4.09vw,2.36vh);letter-spacing:-.06em}
+  .card.paired h3{font-size:min(3.3vw,1.85vh)}
+  .effect,.effect.both,.effect.split{font-size:min(3.1vw,1.82vh);width:100%;white-space:normal;line-height:1.16;min-height:21%;letter-spacing:-.055em}
+  .deck,.actions{bottom:5.5%;height:7.2%;gap:2vw;translate:none;flex-direction:row;transform:translateY(50%)}
+  .deck{left:4vw;font-size:min(3.6vw,2.1vh)}
+  .back{height:min(8vw,4.9vh);border-width:1px;box-shadow:0 2px #66361b,0 5px #ffe3a3,0 7px #793011}
+  .actions{left:auto;right:2vw;width:65%}
+  .actions button{font-size:min(3.5vw,2vh);height:100%;padding:.1em;gap:.34em}
+  .actions small{margin-top:0;font-size:.78em}
+}
+@media(max-aspect-ratio: 6/5) and (min-aspect-ratio: 4/5){
+  .card,.card:nth-child(n){padding:.55vh}
+  .seat:is(.left,.right) .bubble{width:85%;padding:1.7vh .8vw 1vh}
+  .step span{display:block;font-size:1.36vh}
+  .step .art{width:min(74%,4.4vh)}
+}
+.row,.offers,.pairArt,.lineup{display:flex;align-items:center;justify-content:center}
+.row{gap:1em}
+.row button{color:var(--cream);min-height:40px}
+.reward .dish{display:none}
+.reward .cat{bottom:51%}
+.upgrade,.receipt,.panel{text-align:center}
+.upgrade{position:absolute;top:48%;width:100%;height:52%;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;background:linear-gradient(#200c0899,#1c0a05a6);text-shadow:0 2px 4px #351107}
+.upgrade h2,.receipt h2,.panel h2{font:900 min(4vh,3.35vw)/1.15 var(--serif);letter-spacing:-.045em}
+.upgrade p{font-size:min(2.1vh,1.58vw);color:#ffde9a}
+.offers{gap:min(2.4vw,3vh);width:98%;margin:1vh 0}
+.offer{border-radius:1.85vh;width:min(26vw,32vh);height:26vh;display:flex;align-items:center;justify-content:space-evenly;flex-direction:column;padding:.65vh .75vw}
+.pairArt{gap:.45em;width:100%;color:#b33a1b}
+.pairArt .art{width:min(10vh,9vw);aspect-ratio:1;border:2px solid #763319;border-radius:14%;box-shadow:0 2px 0 #da955b}
+.offer h3{font:900 min(2.5vh,1.9vw)/1.18 var(--serif);letter-spacing:-.03em}
+.offer h3 span{display:block;font-size:.88em;color:#8a3319}
+.choose{font-size:min(2vh,1.62vw);background:var(--jade);color:#fff1c3;border-radius:1vh;width:90%;padding:.45em}
+.upgrade .row button{font-size:min(2vh,1.8vw);min-height:0}
+.ending{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.lineup{height:35vh;align-items:end}
+.lineup .cat{position:relative;width:min(23.5vw,30vh);bottom:-2vh}
+.receipt,.panel{position:relative;border-radius:2.5vh;width:min(92%,75vh);padding:3.5vh 3vh;font-size:clamp(13px,2.16vh,20px)}
+.receipt p,.panel p{margin:1.05em auto;line-height:1.42;font-weight:500}
+.stats{font-size:.92em;color:#963319;padding:.8em 0;margin:1.45em auto;border-block:1px dashed #99442588}
+.veil{position:absolute;z-index:20;inset:0;background:#0e0e11a6;display:grid;place-items:center}
+.panel{max-height:95vh;overflow:auto}
+.panel p{text-align:left}
+.panel h2,.receipt h2{color:#802b18;font-size:min(4vh,6vw)}
+.panel b{color:#88301c}
+.panel .close{position:absolute;top:1.3vh;right:1.2vh;width:clamp(30px,5vh,48px);font-size:min(2vh,4vw);color:var(--cream)}
+.keys{border-top:1px dashed #82371399;padding-top:1em;font-size:.84em}
+.collection{display:grid;grid-template-columns:repeat(3,1fr);font-size:.8em;gap:3vh 1.1vw;margin:3vh 0}
+.collection .pairArt{gap:.1em;margin-bottom:.75em}
+.collection .art{width:min(42%,10vh)}
+@media(max-aspect-ratio:6/5){
+  .reward .cat{bottom:63%}
+  .reward .seat:is(.left,.right) .bubble{top:44.7%}
+  .reward .goal h2{font-size:min(3.65vw,2.1vh)}
+  .reward .goal>div+div{display:block}
+  .reward .plays{margin-top:.1em}
+  .reward .seat .quote{display:none}
+  .reward .bubble .order{margin-top:.7vh}
+  .upgrade{top:51.5%;height:48.5%;padding:0 1vw}
+  .upgrade h2{font-size:min(5.8vw,3vh)}
+  .upgrade p{font-size:min(3.8vw,1.9vh);max-width:92%}
+  .offers{gap:1.5vw}
+  .offer{width:min(31.1vw,25vh);height:min(23vh,42vw);padding:1vw}
+  .offer .pairArt{gap:.1em}
+  .pairArt .art{width:min(11.45vw,9vh);border-width:1px}
+  .offer h3{font-size:min(4.55vw,2.42vh)}
+  .choose{width:95%;padding:.6em .1em;font-size:min(3.5vw,1.86vh)}
+  .row,.upgrade .row button{font-size:min(3.6vw,2.12vh)}
+  .upgrade .row button{min-height:6.2vh}
+  .lineup{height:25vh}
+  .lineup .cat{width:min(25vw,26vh)}
+  .panel,.receipt{padding:3.6vh 4vw}
+}
+@media(prefers-reduced-motion: reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rain{display:none}}
+.actions button{font-size:min(1.1vw,2.03vh)}
+.actions small{font-size:.84em}
+.cooking .spoon .art{animation:bump .38s ease}
+.splash{position:absolute;left:70%;top:42%;translate:0 -50%;color:#fff3b8;text-shadow:0 2px 0 #3e1709,1px 2px 4px #481318;font-size:min(2.3vw,3.8vh);animation:splash .95s ease-out forwards;pointer-events:none;opacity:0}
+.right .splash{left:30%}
+@keyframes splash{0%{opacity:0;transform:translateY(1vh) scale(.7)}20%,55%{opacity:1}100%{opacity:0;transform:translateY(-7vh) scale(1.08)}}
+@media(max-aspect-ratio:6/5){
+  .actions button{font-size:min(3.35vw,2vh)}
+  .actions small{font-size:.87em}
+  .actions .symbol{width:1.12em}
+  .key{display:grid;top:-.46em;left:-.29em;font-size:min(3vw,1.75vh);border-width:1px}
+  .splash,.right .splash{font-size:2.7vh;left:43%;top:31%}
+  .effect.both{white-space:pre-line}
+}
+/* Keep completed orders legible at the smallest tile size. */
+.done .art:after{content:"";background:#0e4f3bd6}
+.done .art:before{content:"";position:absolute;z-index:1;left:25%;top:30%;width:43%;height:21%;border:solid #fff3ce;border-width:0 0 max(2px,.35vh) max(2px,.35vh);transform:rotate(-45deg)}
+@media(max-aspect-ratio:6/5){
+  .card{height:var(--cardH)}
+  .splash,.right .splash{left:64%;top:34%;font-size:2.3vh}
+  .hint{font-size:min(3.38vw,1.85vh)}
+  .step .art{max-width:90%}
+  .offer h3 span{font-size:.82em}
+  .card h3{font-size:min(3.9vw,2.36vh)}
+}
+</style>
+</head>
+<body>
+<main id="game"></main>
+<script id="rules">
+'use strict';
+const food = ['Noodles','Broth','Egg','Fish cake','Scallion','Chili'];
+const cats = ['Miso','Pepper','Yuki','Pip'];
+const limits = [7,7,6];
+const copy = data => JSON.parse(JSON.stringify(data));
+const cardName = card => card.map(i=>food[i]).join(' + ');
+function createKitchen(seed=733) {
+  let random = seed >>> 0;
+  function shuffle(list) {
+    const a = list.slice();
+    for (let i=a.length-1;i>0;i--) {
+      random = (Math.imul(random,1664525)+1013904223)>>>0;
+      const j = Math.floor((random/4294967296)*(i+1));
+      [a[i],a[j]]=[a[j],a[i]];
+    }
+    return a;
+  }
+  const all = [0,1,2,3,4,5];
+  // Recipes share different ingredients at different points. Shuffle the
+  // ingredients themselves as well as which two recipes appear together.
+  const layouts = [
+    [
+      [[0,2,1,4],[2,0,3,5]],
+      [[0,1,3,5],[2,1,4,3]],
+      [[0,1,2,3],[2,0,4,5]]
+    ],[
+      [[0,1,2,4,5],[1,3,2,5,0]],
+      [[0,2,4,3,1],[1,0,3,5,2]],
+      [[0,1,3,2,5],[1,2,4,3,0]]
+    ],[
+      [[0,1,2,3,5],[2,0,4,3,5]],
+      [[0,1,3,2,5],[2,3,0,4,5]],
+      [[0,2,3,1,5],[2,1,4,3,5]]
+    ]
+  ];
+  const menu = layouts.map((patterns,i)=>{
+    const keys = shuffle([0,2,3,5,1,4]);
+    const pair = patterns[Math.floor(random / 4294967296 * patterns.length)];
+    const orders = pair.map(line=>line.map(k=>keys[k]));
+    const queue = i===0 ? [0,2,1,3,4,5].map(k=>keys[k]) :
+      [...orders.map(line=>line[0]),...shuffle(all.filter(id=>!orders.some(line=>line[0]===id)))];
+    return {orders,queue,guests:i===0?[0,1]:i===1?[2,3]:shuffle([0,1]).slice(0,1).concat(shuffle([2,3])[0])};
+  });
+  let s = {stage:1,deck:all.map(i=>[i]),served:0};
+  let turn = 1, undo = null;
+  function start() {
+    const {orders,queue,guests} = menu[s.stage-1];
+    s = {phase:'play',stage:s.stage,deck:s.deck,served:s.served,orders,guests,
+      queue:queue.slice(),progress:[0,0],ladle:null,plays:limits[s.stage-1],
+      opener:null,refresh:true,undoLeft:true,reason:'',last:null};
+    undo = null;
+  }
+  start();
+  function draft(previous=[]) {
+    const next = menu[s.stage].orders;
+    const pool = shuffle(all.filter(i=>s.deck[i].length===1));
+    pool.sort((a,b)=>Number(previous.some(c=>c[0]===a))-Number(previous.some(c=>c[0]===b)));
+    // The first ingredient of this shift inspires a pair for the next.
+    if (!previous.length) {
+      const lead = pool.find(id=>next.some(row=>row[row.indexOf(s.opener)-1]===id));
+      pool.unshift(...pool.splice(pool.indexOf(lead??pool.find(id=>id!==s.opener)),1));
+    }
+    return pool.slice(0,3).map((id,index)=>{
+      const choices = shuffle(all.filter(i=>i!==id && !previous.some(c=>c[0]===id && c[1]===i)));
+      const pair = choices.find(i=>next.some(order=>order.some((x,k)=>x===id && order[k+1]===i)));
+      if (!previous.length && index===0 && id!==s.opener) return [id,s.opener];
+      return [id,pair??choices[0]];
+    });
+  }
+  // A card sweeps both bowls, then the old ladle gets one last pass.
+  function forecast(id, progress=s.progress, ladle=s.ladle, plays=s.plays) {
+    const after = progress.slice();
+    const sweep = ingredients => {
+      for (const ingredient of ingredients) {
+        s.orders.forEach((order,i)=>{ if (order[after[i]]===ingredient) after[i]++; });
+      }
+    };
+    sweep(s.deck[id]);
+    const direct = after.slice();
+    if (ladle!==null) sweep(s.deck[ladle]);
+    const gain = after.map((n,i)=>n-progress[i]);
+    const echo = after.map((n,i)=>n-direct[i]);
+    const full = after.map((n,i)=>n===s.orders[i].length);
+    const clear = full.every(Boolean);
+    const danger = s.stage===3 && full.some(Boolean) && !clear ? 'split' :
+      plays===1 && !clear ? 'empty':'';
+    return {after,gain,echo,clear,danger};
+  }
+  // A blank play can set up an extra match. Only consider follow-ups
+  // already visible in the hand, using the same sweeps as a real cook.
+  function previewHand(hand) {
+    const previews={};
+    for (const id of hand) {
+      const p=previews[id]=forecast(id);
+      p.setups=[];
+      if (p.danger || p.clear || p.gain.some(Boolean)) continue;
+      for (const next of hand) {
+        if (next===id) continue;
+        const follow=forecast(next,p.after,id,s.plays-1);
+        if (follow.danger || !follow.echo.some(Boolean)) continue;
+        p.setups.push({next,echo:follow.echo,after:follow.after});
+      }
+    }
+    return previews;
+  }
+  function refreshQueue() {
+    // Keep the two cards nearest the front of either order.
+    function distance(id) {
+      return Math.min(...s.orders.map((row,i)=>{
+        const k = row.slice(s.progress[i]).findIndex(x=>s.deck[id].includes(x));
+        return k<0 ? 99:k;
+      }));
+    }
+    const hand=s.queue.slice(0,4).sort((a,b)=>distance(a)-distance(b));
+    return [...hand.slice(0,2),...s.queue.slice(4),...hand.slice(2)];
+  }
+  function moves() {
+    if (s.phase==='reward') return [...s.offers.map(c=>'pair'+c[0]),...(s.reroll?['reroll']:[])];
+    if (s.phase!=='play') return [];
+    return [...s.queue.slice(0,4).map(id=>'cook'+id),...(s.refresh?['refresh']:[]),...(undo?['undo']:[])];
+  }
+  function act(action) {
+    if (!moves().includes(action)) return false;
+    turn++;
+    const id=Number(action.slice(-1));
+    if (s.phase==='reward') {
+      if (action==='reroll') {
+        s.offers = draft(s.offers);
+        s.reroll = false;
+      } else {
+        s.deck[id] = s.offers.find(c=>c[0]===id);
+        s.stage++;
+        start();
+      }
+      return true;
+    }
+    if (action==='undo') {
+      s=undo;
+      undo=null;
+      s.undoLeft=false;
+      return true;
+    }
+    undo = s.undoLeft ? copy(s) : null;
+    if (action==='refresh') {
+      s.queue=refreshQueue();
+      s.refresh=false;
+      s.last={refresh:true};
+      return true;
+    }
+    const result=forecast(id);
+    if (s.opener===null) s.opener=id;
+    s.last={id,ladle:s.ladle,gain:result.gain,echo:result.echo};
+    s.served+=result.after.filter((n,i)=>n===s.orders[i].length && n!==s.progress[i]).length;
+    s.progress=result.after;
+    s.plays--;
+    s.ladle=id;
+    s.queue.push(...s.queue.splice(s.queue.indexOf(id),1));
+    if (result.danger) {
+      s.phase='lost';
+      s.reason=result.danger;
+    } else if (result.clear) {
+      s.phase=s.stage===3?'won':'reward';
+      if (s.phase==='reward') {
+        s.offers=draft();
+        s.reroll=true;
+      }
+    }
+    if(s.phase!=='play') undo=null;
+    return true;
+  }
+  function state() {
+    const {queue,undoLeft,refresh,reroll,...visible}=s;
+    const actions=moves(), hand=queue.slice(0,4), play=s.phase==='play', reward=s.phase==='reward';
+    const names=s.guests.map(i=>cats[i]);
+    const status=s.orders.map((line,i)=>names[i]+' '+s.progress[i]+'/'+line.length+
+      (line[s.progress[i]]===undefined?' served':', next '+food[line[s.progress[i]]])).join('. ');
+    const previews=play?previewHand(hand):{};
+    const stock=s.ladle===null?'empty':cardName(s.deck[s.ladle]);
+    const goal=s.stage===3?'Finish both bowls on the same play':'Finish both bowls';
+    const options=hand.map(id=>cardName(s.deck[id])).join(', ');
+    const note=play?counterNote({hand,previews,names,canUndo:!!undo,...visible}):'';
+    const summary='Shift '+s.stage+' of 3. '+(play ?
+      goal+' with '+s.plays+(s.plays===1?' play':' plays')+' left. '+status+'. Ladle: '+stock+'. Cook '+options+'.'+
+        (refresh?' One free refresh.':'')+(undo?' Undo available.':'')+' '+note :
+      reward ? 'Both served. Choose a lasting pair for shift '+(s.stage+1)+': '+s.offers.map(cardName).join(', ')+'.'+(reroll?' One free reroll.':'') :
+      s.phase==='won'?'All six bowls served across three shifts.':
+      (s.reason==='split'?'One bowl went out too early. ':'No plays left. ')+status+'.');
+    return copy({...visible,turn,actions,hand:play?hand:[],names,goal,previews,note,refresh:play&&refresh,
+      swapOut:play&&refresh?refreshQueue().slice(4).sort():[],
+      undo:!!undo,reroll:reward&&reroll,summary,
+      ...(reward?{nextOrders:menu[s.stage].orders,nextGuests:menu[s.stage].guests}:{})});
+  }
+  return {act,state};
+}
+function recipient(names,echo) {
+  return echo.every(Boolean)?'both cats':names[echo.findIndex(Boolean)];
+}
+function ladleBonus(orders,{after,echo}) {
+  const i=echo.findIndex(Boolean);
+  if(echo.every(Boolean)) return 'an extra scoop';
+  return orders[i].slice(after[i]-echo[i],after[i]).map(x=>food[x]).join(' and ');
+}
+function counterNote(s) {
+  const {hand,previews,names,deck,orders,ladle,progress,last}=s;
+  if (ladle===null && s.stage===1)
+    return 'Match orders left to right. Each card costs one play and repeats for free after the next.';
+  const echoCard=hand.find(id=>!previews[id].danger && previews[id].echo.some(Boolean));
+  const prepCard=hand.find(id=>previews[id].setups.length);
+  if (echoCard!==undefined) {
+    const p=previews[echoCard];
+    return cardName(deck[echoCard])+' also adds '+ladleBonus(orders,p)+' from the ladle for '+recipient(names,p.echo)+'.';
+  }
+  if (last?.gain?.every(n=>n===0) && s.canUndo)
+    return 'No match this time. Undo will return the card and restore your play.';
+  if (prepCard!==undefined) {
+    const plan=previews[prepCard].setups[0];
+    return 'If you prep '+cardName(deck[prepCard])+', '+cardName(deck[plan.next])+' also adds '+ladleBonus(orders,plan)+' for '+recipient(names,plan.echo)+'.';
+  }
+  if (s.stage===3 && orders.every((o,i)=>progress[i]===o.length-1))
+    return 'Both cats are ready for '+food[orders[0].at(-1)]+'. Finish both bowls on one play.';
+  if (s.stage===3 && orders.some((o,i)=>progress[i]===o.length-1)) {
+    const i=orders.findIndex((o,k)=>progress[k]<o.length-1);
+    return names[i]+' still needs '+orders[i].slice(progress[i]).map(x=>food[x]).join(' → ')+'. Finish together.';
+  }
+  return ladle===null?'Match orders left to right. The ladle repeats your card after the next one.':
+    'Match orders left to right. Play a card, then the ladle repeats '+cardName(deck[ladle])+' for free.';
+}
+</script>
+<script id="view">
+const root = document.getElementById('game');
+const requested = new URLSearchParams(location.search).get('seed');
+let seed = requested===null ? 733 : Number(requested)>>>0;
+let kitchen=createKitchen(seed), muted=true, sound, dialog='', returnTo;
+const icons={
+  sound:'<path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/>',
+  mute:'<path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/>',
+  undo:'<path d="M3 10h11a6 6 0 0 1 0 12H9M9 4l-6 6 6 6"/>',
+  restart:'<path d="M4 10a8.4 8.4 0 1 1 .9 7M4 4v6h6"/>',
+  help:'<path d="M7 8a5 5 0 1 1 8 4q-3 1.5-3 4M12 20v.4" stroke-width="3"/>',
+  refresh:'<path d="M3 10a9 9 0 0 1 16-4l2 3m0-6v6h-6M21 14a9 9 0 0 1-16 4l-2-3m0 6v-6h6"/>',
+  close:'<path d="M5 5l14 14M5 19 19 5"/>',
+  deck:'<path d="M3 6l9-4 9 4-9 4zM3 12l9 4 9-4M3 18l9 4 9-4"/>',
+  paw:'<g fill="currentColor" stroke="none"><ellipse cx="4" cy="10" rx="2.6" ry="3.4" transform="rotate(-24 4 10)"/><ellipse cx="9" cy="5.5" rx="2.5" ry="3.6"/><ellipse cx="15.4" cy="5.5" rx="2.5" ry="3.6"/><ellipse cx="20.5" cy="10" rx="2.6" ry="3.4" transform="rotate(24 20.5 10)"/><path d="M5 17Q12 5 19 17Q22 24 14 22Q12 21 10 22Q2 24 5 17"/></g>',
+  flame:'<path d="M11 1q1 6-6 10C-3 22 15 28 20 18q3-6-1-10l-2 4q1-8-6-11" fill="#f35522" stroke="#ffbb4b" stroke-width="1.3"/><path d="M11 11Q3 22 12 22Q19 22 11 11" fill="#ffdc64" stroke="none"/>',
+  ladle:'<path d="M13 14 21 3M3 12q3 14 13 6z" stroke-width="3"/>'
+};
+const icon=k=>'<svg aria-hidden="true" class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+icons[k]+'</svg>';
+const logo=`<svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#ffe5a4" stroke-width="3" stroke-linecap="round" fill="none">
+<path d="M18 26Q10 21 17 16Q22 12 18 7M29 23Q22 18 29 13Q34 9 30 4M38 27L57 5M45 27L62 11"/>
+<path d="M24 54h17v5H24zM5 28Q8 53 32 55Q55 53 59 28Z" fill="#c43019" stroke-linejoin="round"/>
+<path d="M7 35h50M15 41q17 13 34 0" stroke-width="2.4"/>
+</g></svg>`;
+function art(id,cls='') {
+  return '<i class="art '+cls+'" aria-hidden="true" style="--x:'+((id%3)*50)+'%;--y:'+(id<3?0:100)+'%"></i>';
+}
+function dish(list,id,hit) {
+  const egg='<g transform="rotate(-26)" stroke="#93491b" stroke-width="1.5"><ellipse rx="15" ry="19" fill="#fff0b6"/><circle cy="3" r="10" fill="#fb960f"/><path d="M-7 2Q-4-6 2-4" fill="none" stroke="#ffe896" stroke-width="3"/></g>';
+  const swirl='<g><circle r="15" stroke="#f7d1a6" stroke-width="3" fill="#fff5d4"/><path d="M-10 4C-10-15 15-8 9 4S-6 6-4 1Q-2-3 2 1" stroke="#e9585e" stroke-width="3.7" fill="none"/></g>';
+  const green='<g stroke="#1c5926" stroke-width="2" fill="#96c53b">'+[[0,0],[-12,-6],[12,5],[17,-7],[-5,8]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="5.8" ry="3.6"/>`).join('')+'</g>';
+  const chili='<path d="M-17-7Q-8 14 19 9Q4 5-7-12Z" fill="#ec3c14" stroke="#95211b" stroke-width="2"/><path d="M-19-6l10-6-8-3" fill="none" stroke="#69982a" stroke-width="4"/>';
+  const noodles='<g fill="none" stroke-linecap="round" stroke="#fbd468" stroke-width="3">'+[0,1,2,3,4,5].map(i=>`<path d="M-32 ${i*4-9}q11 -10 22 -2t21 0t22 -1"/>`).join('')+'</g>';
+  const topping=['','',egg,swirl,green,chili];
+  const filled=list.length>0;
+  return `<div class="dish ${hit?'bump':''}" aria-hidden="true"><svg viewBox="0 0 180 106">
+  <defs><linearGradient id="glaze${id}"><stop stop-color="#ab6947"/><stop offset=".32" stop-color="#ffdda1"/><stop offset=".62" stop-color="#fff2c7"/><stop offset="1" stop-color="#ca8556"/></linearGradient></defs>
+  <g stroke="#411c17" stroke-width="3"><path d="M67 85h46v13q-24 7-46 0z" fill="#a72c16"/>
+  <path d="M9 30Q17 94 90 94Q163 94 171 30Z" fill="url(#glaze${id})"/>
+  <ellipse cx="90" cy="31" rx="82" ry="24" fill="#ffe6af"/>
+  <ellipse cx="90" cy="31" rx="74" ry="18" fill="${filled?'#ac4510':'#c68350'}" stroke="#923717" stroke-width="2"/></g>
+  <ellipse cx="90" cy="35" rx="67" ry="14" fill="${list.includes(1)?'#f1790e':filled?'#dc8e29':'#f7c989'}"/>
+  ${list.includes(0)?'<g transform="translate(85 30)">'+noodles+'</g>':''}
+  ${list.filter(x=>x>1).map((x,i)=>`<g transform="translate(${[58,119,90,143][i]} ${[26,29,35,25][i]}) scale(1,.86)">${topping[x]}</g>`).join('')}
+  <path d="M13 43Q90 77 167 43M25 65Q90 97 155 65" stroke="#ba301b" stroke-width="4" fill="none"/>
+  <path d="M18 52Q90 86 162 52" stroke="#ba301b" stroke-width="7" stroke-dasharray="8 4" fill="none"/>
+  <circle cx="90" cy="72" r="13" fill="#b12917" stroke="#ffd584" stroke-width="2"/>
+  <g transform="translate(81 63) scale(.75)" style="color:#ffdfa0">${icons.paw}</g>
+  <g class="steam"><path d="M68 7q-8-7 0-15t0-14M91 1q-9-7 0-14t0-13M112 8q-8-7 0-14"/></g>
+  </svg></div>`;
+}
+const quotes=[
+  ['Fuel for the ferry!','Smells like home!','Full steam ahead!','Ready to set sail!'],
+  ['My usual, please.','A fine start.','Just as I remember.','Worth the walk.'],
+  ['Warm my paws?','Oh, that aroma!','I feel toasty!','Purrfectly cozy!'],
+  ['I ran here in the rain!','My whiskers tingle!','Is it ready yet?','Rain? What rain?']
+];
+function row(order,n=0,live=true) {
+  return `<div class="order ${order.length>4?'five':''}">${order.map((id,k)=>
+    `<div class="step ${k<n?'done':live&&k===n?'next':''}" aria-label="${food[id]}${k<n?', added':live&&k===n?', next':''}">${art(id)}<span>${food[id]}</span></div>`).join('')}</div>`;
+}
+function seat(s,i,animate) {
+  const order=s.orders[i], n=s.progress[i], guest=s.guests[i], full=n===order.length;
+  const hit=animate && s.last?.gain?.[i];
+  const waiting=s.stage===3 && n===order.length-1;
+  const otherReady=s.progress[1-i]===s.orders[1-i].length-1;
+  const quote=waiting?(otherReady?'Together, please!':'I’ll wait for '+s.names[1-i]+'!'):
+    full?quotes[guest][3]:s.last?.echo?.[i]?'An extra scoop!':s.last?.gain?.every(x=>!x)?'Saving that for me?':s.stage===3&&!n?'Together, please!':quotes[guest][!n?0:n<3?1:2];
+  return `<div class="seat ${i?'right':'left'}">
+    <div class="cat c${guest} ${hit?'happy':''}">${full||s.last?.echo?.[i]?'<span class="heart">♥</span>':''}</div>
+    <div class="bubble"><div class="tag">${icon('paw')}${s.names[i]}</div>
+    <div class="quote">${quote}</div>${row(order,n)}</div>
+    ${dish(order.slice(0,n),i,hit)}
+    ${hit?'<div class="splash">✦ +'+hit+'</div>':''}</div>`;
+}
+function ladle(s) {
+  const card=s.deck[s.ladle];
+  return `<div class="ladle">
+  <div class="spoon">
+  <svg viewBox="0 0 128 107" aria-hidden="true">
+  <path d="M51 63L109 6Q124-4 124 12L69 78Z" stroke="#371612" stroke-width="4" fill="#de8234"/>
+  <path d="M57 60L112 8" stroke="#ffce72" stroke-width="4" stroke-linecap="round"/>
+  <path d="M8 66C7 115 91 115 91 66" stroke="#32100c" stroke-width="4" fill="#9f3c18"/>
+  <ellipse cx="49" cy="66" rx="42" ry="28" stroke="#311410" stroke-width="3" fill="#fcaa4f"/>
+  <ellipse cx="49" cy="66" rx="34" ry="21" fill="#7e3013" stroke="#ffcb68" stroke-width="2"/>
+  <path d="M26 73Q49 53 72 73Q49 92 26 73" fill="#a04a18"/></svg>
+  ${card?card.map(x=>art(x)).join(''):''}</div>
+  <div class="ladleName">${card?'<small>Ladle</small>'+cardName(card):'Empty ladle'}</div></div>`;
+}
+function card(s,id,k,animate) {
+  const c=s.deck[id], p=s.previews[id], [a,b]=p.gain, useful=a+b>0;
+  const outcome=p.gain.map((n,i)=>n?s.names[i]+' +'+n:'').filter(Boolean).join('  ');
+  const setup=p.setups[0], split=p.danger==='split';
+  const effect=split?'<span>Too early!</span><span>Lose run</span>':p.danger?'Lose run':
+    p.clear?'Serve both':setup?'Prep for '+recipient(s.names,setup.echo):
+    a===b&&a?'Both +'+a:outcome||'Ladle only';
+  const description=p.gain.map((n,i)=>n?'Add '+s.orders[i].slice(s.progress[i],p.after[i]).map(x=>food[x]).join(' and ')+' for '+s.names[i]+'. ':'').join('');
+  const follow=p.setups.map(plan=>' Play '+cardName(s.deck[plan.next])+' next for an extra match from the ladle for '+recipient(s.names,plan.echo)+'.').join('');
+  const risk=split?' One bowl finishes too early. You lose the run.':p.danger?' You run out of plays and lose.':'';
+  const label='Cook '+cardName(c)+' for 1 play. '+(description||'No matches now. ')+'Fill the ladle with '+cardName(c)+'.'+follow+risk+(p.clear?' Serve both bowls.':'');
+  return `<button class="card paper ${useful?'useful':''} ${animate&&k===3?'new':''} ${c.length>1?'paired':''}" data-action="cook${id}" aria-label="${label}">
+    <span class="picture ${c.length>1?'dual':''}">${c.map(x=>art(x)).join('')}</span>
+    <span class="key">${k+1}</span>
+    <h3>${cardName(c)}</h3>
+    <span class="effect ${p.danger?'bad':setup?'prep':useful?'good':''} ${split?'split':a&&b&&a!==b?'both':''}">
+    ${p.danger?'':a&&b&&a!==b?'':icon(useful&&!p.echo.some(Boolean)?'paw':'ladle')}${effect}</span></button>`;
+}
+function buttonAction(legal,id,label) {
+  return legal?' data-action="'+id+'" aria-label="'+label+'"':' disabled';
+}
+function counter(s,animate) {
+  const outgoing=s.hand.filter(id=>s.swapOut.includes(id));
+  const positions=outgoing.map(id=>s.hand.indexOf(id)+1).join(' & ');
+  const hint=s.note.replace(/left to right|Undo|Finish together|one play|prep [^,]+|from the ladle/g,'<b>$&</b>');
+
+  return `<div class="play ${animate?'cooking':''}">${seat(s,0,animate)}${seat(s,1,animate)}${ladle(s)}
+    <div class="hint"><span>${hint}</span></div>
+    <button class="deck" data-ui="deck" aria-label="Inspect your deck of six cards"><span class="back">${logo}</span><span>Deck · 6</span></button>
+    <div class="hand">${s.hand.map((id,k)=>card(s,id,k,animate)).join('')}</div>
+    <div class="actions">
+      <button class="darkbtn"${buttonAction(s.refresh,'refresh','Replace '+outgoing.map(id=>cardName(s.deck[id])).join(' and ')+' with the two outside your hand for free. Once per shift.')}>
+      ${icon('refresh')}<span>Free refresh<small>${s.refresh?'Replace '+positions:'Used'}</small></span></button>
+      <button class="darkbtn"${buttonAction(s.undo,'undo','Undo the last move and restore its cost, once per shift.')}>
+      ${icon('undo')}Undo</button>
+    </div></div>`;
+}
+function header(s) {
+  const round=(id,name,symbol=id)=>`<button class="round" data-ui="${id}" title="${name}" aria-label="${name}">${icon(symbol)}</button>`;
+  return `<header><div class="brand">${logo}<h1>Midnight Noodle Club</h1></div>
+    <div class="tools">${round('sound',muted?'Turn on sound':'Mute sound',muted?'mute':'sound')}${round('help','How to play')}${round('restart','Restart or change seed')}</div></header>
+    ${s.phase==='play'?`<div class="goal"><div class="shift">Shift <b>${s.stage} / 3</b></div><div>
+    <h2>${s.stage===3?'Finish on the same play':s.goal}</h2>
+    <div class="plays"><span class="flames">${Array.from({length:limits[s.stage-1]},(_,i)=>'<i class="'+(i<s.plays?'':'spent')+'">'+icon('flame')+'</i>').join('')}</span>
+    ${s.plays} ${s.plays===1?'play':'plays'} left</div></div></div>`:''}`;
+}
+const backdrop='<div class="sky"></div><div class="wood"></div><div class="rain">'+Array.from({length:64},(_,i)=>'<i style="left:'+i*37%100+'%;animation-delay:-'+(i*13%63)/14+'s;animation-duration:'+(1+i%8/10)+'s"></i>').join('')+'</div><div class="shade"></div>';
+root.innerHTML=backdrop+'<div id="screen"></div><div id="overlay"></div><div class="sr" aria-live="polite"></div>';
+const screenView=document.getElementById('screen');
+function render(animate=false) {
+  const s=kitchen.state();
+  screenView.innerHTML=header(s)+(s.phase==='play'?counter(s,animate):s.phase==='reward'?reward(s):terminal(s));
+  root.querySelector('.sr').textContent=s.summary;
+}
+function act(a){
+  if(!kitchen.act(a))return false;
+  const focusIndex=[...screenView.querySelectorAll('[data-action]')].indexOf(document.activeElement);
+  closePanel();
+  const s=kitchen.state();
+  const tones={lost:[294,220,147],won:[523,659,784,1047,1319],reward:[440,554,659,880]};
+  playSound(tones[s.phase] || (a.startsWith('cook') ? s.last.echo.some(Boolean)?[523,784,1047]:s.last.gain.some(Boolean)?[440,659]:[260] : [330,392]));
+  render(a.startsWith('cook'));
+  if(focusIndex>=0){
+    const moves=screenView.querySelectorAll('[data-action]');
+    (moves[Math.min(moves.length-1,focusIndex)]||screenView.querySelector('[data-ui="retry"]'))?.focus({preventScroll:true});
+  }
+  return true;
+}
+function closePanel(){
+  dialog='';
+  document.getElementById('overlay').innerHTML='';
+  screenView.inert=false;
+}
+function reset(n=733){seed=n>>>0;kitchen=createKitchen(seed);closePanel();render()}
+window.gameQA={state:()=>kitchen.state(),act,reset};
+document.addEventListener('click',event=>{
+  const button=event.target.closest('button');
+  if(!button){if(event.target.classList.contains('veil'))ui('close');return;}
+  if(button.dataset.action)act(button.dataset.action);
+  else if(button.dataset.ui)ui(button.dataset.ui);
+});
+render();
+function reward(s) {
+  const next={guests:s.nextGuests,names:s.nextGuests.map(i=>cats[i]),orders:s.nextOrders,progress:[0,0],stage:s.stage+1};
+  const options=s.offers.map(([a,b])=>
+    `<button class="paper offer" data-action="pair${a}" aria-label="Upgrade ${food[a]} to cook ${food[a]} then ${food[b]} for one play. Free. Start shift ${s.stage+1}.">
+    <div class="pairArt">${art(a)}<b>+</b>${art(b)}</div>
+    <h3>${food[a]} <span>then ${food[b]}</span></h3>
+    <div class="choose">Upgrade</div></button>`).join('');
+  return `<div class="reward">
+    <div class="goal"><div class="shift">Shift <b>${s.stage} ✓</b></div><div><h2>Both bowls served!</h2><div class="plays">${s.stage===2?'Next, finish on the same play':'Next up · '+next.names.join(' and ')}</div></div></div>
+    ${seat(next,0,false)}${seat(next,1,false)}
+    <div class="upgrade"><h2>Pick a pair for your deck</h2>
+    <p>Add a second ingredient to one card. Both cook in order for one play.</p>
+    <div class="offers">${options}</div>
+    <div class="row"><button class="darkbtn" data-ui="deck">${icon('deck')} Deck</button>
+    <button class="darkbtn"${buttonAction(s.reroll,'reroll','Replace all three pairs once for free.')}>
+    ${icon('refresh')}${s.reroll?'New pairs · Free':'Reroll used'}</button></div></div></div>`;
+}
+function terminal(s) {
+  const won=s.phase==='won', early=s.reason==='split';
+  const title=won?'Six bowls by midnight':early?'One bowl too soon':'The last flame went out';
+  const remaining=s.orders.map((o,i)=>o.length-s.progress[i]);
+  const needed=s.orders.map((order,i)=>order[s.progress[i]]);
+  const missed=needed[0]!==undefined && needed[0]===needed[1];
+  const why=won?'The rain lets up. All four regulars promise to come back tomorrow.':
+    early?s.names[remaining[0]===0?0:1]+' finished first. The last two bowls must go out on the same play.':
+    missed?'Both cats still wanted '+food[needed[0]]+'. Your last play was '+cardName(s.deck[s.last.id])+'.':
+    'You ran out of plays. Try lining up the same ingredient for both cats.';
+  return `<div class="ending"><div class="lineup">${(won?[0,1,2,3]:s.guests).map(i=>'<div class="cat c'+i+'">'+(won?'<span class="heart">♥</span>':'')+'</div>').join('')}</div>
+  <div class="paper receipt"><h2>${title}</h2><p>${why}</p>
+  <div class="stats">Shift ${s.stage} of 3 &nbsp; · &nbsp; ${s.served} of 6 served &nbsp; · &nbsp; Seed ${seed}</div>
+  <div class="row"><button class="darkbtn" data-ui="retry">Replay seed</button>
+  <button class="primary" data-ui="new">New night</button></div></div></div>`;
+}
+function playSound(notes) {
+  if(muted || !window.AudioContext)return;
+  try {
+    sound ||= new AudioContext();
+    if(sound.state==='suspended')sound.resume();
+    notes.forEach((note,i)=>{
+      const start=sound.currentTime+i*.085;
+      const gain=sound.createGain(),tone=sound.createOscillator();
+      tone.frequency.value=note;
+      tone.type='sine';
+      gain.gain.setValueAtTime(.001,start);
+      gain.gain.exponentialRampToValueAtTime(.105,start+.018);
+      gain.gain.exponentialRampToValueAtTime(.001,start+.38);
+      tone.connect(gain).connect(sound.destination);
+      tone.start(start);
+      tone.stop(start+.4);
+    });
+  } catch { muted=true; }
+}
+function ui(id) {
+  if(id==='close'){closePanel();returnTo?.focus();return}
+  if(id==='retry'){reset(seed);return}
+  if(id==='new'){reset((seed+1)>>>0);return}
+  if(id==='sound'){
+    muted=!muted;
+    playSound([523,659,784]);
+    render();
+    screenView.querySelector('[data-ui="sound"]').focus();
+    return;
+  }
+  returnTo=screenView.querySelector('[data-ui="'+id+'"]');
+  dialog=id;
+  const s=kitchen.state();
+  const panels={
+    restart:['Start over?',`<p>Replay seed ${seed} or try a new night with different orders and cards.</p>
+    <div class="row"><button class="darkbtn" data-ui="retry">Replay seed</button><button class="primary" data-ui="new">New night</button></div>`],
+    deck:['Your six cards',`<p>Played cards go to the back of the deck. Each pair cooks in order, even in the ladle.</p>
+    <div class="collection">${s.deck.map(c=>'<div><div class="pairArt">'+c.map(id=>art(id)).join('')+'</div>'+cardName(c)+'</div>').join('')}</div>
+    <small>Seed ${seed}</small>`],
+    help:['How to play',`<p><b>Cook from left to right.</b> Each play costs one flame. The red rings show what comes next. One card can feed both cats.</p>
+    <p><b>Watch the ladle.</b> After your card cooks, the last card cooks again for free. A blue Prep card makes no match now, but can add one after another card in your hand.</p>
+    <p><b>Plan ahead.</b> The numbers count matches, including the ladle. Each shift gives you one free refresh and one undo. Use them before the shift ends.</p>
+    <p><b>Serve six bowls.</b> Finish both orders before the flames run out. Your first card inspires a free upgrade choice between shifts. In shift 3, both bowls must finish on the same play.</p>
+    <p class="keys">1–4 Cook or pick a pair · R Refresh · U Undo · D Deck · M Sound · ? Help · Esc Close</p>`]
+  };
+  const [title,body]=panels[id];
+  screenView.inert=true;
+  document.getElementById('overlay').innerHTML=`<div class="veil"><section class="paper panel" role="dialog" aria-modal="true" aria-label="${title}">
+  <button class="round close" aria-label="Close" data-ui="close">${icon('close')}</button><h2>${title}</h2>${body}</section></div>`;
+  document.querySelector('.close').focus();
+}
+document.addEventListener('keydown',event=>{
+  if(event.altKey||event.ctrlKey||event.metaKey||event.repeat)return;
+  const key=event.key.toLowerCase();
+  if(dialog){
+    if(key==='escape')ui('close');
+    if(key==='tab'){
+      const buttons=[...document.querySelectorAll('#overlay button')];
+      const next=(buttons.indexOf(document.activeElement)+(event.shiftKey?-1:1)+buttons.length)%buttons.length;
+      event.preventDefault();
+      buttons[next].focus();
+    }
+    return;
+  }
+  const ids={d:'deck','?':'help',h:'help',m:'sound'};
+  if(Object.hasOwn(ids,key)){ui(ids[key]);return}
+  const s=kitchen.state();
+  const actions=s.actions.filter(a=>a.startsWith('cook')||a.startsWith('pair'));
+  const selected=key==='r'?(s.phase==='reward'?'reroll':'refresh'):key==='u'?'undo':actions[Number(key)-1];
+  if(selected)act(selected);
+});
+</script>
+</body>
+</html>

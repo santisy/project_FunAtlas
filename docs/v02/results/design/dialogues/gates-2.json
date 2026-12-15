@@ -1,0 +1,70 @@
+{
+  "request": {
+    "question": "That adds too much overhead. I cannot add any cards, rewards or UI. The only things I can change are the placement of gates and which of the next two gates are visible. What would you change now?",
+    "new_project": false
+  },
+  "response": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Gates are placed so each visible pair differs in leg length and in what follows the gate, and only the next two gates are shown.",
+      "behavior": "The player commits to a gate before seeing the third, choosing between a shorter leg and a longer leg with different downstream spacing.",
+      "experience": "The road feels like a sequence of small committed choices rather than empty travel.",
+      "alternative": "Players may simply pick the shorter leg every time if the downstream difference is not legible from the two-gate preview."
+    },
+    "answer": "Use the two-gate preview as the whole decision. Place gates so the visible pair always differs in one leg length and one hazard or checkpoint spacing, and hide the third gate until the first is passed. The ride then asks a small committed choice every leg without new cards or UI.",
+    "revision": "Dropped the route-card idea because it added cards and UI, and moved the decision entirely into gate placement plus two-gate visibility.",
+    "references": [],
+    "experiment": {
+      "change": "On one route, place gates so the visible pair always differs in leg length and downstream spacing, and compare against the current even spacing.",
+      "observe": "Count how often players pick the longer leg across all gate decisions in a session, and note whether they hesitate or reverse at the gate.",
+      "reconsider": "If players pick the shorter leg in nearly every decision, the two-gate preview is not carrying a real tradeoff and placement needs a clearer downstream difference."
+    },
+    "question": "Can the two-gate preview show anything about what follows each gate, such as checkpoint spacing or hazard type, or only the gate positions themselves?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "Courier deckbuilder, four-minute sessions; playtest reports the road feels empty between checkpoints. Prior route-card idea is only a proposal, not a rule. New constraint: no added cards, rewards or UI; only gate placement and which of the next two gates are visible can change. Unresolved: how gate placement and two-gate visibility can create a meaningful ride decision.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Courier deckbuilder, four-minute sessions; playtest reports the road feels empty between checkpoints. Open question: what decision makes the ride itself matter? No mechanics proposed or confirmed yet. That adds too much overhead. I cannot add any cards, rewards or UI. The only things I can change are the placement of gates and which of the next two gates are visible. What would you change now?",
+      "roguelike deckbuilder route choice between encounters",
+      "visible upcoming nodes versus hidden path choice",
+      "gate placement pacing between checkpoints"
+    ],
+    "retrieved": [
+      "m2798690-1",
+      "tavern-patch01-b",
+      "hands-zh10-14",
+      "m2991450-1",
+      "spire-patch02-e",
+      "m919370-1",
+      "m2243070-1",
+      "grid-patch05-c",
+      "m5359260-1",
+      "alina-patch06-b"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "28a355589da32e118de10236c7e0b0b0eacbeb6eda948e07774384078a6e68b5",
+        "prompt_tokens": 579,
+        "completion_tokens": 116,
+        "cache_hits": 256,
+        "ms": 1026.759
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "049cd8df37ef874462de61c772e4f160d0a97adfdecc73e4b9aa70e4912ad7bd",
+        "prompt_tokens": 1428,
+        "completion_tokens": 342,
+        "cache_hits": 384,
+        "ms": 1831.083
+      }
+    ],
+    "source_correction": null
+  }
+}

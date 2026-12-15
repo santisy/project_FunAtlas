@@ -1,0 +1,77 @@
+{
+  "request": {
+    "question": "I'm balancing a free-action companion. What exactly happened to a Zoomlin after a free play in Wildfrost? Cite the version.",
+    "new_project": true
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "In Wildfrost 1.2.0, the supplied patch note says a Zoomlin that supplies a free play lets one card be played for free before the Zoomlin leaves. So the post-free-play behavior is departure after a single free play, not a repeatable waiver. The note does not specify whether the Zoomlin is consumed, discarded or otherwise removed, so that detail cannot be established from this evidence.",
+    "revision": null,
+    "references": [
+      {
+        "key": "wildfrost-patch01-d",
+        "excerpt": "one card can be played for free before the Zoomlin leaves",
+        "connection": "Directly states the post-free-play behavior and version. The limit is that the removal method is unspecified."
+      }
+    ],
+    "experiment": null,
+    "question": "Does your companion need to leave the deck permanently, or is returning to hand after one free play acceptable?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "Balancing a free-action companion in a roguelike deckbuilder. Unresolved: exact post-free-play behavior of a Zoomlin in Wildfrost, with patch version. No playtest data or quantities supplied; no rules confirmed.",
+    "sources": [
+      {
+        "key": "wildfrost-patch01-d",
+        "app": 1811990,
+        "game": "Wildfrost",
+        "kind": "change",
+        "statement": "When a Zoomlin supplies a free play, one card can be played for free before the Zoomlin leaves.",
+        "version": "1.2.0",
+        "limit": "No repeatable waiver is stated."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "I'm balancing a free-action companion. What exactly happened to a Zoomlin after a free play in Wildfrost? Cite the version.",
+      "Wildfrost Zoomlin free play patch notes version change",
+      "Wildfrost Zoomlin after free play consumed or retained",
+      "free action companion balance roguelike deckbuilder patch notes"
+    ],
+    "retrieved": [
+      "wildfrost-patch01-d",
+      "astrea-patch08-c",
+      "wildfrost-en18-4",
+      "backdraft-patch02-b",
+      "spire-en11-2",
+      "m1440350-1",
+      "fights-patch02-c",
+      "dice-zh13-3",
+      "m4417700-1",
+      "m1322100-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d99443941728169fe1d91cc288466a5cd81cd30af621f2ca498190a7a33bc111",
+        "prompt_tokens": 403,
+        "completion_tokens": 96,
+        "cache_hits": 256,
+        "ms": 1102.92
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "2d47cb127da0105ddeaaf7ba17c94db3d46c340ae67fe513f25dd6194f921fce",
+        "prompt_tokens": 1271,
+        "completion_tokens": 184,
+        "cache_hits": 384,
+        "ms": 1130.498
+      }
+    ],
+    "source_correction": null
+  }
+}

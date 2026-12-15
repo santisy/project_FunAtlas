@@ -1,0 +1,81 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"status\": \"proposal\",\n  \"mechanism\": {\n    \"rule\": \"Each card carries both cats' recipe icons and previews its right-neighbor swap before the tap.\",\n    \"behavior\": \"Player taps a card, sees the two assigned toppings and the swapped row, then plans the next tap.\",\n    \"experience\": \"The pairing feels tactile and the next assignment is readable before committing.\",\n    \"alternative\": \"Players may simply tap the card whose orange icon matches, ignoring the swap preview.\"\n  },\n  \"answer\": \"Put the recipe on each card as two slots: an orange icon and a charcoal icon, each showing the topping that cat needs. The row itself is the pairing: tapping a card assigns it to orange and its right neighbor to charcoal, then the two swap, so the next row visibly shows who gets what. To keep it predictable, show the swap result on the card before the tap (a small arrow or ghosted neighbor) and keep the row at four cards so the wrap is always one step.\",\n  \"revision\": null,\n  \"references\": [],\n  \"experiment\": {\n    \"change\": \"Show a pre-tap swap preview on each card versus no preview, same four-card row and five-play goal.\",\n    \"observe\": \"Count taps made after the first where the player pauses or re-reads the row before tapping, over total taps in a round.\",\n    \"reconsider\": \"If players still misassign the charcoal cat at similar counts with the preview, the preview is not carrying the pairing and the card layout needs rework.\"\n  },\n  \"question\": \"When a card is tapped, does the swap happen immediately or only after both cats are assigned?\",\n  \"edition\": \"5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52\",\n  \"turn\": 1,\n  \"memory\": \"Midnight Noodle Club: one live browser round, two cats sharing a ramen order. 4\u20136 clicks including specials, 3\u20135 illustrated ingredient cards per turn; no setup, timers, extra actions, undo, progression or hidden info. Rules and consequences must be visible at 320px. First click changes later options; every opening winnable, losses possible; 30\u201360 seconds. Proposal: four toppings in a row; tap one for orange cat and its right neighbor for charcoal cat, wrap at end, then swap those two; match pictured recipes in five plays. Unresolved: how to make the next pairing tactile and predictable without hard-to-anticipate outcomes.\",\n  \"sources\": [],\n  \"calculation\": null,\n  \"searches\": [\n    \"Midnight Noodle Club. One live browser round, two cats sharing a ramen order. Exactly 4\u20136 clicks including specials, 3\u20135 illustrated ingredient cards each turn. No setup, timers, extra actions, undo, progression How can a single tap that serves both cats also rearrange the next pairing without making outcomes hard to anticipate? Considering four toppings in a row: tap one for the orange cat and its right neighbor for the charcoal cat, wrap at the end, then swap those two. Match each cat\u2019s pictured recipe in five plays. What should be on each card so the next pairing is tactile and predictable?\",\n    \"tap two adjacent cards swap next pairing predictability\",\n    \"visible consequence preview card selection roguelike deckbuilder\",\n    \"deterministic card order swap versus random draw player experience\"\n  ],\n  \"retrieved\": [\n    \"vault-patch06-v3-04\",\n    \"sushiamo-patch02-v3-11\",\n    \"m801210-1\",\n    \"hungry-en03-v3-10\",\n    \"sushi-patch04-v3-00\",\n    \"backpack-patch01-v3-01\",\n    \"m2054770-1\",\n    \"m2013080-1\",\n    \"ring-en01-2\",\n    \"m2294160-1\"\n  ],\n  \"receipts\": [\n    {\n      \"stage\": \"understand\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"1a5ddb326e46e35f9c06e45a33339657f6ab93c0b669834667be0c1c93f99c8f\",\n      \"prompt_tokens\": 555,\n      \"completion_tokens\": 191,\n      \"cache_hits\": 128,\n      \"ms\": 1956.415\n    },\n    {\n      \"stage\": \"answer\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"186b024b77524c44df324e574715aa29b5186dd16d5a9a64148ddd259b0892c7\",\n      \"prompt_tokens\": 1922,\n      \"completion_tokens\": 321,\n      \"cache_hits\": 768,\n      \"ms\": 4624.22\n    }\n  ],\n  \"source_correction\": null,\n  \"transfer_questions\": true,\n  \"citation_mode\": \"record\",\n  \"payment\": null\n}"
+    }
+  ],
+  "structuredContent": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Each card carries both cats' recipe icons and previews its right-neighbor swap before the tap.",
+      "behavior": "Player taps a card, sees the two assigned toppings and the swapped row, then plans the next tap.",
+      "experience": "The pairing feels tactile and the next assignment is readable before committing.",
+      "alternative": "Players may simply tap the card whose orange icon matches, ignoring the swap preview."
+    },
+    "answer": "Put the recipe on each card as two slots: an orange icon and a charcoal icon, each showing the topping that cat needs. The row itself is the pairing: tapping a card assigns it to orange and its right neighbor to charcoal, then the two swap, so the next row visibly shows who gets what. To keep it predictable, show the swap result on the card before the tap (a small arrow or ghosted neighbor) and keep the row at four cards so the wrap is always one step.",
+    "revision": null,
+    "references": [],
+    "experiment": {
+      "change": "Show a pre-tap swap preview on each card versus no preview, same four-card row and five-play goal.",
+      "observe": "Count taps made after the first where the player pauses or re-reads the row before tapping, over total taps in a round.",
+      "reconsider": "If players still misassign the charcoal cat at similar counts with the preview, the preview is not carrying the pairing and the card layout needs rework."
+    },
+    "question": "When a card is tapped, does the swap happen immediately or only after both cats are assigned?",
+    "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+    "turn": 1,
+    "memory": "Midnight Noodle Club: one live browser round, two cats sharing a ramen order. 4\u20136 clicks including specials, 3\u20135 illustrated ingredient cards per turn; no setup, timers, extra actions, undo, progression or hidden info. Rules and consequences must be visible at 320px. First click changes later options; every opening winnable, losses possible; 30\u201360 seconds. Proposal: four toppings in a row; tap one for orange cat and its right neighbor for charcoal cat, wrap at end, then swap those two; match pictured recipes in five plays. Unresolved: how to make the next pairing tactile and predictable without hard-to-anticipate outcomes.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Midnight Noodle Club. One live browser round, two cats sharing a ramen order. Exactly 4\u20136 clicks including specials, 3\u20135 illustrated ingredient cards each turn. No setup, timers, extra actions, undo, progression How can a single tap that serves both cats also rearrange the next pairing without making outcomes hard to anticipate? Considering four toppings in a row: tap one for the orange cat and its right neighbor for the charcoal cat, wrap at the end, then swap those two. Match each cat\u2019s pictured recipe in five plays. What should be on each card so the next pairing is tactile and predictable?",
+      "tap two adjacent cards swap next pairing predictability",
+      "visible consequence preview card selection roguelike deckbuilder",
+      "deterministic card order swap versus random draw player experience"
+    ],
+    "retrieved": [
+      "vault-patch06-v3-04",
+      "sushiamo-patch02-v3-11",
+      "m801210-1",
+      "hungry-en03-v3-10",
+      "sushi-patch04-v3-00",
+      "backpack-patch01-v3-01",
+      "m2054770-1",
+      "m2013080-1",
+      "ring-en01-2",
+      "m2294160-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "1a5ddb326e46e35f9c06e45a33339657f6ab93c0b669834667be0c1c93f99c8f",
+        "prompt_tokens": 555,
+        "completion_tokens": 191,
+        "cache_hits": 128,
+        "ms": 1956.415
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "186b024b77524c44df324e574715aa29b5186dd16d5a9a64148ddd259b0892c7",
+        "prompt_tokens": 1922,
+        "completion_tokens": 321,
+        "cache_hits": 768,
+        "ms": 4624.22
+      }
+    ],
+    "source_correction": null,
+    "transfer_questions": true,
+    "citation_mode": "record",
+    "payment": null
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.3.0"
+    }
+  }
+}

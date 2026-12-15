@@ -1,0 +1,57 @@
+{
+  "initial": {
+    "n": 453,
+    "apps": 248,
+    "states": {
+      "inferred": 66,
+      "invalid": 59,
+      "mismatch": 15,
+      "ok": 307,
+      "promotion": 1,
+      "skip": 4,
+      "unclear": 1
+    },
+    "accepted_apps": 197
+  },
+  "extra": {
+    "n": 949,
+    "apps": 949,
+    "states": {
+      "inferred": 156,
+      "invalid": 36,
+      "mismatch": 10,
+      "ok": 719,
+      "promotion": 8,
+      "skip": 18,
+      "unclear": 2
+    },
+    "accepted_apps": 719
+  },
+  "recovery": {
+    "n": 95,
+    "apps": 73,
+    "states": {
+      "inferred": 12,
+      "invalid": 5,
+      "ok": 69,
+      "skip": 9
+    },
+    "accepted_apps": 56
+  },
+  "combined": {
+    "n": 1402,
+    "apps": 1197,
+    "states": {
+      "inferred": 234,
+      "invalid": 5,
+      "mismatch": 25,
+      "ok": 1095,
+      "promotion": 9,
+      "skip": 31,
+      "unclear": 3
+    },
+    "accepted_apps": 970
+  },
+  "requests": 327,
+  "peak_cny": 0.71480792
+}

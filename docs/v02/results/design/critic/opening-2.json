@@ -1,0 +1,125 @@
+{
+  "request": {
+    "question": "For 10 cards, five drawn, three energy, two one-cost setup cards and two two-cost payoff cards, could a full hand still fail if order or earlier spending blocks the payoff?",
+    "new_project": false
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": {
+      "rule": "Setup must resolve before payoff, and energy spent earlier is gone",
+      "behavior": "Player draws payoff first or spends energy on another card, then cannot play the combo",
+      "experience": "Frustration at a hand that looked complete but was unusable",
+      "alternative": "Player simply misjudged the energy budget rather than being blocked by order"
+    },
+    "answer": "Yes. A full hand can still fail. The calculation shows 146 of 252 equally likely hands (58.0%) contain a setup and a payoff, and all 146 are payable at 3 energy. But that is a uniform baseline only: it does not model order or earlier spending. If order or spending on something else first blocks the payoff, the combo can fail even though the hand qualifies. The 58.0% is an upper bound on qualifying hands, not a guarantee. No playtest data exists yet; this remains a proposal-level analysis.",
+    "revision": "Held: the 146/252 baseline is an upper bound, and the new question is whether order or earlier spending can block a qualifying hand.",
+    "references": [
+      {
+        "key": "banners-zh02-2",
+        "excerpt": "unusable hands",
+        "connection": "Shows unusable hands can arise from deck composition, not only draw order. Limit: one player's attribution, not a measured rate."
+      }
+    ],
+    "experiment": {
+      "change": "Deal the same 146 qualifying hands twice: once with setup always before payoff, once with random order and a forced early spend",
+      "observe": "Count hands where the payoff is actually played within the turn, over the 146 qualifying hands",
+      "reconsider": "If random order and early spending still let the payoff resolve in nearly all 146 hands, order is not the blocker"
+    },
+    "question": "Can the player hold a drawn payoff in hand until the setup resolves, or must it be played the turn it is drawn?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "Undecided: guarantee an opening combo in a small deck so the player chooses between progress and protecting their light, versus leaving the opening hand random. No playtest data yet; both options remain proposals. New question: with 10 cards, 5 drawn, 3 energy, two 1-cost setup cards and two 2-cost payoff cards, can a full hand still fail if order or earlier spending blocks the payoff?",
+    "sources": [
+      {
+        "key": "banners-zh02-2",
+        "app": 1075740,
+        "game": "Banners of Ruin",
+        "kind": "attribution",
+        "statement": "The player attributed unusable hands to character-specific cards sharing a deck while hand size stayed constant as the team grew.",
+        "version": null,
+        "limit": "Test party size and card eligibility separately."
+      }
+    ],
+    "calculation": {
+      "spec": {
+        "sampling": "uniform_without_replacement",
+        "deck": 10,
+        "hand": 5,
+        "goal": "pair",
+        "a": 2,
+        "b": 2,
+        "flex": 0,
+        "cost_a": 1,
+        "cost_b": 2,
+        "cost_flex": 1,
+        "energy": 3,
+        "fixed": {
+          "a": 0,
+          "b": 0,
+          "flex": 0,
+          "other": 0
+        }
+      },
+      "equally_likely_hands": "252",
+      "available_hands": "146",
+      "payable_hands": "146",
+      "available": 0.5793650793650794,
+      "playable": 0.5793650793650794,
+      "blocked_by_cost": 0.0,
+      "missing": 0.42063492063492064,
+      "example_blocked": null,
+      "example_required_energy": null
+    },
+    "searches": [
+      "Undecided: guarantee an opening combo in a small deck so the player chooses between progress and protecting their light, versus leaving the opening hand random. No playtest data yet; both options remain proposals. For 10 cards, five drawn, three energy, two one-cost setup cards and two two-cost payoff cards, could a full hand still fail if order or earlier spending blocks the payoff?",
+      "opening hand combo consistency versus random draw in deckbuilders",
+      "energy sequencing setup payoff cards order of play",
+      "mulligan or guaranteed starter cards patch notes"
+    ],
+    "retrieved": [
+      "hellcard-patch03-b",
+      "m1419510-1",
+      "spire-en11-2",
+      "griftlands-patch06-a",
+      "m4939440-1",
+      "banners-zh02-2",
+      "pirates-patch04-a",
+      "spire-patch02-e",
+      "bayou-en07-36",
+      "m4802350-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "684480cdf376522185b9e23a529c5b1993fc684a96da53cdba1e8a32b0e9d226",
+        "prompt_tokens": 570,
+        "completion_tokens": 159,
+        "cache_hits": 256,
+        "ms": 902.507
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "045614e866adf41039d33f94ad2fd90a58170f2d877f734318e50e87aada90bb",
+        "prompt_tokens": 1583,
+        "completion_tokens": 381,
+        "cache_hits": 384,
+        "ms": 1840.439
+      },
+      {
+        "stage": "check",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "8585b4b118477bea211d61160b629fc4c1a39a317e46eb6a5ee614be5cf2101e",
+        "prompt_tokens": 648,
+        "completion_tokens": 153,
+        "cache_hits": 0,
+        "ms": 771.107
+      }
+    ],
+    "source_correction": "The answer asserts that drawing the payoff before its setup blocks the combo, but the supplied calculation only covers hand composition and cost, not draw order or sequencing."
+  }
+}

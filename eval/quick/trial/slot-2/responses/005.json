@@ -1,0 +1,111 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"status\": \"complete\",\n  \"build\": \"66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f\",\n  \"seed\": 733,\n  \"outcome\": \"lost\",\n  \"stage\": 1,\n  \"clicks\": 5,\n  \"replayed\": 5,\n  \"traceHash\": \"a65f79df37bb66a1fe0209348f744cc2ba6b69944c55fee7031fc9e32c061dd8\",\n  \"branch\": {\n    \"step\": 5,\n    \"before\": \"96d5947f662122508390f73aef37bad35df20eaee20e99fd00e406724f8c6295\",\n    \"screen\": \"Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. 1 left. Miso got Chili, Nori got Egg. Cards 2 and 3 swapped. Nori still needs Fish cake, Scallion. | Midnight Noodle Club Miso Nori Fill both orders! Pick a card for Miso. Nori gets the next card (4 \u2192 1). The two cards swap. Extras ar\",\n    \"observed\": {\n      \"action\": \"greens\",\n      \"label\": \"4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.\",\n      \"after\": \"3c1cd303094cd5929ab05ceadf62505c0ca266ef4ef1cf607c7ffa9948a544f8\",\n      \"screen\": \"No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Scallion. Replay\"\n    },\n    \"alternative\": {\n      \"action\": \"fish\",\n      \"label\": \"1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.\",\n      \"after\": \"ae49f272666200d6b37d22c848090527018a8edf0371adc6b0e3e57847eb219a\",\n      \"screen\": \"No plays left. Nori still needs Fish cake, Scallion. Miso got Fish cake, Nori got Egg. Cards 1 and 2 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Fish cake, Scallion. Replay\"\n    }\n  },\n  \"observations\": \"One automated run. 5 clicks. Last phase lost.\\nFinal screen No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nor\\nLast decision at step 5. Before: Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. 1 left. Miso got Chili, Nori got Egg. Cards 2 and 3 swapped. Nori still needs Fish cake, Scallion. | Midnight Noodle Club Miso Nori Fi\\nobserved control 4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.. After one click: No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Scallion. Replay\\nalternative control 1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.. After one click: No plays left. Nori still needs Fish cake, Scallion. Miso got Fish cake, Nori got Egg. Cards 1 and 2 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Fish cake, Scallion. Replay\",\n  \"feedback\": {\n    \"answer\": \"At step 5 both controls were legal and both ended with no plays left. Control 4 left Nori needing only Scallion; control 1 left Nori needing Fish cake and Scallion. That is a difference in the final state, not evidence that control 4 was better or that the loss was avoidable. The trace is partial, so earlier resource history and any other ending are unknown. Try one change: make the swap preview show which card each player receives after the swap, so the choice is visible before the click.\",\n    \"mechanism\": {\n      \"rule\": \"Show the post-swap card assignment in the step 5 choice preview.\",\n      \"behavior\": \"The player compares the two resulting Nori needs before clicking.\",\n      \"experience\": \"The choice may feel more legible rather than guessed.\",\n      \"alternative\": \"The player may still pick by habit or by the first listed order regardless of the preview.\"\n    },\n    \"experiment\": {\n      \"change\": \"In one build, add the post-swap assignment to the step 5 preview and compare the chosen control with the current build.\",\n      \"observe\": \"Count how many of the step 5 choices select the control that leaves Nori with fewer unmet items, over all step 5 decisions.\",\n      \"reconsider\": \"If choices do not change or players report the preview is ignored, drop the preview and inspect the swap rule instead.\"\n    },\n    \"references\": [],\n    \"sources\": [],\n    \"question\": \"At step 5, was the swap order fixed by the game or chosen by the player?\"\n  },\n  \"actions\": [\n    {\n      \"step\": 1,\n      \"action\": \"egg\",\n      \"label\": \"1. Give Egg to Miso and Fish cake to Nori, then swap cards 1 and 2.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 2,\n        \"phase\": \"play\"\n      }\n    },\n    {\n      \"step\": 2,\n      \"action\": \"greens\",\n      \"label\": \"3. Give Scallion to Miso and Chili to Nori, then swap cards 3 and 4.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 3,\n        \"phase\": \"play\"\n      }\n    },\n    {\n      \"step\": 3,\n      \"action\": \"egg\",\n      \"label\": \"2. Give Egg to Miso and Chili to Nori, then swap cards 2 and 3.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 4,\n        \"phase\": \"play\"\n      }\n    },\n    {\n      \"step\": 4,\n      \"action\": \"chili\",\n      \"label\": \"2. Give Chili to Miso and Egg to Nori, then swap cards 2 and 3.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 5,\n        \"phase\": \"play\"\n      }\n    },\n    {\n      \"step\": 5,\n      \"action\": \"greens\",\n      \"label\": \"4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 6,\n        \"phase\": \"lost\"\n      }\n    }\n  ]\n}"
+    }
+  ],
+  "structuredContent": {
+    "status": "complete",
+    "build": "66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f",
+    "seed": 733,
+    "outcome": "lost",
+    "stage": 1,
+    "clicks": 5,
+    "replayed": 5,
+    "traceHash": "a65f79df37bb66a1fe0209348f744cc2ba6b69944c55fee7031fc9e32c061dd8",
+    "branch": {
+      "step": 5,
+      "before": "96d5947f662122508390f73aef37bad35df20eaee20e99fd00e406724f8c6295",
+      "screen": "Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. 1 left. Miso got Chili, Nori got Egg. Cards 2 and 3 swapped. Nori still needs Fish cake, Scallion. | Midnight Noodle Club Miso Nori Fill both orders! Pick a card for Miso. Nori gets the next card (4 \u2192 1). The two cards swap. Extras ar",
+      "observed": {
+        "action": "greens",
+        "label": "4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.",
+        "after": "3c1cd303094cd5929ab05ceadf62505c0ca266ef4ef1cf607c7ffa9948a544f8",
+        "screen": "No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Scallion. Replay"
+      },
+      "alternative": {
+        "action": "fish",
+        "label": "1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.",
+        "after": "ae49f272666200d6b37d22c848090527018a8edf0371adc6b0e3e57847eb219a",
+        "screen": "No plays left. Nori still needs Fish cake, Scallion. Miso got Fish cake, Nori got Egg. Cards 1 and 2 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Fish cake, Scallion. Replay"
+      }
+    },
+    "observations": "One automated run. 5 clicks. Last phase lost.\nFinal screen No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nor\nLast decision at step 5. Before: Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. 1 left. Miso got Chili, Nori got Egg. Cards 2 and 3 swapped. Nori still needs Fish cake, Scallion. | Midnight Noodle Club Miso Nori Fi\nobserved control 4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.. After one click: No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Scallion. Replay\nalternative control 1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.. After one click: No plays left. Nori still needs Fish cake, Scallion. Miso got Fish cake, Nori got Egg. Cards 1 and 2 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Fish cake, Scallion. Replay",
+    "feedback": {
+      "answer": "At step 5 both controls were legal and both ended with no plays left. Control 4 left Nori needing only Scallion; control 1 left Nori needing Fish cake and Scallion. That is a difference in the final state, not evidence that control 4 was better or that the loss was avoidable. The trace is partial, so earlier resource history and any other ending are unknown. Try one change: make the swap preview show which card each player receives after the swap, so the choice is visible before the click.",
+      "mechanism": {
+        "rule": "Show the post-swap card assignment in the step 5 choice preview.",
+        "behavior": "The player compares the two resulting Nori needs before clicking.",
+        "experience": "The choice may feel more legible rather than guessed.",
+        "alternative": "The player may still pick by habit or by the first listed order regardless of the preview."
+      },
+      "experiment": {
+        "change": "In one build, add the post-swap assignment to the step 5 preview and compare the chosen control with the current build.",
+        "observe": "Count how many of the step 5 choices select the control that leaves Nori with fewer unmet items, over all step 5 decisions.",
+        "reconsider": "If choices do not change or players report the preview is ignored, drop the preview and inspect the swap rule instead."
+      },
+      "references": [],
+      "sources": [],
+      "question": "At step 5, was the swap order fixed by the game or chosen by the player?"
+    },
+    "actions": [
+      {
+        "step": 1,
+        "action": "egg",
+        "label": "1. Give Egg to Miso and Fish cake to Nori, then swap cards 1 and 2.",
+        "result": {
+          "stage": 1,
+          "turn": 2,
+          "phase": "play"
+        }
+      },
+      {
+        "step": 2,
+        "action": "greens",
+        "label": "3. Give Scallion to Miso and Chili to Nori, then swap cards 3 and 4.",
+        "result": {
+          "stage": 1,
+          "turn": 3,
+          "phase": "play"
+        }
+      },
+      {
+        "step": 3,
+        "action": "egg",
+        "label": "2. Give Egg to Miso and Chili to Nori, then swap cards 2 and 3.",
+        "result": {
+          "stage": 1,
+          "turn": 4,
+          "phase": "play"
+        }
+      },
+      {
+        "step": 4,
+        "action": "chili",
+        "label": "2. Give Chili to Miso and Egg to Nori, then swap cards 2 and 3.",
+        "result": {
+          "stage": 1,
+          "turn": 5,
+          "phase": "play"
+        }
+      },
+      {
+        "step": 5,
+        "action": "greens",
+        "label": "4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.",
+        "result": {
+          "stage": 1,
+          "turn": 6,
+          "phase": "lost"
+        }
+      }
+    ]
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.3.0"
+    }
+  }
+}

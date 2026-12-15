@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Tidepost · A card voyage</title>
+  <link rel="stylesheet" href="harbor.css">
+  <script src="tide.js" defer></script>
+  <script src="harbor.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <defs>
+      <symbol id="crest" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="27"/><path d="M32 1v10m0 42v10M1 32h10m42 0h10M14 32l14-4 4-14 4 14 14 4-14 4-4 14-4-14z"/><path d="M17 17l6 6m18 18 6 6m0-30-6 6M23 41l-6 6"/></g><circle cx="32" cy="32" r="3" fill="currentColor"/></symbol>
+      <symbol id="wind" viewBox="0 0 24 24"><path d="M3 8h10a3 3 0 1 0-3-3M1 12h18a3 3 0 1 0-3-3M4 16h10a3 3 0 1 1-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="sun" viewBox="0 0 24 24"><path d="M12 0c.5 8 3 11 12 12-9 .6-11 3-12 12C11 15 9 13 0 12 9 11 11 8 12 0" fill="currentColor"/></symbol>
+      <symbol id="deck-icon" viewBox="0 0 24 24"><path d="m5 18-2-12 11-2m-6 4h12v14H8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m14 10 3 5-3 4-3-4z" fill="currentColor"/></symbol>
+      <symbol id="back" viewBox="0 0 24 24"><path d="M5 10a8 8 0 1 1 1 7m-1-7h6m-6 0V4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="post" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2 5h20v14H2zM2 6l10 8 10-8"/></g></symbol>
+      <symbol id="bird" viewBox="0 0 26 16"><path d="M0 1q8 1 13 8Q18 3 26 4q-9 4-13 11Q9 7 0 1" fill="currentColor"/></symbol>
+      <symbol id="waves" viewBox="0 0 180 35"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"><path d="M1 6q12-6 23 0t23 0 23 0 23 0 23 0 23 0 23 0t23 0M-9 19q12-6 23 0t23 0 23 0 23 0 23 0 23 0 23 0t23 0M1 32q12-6 23 0t23 0 23 0 23 0 23 0 23 0 23 0t23 0"/></g></symbol>
+      <symbol id="boat" viewBox="0 0 150 140">
+        <path fill="#f5d597" d="M9 113Q74 128 145 107l-24 22H36z"/><path fill="#113c45" d="M13 119q63 12 124-5l-15 17H35z"/>
+        <path stroke="#16383f" stroke-width="3.5" d="M77 4v116M51 95l-3 21"/><path fill="#ee794b" d="M75 6 38 10l16 5-16 7 37-4z"/>
+        <path fill="#fff0c9" d="M71 18Q61 72 16 102l56 7z"/><path fill="#e5ad72" d="M72 19Q68 76 39 104l33 5z"/>
+        <path fill="#ff8052" d="M82 34q43 34 51 67l-50 6z"/><path fill="#a84637" d="M83 35q30 38 32 69l-32 3z"/>
+        <path fill="#15515c" d="M38 106h28l3 10H34z"/><path fill="#ffc571" d="M43 109h8v6h-8zm14 0h6v6h-6z"/>
+        <path stroke="#f7d799" stroke-width="3" stroke-linecap="round" d="M8 133h73m16 0h44m-98 5h22m18 0h29"/>
+      </symbol>
+      <symbol id="picture-wind" preserveAspectRatio="none" viewBox="0 0 180 110">
+        <circle fill="#fce7b7" cx="111" cy="49" r="32"/>
+        <g fill="#14454b"><use href="#bird" x="54" y="17" width="27" height="18"/><use href="#bird" x="84" y="30" width="21" height="13"/><use href="#bird" x="105" y="14" width="13" height="9"/></g>
+        <path d="M-5 75h101q25 1 25-13 0-15-16-11c-8 2-6 12 2 9M20 67h42q18 0 18-10 0-12-13-9-9 4-1 8M23 86h89q20-1 26-16 10-24 29-18 12 4 4 13" fill="none" stroke="#f6fff0" stroke-width="4" stroke-linecap="round"/>
+        <use href="#waves" y="93" width="180" height="35" color="#28726d"/>
+      </symbol>
+      <symbol id="picture-lamp" preserveAspectRatio="none" viewBox="0 0 180 110">
+        <circle cx="98" cy="55" r="39" fill="#ffd689"/><path d="m0 41 78-7v14zM180 41l-78-7v14z" fill="#fff6cd"/>
+        <path d="m82 37 9-24 12 25" fill="#243e44"/><path d="M80 33h21v15H80z" fill="#fff7c1" stroke="#26393a" stroke-width="3"/>
+        <path fill="#f7e2af" d="m81 49-6 49h34l-8-49z"/><path fill="#b54b35" d="m78 66 25-9 3 16-29 9z"/>
+        <path stroke="#123e45" stroke-width="4" d="M74 48h33M77 31h27"/><circle cx="91" cy="17" r="3" fill="#fcf7dc"/>
+        <path fill="#164951" d="M0 104q20-19 54-12 25-9 39-8l28 9q32-10 59 9v8H0z"/>
+        <use href="#waves" y="98" width="180" height="35" color="#81b7a3"/>
+      </symbol>
+      <symbol id="picture-star" preserveAspectRatio="none" viewBox="0 0 180 110">
+        <path d="m12 66 37-32 37 24 47-36 29 48" fill="none" stroke="#eddfaf" stroke-width="1" stroke-dasharray="3 3"/>
+        <g color="#ffe6a5"><use href="#sun" x="77" y="21" width="45" height="54"/><use href="#sun" x="41" y="24" width="16" height="20"/><use href="#sun" x="126" y="13" width="14" height="19"/><use href="#sun" x="150" y="55" width="16" height="22"/><use href="#sun" x="65" y="64" width="11" height="14"/></g>
+        <path fill="#38767a" d="m0 79 28-19 29 27 41-10 24 10 35-17 23 15v27H0z"/><path fill="#133845" d="m0 64 25 26 36-7 51 17 35-23 33 10v24H0z"/>
+        <use href="#waves" y="98" width="180" height="35" color="#418383"/>
+      </symbol>
+      <symbol id="picture-sail" preserveAspectRatio="none" viewBox="0 0 180 110">
+        <circle fill="#f9cd83" cx="64" cy="49" r="33"/><use href="#bird" x="115" y="23" width="22" height="14" color="#2f6466"/>
+        <path fill="#297f83" d="M0 69q23-6 49 9c45 21 89-22 131-7v44H0z"/>
+        <use href="#boat" x="48" y="5" width="94" height="94"/>
+        <use href="#waves" y="92" width="180" height="35" color="#114f60"/>
+      </symbol>
+      <symbol id="picture-jar" preserveAspectRatio="none" viewBox="0 0 180 110">
+        <ellipse cx="90" cy="57" rx="42" ry="42" fill="#24676a"/>
+        <path d="M71 27v9c-20 21-8 49-3 54h45c9-15 14-37-4-54v-9z" fill="#4c948b" stroke="#fff2c6" stroke-width="3"/>
+        <path fill="#ffb56b" d="M66 20h48v11H66z"/>
+        <g color="#fff6b4"><use href="#sun" x="75" y="47" width="22" height="25"/><use href="#sun" x="94" y="65" width="12" height="16"/><use href="#sun" x="133" y="35" width="12" height="17"/><use href="#sun" x="38" y="69" width="12" height="16"/></g>
+      </symbol>
+    </defs>
+  </svg>
+  <main>
+    <header>
+      <div class="brand"><svg><use href="#crest"/></svg>Tidepost</div>
+      <div class="nav">
+        <button id="rules" aria-label="How to play">Rules</button>
+        <button id="deck"><svg><use href="#deck-icon"/></svg>Deck <span id="deck-count"></span></button>
+        <button id="new" aria-label="Restart or start a new voyage" title="Restart or start a new voyage"><svg><use href="#back"/></svg></button>
+      </div>
+    </header>
+    <section class="view" aria-label="Voyage progress">
+      <div class="weather"></div>
+      <svg class="ship" aria-hidden="true" viewBox="0 0 150 140"><use href="#boat"/></svg>
+      <div class="destination">
+        <div id="journey" class="caps"></div>
+        <h1 id="port"></h1>
+        <div class="distance"><strong id="miles"></strong><span id="goal"></span></div>
+        <progress id="track" aria-label="Miles sailed"></progress>
+      </div>
+      <div class="letters" aria-label="Deliveries" id="letters"></div>
+    </section>
+    <section class="dashboard" aria-label="Current turn">
+      <div class="stat"><span class="caps">Turn</span><strong id="turn"></strong></div>
+      <div class="stat"><span class="caps">Wind</span><div id="wind-meter" class="meter"></div></div>
+      <div class="stat"><span class="caps">Light</span><div class="light"><svg><use href="#sun"/></svg><strong id="light"></strong></div></div>
+      <button class="primary" data-action="end" id="end">End turn <span>→</span></button>
+    </section>
+    <section class="table" aria-labelledby="caption">
+      <div class="rail">
+        <h2 id="caption"></h2>
+        <div id="counts"></div>
+      </div>
+      <p id="instruction" role="status"></p>
+      <div id="cards" class="hand"></div>
+      <div id="results" hidden>
+        <div class="seal"><svg><use href="#post"/></svg></div>
+        <strong id="ending"></strong>
+        <div class="actions">
+          <button class="primary" id="again">Replay voyage</button>
+          <button id="another">New voyage</button>
+        </div>
+      </div>
+    </section>
+    <footer><span id="voyage"></span><span id="hints"></span></footer>
+    <p id="problem" role="alert" hidden></p>
+  </main>
+  <dialog id="popup" aria-labelledby="dialog-title">
+    <form method="dialog"><button aria-label="Close" class="close">×</button></form>
+    <h2 id="dialog-title"></h2>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>

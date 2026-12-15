@@ -1,0 +1,21 @@
+family	key	question
+agency	hungry-patch04-v3-04	When a player backs out of replacing a seasoning, how far should the menu rewind?
+agency	grid-patch04-v3-02	Was any gate disallowed in a starting layout to avoid a blocked opening?
+agency	sushiamo-patch05-v3-15	Can a player redraw the boss once without paying and then face a fee?
+agency	wildfrost-patch08-v3-01	What changes if I pick a faction before seeing a few possible leaders?
+cooking	sushi-patch04-v3-00	How can a recipe bonus scale differently from what I paid to improve one ingredient?
+cooking	sushi-patch07-v3-12	Could a waiting guest be served a beverage ahead of their order?
+cooking	omelet-patch07-v3-25	What could go wrong when pushing several ingredients off a conveyor?
+cooking	hungry-patch02-v3-15	In what order should a craving bonus and a doubling effect apply to copied meals?
+communication	sushiamo-patch02-v3-00	Did rounding a recipe score make a threshold look reached when it was still just short?
+communication	spire-patch08-v3-15	How could I show a single-use relic has already been spent?
+communication	vault-patch02-v3-13	Did a tooltip clarify whether extra draws beyond the fifth all count?
+communication	starvaders-patch08-v3-12	What if a discount makes a card free but its zero-cost synergy fails?
+triggers	train-patch04-v3-18	Which effect switched from a single activation each turn to firing on every blight card?
+triggers	wildfrost-patch08-v3-18	Where should an attacking ally stand to activate a row-specific effect?
+triggers	cobalt-patch05-v3-12	Find a card where getting one more draw trades away future uses through exhaust.
+triggers	balatro-patch02-v3-04	Did a banana become less likely to go extinct?
+player	omelet-en17-v3-30	Did a player repeat similar omelets while waiting to unlock more options?
+player	hungry-en11-v3-30	Has anyone said short runs leave too few ingredients to use recipes?
+player	backpack-en15-v3-38	Does someone describe packing the inventory grid as the real decision rather than the fight?
+player	backpack-en12-v3-16	How did a player describe the contrast between the first two characters and the later ones?

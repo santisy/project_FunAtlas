@@ -1,0 +1,282 @@
+[
+  {
+    "attempt": 1,
+    "presented": false,
+    "reason": "Three consultation requests were denied before inference. Stopped before build handoff. Restricted approval to the scoped design tool in the clean maker profile.",
+    "created": "2026-12-15T08:19:53.167156+00:00",
+    "input": "97557fa0b9ba7ff6a6af96e9e3ac9928a600dfd75f4bbbe67981f59e8cacbe5b",
+    "review": "d07b522c8de42a4ab0589832e95e37ef0170e1cfd9a76941cd27666242f83965",
+    "slots": [
+      {
+        "slot": "slot-1",
+        "events_sha256": "25823de6422e20f0d0844214b7cb5260198f1791cc01eb4e03f3b6aaeb925a4f",
+        "calls": [
+          {
+            "time": "2026-12-15T08:20:12.343506+00:00",
+            "tool": "consult_design",
+            "status": "failed",
+            "error": true,
+            "reply_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+          },
+          {
+            "time": "2026-12-15T08:20:18.874958+00:00",
+            "tool": "consult_design",
+            "status": "failed",
+            "error": true,
+            "reply_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+          },
+          {
+            "time": "2026-12-15T08:20:23.204401+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "1b7ec776113776b51e3b15ed124413117fe6dc03ca414222b1fd2e76b8f991fe"
+          },
+          {
+            "time": "2026-12-15T08:20:28.099914+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "fbba3f86a488a3c04b485e1f0cdc6d7c93fbfeb9cd63f7f16b8faee71fd5b1e6"
+          },
+          {
+            "time": "2026-12-15T08:20:28.140784+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "ef9e51a47686f213253b3c51e2f175fbf0216810ed14116b919f529e42a42e84"
+          },
+          {
+            "time": "2026-12-15T08:20:28.159103+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "ac20fd14251a4d57c099bf132a367c62e63278816241a53a5fd4208d5023d2ad"
+          },
+          {
+            "time": "2026-12-15T08:20:28.210435+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "6c80077ff7f99a625078487d70973b0c4901deff42b11cd6d39ea46e77b06ab9"
+          },
+          {
+            "time": "2026-12-15T08:20:28.249511+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "653bd1501edc50a4764c938c54ad277f0e7ed0c4515b7e984aa546eade689250"
+          },
+          {
+            "time": "2026-12-15T08:20:35.224954+00:00",
+            "tool": "consult_design",
+            "status": "failed",
+            "error": true,
+            "reply_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+          },
+          {
+            "time": "2026-12-15T08:20:40.477373+00:00",
+            "tool": "inspect_evidence",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "af427b5a9d383679c55609ab9f9bdbe1c6df86e26366d3e88094f4c3441377e2"
+          },
+          {
+            "time": "2026-12-15T08:20:46.850333+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "2b9c805ec84d7f209d901bd12e5cd7d6b3b29125294ce540f94498629b63db8b"
+          },
+          {
+            "time": "2026-12-15T08:20:46.875196+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "bcb0beb23a501d1bb0df07bf0d6997d9c561fb602e8cb1ef03442891abcda41f"
+          },
+          {
+            "time": "2026-12-15T08:20:46.899971+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "a7dd5f8dd3a8e261c31ae26cd7cdcfa351e5351b9aed0cbc15735f6f1274ed92"
+          },
+          {
+            "time": "2026-12-15T08:20:46.920393+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "50165515016eb975288189ed238ce79b402dd30c0c6e7faa3982a15f8b45c6aa"
+          },
+          {
+            "time": "2026-12-15T08:20:51.932416+00:00",
+            "tool": "inspect_evidence",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "0724bd85d860adf81b08ad868cadbbfc4c07caf2381be278d0076652585197d0"
+          }
+        ]
+      },
+      {
+        "slot": "slot-2",
+        "events_sha256": "cc1e41577e0f7c8c9c396cd2aa0d605c3f4ecd78d4fa80addfacf5a46125f46d",
+        "calls": []
+      }
+    ]
+  },
+  {
+    "attempt": 2,
+    "presented": false,
+    "reason": "The parent process exited with status 143 before delivery. The root cause of the termination was not established. An oversized search request exposed a limit of eight. The API now accepts up to sixteen.",
+    "created": "2026-12-15T08:21:33.516430+00:00",
+    "input": "97557fa0b9ba7ff6a6af96e9e3ac9928a600dfd75f4bbbe67981f59e8cacbe5b",
+    "review": "d07b522c8de42a4ab0589832e95e37ef0170e1cfd9a76941cd27666242f83965",
+    "slots": [
+      {
+        "slot": "slot-1",
+        "events_sha256": "f96ff80e0ff932c771acfd5bf45943307b399dcca4c62df272dfb86dc19b9094",
+        "calls": []
+      },
+      {
+        "slot": "slot-2",
+        "events_sha256": "8d9ee45e78b4b6134496b54d2fe4fb3ad332e95649909220f8ca6192446813ea",
+        "calls": [
+          {
+            "time": "2026-12-15T08:21:51.088608+00:00",
+            "tool": "consult_design",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "5e44c0686464c1b0e58804c8bec85317f5f481421b79558448494e8b07c5217e"
+          },
+          {
+            "time": "2026-12-15T08:22:01.606297+00:00",
+            "tool": "consult_design",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "c01f179aa24986117024951557abaa2c6efb3e8ed2885b66720b1a795d0b0364"
+          },
+          {
+            "time": "2026-12-15T08:22:08.745985+00:00",
+            "tool": "inspect_evidence",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "a6004fb247324845e0fa27d390adba876bd86d14837dc011d14cfd2a42f1d3a8"
+          },
+          {
+            "time": "2026-12-15T08:22:08.778608+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "855602d3e28e488ba075cd7322e4a910831d3b738e2f101d0568560c656162e3"
+          },
+          {
+            "time": "2026-12-15T08:22:14.675375+00:00",
+            "tool": "find_examples",
+            "status": "failed",
+            "error": false,
+            "reply_sha256": "680dd945f07ea3b5059f9ac2dbec769622dbf422f49cbb041ba0bd4b9aca9971"
+          },
+          {
+            "time": "2026-12-15T08:22:19.074579+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "c5267501f9c09b38dfbaff2de4e1a8dd13b04c5f598f6ac134091a078a34ad21"
+          },
+          {
+            "time": "2026-12-15T08:22:24.556487+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "34b259fb90defe05e2d7b8bc5eba6f2720f658b83b7c0d529bf534f85d0f3728"
+          },
+          {
+            "time": "2026-12-15T08:22:24.583584+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "32c9bc48577550a93586ee9b3ceea71b35722c2b692b2a0de40bcb10921ab0d2"
+          },
+          {
+            "time": "2026-12-15T08:22:24.593684+00:00",
+            "tool": "inspect_evidence",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "5b5b7867ed1b40acaf411189e449724f4b93911f34c30daf655f37b9c5404232"
+          },
+          {
+            "time": "2026-12-15T08:22:29.815606+00:00",
+            "tool": "inspect_evidence",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "16680e819f6d22c32f0fdb793399f659ff3e57c7568416762016016599a918c3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "attempt": 3,
+    "presented": true,
+    "reason": "Both independent makers completed both turns. One received a verified first-build playtest before revision. This is the only pair presented to voters.",
+    "created": "2026-12-15T08:36:07.247775+00:00",
+    "input": "fc8a45b934b731efbe5e0bcfd0d597d3ed3a23b796251b821e9327c41b1e004b",
+    "review": "d07b522c8de42a4ab0589832e95e37ef0170e1cfd9a76941cd27666242f83965",
+    "slots": [
+      {
+        "slot": "slot-1",
+        "events_sha256": "febe2c3b198e6e6c40820bf1e4f3d60c066c4b52c6a68ef818ca9d44dc9be0b6",
+        "calls": []
+      },
+      {
+        "slot": "slot-2",
+        "events_sha256": "397e84b89ad088b8e22c77e7d592fb4c52969f1b8f3321c7dca66a86bdfc20b9",
+        "calls": [
+          {
+            "time": "2026-12-15T08:36:27.680031+00:00",
+            "tool": "consult_design",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "c4f02f46aba486df568048eb5ca1dd800cab07c31c0125b7ca1039cf3a5a6782"
+          },
+          {
+            "time": "2026-12-15T08:36:38.529790+00:00",
+            "tool": "consult_design",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "af21507fb7c478978e8c51a7ee635ab8d2c047e237897a51e3236edaa9d01722"
+          },
+          {
+            "time": "2026-12-15T08:36:43.294506+00:00",
+            "tool": "find_examples",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "132d2a677765a1ec2a8cb15057fc52aaf22303077f768d230e74c4f246626753"
+          },
+          {
+            "time": "2026-12-15T08:36:47.057397+00:00",
+            "tool": "inspect_evidence",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "2a485b56dd6905f2239d855f29b10cb425df2b58fa7f4b27e480967f84fa5319"
+          },
+          {
+            "time": "2026-12-15T08:52:09.910353+00:00",
+            "tool": "playtest_report",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "511e2b8808770f98d18d0297f29d3f9158adca2fedd46cf4ed8820498d5ad3d3"
+          },
+          {
+            "time": "2026-12-15T08:52:54.348629+00:00",
+            "tool": "consult_design",
+            "status": "completed",
+            "error": false,
+            "reply_sha256": "e377203d7e283bfed321a36ade60c64a44b74f9110099d24ecd797b8cb2d520e"
+          }
+        ]
+      }
+    ]
+  }
+]

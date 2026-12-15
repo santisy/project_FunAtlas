@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "co-op game players feel like playing solo, unclear synergy between characters",
+    "visible link or combo indicator between players in co-op roguelike deckbuilder",
+    "team synergy mechanic versus individual power in co-op deckbuilder patch notes"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "808c43d084637237c05cff8ea4b86a8eacf2abd150ffa06dd514e875fc65722f",
+      "prompt_tokens": 390,
+      "completion_tokens": 109,
+      "cache_hits": 128,
+      "ms": 904.065
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "engine": "webkit",
+  "errors": [],
+  "views": [
+    {
+      "width": 1366,
+      "height": 768,
+      "offline": false,
+      "replay": [
+        22,
+        24,
+        23
+      ],
+      "posts": 2,
+      "images": 12,
+      "bothReadyMs": 2061,
+      "openMs": 237,
+      "restored": [
+        "opening-final",
+        "studio-final"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "offline": false,
+      "replay": [],
+      "posts": 1,
+      "images": 12,
+      "bothReadyMs": 2316,
+      "openMs": 238,
+      "restored": [
+        "opening-final",
+        "studio-final"
+      ]
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "offline": false,
+      "replay": [],
+      "posts": 0,
+      "images": 3,
+      "bothReadyMs": 1407,
+      "openMs": 167
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "offline": true,
+      "replay": [
+        22,
+        24,
+        23
+      ],
+      "posts": 0,
+      "images": 0,
+      "bothReadyMs": 1105,
+      "openMs": 318
+    }
+  ],
+  "version": "27.2",
+  "database_rows": 2,
+  "online_sha256": "442c96edb330d8c99a643089d208db1c6572fca8ceaa0319334f455efcc2c416",
+  "offline_sha256": "5ef6e9febe1bec498b900bfa85fd1ab1f27f235c913ee2be21b643d336a4e14c",
+  "pair": "a7e6d65220fac6fd4bbfb5555f79b6feb20539347eb439e6ce325fab03bacf72"
+}

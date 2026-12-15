@@ -1,0 +1,72 @@
+{
+  "development": {
+    "accepted": 40,
+    "refused": 20,
+    "accepted_grades": {
+      "meaning": 2,
+      "ok": 22,
+      "partial": 7,
+      "promise": 6,
+      "topic": 3
+    },
+    "refused_supported": 3,
+    "before": {
+      "kept_supported": 22,
+      "kept_unsupported": 18,
+      "lost_supported": 0,
+      "lost_unsupported": 0
+    },
+    "after": {
+      "kept_supported": 19,
+      "kept_unsupported": 8,
+      "lost_supported": 3,
+      "lost_unsupported": 10
+    }
+  },
+  "heldout": {
+    "accepted": 80,
+    "refused": 20,
+    "accepted_grades": {
+      "meaning": 1,
+      "ok": 55,
+      "partial": 12,
+      "promise": 6,
+      "topic": 6
+    },
+    "refused_supported": 8,
+    "before": {
+      "kept_supported": 55,
+      "kept_unsupported": 25,
+      "lost_supported": 0,
+      "lost_unsupported": 0
+    },
+    "after": {
+      "kept_supported": 42,
+      "kept_unsupported": 9,
+      "lost_supported": 13,
+      "lost_unsupported": 16
+    }
+  },
+  "marks": {
+    "D": 748,
+    "E": 23,
+    "G": 299,
+    "T": 14,
+    "W": 11
+  },
+  "additionally_excluded": 17,
+  "visible": 731,
+  "apps": 690,
+  "by_topic": {
+    "agency": 119,
+    "clarity": 26,
+    "draft": 85,
+    "draw": 32,
+    "economy": 165,
+    "loss": 54,
+    "position": 65,
+    "scaling": 74,
+    "synergy": 66,
+    "variety": 45
+  }
+}

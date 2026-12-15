@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="@CSP@">
+  <title>FunAtlas · A field guide to deckbuilders</title>
+  @STYLE@
+</head>
+<body>
+  <a href="#content" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a href="#guide" class="brand" aria-label="FunAtlas home">
+        <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+          <path fill="#102f31" d="M0 9 15 4l17 6 16-5v34l-16 5-17-6-15 5Z"/>
+          <path fill="none" stroke="#86b8a9" d="M15 5v32m17-26v32"/>
+          <path fill="#f8dd97" d="m23 8 4 12 11 4-11 3-4 12-3-12-12-3 12-4Z"/>
+          <circle cx="23" cy="24" r="3.5" fill="#d54f32"/>
+        </svg>FunAtlas
+      </a>
+      <nav aria-label="Sections">
+        <a href="#guide">Field guide</a><a href="#games">Game library</a>
+        <a href="#lab">Rule lab</a><a href="#tests">Evaluation</a>
+      </nav>
+      <div class="access"><span class="stamp"><i></i> Offline <b>v0.2</b></span><button id="connect" class="outline">MCP guide</button></div>
+    </div>
+  </header>
+  <main id="content" class="wrap" tabindex="-1">
+    <section data-view="guide">
+      <div class="hero">
+        <div class="intro">
+          <div class="kicker">Roguelike deckbuilders</div>
+          <h1>Will one more card<br>fix a dead hand<span>?</span></h1>
+          <p>A design research tool for game-making agents. Check evidence from real games and test a rule before changing it.</p>
+          <div class="links"><a class="cta" href="#lab">Test a hand <span aria-hidden="true">↗</span></a>
+          <button class="text-button" id="explore">Browse questions ↓</button></div>
+        </div>
+        @ART@
+      </div>
+      <div class="totals" id="totals"></div>
+      <div class="guide" id="questions">
+        <aside>
+          <div class="section-title"><h2>Questions</h2><span id="question-count"></span></div>
+          <label class="search">
+            <span class="sr">Search research plans</span>
+            <input id="question-search" placeholder="Search by mechanic…" type="search" autocomplete="off" maxlength="90">
+          </label>
+          <div class="question-list" id="question-list"></div>
+          <p class="small">Offline keyword search across 19 research plans. The MCP server also supports natural language and semantic retrieval.</p>
+        </aside>
+        <article id="study" aria-live="polite" aria-atomic="false"></article>
+      </div>
+    </section>
+    <section data-view="games" hidden>
+      <div class="section-head">
+        <div class="kicker">Steam snapshot · December 2026</div>
+        <h1>Game library</h1>
+        <p>Start with a title or filter by design topic. Tags overlap. Only games with a published reading appear in a topic filter.</p>
+      </div>
+      <div class="filters">
+        <label class="search">Title or AppID<input id="game-search" type="search" maxlength="120" placeholder="Try Cobalt Core…" autocomplete="off"></label>
+        <label>Coverage<select id="depth">
+          <option value="any">All games</option>
+          <option value="focus">Patch and player</option>
+          <option value="screened">Store reading</option>
+          <option value="empty">Catalog only</option>
+        </select></label>
+        <label>Design topic<select id="topic"><option value="">All topics</option></select></label>
+        <label>Steam tag<select id="tag"><option value="">All tags</option></select></label>
+        <button class="outline" id="clear">Reset</button>
+      </div>
+      <div class="between"><p id="game-count" aria-live="polite"></p><div class="pages"><button id="prev" aria-label="Previous page">←</button><span id="page"></span><button id="next" aria-label="Next page">→</button></div></div>
+      <div id="games-list"></div>
+      <p class="small">Games with source notes come first. Within each tier, games are ordered by English title. The catalog does not rank popularity or quality.</p>
+    </section>
+    <section data-view="lab" hidden>
+      <div class="section-head">
+        <div class="kicker">Exact calculations</div>
+        <h1>Rule lab</h1>
+        <p>Change one condition and follow its effect. These small examples use precomputed results from the same Python tools exposed through MCP.</p>
+      </div>
+      <div class="segmented" id="labs">
+        <button data-lab="draw">Opening hand</button><button data-lab="turn">Play order</button><button data-lab="shop">Shop refresh</button>
+      </div>
+      <div id="lab-form" class="lab-form"></div>
+      <div class="outcome" id="result" aria-live="polite"></div>
+      <div class="footnote"><b>What to test next</b><p id="next-test"></p><button class="text-button" id="related">See related evidence →</button></div>
+    </section>
+    <section data-view="tests" hidden>
+      <div class="section-head">
+        <div class="kicker">Research record · v0.2</div>
+        <h1>What did we check?</h1>
+        <p>A small development study covers the data pipeline, search quality and technical readiness for a paired experiment.</p>
+      </div>
+      <div id="findings"></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>FunAtlas &nbsp; / &nbsp; Independent design research</span>
+    <span>Local snapshot &nbsp; · &nbsp; <code id="edition"></code></span>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="modal-bar"><button class="text-button" hidden id="back">← Back to game</button><button id="close" aria-label="Close details">×</button></div>
+    <div id="modal"></div>
+  </dialog>
+  <script id="snapshot" type="application/json">@DATA@</script>
+  @SCRIPTS@
+</body>
+</html>

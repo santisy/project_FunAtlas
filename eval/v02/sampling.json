@@ -1,0 +1,6444 @@
+{
+ "seed": "funatlas:20261215:1",
+ "apps": [
+  646570,
+  1102190,
+  1811990,
+  2379780,
+  1201540,
+  1135810,
+  2868840,
+  2742830,
+  1385380,
+  2179850,
+  1076200,
+  601840,
+  1188930,
+  2097570,
+  1265820,
+  2084000,
+  861540,
+  1755830,
+  1990110,
+  2400510,
+  1046300,
+  998740,
+  1075740,
+  1668690,
+  981430,
+  2501600,
+  2423290,
+  1879270,
+  4225280,
+  2218060,
+  2190400,
+  2576200,
+  4955350,
+  5371550,
+  2338040,
+  5372430,
+  3007890,
+  4002350,
+  3600310,
+  2529010,
+  3624300,
+  2800170,
+  826740,
+  1622400,
+  3355940,
+  2261750,
+  3649160,
+  1126890,
+  1937110,
+  1604210,
+  2686020,
+  3823430,
+  1260590,
+  1893620,
+  3966890,
+  3112170,
+  1494560,
+  1127610,
+  2095290,
+  2087460,
+  1608040,
+  2960560,
+  2719030,
+  449960,
+  1108370,
+  266510,
+  2427700,
+  1232580,
+  1557740,
+  2644610,
+  3425390,
+  4771890,
+  3650350,
+  3963830,
+  3460540,
+  4875500,
+  5379690,
+  4571100,
+  3106070,
+  2479070,
+  3408020,
+  2684510,
+  3833300,
+  3649690,
+  1932210,
+  2088770,
+  1924010,
+  4204940,
+  2006990,
+  1915510,
+  1769830,
+  1913420,
+  930780,
+  1142080,
+  2090810,
+  1098610,
+  3393750,
+  3548520,
+  1709900,
+  1970580,
+  2693930,
+  3444020,
+  3784030,
+  3265700,
+  456670,
+  4827940,
+  4610060,
+  3679070,
+  4617170,
+  3778620,
+  4693590,
+  4719460,
+  4913430,
+  3824090,
+  3974620,
+  3895480,
+  1124080,
+  2632890,
+  918430,
+  3669450,
+  2591290,
+  2144220,
+  1844130,
+  4555040,
+  3802470,
+  2400960,
+  1866630,
+  2336590,
+  1958340,
+  3573070,
+  905490,
+  2491360,
+  317820,
+  919370,
+  2181610,
+  1038370,
+  4248080,
+  4266290,
+  4718270,
+  4920310,
+  5583980,
+  2360440,
+  4300160,
+  4515500,
+  3225940,
+  4884380,
+  2340510,
+  2449390,
+  1543960,
+  4508290,
+  3929350,
+  3955960,
+  3210490,
+  4134700,
+  2878030,
+  1016730,
+  1073320,
+  2275940,
+  1585910,
+  3500680,
+  2140850,
+  463980,
+  3519530,
+  2026820,
+  2697930,
+  3167610,
+  5035250,
+  5401450,
+  5365780,
+  4443770,
+  2557950,
+  2141180,
+  4088570,
+  3319720,
+  3953500,
+  3399130,
+  2341560,
+  4252700,
+  3843360,
+  3825660,
+  2717450,
+  3749130,
+  3264170,
+  4219340,
+  2116060,
+  3219010,
+  1394130,
+  3177890,
+  2746910,
+  2536960,
+  3493400,
+  2870340,
+  823910,
+  2784470,
+  3145680,
+  3608900,
+  1371220,
+  4566390,
+  5173820,
+  3453330,
+  3411620,
+  2946260,
+  2183210,
+  1291540,
+  2233220,
+  2452820,
+  3343940,
+  4358310,
+  490950,
+  3473440,
+  3351280,
+  2916670,
+  3690490,
+  2113040,
+  2181950,
+  2198070,
+  3048840,
+  3066570,
+  2852980,
+  1793250,
+  4658520,
+  4246340,
+  5079520,
+  5113830,
+  2990670,
+  4540520,
+  3718740,
+  2577850,
+  2490310,
+  3180680,
+  2437330,
+  2451820,
+  1419510,
+  1566090,
+  1253860,
+  2436970,
+  1704120,
+  1678320,
+  557410,
+  2348090,
+  4843210,
+  3509380,
+  2316330,
+  1071140,
+  2289750,
+  5236680,
+  5073610,
+  497320,
+  3226660,
+  2771180,
+  1909260,
+  5259200,
+  4377950,
+  4134230,
+  1860600,
+  2105840
+ ],
+ "skipped": {
+  "4002350": "no-eligible-unit",
+  "1557740": "no-eligible-unit",
+  "1958340": "version-unavailable",
+  "1543960": "no-eligible-unit",
+  "2183210": "no-eligible-unit",
+  "2916670": "no-eligible-unit",
+  "4540520": "no-eligible-unit",
+  "2316330": "no-eligible-unit"
+ },
+ "units": [
+  {
+   "app": 646570,
+   "source": "7564a11aff6dd84f5b0287b5fa07878c7c81f50690e11c36813312f0266d66d4",
+   "id": "m646570-1",
+   "topics": [
+    "draft",
+    "variety"
+   ],
+   "span": {
+    "start": 528,
+    "end": 664,
+    "sha256": "dee8513793972424f919c10f31c299fb524d64c09b6bf111c600a9feacce08f1"
+   }
+  },
+  {
+   "app": 646570,
+   "source": "7564a11aff6dd84f5b0287b5fa07878c7c81f50690e11c36813312f0266d66d4",
+   "id": "m646570-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 849,
+    "end": 914,
+    "sha256": "a8767acb0447a478116b9173e19623031225274a3f0a8a1094ac4afb71ea63cb"
+   }
+  },
+  {
+   "app": 1102190,
+   "source": "9c0920e2493fa1a728c6bfdb00d6efef09e59c4671bece47d1b5cecb8af8a40e",
+   "id": "m1102190-1",
+   "topics": [
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 302,
+    "end": 494,
+    "sha256": "1df15dff907f73483f6c1c0678badb152092f3ad3f4433e65587d0d147f1dd2e"
+   }
+  },
+  {
+   "app": 1102190,
+   "source": "9c0920e2493fa1a728c6bfdb00d6efef09e59c4671bece47d1b5cecb8af8a40e",
+   "id": "m1102190-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 2358,
+    "end": 2576,
+    "sha256": "890bb5c0160821caec613fa18e3f329e1ffb83639a8cb677070d6b09a3878657"
+   }
+  },
+  {
+   "app": 1811990,
+   "source": "a7a3650c015663cd4b3f32399b16c05f4a19929891a6d4da9190710af1077350",
+   "id": "m1811990-1",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 388,
+    "end": 568,
+    "sha256": "3a3743ec555a79d8552c23fcfdcd13ef22a95c10b0b2e62dccc706c14e2d09d6"
+   }
+  },
+  {
+   "app": 1811990,
+   "source": "a7a3650c015663cd4b3f32399b16c05f4a19929891a6d4da9190710af1077350",
+   "id": "m1811990-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 1281,
+    "end": 1385,
+    "sha256": "a003d1934712cdbc37bda6d6e6f8b23013a64f82b970a3bd90d311a78f9ce067"
+   }
+  },
+  {
+   "app": 2379780,
+   "source": "f15e3e24e66f067ffe50546e72a2d62a3db4e334e7141101eed5a88a761e5f10",
+   "id": "m2379780-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 0,
+    "end": 105,
+    "sha256": "f8c604933b108a96bbdd9bc626bea541bd263d6d65b41b59a41123209447a859"
+   }
+  },
+  {
+   "app": 2379780,
+   "source": "f15e3e24e66f067ffe50546e72a2d62a3db4e334e7141101eed5a88a761e5f10",
+   "id": "m2379780-2",
+   "topics": [
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 106,
+    "end": 203,
+    "sha256": "492ceb6bf1fdb67c01a5cf54cf723126f83ec21e2064e3e01463146feac33e42"
+   }
+  },
+  {
+   "app": 1201540,
+   "source": "377cf9d8e35a09faa2bbb2fedcfe93dfe7918032f5c5b993441a05e98bf08cb2",
+   "id": "m1201540-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 423,
+    "end": 572,
+    "sha256": "fa315f1ba42579caaacbd6ab05c7ee6406281bf909ab0fd3e4d9f86fd7f60f6e"
+   }
+  },
+  {
+   "app": 1201540,
+   "source": "377cf9d8e35a09faa2bbb2fedcfe93dfe7918032f5c5b993441a05e98bf08cb2",
+   "id": "m1201540-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1349,
+    "end": 1480,
+    "sha256": "9794fafa4b3ccd66a29350b2ad8ba81f7f712d8c06c1a8753f7b29ae001c4b87"
+   }
+  },
+  {
+   "app": 1135810,
+   "source": "db483459f8b1b6b5cd0c6fec0d17494ed67114b98339713acbf4130008db0d65",
+   "id": "m1135810-1",
+   "topics": [
+    "draft",
+    "economy",
+    "synergy"
+   ],
+   "span": {
+    "start": 1723,
+    "end": 1813,
+    "sha256": "97f43bef0f42b08b06d036ec4bf84d85c26ac62c94110e3a6334b57f7ac47266"
+   }
+  },
+  {
+   "app": 1135810,
+   "source": "db483459f8b1b6b5cd0c6fec0d17494ed67114b98339713acbf4130008db0d65",
+   "id": "m1135810-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 229,
+    "end": 347,
+    "sha256": "a42e850a94dd8edf2b8b082a9b15429fb4b8de724d1a31a25c1972c1689f6287"
+   }
+  },
+  {
+   "app": 2868840,
+   "source": "d7da022e726c9f0804738a4b9ec2b4c141735f37c853f6c6d53005e44ad4ac44",
+   "id": "m2868840-1",
+   "topics": [
+    "position",
+    "synergy"
+   ],
+   "span": {
+    "start": 1114,
+    "end": 1227,
+    "sha256": "550257f7ecf2026ef2f7a7c1c274c93268cc69086b4c93321e99ed85fa2eb5b9"
+   }
+  },
+  {
+   "app": 2868840,
+   "source": "d7da022e726c9f0804738a4b9ec2b4c141735f37c853f6c6d53005e44ad4ac44",
+   "id": "m2868840-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 1694,
+    "end": 1815,
+    "sha256": "3c7a94152464603aa4b5a5f7188ee58a8a36e1cc66dd7de9d8e9df2235affdca"
+   }
+  },
+  {
+   "app": 2742830,
+   "source": "40e67a75e80855c8872770c2d16c82bab69577baf3de25a3dd43ed2515a54213",
+   "id": "m2742830-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 186,
+    "end": 364,
+    "sha256": "474f15e40808942ad5ad1724bf289a0adb7405f356b66e0150d2fa6b844b5343"
+   }
+  },
+  {
+   "app": 2742830,
+   "source": "40e67a75e80855c8872770c2d16c82bab69577baf3de25a3dd43ed2515a54213",
+   "id": "m2742830-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 2333,
+    "end": 2472,
+    "sha256": "0710d1ff23454e7afeffa943e876936364876e7352ad420dacdac6d972e1f462"
+   }
+  },
+  {
+   "app": 1385380,
+   "source": "8612ee93db4ebf3367c16c6ba09eeacdec0fa0b37e2c8a693c4181d686dd1c52",
+   "id": "m1385380-1",
+   "topics": [
+    "agency",
+    "draft"
+   ],
+   "span": {
+    "start": 2039,
+    "end": 2143,
+    "sha256": "bc5280378e545977fe9288a25a20d902cfb6f3c9188836946293613faa0b42c2"
+   }
+  },
+  {
+   "app": 1385380,
+   "source": "8612ee93db4ebf3367c16c6ba09eeacdec0fa0b37e2c8a693c4181d686dd1c52",
+   "id": "m1385380-2",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 1724,
+    "end": 1805,
+    "sha256": "42bbe554a36ffc8f955723a646a06bb5235f288ea1adc52b97f9b8fda9195d33"
+   }
+  },
+  {
+   "app": 2179850,
+   "source": "0717ac55f62333672380c738d7b89cb48dfea95b22e967c7c60057967c321584",
+   "id": "m2179850-1",
+   "topics": [
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 608,
+    "end": 709,
+    "sha256": "ef8abe12977927aec888892bfb87c707adfb66daf4467d1e22d4f243293c3634"
+   }
+  },
+  {
+   "app": 2179850,
+   "source": "0717ac55f62333672380c738d7b89cb48dfea95b22e967c7c60057967c321584",
+   "id": "m2179850-2",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 710,
+    "end": 785,
+    "sha256": "d35875e5d70283137b4894479ba4d9ae87c24cba0e47f0b6eac18b424265b356"
+   }
+  },
+  {
+   "app": 1076200,
+   "source": "38d6c1df10698ebfb3415f0d045db20e465c13b8e6d9619be84cf3c66a3c0362",
+   "id": "m1076200-1",
+   "topics": [
+    "position",
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 893,
+    "end": 984,
+    "sha256": "b5fb2e9ca3ab8f9fbc088c92c14357311ed7a3c92a72345c6108e22191605a91"
+   }
+  },
+  {
+   "app": 1076200,
+   "source": "38d6c1df10698ebfb3415f0d045db20e465c13b8e6d9619be84cf3c66a3c0362",
+   "id": "m1076200-2",
+   "topics": [
+    "clarity",
+    "loss"
+   ],
+   "span": {
+    "start": 985,
+    "end": 1091,
+    "sha256": "a3ca01757c9789593ae37d488b7c8cb895db9a4a09977cd8af8e25f8bf0078f9"
+   }
+  },
+  {
+   "app": 601840,
+   "source": "bdeb9bbdf9d8cd0ec55fe1fbabad75b6fad501e1b565d9ee66ef92b839d0ccc2",
+   "id": "m601840-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 218,
+    "end": 301,
+    "sha256": "9573669aecce6aed709ddcc0d1ba709a87876fff6b811cb5211a816154c915a3"
+   }
+  },
+  {
+   "app": 601840,
+   "source": "bdeb9bbdf9d8cd0ec55fe1fbabad75b6fad501e1b565d9ee66ef92b839d0ccc2",
+   "id": "m601840-2",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 1927,
+    "end": 2005,
+    "sha256": "b10fd0484254bdf41fa70f09a31a275f59e98439845335362df9e1c89601f779"
+   }
+  },
+  {
+   "app": 1188930,
+   "source": "b85b488676738dfe2dea8b580700c2756086de9c2a4bd9a0f60d6cdf051a6e2c",
+   "id": "m1188930-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 275,
+    "end": 356,
+    "sha256": "0b862eabe89bf54a2a16a50c55d1ecd0b99166ed22f196c4d262e38926439b58"
+   }
+  },
+  {
+   "app": 2097570,
+   "source": "72e9886527a0632d454e3816988ce77bf992145304a980ed0727928839ab401f",
+   "id": "m2097570-1",
+   "topics": [
+    "economy",
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 360,
+    "end": 457,
+    "sha256": "cb9c963f4694a784092b786c7b268e0596094d2f1bbb6b71df7c507e73de8972"
+   }
+  },
+  {
+   "app": 2097570,
+   "source": "72e9886527a0632d454e3816988ce77bf992145304a980ed0727928839ab401f",
+   "id": "m2097570-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 1266,
+    "end": 1389,
+    "sha256": "1ec32888aa6c87c39b9a1fb9525692fd63d69f307e4c6d0f6c01fef8f5d85be3"
+   }
+  },
+  {
+   "app": 1265820,
+   "source": "eeaf1c8c9d82ff17565ed9a92c90a3f99c2bde7fa8da8b3eb4151b94d59d8568",
+   "id": "m1265820-1",
+   "topics": [
+    "draw",
+    "loss",
+    "position"
+   ],
+   "span": {
+    "start": 168,
+    "end": 270,
+    "sha256": "2f26a55815cdbaa4ec7c3a4f951b81bd77ff5698caa6fbb2d38c31c5d4875af1"
+   }
+  },
+  {
+   "app": 1265820,
+   "source": "eeaf1c8c9d82ff17565ed9a92c90a3f99c2bde7fa8da8b3eb4151b94d59d8568",
+   "id": "m1265820-2",
+   "topics": [
+    "agency",
+    "scaling"
+   ],
+   "span": {
+    "start": 363,
+    "end": 508,
+    "sha256": "d54f6a6e4dcd23bbe01e3ff33786e8d0c72d307a5e234bcc2ed0bd8f6309baaa"
+   }
+  },
+  {
+   "app": 2084000,
+   "source": "2aa6b360fa9bea47754328c4fc85103cf1ec47049b17ea9c67523b6de17be357",
+   "id": "m2084000-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 45,
+    "end": 126,
+    "sha256": "635e26607014bf32a34ce7b4316463f7639ec72554a799a7aa3bb1ef5273b0ec"
+   }
+  },
+  {
+   "app": 2084000,
+   "source": "2aa6b360fa9bea47754328c4fc85103cf1ec47049b17ea9c67523b6de17be357",
+   "id": "m2084000-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 243,
+    "end": 327,
+    "sha256": "60181476542a2f91205bbe1a55fead9d64eefa9e391bca40a0e99d0f6ef3a33b"
+   }
+  },
+  {
+   "app": 861540,
+   "source": "b89990536e6cf51b60d33421b1563c286fd64a510e8f294058a5d05a4ab4af93",
+   "id": "m861540-1",
+   "topics": [
+    "agency",
+    "scaling"
+   ],
+   "span": {
+    "start": 234,
+    "end": 460,
+    "sha256": "6512808df8209befc05659bb0d7a53290e14129804eefecb9f4844308dcd3953"
+   }
+  },
+  {
+   "app": 861540,
+   "source": "b89990536e6cf51b60d33421b1563c286fd64a510e8f294058a5d05a4ab4af93",
+   "id": "m861540-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 1111,
+    "end": 1200,
+    "sha256": "33bcd63fbc5440d01c61f3130bcb6fc39736fe48419fb79dce7fe1d004c1834f"
+   }
+  },
+  {
+   "app": 1755830,
+   "source": "c87b89bcb5f9ae89c4330602fb9965b8e28edfedb372928e47ad7a4da68280bc",
+   "id": "m1755830-1",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 1961,
+    "end": 2059,
+    "sha256": "61845864f57c5d3380e0c8357ae460d6cd060d7c362cb505cdd1ff75202919c7"
+   }
+  },
+  {
+   "app": 1755830,
+   "source": "c87b89bcb5f9ae89c4330602fb9965b8e28edfedb372928e47ad7a4da68280bc",
+   "id": "m1755830-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 543,
+    "end": 646,
+    "sha256": "34924fedd64d4449b57c16219efc324b763fe5aa4a067e39d1382f6bdaed970c"
+   }
+  },
+  {
+   "app": 1990110,
+   "source": "299f2ee0f8c19ba3223667ac7ce08e53761e7c4b4241e959913c891f2a02d687",
+   "id": "m1990110-1",
+   "topics": [
+    "agency",
+    "economy"
+   ],
+   "span": {
+    "start": 162,
+    "end": 280,
+    "sha256": "7157938444d379e26db2be02b96c363847a0a1538297dab0d6505785d2bd92cc"
+   }
+  },
+  {
+   "app": 1990110,
+   "source": "299f2ee0f8c19ba3223667ac7ce08e53761e7c4b4241e959913c891f2a02d687",
+   "id": "m1990110-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 1904,
+    "end": 1974,
+    "sha256": "67fa0248fd1fbdf73b35dd41a23bca7c228fb4d8e75a917006e09ffcf6e08310"
+   }
+  },
+  {
+   "app": 2400510,
+   "source": "311cb944bff3956e2d2eb13f6350eb246cff98837bf1068d7b1361f97ac61b0f",
+   "id": "m2400510-1",
+   "topics": [
+    "loss",
+    "synergy"
+   ],
+   "span": {
+    "start": 1263,
+    "end": 1341,
+    "sha256": "a02335edf146bf488b61b8f23daac015ffad29a935d438ddaeb5ab0fcde9345d"
+   }
+  },
+  {
+   "app": 2400510,
+   "source": "311cb944bff3956e2d2eb13f6350eb246cff98837bf1068d7b1361f97ac61b0f",
+   "id": "m2400510-2",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 634,
+    "end": 757,
+    "sha256": "15f70f2e91d2a884a2b375be6e0a2628626d9ec881440b476796c2a328856c7a"
+   }
+  },
+  {
+   "app": 1046300,
+   "source": "bdd83416917b5dc56f4b947a2612e2a740783e778f8b91309819c4f5bf183e8b",
+   "id": "m1046300-1",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 714,
+    "end": 795,
+    "sha256": "6f492177e4716ac3eb426523ef7dec29adc5c376f374e76e9c7ba26eb29da3e8"
+   }
+  },
+  {
+   "app": 1046300,
+   "source": "bdd83416917b5dc56f4b947a2612e2a740783e778f8b91309819c4f5bf183e8b",
+   "id": "m1046300-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 1087,
+    "end": 1164,
+    "sha256": "e67644d053d004ffa97dbe6dbe744682a4e627287330cf446244e0f4d9217912"
+   }
+  },
+  {
+   "app": 998740,
+   "source": "902a1ffca5be9d375c6abe37f5a61632309b607ba1fd7fb4edce2386cf0cc74b",
+   "id": "m998740-1",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 0,
+    "end": 73,
+    "sha256": "e9106cb8031d8251b965c9927414894f4a7548c68fc6d1bb2ba168e59c9198c0"
+   }
+  },
+  {
+   "app": 998740,
+   "source": "902a1ffca5be9d375c6abe37f5a61632309b607ba1fd7fb4edce2386cf0cc74b",
+   "id": "m998740-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1014,
+    "end": 1096,
+    "sha256": "109c624e9feb27da6df49c412bd7f88bc705f73372e74a20af2a3a094c1dc53e"
+   }
+  },
+  {
+   "app": 1075740,
+   "source": "efd6273794e9675c35d4fa7fb967244838a3451711e9a8e36410380e6d20266b",
+   "id": "m1075740-1",
+   "topics": [
+    "economy",
+    "loss"
+   ],
+   "span": {
+    "start": 781,
+    "end": 848,
+    "sha256": "b558ee985125affbee7e0b9af21e5e1268ff1681484078bed9ad44f38f0be270"
+   }
+  },
+  {
+   "app": 1075740,
+   "source": "efd6273794e9675c35d4fa7fb967244838a3451711e9a8e36410380e6d20266b",
+   "id": "m1075740-2",
+   "topics": [
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 1041,
+    "end": 1153,
+    "sha256": "47edad1c202fee24e9f45acb063e7ae008a5c4edb44cbd0af80569b1ba3e76af"
+   }
+  },
+  {
+   "app": 1668690,
+   "source": "035ecda174866c1c00e86c951cced872c38e8672ab5b6748cc8b749b98937a01",
+   "id": "m1668690-1",
+   "topics": [
+    "agency",
+    "draft",
+    "variety"
+   ],
+   "span": {
+    "start": 397,
+    "end": 562,
+    "sha256": "6877deb5f4310db1e2e098314360080e9f6ec29e39a2cd67593003e56a962121"
+   }
+  },
+  {
+   "app": 1668690,
+   "source": "035ecda174866c1c00e86c951cced872c38e8672ab5b6748cc8b749b98937a01",
+   "id": "m1668690-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 581,
+    "end": 699,
+    "sha256": "0ab240165c714c7a509d691311fbe9c145dbfb1bcb6c17dcbbc7823958d47ab5"
+   }
+  },
+  {
+   "app": 981430,
+   "source": "1ac7f565a25bda360372f21d84ba44d3ae0e7867412578fa48d0c7d08b795b14",
+   "id": "m981430-1",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 2002,
+    "end": 2137,
+    "sha256": "b4a8d9a9c958d483b44caa4e9b702efb8fed98c2da972b03b0a2d93bc76fe405"
+   }
+  },
+  {
+   "app": 981430,
+   "source": "1ac7f565a25bda360372f21d84ba44d3ae0e7867412578fa48d0c7d08b795b14",
+   "id": "m981430-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 1840,
+    "end": 2001,
+    "sha256": "55a8dfcb63fcc6f8f3751ed549ddea3997101762ca6cd941dbd39ada5ec4a84a"
+   }
+  },
+  {
+   "app": 2501600,
+   "source": "410dd54c877b400ceb14db16fe1e15dd33c57b4acb5833feb1b40662f3522837",
+   "id": "m2501600-1",
+   "topics": [
+    "economy",
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 256,
+    "end": 348,
+    "sha256": "5b9bb8b0dabb1a06211f6c46d03651996fffcd072526df4af4026630b64e3edc"
+   }
+  },
+  {
+   "app": 2423290,
+   "source": "facf3709ad078dee32751cd89245efc45911ca1ae45874dbbca509ac3dc0f922",
+   "id": "m2423290-1",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 295,
+    "end": 414,
+    "sha256": "353a006d058cec18727a3f224743f90da6fbf684c7559fa88878d1aa92d9879a"
+   }
+  },
+  {
+   "app": 2423290,
+   "source": "facf3709ad078dee32751cd89245efc45911ca1ae45874dbbca509ac3dc0f922",
+   "id": "m2423290-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 902,
+    "end": 1049,
+    "sha256": "402ac8b56f18082e470abb58ba0b6380ed1419440f092c3d775dc85502a2094d"
+   }
+  },
+  {
+   "app": 1879270,
+   "source": "1b5f56646b19dd2e4b01099da5937151e1486cf17ff90e2fa1cb4b1e7bc76253",
+   "id": "m1879270-1",
+   "topics": [
+    "economy",
+    "variety"
+   ],
+   "span": {
+    "start": 1869,
+    "end": 1946,
+    "sha256": "513fe2a18e22838b6a3a058e8dee805bbe5beeb65d70a9ea57aeaeb06e969deb"
+   }
+  },
+  {
+   "app": 1879270,
+   "source": "1b5f56646b19dd2e4b01099da5937151e1486cf17ff90e2fa1cb4b1e7bc76253",
+   "id": "m1879270-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 1947,
+    "end": 2080,
+    "sha256": "7096378c3714d2810f4b43e63e50cb1973f5725986965afc967598b8a49bf5a2"
+   }
+  },
+  {
+   "app": 4225280,
+   "source": "8578931271862d9555ab1738a9d4a18eec8a4ab0b616fc55e8e5ee9e6f8e382b",
+   "id": "m4225280-1",
+   "topics": [
+    "economy",
+    "variety"
+   ],
+   "span": {
+    "start": 97,
+    "end": 221,
+    "sha256": "ceeaa5c31e0d84e0302c747ab631481d00c4b56f776be83361e4c4fe514acc18"
+   }
+  },
+  {
+   "app": 4225280,
+   "source": "8578931271862d9555ab1738a9d4a18eec8a4ab0b616fc55e8e5ee9e6f8e382b",
+   "id": "m4225280-2",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 1192,
+    "end": 1289,
+    "sha256": "7f1d9888b1444c14db003aa936f3e865856fe46cb08c1c35ee54b2e2eebd626c"
+   }
+  },
+  {
+   "app": 2218060,
+   "source": "ea49a54035e69cd8e0fc0beb21cb2bef3fc935402f3c4a3a19258fc9be6995ce",
+   "id": "m2218060-1",
+   "topics": [
+    "draft",
+    "synergy"
+   ],
+   "span": {
+    "start": 687,
+    "end": 773,
+    "sha256": "53352652631dc5fec8199b707f35392b20668c604d6799925213562bd19c11fa"
+   }
+  },
+  {
+   "app": 2218060,
+   "source": "ea49a54035e69cd8e0fc0beb21cb2bef3fc935402f3c4a3a19258fc9be6995ce",
+   "id": "m2218060-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 322,
+    "end": 468,
+    "sha256": "3461a59702f8c532de90bd5ed0626d1a9b189a7ea11c079c04cdb9c6bcf996dd"
+   }
+  },
+  {
+   "app": 2190400,
+   "source": "d4e47398c874abe6e30f6f06c15c6bfdd9e0976052e3ea04c70a41697c8c2276",
+   "id": "m2190400-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 698,
+    "end": 828,
+    "sha256": "4fd4292b45bce83a8107eaa2a1c0ca96ff2362f6e30dd1de2a1ccd09fac2beab"
+   }
+  },
+  {
+   "app": 2190400,
+   "source": "d4e47398c874abe6e30f6f06c15c6bfdd9e0976052e3ea04c70a41697c8c2276",
+   "id": "m2190400-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 592,
+    "end": 697,
+    "sha256": "3bed251a3ea97e1f28f1f0ff854f5c225cbbe8795c0252c39ad2ca8b98259e14"
+   }
+  },
+  {
+   "app": 2576200,
+   "source": "6691af591a977849ef564530ea54599e00e0a64b89bb2e8b680ee1f4679201f1",
+   "id": "m2576200-1",
+   "topics": [
+    "position",
+    "scaling"
+   ],
+   "span": {
+    "start": 744,
+    "end": 811,
+    "sha256": "4840658833da3072ae483dccb39f77f051aeb7cd1c4c1618dd88389f017aca6d"
+   }
+  },
+  {
+   "app": 2576200,
+   "source": "6691af591a977849ef564530ea54599e00e0a64b89bb2e8b680ee1f4679201f1",
+   "id": "m2576200-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 1458,
+    "end": 1532,
+    "sha256": "df0ef3674cbb7135897e00b804d970a92d00590ace49846db950b01752269666"
+   }
+  },
+  {
+   "app": 4955350,
+   "source": "82cc227be2f9dd38fad86a5f5cc21812421fc2ecfe072ebfd7fa38028c61b0c0",
+   "id": "m4955350-1",
+   "topics": [
+    "economy",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 514,
+    "end": 612,
+    "sha256": "2fbe6232ac6eea656ded487f7cd74dcc6c1090058c4fbec0111257b7d1d3590c"
+   }
+  },
+  {
+   "app": 4955350,
+   "source": "82cc227be2f9dd38fad86a5f5cc21812421fc2ecfe072ebfd7fa38028c61b0c0",
+   "id": "m4955350-2",
+   "topics": [
+    "agency",
+    "economy"
+   ],
+   "span": {
+    "start": 143,
+    "end": 200,
+    "sha256": "c0cd8cd438bc3bffe3e2be0e14c7fa95329ca0e580c1047bf3877956b28a2641"
+   }
+  },
+  {
+   "app": 5371550,
+   "source": "864f14383ecc14e9c172e24062ae7d00baefd6b78101dc2b56dd961afad5e232",
+   "id": "m5371550-1",
+   "topics": [
+    "draft",
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 683,
+    "end": 805,
+    "sha256": "348eb2adac94005f7c293b9db9bfd5bd44560899386477d10dd6d4daa2cc0aef"
+   }
+  },
+  {
+   "app": 5371550,
+   "source": "864f14383ecc14e9c172e24062ae7d00baefd6b78101dc2b56dd961afad5e232",
+   "id": "m5371550-2",
+   "topics": [
+    "loss",
+    "position"
+   ],
+   "span": {
+    "start": 54,
+    "end": 149,
+    "sha256": "f3895999531742bef3406829a6f96ac8b8688003362375ac62b6bea7993befff"
+   }
+  },
+  {
+   "app": 2338040,
+   "source": "0f1582f0db5c83c94c230db59ceee6ec9f73c1a47c54416ad18561cc9c7be516",
+   "id": "m2338040-1",
+   "topics": [
+    "position",
+    "variety"
+   ],
+   "span": {
+    "start": 582,
+    "end": 720,
+    "sha256": "57a8a3a91e759ef3a394a7297ffce5cc272c6871ccb7d1e4158f4d8041134602"
+   }
+  },
+  {
+   "app": 2338040,
+   "source": "0f1582f0db5c83c94c230db59ceee6ec9f73c1a47c54416ad18561cc9c7be516",
+   "id": "m2338040-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 1132,
+    "end": 1220,
+    "sha256": "7bd421c4ea3c1610a47389d7e9100c6e30f4cf0a6dfa42d2c7519a7c55e0dfce"
+   }
+  },
+  {
+   "app": 5372430,
+   "source": "a26a330b3e24d0512a49415e6d48137489a75b3d2083f50862a27977e50c0c17",
+   "id": "m5372430-1",
+   "topics": [
+    "agency",
+    "economy",
+    "synergy"
+   ],
+   "span": {
+    "start": 1273,
+    "end": 1366,
+    "sha256": "5773ce6739516151f05497ce7aeee3b0fd8bc41e0c3c3def560854f4afbbff12"
+   }
+  },
+  {
+   "app": 5372430,
+   "source": "a26a330b3e24d0512a49415e6d48137489a75b3d2083f50862a27977e50c0c17",
+   "id": "m5372430-2",
+   "topics": [
+    "draw",
+    "economy"
+   ],
+   "span": {
+    "start": 626,
+    "end": 815,
+    "sha256": "91d9ad06f671d6471a50f1233d8cbdf2a73727274b34c4d0acbeedd7ff5cb984"
+   }
+  },
+  {
+   "app": 3007890,
+   "source": "5c5446f71042dad34886281e71762370b501d6ba7193c0c4f74cadbb4c840534",
+   "id": "m3007890-1",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 263,
+    "end": 403,
+    "sha256": "41bef319a8a03202fa2c50e1f8962f10d79bee50aee250bfba3b2f669cb79f6a"
+   }
+  },
+  {
+   "app": 3007890,
+   "source": "5c5446f71042dad34886281e71762370b501d6ba7193c0c4f74cadbb4c840534",
+   "id": "m3007890-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 178,
+    "end": 262,
+    "sha256": "8ea779b860e3043d2d1a5d64fb7aa843402cf2c241bee4666ae47738579640ae"
+   }
+  },
+  {
+   "app": 3600310,
+   "source": "b18936def203e3f69f1221dac4b0d59878b26ac8254f7e33608be02aeb73a265",
+   "id": "m3600310-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 1294,
+    "end": 1424,
+    "sha256": "2efde502ae18bf5f13c3e9629b07d28f18f000711b3697524c211eebfa8084ea"
+   }
+  },
+  {
+   "app": 3600310,
+   "source": "b18936def203e3f69f1221dac4b0d59878b26ac8254f7e33608be02aeb73a265",
+   "id": "m3600310-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 0,
+    "end": 121,
+    "sha256": "e71ce696f8b9c68ba07130689206d1fdddc8ec42b9e4f99a9a6dedbe71266d04"
+   }
+  },
+  {
+   "app": 2529010,
+   "source": "ca3db0eec5ebfe498963e7d7643a9830c96cb6eab51040b30c64e0183a51f706",
+   "id": "m2529010-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 231,
+    "end": 334,
+    "sha256": "3a56247c1353fe604c0cfdf14ab2a64b7a5cfddf84dbb8683d2c9f0d12944d8b"
+   }
+  },
+  {
+   "app": 3624300,
+   "source": "397776c075bbff40bcab51d8539eb7038786cae068e83e7b4b9cc9d7cd4bddee",
+   "id": "m3624300-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 60,
+    "end": 225,
+    "sha256": "7fc597b0dab6da47b03c3b3640e347de1e764d8428d80f911ce2cbdeb3ce816f"
+   }
+  },
+  {
+   "app": 3624300,
+   "source": "397776c075bbff40bcab51d8539eb7038786cae068e83e7b4b9cc9d7cd4bddee",
+   "id": "m3624300-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 1128,
+    "end": 1191,
+    "sha256": "5ff79368e1be94c8b6b591c84fa7322ca3bb0549ebe90728fd28ec8756c2a39f"
+   }
+  },
+  {
+   "app": 2800170,
+   "source": "cf34c57487c55a2b528b3324475e81817cc7a63b161dc202daf86f1330cdcd05",
+   "id": "m2800170-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 28,
+    "end": 122,
+    "sha256": "cd84d66e594ea93c1dbb73d577e9a15cb56a5dc5f6b315b4d7ce9f8da8fe2fb2"
+   }
+  },
+  {
+   "app": 826740,
+   "source": "0c373641078dd5e423f6d2f2e869271ddd2c5ecd41d86974d858d25ee790359e",
+   "id": "m826740-1",
+   "topics": [
+    "agency",
+    "economy",
+    "variety"
+   ],
+   "span": {
+    "start": 401,
+    "end": 574,
+    "sha256": "536303c8be831af544a6368a2e8eabae044aecd010f52301d3059d26eea0c6b9"
+   }
+  },
+  {
+   "app": 1622400,
+   "source": "ece5ca9077d5d49458c6f297bf0d9cf56f07bdd612b33014de3405b3f96bf211",
+   "id": "m1622400-1",
+   "topics": [
+    "agency",
+    "clarity"
+   ],
+   "span": {
+    "start": 1729,
+    "end": 1890,
+    "sha256": "d43846e853fa3104cc66ddeb16435768a3e0ec84de8b7158c789f28f857f22e4"
+   }
+  },
+  {
+   "app": 1622400,
+   "source": "ece5ca9077d5d49458c6f297bf0d9cf56f07bdd612b33014de3405b3f96bf211",
+   "id": "m1622400-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 1336,
+    "end": 1587,
+    "sha256": "2d4cf6404399f3a64de8cd7f17ff0dc79b7aa408b6bb054b7f2bcfae4d3f8f57"
+   }
+  },
+  {
+   "app": 3355940,
+   "source": "6fa7b3c24a06239a96c29ea8772acd197fe9c4734b7fd083370e9edf6e4ef4eb",
+   "id": "m3355940-1",
+   "topics": [
+    "agency",
+    "draft"
+   ],
+   "span": {
+    "start": 1567,
+    "end": 1638,
+    "sha256": "7b4b47e4c9469159ddd2e8dd3a4fd77adf88f78435b841dc48f6d53ca810876e"
+   }
+  },
+  {
+   "app": 3355940,
+   "source": "6fa7b3c24a06239a96c29ea8772acd197fe9c4734b7fd083370e9edf6e4ef4eb",
+   "id": "m3355940-2",
+   "topics": [
+    "economy",
+    "loss"
+   ],
+   "span": {
+    "start": 230,
+    "end": 317,
+    "sha256": "82bffd2150fe77de336baa5c52d4f6c01586ad1f22165e4e8e345bad0200ce0c"
+   }
+  },
+  {
+   "app": 2261750,
+   "source": "ef4b4b62a3a18ccf5727436c4306dfd6f1c36f4f51a324fde9a498d961addca8",
+   "id": "m2261750-1",
+   "topics": [
+    "economy",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 836,
+    "end": 955,
+    "sha256": "71b447e0473a81d35e895dee3c841ad667cef9fd946264087fba036d2f1ca554"
+   }
+  },
+  {
+   "app": 2261750,
+   "source": "ef4b4b62a3a18ccf5727436c4306dfd6f1c36f4f51a324fde9a498d961addca8",
+   "id": "m2261750-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 787,
+    "end": 835,
+    "sha256": "5f974380fcc83612054045568ffb5ffabcb069f2798e85bc59b2e29dd310db9b"
+   }
+  },
+  {
+   "app": 3649160,
+   "source": "4e31c132bb4e322575d3bdf01b965cb5d75d047d62b340efdd866d8803e8ce91",
+   "id": "m3649160-1",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 273,
+    "end": 368,
+    "sha256": "566a5f0319366361921cafb208da01b5de7d5d85c971e4c9913e3ffc0b069af9"
+   }
+  },
+  {
+   "app": 1126890,
+   "source": "482ce005b8533e032775f6b3393c9a5d496c71414424255514070f60ce286570",
+   "id": "m1126890-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 783,
+    "end": 886,
+    "sha256": "6c05f5c429dfafbc041957acf912eec6d2f19ab76dfbaaa6033f7cbb9f8a8616"
+   }
+  },
+  {
+   "app": 1937110,
+   "source": "61a5ce00ffd896e4618203c4ed7b3efcaac1e5bf12e0bd2b78cc19c210d5c6c0",
+   "id": "m1937110-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 1484,
+    "end": 1568,
+    "sha256": "9e6d902aac2f117d237afd4ea70b3929fe1b8f318693dec342881ff20a7df74b"
+   }
+  },
+  {
+   "app": 1937110,
+   "source": "61a5ce00ffd896e4618203c4ed7b3efcaac1e5bf12e0bd2b78cc19c210d5c6c0",
+   "id": "m1937110-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 451,
+    "end": 571,
+    "sha256": "d3297e90cadd6170ca9b960c9ff053f79efc5b683f6589cb0a95a86965d147b5"
+   }
+  },
+  {
+   "app": 1604210,
+   "source": "35d4071c8429bd7133025dbc90ce376e97f64fd37bb8da9800f160eb66fe9c3c",
+   "id": "m1604210-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 398,
+    "end": 470,
+    "sha256": "b00f15cf3d4d5b05af8546fa91ab10b42f0f9769e62f968ace1c45f0dcfb8dc6"
+   }
+  },
+  {
+   "app": 1604210,
+   "source": "35d4071c8429bd7133025dbc90ce376e97f64fd37bb8da9800f160eb66fe9c3c",
+   "id": "m1604210-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 669,
+    "end": 801,
+    "sha256": "19ed090abe98c1ed525b5b8b8f8df994702fa23695a3b2aa2ae1ad01dbf5c25f"
+   }
+  },
+  {
+   "app": 2686020,
+   "source": "33dd697e393d89c0b20bb15171fd3fb958891f049de44bb147f72f2c1c702b1a",
+   "id": "m2686020-1",
+   "topics": [
+    "loss",
+    "synergy"
+   ],
+   "span": {
+    "start": 692,
+    "end": 796,
+    "sha256": "188d63b7032b39669bd5f95484c896f46659c9ff343001610208011d35f300ba"
+   }
+  },
+  {
+   "app": 2686020,
+   "source": "33dd697e393d89c0b20bb15171fd3fb958891f049de44bb147f72f2c1c702b1a",
+   "id": "m2686020-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 909,
+    "end": 1021,
+    "sha256": "e0307d1a373392773308bb3a5641cae5c9ee052a9ce12ad3752151b119c76038"
+   }
+  },
+  {
+   "app": 3823430,
+   "source": "25039049c74579ce526bdbdd6048e8b91505de500bd8a37f4b48e74e78c510fc",
+   "id": "m3823430-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 616,
+    "end": 760,
+    "sha256": "a01a196892a5fb5e734a80502c64ac235b17f7a9290c04cb28de39cd80335431"
+   }
+  },
+  {
+   "app": 1260590,
+   "source": "41e3e90544356ba4f0411ec73305f8096be3cd81cc5ea3f664957e6fd1c8067b",
+   "id": "m1260590-1",
+   "topics": [
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 912,
+    "end": 1018,
+    "sha256": "7a5aa4d9a1427072ea74a866a7c27e74fe70f9c103b386c6189986976b0c2f4e"
+   }
+  },
+  {
+   "app": 1260590,
+   "source": "41e3e90544356ba4f0411ec73305f8096be3cd81cc5ea3f664957e6fd1c8067b",
+   "id": "m1260590-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 120,
+    "end": 222,
+    "sha256": "92fe57089cda73c35e09a3cfb5b3fae490371a6c7a0f0acc17e9e94688eba7a9"
+   }
+  },
+  {
+   "app": 1893620,
+   "source": "4d367f9283a6622daabc43fa09de236571971e045f63683bd6188aae1e99fb49",
+   "id": "m1893620-1",
+   "topics": [
+    "agency",
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 2270,
+    "end": 2416,
+    "sha256": "5167ce4c4b4b8ab24fe64ab7fd946754976ab69f7adb7cbbd9166007f30036cf"
+   }
+  },
+  {
+   "app": 1893620,
+   "source": "4d367f9283a6622daabc43fa09de236571971e045f63683bd6188aae1e99fb49",
+   "id": "m1893620-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 2446,
+    "end": 2525,
+    "sha256": "e126670c57ab3352696fdaa79221c339420321b1a8d983708a2ab05c885ca41c"
+   }
+  },
+  {
+   "app": 3966890,
+   "source": "bd798ad8e9d12fb7b5f962d5d4235def60324e5ead49e73bf6d09e8ddc4ac06e",
+   "id": "m3966890-1",
+   "topics": [
+    "draft",
+    "scaling"
+   ],
+   "span": {
+    "start": 875,
+    "end": 984,
+    "sha256": "f5cce78013a3c9b4d7afeb09bb86382057cedc141819cf30ae9ff5cb69004ed8"
+   }
+  },
+  {
+   "app": 3966890,
+   "source": "bd798ad8e9d12fb7b5f962d5d4235def60324e5ead49e73bf6d09e8ddc4ac06e",
+   "id": "m3966890-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 1242,
+    "end": 1351,
+    "sha256": "3f871b006ac6142f8d0f98d64421cd5c77cf222180fd48ff332f906bd995abbd"
+   }
+  },
+  {
+   "app": 3112170,
+   "source": "35f7f2e63a4259cfbf6c53128f84682829df834027d9ea1acc45a82c032f9eff",
+   "id": "m3112170-1",
+   "topics": [
+    "draw",
+    "synergy"
+   ],
+   "span": {
+    "start": 1935,
+    "end": 2006,
+    "sha256": "63195e21e755d2d34e511c568e60eb5546d552df851948a63efc9573678196e9"
+   }
+  },
+  {
+   "app": 3112170,
+   "source": "35f7f2e63a4259cfbf6c53128f84682829df834027d9ea1acc45a82c032f9eff",
+   "id": "m3112170-2",
+   "topics": [
+    "agency",
+    "synergy"
+   ],
+   "span": {
+    "start": 641,
+    "end": 788,
+    "sha256": "6b9607e29727a2bfddf94de1149f3cb0c02ea16eea4e081b3b1cfa3b52043a54"
+   }
+  },
+  {
+   "app": 1494560,
+   "source": "dfdaeb4361b01c6d60be8d58e0be952f34c0fef8c205271676a96ebc913b0432",
+   "id": "m1494560-1",
+   "topics": [
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 130,
+    "end": 255,
+    "sha256": "f1143fd8d8629fe5904ce1e742598199a75dcbb7f59e6a68ca4513d9f4e39815"
+   }
+  },
+  {
+   "app": 1494560,
+   "source": "dfdaeb4361b01c6d60be8d58e0be952f34c0fef8c205271676a96ebc913b0432",
+   "id": "m1494560-2",
+   "topics": [
+    "economy",
+    "synergy"
+   ],
+   "span": {
+    "start": 256,
+    "end": 383,
+    "sha256": "082eff50e31c284d2f8ab5acc7c8e33b2f6b02aa4a97b4a4447df7d257162df3"
+   }
+  },
+  {
+   "app": 1127610,
+   "source": "7a3bd87c36d86d3aa9f3a7a240fc13baa9eb65a06ee109202fc143735ccc1265",
+   "id": "m1127610-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 339,
+    "end": 408,
+    "sha256": "4861f4b92a7845ca9429fa63b9b99b0ba9d6e3eb05b81938f041e09757f96298"
+   }
+  },
+  {
+   "app": 1127610,
+   "source": "7a3bd87c36d86d3aa9f3a7a240fc13baa9eb65a06ee109202fc143735ccc1265",
+   "id": "m1127610-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 698,
+    "end": 829,
+    "sha256": "361c7733a82effe5f41cfc8c6d066d0af2481ceffc0fc627de63cff73f09747b"
+   }
+  },
+  {
+   "app": 2095290,
+   "source": "d5a30ff2ca142bccf939e7a4fbc8d486b7c2fe678d885ba4f944a14838acfc35",
+   "id": "m2095290-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 731,
+    "end": 856,
+    "sha256": "f05b9d7c119060073c5d3a3fcbe3c33e047280f41bf683f997e3260e89523d8e"
+   }
+  },
+  {
+   "app": 2095290,
+   "source": "d5a30ff2ca142bccf939e7a4fbc8d486b7c2fe678d885ba4f944a14838acfc35",
+   "id": "m2095290-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 451,
+    "end": 567,
+    "sha256": "5cffadd9df6861da447f5a9c0af0436f4817084c3118b3951ffff974aca72773"
+   }
+  },
+  {
+   "app": 2087460,
+   "source": "0a74ad30dc11a2bd539067f224d8a2332c50205a2a363217e65e991bb3a2df44",
+   "id": "m2087460-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 456,
+    "end": 549,
+    "sha256": "e8218a6d79a646e5a00cc6249681fa6457e0627f0fefcf365f1a3b7b245c0870"
+   }
+  },
+  {
+   "app": 1608040,
+   "source": "2fdd6e05219dbedd5c95994cb903a6201635ed9fee5c19ddce804b2f193cf470",
+   "id": "m1608040-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 487,
+    "end": 590,
+    "sha256": "583c2d58ed72218c10edbf54c4ea6a1de47e5068c3dce9d5448a085c56e0f5c2"
+   }
+  },
+  {
+   "app": 2960560,
+   "source": "2b7574e314fc93c05d91cc81d66bb2485a26c246f27a9e8c7eeb3ef3a5ae5af1",
+   "id": "m2960560-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 1157,
+    "end": 1321,
+    "sha256": "4843c405cc6d287a4ecdae0ec816a078d75542fd99cb398b0821b8bad9de8dbe"
+   }
+  },
+  {
+   "app": 2719030,
+   "source": "a2973c5e240fabbe59a1a4c7cf21405e378d7921e8e739d27c5b29cfe81faded",
+   "id": "m2719030-1",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 1532,
+    "end": 1629,
+    "sha256": "7ae678e275b056387e4133e9d697a128f19d8455f16cc838738e8f693b30b051"
+   }
+  },
+  {
+   "app": 2719030,
+   "source": "a2973c5e240fabbe59a1a4c7cf21405e378d7921e8e739d27c5b29cfe81faded",
+   "id": "m2719030-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 496,
+    "end": 573,
+    "sha256": "a222acb86df18820204e03bf3b71f80ba1dcdbc317a2b8242d430a0d3bd78fa8"
+   }
+  },
+  {
+   "app": 449960,
+   "source": "be4a9cc146e5c105e200fa95158633b70a304947de238b5057bea4df3bbaa088",
+   "id": "m449960-1",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 1350,
+    "end": 1545,
+    "sha256": "bc3a97ae2da6496f97cee39b9a727097287bf134d90734ed452c24ba5085bc93"
+   }
+  },
+  {
+   "app": 449960,
+   "source": "be4a9cc146e5c105e200fa95158633b70a304947de238b5057bea4df3bbaa088",
+   "id": "m449960-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 772,
+    "end": 830,
+    "sha256": "5df3360c80186c3b592fc36a5927a1173a5acd6b4795b9b7e6f819201684affd"
+   }
+  },
+  {
+   "app": 1108370,
+   "source": "7891c07bd08ca61107604f2d3cdbaa2e8d1b9bc6b18dba54b851b605d65fb74a",
+   "id": "m1108370-1",
+   "topics": [
+    "draft",
+    "scaling"
+   ],
+   "span": {
+    "start": 540,
+    "end": 616,
+    "sha256": "ced386f50ef68863cb2626665bd9c3eb86d348eca51c91e4002dd32231c18613"
+   }
+  },
+  {
+   "app": 1108370,
+   "source": "7891c07bd08ca61107604f2d3cdbaa2e8d1b9bc6b18dba54b851b605d65fb74a",
+   "id": "m1108370-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 1348,
+    "end": 1429,
+    "sha256": "b186ddd013c667e817d9390f465b4b6b6c2c5049a5323eb412e6ac2fe71daa8b"
+   }
+  },
+  {
+   "app": 266510,
+   "source": "205f4e1405a4e8851562220ea77a47add8d81940a33237906dc0a7ae0ab90496",
+   "id": "m266510-1",
+   "topics": [
+    "position",
+    "variety"
+   ],
+   "span": {
+    "start": 1013,
+    "end": 1207,
+    "sha256": "1df4c6e1ca7083a6ec82a3660d3f19f1f1d29a4a1b797f2a87e13e4d8c270748"
+   }
+  },
+  {
+   "app": 266510,
+   "source": "205f4e1405a4e8851562220ea77a47add8d81940a33237906dc0a7ae0ab90496",
+   "id": "m266510-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 956,
+    "end": 1012,
+    "sha256": "7bda2ec1b0a303eb59eef0fd7b84cae81a248ac1038a5453a436fa688da75dec"
+   }
+  },
+  {
+   "app": 2427700,
+   "source": "540f917001581fe372ee92b14d3e1f0676f69617eae13d20296406f4b4f6596d",
+   "id": "m2427700-1",
+   "topics": [
+    "economy",
+    "variety"
+   ],
+   "span": {
+    "start": 23,
+    "end": 94,
+    "sha256": "23d9349eaa26c8486c9c9a448fc90f376de1110c4bb383aa813a215f9f99a476"
+   }
+  },
+  {
+   "app": 1232580,
+   "source": "789ec5e14fc898ab9007fcbe1a6f6af69c62dbfa2f064a6e89c6411672bee083",
+   "id": "m1232580-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 171,
+    "end": 312,
+    "sha256": "40f5120ae6baa711b710ae23fad71504ae422a5234f800401bd94d1e276204dd"
+   }
+  },
+  {
+   "app": 2644610,
+   "source": "3ed091f4ce849545822181a84d394cb3b75a3a6d99b6e509e08d8468b748ea7f",
+   "id": "m2644610-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 368,
+    "end": 465,
+    "sha256": "eb09d53eb44f56958f9bd1e83f02c07e88767d8eb88b95e370c0915e7ab2bfac"
+   }
+  },
+  {
+   "app": 3425390,
+   "source": "70ab96d8102f26341c4fd287a6a785790954c31fca89962620fd1502176967ae",
+   "id": "m3425390-1",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 370,
+    "end": 542,
+    "sha256": "fcaecb5c80b1dba53b34b3bb09164c44bf36d7c71159a0d727652f466f214281"
+   }
+  },
+  {
+   "app": 3425390,
+   "source": "70ab96d8102f26341c4fd287a6a785790954c31fca89962620fd1502176967ae",
+   "id": "m3425390-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 0,
+    "end": 157,
+    "sha256": "1dca70cc0f7d5bd8d1ed4c064b09bb296e5406d0a70cc26744245cbcaa77faa2"
+   }
+  },
+  {
+   "app": 4771890,
+   "source": "b22b47d5f3d4b71cc427d7e24c81a044edb98da340444d452710901856154ddb",
+   "id": "m4771890-1",
+   "topics": [
+    "clarity",
+    "scaling"
+   ],
+   "span": {
+    "start": 954,
+    "end": 1032,
+    "sha256": "6f177cb459d0f3b0e67db6a1aeab32be610e13de55b2843e564fe7c6b30e5155"
+   }
+  },
+  {
+   "app": 4771890,
+   "source": "b22b47d5f3d4b71cc427d7e24c81a044edb98da340444d452710901856154ddb",
+   "id": "m4771890-2",
+   "topics": [
+    "loss",
+    "position"
+   ],
+   "span": {
+    "start": 1220,
+    "end": 1357,
+    "sha256": "b97d685efbaf842ce5616e2c4e8a5861029bbea65b3bf67a2d3dcf6b29fe4ce9"
+   }
+  },
+  {
+   "app": 3650350,
+   "source": "bd26893078d28474cae780bd2267c51876023cd023c296e906adf9fee6d24382",
+   "id": "m3650350-1",
+   "topics": [
+    "draft",
+    "economy"
+   ],
+   "span": {
+    "start": 1637,
+    "end": 1765,
+    "sha256": "7e93039dd5c73d1065358dc6e541a894c05526eb9acc8678476608f405cd3727"
+   }
+  },
+  {
+   "app": 3650350,
+   "source": "bd26893078d28474cae780bd2267c51876023cd023c296e906adf9fee6d24382",
+   "id": "m3650350-2",
+   "topics": [
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 2103,
+    "end": 2369,
+    "sha256": "14912bdd0063a1a01665ae6c0cf05bebf472a8c10ec73f68a9158096607ce702"
+   }
+  },
+  {
+   "app": 3963830,
+   "source": "7b93a5f691f4a18daa7213e7a9ec4c157b5129ed2a79446ade07512ba9699232",
+   "id": "m3963830-1",
+   "topics": [
+    "draw",
+    "loss",
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 289,
+    "end": 405,
+    "sha256": "3e407b1c9913c4533c1d0784450dc893c6fb775f8f0a81f7fde5dc11aeb7b97d"
+   }
+  },
+  {
+   "app": 3963830,
+   "source": "7b93a5f691f4a18daa7213e7a9ec4c157b5129ed2a79446ade07512ba9699232",
+   "id": "m3963830-2",
+   "topics": [
+    "economy",
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 75,
+    "end": 206,
+    "sha256": "db1df3202ceb0a5606cf2345f180bf25e3b06ddc645ff729c155ca751f4a8858"
+   }
+  },
+  {
+   "app": 3460540,
+   "source": "64c63a5f0c5f48d2c193ade8b44715491bcc59f5c31ca8e914317e7a6eaf3edf",
+   "id": "m3460540-1",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 809,
+    "end": 878,
+    "sha256": "84459baaff2f57c50a47821098adab7f125fc36d21b82f3e5e876af8c4b3d8ee"
+   }
+  },
+  {
+   "app": 3460540,
+   "source": "64c63a5f0c5f48d2c193ade8b44715491bcc59f5c31ca8e914317e7a6eaf3edf",
+   "id": "m3460540-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 1325,
+    "end": 1372,
+    "sha256": "058255580aa806724f62ddef7ce992fd229fc41250ba66ff11b2dd9d898d16a6"
+   }
+  },
+  {
+   "app": 4875500,
+   "source": "226cc4add2c89f1da12cfb800dbea19ce8294d3c0926d12c576a388887b75c6c",
+   "id": "m4875500-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 877,
+    "end": 1006,
+    "sha256": "f6ec6d6a1de8af0adfcbff9242285216374cb21210497af8b5cb518287549a38"
+   }
+  },
+  {
+   "app": 5379690,
+   "source": "e9a4a0e7821e2a5c56b453f3770f6b4148d70fb381a3577826207fda9acc90fe",
+   "id": "m5379690-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 64,
+    "end": 300,
+    "sha256": "358aa8f44ea043b3f2e730f4387c395e1b8810ab826b05fb39fabc3ce8f30ec0"
+   }
+  },
+  {
+   "app": 4571100,
+   "source": "805f273f86db7e9686d4ecccefdcfe6210ac8157d46ec50efca947ed5ce0bcae",
+   "id": "m4571100-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 650,
+    "end": 817,
+    "sha256": "561e035584be404bd80372ca9f8b483c125a12e0561e654dbd7474d8b9a8f408"
+   }
+  },
+  {
+   "app": 4571100,
+   "source": "805f273f86db7e9686d4ecccefdcfe6210ac8157d46ec50efca947ed5ce0bcae",
+   "id": "m4571100-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 1036,
+    "end": 1180,
+    "sha256": "eac8a3530e1a351d4e39ccc1bf5ab9fde58b5faccce692a7a39eb80c871875d9"
+   }
+  },
+  {
+   "app": 3106070,
+   "source": "43ec9c55a44503c1d0db0c7a99075a7d1240cf0fd96a551c08f877e19369dd53",
+   "id": "m3106070-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 317,
+    "end": 414,
+    "sha256": "7e19c9fb6b4b1da19275c2855d2840df25a1d24a87a2179cfdbd59a476ef0692"
+   }
+  },
+  {
+   "app": 3106070,
+   "source": "43ec9c55a44503c1d0db0c7a99075a7d1240cf0fd96a551c08f877e19369dd53",
+   "id": "m3106070-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 131,
+    "end": 201,
+    "sha256": "671efed99cb3262f2d857386abed7c26898e6089cdba05e3ea3b1b38130ecba8"
+   }
+  },
+  {
+   "app": 2479070,
+   "source": "0674db845715be38f0bcd247f0d3c9a24b35cd992cffde186a3b13ac58fbc4d2",
+   "id": "m2479070-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 1396,
+    "end": 1493,
+    "sha256": "8c4a5ac7abd06523e92252e9f73c94fc608dd74ef8db45a5a8088e5100956ebf"
+   }
+  },
+  {
+   "app": 3408020,
+   "source": "aff4ac2cd903796198b329f48caa41e0da72483f7b482a6e2065bfc0725acf3e",
+   "id": "m3408020-1",
+   "topics": [
+    "agency",
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 436,
+    "end": 530,
+    "sha256": "8fe797d3bbaa790cb4e0a70f3209ec308b30255b69e0772a4631f4f5e7a0349c"
+   }
+  },
+  {
+   "app": 3408020,
+   "source": "aff4ac2cd903796198b329f48caa41e0da72483f7b482a6e2065bfc0725acf3e",
+   "id": "m3408020-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 627,
+    "end": 779,
+    "sha256": "198b4a046611b26a8c9acc5482c5e8c70c3c7b1795c0074bf5f5e28a215cc14d"
+   }
+  },
+  {
+   "app": 2684510,
+   "source": "3e5f014ca20254f8283a1073bc034e30fe75251c7417a17de60fe42ebaf56068",
+   "id": "m2684510-1",
+   "topics": [
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 541,
+    "end": 663,
+    "sha256": "ad60cd9cf52e14d1446921a63409316b476e621f0187e4792bbdb912558535a8"
+   }
+  },
+  {
+   "app": 2684510,
+   "source": "3e5f014ca20254f8283a1073bc034e30fe75251c7417a17de60fe42ebaf56068",
+   "id": "m2684510-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 880,
+    "end": 1026,
+    "sha256": "f0c37e33420d551c02606a82b76b6f76a7f240349d93a866bf9fc870b168ba02"
+   }
+  },
+  {
+   "app": 3833300,
+   "source": "57f92e17ede59c35e1c7d0ba45b7a445b21665c3c46dc70e180a46c1f87962fb",
+   "id": "m3833300-1",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 1210,
+    "end": 1262,
+    "sha256": "16f02ad31fd1d699eb0c0207fedfa35a6d014c45f1567cf2efe275da240e2fc6"
+   }
+  },
+  {
+   "app": 3833300,
+   "source": "57f92e17ede59c35e1c7d0ba45b7a445b21665c3c46dc70e180a46c1f87962fb",
+   "id": "m3833300-2",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 704,
+    "end": 819,
+    "sha256": "bbeaaecfeaf1291389d12a064624c8a20eb7d939dc28266446204bbd407f6152"
+   }
+  },
+  {
+   "app": 3649690,
+   "source": "1cd3fd7a4beb05ee931a47e8435b4b6154ef276c6725e78e54a9252c0790bda4",
+   "id": "m3649690-1",
+   "topics": [
+    "position",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 520,
+    "end": 654,
+    "sha256": "0f6f68c1566b78f2119a292dc590fe036aabf7c6e6d448659a6fc45da1763746"
+   }
+  },
+  {
+   "app": 3649690,
+   "source": "1cd3fd7a4beb05ee931a47e8435b4b6154ef276c6725e78e54a9252c0790bda4",
+   "id": "m3649690-2",
+   "topics": [
+    "economy",
+    "synergy"
+   ],
+   "span": {
+    "start": 1001,
+    "end": 1114,
+    "sha256": "259387958b42abc6bf04ef356f52554154d2b725c5487ecef0727cc986aa0398"
+   }
+  },
+  {
+   "app": 1932210,
+   "source": "9962d249f5becbd1de136826ce0ee587a75c32e4e66dffb5c8b5c2e88220ce32",
+   "id": "m1932210-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 431,
+    "end": 490,
+    "sha256": "eed87084f8d504395080b2b55942dcacf2f49b2999b625247eeadb2f2e50d174"
+   }
+  },
+  {
+   "app": 1932210,
+   "source": "9962d249f5becbd1de136826ce0ee587a75c32e4e66dffb5c8b5c2e88220ce32",
+   "id": "m1932210-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 282,
+    "end": 430,
+    "sha256": "a2b9a59542848cca8d4d9522eebc94286580d1ff448ae806640f4b65b9811871"
+   }
+  },
+  {
+   "app": 2088770,
+   "source": "41cd10ae8083f41a40eb26ca7282dcb60f77d0bde0b49c4c0e1f6eee3bdfe591",
+   "id": "m2088770-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 0,
+    "end": 138,
+    "sha256": "a797ac8f66b6a315e590836a1cd139fea472c6aa2bfc93627b43d9a93bd043f9"
+   }
+  },
+  {
+   "app": 2088770,
+   "source": "41cd10ae8083f41a40eb26ca7282dcb60f77d0bde0b49c4c0e1f6eee3bdfe591",
+   "id": "m2088770-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 275,
+    "end": 452,
+    "sha256": "405e602be9952353ed7b65cf73a3666dc1ef93f3578ee88f7acf2268b64ee36c"
+   }
+  },
+  {
+   "app": 1924010,
+   "source": "65ea6df05a503e6c96bcad97f544da640eabca6dea6d65e96fa702b797830d15",
+   "id": "m1924010-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 603,
+    "end": 672,
+    "sha256": "dec3ff5fe830f13f87543d180492c7129eb3d05acc0a2359004c68b8e309e75e"
+   }
+  },
+  {
+   "app": 1924010,
+   "source": "65ea6df05a503e6c96bcad97f544da640eabca6dea6d65e96fa702b797830d15",
+   "id": "m1924010-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 26,
+    "end": 90,
+    "sha256": "08e5be3e1b2548943f897680b63bb6330a92be8d3558399a9b1216043c8e3e81"
+   }
+  },
+  {
+   "app": 4204940,
+   "source": "325c6bbf49ea16b2404e2f15ddaa3b5f158e1ee00418de07a5050b50c75ad45c",
+   "id": "m4204940-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 132,
+    "end": 300,
+    "sha256": "59c9e1708ec32f3e597e7c36e6861a53a98387b29aff7cdb6346820745b637f4"
+   }
+  },
+  {
+   "app": 4204940,
+   "source": "325c6bbf49ea16b2404e2f15ddaa3b5f158e1ee00418de07a5050b50c75ad45c",
+   "id": "m4204940-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 301,
+    "end": 470,
+    "sha256": "46b671c77e4c27340ab38ce096b08e41b7c7c8ee01a96d4b9c74d7881c026a00"
+   }
+  },
+  {
+   "app": 2006990,
+   "source": "f997e2f4cb2c1dba4e8000a2c22bb129683cab04ae61183ae169d403c7409c4c",
+   "id": "m2006990-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 768,
+    "end": 858,
+    "sha256": "83a1086e9cee11b89f6c08793db51d671ff0d0a7dcfe993a77f4f68dea49ae13"
+   }
+  },
+  {
+   "app": 2006990,
+   "source": "f997e2f4cb2c1dba4e8000a2c22bb129683cab04ae61183ae169d403c7409c4c",
+   "id": "m2006990-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 941,
+    "end": 1017,
+    "sha256": "19ade5166dc1a01126deca813328b9a4ed033f01c47804528ae516ad273c0739"
+   }
+  },
+  {
+   "app": 1915510,
+   "source": "307b537a116297c4eb8562a1470001fe702cae3763564d745b3e7dc63ba57867",
+   "id": "m1915510-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 437,
+    "end": 484,
+    "sha256": "7710e9081ffc0e0c2402904ec5487b8bc7e53d20150aabe1d89c5bbcb2d6e95f"
+   }
+  },
+  {
+   "app": 1769830,
+   "source": "f7eab2b72fc6f34f04ce36c21e0d647faef1c08c107fab0595c54ffb46df75c0",
+   "id": "m1769830-1",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 868,
+    "end": 916,
+    "sha256": "63328471cd6f33029a5bae4ed8115202912393a5424c10fe5ddc5569a6c742b2"
+   }
+  },
+  {
+   "app": 1769830,
+   "source": "f7eab2b72fc6f34f04ce36c21e0d647faef1c08c107fab0595c54ffb46df75c0",
+   "id": "m1769830-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 1161,
+    "end": 1282,
+    "sha256": "1dc1f304ddc31f8df24bff6258e2e3d51b73b7e23ffcd4ebfc3e73e6f533c4e1"
+   }
+  },
+  {
+   "app": 1913420,
+   "source": "f0a5be693172b3e0aa14233b7e8d656994989575dbc13ee3af7ffcf2cf6f2b2f",
+   "id": "m1913420-1",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1013,
+    "end": 1081,
+    "sha256": "8c919f6ff42b5559accaf287bd445a9e2d94e0d00ba1c24ed47b097ca281f18e"
+   }
+  },
+  {
+   "app": 930780,
+   "source": "be9708782675123220f3228710a7c9af8a5be2fce013e50f438c80adafa72df5",
+   "id": "m930780-1",
+   "topics": [
+    "agency",
+    "draft"
+   ],
+   "span": {
+    "start": 1624,
+    "end": 1683,
+    "sha256": "6dbb7e10a371109fa8fef6a77f465d654835f7464be4c9bafc358bfbdc841bc1"
+   }
+  },
+  {
+   "app": 930780,
+   "source": "be9708782675123220f3228710a7c9af8a5be2fce013e50f438c80adafa72df5",
+   "id": "m930780-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 607,
+    "end": 687,
+    "sha256": "e718d8c4c50f435d96e8209a322374a7df0c964e6cf163ff21ea35d9f40133ac"
+   }
+  },
+  {
+   "app": 1142080,
+   "source": "6ac752cdbab854c4b0e29ef33bb7ad181f7f1d6621dde40351f486f7bd7b2146",
+   "id": "m1142080-1",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 536,
+    "end": 596,
+    "sha256": "1efbcd118c96229886bcaa8fed41832fa5b153a02be9a6cfd95ebc3a914805e0"
+   }
+  },
+  {
+   "app": 1142080,
+   "source": "6ac752cdbab854c4b0e29ef33bb7ad181f7f1d6621dde40351f486f7bd7b2146",
+   "id": "m1142080-2",
+   "topics": [
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 882,
+    "end": 939,
+    "sha256": "13ec6667544fdd0d8634dcb37658219d7a01451ea99d38e9084e7263e5acb85b"
+   }
+  },
+  {
+   "app": 2090810,
+   "source": "ba26b8c54529111a963e61d397a8dc518dc543d3cf76c765c0fe0ceb047fe45f",
+   "id": "m2090810-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 592,
+    "end": 727,
+    "sha256": "ece39451c2e531829bc3b473a76ec2b9a3ddcb9a551c606dd1e547535082b06d"
+   }
+  },
+  {
+   "app": 1098610,
+   "source": "a9f3b171cf47db4c4db3bb488326ab12fbff83c70dafaf30dc09833e74889209",
+   "id": "m1098610-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 880,
+    "end": 979,
+    "sha256": "b0bf5b77caeec86822fa402d9e3760ab3b4e37f9aed9f343fd1bd79bb570b522"
+   }
+  },
+  {
+   "app": 1098610,
+   "source": "a9f3b171cf47db4c4db3bb488326ab12fbff83c70dafaf30dc09833e74889209",
+   "id": "m1098610-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 112,
+    "end": 247,
+    "sha256": "6eddeeca1c03ae3f61f49f7a2637be67e62ad36c798b4c5cc273c439477bfb10"
+   }
+  },
+  {
+   "app": 3393750,
+   "source": "c1c93f3ed336a573e13d505fce510df2b77a2436d4d1203b510fb676e2a87fbe",
+   "id": "m3393750-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 711,
+    "end": 821,
+    "sha256": "52bae32c266c9d0ca67298d20d9aa95033d32e497ce52f15e82f7b4dda2769bd"
+   }
+  },
+  {
+   "app": 3548520,
+   "source": "09f05400735eaeff7db12f4f7cb32534f750bb55de5eb11ae6f36a146096a1cc",
+   "id": "m3548520-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 111,
+    "end": 278,
+    "sha256": "fede30f53a7d98a3188da76290710abefd9038dd715089c4b6134101f2a01c86"
+   }
+  },
+  {
+   "app": 3548520,
+   "source": "09f05400735eaeff7db12f4f7cb32534f750bb55de5eb11ae6f36a146096a1cc",
+   "id": "m3548520-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 279,
+    "end": 503,
+    "sha256": "4f1daef1fac5dbd5baff6081030749db110ba0108a309d2708ef1524c00a67bc"
+   }
+  },
+  {
+   "app": 1709900,
+   "source": "c9ffb22a5f9a9d1c47f5a3223b552e57276fa160f0d7243a1a37596bb3f3b545",
+   "id": "m1709900-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 343,
+    "end": 503,
+    "sha256": "9f64a43680bae489e17beb5b10dec76817c8c4a1010f6427f7a500ee41ce2804"
+   }
+  },
+  {
+   "app": 1970580,
+   "source": "f3ce94e5b7922c1fea05d0b2ef907c553b7e237a779e1eb5c6d9a07a68ee6a42",
+   "id": "m1970580-1",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 1141,
+    "end": 1260,
+    "sha256": "70ff794c4126b96c7f5c0845adab698e2c8be12e30c62a7dbf1657cf38423a40"
+   }
+  },
+  {
+   "app": 1970580,
+   "source": "f3ce94e5b7922c1fea05d0b2ef907c553b7e237a779e1eb5c6d9a07a68ee6a42",
+   "id": "m1970580-2",
+   "topics": [
+    "economy",
+    "loss"
+   ],
+   "span": {
+    "start": 693,
+    "end": 773,
+    "sha256": "c2c835bc1e34c7970e95b6d9bc0156d9cd82820b1272baa92bfcd5d17dfe4564"
+   }
+  },
+  {
+   "app": 2693930,
+   "source": "9c37b8db0d1cd285433f627854e29fdcea81c569f39fb001a5e0a3934e4e67db",
+   "id": "m2693930-1",
+   "topics": [
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 2108,
+    "end": 2213,
+    "sha256": "6bc3c6ab255355c53eb8ca5130b6dde6fdbecd1920e4662f4d8cc02b42880aba"
+   }
+  },
+  {
+   "app": 2693930,
+   "source": "9c37b8db0d1cd285433f627854e29fdcea81c569f39fb001a5e0a3934e4e67db",
+   "id": "m2693930-2",
+   "topics": [
+    "clarity",
+    "position"
+   ],
+   "span": {
+    "start": 577,
+    "end": 764,
+    "sha256": "d70bf4a1e8376f4f5918c24165946c94f6230b32c6cae061a904d5dfc9880ed0"
+   }
+  },
+  {
+   "app": 3444020,
+   "source": "bbc1dcd6ab4ef21e345b188e74fdb885db4aca292f1362cd8594a19121dee726",
+   "id": "m3444020-1",
+   "topics": [
+    "draw",
+    "position",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 140,
+    "end": 291,
+    "sha256": "f8cd5401c17d03ee9822b557801e66a57afba64f19ce1d0dcb82adcae650a5b8"
+   }
+  },
+  {
+   "app": 3444020,
+   "source": "bbc1dcd6ab4ef21e345b188e74fdb885db4aca292f1362cd8594a19121dee726",
+   "id": "m3444020-2",
+   "topics": [
+    "agency",
+    "draw"
+   ],
+   "span": {
+    "start": 915,
+    "end": 1023,
+    "sha256": "bf411f5491c9164030c7594a5899fbad0f478a2801fe8fc72766a7aa700a7cf8"
+   }
+  },
+  {
+   "app": 3784030,
+   "source": "540d671ebce35fcfdd2704caacf286a8058de0de3d16dddba9c137c276518cd5",
+   "id": "m3784030-1",
+   "topics": [
+    "economy",
+    "loss",
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 848,
+    "end": 948,
+    "sha256": "3193a9bc4beee17f47a1cc73046b5d75d0876308e45d8773be3b42483ecffd9a"
+   }
+  },
+  {
+   "app": 3784030,
+   "source": "540d671ebce35fcfdd2704caacf286a8058de0de3d16dddba9c137c276518cd5",
+   "id": "m3784030-2",
+   "topics": [
+    "economy",
+    "variety"
+   ],
+   "span": {
+    "start": 949,
+    "end": 1045,
+    "sha256": "d3ca30714ceb7676b18dc1a979caed80404dbd68c328802176768d56d893457f"
+   }
+  },
+  {
+   "app": 3265700,
+   "source": "fa169b8fd01a0608dc108d8eeece8917d6abac1ff38a332cf6901181430e1d18",
+   "id": "m3265700-1",
+   "topics": [
+    "economy",
+    "synergy"
+   ],
+   "span": {
+    "start": 460,
+    "end": 573,
+    "sha256": "48a18590014b186e3d3af5f5f2540079df70c81a2b4d25ac3d5439f5c58cb24b"
+   }
+  },
+  {
+   "app": 3265700,
+   "source": "fa169b8fd01a0608dc108d8eeece8917d6abac1ff38a332cf6901181430e1d18",
+   "id": "m3265700-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 1125,
+    "end": 1205,
+    "sha256": "8a33cc031023e77167928f0e74d728451d5845c721da4075ed8ba27b6d6e9fec"
+   }
+  },
+  {
+   "app": 456670,
+   "source": "0f1dae02bb7b609163150080c6ff6eb7af02b479064eefbda25e7da9b8921b26",
+   "id": "m456670-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 926,
+    "end": 1046,
+    "sha256": "c893fee75235dad8c7934de025282f9c6971276d02559f34cc0b2fc0300d05bd"
+   }
+  },
+  {
+   "app": 456670,
+   "source": "0f1dae02bb7b609163150080c6ff6eb7af02b479064eefbda25e7da9b8921b26",
+   "id": "m456670-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 1047,
+    "end": 1109,
+    "sha256": "9b9fea7ab4303774d817b5cb1d3df99fe6ee8c54bc25e531b4f6f0518114bf01"
+   }
+  },
+  {
+   "app": 4827940,
+   "source": "e6011354108bcc61c1d84c7e1e44144755d7dc4c1f98387e4b093807b07834f3",
+   "id": "m4827940-1",
+   "topics": [
+    "agency",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 359,
+    "end": 538,
+    "sha256": "70110b4ea0f4ea777cfc5afdbf560c12498587322291b0a5c3a6522dfc96f53c"
+   }
+  },
+  {
+   "app": 4827940,
+   "source": "e6011354108bcc61c1d84c7e1e44144755d7dc4c1f98387e4b093807b07834f3",
+   "id": "m4827940-2",
+   "topics": [
+    "position",
+    "synergy"
+   ],
+   "span": {
+    "start": 1869,
+    "end": 1997,
+    "sha256": "04d1ce2a8dd9255939da9048a7da40aac5727bdc245e2bef4cc4320463e7ba7c"
+   }
+  },
+  {
+   "app": 4610060,
+   "source": "96544ba1ad6a689b1215803cf5aae6f5017df8f5fcec20236e5d0835469cda4f",
+   "id": "m4610060-1",
+   "topics": [
+    "clarity",
+    "position"
+   ],
+   "span": {
+    "start": 136,
+    "end": 335,
+    "sha256": "e033213767a4cc93a054bfa2a9405992c8c260de2394b5addc74c5ff3fa69f69"
+   }
+  },
+  {
+   "app": 4610060,
+   "source": "96544ba1ad6a689b1215803cf5aae6f5017df8f5fcec20236e5d0835469cda4f",
+   "id": "m4610060-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1127,
+    "end": 1244,
+    "sha256": "709e14871cf8dc52658ee390e24c7d29d3541f8286b0f91a5e50361f6b6a80e4"
+   }
+  },
+  {
+   "app": 3679070,
+   "source": "25a7d65dc185653d321035196fcb299a2c1371acf5e937f8d718282938f95e80",
+   "id": "m3679070-1",
+   "topics": [
+    "agency",
+    "draft",
+    "variety"
+   ],
+   "span": {
+    "start": 2138,
+    "end": 2255,
+    "sha256": "89ddcd8329bfdddfc0177329cf6fa37fb1ba23fda8596e57ccf8a4aeaf723d9e"
+   }
+  },
+  {
+   "app": 3679070,
+   "source": "25a7d65dc185653d321035196fcb299a2c1371acf5e937f8d718282938f95e80",
+   "id": "m3679070-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 133,
+    "end": 279,
+    "sha256": "4fa42a0398c9bff6c31b34cff770cf35cd69da8dd57c18d2a17b11ebd61779a5"
+   }
+  },
+  {
+   "app": 4617170,
+   "source": "14f92b996120964e08be5bf083148d23a14b2a4910dd7d8c0599f0e36bb37187",
+   "id": "m4617170-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 203,
+    "end": 284,
+    "sha256": "1922a35967c9858cc885417b62dd259ef1ffc11d20c70333d9fcb8049b6af3d6"
+   }
+  },
+  {
+   "app": 4617170,
+   "source": "14f92b996120964e08be5bf083148d23a14b2a4910dd7d8c0599f0e36bb37187",
+   "id": "m4617170-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 285,
+    "end": 382,
+    "sha256": "23c8418b91199aa0d2d098382ab9490fc50a9fb4e9df5a84018b8fb027985597"
+   }
+  },
+  {
+   "app": 3778620,
+   "source": "01176a20a5b575d48f58270869331128e05ea26a8a5c956e35c681e00f9e5791",
+   "id": "m3778620-1",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 2047,
+    "end": 2316,
+    "sha256": "e2c9e1c6ea9d60538054a52bf8a39349f3edf52ad6eaf175da6c3358fd6685c9"
+   }
+  },
+  {
+   "app": 3778620,
+   "source": "01176a20a5b575d48f58270869331128e05ea26a8a5c956e35c681e00f9e5791",
+   "id": "m3778620-2",
+   "topics": [
+    "economy",
+    "synergy"
+   ],
+   "span": {
+    "start": 1655,
+    "end": 1776,
+    "sha256": "20318393366a6120620d34b30f5626977fc6d1e86033c59e68946f101861b607"
+   }
+  },
+  {
+   "app": 4693590,
+   "source": "a27ab9eddb987d4dda6ced3b5391e60e6e072e1d2bae3de2b0d99824332f21e1",
+   "id": "m4693590-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 554,
+    "end": 605,
+    "sha256": "7ef2789a9d7fb497fb274e9ed66c26f6a70453d0dd964e1e2413cced6dd422d4"
+   }
+  },
+  {
+   "app": 4693590,
+   "source": "a27ab9eddb987d4dda6ced3b5391e60e6e072e1d2bae3de2b0d99824332f21e1",
+   "id": "m4693590-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 284,
+    "end": 339,
+    "sha256": "12689a9285fbe59ef8141c228d3cabce85352fce3623f3f4643765b3a1e1aa84"
+   }
+  },
+  {
+   "app": 4719460,
+   "source": "975e276bd4a128d52477f73c10ff817dab5acb31306d74d62df4e04e21e4a338",
+   "id": "m4719460-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 393,
+    "end": 549,
+    "sha256": "afdbb5d205579caf2691e3afc3c2db3d1893954238696dd26c36eecd9e2b33b1"
+   }
+  },
+  {
+   "app": 4719460,
+   "source": "975e276bd4a128d52477f73c10ff817dab5acb31306d74d62df4e04e21e4a338",
+   "id": "m4719460-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 843,
+    "end": 900,
+    "sha256": "9aadb8f8966d48ad1c2e84eec5fb3c0197fbf695aeabf62efd1f141e5b80ba80"
+   }
+  },
+  {
+   "app": 4913430,
+   "source": "59f3abe4e5fcb45eaa5ee0ec3b6a4995ff252221433160f4042aefe24cab0ba8",
+   "id": "m4913430-1",
+   "topics": [
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 650,
+    "end": 764,
+    "sha256": "f684f1b82616bbfc297ea632e3502eb129abd0509a8bad6c4ef009358d6f1c61"
+   }
+  },
+  {
+   "app": 4913430,
+   "source": "59f3abe4e5fcb45eaa5ee0ec3b6a4995ff252221433160f4042aefe24cab0ba8",
+   "id": "m4913430-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 800,
+    "end": 901,
+    "sha256": "5d89126fde401e1dd758e630156eeb4705223479d326c694e6a95c031f3cea93"
+   }
+  },
+  {
+   "app": 3824090,
+   "source": "d1377b1ab55d4d1f97ddaad3171af43623f9e2055d7b6233b1bb1064772910d6",
+   "id": "m3824090-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 159,
+    "end": 298,
+    "sha256": "7d2473d55507d07e29821b9132c670c12084ffcaa56f626b558199051cdc4078"
+   }
+  },
+  {
+   "app": 3824090,
+   "source": "d1377b1ab55d4d1f97ddaad3171af43623f9e2055d7b6233b1bb1064772910d6",
+   "id": "m3824090-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 299,
+    "end": 436,
+    "sha256": "12981e967135d08c84d9e1778be8a47a799aeb8ba3dc8e31d8500242db52454d"
+   }
+  },
+  {
+   "app": 3974620,
+   "source": "80edb2443c7c2a4a6e6d39200faadc2e05aebf85842e0c29066bf2cf336a13f0",
+   "id": "m3974620-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 137,
+    "end": 327,
+    "sha256": "4784099aa17941e06e5140c1dd6bc5f51ad072c3b73750d7966bbd471b4e4b7c"
+   }
+  },
+  {
+   "app": 3895480,
+   "source": "495a56620a0ad5f8361b71c0b5fa191dc3e028985575d41be545d90f62a198b2",
+   "id": "m3895480-1",
+   "topics": [
+    "agency",
+    "synergy"
+   ],
+   "span": {
+    "start": 433,
+    "end": 562,
+    "sha256": "fad75ebee3f3ecbaf8d5e7446df27d8ae9e08bcb0b3b68069dd43c8a26d191c9"
+   }
+  },
+  {
+   "app": 3895480,
+   "source": "495a56620a0ad5f8361b71c0b5fa191dc3e028985575d41be545d90f62a198b2",
+   "id": "m3895480-2",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 1002,
+    "end": 1181,
+    "sha256": "0056a518f869310f1b1a9e920ba163731495a786c42e67cdd6faa3e5490e4b06"
+   }
+  },
+  {
+   "app": 1124080,
+   "source": "1aeb26a2b4112fe0cf902dc4a516f173b8a89c67f1aabec7c7cd7435d9f25e49",
+   "id": "m1124080-1",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 259,
+    "end": 449,
+    "sha256": "12af1b707d9128f8d190ee7ba4b132ae9bdaf8abcc97322fa466bb6b2e152de7"
+   }
+  },
+  {
+   "app": 1124080,
+   "source": "1aeb26a2b4112fe0cf902dc4a516f173b8a89c67f1aabec7c7cd7435d9f25e49",
+   "id": "m1124080-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 2848,
+    "end": 3030,
+    "sha256": "cc759409a22df12b198f2540900cc7b77901964c7e8a651dfa883824e70be46a"
+   }
+  },
+  {
+   "app": 2632890,
+   "source": "b420df3022a319bfdcfd54b8ad0b4f5e2231320e78b46977ee136b2be0d58e0d",
+   "id": "m2632890-1",
+   "topics": [
+    "draft",
+    "synergy"
+   ],
+   "span": {
+    "start": 365,
+    "end": 442,
+    "sha256": "5d0589dd1a8fd2d77a0012b10f8fd6b7b47896499d59c9379f26270f6b5d19c8"
+   }
+  },
+  {
+   "app": 918430,
+   "source": "743b5c186b1e336ee222e4d1519442b122e49f88a1400bc869d32e14d955c5dc",
+   "id": "m918430-1",
+   "topics": [
+    "agency",
+    "draw"
+   ],
+   "span": {
+    "start": 784,
+    "end": 926,
+    "sha256": "3ac99447f5f7544804d863bf912de1f029887e25543ff40414b6c771e22af1b1"
+   }
+  },
+  {
+   "app": 918430,
+   "source": "743b5c186b1e336ee222e4d1519442b122e49f88a1400bc869d32e14d955c5dc",
+   "id": "m918430-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 927,
+    "end": 1033,
+    "sha256": "355d736f80714d4eac838892e403380558bbaca84dffe93b41dba4ef07cd6c9f"
+   }
+  },
+  {
+   "app": 3669450,
+   "source": "0862c9feae6e2efcab42fccd5ca8d0fe549272d0e111bd69e3c4a460a99f7d75",
+   "id": "m3669450-1",
+   "topics": [
+    "loss",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 1444,
+    "end": 1563,
+    "sha256": "ae71935c258006125430b96f0e8fbb005ee7d91ac72f8c5781ffa833b31f4db8"
+   }
+  },
+  {
+   "app": 3669450,
+   "source": "0862c9feae6e2efcab42fccd5ca8d0fe549272d0e111bd69e3c4a460a99f7d75",
+   "id": "m3669450-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 369,
+    "end": 491,
+    "sha256": "5d53f0165dff7ef1c566fdd498ac6f142d74636813f339d33f3c8ac444a26378"
+   }
+  },
+  {
+   "app": 2591290,
+   "source": "0c82c93fe5c8dd47e974284773d374988d9eff6b536ce80374821afd176d8bd0",
+   "id": "m2591290-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 0,
+    "end": 58,
+    "sha256": "696719d7a70ceae4ec694e2ce9b66ffc9b5bf829046ef8f8d6edc1a5e7dfc74e"
+   }
+  },
+  {
+   "app": 2144220,
+   "source": "d596ab5f04e0fd62bf588aa4cdfd345c1f09ef45f804e8149b077a119c1d64c8",
+   "id": "m2144220-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 173,
+    "end": 245,
+    "sha256": "30250bbbce4a5142ff043f9f5e4f6e6ada40a0a049cb650ab8f0d180c86d14ed"
+   }
+  },
+  {
+   "app": 2144220,
+   "source": "d596ab5f04e0fd62bf588aa4cdfd345c1f09ef45f804e8149b077a119c1d64c8",
+   "id": "m2144220-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 680,
+    "end": 729,
+    "sha256": "86370e12aa0127e7052a530805429c46e8a8248fd9cb357369a879cb3aac87be"
+   }
+  },
+  {
+   "app": 1844130,
+   "source": "ae5d8bd02cc5eae19ee271fb2bcb1965aed12dde2b7a37e0034e6073595bb0ef",
+   "id": "m1844130-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 763,
+    "end": 896,
+    "sha256": "4c0cb1b3c8661cf26e9ee63c2163960dc44ca9dc07de2bfefb0314e0ee20f332"
+   }
+  },
+  {
+   "app": 1844130,
+   "source": "ae5d8bd02cc5eae19ee271fb2bcb1965aed12dde2b7a37e0034e6073595bb0ef",
+   "id": "m1844130-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 990,
+    "end": 1111,
+    "sha256": "a7e5f9799e2476ef23631893e9c9a77816639fe70c68548c6f5bc3fc23b9a822"
+   }
+  },
+  {
+   "app": 4555040,
+   "source": "cab477f0c66a7ad3fac2f85008ba1785ab51cf90d2a4387ffcda5712395807bd",
+   "id": "m4555040-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 0,
+    "end": 165,
+    "sha256": "518833c4ca8a59dbb8f4e32f8204979200e012b9fc7bc8bde9c0f11631d82189"
+   }
+  },
+  {
+   "app": 4555040,
+   "source": "cab477f0c66a7ad3fac2f85008ba1785ab51cf90d2a4387ffcda5712395807bd",
+   "id": "m4555040-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 478,
+    "end": 608,
+    "sha256": "a7292db10dcebb22ca99864adf04c7fc3f394a5324adea09ffed0ca1b3f750f3"
+   }
+  },
+  {
+   "app": 3802470,
+   "source": "eb0d8963b5857d568b9f39756d705b5a1a62e53ee3a69a15ee21d85ba20ef537",
+   "id": "m3802470-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 756,
+    "end": 870,
+    "sha256": "564759120cf9165a45b7a03b82752bdc73f25931b6cee3cd10c7f5b611b09b3b"
+   }
+  },
+  {
+   "app": 3802470,
+   "source": "eb0d8963b5857d568b9f39756d705b5a1a62e53ee3a69a15ee21d85ba20ef537",
+   "id": "m3802470-2",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 1672,
+    "end": 1807,
+    "sha256": "95ad71f96cbb0c284dcd921db9bcf9a7bce10f198a3fb83fbbae289ccc7c092d"
+   }
+  },
+  {
+   "app": 2400960,
+   "source": "01683b5fc89fbb5da576da12364d20f994424ad30610acc30bc7fb06f60fc1d1",
+   "id": "m2400960-1",
+   "topics": [
+    "clarity",
+    "draft",
+    "scaling"
+   ],
+   "span": {
+    "start": 873,
+    "end": 1033,
+    "sha256": "4b31547ce32f777349fe6ef28648a223fa1d6ae25862e48d35d60a7834c88990"
+   }
+  },
+  {
+   "app": 2400960,
+   "source": "01683b5fc89fbb5da576da12364d20f994424ad30610acc30bc7fb06f60fc1d1",
+   "id": "m2400960-2",
+   "topics": [
+    "loss",
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 0,
+    "end": 181,
+    "sha256": "34af862a01b98767d9fee27e8c045f6ec64affd0dedbed4fbd81345cbf3a64aa"
+   }
+  },
+  {
+   "app": 1866630,
+   "source": "2363a9c3dea6959080e25fb2fd8fcfe4ba98bca68d294212e32cdb8464644a1b",
+   "id": "m1866630-1",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 984,
+    "end": 1082,
+    "sha256": "62a2cd4d928b8e511b3729ffa85dceda06a44735e23b8e5be90538c2addfe9e6"
+   }
+  },
+  {
+   "app": 1866630,
+   "source": "2363a9c3dea6959080e25fb2fd8fcfe4ba98bca68d294212e32cdb8464644a1b",
+   "id": "m1866630-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 483,
+    "end": 556,
+    "sha256": "5d122ca140cb4f2a6504540a9a2c98d030b47274a7f2a3e4643a5da9ec9924f2"
+   }
+  },
+  {
+   "app": 2336590,
+   "source": "9bcee235ca66692528879b8ca712475f28d1daaabf99e6d455b5535e6d27d021",
+   "id": "m2336590-1",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 408,
+    "end": 464,
+    "sha256": "6189a801d500d538c091a0b176a879b8b64afa23028d0269612a4ae4cb94408e"
+   }
+  },
+  {
+   "app": 2336590,
+   "source": "9bcee235ca66692528879b8ca712475f28d1daaabf99e6d455b5535e6d27d021",
+   "id": "m2336590-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 465,
+    "end": 628,
+    "sha256": "033dc1267b64e6bfd92219d06f2bfb46adb98fe040cbbf57d7d8f7a1aa7caf07"
+   }
+  },
+  {
+   "app": 3573070,
+   "source": "5d2de90c13b25d3dbacc87d2df81b4b4d01abc07bbc2f47f67d73e43bfeebbbf",
+   "id": "m3573070-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 815,
+    "end": 900,
+    "sha256": "16adf84eb1fb3418febc44c0322c7373cf279fb14879c0af12f03a536edd889f"
+   }
+  },
+  {
+   "app": 3573070,
+   "source": "5d2de90c13b25d3dbacc87d2df81b4b4d01abc07bbc2f47f67d73e43bfeebbbf",
+   "id": "m3573070-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 1477,
+    "end": 1594,
+    "sha256": "a606eaca1924d764faa32d1a9ca98240e413f9ae16355af4b7e2d8b5be21ba42"
+   }
+  },
+  {
+   "app": 905490,
+   "source": "4a85e3985c3a12b689436e58052a41a32cf4849ab636a17f71c34652ac6d65b0",
+   "id": "m905490-1",
+   "topics": [
+    "loss",
+    "synergy"
+   ],
+   "span": {
+    "start": 108,
+    "end": 219,
+    "sha256": "25f2e7b8f3fff15da33f65e7c39d81436aa6bf0641da4b3f83df4085788c53ed"
+   }
+  },
+  {
+   "app": 905490,
+   "source": "4a85e3985c3a12b689436e58052a41a32cf4849ab636a17f71c34652ac6d65b0",
+   "id": "m905490-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 1242,
+    "end": 1330,
+    "sha256": "f6d2fdd415bd061440c7a062aafd3317075eacc33e5a88d146eb2ed52f183c84"
+   }
+  },
+  {
+   "app": 2491360,
+   "source": "90dcd9f10cb99150aab48b6bab53ee885571a39c19c7e67593165781c4f12e8d",
+   "id": "m2491360-1",
+   "topics": [
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 253,
+    "end": 461,
+    "sha256": "904f7780aa843f4a704cb4da3b3d50855ff48716e5e9b2376176e7d84c87fa69"
+   }
+  },
+  {
+   "app": 317820,
+   "source": "dd4523601a7a2f88ee6f917c7c7051b7ad77cb209c2df7d8d5315b14cf0fb79d",
+   "id": "m317820-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 432,
+    "end": 591,
+    "sha256": "026e610552a867e59bb577ae39c8bce75efde5e5c678d6feb7e6d2b360d43ad6"
+   }
+  },
+  {
+   "app": 919370,
+   "source": "7385480973434a06b0eb057df86a9d40115ceeb8fcd89ef5b5d20338e55d05e8",
+   "id": "m919370-1",
+   "topics": [
+    "agency",
+    "scaling"
+   ],
+   "span": {
+    "start": 1792,
+    "end": 1910,
+    "sha256": "943ac11a484e15d6a8c50168515ecdc054eef1bc585c86a9fce03d6d428cd532"
+   }
+  },
+  {
+   "app": 919370,
+   "source": "7385480973434a06b0eb057df86a9d40115ceeb8fcd89ef5b5d20338e55d05e8",
+   "id": "m919370-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 721,
+    "end": 819,
+    "sha256": "230c76ead86db2d17e1b3dac4bbf03c845acc592776ba5720b94ab9b632a2c98"
+   }
+  },
+  {
+   "app": 2181610,
+   "source": "91eeb150f3b4b84acf87c3fe680b681741ac44d63e75e60085a4e3558cd470bd",
+   "id": "m2181610-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 0,
+    "end": 77,
+    "sha256": "e0f55f9f188b2417d54c6c39dc6b8db5259eebcbf74b55b1da668b43386b18a1"
+   }
+  },
+  {
+   "app": 2181610,
+   "source": "91eeb150f3b4b84acf87c3fe680b681741ac44d63e75e60085a4e3558cd470bd",
+   "id": "m2181610-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 253,
+    "end": 390,
+    "sha256": "2118d93e37fd2a067ab1535eae4e749211f6a01f56d00030a79067f0d383ca68"
+   }
+  },
+  {
+   "app": 1038370,
+   "source": "09a7b35699f519c3c1cab12c68cb96166846665a4064b08c0fa53d19b35b0586",
+   "id": "m1038370-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 734,
+    "end": 815,
+    "sha256": "55aa900bc10363fd7a41bb86fa2e8f1de6219652dda79f51cbd5a83b53088c15"
+   }
+  },
+  {
+   "app": 1038370,
+   "source": "09a7b35699f519c3c1cab12c68cb96166846665a4064b08c0fa53d19b35b0586",
+   "id": "m1038370-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 170,
+    "end": 317,
+    "sha256": "9fc4437f080c8083d6feeecb1ffb27925f539b4de1e9fa7a99a05bc6afc3609e"
+   }
+  },
+  {
+   "app": 4248080,
+   "source": "3dbe81572cc95c0551cd672850d7eeb38a99ad1612c5e905adba53f95babc094",
+   "id": "m4248080-1",
+   "topics": [
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 1570,
+    "end": 1742,
+    "sha256": "4752f10939e09de4f1599f5be9152a67aa5e4c2d1b059cbe6308dcc7c6bda7c2"
+   }
+  },
+  {
+   "app": 4248080,
+   "source": "3dbe81572cc95c0551cd672850d7eeb38a99ad1612c5e905adba53f95babc094",
+   "id": "m4248080-2",
+   "topics": [
+    "agency",
+    "scaling"
+   ],
+   "span": {
+    "start": 1260,
+    "end": 1381,
+    "sha256": "934b9e5a07e27f1352b885189c3d182c822bf8a13761066287f6a722a9837860"
+   }
+  },
+  {
+   "app": 4266290,
+   "source": "cbaf6baf316d1404376b02f5bc91da32fb57ef203156b5110e351ded9894cae8",
+   "id": "m4266290-1",
+   "topics": [
+    "economy",
+    "variety"
+   ],
+   "span": {
+    "start": 205,
+    "end": 341,
+    "sha256": "00edcd4bd0a492585c54f3d56fe68d71e3d03d44f57bb6d82b3820a41c6d5d3a"
+   }
+  },
+  {
+   "app": 4266290,
+   "source": "cbaf6baf316d1404376b02f5bc91da32fb57ef203156b5110e351ded9894cae8",
+   "id": "m4266290-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 342,
+    "end": 478,
+    "sha256": "1baeb985ec60f4b52b7387f221df84b1f9b115d2fbe446ab041e18549b8d8132"
+   }
+  },
+  {
+   "app": 4718270,
+   "source": "395d4d8a435019c86af594c1c1ef29f4c18b763deb2d833da42220476f531830",
+   "id": "m4718270-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 664,
+    "end": 766,
+    "sha256": "5aebd33aa6da45fe76920c43b99c494bb3378c789d17d723e835dc1085ea1d20"
+   }
+  },
+  {
+   "app": 4718270,
+   "source": "395d4d8a435019c86af594c1c1ef29f4c18b763deb2d833da42220476f531830",
+   "id": "m4718270-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 2360,
+    "end": 2486,
+    "sha256": "1823c2814d3bf26f3ad7b3de29478a8989f87d27541e61655e38c17563cc0f24"
+   }
+  },
+  {
+   "app": 4920310,
+   "source": "5f514af68ddb96835a180a3406d34fff525ac9878e8a74f3a296976297d49068",
+   "id": "m4920310-1",
+   "topics": [
+    "agency",
+    "draw",
+    "synergy"
+   ],
+   "span": {
+    "start": 655,
+    "end": 836,
+    "sha256": "3c505120ecc782689ce4059a9d4ab5c4d85a7dbafbdc6748fdd1075758601f56"
+   }
+  },
+  {
+   "app": 4920310,
+   "source": "5f514af68ddb96835a180a3406d34fff525ac9878e8a74f3a296976297d49068",
+   "id": "m4920310-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 1319,
+    "end": 1400,
+    "sha256": "c7330c298d5bd950e3967fd317f36187034fdebe724d64d65c9b79d93c32c102"
+   }
+  },
+  {
+   "app": 5583980,
+   "source": "ec67452f38901331689daf6628ead80f725f7bcb825d74b90d8d8af3a9540adb",
+   "id": "m5583980-1",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 541,
+    "end": 623,
+    "sha256": "9adbfddb4982c6ed83d235b3d334a6913a3e0d6d4ef6382bde678f67520d1c7e"
+   }
+  },
+  {
+   "app": 5583980,
+   "source": "ec67452f38901331689daf6628ead80f725f7bcb825d74b90d8d8af3a9540adb",
+   "id": "m5583980-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 1118,
+    "end": 1175,
+    "sha256": "b76d2858c64ccb97a1d1864dfbe4ed4cdced0b66f76cc5c527c0a3e12193e92f"
+   }
+  },
+  {
+   "app": 2360440,
+   "source": "20bee3301c69cab5308b678afbcb3164c24d5cad9f2f078ec1f15e7c4bec3879",
+   "id": "m2360440-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 1563,
+    "end": 1617,
+    "sha256": "1d6d7b44156e71835eae3444a4c55ef3a8bedb2236b35bca9712db0aaccab243"
+   }
+  },
+  {
+   "app": 2360440,
+   "source": "20bee3301c69cab5308b678afbcb3164c24d5cad9f2f078ec1f15e7c4bec3879",
+   "id": "m2360440-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 720,
+    "end": 893,
+    "sha256": "0930ba3ecb05b806db2a2d158136db281bf3bf539334b5a35515f1e33df5d551"
+   }
+  },
+  {
+   "app": 4300160,
+   "source": "77133b5957f29753d612d599df914505298a6e81cd1f938f7c9b741bdbb7d0b2",
+   "id": "m4300160-1",
+   "topics": [
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 490,
+    "end": 576,
+    "sha256": "df0851589ebddb0fe9b6a36a70609163663d2b9fcbf9303e33900c57148af1a3"
+   }
+  },
+  {
+   "app": 4300160,
+   "source": "77133b5957f29753d612d599df914505298a6e81cd1f938f7c9b741bdbb7d0b2",
+   "id": "m4300160-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 0,
+    "end": 212,
+    "sha256": "2fc8ff78b2b76cef3ad3901e9c155bcd731dafa2a1be8f82e807f2aac131fd5d"
+   }
+  },
+  {
+   "app": 4515500,
+   "source": "b69ae296944674fd68f479b9814333c2861046fdbeb5adfea6ebc1c46df2d53a",
+   "id": "m4515500-1",
+   "topics": [
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 38,
+    "end": 123,
+    "sha256": "2fbcf46d9638b044f5298a6a54ed0745b513146c33aac09ab6b05c4c94b78f0d"
+   }
+  },
+  {
+   "app": 4515500,
+   "source": "b69ae296944674fd68f479b9814333c2861046fdbeb5adfea6ebc1c46df2d53a",
+   "id": "m4515500-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 552,
+    "end": 635,
+    "sha256": "c6a67ff13fb7ad50caea166796e844ecd390ef178561876fdec44329555a2454"
+   }
+  },
+  {
+   "app": 3225940,
+   "source": "550684273173dddfe092a0238d18bb0f3fd1d2a8ce89895338d84ef07edc475b",
+   "id": "m3225940-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 89,
+    "end": 179,
+    "sha256": "d77ae97c5ebc6dfe3e517364bd89fc87fa7438aeb7b9ce5bdfa90409bcf1702e"
+   }
+  },
+  {
+   "app": 3225940,
+   "source": "550684273173dddfe092a0238d18bb0f3fd1d2a8ce89895338d84ef07edc475b",
+   "id": "m3225940-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 233,
+    "end": 333,
+    "sha256": "3897bc7fab2ecb38d4ab31f9cccb2adeebab9b4d70e4c3c4a4571ad4ca7772b3"
+   }
+  },
+  {
+   "app": 4884380,
+   "source": "2795154880b024a84d749cff3819c4053271c1fb4e60c792c11753d8f7e1ce00",
+   "id": "m4884380-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 574,
+    "end": 692,
+    "sha256": "70cd1c361377de5d93e12afde3272444c42671d9de24acaeb383e319bc59c6b7"
+   }
+  },
+  {
+   "app": 2340510,
+   "source": "737041d7cb798e8439df3bb11038a5ddc49f3cd87fe41823dddf68021cad0bff",
+   "id": "m2340510-1",
+   "topics": [
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 1394,
+    "end": 1502,
+    "sha256": "192048112e510d68cdd207c0bf4c3746d17575e16d34e3f4cccddbfb94ea5710"
+   }
+  },
+  {
+   "app": 2340510,
+   "source": "737041d7cb798e8439df3bb11038a5ddc49f3cd87fe41823dddf68021cad0bff",
+   "id": "m2340510-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 1292,
+    "end": 1393,
+    "sha256": "a62cb69c9d86732dbdc63ef0eddcbf5d71d1fe63667be5a3ea1aa9cc1f473d00"
+   }
+  },
+  {
+   "app": 2449390,
+   "source": "101cfd69194c7237db1e1e0a5aea7819fab354ad601c8fb3309dcd87aacecc2e",
+   "id": "m2449390-1",
+   "topics": [
+    "agency",
+    "synergy"
+   ],
+   "span": {
+    "start": 979,
+    "end": 1114,
+    "sha256": "6781333e1a2f353bf7d26589764a2df13c2a4b1fda77fb30f7e950e2f158d234"
+   }
+  },
+  {
+   "app": 2449390,
+   "source": "101cfd69194c7237db1e1e0a5aea7819fab354ad601c8fb3309dcd87aacecc2e",
+   "id": "m2449390-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 1369,
+    "end": 1450,
+    "sha256": "8891631d2af21330fdad97e13a45e95ddb9c7d94282ab3f540389233981f2f50"
+   }
+  },
+  {
+   "app": 4508290,
+   "source": "79ec2bb97afcf5db7cdd09d2ce76dc65a48ee275d08325b7f44d847b8f3ba3e6",
+   "id": "m4508290-1",
+   "topics": [
+    "agency",
+    "draw"
+   ],
+   "span": {
+    "start": 131,
+    "end": 240,
+    "sha256": "731ea2ae30f43752a47f557cc6ff1192904549072b2d88e67fcc1e8403618c37"
+   }
+  },
+  {
+   "app": 4508290,
+   "source": "79ec2bb97afcf5db7cdd09d2ce76dc65a48ee275d08325b7f44d847b8f3ba3e6",
+   "id": "m4508290-2",
+   "topics": [
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 3030,
+    "end": 3143,
+    "sha256": "8fe8919191581e6c4260eef531423ea432590d29fd6164d947a2706c9f7d2b2a"
+   }
+  },
+  {
+   "app": 3929350,
+   "source": "26510bf724621d1957a08a96985a8c082129d4cbe448e6fb3d5b98feba681272",
+   "id": "m3929350-1",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 735,
+    "end": 789,
+    "sha256": "1220f255a257868ccda46ba490c96d925c09ab21a1e1e36610ee047ef9c547b8"
+   }
+  },
+  {
+   "app": 3929350,
+   "source": "26510bf724621d1957a08a96985a8c082129d4cbe448e6fb3d5b98feba681272",
+   "id": "m3929350-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 535,
+    "end": 652,
+    "sha256": "03f714aaeeaf3b42f1ffcd746c9ac7d0ad113748ce39173a9fe0de240cfb26e9"
+   }
+  },
+  {
+   "app": 3955960,
+   "source": "e3fc9dfdb5362507482924bfdb6ad6ba2cad401b5d9044221f7de8505210642a",
+   "id": "m3955960-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 148,
+    "end": 197,
+    "sha256": "db5b55fb0706629d68b14e358c76e61af07126b7afb38c5a8e6722149bef7e8d"
+   }
+  },
+  {
+   "app": 3955960,
+   "source": "e3fc9dfdb5362507482924bfdb6ad6ba2cad401b5d9044221f7de8505210642a",
+   "id": "m3955960-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 813,
+    "end": 926,
+    "sha256": "e82a22dfde005fceffb6559d7af4d03c78734dfe27c317b73ceeb40f7e5700b8"
+   }
+  },
+  {
+   "app": 3210490,
+   "source": "16d0949cd98e9b5a5ec8be9b166b73a08675d1aba1593d47b3970d5f3254bb59",
+   "id": "m3210490-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 415,
+    "end": 545,
+    "sha256": "06e9458d8039597e005a4c46c399a1cdfce99197c4b77eff307f5f7cf22f2c25"
+   }
+  },
+  {
+   "app": 3210490,
+   "source": "16d0949cd98e9b5a5ec8be9b166b73a08675d1aba1593d47b3970d5f3254bb59",
+   "id": "m3210490-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 869,
+    "end": 950,
+    "sha256": "c7cd0ddb07ec0ac359d95d0e1b75f3fdef340c004b702d0b01d6a04cf7b78a22"
+   }
+  },
+  {
+   "app": 4134700,
+   "source": "6d10efb7dbd2b0afd00f4a6e05c170c3f315b1b46d7d05c9fc656ac5b22fd507",
+   "id": "m4134700-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 313,
+    "end": 398,
+    "sha256": "472539623cf65b4b38d41151a430ff75878759e8fda109332ce9be62a4abe3cd"
+   }
+  },
+  {
+   "app": 4134700,
+   "source": "6d10efb7dbd2b0afd00f4a6e05c170c3f315b1b46d7d05c9fc656ac5b22fd507",
+   "id": "m4134700-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 562,
+    "end": 686,
+    "sha256": "fff5d984a0aaf948cb89b0ee22b93c8856e50a5aecb79e07e50f519e4e89b6c7"
+   }
+  },
+  {
+   "app": 2878030,
+   "source": "5ed81ab95d4e2f9f45888c9b9acde8697eb9594c41e6ad91c391b54ee0d84ad4",
+   "id": "m2878030-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 678,
+    "end": 742,
+    "sha256": "c9a087008ffbce7aaf35d6440d1a549413bb9326f073924f9b433093f04b5612"
+   }
+  },
+  {
+   "app": 1016730,
+   "source": "4dc76668df8c34d0a258fe26f089377995ba55ca5f80acfa1a2b47fca8f10c61",
+   "id": "m1016730-1",
+   "topics": [
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 2034,
+    "end": 2102,
+    "sha256": "f17ae607f673053965ea87909f7942f5e0869ff41396f680ce3cd0d89db24340"
+   }
+  },
+  {
+   "app": 1016730,
+   "source": "4dc76668df8c34d0a258fe26f089377995ba55ca5f80acfa1a2b47fca8f10c61",
+   "id": "m1016730-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 1423,
+    "end": 1556,
+    "sha256": "69b4d48ed0f7ccd4b0f13b4f4015dc3cd10c4906557f3f8f01ac0c4cff288c1b"
+   }
+  },
+  {
+   "app": 1073320,
+   "source": "8cecd01db925ca9b52e8e012ebd514c1264bee039fc83284ed74c9bb49e71e38",
+   "id": "m1073320-1",
+   "topics": [
+    "clarity",
+    "position",
+    "synergy"
+   ],
+   "span": {
+    "start": 2232,
+    "end": 2329,
+    "sha256": "c5f20cd38802ce4bb60095bd0c12c1d68bd688a1c1e8730415568b33950b5dc3"
+   }
+  },
+  {
+   "app": 1073320,
+   "source": "8cecd01db925ca9b52e8e012ebd514c1264bee039fc83284ed74c9bb49e71e38",
+   "id": "m1073320-2",
+   "topics": [
+    "economy",
+    "loss"
+   ],
+   "span": {
+    "start": 746,
+    "end": 846,
+    "sha256": "0810497c00941c31759a77944d221979aaf35051c3690b59a15a7496fd22efcf"
+   }
+  },
+  {
+   "app": 2275940,
+   "source": "ee536c06e6f7d06558a87f52647454f76d18ba50f2a72f88d0da976b66fcf047",
+   "id": "m2275940-1",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 336,
+    "end": 401,
+    "sha256": "fd3a033d16f74ac94a315cb0ad5f0b075c4023c7affa26c0d389d8c71a6d7160"
+   }
+  },
+  {
+   "app": 2275940,
+   "source": "ee536c06e6f7d06558a87f52647454f76d18ba50f2a72f88d0da976b66fcf047",
+   "id": "m2275940-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 259,
+    "end": 335,
+    "sha256": "923c9891a66af2e45b68d98841a430062d01a363bab052b24273260af8a67ce1"
+   }
+  },
+  {
+   "app": 1585910,
+   "source": "96debed384f4f2e03b91394b7792744fe1ad6c2fd7006c2f2eaedc8be0eef186",
+   "id": "m1585910-1",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 68,
+    "end": 150,
+    "sha256": "2b4c6476ebde90b25ee35ed48f7dc356bf563d5916587db35876c2d6cc0ccaba"
+   }
+  },
+  {
+   "app": 1585910,
+   "source": "96debed384f4f2e03b91394b7792744fe1ad6c2fd7006c2f2eaedc8be0eef186",
+   "id": "m1585910-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 1938,
+    "end": 2008,
+    "sha256": "f7856244d5252cb3e71091c3b5385f3d533c7f68b4e809005d45b44b9f956322"
+   }
+  },
+  {
+   "app": 3500680,
+   "source": "5b36034f15f8ca69e42af99d93c39f1db150645ac65fc18341c772c01c52af3f",
+   "id": "m3500680-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 1690,
+    "end": 1748,
+    "sha256": "80bd999121eb4445ae77ce696864d916c5c17178fc690830c388ae774def1d5d"
+   }
+  },
+  {
+   "app": 3500680,
+   "source": "5b36034f15f8ca69e42af99d93c39f1db150645ac65fc18341c772c01c52af3f",
+   "id": "m3500680-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 151,
+    "end": 240,
+    "sha256": "2ca8109d008c6d07ddde5513ef383e1f7d0862bea8ed5f062705662fc36ad6e1"
+   }
+  },
+  {
+   "app": 2140850,
+   "source": "d6f6926bdea7080c2a3077d81ef42190c9187720cda0247f2db31172b4d91c81",
+   "id": "m2140850-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 1889,
+    "end": 2070,
+    "sha256": "c916ec8b5b95649745028323ec1690f033cc02d17f2bc1e3ab068715ebd02416"
+   }
+  },
+  {
+   "app": 2140850,
+   "source": "d6f6926bdea7080c2a3077d81ef42190c9187720cda0247f2db31172b4d91c81",
+   "id": "m2140850-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 622,
+    "end": 769,
+    "sha256": "88fb735814c2f632e7b75a8240bea52adb811bf0110dee0b52dca73671eed667"
+   }
+  },
+  {
+   "app": 463980,
+   "source": "88ae07e95de430aae34e837a53162193db68a7e908d1db900d2c26b6ff07c07e",
+   "id": "m463980-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 1312,
+    "end": 1408,
+    "sha256": "2f7e8cd0aa2d616689f2d05c7162db00fd6de10ba03e2e72b28229486c41e304"
+   }
+  },
+  {
+   "app": 463980,
+   "source": "88ae07e95de430aae34e837a53162193db68a7e908d1db900d2c26b6ff07c07e",
+   "id": "m463980-2",
+   "topics": [
+    "loss",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 867,
+    "end": 1000,
+    "sha256": "642deef2a06ccc445fd3c628146c63880cdf620bd7334a33490c02d97b757274"
+   }
+  },
+  {
+   "app": 3519530,
+   "source": "66303a9cdee5c0c05df7a2f93bd588e35960b2b92d1f8c284c48991874ad1aed",
+   "id": "m3519530-1",
+   "topics": [
+    "loss",
+    "synergy"
+   ],
+   "span": {
+    "start": 611,
+    "end": 740,
+    "sha256": "7431101f6eb527b5b559442484bbdfd8554cff05477baf593b81286a5a155af3"
+   }
+  },
+  {
+   "app": 3519530,
+   "source": "66303a9cdee5c0c05df7a2f93bd588e35960b2b92d1f8c284c48991874ad1aed",
+   "id": "m3519530-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 741,
+    "end": 844,
+    "sha256": "a75c65a70fbb8d493b3817b1762a831e8bc3bc286dd5a0397ba934e245fe480d"
+   }
+  },
+  {
+   "app": 2026820,
+   "source": "063d8add61aa4404015386ab9b40dcc0705a75cc764a75c6c6f8c80b175bb267",
+   "id": "m2026820-1",
+   "topics": [
+    "position",
+    "synergy"
+   ],
+   "span": {
+    "start": 679,
+    "end": 779,
+    "sha256": "d8355b453396f2c9227e786e7359ec9feea217b0683cfb64007a1f2e2f41f258"
+   }
+  },
+  {
+   "app": 2026820,
+   "source": "063d8add61aa4404015386ab9b40dcc0705a75cc764a75c6c6f8c80b175bb267",
+   "id": "m2026820-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 428,
+    "end": 532,
+    "sha256": "e50cf7c03f7686fe74957102312d13ba1a2dc4103464bf1f133a3e8f6b92f237"
+   }
+  },
+  {
+   "app": 2697930,
+   "source": "838a3b2a67e5029459489bdb71b0e07e3d816b1e5169d2f7b34db71781f0238f",
+   "id": "m2697930-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 91,
+    "end": 231,
+    "sha256": "37b8ee284d35f9c66c4425f6bb1c21fa7f76f3581a621bd6f1ee2539538fd5d5"
+   }
+  },
+  {
+   "app": 2697930,
+   "source": "838a3b2a67e5029459489bdb71b0e07e3d816b1e5169d2f7b34db71781f0238f",
+   "id": "m2697930-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 374,
+    "end": 530,
+    "sha256": "fe6d2baf36f4a9c35f43786928bd2ecd195304f16adc2fe51a823d8eb2727d41"
+   }
+  },
+  {
+   "app": 3167610,
+   "source": "a5bcb6f00b80c0af0651b8a6419971384e62bb36bd5fadc10be4fdebd8066a2c",
+   "id": "m3167610-1",
+   "topics": [
+    "economy",
+    "loss"
+   ],
+   "span": {
+    "start": 551,
+    "end": 646,
+    "sha256": "7b362ee86ee4ba64d1ddb0e54b465e02b450d735513359c080885541166af07d"
+   }
+  },
+  {
+   "app": 3167610,
+   "source": "a5bcb6f00b80c0af0651b8a6419971384e62bb36bd5fadc10be4fdebd8066a2c",
+   "id": "m3167610-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 647,
+    "end": 774,
+    "sha256": "4358c870361662f1fcc770de5357553879e9595a1912969a5935a84c85203528"
+   }
+  },
+  {
+   "app": 5035250,
+   "source": "1dcb38831489f28a70db8cfc39eda6b903c471a8ac4d61f043f452e978499801",
+   "id": "m5035250-1",
+   "topics": [
+    "clarity",
+    "draw"
+   ],
+   "span": {
+    "start": 532,
+    "end": 587,
+    "sha256": "4f2adaba39bee131eb445a9ad968ead1f3119bdf15aab279ac1c7116519b8440"
+   }
+  },
+  {
+   "app": 5035250,
+   "source": "1dcb38831489f28a70db8cfc39eda6b903c471a8ac4d61f043f452e978499801",
+   "id": "m5035250-2",
+   "topics": [
+    "draft",
+    "scaling"
+   ],
+   "span": {
+    "start": 1024,
+    "end": 1095,
+    "sha256": "5c157139edb20ced40d229b711ee3043a8dc1137c830a216b5c1b403d797f3b6"
+   }
+  },
+  {
+   "app": 5401450,
+   "source": "dac615cff0021702a3eb3e2d54e9c32f9deab15bd8e102a1e8c1e8f3d1aedd1e",
+   "id": "m5401450-1",
+   "topics": [
+    "draft",
+    "economy"
+   ],
+   "span": {
+    "start": 729,
+    "end": 872,
+    "sha256": "c9c2677a8eb97e2a5ce37e7e68449d467fce96b895eab8099162d36a54285fe2"
+   }
+  },
+  {
+   "app": 5401450,
+   "source": "dac615cff0021702a3eb3e2d54e9c32f9deab15bd8e102a1e8c1e8f3d1aedd1e",
+   "id": "m5401450-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 196,
+    "end": 323,
+    "sha256": "f72718869597bcb782bbfab5c65bd0cd184b815bb960f0a68f2c01031ede3a09"
+   }
+  },
+  {
+   "app": 5365780,
+   "source": "6c8fb6f4e5a75219243afbf83ed4e313157268e8127fd82e7c5fb2973810d512",
+   "id": "m5365780-1",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 166,
+    "end": 237,
+    "sha256": "fa1be0ba05b2f640978ee8448d220e465e7a0a252a69e01c91e8dbb0c8861ca7"
+   }
+  },
+  {
+   "app": 5365780,
+   "source": "6c8fb6f4e5a75219243afbf83ed4e313157268e8127fd82e7c5fb2973810d512",
+   "id": "m5365780-2",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 375,
+    "end": 451,
+    "sha256": "e11ca658f8f18d92b49e0ad7b8dee51b4dfba3f5013368c103dffa45269dc12d"
+   }
+  },
+  {
+   "app": 4443770,
+   "source": "0870999fa98cc63206790890c815dcc4277cdce5c40b86762c6f4f7765ea4521",
+   "id": "m4443770-1",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1178,
+    "end": 1313,
+    "sha256": "4dde42dc866b2aaa25439d28b3cce9b3096144573981799b4362475ba58a6b8c"
+   }
+  },
+  {
+   "app": 4443770,
+   "source": "0870999fa98cc63206790890c815dcc4277cdce5c40b86762c6f4f7765ea4521",
+   "id": "m4443770-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 885,
+    "end": 1114,
+    "sha256": "970417ad284776eb5b0b70e6ccd2206c9663054a9c7643a833cdd12c16b23148"
+   }
+  },
+  {
+   "app": 2557950,
+   "source": "2605508d9a64401d18ce3eb630389584cac8ed10e55cec3ad70236c8158c8101",
+   "id": "m2557950-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 0,
+    "end": 127,
+    "sha256": "fdbc122dbd0a1fe7ecacaa7f4dd2fbc19106ef8d8038482dc7e362e0b8294a8f"
+   }
+  },
+  {
+   "app": 2141180,
+   "source": "883f3a9b49589a4ebfd50eba8136603ebfbaa3105e949c142321eb0f3175e684",
+   "id": "m2141180-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 83,
+    "end": 144,
+    "sha256": "5f09f5c2711945b45cca34c207a4ab06ad2cee3e2d43b8121da5ef1f6dec2ff0"
+   }
+  },
+  {
+   "app": 2141180,
+   "source": "883f3a9b49589a4ebfd50eba8136603ebfbaa3105e949c142321eb0f3175e684",
+   "id": "m2141180-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 554,
+    "end": 670,
+    "sha256": "20de89abee6cece8f73b461d01d0d1b22798b0f247f8d203212ebb07908afa13"
+   }
+  },
+  {
+   "app": 4088570,
+   "source": "6e46159bd327cec0a71b18d94797b937a5567e7fdb6f6649a78653eb00e8e20e",
+   "id": "m4088570-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 925,
+    "end": 1073,
+    "sha256": "969b471c5bc04f8709d47ac0d690fc352dd6efaa25f49fcf46a6a80dd778157b"
+   }
+  },
+  {
+   "app": 4088570,
+   "source": "6e46159bd327cec0a71b18d94797b937a5567e7fdb6f6649a78653eb00e8e20e",
+   "id": "m4088570-2",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 544,
+    "end": 673,
+    "sha256": "6b80966bd70ce45d48b7e52d6bbdbc30f86d47bb67a2e760abd85d244467bab6"
+   }
+  },
+  {
+   "app": 3319720,
+   "source": "0900cb6b9695260535bd20908c79e4a9535a905caae0bdcab9a3ff20aaeca070",
+   "id": "m3319720-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 892,
+    "end": 984,
+    "sha256": "1660a46183a2b4d723e8184c29498266d576458a6d06856380bcfd308547ee72"
+   }
+  },
+  {
+   "app": 3953500,
+   "source": "d77f0324eda652e3df81bd56e00a0c5e78d5028f4dbba629ca60a9d0284f15b5",
+   "id": "m3953500-1",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 271,
+    "end": 393,
+    "sha256": "5d3dcae4d2f013e9138b0a61c48fcc802ba3be316b22c5462a17b83f23212b1f"
+   }
+  },
+  {
+   "app": 3399130,
+   "source": "55ff6d3624ae9a55674241aa947e7218142d77ad608b6758cbf432b94fe62046",
+   "id": "m3399130-1",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1018,
+    "end": 1084,
+    "sha256": "bafed3ed1a5bc3c4368a05e0d58b63aef33669c654e0602f461e01866cb9e184"
+   }
+  },
+  {
+   "app": 3399130,
+   "source": "55ff6d3624ae9a55674241aa947e7218142d77ad608b6758cbf432b94fe62046",
+   "id": "m3399130-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 152,
+    "end": 338,
+    "sha256": "2198133696ca0ca936d7bac60dac04f6f94d031fe646207590c18a3c4b1e3ef3"
+   }
+  },
+  {
+   "app": 2341560,
+   "source": "19cb6cf73c917287c2de355d18f240a41295dfb7882736931147dc31fcc60392",
+   "id": "m2341560-1",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 885,
+    "end": 944,
+    "sha256": "a3100ddb3b54f580d329dda722c6977750bc6ea901c309a5e2ab5462e8de62c6"
+   }
+  },
+  {
+   "app": 2341560,
+   "source": "19cb6cf73c917287c2de355d18f240a41295dfb7882736931147dc31fcc60392",
+   "id": "m2341560-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 0,
+    "end": 114,
+    "sha256": "eb6226931486d2d12bf16495451a038136cae2a6a3fa18637a3d4566f8b409e7"
+   }
+  },
+  {
+   "app": 4252700,
+   "source": "a60bd88a8ea94a2d16637e0c546ea71b5ccddbceb01bda080312ef5234747875",
+   "id": "m4252700-1",
+   "topics": [
+    "draft",
+    "loss",
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 136,
+    "end": 239,
+    "sha256": "5d6508d35f1aad60e3eeec258952acf4e19ce0a0136db99a89e961abc120ff35"
+   }
+  },
+  {
+   "app": 4252700,
+   "source": "a60bd88a8ea94a2d16637e0c546ea71b5ccddbceb01bda080312ef5234747875",
+   "id": "m4252700-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 811,
+    "end": 988,
+    "sha256": "2425215fc91950dbcb06930a375729e249c08f14f1232e22506f716c670d999c"
+   }
+  },
+  {
+   "app": 3843360,
+   "source": "e834cbb29a12de55bc98f1c73a19dc2677773905c4df77def6bf62d7a95cd429",
+   "id": "m3843360-1",
+   "topics": [
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 399,
+    "end": 605,
+    "sha256": "36dbe1d222df91ea317fb2e5d3fee5425851478d2e63b1dd5a833b482e4d78c7"
+   }
+  },
+  {
+   "app": 3843360,
+   "source": "e834cbb29a12de55bc98f1c73a19dc2677773905c4df77def6bf62d7a95cd429",
+   "id": "m3843360-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 1513,
+    "end": 1657,
+    "sha256": "32a694bcc1e3a4f1c0b24948ad3ffea3c6d7ff0a16d689b5d034d5734fc9b9dc"
+   }
+  },
+  {
+   "app": 3825660,
+   "source": "a98ed290d31f7a701ef5ac6d192da04e1a81c987c3881691340df0dc9e44a51f",
+   "id": "m3825660-1",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 313,
+    "end": 457,
+    "sha256": "062b64a7029e2db38f646682645a6eb5014e7e77bf30e55fced6d45b4daeb20b"
+   }
+  },
+  {
+   "app": 3825660,
+   "source": "a98ed290d31f7a701ef5ac6d192da04e1a81c987c3881691340df0dc9e44a51f",
+   "id": "m3825660-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 748,
+    "end": 830,
+    "sha256": "da62392a69fb1d1bb7708a4735e0c2521ec1308698fd5faa7ea78dbb66178177"
+   }
+  },
+  {
+   "app": 2717450,
+   "source": "aba8dc8bf96c77e16ddf016488444c1e20c9a6fd659763999e79dbc1cbd048a8",
+   "id": "m2717450-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 686,
+    "end": 749,
+    "sha256": "308e2da54e04611cc8670d556497f102213b31b3fc5c8a5e1d8648288a42859d"
+   }
+  },
+  {
+   "app": 3749130,
+   "source": "33f746538b232fa154c3e84cfea4eb051309a3d3344ad7bd87248180b7492f82",
+   "id": "m3749130-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 1526,
+    "end": 1627,
+    "sha256": "1ed1335729c7dd6213e475a54bd6ff88a4b068f3f8a42603b617f2feadb2f46d"
+   }
+  },
+  {
+   "app": 3749130,
+   "source": "33f746538b232fa154c3e84cfea4eb051309a3d3344ad7bd87248180b7492f82",
+   "id": "m3749130-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 101,
+    "end": 283,
+    "sha256": "7b1965f41cf9ffa008c12b0ef7f5363933c723a0583132e7881cfa6acd066d83"
+   }
+  },
+  {
+   "app": 3264170,
+   "source": "f56ecb0a4724ab5968f40fe7cabb6e9ca27e89453625e6936e75201888ce3526",
+   "id": "m3264170-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 998,
+    "end": 1059,
+    "sha256": "910d1c30c4362c6f761be2ef8f4b45e6dc2a3664d9a60325c12f09b621d1e558"
+   }
+  },
+  {
+   "app": 3264170,
+   "source": "f56ecb0a4724ab5968f40fe7cabb6e9ca27e89453625e6936e75201888ce3526",
+   "id": "m3264170-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 685,
+    "end": 770,
+    "sha256": "d2e7b7f8da94c71c48073d385557f23de00d376240f1f3a7dfd6f5c59d69fe9c"
+   }
+  },
+  {
+   "app": 4219340,
+   "source": "3ea756a9c99d6626102618567678c24b7f6b38247a93935bb117195115d3ea04",
+   "id": "m4219340-1",
+   "topics": [
+    "loss",
+    "synergy"
+   ],
+   "span": {
+    "start": 470,
+    "end": 546,
+    "sha256": "0dda610d9267e838bc7fac7803ba6508dc9f540f2d4581a1defb558554a5253e"
+   }
+  },
+  {
+   "app": 2116060,
+   "source": "ff80b222d0e287b7f81a076eb3254f8ef9152c75986dbbef8ae025157b03d594",
+   "id": "m2116060-1",
+   "topics": [
+    "agency",
+    "economy"
+   ],
+   "span": {
+    "start": 1424,
+    "end": 1496,
+    "sha256": "433086290713a360f0bf1855c26718f4cb82ec85d6353979d3b7c605a2a6e79b"
+   }
+  },
+  {
+   "app": 2116060,
+   "source": "ff80b222d0e287b7f81a076eb3254f8ef9152c75986dbbef8ae025157b03d594",
+   "id": "m2116060-2",
+   "topics": [
+    "position",
+    "synergy"
+   ],
+   "span": {
+    "start": 1347,
+    "end": 1423,
+    "sha256": "d4dbf86b74246589af7cf5292e685c094615c122b3adec9b811be559175bb658"
+   }
+  },
+  {
+   "app": 3219010,
+   "source": "86e84ea3fda17a01de602fdc5331cd6e4ea39c7d4dfbf24fb945c80e1ef0d54b",
+   "id": "m3219010-1",
+   "topics": [
+    "position",
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 85,
+    "end": 349,
+    "sha256": "66438860cdd06dc539e446a4d1e375a3e74c82585db0e078990aeee78bf8d153"
+   }
+  },
+  {
+   "app": 3219010,
+   "source": "86e84ea3fda17a01de602fdc5331cd6e4ea39c7d4dfbf24fb945c80e1ef0d54b",
+   "id": "m3219010-2",
+   "topics": [
+    "economy",
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 3521,
+    "end": 3732,
+    "sha256": "c9e72856ee41201748b0c8eb078a6d04ada68f14f4d81429d9483bb8029369c5"
+   }
+  },
+  {
+   "app": 1394130,
+   "source": "c5928b08a413ded7923d1c3f0ff193c1c225313f3e4dc87e11a38de682a4d650",
+   "id": "m1394130-1",
+   "topics": [
+    "economy",
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 1092,
+    "end": 1226,
+    "sha256": "6adcdce3c2b0d2a87b7f82c4b86cf8970b8c6bf673719b9077806f5faef2f760"
+   }
+  },
+  {
+   "app": 1394130,
+   "source": "c5928b08a413ded7923d1c3f0ff193c1c225313f3e4dc87e11a38de682a4d650",
+   "id": "m1394130-2",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 476,
+    "end": 589,
+    "sha256": "76dc16d419f012174393238d46a58af0d3ad18a546306534d5ecb86af1dcb626"
+   }
+  },
+  {
+   "app": 3177890,
+   "source": "ddde734e1e4953e33c1c5544948fd6104b481f145a25b49f941876addd798eb2",
+   "id": "m3177890-1",
+   "topics": [
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 1073,
+    "end": 1179,
+    "sha256": "8f0217b0a20c1717a7c6b27104291cf008e0b2960e0df50a885a3d56bfb9fc63"
+   }
+  },
+  {
+   "app": 3177890,
+   "source": "ddde734e1e4953e33c1c5544948fd6104b481f145a25b49f941876addd798eb2",
+   "id": "m3177890-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 518,
+    "end": 604,
+    "sha256": "21e0cfa8dd58569cdc3b6724e797ad53689674f1b4b17bd7266b3b5e3f32d0f1"
+   }
+  },
+  {
+   "app": 2746910,
+   "source": "8918a3ba805f23c01c5edc58df2436e71e0b402a6269b5c2b6f5f273437942a6",
+   "id": "m2746910-1",
+   "topics": [
+    "loss",
+    "synergy"
+   ],
+   "span": {
+    "start": 177,
+    "end": 296,
+    "sha256": "d1aa2806ff18ef9a804e86ac5ac572b47733e79c8325619045afd333fc46c5e4"
+   }
+  },
+  {
+   "app": 2746910,
+   "source": "8918a3ba805f23c01c5edc58df2436e71e0b402a6269b5c2b6f5f273437942a6",
+   "id": "m2746910-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 297,
+    "end": 375,
+    "sha256": "d9a0ff2d6557c0495aa87e9b1d7d9906ac822885fae898505f7f6be6a34d3d89"
+   }
+  },
+  {
+   "app": 2536960,
+   "source": "b56ebb170b1c31a8e01f6f45f467e84648a4acdc1803eeb1608e68240af94f6d",
+   "id": "m2536960-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 579,
+    "end": 704,
+    "sha256": "7449e2936593826f5ace2d602603b4ca7b008ee1e782f892060135a9d2691947"
+   }
+  },
+  {
+   "app": 2536960,
+   "source": "b56ebb170b1c31a8e01f6f45f467e84648a4acdc1803eeb1608e68240af94f6d",
+   "id": "m2536960-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 1295,
+    "end": 1475,
+    "sha256": "8a1bd944e413801f747899d9a5f75a5afa79bd5490b2ddbf9159818f24dee430"
+   }
+  },
+  {
+   "app": 3493400,
+   "source": "7b65a6782daec49c37d731c0ac0e597e7931179dc33f784770a8ecc6e60343ed",
+   "id": "m3493400-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 507,
+    "end": 581,
+    "sha256": "5f6b2c58570345dccef7bed7503bfa412bc8645e7a154bc115d9a1223d6b0260"
+   }
+  },
+  {
+   "app": 3493400,
+   "source": "7b65a6782daec49c37d731c0ac0e597e7931179dc33f784770a8ecc6e60343ed",
+   "id": "m3493400-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 811,
+    "end": 896,
+    "sha256": "c860563d4369fdb996065720d9c075e58c1f65d7c05fe3ab3a63c31f569daa5f"
+   }
+  },
+  {
+   "app": 2870340,
+   "source": "ec4a8f41c5b426d6c2e42aca461aec952069b0d59ceb71374dbbc2fd7a6f32aa",
+   "id": "m2870340-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 944,
+    "end": 1063,
+    "sha256": "9a1a8e8fb0617147fd44d7d96e7f36f2678a7a08856a6ce82f3cabff9c0058d3"
+   }
+  },
+  {
+   "app": 823910,
+   "source": "ab4df93b08eb539d839ff87c98e9ba48af895f38e5dabe613ae7cd0887ea4209",
+   "id": "m823910-1",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 860,
+    "end": 923,
+    "sha256": "14273220ef733113fbd5eb336a810233c4b2498fd4fcfc9c447b1a7897c8c312"
+   }
+  },
+  {
+   "app": 823910,
+   "source": "ab4df93b08eb539d839ff87c98e9ba48af895f38e5dabe613ae7cd0887ea4209",
+   "id": "m823910-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1491,
+    "end": 1601,
+    "sha256": "9a20b7a46eb005bacb4cada76247ad27c470eb0c2aa1fff44cfafb8032b1959f"
+   }
+  },
+  {
+   "app": 2784470,
+   "source": "0c5c352d69c126c9a4780c3eee440c83686a4dd173f9efc8e067c9561f3bd717",
+   "id": "m2784470-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 1078,
+    "end": 1345,
+    "sha256": "1aec8e4a4e602e4717fc68828f136474d5c6d913eae24122f83f10a9d7d7e2be"
+   }
+  },
+  {
+   "app": 2784470,
+   "source": "0c5c352d69c126c9a4780c3eee440c83686a4dd173f9efc8e067c9561f3bd717",
+   "id": "m2784470-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 224,
+    "end": 390,
+    "sha256": "77475f8f53291a06af4f765cdd25b329ddda47b5d0ffcc874daba2cd45d68c54"
+   }
+  },
+  {
+   "app": 3145680,
+   "source": "93e99a7025b1a3a20c1def8c9a32c427be588b4e340b173cdb5777ceb11c5c9d",
+   "id": "m3145680-1",
+   "topics": [
+    "agency",
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 483,
+    "end": 590,
+    "sha256": "7737cb6ed335a4912dfb13b087a019558649eeecb2e9c11820f14440baf7f2e0"
+   }
+  },
+  {
+   "app": 3608900,
+   "source": "a08f635a4259ff62e7b000c51216a878584e2ad085513f4606846406c54c69b5",
+   "id": "m3608900-1",
+   "topics": [
+    "draft",
+    "synergy"
+   ],
+   "span": {
+    "start": 956,
+    "end": 1075,
+    "sha256": "fe173177e7f5ee315600cca511d4e4995004204828dd449d20dd7e9a8fe8fad2"
+   }
+  },
+  {
+   "app": 3608900,
+   "source": "a08f635a4259ff62e7b000c51216a878584e2ad085513f4606846406c54c69b5",
+   "id": "m3608900-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 1461,
+    "end": 1536,
+    "sha256": "2a2d1361744c3aa7a5da3ffe3667da1ad7814236e5b16937841941621920b88c"
+   }
+  },
+  {
+   "app": 1371220,
+   "source": "5f2a51b2d2c85f41c55f9556adeedc1b44811077c3c75e6b4e13dbdd16e66564",
+   "id": "m1371220-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 2465,
+    "end": 2559,
+    "sha256": "f8f698153b9d76dbc06cfba3a3048e40a11e52ece8eb7894a3476259c0f95b79"
+   }
+  },
+  {
+   "app": 1371220,
+   "source": "5f2a51b2d2c85f41c55f9556adeedc1b44811077c3c75e6b4e13dbdd16e66564",
+   "id": "m1371220-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 2085,
+    "end": 2130,
+    "sha256": "6730fe28c177d2b4c416cf42b2a3eafb54abf05ca1711b367253bf02bfbf702a"
+   }
+  },
+  {
+   "app": 4566390,
+   "source": "aed918a49e39435c0f058a58a6e207dd4fe92c77b74671f2d34485dd858b9828",
+   "id": "m4566390-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 79,
+    "end": 223,
+    "sha256": "5cd1cdff3ade054ee3dc70ed1d30a3b7725e1391709c7cb2ba03ab8fed909b69"
+   }
+  },
+  {
+   "app": 4566390,
+   "source": "aed918a49e39435c0f058a58a6e207dd4fe92c77b74671f2d34485dd858b9828",
+   "id": "m4566390-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 224,
+    "end": 287,
+    "sha256": "c953ca03e1bb4dd48ca839b84d0737ec9321aa50044ea680cce24d81f44ded83"
+   }
+  },
+  {
+   "app": 5173820,
+   "source": "5d9992982b5924b7c2e9aceb83db43cc7d1625aadaf995feab2e7077e359c4c3",
+   "id": "m5173820-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 381,
+    "end": 483,
+    "sha256": "70663ef211efca853142df843e663adc5a3b7a1a8a16eb2ae6eaca1be40b7d08"
+   }
+  },
+  {
+   "app": 5173820,
+   "source": "5d9992982b5924b7c2e9aceb83db43cc7d1625aadaf995feab2e7077e359c4c3",
+   "id": "m5173820-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1680,
+    "end": 1800,
+    "sha256": "5942ef6d3645eaa767afeb6b895dd7d41786c3a6908930e33ffd5046c96db769"
+   }
+  },
+  {
+   "app": 3453330,
+   "source": "d2b3d171d536e45d2d3d1248cfeb636a91b3bc28958ae6259e590f1212bcac88",
+   "id": "m3453330-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 307,
+    "end": 426,
+    "sha256": "8eafee3788f941657f87a25bef15f50d1f75be06f80b18003601b59f00bf6228"
+   }
+  },
+  {
+   "app": 3453330,
+   "source": "d2b3d171d536e45d2d3d1248cfeb636a91b3bc28958ae6259e590f1212bcac88",
+   "id": "m3453330-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 253,
+    "end": 306,
+    "sha256": "d520f222f1f7614abd79f720462e9aa4d17c5a02419997fd58b9191aa09139d0"
+   }
+  },
+  {
+   "app": 3411620,
+   "source": "80c3d89eac5089a7dd9ffe75190c6f0b3dc6109a213d872db484e07ed5551ab8",
+   "id": "m3411620-1",
+   "topics": [
+    "loss",
+    "position",
+    "scaling"
+   ],
+   "span": {
+    "start": 981,
+    "end": 1166,
+    "sha256": "cc010dde6d7aa1aee27ff65cfc06f901f776c56218b25767fc82fc486ee74473"
+   }
+  },
+  {
+   "app": 3411620,
+   "source": "80c3d89eac5089a7dd9ffe75190c6f0b3dc6109a213d872db484e07ed5551ab8",
+   "id": "m3411620-2",
+   "topics": [
+    "position",
+    "variety"
+   ],
+   "span": {
+    "start": 305,
+    "end": 538,
+    "sha256": "3764bb9f3915b1adb1bbd072f455768c2dfd36df56a3643b978e4c111391f77f"
+   }
+  },
+  {
+   "app": 2946260,
+   "source": "9a8f5154cd0444e24d581e7afe98e7cf7b4015fbc1befbb3a2286758a6fca83a",
+   "id": "m2946260-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 83,
+    "end": 194,
+    "sha256": "558e28083024c2112b119c941c6ce8fce3b7d5b896345ff7bb7676fbfcfee23c"
+   }
+  },
+  {
+   "app": 1291540,
+   "source": "76a815a966ecefe20b458d8f886d51cd5ce12e63366a294c50af11603e66e34d",
+   "id": "m1291540-1",
+   "topics": [
+    "agency",
+    "loss"
+   ],
+   "span": {
+    "start": 738,
+    "end": 945,
+    "sha256": "397c9ceeebb36250dccd231f0e6c792c1ce9e11553ee0ebb1f1140b76e4d4694"
+   }
+  },
+  {
+   "app": 1291540,
+   "source": "76a815a966ecefe20b458d8f886d51cd5ce12e63366a294c50af11603e66e34d",
+   "id": "m1291540-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 167,
+    "end": 245,
+    "sha256": "92acd79d3b11de3baa5b2360085c89bf480d130e6cdafdd0a22389f2ca381660"
+   }
+  },
+  {
+   "app": 2233220,
+   "source": "f3b99f271dd353ec6b99102e1ec4c7aa30aa21940bdf23aeeacd877d4a35a517",
+   "id": "m2233220-1",
+   "topics": [
+    "clarity",
+    "position"
+   ],
+   "span": {
+    "start": 1081,
+    "end": 1285,
+    "sha256": "737e0b5c785e38249253df6f86477731f37404f7bd1addeb84181c73975b832d"
+   }
+  },
+  {
+   "app": 2233220,
+   "source": "f3b99f271dd353ec6b99102e1ec4c7aa30aa21940bdf23aeeacd877d4a35a517",
+   "id": "m2233220-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 1747,
+    "end": 1969,
+    "sha256": "8f3fdff134c2f6e04937ee4be0cc8dc2f1a657ee720307f723eca950a5929462"
+   }
+  },
+  {
+   "app": 2452820,
+   "source": "f9e0c66bc9b034402c4bfb184a02ad0e10294fd33da1fe958d5823567e82234d",
+   "id": "m2452820-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 368,
+    "end": 545,
+    "sha256": "8445983c1e4d1428f29e190375982407d5e0d768a9c6caa1eb25e9f827eb80af"
+   }
+  },
+  {
+   "app": 2452820,
+   "source": "f9e0c66bc9b034402c4bfb184a02ad0e10294fd33da1fe958d5823567e82234d",
+   "id": "m2452820-2",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 292,
+    "end": 367,
+    "sha256": "3d4919ad771415647a49843bc2fd1b6adf832e7e9a01308c3c4fd815ce0e2be6"
+   }
+  },
+  {
+   "app": 3343940,
+   "source": "9191a49cb3f1388d7550b57b7d59280c077879ba042e43688afb4767e827943a",
+   "id": "m3343940-1",
+   "topics": [
+    "agency",
+    "synergy"
+   ],
+   "span": {
+    "start": 1234,
+    "end": 1317,
+    "sha256": "a557b193d1e4b13ce9475e469ef3d6dc9082d74bc8b1bf7ad7476d8b69214fd7"
+   }
+  },
+  {
+   "app": 3343940,
+   "source": "9191a49cb3f1388d7550b57b7d59280c077879ba042e43688afb4767e827943a",
+   "id": "m3343940-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 1181,
+    "end": 1233,
+    "sha256": "53e21fa7d77ec081b7016c6e8c7fdb369b2e5795922066d2137b503d2d707350"
+   }
+  },
+  {
+   "app": 4358310,
+   "source": "9754c9792702e37348cf7a983cae47e1a804f5685944b50372e62b1becae2cd7",
+   "id": "m4358310-1",
+   "topics": [
+    "economy",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 66,
+    "end": 199,
+    "sha256": "7c17cb0ff9c1c8410db7bd84fbf657b3824bbd27cb68639526690e61d71d28ed"
+   }
+  },
+  {
+   "app": 4358310,
+   "source": "9754c9792702e37348cf7a983cae47e1a804f5685944b50372e62b1becae2cd7",
+   "id": "m4358310-2",
+   "topics": [
+    "loss",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 509,
+    "end": 585,
+    "sha256": "d06bb9dc6d146390bce739dc5b2fd7ee690e49a74f77dcd2895f3f6871374b6d"
+   }
+  },
+  {
+   "app": 490950,
+   "source": "df26b3e4041430703a4006ca19d6f699464ab942961d7dcffcdb48c2175234c2",
+   "id": "m490950-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 639,
+    "end": 723,
+    "sha256": "8627a92612870dc67300dddf67d1735243fd465d4145cade4a8d4fa6bda7a5ad"
+   }
+  },
+  {
+   "app": 3473440,
+   "source": "c9bc42d20713fc116d498bf18bd4c4dd245a2aaed1440830dfeefb80976a949f",
+   "id": "m3473440-1",
+   "topics": [
+    "position",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 536,
+    "end": 640,
+    "sha256": "0d2e9bee5a907f9f12d0ca2fd8d7aacb8e1976438907e91510a463081d1f4a70"
+   }
+  },
+  {
+   "app": 3473440,
+   "source": "c9bc42d20713fc116d498bf18bd4c4dd245a2aaed1440830dfeefb80976a949f",
+   "id": "m3473440-2",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 939,
+    "end": 1026,
+    "sha256": "2866764f0ad371ea07d2e7cb517b1b2370ce4ccd455850a47a43e3b1a29a4d80"
+   }
+  },
+  {
+   "app": 3351280,
+   "source": "369d8fe5f80281275f1939d64cef609a1012026debce527ed86eac156a94579e",
+   "id": "m3351280-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 281,
+    "end": 414,
+    "sha256": "d85bd6b9248385ee3fa761a217cfb27923120c3117206d8d6a33003fb7ffbd54"
+   }
+  },
+  {
+   "app": 3351280,
+   "source": "369d8fe5f80281275f1939d64cef609a1012026debce527ed86eac156a94579e",
+   "id": "m3351280-2",
+   "topics": [
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 415,
+    "end": 547,
+    "sha256": "42527e233dc27634bbc370221d573ff928da3cb060b8466f642389754e84e971"
+   }
+  },
+  {
+   "app": 3690490,
+   "source": "568e1b850d69f51f21d1a7b11429187803a7a7d190d7cb147acbf2351dac7a40",
+   "id": "m3690490-1",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 829,
+    "end": 948,
+    "sha256": "6b5a1bcfe59ef1156e1d0af1fb526574e51f14cd057e289e5debd62e1b12c695"
+   }
+  },
+  {
+   "app": 3690490,
+   "source": "568e1b850d69f51f21d1a7b11429187803a7a7d190d7cb147acbf2351dac7a40",
+   "id": "m3690490-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 640,
+    "end": 734,
+    "sha256": "5d4b43e949953d66e7e5b81ed89281214ca82e9f583d69ae8e39483bf489aa76"
+   }
+  },
+  {
+   "app": 2113040,
+   "source": "d6704d8f5fb5e3a8b36de2090771fb8a4e584d744accb700b40a78b7ceb15ade",
+   "id": "m2113040-1",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 409,
+    "end": 507,
+    "sha256": "6a536845715af4b67377225807fc7cea4b32d0ce916733f899fd6307e5fb1560"
+   }
+  },
+  {
+   "app": 2113040,
+   "source": "d6704d8f5fb5e3a8b36de2090771fb8a4e584d744accb700b40a78b7ceb15ade",
+   "id": "m2113040-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 716,
+    "end": 863,
+    "sha256": "6e8689b17c141f0ed3fb96ff4c99b21fa0fc43a648c26d4c953cd6bb87cd79a0"
+   }
+  },
+  {
+   "app": 2181950,
+   "source": "db9ba8d236c381cd4c66f06783ecfb397a409a18c230f241fd061ad03f364177",
+   "id": "m2181950-1",
+   "topics": [
+    "agency",
+    "draft"
+   ],
+   "span": {
+    "start": 2003,
+    "end": 2180,
+    "sha256": "0eb96e56aaba1ee7b9f35ba28589cc57f147a852b87c9e9ba055a48d12857356"
+   }
+  },
+  {
+   "app": 2181950,
+   "source": "db9ba8d236c381cd4c66f06783ecfb397a409a18c230f241fd061ad03f364177",
+   "id": "m2181950-2",
+   "topics": [
+    "loss",
+    "synergy"
+   ],
+   "span": {
+    "start": 1242,
+    "end": 1347,
+    "sha256": "816c0bd0faaa53c6a25b1239510bca5003a760432555319c9efe7ce5c4f74b53"
+   }
+  },
+  {
+   "app": 2198070,
+   "source": "1f4d817cda9828e1184757638bd2873a2da493c87e08f64f6ee01040a83779bb",
+   "id": "m2198070-1",
+   "topics": [
+    "agency",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 1715,
+    "end": 1803,
+    "sha256": "ca01318831c161cd22425cacad3fa1f310cfc4506058ee7df22e8e008275add1"
+   }
+  },
+  {
+   "app": 2198070,
+   "source": "1f4d817cda9828e1184757638bd2873a2da493c87e08f64f6ee01040a83779bb",
+   "id": "m2198070-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 485,
+    "end": 533,
+    "sha256": "a48dc69148d546e1d05596cea90bfe48477f5e02dfdd3d253da991b86192514b"
+   }
+  },
+  {
+   "app": 3048840,
+   "source": "dde0365b3b07477cea96201525f82a552c265a7bf6fa4df87c3d396bdf85bb9d",
+   "id": "m3048840-1",
+   "topics": [
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 2533,
+    "end": 2601,
+    "sha256": "660b1666265ff22ca2f409607a909f9f2dab642c9d2ccc5cdb377cd314ea1866"
+   }
+  },
+  {
+   "app": 3048840,
+   "source": "dde0365b3b07477cea96201525f82a552c265a7bf6fa4df87c3d396bdf85bb9d",
+   "id": "m3048840-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 2027,
+    "end": 2161,
+    "sha256": "3a2fd8317ab4e66d9174ba74027503459d6805d591ddc29f46c5f26a10af1c92"
+   }
+  },
+  {
+   "app": 3066570,
+   "source": "483c9aa60a105e7d57bafb9e9c0daae1cf4236ccf42327e6062869d8e2d05778",
+   "id": "m3066570-1",
+   "topics": [
+    "position",
+    "variety"
+   ],
+   "span": {
+    "start": 1214,
+    "end": 1353,
+    "sha256": "7a6ff075f47a246ca83a8a2bb196eb9735393e1deb52240ed9aa6fd692204c7d"
+   }
+  },
+  {
+   "app": 3066570,
+   "source": "483c9aa60a105e7d57bafb9e9c0daae1cf4236ccf42327e6062869d8e2d05778",
+   "id": "m3066570-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 232,
+    "end": 333,
+    "sha256": "6b6fc5c4da8b93cb6013bc44d8157c4bc524f1e1c435962dca3e7c140a6d6d6c"
+   }
+  },
+  {
+   "app": 2852980,
+   "source": "94960032ea6ce3b0481c263bd37635aa8b573dfe3b9403d3ddbfc7c6cf3ad8a5",
+   "id": "m2852980-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 741,
+    "end": 822,
+    "sha256": "791fd77711efc4a77fffb2f1b3ca9de2dd4eeb91be38c34b9b35f29145f0004f"
+   }
+  },
+  {
+   "app": 1793250,
+   "source": "d0b42dae2f98688c9da1280aec3373885ba806d9a65715bfa3d79e1e2c4b3933",
+   "id": "m1793250-1",
+   "topics": [
+    "agency",
+    "economy"
+   ],
+   "span": {
+    "start": 327,
+    "end": 436,
+    "sha256": "37e2a168b72c0fae4c0d7969c31e7d5b96c78cb662b5755508e959dae2e77991"
+   }
+  },
+  {
+   "app": 1793250,
+   "source": "d0b42dae2f98688c9da1280aec3373885ba806d9a65715bfa3d79e1e2c4b3933",
+   "id": "m1793250-2",
+   "topics": [
+    "loss",
+    "synergy"
+   ],
+   "span": {
+    "start": 1033,
+    "end": 1100,
+    "sha256": "215704631afae27201c006edc391e6e473a19fe9a815ce50482a27526207d4f5"
+   }
+  },
+  {
+   "app": 4658520,
+   "source": "1398960b5b81349a07e48ee0454e50c88769dfe0cfd905f9bd1f97e2070315e5",
+   "id": "m4658520-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 832,
+    "end": 892,
+    "sha256": "e4cae6ccfa80d0a3f8c78b88d272ca4fe3d0d9dd845bd2ca7ea31f84cd36501d"
+   }
+  },
+  {
+   "app": 4658520,
+   "source": "1398960b5b81349a07e48ee0454e50c88769dfe0cfd905f9bd1f97e2070315e5",
+   "id": "m4658520-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 58,
+    "end": 206,
+    "sha256": "65f184e2e38c3ea19e9db44e6ccda239a93543f5fe2874df22cad72fd775f362"
+   }
+  },
+  {
+   "app": 4246340,
+   "source": "e76cd2e816c0eeb5d34d324a15137ed446ee7a270322c0951d9c92def53d29c3",
+   "id": "m4246340-1",
+   "topics": [
+    "draft",
+    "draw",
+    "economy"
+   ],
+   "span": {
+    "start": 1196,
+    "end": 1340,
+    "sha256": "41a0ad6aafd9e3c104a8526bf314e3e3fe7298acd7bc2ead40ed7443018e8d31"
+   }
+  },
+  {
+   "app": 4246340,
+   "source": "e76cd2e816c0eeb5d34d324a15137ed446ee7a270322c0951d9c92def53d29c3",
+   "id": "m4246340-2",
+   "topics": [
+    "agency"
+   ],
+   "span": {
+    "start": 1057,
+    "end": 1169,
+    "sha256": "cf15cb85d78e337c94ecfd8c06cca959d26c386b038f88ea10be54b4ea48fa56"
+   }
+  },
+  {
+   "app": 5079520,
+   "source": "80b435810c7c8d185bc7880414db3ebe9d9ef43174e9023f7500fc95d66a0318",
+   "id": "m5079520-1",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 546,
+    "end": 617,
+    "sha256": "295aecb556f3069c8493c82396f62a4f8ccce411c8fc9aaa4a86d922bac5c10e"
+   }
+  },
+  {
+   "app": 5079520,
+   "source": "80b435810c7c8d185bc7880414db3ebe9d9ef43174e9023f7500fc95d66a0318",
+   "id": "m5079520-2",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 220,
+    "end": 363,
+    "sha256": "95870b53c3e33fb1f6775c7542b08006f03af82af3adbe0b31c4f2387517ebd2"
+   }
+  },
+  {
+   "app": 5113830,
+   "source": "6237807347a6491b2f909eaaf88602fa4cfb1069a259e35482e783ac4059bc83",
+   "id": "m5113830-1",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 483,
+    "end": 599,
+    "sha256": "9940bab79b8feed7bd5ac43c6957df43b7834a17f9ce65ef736ed37d7c5cfc82"
+   }
+  },
+  {
+   "app": 5113830,
+   "source": "6237807347a6491b2f909eaaf88602fa4cfb1069a259e35482e783ac4059bc83",
+   "id": "m5113830-2",
+   "topics": [
+    "draw"
+   ],
+   "span": {
+    "start": 871,
+    "end": 1071,
+    "sha256": "0f31d7fa68761bdd3fc643736d6690764a38787b00f47cd4a6ae2ad5a969ea05"
+   }
+  },
+  {
+   "app": 2990670,
+   "source": "194e54c1a890a37931a27c8453374a9f4e23f7481dd89f344c9f2a2543443218",
+   "id": "m2990670-1",
+   "topics": [
+    "economy",
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 712,
+    "end": 861,
+    "sha256": "dbba6ec9721daa57c05e28508a763d8a85fe4daa7f605395ac577293b0ae55c2"
+   }
+  },
+  {
+   "app": 2990670,
+   "source": "194e54c1a890a37931a27c8453374a9f4e23f7481dd89f344c9f2a2543443218",
+   "id": "m2990670-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 371,
+    "end": 478,
+    "sha256": "9f776668c309667e4f736ebe54be1a03d23265363b1bafe1780c7bca60d0304c"
+   }
+  },
+  {
+   "app": 3718740,
+   "source": "2f58cb3d254eedc2f1c9174e3d61dce54517e7e1f9f612de11d6b89e88501191",
+   "id": "m3718740-1",
+   "topics": [
+    "economy",
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 446,
+    "end": 547,
+    "sha256": "bb609c3d1ffaeae942e0844fbc913c4c961843d9a804e8829394f66abb23e5d3"
+   }
+  },
+  {
+   "app": 3718740,
+   "source": "2f58cb3d254eedc2f1c9174e3d61dce54517e7e1f9f612de11d6b89e88501191",
+   "id": "m3718740-2",
+   "topics": [
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 1638,
+    "end": 1734,
+    "sha256": "501824425fd7ecbe3aec7ee15c608d56e0f3be76a6258ee39faf867efa682bf1"
+   }
+  },
+  {
+   "app": 2577850,
+   "source": "cbfd856f4bb069d8b74b13c6d5f2cfd4ab0c5645677be771ec74eba1fffd8de0",
+   "id": "m2577850-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 551,
+    "end": 628,
+    "sha256": "c6f22ce3df0bc1c630eade9996ac74ed5985089ab3692ba9ae676b2cedb0823b"
+   }
+  },
+  {
+   "app": 2577850,
+   "source": "cbfd856f4bb069d8b74b13c6d5f2cfd4ab0c5645677be771ec74eba1fffd8de0",
+   "id": "m2577850-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 266,
+    "end": 400,
+    "sha256": "2f50d396bea9c02aa232df3f3918d7261251e1763b4bec48c94d48de8f9d826b"
+   }
+  },
+  {
+   "app": 2490310,
+   "source": "8242f232b638dc4ec3857b4891dfa75cd826ba2ed43d234197c9de42a4e395d8",
+   "id": "m2490310-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 105,
+    "end": 262,
+    "sha256": "5cace40c1ff1a176478bdd789d4368a4a2cf0a5eaee392c4811773c6cc516b69"
+   }
+  },
+  {
+   "app": 2490310,
+   "source": "8242f232b638dc4ec3857b4891dfa75cd826ba2ed43d234197c9de42a4e395d8",
+   "id": "m2490310-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 507,
+    "end": 675,
+    "sha256": "8aac3eea00dff6e0af48936cd5e49145e0429249cc89bf9636f1df381837607b"
+   }
+  },
+  {
+   "app": 3180680,
+   "source": "d8a7e992c0d474c88fc36b4d2407d5b15d08abccb44c38a11bf4ac0c8dec22e1",
+   "id": "m3180680-1",
+   "topics": [
+    "agency",
+    "synergy"
+   ],
+   "span": {
+    "start": 1165,
+    "end": 1328,
+    "sha256": "9cfd187b105c454f1a04fdb5ecbd77e43349bb08e88a0eae96808031e86e4d2f"
+   }
+  },
+  {
+   "app": 3180680,
+   "source": "d8a7e992c0d474c88fc36b4d2407d5b15d08abccb44c38a11bf4ac0c8dec22e1",
+   "id": "m3180680-2",
+   "topics": [
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 365,
+    "end": 536,
+    "sha256": "2bcac5bfc2e0b023206a291129b17bf684572cc14234c546f07d3fad266b1c8b"
+   }
+  },
+  {
+   "app": 2437330,
+   "source": "769e6915feb2932a5d78d177a5c85914866ea83839ee3c7e97c9cb1b66a099bd",
+   "id": "m2437330-1",
+   "topics": [
+    "scaling",
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 496,
+    "end": 606,
+    "sha256": "50cd9f08a435b83070c35467735722c889507ed80945adf88681cb5331aef43b"
+   }
+  },
+  {
+   "app": 2437330,
+   "source": "769e6915feb2932a5d78d177a5c85914866ea83839ee3c7e97c9cb1b66a099bd",
+   "id": "m2437330-2",
+   "topics": [
+    "clarity"
+   ],
+   "span": {
+    "start": 244,
+    "end": 363,
+    "sha256": "c6e86524165b33528eba320a321d2e7a60b5d4e8e422439a806abde802ecfc08"
+   }
+  },
+  {
+   "app": 2451820,
+   "source": "b8ec20cfd44a2acb6dbc8430f97cbdd90ba830c74b83ba6934570e91e0a319ec",
+   "id": "m2451820-1",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 777,
+    "end": 849,
+    "sha256": "ecdeae6bec6ca905e46ef83d0bf3d8e639ec304495b59c2662bda75060536638"
+   }
+  },
+  {
+   "app": 2451820,
+   "source": "b8ec20cfd44a2acb6dbc8430f97cbdd90ba830c74b83ba6934570e91e0a319ec",
+   "id": "m2451820-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 307,
+    "end": 467,
+    "sha256": "9f64a43680bae489e17beb5b10dec76817c8c4a1010f6427f7a500ee41ce2804"
+   }
+  },
+  {
+   "app": 1419510,
+   "source": "58231e7b3a0486096abaf6a2ce400d9ed8760e0aca43378df8206c6eb1126c25",
+   "id": "m1419510-1",
+   "topics": [
+    "agency",
+    "draw",
+    "economy"
+   ],
+   "span": {
+    "start": 646,
+    "end": 770,
+    "sha256": "db35777504dfdcd0c81003c2606d883a84fcc172e169c5793e4295c5a600ca9a"
+   }
+  },
+  {
+   "app": 1419510,
+   "source": "58231e7b3a0486096abaf6a2ce400d9ed8760e0aca43378df8206c6eb1126c25",
+   "id": "m1419510-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 200,
+    "end": 276,
+    "sha256": "d3467f839d8f116427a9a63c5622e97ec084016546ba3e85e1b90af0a1f6b489"
+   }
+  },
+  {
+   "app": 1566090,
+   "source": "de658d2f46a9cbd4b39c72ea91f697f4ce83bdfdcd6c0c900d1eb052ef7ced1b",
+   "id": "m1566090-1",
+   "topics": [
+    "economy",
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 1147,
+    "end": 1215,
+    "sha256": "26470e5226f613e84827fa90de33942d91eac53de9d8bee4827294298c9f94c5"
+   }
+  },
+  {
+   "app": 1566090,
+   "source": "de658d2f46a9cbd4b39c72ea91f697f4ce83bdfdcd6c0c900d1eb052ef7ced1b",
+   "id": "m1566090-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 729,
+    "end": 794,
+    "sha256": "0a5addf87f945a4f6eef3b7badf61e6fb54d8d5f1a1cbd2d52752c0095590830"
+   }
+  },
+  {
+   "app": 1253860,
+   "source": "dcdd32adbfeecd9887efae12f5638b94693b64098501963991af15f9c730c695",
+   "id": "m1253860-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 185,
+    "end": 296,
+    "sha256": "2fd25f74f0591b0733e466f12debe33b4245a287b40568d513fc15be9a8d62c4"
+   }
+  },
+  {
+   "app": 1253860,
+   "source": "dcdd32adbfeecd9887efae12f5638b94693b64098501963991af15f9c730c695",
+   "id": "m1253860-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 461,
+    "end": 539,
+    "sha256": "44d8581a80b074796b31ed8d7f7a7546e1ee971e2ba46deb87a15243da916ae9"
+   }
+  },
+  {
+   "app": 2436970,
+   "source": "5da8c72451f0dca5641130c66b48db9b4a8cc9426eedb4f51a3feaf2254225dd",
+   "id": "m2436970-1",
+   "topics": [
+    "position",
+    "synergy"
+   ],
+   "span": {
+    "start": 209,
+    "end": 271,
+    "sha256": "74f900825b38ab3f03a0a821fd23dbc7675d28d354020f0fe5da8894e430bcdf"
+   }
+  },
+  {
+   "app": 2436970,
+   "source": "5da8c72451f0dca5641130c66b48db9b4a8cc9426eedb4f51a3feaf2254225dd",
+   "id": "m2436970-2",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 1402,
+    "end": 1469,
+    "sha256": "d7402ac3352bf2246dff04632216b905cfdff3fa6d17b4e285ab88170f65ba05"
+   }
+  },
+  {
+   "app": 1704120,
+   "source": "30726992194007aac889930aeafe592b054e7ca2ae47970c888298dec5fdd681",
+   "id": "m1704120-1",
+   "topics": [
+    "synergy",
+    "variety"
+   ],
+   "span": {
+    "start": 733,
+    "end": 971,
+    "sha256": "03c3b46efdfa1d501fc5b1a88194300e8262d292b1b282bd928d314f3b39c25d"
+   }
+  },
+  {
+   "app": 1704120,
+   "source": "30726992194007aac889930aeafe592b054e7ca2ae47970c888298dec5fdd681",
+   "id": "m1704120-2",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 104,
+    "end": 165,
+    "sha256": "226d2990cc1b438ca86fc16d8b00a31a0a9aeacf65b44b3836eb17b74fdfbbaa"
+   }
+  },
+  {
+   "app": 1678320,
+   "source": "1faa03bd4eb1226c83a3f7d0db3dab21bbeb1210c06ccb1646ecf5fa4e9c948f",
+   "id": "m1678320-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 581,
+    "end": 726,
+    "sha256": "2a151b51f39c30874780035cb04261ac1fc4ccfcc9fb8ad2bb469891ef887835"
+   }
+  },
+  {
+   "app": 1678320,
+   "source": "1faa03bd4eb1226c83a3f7d0db3dab21bbeb1210c06ccb1646ecf5fa4e9c948f",
+   "id": "m1678320-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 357,
+    "end": 494,
+    "sha256": "5409291e9635668ea26449975333f26f059322a73d2f9bd00b5992a2454610c1"
+   }
+  },
+  {
+   "app": 557410,
+   "source": "b3429a7d588f38e6736dcbed32a66293f594b2557faaf0b4cc9bda1b0a333c38",
+   "id": "m557410-1",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 155,
+    "end": 240,
+    "sha256": "edd8577c6671ce9ec956f6490224cfc49376b20e90b80a91f04c221d0188a48f"
+   }
+  },
+  {
+   "app": 557410,
+   "source": "b3429a7d588f38e6736dcbed32a66293f594b2557faaf0b4cc9bda1b0a333c38",
+   "id": "m557410-2",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 241,
+    "end": 378,
+    "sha256": "cb5f7647635cd2fb9c756794330c3256c0deb92eef25f3b00439b1bce29a5c6a"
+   }
+  },
+  {
+   "app": 2348090,
+   "source": "75c580fbe9fb5c71371d3f059421bf0160ebdbce8b6d8f7bb1908fa90465eb07",
+   "id": "m2348090-1",
+   "topics": [
+    "agency",
+    "economy"
+   ],
+   "span": {
+    "start": 266,
+    "end": 353,
+    "sha256": "30e5bff23d4b7cc3e99b2c08ae8c8747402b4b5accc2a915fbfedde64824e843"
+   }
+  },
+  {
+   "app": 2348090,
+   "source": "75c580fbe9fb5c71371d3f059421bf0160ebdbce8b6d8f7bb1908fa90465eb07",
+   "id": "m2348090-2",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 120,
+    "end": 172,
+    "sha256": "4a64a42f168e74e8aef70b546b9fc456dccf9f9d6f9f30cbbf5f11143753acc2"
+   }
+  },
+  {
+   "app": 4843210,
+   "source": "6593514b991857466bf1533abfa0074093cf3b0c03e8b555f3be327d342c4a27",
+   "id": "m4843210-1",
+   "topics": [
+    "draw",
+    "synergy"
+   ],
+   "span": {
+    "start": 1266,
+    "end": 1408,
+    "sha256": "eca5bc0096d0101a544958f1f34c5f165830eddd348ded1d43c3d1fe11f5ff0e"
+   }
+  },
+  {
+   "app": 4843210,
+   "source": "6593514b991857466bf1533abfa0074093cf3b0c03e8b555f3be327d342c4a27",
+   "id": "m4843210-2",
+   "topics": [
+    "loss",
+    "scaling"
+   ],
+   "span": {
+    "start": 1449,
+    "end": 1620,
+    "sha256": "ba5547bf0e9b7d79c4befc43e3cd9e6b30f617719764b84e864739d24d1e407c"
+   }
+  },
+  {
+   "app": 3509380,
+   "source": "ae7a47bce891afbd91aaf3f381094912be76e0e78def80d0a1244f9852bb7f1a",
+   "id": "m3509380-1",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 327,
+    "end": 413,
+    "sha256": "6980321384d6b0cf9a5fb6d52b60babb439f8b1c9435cc044e00ccd21b630ad9"
+   }
+  },
+  {
+   "app": 3509380,
+   "source": "ae7a47bce891afbd91aaf3f381094912be76e0e78def80d0a1244f9852bb7f1a",
+   "id": "m3509380-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 414,
+    "end": 501,
+    "sha256": "22d3964d6f268d5252d7b343e1d60fdf2d7ad0748700742bfdc19e6900fac889"
+   }
+  },
+  {
+   "app": 1071140,
+   "source": "6f2e9aa5963b665bec746138daa7ae84ac4fa49ccebc8e77f395ae36c2243a9c",
+   "id": "m1071140-1",
+   "topics": [
+    "scaling"
+   ],
+   "span": {
+    "start": 960,
+    "end": 1066,
+    "sha256": "ee01dd1fed001730fba5e11a3cdf44f8b01dea22439da821b0dd62bf546eed49"
+   }
+  },
+  {
+   "app": 1071140,
+   "source": "6f2e9aa5963b665bec746138daa7ae84ac4fa49ccebc8e77f395ae36c2243a9c",
+   "id": "m1071140-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 604,
+    "end": 713,
+    "sha256": "c5385baa651ced7938a70c235b3a47b5d30e69f98cc7b14ecb9164209f7e0ce1"
+   }
+  },
+  {
+   "app": 2289750,
+   "source": "ce878399ae3953d4e9d53453dabfa4c8e87b876681e110a293b82ec142ebad0e",
+   "id": "m2289750-1",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 2072,
+    "end": 2316,
+    "sha256": "11260792436af6533745fd9f3817894afd2b8508a72084fc5647d7d31a955dd5"
+   }
+  },
+  {
+   "app": 2289750,
+   "source": "ce878399ae3953d4e9d53453dabfa4c8e87b876681e110a293b82ec142ebad0e",
+   "id": "m2289750-2",
+   "topics": [
+    "economy",
+    "scaling"
+   ],
+   "span": {
+    "start": 2662,
+    "end": 2769,
+    "sha256": "368d3fe3de770dde1f24c2854924f605ab5bdadafd4d3d92e9ccb3f8d40c5eb8"
+   }
+  },
+  {
+   "app": 5236680,
+   "source": "3d123ca5f318b06a6ff871413ff71e1c4882174a7ed3cbf082a70a72e9892b77",
+   "id": "m5236680-1",
+   "topics": [
+    "agency",
+    "variety"
+   ],
+   "span": {
+    "start": 2415,
+    "end": 2541,
+    "sha256": "8fad0f029c1455f7bb9022137fe5aaaf55ab4abc2d0233bdd5b8b10d63558647"
+   }
+  },
+  {
+   "app": 5236680,
+   "source": "3d123ca5f318b06a6ff871413ff71e1c4882174a7ed3cbf082a70a72e9892b77",
+   "id": "m5236680-2",
+   "topics": [
+    "economy",
+    "loss"
+   ],
+   "span": {
+    "start": 1403,
+    "end": 1487,
+    "sha256": "5099a050304e048a23d3fe825fcaea28d1af4919dd27c60d96f376fa0c3a97a5"
+   }
+  },
+  {
+   "app": 5073610,
+   "source": "7279ecb956e8f9d5a9b2d2afe2e5a0e0fa0c3038a0a0e4ed470aba7eb172d3c0",
+   "id": "m5073610-1",
+   "topics": [
+    "loss",
+    "position",
+    "scaling"
+   ],
+   "span": {
+    "start": 3691,
+    "end": 3811,
+    "sha256": "65a9e3b6d0e98dc479a3ff82f81f7b6514641a0784931a9976978f7726cfe269"
+   }
+  },
+  {
+   "app": 5073610,
+   "source": "7279ecb956e8f9d5a9b2d2afe2e5a0e0fa0c3038a0a0e4ed470aba7eb172d3c0",
+   "id": "m5073610-2",
+   "topics": [
+    "clarity",
+    "variety"
+   ],
+   "span": {
+    "start": 5274,
+    "end": 5377,
+    "sha256": "28041e7979870c863a435748b21349a6ab2b3e4465e18942adb8967cfb4b12b2"
+   }
+  },
+  {
+   "app": 497320,
+   "source": "292de564af31fcdb9c3b4f3cfc8fdccfeeef62e034d5ab17bedb9ba30af8bbef",
+   "id": "m497320-1",
+   "topics": [
+    "loss",
+    "scaling",
+    "variety"
+   ],
+   "span": {
+    "start": 4107,
+    "end": 4202,
+    "sha256": "5c548dde28dc14f7829aa15848eea20713ecc4078e5acc259d8b2076335004f9"
+   }
+  },
+  {
+   "app": 497320,
+   "source": "292de564af31fcdb9c3b4f3cfc8fdccfeeef62e034d5ab17bedb9ba30af8bbef",
+   "id": "m497320-2",
+   "topics": [
+    "draft"
+   ],
+   "span": {
+    "start": 1398,
+    "end": 1466,
+    "sha256": "facfdc9e45b48db3ffa10a32baece292f937654f584fb139a500b3ecb07bf29e"
+   }
+  },
+  {
+   "app": 3226660,
+   "source": "785b5ce7e3fad890190a0817b4bb41d8e69478cd8b340a39b826d890126986c1",
+   "id": "m3226660-1",
+   "topics": [
+    "position",
+    "variety"
+   ],
+   "span": {
+    "start": 0,
+    "end": 82,
+    "sha256": "b38f393bfb53c67af48740b554f6b2a979a7db2e5c2bd39abbfe33fe699bd6b0"
+   }
+  },
+  {
+   "app": 3226660,
+   "source": "785b5ce7e3fad890190a0817b4bb41d8e69478cd8b340a39b826d890126986c1",
+   "id": "m3226660-2",
+   "topics": [
+    "scaling",
+    "synergy"
+   ],
+   "span": {
+    "start": 314,
+    "end": 462,
+    "sha256": "4dbe01587e95b0f2a9f311579771dc4745610b4ca4013ba6f23f55b1710ea367"
+   }
+  },
+  {
+   "app": 2771180,
+   "source": "2bd7affe04181215c44508595dca0d18018fd551eb6ea267198898574279c749",
+   "id": "m2771180-1",
+   "topics": [
+    "economy",
+    "loss"
+   ],
+   "span": {
+    "start": 140,
+    "end": 234,
+    "sha256": "7137439a5da987bf418456e2cac4ceb517ced4f2b751e16c1f3bcc8f9e1e97cf"
+   }
+  },
+  {
+   "app": 1909260,
+   "source": "a3ada5e337b7f557d11132a03ef6b080035c24c0a7b33e1e448334a428a5a080",
+   "id": "m1909260-1",
+   "topics": [
+    "loss"
+   ],
+   "span": {
+    "start": 537,
+    "end": 593,
+    "sha256": "ef6a7fce4e7abf3f132b4de14cbe1ed70273604a7f581b13fc6e37e07b31f0bd"
+   }
+  },
+  {
+   "app": 5259200,
+   "source": "b8a0fc887d2c2fdb4db9ec0b88b7c62aed9d4b098bd75ad444bae5d82552c92f",
+   "id": "m5259200-1",
+   "topics": [
+    "position"
+   ],
+   "span": {
+    "start": 1735,
+    "end": 1857,
+    "sha256": "c0e6cad347ed290493f25b857003f70deff0dc3ee9207e8ca8b6cec322232410"
+   }
+  },
+  {
+   "app": 5259200,
+   "source": "b8a0fc887d2c2fdb4db9ec0b88b7c62aed9d4b098bd75ad444bae5d82552c92f",
+   "id": "m5259200-2",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 1558,
+    "end": 1636,
+    "sha256": "ffc02434d852a07932fed3b02085e923f504a087a68f4fbf07a2d85d04bc9272"
+   }
+  },
+  {
+   "app": 4377950,
+   "source": "dedb8d5ab8ed68139ebfa6910f384175e86979f283c968bc75d57e6b7420feca",
+   "id": "m4377950-1",
+   "topics": [
+    "loss",
+    "variety"
+   ],
+   "span": {
+    "start": 485,
+    "end": 541,
+    "sha256": "6600469f2551742e6618f1f4ca4dc324e8c4eb48210e7b654af5d4b74a3caf8c"
+   }
+  },
+  {
+   "app": 4134230,
+   "source": "98fb37d3beed2ce0766df516515c69d1b9aff7b1d85b0e70c0abde219703d494",
+   "id": "m4134230-1",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 761,
+    "end": 874,
+    "sha256": "f4b4801614b23024c2c19d58a37745c440e897abd7589c4ab9051a795bea64c5"
+   }
+  },
+  {
+   "app": 1860600,
+   "source": "365c03f2284faf510117eca3da869addfe387d7569d1fea25ba1b7148f9e5e36",
+   "id": "m1860600-1",
+   "topics": [
+    "economy"
+   ],
+   "span": {
+    "start": 477,
+    "end": 585,
+    "sha256": "d7d73844da97e29394e96c3bb960e491683ba24f760bb0bef097974e75dfa6c6"
+   }
+  },
+  {
+   "app": 1860600,
+   "source": "365c03f2284faf510117eca3da869addfe387d7569d1fea25ba1b7148f9e5e36",
+   "id": "m1860600-2",
+   "topics": [
+    "synergy"
+   ],
+   "span": {
+    "start": 140,
+    "end": 305,
+    "sha256": "401775ded67a3edf1c11fcdc06bffd7e60b3d57373b18b0afd2e1c307c139ed6"
+   }
+  },
+  {
+   "app": 2105840,
+   "source": "dbe8c2e502af26a2b3836530da859ad2bd9369520d1433baf43aca070762d386",
+   "id": "m2105840-1",
+   "topics": [
+    "position",
+    "synergy"
+   ],
+   "span": {
+    "start": 102,
+    "end": 260,
+    "sha256": "ce411cdf38c79300761769df3177ced4140fcd2b9eaf8cd7363198d068971b0c"
+   }
+  },
+  {
+   "app": 2105840,
+   "source": "dbe8c2e502af26a2b3836530da859ad2bd9369520d1433baf43aca070762d386",
+   "id": "m2105840-2",
+   "topics": [
+    "variety"
+   ],
+   "span": {
+    "start": 606,
+    "end": 752,
+    "sha256": "fad8ae848d67dc7acbaf29bbb5cbc74b3d0f5c7451ba0a18692a259c3379b28d"
+   }
+  }
+ ]
+}

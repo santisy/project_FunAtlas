@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "deckbuilder run card picks enabling archetype pivot away from starter deck",
+    "roguelike deckbuilder off-class cards diluting starting strategy",
+    "deckbuilder draft choices committing to or abandoning initial build"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "ba8c63d21b4bcdb819041b6a3893eb347584ba05471ffa35b49d770ce152bb6a",
+      "prompt_tokens": 394,
+      "completion_tokens": 95,
+      "cache_hits": 128,
+      "ms": 1178.631
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "protocol": "two-pass-independent-makers/1",
+  "created": "2026-12-15T09:59:56.620166+00:00",
+  "common": {
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "high",
+    "modelProvider": "openai",
+    "approvalPolicy": "never",
+    "serviceTier": null,
+    "activePermissionProfile": {
+      "id": "maker",
+      "extends": null
+    },
+    "cwd": "/game",
+    "instructionSources": [],
+    "cli": "0.177.4",
+    "skills": [
+      "create-statusline",
+      "imagegen",
+      "openai-docs",
+      "review-agent",
+      "skill-creator",
+      "skill-installer"
+    ],
+    "preview": "preview_game",
+    "prior_turns": 0,
+    "prior_threads": 0,
+    "isolated": true,
+    "base_config_sha256": "b6b4ed5feaddd5596757ec9aeb2588a897afe1e48584ae3d35e77f28d8ce9980",
+    "limits": {
+      "seconds": 1800,
+      "output_tokens": 64000,
+      "command_calls": 230,
+      "agent_turns": 2
+    },
+    "thread_request_sha256": "70de3afea3c356af29425cae955c7be3ae39c6fa8e7d14c080e044a108de62d0"
+  },
+  "assets": [
+    {
+      "path": "assets/cards.png",
+      "size": 2941077,
+      "sha256": "e7c344e0a600d19e404d9a9d65a551b4b11a1576da1cdf7956880491b6b5e2d4",
+      "mode": 292,
+      "mtime": 1797292800000000000
+    },
+    {
+      "path": "assets/hero.png",
+      "size": 2594815,
+      "sha256": "7bba033bf371f51f832e831ef8b7313f7ec641842fa5608e59fc91badf8e6c97",
+      "mode": 292,
+      "mtime": 1797292800000000000
+    },
+    {
+      "path": "assets/scene.png",
+      "size": 3006830,
+      "sha256": "0738eb470446e18cb5e875158ae67784ff7eb05ba583610f557e07fd27aad616",
+      "mode": 292,
+      "mtime": 1797292800000000000
+    }
+  ],
+  "order_randomized": true,
+  "input_sha256": "67d9376cf910f7f662510d3f5ddbabd8130381ba2ea6fd58208c700ed5330c56",
+  "approved_tool": "[mcp_servers.funatlas.tools.consult_design]\napproval_mode = \"approve\"",
+  "instruction_sha256": "ba2553f3c15620681a8f664c7f0e9149ecdef55e60dfb38b75806fac7eab9653",
+  "review_sha256": "ae0e8c56913752c502b71011c915e2eedc4af523f793fd09f9c3fdc67ff55c23",
+  "arms": [
+    {
+      "tools": {},
+      "thread_sha256": "d01fd235a865d933957e5de480baf6f4d010d9a36a051ce18c425fd53e72882b"
+    },
+    {
+      "tools": {
+        "funatlas": [
+          "analyze_refresh",
+          "bound_observation",
+          "browse_games",
+          "compare_openings",
+          "consult_design",
+          "find_examples",
+          "inspect_evidence",
+          "playtest_report",
+          "trace_turn"
+        ]
+      },
+      "thread_sha256": "8aa86a340bb2074c70e9b75b2cb5b9fc1355ab2988f9fa77ef38fa4740d7b085"
+    }
+  ],
+  "policy": "A service, when present, must be consulted and challenged. Only the connected maker may read an independent trial of its own draft. Both may revise. Vote order is randomized independently."
+}

@@ -1,0 +1,88 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"before\": {\n    \"spec\": {\n      \"sampling\": \"uniform_without_replacement\",\n      \"deck\": 10,\n      \"hand\": 5,\n      \"goal\": \"pair\",\n      \"a\": 2,\n      \"b\": 2,\n      \"flex\": 0,\n      \"cost_a\": 1,\n      \"cost_b\": 2,\n      \"cost_flex\": 1,\n      \"energy\": 3,\n      \"fixed\": {\n        \"a\": 0,\n        \"b\": 0,\n        \"flex\": 0,\n        \"other\": 0\n      }\n    },\n    \"equally_likely_hands\": \"252\",\n    \"available_hands\": \"146\",\n    \"payable_hands\": \"146\",\n    \"available\": 0.5793650793650794,\n    \"playable\": 0.5793650793650794,\n    \"blocked_by_cost\": 0.0,\n    \"missing\": 0.42063492063492064,\n    \"example_blocked\": null,\n    \"example_required_energy\": null\n  },\n  \"after\": {\n    \"spec\": {\n      \"sampling\": \"uniform_without_replacement\",\n      \"deck\": 10,\n      \"hand\": 5,\n      \"goal\": \"pair\",\n      \"a\": 2,\n      \"b\": 2,\n      \"flex\": 0,\n      \"cost_a\": 1,\n      \"cost_b\": 2,\n      \"cost_flex\": 1,\n      \"energy\": 2,\n      \"fixed\": {\n        \"a\": 0,\n        \"b\": 0,\n        \"flex\": 0,\n        \"other\": 0\n      }\n    },\n    \"equally_likely_hands\": \"252\",\n    \"available_hands\": \"146\",\n    \"payable_hands\": \"0\",\n    \"available\": 0.5793650793650794,\n    \"playable\": 0.0,\n    \"blocked_by_cost\": 0.5793650793650794,\n    \"missing\": 0.42063492063492064,\n    \"example_blocked\": {\n      \"a\": 1,\n      \"b\": 1,\n      \"flex\": 0,\n      \"other\": 3\n    },\n    \"example_required_energy\": 3\n  },\n  \"availability_delta_pp\": 0.0,\n  \"playable_delta_pp\": -57.93650793650794,\n  \"changed_fields\": [\n    \"energy\"\n  ],\n  \"interpretation\": \"Fewer hands can pay for the target under these assumptions.\",\n  \"assumptions\": \"Guaranteed copies count toward hand and deck sizes. Sample the rest uniformly without replacement. A, B, flex and other are disjoint. A flex copy fills one role. A single needs A. A pair needs two distinct cards, one for each role. Only initial energy and fixed costs apply. No redraws, refunds, shared-pile information, targeting, known draw order or player behavior. First hand only. Deltas in percentage points.\"\n}"
+    }
+  ],
+  "structuredContent": {
+    "before": {
+      "spec": {
+        "sampling": "uniform_without_replacement",
+        "deck": 10,
+        "hand": 5,
+        "goal": "pair",
+        "a": 2,
+        "b": 2,
+        "flex": 0,
+        "cost_a": 1,
+        "cost_b": 2,
+        "cost_flex": 1,
+        "energy": 3,
+        "fixed": {
+          "a": 0,
+          "b": 0,
+          "flex": 0,
+          "other": 0
+        }
+      },
+      "equally_likely_hands": "252",
+      "available_hands": "146",
+      "payable_hands": "146",
+      "available": 0.5793650793650794,
+      "playable": 0.5793650793650794,
+      "blocked_by_cost": 0.0,
+      "missing": 0.42063492063492064,
+      "example_blocked": null,
+      "example_required_energy": null
+    },
+    "after": {
+      "spec": {
+        "sampling": "uniform_without_replacement",
+        "deck": 10,
+        "hand": 5,
+        "goal": "pair",
+        "a": 2,
+        "b": 2,
+        "flex": 0,
+        "cost_a": 1,
+        "cost_b": 2,
+        "cost_flex": 1,
+        "energy": 2,
+        "fixed": {
+          "a": 0,
+          "b": 0,
+          "flex": 0,
+          "other": 0
+        }
+      },
+      "equally_likely_hands": "252",
+      "available_hands": "146",
+      "payable_hands": "0",
+      "available": 0.5793650793650794,
+      "playable": 0.0,
+      "blocked_by_cost": 0.5793650793650794,
+      "missing": 0.42063492063492064,
+      "example_blocked": {
+        "a": 1,
+        "b": 1,
+        "flex": 0,
+        "other": 3
+      },
+      "example_required_energy": 3
+    },
+    "availability_delta_pp": 0.0,
+    "playable_delta_pp": -57.93650793650794,
+    "changed_fields": [
+      "energy"
+    ],
+    "interpretation": "Fewer hands can pay for the target under these assumptions.",
+    "assumptions": "Guaranteed copies count toward hand and deck sizes. Sample the rest uniformly without replacement. A, B, flex and other are disjoint. A flex copy fills one role. A single needs A. A pair needs two distinct cards, one for each role. Only initial energy and fixed costs apply. No redraws, refunds, shared-pile information, targeting, known draw order or player behavior. First hand only. Deltas in percentage points."
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.2.0"
+    }
+  }
+}

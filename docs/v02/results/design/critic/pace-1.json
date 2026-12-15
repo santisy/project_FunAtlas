@@ -1,0 +1,87 @@
+{
+  "request": {
+    "question": "Did any game shorten dungeons late in a campaign? Give me the patch context and separate the intended goal from actual effects.",
+    "new_project": true
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "Yes, one supplied patch note fits: Gordian Quest 1.1 bleeding-edge shortened acts two through four dungeons, with the stated intent of reducing campaign length. That is the designer's goal, not a measured effect. The note reports no completion times, so actual effects on pacing, difficulty or player experience cannot be established from it. No other supplied evidence describes a late-campaign dungeon shortening.",
+    "revision": null,
+    "references": [
+      {
+        "key": "gordian-patch01-c",
+        "excerpt": "dungeons were shortened with the intent of reducing campaign length",
+        "connection": "Direct match for a late-campaign shortening with a stated goal. Boundary: the notice gives no observed completion times, so effects are unverified."
+      }
+    ],
+    "experiment": null,
+    "question": null,
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "No game or playtest details supplied. User asks whether any game shortened dungeons late in a campaign, wanting patch context and intended goal separated from actual effects. Unresolved: which game, which patch, and whether shortening was a design goal or a side effect.",
+    "sources": [
+      {
+        "key": "gordian-patch01-c",
+        "app": 981430,
+        "game": "Gordian Quest",
+        "kind": "change",
+        "statement": "When acts two through four load in the preview branch, dungeons were shortened with the intent of reducing campaign length.",
+        "version": "1.1 bleeding-edge",
+        "limit": "The notice gives no observed completion times for this branch."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "Did any game shorten dungeons late in a campaign? Give me the patch context and separate the intended goal from actual effects.",
+      "roguelike deckbuilder patch notes shortened dungeon late campaign",
+      "dungeon length reduction late game pacing patch notes",
+      "late campaign dungeon compression unintended side effects"
+    ],
+    "retrieved": [
+      "gordian-patch01-c",
+      "dice-en12-11",
+      "m1793250-1",
+      "crypt-zh04-1",
+      "fights-en11-3",
+      "m2026820-2",
+      "m3402160-1",
+      "m2383190-1",
+      "m317820-1",
+      "dice-zh13-3"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "5f2deb2f2830133c006c3ba9638f9aea2646dcb43939183771817a564ddfe603",
+        "prompt_tokens": 401,
+        "completion_tokens": 98,
+        "cache_hits": 256,
+        "ms": 796.933
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "59e8780d50c1d7a7ca9eb2c857670b2db36b232c3f24c3d2a5f4b9ab23c0c352",
+        "prompt_tokens": 1255,
+        "completion_tokens": 171,
+        "cache_hits": 384,
+        "ms": 928.0
+      },
+      {
+        "stage": "check",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "3ff4da985c11b64007fd078fc35b318b8d295314418910535124b90b700daed4",
+        "prompt_tokens": 428,
+        "completion_tokens": 10,
+        "cache_hits": 0,
+        "ms": 319.711
+      }
+    ],
+    "source_correction": null
+  }
+}

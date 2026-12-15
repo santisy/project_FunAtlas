@@ -1,0 +1,76 @@
+{
+  "request": {
+    "question": "How did Chrono Ark handle a DLC Special Ticket giving no item? Please give me the exact change and version.",
+    "new_project": true
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "The supplied evidence gives one exact change: in Chrono Ark version 1.0.14, when a DLC Special Ticket awards no item, the game refunds the gold. That is the only version and wording available here, so I cannot confirm whether a later patch changed it or whether the refund was the original fix. The note also does not cover the separate case of receiving an unwanted item.",
+    "revision": null,
+    "references": [
+      {
+        "key": "chrono-patch05-b",
+        "excerpt": "When DLC Special Ticket awards no item, the game refunds the gold.",
+        "connection": "Directly states the empty-ticket handling and its version. Limit: one patch note, no later history or unwanted-item case."
+      }
+    ],
+    "experiment": null,
+    "question": null,
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "User asks how Chrono Ark handled a DLC Special Ticket granting no item, wanting the exact change and version. No game design, goals, or playtest data supplied; this is a patch-note lookup, not a mechanic design question. Unresolved: which patch fixed the empty Special Ticket reward and what the fix was.",
+    "sources": [
+      {
+        "key": "chrono-patch05-b",
+        "app": 1188930,
+        "game": "Chrono Ark",
+        "kind": "change",
+        "statement": "When DLC Special Ticket awards no item, the game refunds the gold.",
+        "version": "1.0.14",
+        "limit": "Receiving an unwanted item is a separate outcome."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "How did Chrono Ark handle a DLC Special Ticket giving no item? Please give me the exact change and version.",
+      "Chrono Ark Special Ticket DLC no item reward fix patch notes",
+      "Chrono Ark DLC Special Ticket compensation update version",
+      "roguelike deckbuilder DLC ticket reward bug hotfix patch notes"
+    ],
+    "retrieved": [
+      "chrono-patch05-b",
+      "chrono-en05-4",
+      "pirates-patch02-b",
+      "m2118580-1",
+      "spire-en11-2",
+      "m4996780-1",
+      "banners-patch05-a",
+      "chrono-en09-4",
+      "m2797650-1",
+      "m5383550-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "481524a7ca375cb849a65036ffd2d26eaf7bb0d1e2b0fd497d25b35305375b56",
+        "prompt_tokens": 400,
+        "completion_tokens": 120,
+        "cache_hits": 256,
+        "ms": 1246.482
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "4cae66f314fc6f2fedf88d725ff41d2359175d7d03842669a4b08efd7a25e379",
+        "prompt_tokens": 1232,
+        "completion_tokens": 171,
+        "cache_hits": 384,
+        "ms": 964.845
+      }
+    ]
+  }
+}

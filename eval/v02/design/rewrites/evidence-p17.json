@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "roguelike deckbuilder empty hand end of turn penalty",
+    "dash or dodge timing after playing last card exploit",
+    "deckbuilder negative card curse draw penalty patch notes"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "be64b1d67d99d0093e4a3ff4bcecaf08d35f3a02188f0d126836033e5197a3f3",
+      "prompt_tokens": 388,
+      "completion_tokens": 113,
+      "cache_hits": 128,
+      "ms": 907.202
+    }
+  ]
+}

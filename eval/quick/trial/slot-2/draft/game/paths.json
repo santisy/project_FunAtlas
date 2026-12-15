@@ -1,0 +1,22 @@
+{
+  "win": {
+    "seed": 733,
+    "actions": [
+      "egg",
+      "fish",
+      "egg",
+      "greens",
+      "chili"
+    ]
+  },
+  "loss": {
+    "seed": 733,
+    "actions": [
+      "egg",
+      "fish",
+      "egg",
+      "fish",
+      "egg"
+    ]
+  }
+}

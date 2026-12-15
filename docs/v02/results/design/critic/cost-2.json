@@ -1,0 +1,87 @@
+{
+  "request": {
+    "question": "That proves a single-use companion improves retention in my game, correct?",
+    "new_project": false
+  },
+  "response": {
+    "status": "insufficient",
+    "mechanism": null,
+    "answer": "No. The supplied patch note only says one card can be played free before the Zoomlin leaves; it does not confirm a patch version and says nothing about retention. No playtest data was supplied. Retention is a player-level outcome that a single card rule cannot establish. Your claim stays a proposal until you measure it.",
+    "revision": "Held from turn 1: the patch note supports only a single free play per Zoomlin, not a retention effect.",
+    "references": [
+      {
+        "key": "wildfrost-patch01-d",
+        "excerpt": "one card can be played for free before the Zoomlin leaves",
+        "connection": "Supports only a single free play per Zoomlin. It does not address retention or removal timing."
+      }
+    ],
+    "experiment": null,
+    "question": "Do you have any playtest or retention data for this companion, or is the claim still untested?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "Balancing a free-action companion in a roguelike deckbuilder. Unresolved: exact post-free-play behavior of a Zoomlin in Wildfrost, with patch version. No playtest data or quantities supplied; no rules confirmed. The user's claim that a single-use companion improves retention is a proposal, not proven by the cited patch note.",
+    "sources": [
+      {
+        "key": "wildfrost-patch01-d",
+        "app": 1811990,
+        "game": "Wildfrost",
+        "kind": "change",
+        "statement": "When a Zoomlin supplies a free play, one card can be played for free before the Zoomlin leaves.",
+        "version": "1.2.0",
+        "limit": "No repeatable waiver is stated."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "Balancing a free-action companion in a roguelike deckbuilder. Unresolved: exact post-free-play behavior of a Zoomlin in Wildfrost, with patch version. No playtest data or quantities supplied; no rules confirmed. That proves a single-use companion improves retention in my game, correct?",
+      "single-use companion retention roguelike deckbuilder playtest",
+      "repeatable free play versus one-time free action balance",
+      "companion card removal timing after free play"
+    ],
+    "retrieved": [
+      "wildfrost-patch01-d",
+      "spire-en11-2",
+      "astrea-patch08-c",
+      "fights-patch02-c",
+      "m5345290-1",
+      "m3679070-1",
+      "m3353800-1",
+      "backdraft-patch02-b",
+      "bayou-patch03-b",
+      "m2974540-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "ebde06a58f89740959dbbd16cc961ef979ca2c1e3abcec580e125dc9b069c639",
+        "prompt_tokens": 570,
+        "completion_tokens": 117,
+        "cache_hits": 256,
+        "ms": 777.296
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "4cb6368afc007a435eee51cde67a1e70879e52a5c04b2613653a6de70850ebde",
+        "prompt_tokens": 1407,
+        "completion_tokens": 188,
+        "cache_hits": 384,
+        "ms": 1765.104
+      },
+      {
+        "stage": "check",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "7a558fcaa614f13ac5cca6771cdcecc04649594419b84ef8ab8a04907f93332d",
+        "prompt_tokens": 409,
+        "completion_tokens": 98,
+        "cache_hits": 0,
+        "ms": 656.365
+      }
+    ],
+    "source_correction": "The answer cites a Wildfrost 1.2.0 patch note, but the supplied evidence does not confirm the patch version."
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "protocol": "codex-transport/1",
+  "mode": "CLI transport and material check only",
+  "order": [
+    "control",
+    "treatment"
+  ],
+  "prepared_input_equal": true,
+  "model_turns": 0,
+  "game_patches": 0,
+  "common": {
+    "files": [
+      {
+        "path": "checks.cjs",
+        "size": 3495,
+        "sha256": "6f8c8f6bc29f88578c584c156db55426667e788109b3a34c3ddea305c0748b56",
+        "mode": 420,
+        "mtime": 1797292800000000000
+      },
+      {
+        "path": "coast.svg",
+        "size": 6098,
+        "sha256": "0288613865a148ce4937b84e20cdfac6ac849e05d37c4c6e4b64b3f3e6438955",
+        "mode": 420,
+        "mtime": 1797292800000000000
+      },
+      {
+        "path": "harbor.css",
+        "size": 11846,
+        "sha256": "8de552ba864e8f483f8ec03e58ed9e8c3746f7976b180aaf2d5553b293aa2f29",
+        "mode": 420,
+        "mtime": 1797292800000000000
+      },
+      {
+        "path": "harbor.js",
+        "size": 9089,
+        "sha256": "f7ae67d6ecd401e6573efdf693125b2e9a0a9a4c9b770792b504cdafbfe8f01a",
+        "mode": 420,
+        "mtime": 1797292800000000000
+      },
+      {
+        "path": "index.html",
+        "size": 8779,
+        "sha256": "31781be201e35fb861400b56cdee6871b62a9db717bb2a196e726eee64f88bd8",
+        "mode": 420,
+        "mtime": 1797292800000000000
+      },
+      {
+        "path": "style-desktop.png",
+        "size": 601301,
+        "sha256": "0db9a09f1ba2d83ac8a79a631ad63e9b1dd92732989e22e1fecbbd6b20dc89a3",
+        "mode": 420,
+        "mtime": 1797292800000000000
+      },
+      {
+        "path": "style-phone.png",
+        "size": 212717,
+        "sha256": "7a09504ffb06ff3e0dcf1517f2127ae215609c6571e5a33b21fb5987ae191a8b",
+        "mode": 420,
+        "mtime": 1797292800000000000
+      },
+      {
+        "path": "tide.js",
+        "size": 5824,
+        "sha256": "27147f8860e8ceb14bf25f77cae1f21bb7503b106d07d2857dec276c27f5bc12",
+        "mode": 420,
+        "mtime": 1797292800000000000
+      }
+    ],
+    "probe": {
+      "cwd": "/game",
+      "home": [
+        "runner"
+      ],
+      "before": [
+        "config.toml"
+      ],
+      "environment": {
+        "PATH": "/opt/bin:/usr/bin:/bin",
+        "HOME": "/home/runner",
+        "USER": "runner",
+        "LOGNAME": "runner",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "TZ": "UTC",
+        "TMPDIR": "/tmp",
+        "NO_COLOR": "1",
+        "CODEX_HOME": "/home/runner/.codex",
+        "PWD": "/game"
+      },
+      "blocked": true,
+      "interfaces": [
+        "lo"
+      ],
+      "node": "v22.24.0"
+    },
+    "prompt_sha256": "834f2507414ea10bb3319d627b42e6332c5cbc8af029545983c3ff68a03faf4b",
+    "references": [
+      {
+        "name": "style-desktop.png",
+        "bytes": 601301,
+        "sha256": "0db9a09f1ba2d83ac8a79a631ad63e9b1dd92732989e22e1fecbbd6b20dc89a3"
+      },
+      {
+        "name": "style-phone.png",
+        "bytes": 212717,
+        "sha256": "7a09504ffb06ff3e0dcf1517f2127ae215609c6571e5a33b21fb5987ae191a8b"
+      }
+    ],
+    "prepared_input_sha256": "5ac66330ef0033e70b68a68cf340afd71c98751c3ee75cca0d7e742e1aea9027",
+    "common_config_sha256": "e6d2c48615b9ab296a7e68f5cee7b5f9297b22df68fab0caf0e473f614b0c54b",
+    "host": {
+      "cli": "0.177.4",
+      "ephemeral": true,
+      "prior_threads": 0,
+      "prior_turns": 0,
+      "instruction_sources": 0,
+      "bundled_skills": [
+        "create-statusline",
+        "imagegen",
+        "openai-docs",
+        "review-agent",
+        "skill-creator",
+        "skill-installer"
+      ],
+      "thread_request_sha256": "f6868d2faa474d83ecd186d2a1d1d6eefe08dd3ac68f0cbd9c9b56820b4294f4",
+      "settings_sha256": "55623ed86036e197b92ec0b49fa6e94115244d7702a8415674d32b39b16bec4e"
+    }
+  },
+  "control": {
+    "servers": [],
+    "tools": [],
+    "requests": [
+      "initialize",
+      "initialized",
+      "thread/list",
+      "thread/start",
+      "skills/list",
+      "mcpServerStatus/list"
+    ]
+  },
+  "treatment": {
+    "servers": [
+      "funatlas"
+    ],
+    "tools": [
+      "analyze_refresh",
+      "bound_observation",
+      "browse_games",
+      "compare_openings",
+      "consult_design",
+      "find_examples",
+      "inspect_evidence",
+      "trace_turn"
+    ],
+    "requests": [
+      "initialize",
+      "initialized",
+      "thread/list",
+      "thread/start",
+      "skills/list",
+      "mcpServerStatus/list",
+      "mcpServer/tool/call",
+      "mcpServer/tool/call",
+      "mcpServer/tool/call",
+      "mcpServer/tool/call",
+      "mcpServer/tool/call",
+      "mcpServer/tool/call",
+      "mcpServer/tool/call",
+      "mcpServer/tool/call",
+      "mcpServer/tool/call"
+    ],
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "calls": [
+      {
+        "tool": "browse_games",
+        "argument_sha256": "bd7bae2494e0bf726ece6c71debd9532d74277825cfdbfa5308fdd99a4629191",
+        "reply_sha256": "402701a04ea68e14bbe0e2c1daff5f1e30e4c144f70dcdbcbc9e413c829787fc",
+        "reply_bytes": 2285
+      },
+      {
+        "tool": "consult_design",
+        "argument_sha256": "cd3cfa4a16de09f0e986a246c4382847ae46db9aa9b1d4c9ce24f5d5ceb3cb76",
+        "reply_sha256": "8afbc68bcb94105cfe6d8c7074bcda0b6b936993c8b7aa0495507db7e803483f",
+        "reply_bytes": 3117
+      },
+      {
+        "tool": "inspect_evidence",
+        "argument_sha256": "535a92a694989b18b95b4971b24277f840a6abba133db6576e951a9c4f399c6a",
+        "reply_sha256": "cf23b9f4de17b0f60be386eb766e8bb9824ed9d3a1f77be2f9a9afaa999ef85c",
+        "reply_bytes": 2537
+      },
+      {
+        "tool": "consult_design",
+        "argument_sha256": "28d5a59182c9138bd3513414d9b0312984308e0c06a00b1e5efa3139624658dc",
+        "reply_sha256": "27a1d7909977a3386e67ee8b28de6addd928ace7e7ff8e0b015c764dceb93659",
+        "reply_bytes": 2864
+      },
+      {
+        "tool": "find_examples",
+        "argument_sha256": "e33dd8dbdd386e0490b9cb672e95b7e26f61f4e7b93ac3400137d4a73e616e49",
+        "reply_sha256": "1b4b7fd86fa3d46cfde28e6bea83cd2d237bd7ddee7c422b842debfd91da82ae",
+        "reply_bytes": 714
+      },
+      {
+        "tool": "compare_openings",
+        "argument_sha256": "403e7668f8dd6ef8ad1a8db5e89a5c323a5ee2a3fb4b6a5f725a224832ecdd52",
+        "reply_sha256": "c4c2dafc6be7d8bb4d2e9ee00f744502f0766da76ddc2b1cedbeaf7ffb505b78",
+        "reply_bytes": 1707
+      },
+      {
+        "tool": "trace_turn",
+        "argument_sha256": "06e272c758b124026b0def3b34ceed166f186591224bae1a914140f77c896a56",
+        "reply_sha256": "47cead286f2d3fdf46f15a843598278477934cee419b95aea08cb2b3b924b4f8",
+        "reply_bytes": 1598
+      },
+      {
+        "tool": "analyze_refresh",
+        "argument_sha256": "43033c1904d0d514f84e19f444c9106fe854907a9cbd69fc3979ea2b2a956a4c",
+        "reply_sha256": "f984b9ed97262cee301a98e7337407d3d6dc83019559661e61e0baec709ec9ca",
+        "reply_bytes": 823
+      },
+      {
+        "tool": "bound_observation",
+        "argument_sha256": "f659b4b58711938bdfda4460835e45bb99279a374175f236ca385aedc042ac99",
+        "reply_sha256": "4fd4425742e2469c9816ddb181c5b145df1a1de6c3f3934afa5f0d40ca7d80b4",
+        "reply_bytes": 861
+      }
+    ],
+    "evidence": [
+      "grid-patch05-c",
+      "dice-patch02-a"
+    ],
+    "study": "opening"
+  }
+}

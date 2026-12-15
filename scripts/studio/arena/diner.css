@@ -1,0 +1,31 @@
+/* Keep the study controls outside the two independent games. */
+:root { --gold:#ffe1ad; --green:#b0e1cd }
+header { background:linear-gradient(108deg,#121c27,#1c2d36,#101a28); }
+.quick .jump[aria-pressed=true],.quick .jump[aria-pressed=true]:hover {
+  color:#0a202b;background:var(--accent);border-color:var(--accent)
+}
+.stream > [hidden] { display:none!important }
+.stream .design h3:not(:first-child){ margin-top:18px }
+.review .source-link {color:#92d6c0;font-size:13px}
+.review .quick {gap:5px}
+.review .jump {white-space:nowrap}
+.review .event:first-of-type {margin-top:12px}
+.review .play-report h3 {color:var(--accent)}
+.review .play-report .answer {padding-bottom:10px}
+@media(max-width:1050px){
+  .review .quick button.jump {font-size:12px;padding:6px 7px}
+  .review .identity h2 {font-size:19px}
+}
+@media(max-width:500px){
+  .review .quick {gap:4px}
+  .review .quick button.jump {padding:6px 5px}
+  .review .review-tools button.quiet {font-size:11px}
+  .review .facts {margin:4px 0 6px}
+  .review .chosen {font-size:12px}
+  .review .identity h2 {font-size:17px}
+}
+
+/* Avoid re-blurring two full game frames while the report or a replay is on top. */
+dialog::backdrop { backdrop-filter:none; background:#020a13cc }
+body:has(.movie[open]) .review[open] { visibility:hidden }
+body:has(.review[open]) main { visibility:hidden }

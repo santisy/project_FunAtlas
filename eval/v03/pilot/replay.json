@@ -1,0 +1,107 @@
+{
+  "model_turns": 0,
+  "requests": 7,
+  "successful": 6,
+  "identical_successes": 6,
+  "calls": [
+    {
+      "tool": "consult_design",
+      "args_sha256": "ec520938dc491947cbbc490fda6038de5c28f49f0c2727f171164a1003703fcf",
+      "success": true,
+      "reply_sha256": "10b6a4fd6dabe33c954b2e0d7f328d3041444f0f70ff568272aed9cab515cd71",
+      "identical": true,
+      "replay_sha256": "10b6a4fd6dabe33c954b2e0d7f328d3041444f0f70ff568272aed9cab515cd71",
+      "summary": {
+        "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+        "route": "search"
+      }
+    },
+    {
+      "tool": "consult_design",
+      "args_sha256": "449de9ccf62444922975beb1c786304e8ada75241d746a69fbd45e498544053f",
+      "success": true,
+      "reply_sha256": "171c726dd3fbf0a7fe3d021578ba456939e0895c4334b07bb58e5ba97da68bb1",
+      "identical": true,
+      "replay_sha256": "171c726dd3fbf0a7fe3d021578ba456939e0895c4334b07bb58e5ba97da68bb1",
+      "summary": {
+        "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+        "route": "pinned"
+      }
+    },
+    {
+      "tool": "inspect_evidence",
+      "args_sha256": "c6fe0460db2e48fe99cf934073d5610f0a437a5dbb0caba108bea0dd1173c44e",
+      "success": true,
+      "reply_sha256": "7b70bb0af2a93897afa873dcf1e0767a85fd27b9beab8d1ab187da2923083537",
+      "identical": true,
+      "replay_sha256": "7b70bb0af2a93897afa873dcf1e0767a85fd27b9beab8d1ab187da2923083537",
+      "summary": {}
+    },
+    {
+      "tool": "compare_openings",
+      "args_sha256": "9e017b2d814f26a796b2c39267f41091a46922d3e6f7d601e5d4733a1392d8ba",
+      "success": true,
+      "reply_sha256": "ffdbd33bf330e356ed1e21e4bbdcd23bef5177cc174e4d5082e4182ea06c443f",
+      "identical": true,
+      "replay_sha256": "ffdbd33bf330e356ed1e21e4bbdcd23bef5177cc174e4d5082e4182ea06c443f",
+      "summary": {
+        "before": {
+          "equally_likely_hands": "252",
+          "payable_hands": "146",
+          "playable": 0.5793650793650794
+        },
+        "after": {
+          "equally_likely_hands": "210",
+          "payable_hands": "155",
+          "playable": 0.7380952380952381
+        }
+      }
+    },
+    {
+      "tool": "compare_openings",
+      "args_sha256": "c95400509c616e44e1762931929d1b69d41437d1e1019f8e4126114d5dee3c0c",
+      "success": true,
+      "reply_sha256": "7eb74dc3ca3dd0e507a3dca1069b6b7c69f366351939c07d482b8327a5c884e0",
+      "identical": true,
+      "replay_sha256": "7eb74dc3ca3dd0e507a3dca1069b6b7c69f366351939c07d482b8327a5c884e0",
+      "summary": {
+        "before": {
+          "equally_likely_hands": "252",
+          "payable_hands": "146",
+          "playable": 0.5793650793650794
+        },
+        "after": {
+          "equally_likely_hands": "56",
+          "payable_hands": "56",
+          "playable": 1.0
+        }
+      }
+    },
+    {
+      "tool": "trace_turn",
+      "args_sha256": "8b4ef27ca88de97c58948118d287ba8f041fc327744420d9204373120f02bd9a",
+      "success": false,
+      "reply_sha256": "f10367e76e95fc5fc32edc4260c7302a4a4ccca40b561e5c80484f3ae6d017e0"
+    },
+    {
+      "tool": "trace_turn",
+      "args_sha256": "e9ba8c67697f9f8dde808712d82b0b9abf63f142842aa1811515b1694396fa4c",
+      "success": true,
+      "reply_sha256": "85eac5aadf3d653bf20ee5e609159459ee9b0aa43e9ddda9e99cff62341c5459",
+      "identical": true,
+      "replay_sha256": "85eac5aadf3d653bf20ee5e609159459ee9b0aa43e9ddda9e99cff62341c5459",
+      "summary": {
+        "possible": true,
+        "observation": "invalid",
+        "first_invalid": {
+          "step": 3,
+          "card": "dash",
+          "reason": "insufficient_energy",
+          "markers": [],
+          "shortfall": 1
+        },
+        "first_lost_opportunity": 1
+      }
+    }
+  ]
+}

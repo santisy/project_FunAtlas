@@ -1,0 +1,17 @@
+{
+  "name": "Swap neighbors",
+  "mechanic": "Miso gets the card you choose. Nori gets the next one, wrapping from the fourth card to the first. Those cards then exchange positions.",
+  "deck": "Each cat needs four toppings in five plays. An extra uses the one spare serving for that cat. A swap can be worth spending both extras.",
+  "decision": {
+    "step": 5,
+    "basis": "The reviewer compared two losing choices on play five. The maker challenged the recommendation to preview that last swap. Replaying the earlier decisions showed that the third click had already ruled out a win.",
+    "before": "After Egg and Scallion, the draft said extras were OK. It showed the servings but did not flag duplicates or explain the limit.",
+    "after": "Cards flag an extra for each affected cat and warn about a second one. The maker applied this across the round. At play three, Fish cake gives two extras and still leaves two ways to win. Egg gives one extra and leaves none.",
+    "limit": "The preview change in Vault of the Void prompted a design question. It does not establish how people will read these cards. A loss on the draft and a win on the revision are two recorded runs, too little to attribute the difference to the change."
+  },
+  "evidence": [
+    "vault-patch06-v3-04"
+  ],
+  "sha256": "ea035f0aad4353552d1c0a2d619132f2693b28599524b8e5dc5327f0e8c3f4e5",
+  "draft": "66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f"
+}

@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "roguelike deckbuilder card pack opening between runs reward",
+    "deckbuilder meta progression card unlocks versus in-run drafting",
+    "pack opening monetization player appeal deckbuilding games"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "84c1787baefb7ea64f2c627bd9770622a989bebf63bb051fb53279e85e28320b",
+      "prompt_tokens": 387,
+      "completion_tokens": 89,
+      "cache_hits": 128,
+      "ms": 780.89
+    }
+  ]
+}

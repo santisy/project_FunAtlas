@@ -1,0 +1,80 @@
+{
+  "description": "Choose Noodles, then Egg. Read both servings on each remaining card and compare them with the unchecked items on the two orders.",
+  "path": [
+    "noodles",
+    "egg"
+  ],
+  "choices": null,
+  "branches": {},
+  "seed": 733,
+  "draft": "6e88ffa3edfc5455ae048847ffa5be941e7df3b509b16fd13945233592b9f1f4",
+  "before": {
+    "stage": 1,
+    "turn": 3,
+    "plays": 3,
+    "progress": [
+      [
+        "Broth"
+      ],
+      [
+        "Fish cake",
+        "Scallion"
+      ]
+    ],
+    "summary": "Miso got Egg, Nori got Noodles. Fill both orders. Pick a card to serve both cats and swap it with Egg on the spoon. Miso needs Broth. Nori needs Fish cake, Scallion.",
+    "screen": "Midnight Noodle Club Fill both orders. Each card serves both cats, then swaps with the spoon. Miso \u2713 Noodles \u2713 Egg Broth ON THE SPOON Egg 3 plays left Nori \u2713 Noodles Fish cake Scallion \u2713 Broth 1 Broth Miso Egg Nori 2 Noodles Miso Egg Nori 3 Fish cake Nori Egg Miso 4 Scallion Nori Egg Miso Miso got Egg, Nori got Noodles. Fill both orders. Pick a card to serve both cats and swap it with Egg on the spoon. Miso needs Broth. Nori needs Fish cake, Scallion.",
+    "choices": {
+      "broth": {
+        "label": "Broth for Miso, Egg for Nori. Broth goes on the spoon.",
+        "text": "1 Broth Miso Egg Nori"
+      },
+      "noodles": {
+        "label": "Noodles for Miso, Egg for Nori. Noodles goes on the spoon.",
+        "text": "2 Noodles Miso Egg Nori"
+      },
+      "cake": {
+        "label": "Fish cake for Nori, Egg for Miso. Fish cake goes on the spoon.",
+        "text": "3 Fish cake Nori Egg Miso"
+      },
+      "scallion": {
+        "label": "Scallion for Nori, Egg for Miso. Scallion goes on the spoon.",
+        "text": "4 Scallion Nori Egg Miso"
+      }
+    }
+  },
+  "final": "d7fb9be781dc648431217f86315f9096a9409406af02b56e41dd2996a20b697e",
+  "after": {
+    "stage": 1,
+    "turn": 3,
+    "plays": 3,
+    "progress": [
+      [
+        "Broth"
+      ],
+      [
+        "Fish cake",
+        "Scallion"
+      ]
+    ],
+    "summary": "Miso got Egg, Nori got Noodles. Fill both orders. Pick a card to serve both cats and swap it with Egg on the spoon. Miso needs Broth. Nori needs Fish cake, Scallion.",
+    "screen": "Midnight Noodle Club Fill both orders. Cards feed both cats, then swap with the spoon. \u2713 = new match Miso \u2713 Noodles \u2713 Egg Broth ON THE SPOON Egg 3 plays left Nori \u2713 Noodles Fish cake Scallion \u2713 Broth 1 Broth Miso Egg Nori 2 Noodles Miso Egg Nori 3 Fish cake Nori Egg Miso 4 Scallion Nori Egg Miso Miso got Egg, Nori got Noodles. Fill both orders. Pick a card to serve both cats and swap it with Egg on the spoon. Miso needs Broth. Nori needs Fish cake, Scallion.",
+    "choices": {
+      "broth": {
+        "label": "Broth for Miso (new match), Egg for Nori (extra). Next on the spoon: Broth.",
+        "text": "1 Broth Miso Egg Nori"
+      },
+      "noodles": {
+        "label": "Noodles for Miso (extra), Egg for Nori (extra). Next on the spoon: Noodles.",
+        "text": "2 Noodles Miso Egg Nori"
+      },
+      "cake": {
+        "label": "Fish cake for Nori (new match), Egg for Miso (extra). Next on the spoon: Fish cake.",
+        "text": "3 Fish cake Nori Egg Miso"
+      },
+      "scallion": {
+        "label": "Scallion for Nori (new match), Egg for Miso (extra). Next on the spoon: Scallion.",
+        "text": "4 Scallion Nori Egg Miso"
+      }
+    }
+  }
+}

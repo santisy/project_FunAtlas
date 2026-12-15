@@ -1,0 +1,21 @@
+{
+  "source": "c37f52120b91ca3e7036bad53b29c751cbfd6f892d56b4bb8d493b728483dae9",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "roguelike merchant robbery alternative to buying",
+    "deckbuilder shop steal or attack merchant consequences",
+    "merchant crime system reputation penalty roguelike"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "bd0d8e5c5249ac32697cb38f54aa3b2ae948045acc89fc3d4740b43a6daeb60d",
+      "prompt_tokens": 399,
+      "completion_tokens": 86,
+      "cache_hits": 256,
+      "ms": 796.919
+    }
+  ]
+}

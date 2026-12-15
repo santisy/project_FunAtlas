@@ -1,0 +1,77 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"edition\": \"b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161\",\n  \"match\": \"semantic\",\n  \"apps\": [],\n  \"no_match\": [],\n  \"results\": [\n    {\n      \"key\": \"balatro-patch02-h\",\n      \"app\": 2379780,\n      \"game\": \"Balatro\",\n      \"kind\": \"change\",\n      \"statement\": \"When the first shop generates its packs, one option is always a normal Buffoon pack.\",\n      \"version\": \"1.0.1f\",\n      \"limit\": \"The contents, affordability and eventual purchase remain open.\"\n    },\n    {\n      \"key\": \"m4802350-1\",\n      \"app\": 4802350,\n      \"game\": \"Luck of the Draw\",\n      \"kind\": \"lead\",\n      \"statement\": \"Assign hand cards to slots in sequence to set up combinations.\",\n      \"version\": null,\n      \"limit\": \"Agent-screened store description. Confirm in a dated build before relying on it.\"\n    },\n    {\n      \"key\": \"m4026180-1\",\n      \"app\": 4026180,\n      \"game\": \"REDTAPE\",\n      \"kind\": \"lead\",\n      \"statement\": \"Buy items to improve hand multipliers or increase starting plays and discards per round.\",\n      \"version\": null,\n      \"limit\": \"Agent-screened store description. Confirm in a dated build before relying on it.\"\n    },\n    {\n      \"key\": \"m4566390-2\",\n      \"app\": 4566390,\n      \"game\": \"CROUPIERED\",\n      \"kind\": \"lead\",\n      \"statement\": \"Choose a betting approach from the hand before spinning a wheel.\",\n      \"version\": null,\n      \"limit\": \"Agent-screened store description. Confirm in a dated build before relying on it.\"\n    },\n    {\n      \"key\": \"m5367960-1\",\n      \"app\": 5367960,\n      \"game\": \"Arcana\",\n      \"kind\": \"lead\",\n      \"statement\": \"Bet, raise, fold or exchange cards during successive poker hands.\",\n      \"version\": null,\n      \"limit\": \"Agent-screened store description. Confirm in a dated build before relying on it.\"\n    },\n    {\n      \"key\": \"m2423290-2\",\n      \"app\": 2423290,\n      \"game\": \"Handmancers\",\n      \"kind\": \"lead\",\n      \"statement\": \"Heavy plays build cramps that narrow available choices until recovery.\",\n      \"version\": null,\n      \"limit\": \"Agent-screened store description. Confirm in a dated build before relying on it.\"\n    }\n  ],\n  \"guidance\": \"Nearest neighbors may share no words with the question. Verify relevance first. Read the cited statement and its limit. A historical change cannot confirm the present build. A reported experience cannot establish prevalence. Unmatched titles or terms may fall outside this edition. Use browse_games for exact AppIDs.\"\n}"
+    }
+  ],
+  "structuredContent": {
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "match": "semantic",
+    "apps": [],
+    "no_match": [],
+    "results": [
+      {
+        "key": "balatro-patch02-h",
+        "app": 2379780,
+        "game": "Balatro",
+        "kind": "change",
+        "statement": "When the first shop generates its packs, one option is always a normal Buffoon pack.",
+        "version": "1.0.1f",
+        "limit": "The contents, affordability and eventual purchase remain open."
+      },
+      {
+        "key": "m4802350-1",
+        "app": 4802350,
+        "game": "Luck of the Draw",
+        "kind": "lead",
+        "statement": "Assign hand cards to slots in sequence to set up combinations.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      },
+      {
+        "key": "m4026180-1",
+        "app": 4026180,
+        "game": "REDTAPE",
+        "kind": "lead",
+        "statement": "Buy items to improve hand multipliers or increase starting plays and discards per round.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      },
+      {
+        "key": "m4566390-2",
+        "app": 4566390,
+        "game": "CROUPIERED",
+        "kind": "lead",
+        "statement": "Choose a betting approach from the hand before spinning a wheel.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      },
+      {
+        "key": "m5367960-1",
+        "app": 5367960,
+        "game": "Arcana",
+        "kind": "lead",
+        "statement": "Bet, raise, fold or exchange cards during successive poker hands.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      },
+      {
+        "key": "m2423290-2",
+        "app": 2423290,
+        "game": "Handmancers",
+        "kind": "lead",
+        "statement": "Heavy plays build cramps that narrow available choices until recovery.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      }
+    ],
+    "guidance": "Nearest neighbors may share no words with the question. Verify relevance first. Read the cited statement and its limit. A historical change cannot confirm the present build. A reported experience cannot establish prevalence. Unmatched titles or terms may fall outside this edition. Use browse_games for exact AppIDs."
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.2.0"
+    }
+  }
+}

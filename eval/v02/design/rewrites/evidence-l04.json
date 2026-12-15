@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "roguelike deckbuilder hero upgrades from shop purchases versus treasure chest rewards",
+    "deckbuilder relic and item acquisition balance between gold spending and chest drops",
+    "player experience choosing between buying upgrades and opening chests in roguelike runs"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "7ff400301c554b08568ef14bac25671a165d1f3342673d66cfc0e151a27a0e82",
+      "prompt_tokens": 390,
+      "completion_tokens": 96,
+      "cache_hits": 256,
+      "ms": 814.707
+    }
+  ]
+}

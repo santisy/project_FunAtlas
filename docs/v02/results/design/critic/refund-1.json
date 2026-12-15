@@ -1,0 +1,87 @@
+{
+  "request": {
+    "question": "How did Chrono Ark handle a DLC Special Ticket giving no item? Please give me the exact change and version.",
+    "new_project": true
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "The supplied patch note for Chrono Ark 1.0.14 states that when a DLC Special Ticket awards no item, the game refunds the gold. That is the exact change and version available here. It does not say whether this was a bug fix, compensation rule or design change, and it does not cover receiving an unwanted item.",
+    "revision": null,
+    "references": [
+      {
+        "key": "chrono-patch05-b",
+        "excerpt": "When DLC Special Ticket awards no item, the game refunds the gold.",
+        "connection": "Directly states the refund rule and version 1.0.14. Boundary: it does not establish intent or cover unwanted items."
+      }
+    ],
+    "experiment": null,
+    "question": null,
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "User asks how Chrono Ark handled a DLC Special Ticket granting no item, wanting the exact change and version. No game design goal or playtest note given yet; the unresolved decision is whether to treat this as a bug fix, a compensation rule, or a design change. No quantities supplied.",
+    "sources": [
+      {
+        "key": "chrono-patch05-b",
+        "app": 1188930,
+        "game": "Chrono Ark",
+        "kind": "change",
+        "statement": "When DLC Special Ticket awards no item, the game refunds the gold.",
+        "version": "1.0.14",
+        "limit": "Receiving an unwanted item is a separate outcome."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "How did Chrono Ark handle a DLC Special Ticket giving no item? Please give me the exact change and version.",
+      "Chrono Ark Special Ticket DLC no item bug fix patch notes",
+      "Chrono Ark DLC ticket compensation version update",
+      "roguelike deckbuilder DLC reward missing item hotfix"
+    ],
+    "retrieved": [
+      "chrono-patch05-b",
+      "chrono-en05-4",
+      "pirates-patch02-b",
+      "m2118580-1",
+      "spire-en11-2",
+      "m4996780-1",
+      "chrono-patch05-a",
+      "m2691360-1",
+      "m2797650-1",
+      "banners-patch05-a"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "481524a7ca375cb849a65036ffd2d26eaf7bb0d1e2b0fd497d25b35305375b56",
+        "prompt_tokens": 400,
+        "completion_tokens": 110,
+        "cache_hits": 256,
+        "ms": 947.318
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "5a1bd8236971bf2c1d3145af2a9099c23bbfef544ba0f41450ced826d5bd474d",
+        "prompt_tokens": 1249,
+        "completion_tokens": 161,
+        "cache_hits": 0,
+        "ms": 864.86
+      },
+      {
+        "stage": "check",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "debc5e5ecac791d1e0b7d54d0d81e15649f9d25581e04bd7c3c90034ffe7760b",
+        "prompt_tokens": 412,
+        "completion_tokens": 10,
+        "cache_hits": 0,
+        "ms": 393.598
+      }
+    ],
+    "source_correction": null
+  }
+}

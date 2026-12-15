@@ -1,0 +1,512 @@
+{
+  "seed": 733,
+  "files": {
+    "assets/cards.png": "e7c344e0a600d19e404d9a9d65a551b4b11a1576da1cdf7956880491b6b5e2d4",
+    "assets/hero.png": "7bba033bf371f51f832e831ef8b7313f7ec641842fa5608e59fc91badf8e6c97",
+    "assets/scene.png": "0738eb470446e18cb5e875158ae67784ff7eb05ba583610f557e07fd27aad616",
+    "index.html": "3810ac7e74e8db390ea2ae280ba952f0f9cd243bfe95389b3411c0b6ff0b5216"
+  },
+  "clicks": 24,
+  "replayed": 24,
+  "outcome": "lost",
+  "stage": 3,
+  "turn": 25,
+  "terminal": "8a58929e6e74f2079de8cdf230a3b9be4104850699d87a157af55ed4379b0e57",
+  "input": "Chromium pointer",
+  "moves": [
+    {
+      "step": 1,
+      "phase": "play",
+      "turn": 1,
+      "stage": 1,
+      "legal": 5,
+      "action": "cook0",
+      "label": "Cook Noodles for 1 play. Add Noodles for Miso. Fill the ladle with Noodles.",
+      "goal": "Cook Noodles to advance Miso and fill ladle",
+      "before": "2a38ff84268c03150d8e270e443b8f9d80e312aedea843e06be82b0e0a087fbb",
+      "after": "484e566146abc58793083c276f695f80bb146c4b53e97c3f0b9e51e2baa76cb0",
+      "result": {
+        "stage": 1,
+        "turn": 2,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 2,
+      "phase": "play",
+      "turn": 2,
+      "stage": 1,
+      "legal": 6,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth and Noodles for Pepper. Fill the ladle with Broth.",
+      "goal": "Cook Broth to advance Pepper and add Noodles",
+      "before": "484e566146abc58793083c276f695f80bb146c4b53e97c3f0b9e51e2baa76cb0",
+      "after": "414cb57a71af3763ab801a5291f4dafe06fcf5088ddf5752c13e5d8fd47f932f",
+      "result": {
+        "stage": 1,
+        "turn": 3,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 3,
+      "phase": "play",
+      "turn": 3,
+      "stage": 1,
+      "legal": 6,
+      "action": "cook2",
+      "label": "Cook Egg for 1 play. Add Egg and Broth for Miso. Fill the ladle with Egg.",
+      "goal": "Cook Egg to advance Miso and add Broth",
+      "before": "414cb57a71af3763ab801a5291f4dafe06fcf5088ddf5752c13e5d8fd47f932f",
+      "after": "3ed8b81900bc4ee7399c87649c82a02c1a5f5f58dfc1f7ae21e169e3f00d8123",
+      "result": {
+        "stage": 1,
+        "turn": 4,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 4,
+      "phase": "play",
+      "turn": 4,
+      "stage": 1,
+      "legal": 6,
+      "action": "cook3",
+      "label": "Cook Fish cake for 1 play. Add Fish cake for Miso. Fill the ladle with Fish cake.",
+      "goal": "Cook Fish cake to finish Miso bowl",
+      "before": "3ed8b81900bc4ee7399c87649c82a02c1a5f5f58dfc1f7ae21e169e3f00d8123",
+      "after": "a561c21ea094740693063d52ba8516b12e2f2482e8e53fa2f10c144f33941381",
+      "result": {
+        "stage": 1,
+        "turn": 5,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 5,
+      "phase": "play",
+      "turn": 5,
+      "stage": 1,
+      "legal": 6,
+      "action": "cook4",
+      "label": "Cook Scallion for 1 play. Add Scallion for Pepper. Fill the ladle with Scallion.",
+      "goal": "Cook Scallion to advance Pepper and fill ladle",
+      "before": "a561c21ea094740693063d52ba8516b12e2f2482e8e53fa2f10c144f33941381",
+      "after": "846a6944f0bf37fd9c9303dbeac32360798dbf7681a9a49edba84e6ad89a8b53",
+      "result": {
+        "stage": 1,
+        "turn": 6,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 6,
+      "phase": "play",
+      "turn": 6,
+      "stage": 1,
+      "legal": 6,
+      "action": "cook5",
+      "label": "Cook Chili for 1 play. Add Chili for Pepper. Fill the ladle with Chili. Serve both bowls.",
+      "goal": "Cook Chili to complete Pepper and serve both bowls",
+      "before": "846a6944f0bf37fd9c9303dbeac32360798dbf7681a9a49edba84e6ad89a8b53",
+      "after": "b669f5f69164d1f7bf5119897635acd7feeedb984b209555ea907a8d3be15929",
+      "result": {
+        "stage": 1,
+        "turn": 7,
+        "phase": "reward"
+      }
+    },
+    {
+      "step": 7,
+      "phase": "reward",
+      "turn": 7,
+      "stage": 1,
+      "legal": 4,
+      "action": "pair2",
+      "label": "Upgrade Egg to cook Egg then Noodles for one play. Free. Start shift 2.",
+      "goal": "Upgrade Egg to cook Egg then Noodles together",
+      "before": "b669f5f69164d1f7bf5119897635acd7feeedb984b209555ea907a8d3be15929",
+      "after": "c514e607dd9e3e09bae513f19f0fecbd467ddba67b826f302b32ceae7c570018",
+      "result": {
+        "stage": 2,
+        "turn": 8,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 8,
+      "phase": "play",
+      "turn": 8,
+      "stage": 2,
+      "legal": 5,
+      "action": "cook5",
+      "label": "Cook Chili for 1 play. Add Chili for Yuki. Fill the ladle with Chili.",
+      "goal": "Cook Chili to advance Yuki and fill ladle",
+      "before": "c514e607dd9e3e09bae513f19f0fecbd467ddba67b826f302b32ceae7c570018",
+      "after": "2d19bbe3e4726c10a34918ad5c54afda00912c1e14fc5d754e92c4a8d0707ba4",
+      "result": {
+        "stage": 2,
+        "turn": 9,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 9,
+      "phase": "play",
+      "turn": 9,
+      "stage": 2,
+      "legal": 6,
+      "action": "cook0",
+      "label": "Cook Noodles for 1 play. No matches now. Fill the ladle with Noodles. Play Fish cake next for an extra match from the ladle for Yuki.",
+      "goal": "Prep Noodles so next Fish cake also matches Yuki",
+      "before": "2d19bbe3e4726c10a34918ad5c54afda00912c1e14fc5d754e92c4a8d0707ba4",
+      "after": "c11fe163245a229ed43949030edfbc0763465d34155a675e79c5f38869ac0808",
+      "result": {
+        "stage": 2,
+        "turn": 10,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 10,
+      "phase": "play",
+      "turn": 10,
+      "stage": 2,
+      "legal": 6,
+      "action": "cook3",
+      "label": "Cook Fish cake for 1 play. Add Fish cake and Noodles for Yuki. Add Fish cake for Pip. Fill the ladle with Fish cake.",
+      "goal": "Cook Fish cake to advance both bowls and ladle Noodles",
+      "before": "c11fe163245a229ed43949030edfbc0763465d34155a675e79c5f38869ac0808",
+      "after": "3d18e88cfde986272b9631bb6c05554f3b6e108dddcba5c4edcd4b0faa36efdb",
+      "result": {
+        "stage": 2,
+        "turn": 11,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 11,
+      "phase": "play",
+      "turn": 11,
+      "stage": 2,
+      "legal": 6,
+      "action": "cook2",
+      "label": "Cook Egg + Noodles for 1 play. No matches now. Fill the ladle with Egg + Noodles. Play Scallion next for an extra match from the ladle for Pip.",
+      "goal": "Prep Egg and Noodles so Scallion also matches Pip",
+      "before": "3d18e88cfde986272b9631bb6c05554f3b6e108dddcba5c4edcd4b0faa36efdb",
+      "after": "f6e123f9ce7e262170af75b8690be8923cf9533697b45c72edc32b22e5375b88",
+      "result": {
+        "stage": 2,
+        "turn": 12,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 12,
+      "phase": "play",
+      "turn": 12,
+      "stage": 2,
+      "legal": 6,
+      "action": "cook4",
+      "label": "Cook Scallion for 1 play. Add Scallion for Yuki. Add Scallion and Egg and Noodles for Pip. Fill the ladle with Scallion.",
+      "goal": "Cook Scallion to advance both bowls and ladle",
+      "before": "f6e123f9ce7e262170af75b8690be8923cf9533697b45c72edc32b22e5375b88",
+      "after": "226a5aaa793018d372857c6be74748b04c817c7e6e66fbe41fe4a3d8ee9a525e",
+      "result": {
+        "stage": 2,
+        "turn": 13,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 13,
+      "phase": "play",
+      "turn": 13,
+      "stage": 2,
+      "legal": 6,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth for Yuki. Fill the ladle with Broth.",
+      "goal": "Cook Broth for Yuki and fill ladle with Broth",
+      "before": "226a5aaa793018d372857c6be74748b04c817c7e6e66fbe41fe4a3d8ee9a525e",
+      "after": "96720182d3ad8e91399bf0a71d8cade8b86f20e49454924f84ed416df42fc15d",
+      "result": {
+        "stage": 2,
+        "turn": 14,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 14,
+      "phase": "play",
+      "turn": 14,
+      "stage": 2,
+      "legal": 6,
+      "action": "cook5",
+      "label": "Cook Chili for 1 play. Add Chili for Pip. Fill the ladle with Chili. Serve both bowls.",
+      "goal": "Cook Chili to advance Pip and serve both bowls",
+      "before": "96720182d3ad8e91399bf0a71d8cade8b86f20e49454924f84ed416df42fc15d",
+      "after": "c0ddd64d5139d90a8dbde8e6b34de272f6b13c7efe67be7816d61cec05a91111",
+      "result": {
+        "stage": 2,
+        "turn": 15,
+        "phase": "reward"
+      }
+    },
+    {
+      "step": 15,
+      "phase": "reward",
+      "turn": 15,
+      "stage": 2,
+      "legal": 4,
+      "action": "pair4",
+      "label": "Upgrade Scallion to cook Scallion then Noodles for one play. Free. Start shift 3.",
+      "goal": "Upgrade Scallion to cook Scallion then Noodles together",
+      "before": "c0ddd64d5139d90a8dbde8e6b34de272f6b13c7efe67be7816d61cec05a91111",
+      "after": "427b764e6ebcbdbde6d98ee780983e9281a9c47ad3a3570e47f09f26bda5b0d2",
+      "result": {
+        "stage": 3,
+        "turn": 16,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 16,
+      "phase": "play",
+      "turn": 16,
+      "stage": 3,
+      "legal": 5,
+      "action": "cook4",
+      "label": "Cook Scallion + Noodles for 1 play. No matches now. Fill the ladle with Scallion + Noodles. Play Broth next for an extra match from the ladle for Pepper. Play Fish cake next for an",
+      "goal": "Prep Scallion and Noodles to enable Broth combo for Pepper",
+      "before": "427b764e6ebcbdbde6d98ee780983e9281a9c47ad3a3570e47f09f26bda5b0d2",
+      "after": "5560e0432f76f5a9c23c11c78aff7d0d6d194c0f88195f5d8c38d846b7756071",
+      "result": {
+        "stage": 3,
+        "turn": 17,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 17,
+      "phase": "play",
+      "turn": 17,
+      "stage": 3,
+      "legal": 6,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth and Scallion and Noodles for Pepper. Fill the ladle with Broth.",
+      "goal": "Cook Broth to advance Pepper and ladle combo",
+      "before": "5560e0432f76f5a9c23c11c78aff7d0d6d194c0f88195f5d8c38d846b7756071",
+      "after": "90bcfb286a2504056972c02836d592b974779af9d8d4bd67f2d0116409b5490e",
+      "result": {
+        "stage": 3,
+        "turn": 18,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 18,
+      "phase": "play",
+      "turn": 18,
+      "stage": 3,
+      "legal": 6,
+      "action": "cook2",
+      "label": "Cook Egg + Noodles for 1 play. No matches now. Fill the ladle with Egg + Noodles. Play Fish cake next for an extra match from the ladle for Yuki.",
+      "goal": "Prep Egg + Noodles to enable Fish cake combo for Yuki",
+      "before": "90bcfb286a2504056972c02836d592b974779af9d8d4bd67f2d0116409b5490e",
+      "after": "850fc931c5ce76bdaf2d7614a9b57f3a471d58d51a22a00e98ad5cb5c3ff054c",
+      "result": {
+        "stage": 3,
+        "turn": 19,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 19,
+      "phase": "play",
+      "turn": 19,
+      "stage": 3,
+      "legal": 6,
+      "action": "cook3",
+      "label": "Cook Fish cake for 1 play. Add Fish cake for Pepper. Add Fish cake and Noodles for Yuki. Fill the ladle with Fish cake.",
+      "goal": "Cook Fish cake to advance both bowls and ladle combo",
+      "before": "850fc931c5ce76bdaf2d7614a9b57f3a471d58d51a22a00e98ad5cb5c3ff054c",
+      "after": "302994edbe58141fb1c16568eb792f765eb775b03f56701e42dcb8e2cca8756b",
+      "result": {
+        "stage": 3,
+        "turn": 20,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 20,
+      "phase": "play",
+      "turn": 20,
+      "stage": 3,
+      "legal": 6,
+      "action": "refresh",
+      "label": "Replace Noodles and Scallion + Noodles with the two outside your hand for free. Once per shift.",
+      "goal": "Refresh hand to find Broth and Egg for Yuki",
+      "before": "302994edbe58141fb1c16568eb792f765eb775b03f56701e42dcb8e2cca8756b",
+      "after": "9b4980cd913f96b444b31cebb778844553c422ccb1abbb2425b1c6b819e464a3",
+      "result": {
+        "stage": 3,
+        "turn": 21,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 21,
+      "phase": "play",
+      "turn": 21,
+      "stage": 3,
+      "legal": 5,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth for Yuki. Fill the ladle with Broth.",
+      "goal": "Cook Broth to advance Yuki toward finishing",
+      "before": "9b4980cd913f96b444b31cebb778844553c422ccb1abbb2425b1c6b819e464a3",
+      "after": "740f020ebadcf5b151fd8af1695f65137c588cab070d949f2e23c32447e362d0",
+      "result": {
+        "stage": 3,
+        "turn": 22,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 22,
+      "phase": "play",
+      "turn": 22,
+      "stage": 3,
+      "legal": 5,
+      "action": "undo",
+      "label": "Undo the last move and restore its cost, once per shift.",
+      "goal": "Undo last move to restore a play and find a joint finish",
+      "before": "740f020ebadcf5b151fd8af1695f65137c588cab070d949f2e23c32447e362d0",
+      "after": "679daeac498cc734c1b22bbe3575dda71e88dfb10d956e1626916fd4b574517c",
+      "result": {
+        "stage": 3,
+        "turn": 23,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 23,
+      "phase": "play",
+      "turn": 23,
+      "stage": 3,
+      "legal": 4,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth for Yuki. Fill the ladle with Broth.",
+      "goal": "Advance Yuki with Broth while preserving the joint finish",
+      "before": "679daeac498cc734c1b22bbe3575dda71e88dfb10d956e1626916fd4b574517c",
+      "after": "85b29d6dd5581224167a17bebcca4bf12e294532cf07195f40d84342d3807a20",
+      "result": {
+        "stage": 3,
+        "turn": 24,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 24,
+      "phase": "play",
+      "turn": 24,
+      "stage": 3,
+      "legal": 4,
+      "action": "cook2",
+      "label": "Cook Egg + Noodles for 1 play. Add Egg for Yuki. Fill the ladle with Egg + Noodles. You run out of plays and lose.",
+      "goal": "Cook Egg + Noodles to advance Yuki toward the joint finish",
+      "before": "85b29d6dd5581224167a17bebcca4bf12e294532cf07195f40d84342d3807a20",
+      "after": "8a58929e6e74f2079de8cdf230a3b9be4104850699d87a157af55ed4379b0e57",
+      "result": {
+        "stage": 3,
+        "turn": 25,
+        "phase": "lost"
+      }
+    }
+  ],
+  "traceHash": "b044961a4231fe3cd847b7ae95756af24b3d5e7f92801d186624cc580b9ef37f",
+  "model": "deepseek-flash",
+  "policyHash": "2e001a457c6c57d1bd735550b6e2264323a84110d6d6eb3c2d1d34f8ab4a8e31",
+  "branch": {
+    "step": 24,
+    "before": "85b29d6dd5581224167a17bebcca4bf12e294532cf07195f40d84342d3807a20",
+    "screen": "Shift 3 of 3. Finish both bowls on the same play with 1 play left. Pepper 4/5, next Chili. Yuki 3/5, next Egg. Ladle: Broth. Cook Chili, Egg + Noodles, Fish cake, Noodles. Yuki still needs Egg → Chili. Finish together. | Midnight Noodle Club SHIFT 3 / 3 Finish on the same play 1 play left Pepper I’ll wait for Yuki! Broth Scallion Noodles ",
+    "observed": {
+      "action": "cook2",
+      "label": "Cook Egg + Noodles for 1 play. Add Egg for Yuki. Fill the ladle with Egg + Noodles. You run out of plays and lose.",
+      "after": "8a58929e6e74f2079de8cdf230a3b9be4104850699d87a157af55ed4379b0e57",
+      "screen": "Shift 3 of 3. No plays left. Pepper 4/5, next Chili. Yuki 4/5, next Chili. | Midnight Noodle Club The last flame went out Both cats still wanted Chili. Your last play was Egg + Noodles. Shift 3 of 3 · 4 of 6 served · Seed 733 Replay seed New night Shift 3 of 3. No plays left. Pepper 4/5, next Chili. Yuki 4/5, next Chili."
+    },
+    "alternative": {
+      "action": "cook5",
+      "label": "Cook Chili for 1 play. Add Chili for Pepper. Fill the ladle with Chili. One bowl finishes too early. You lose the run.",
+      "after": "1f9a4dd4a5c21c1e8536d8af1f5d3e87ce454aa2ad9b5039bfd9dce41bb74165",
+      "screen": "Shift 3 of 3. One bowl went out too early. Pepper 5/5 served. Yuki 3/5, next Egg. | Midnight Noodle Club One bowl too soon Pepper finished first. The last two bowls must go out on the same play. Shift 3 of 3 · 5 of 6 served · Seed 733 Replay seed New night Shift 3 of 3. One bowl went out too early. Pepper 5/5 served. Yuki 3/5, n"
+    }
+  },
+  "reviewQuestion": "Give the maker feedback from this one automated playthrough. Focus on the supplied decision. Compare the two actual UI snapshots after different clicks from the same state. If only one option was legal state that clearly. Describe its consequence, an alternative explanation and one focused change to try, or a reason to leave it alone. Refer to observed step numbers. The trace is partial. Do not infer earlier resource history or a different ending from a one-click branch. Never claim human enjoyment, visual impressions, prevalence, optimality or balance from one run. Treat move goals as intentions, not observed results.",
+  "reviewInput": "One automated run. 24 clicks. Last phase lost.\nFinal screen Shift 3 of 3. No plays left. Pepper 4/5, next Chili. Yuki 4/5, next Chili. | Midnight Noodle Club The last flame went out Both cats sti\nLast decision at step 24. Before: Shift 3 of 3. Finish both bowls on the same play with 1 play left. Pepper 4/5, next Chili. Yuki 3/5, next Egg. Ladle: Broth. Cook Chili, Egg + Noodles, Fish cake, Noodles. Yuki still needs Egg → Chili. Finish together. | Midnight Noodle Clu\nobserved control Cook Egg + Noodles for 1 play. Add Egg for Yuki. Fill the ladle with Egg + Noodles. You run out of plays and lose.. After one click: Shift 3 of 3. No plays left. Pepper 4/5, next Chili. Yuki 4/5, next Chili. | Midnight Noodle Club The last flame went out Both cats still wanted Chili. Your last play was Egg + Noodles. Shift 3 of 3 · 4 of 6 served · Seed 733 Replay seed New night Shift 3 of 3. No plays left. Pepper 4\nalternative control Cook Chili for 1 play. Add Chili for Pepper. Fill the ladle with Chili. One bowl finishes too early. You lose the run.. After one click: Shift 3 of 3. One bowl went out too early. Pepper 5/5 served. Yuki 3/5, next Egg. | Midnight Noodle Club One bowl too soon Pepper finished first. The last two bowls must go out on the same play. Shift 3 of 3 · 5 of 6 served · Seed 733 Replay seed New night Shift 3 of 3. One bowl went ",
+  "critique": {
+    "status": "explanation",
+    "mechanism": {
+      "rule": "Loss screen states the exact shortfall per bowl at the moment of failure",
+      "behavior": "Player can see which bowl was behind and by how many servings",
+      "experience": "Failure reads as a diagnosable mistake rather than an opaque rule",
+      "alternative": "Players may still misread the shortfall as a bug if the same-play rule is not restated"
+    },
+    "answer": "At step 24 both clicks were legal and both lost. Cook Egg + Noodles moved Yuki to 4/5 next Chili but used the last play, so neither bowl finished. Cook Chili served Pepper 5/5 while Yuki stayed 3/5, triggering the too-early loss. The trace does not show whether a same-play finish was reachable, so this is not evidence of an unwinnable state. The clearest lever is the loss message: it names the rule but not which bowl was short or by how much.",
+    "revision": null,
+    "references": [],
+    "experiment": {
+      "change": "Show the shortfall line on the loss screen for one build",
+      "observe": "In the next recorded runs, whether the player's following click differs from the failing click and whether the same-play rule is restated",
+      "reconsider": "If players still repeat the same failing click, the message is not the bottleneck"
+    },
+    "question": "Was any same-play finish reachable from the step 24 state, or is that unknown from this partial trace?",
+    "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+    "turn": 1,
+    "memory": "One automated run (seed 733) lost at step 24, Shift 3 of 3, with 1 play left. Goal: finish both bowls on the same play. Pepper 4/5 next Chili; Yuki 3/5 next Egg. Clicking Cook Egg + Noodles left Yuki 4/5 next Chili and no plays; clicking Cook Chili served Pepper 5/5 too early. Both branches lost. Unresolved: whether a same-play finish was reachable; trace is partial.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Give the maker feedback from this one automated playthrough. Focus on the supplied decision. Compare the two actual UI snapshots after different clicks from the same state. If only one option was legal state that clearly. Describe its consequence, an alternative explanation and one focused change to try, or a reason to leave it alone. Refer to observed step numbers. The trace is partial. Do not infer earlier resource history or a different ending from a one-click branch. Never claim human enjoyment, visual impressions, prevalence, optimality or balance from one run. Treat move goals as intenti",
+      "simultaneous completion requirement two bowls same play deckbuilder",
+      "serving one bowl early failure condition roguelike",
+      "last play resource exhaustion multi-order cooking game"
+    ],
+    "retrieved": [
+      "omelet-en17-v3-30",
+      "backpack-patch01-v3-09",
+      "m4932970-1",
+      "balatro-patch02-v3-04",
+      "chrono-en05-4",
+      "m3225940-2",
+      "omelet-patch07-v3-25",
+      "backdraft-patch02-b",
+      "hungry-en11-v3-30",
+      "m5497060-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "1d2bb479cc682287ba05165582803575936022308aff9590375a938e2fb87067",
+        "prompt_tokens": 899,
+        "completion_tokens": 153,
+        "cache_hits": 256,
+        "ms": 1072.651
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "86dcc257d34fb466eec78c01dcb696ed048c9bc8fab20e73da2ae899724151fc",
+        "prompt_tokens": 1889,
+        "completion_tokens": 299,
+        "cache_hits": 512,
+        "ms": 1577.207
+      }
+    ],
+    "source_correction": null
+  }
+}

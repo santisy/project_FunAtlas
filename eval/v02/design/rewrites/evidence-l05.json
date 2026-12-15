@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "roguelike deckbuilder shop theft mechanic risk reward",
+    "deckbuilder vendor stealing versus buying consequences",
+    "roguelike shopkeeper crime penalty reputation"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "7a4b194fc90081483acb9620389f9e82996a8cb2ddb6e95fa8d4e2adc18de4f2",
+      "prompt_tokens": 387,
+      "completion_tokens": 105,
+      "cache_hits": 128,
+      "ms": 905.678
+    }
+  ]
+}

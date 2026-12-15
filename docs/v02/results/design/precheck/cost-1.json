@@ -1,0 +1,85 @@
+{
+  "request": {
+    "question": "I'm balancing a free-action companion. What exactly happened to a Zoomlin after a free play in Wildfrost? Cite the version.",
+    "new_project": true
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": {
+      "rule": "A companion that grants exactly one free play and is then removed from play.",
+      "behavior": "The player spends the free play on one card, then the companion is gone and cannot be reused that turn.",
+      "experience": "A tempting burst turn with a visible cost, so the free action feels like a resource to time rather than a standing discount.",
+      "alternative": "Players may simply hold the companion until a high-cost card appears, which looks like restraint but is really hoarding."
+    },
+    "answer": "In Wildfrost 1.2.0, the supplied patch note says a Zoomlin grants one free play and then leaves. So the post-free-play behavior is departure, not a lingering or repeatable waiver. That is the only version-specific fact available here; I cannot confirm whether later versions changed it. For your companion, the transferable lever is a single-use free action that consumes the companion, which caps the waiver at one play per companion rather than one per turn.",
+    "revision": null,
+    "references": [
+      {
+        "key": "wildfrost-patch01-d",
+        "excerpt": "one card can be played for free before the Zoomlin leaves",
+        "connection": "Directly supplies the single-use free play and departure rule. Limit: only version 1.2.0 is stated, and no later behavior is covered."
+      }
+    ],
+    "experiment": {
+      "change": "Run two builds of the companion: one where it leaves after the free play, one where it stays but the free play is once per turn.",
+      "observe": "Across 20 recorded turns per build, count how many free plays are spent on the highest-cost card in hand versus the cheapest, and how often the companion is held past the turn it could be used.",
+      "reconsider": "If holding the companion dominates in both builds, the departure rule is not what shapes timing and the cost or payoff needs changing instead."
+    },
+    "question": "Do you want the companion to leave play after granting the free action, or to stay and simply stop granting it?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "Balancing a free-action companion; unresolved: exact post-free-play behavior of Zoomlin in Wildfrost and its patch version. No quantities or playtest supplied.",
+    "sources": [
+      {
+        "key": "wildfrost-patch01-d",
+        "app": 1811990,
+        "game": "Wildfrost",
+        "kind": "change",
+        "statement": "When a Zoomlin supplies a free play, one card can be played for free before the Zoomlin leaves.",
+        "version": "1.2.0",
+        "limit": "No repeatable waiver is stated."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "I'm balancing a free-action companion. What exactly happened to a Zoomlin after a free play in Wildfrost? Cite the version.",
+      "Wildfrost Zoomlin free play patch notes version",
+      "Wildfrost free action companion balance change",
+      "Wildfrost Zoomlin consumed after free play mechanic"
+    ],
+    "retrieved": [
+      "wildfrost-patch01-d",
+      "astrea-patch08-c",
+      "wildfrost-en18-4",
+      "backdraft-patch02-b",
+      "spire-en11-2",
+      "m1440350-1",
+      "m3931980-1",
+      "dice-zh13-3",
+      "fights-patch02-c",
+      "m4417700-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d99443941728169fe1d91cc288466a5cd81cd30af621f2ca498190a7a33bc111",
+        "prompt_tokens": 403,
+        "completion_tokens": 73,
+        "cache_hits": 256,
+        "ms": 850.081
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "f268944f2eea28df407bc735f78eb58d61381c9fc7c63826e59bfc1268b8b17a",
+        "prompt_tokens": 1220,
+        "completion_tokens": 412,
+        "cache_hits": 384,
+        "ms": 2307.86
+      }
+    ]
+  }
+}

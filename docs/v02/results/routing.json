@@ -1,0 +1,2032 @@
+{
+  "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+  "queries_sha256": "e2a5f73cd2dfa17cd5a7ac86dbfd58bb98e026eaea3b8c03119a7dc7e6ecefbb",
+  "summary": {
+    "direct": {
+      "n": 19,
+      "metrics": {
+        "lexical": {
+          "answered": 19,
+          "top1": 19,
+          "top3": 19
+        },
+        "vector": {
+          "answered": 19,
+          "top1": 19,
+          "top3": 19
+        },
+        "fusion": {
+          "answered": 19,
+          "top1": 19,
+          "top3": 19
+        },
+        "hybrid": {
+          "answered": 18,
+          "top1": 18,
+          "top3": 18
+        },
+        "flash": {
+          "answered": 17,
+          "invalid_routes": 0,
+          "invalid_challenges": 0,
+          "top1": 17
+        }
+      },
+      "serving_after_development": {
+        "status": {
+          "clarify": 1,
+          "plan": 18
+        },
+        "matched_target": 18,
+        "wrong_plan": 0
+      }
+    },
+    "paraphrase": {
+      "n": 19,
+      "metrics": {
+        "lexical": {
+          "answered": 19,
+          "top1": 13,
+          "top3": 16
+        },
+        "vector": {
+          "answered": 19,
+          "top1": 15,
+          "top3": 17
+        },
+        "fusion": {
+          "answered": 19,
+          "top1": 15,
+          "top3": 18
+        },
+        "hybrid": {
+          "answered": 15,
+          "top1": 13,
+          "top3": 14
+        },
+        "flash": {
+          "answered": 14,
+          "invalid_routes": 0,
+          "invalid_challenges": 2,
+          "top1": 14
+        }
+      },
+      "serving_after_development": {
+        "status": {
+          "clarify": 6,
+          "plan": 13
+        },
+        "matched_target": 12,
+        "wrong_plan": 1
+      }
+    },
+    "outside": {
+      "n": 10,
+      "metrics": {
+        "lexical": {
+          "answered": 8,
+          "abstentions": 2
+        },
+        "vector": {
+          "answered": 10,
+          "abstentions": 0
+        },
+        "fusion": {
+          "answered": 10,
+          "abstentions": 0
+        },
+        "hybrid": {
+          "answered": 3,
+          "abstentions": 7
+        },
+        "flash": {
+          "answered": 0,
+          "invalid_routes": 5,
+          "invalid_challenges": 0,
+          "abstentions": 5
+        }
+      },
+      "serving_after_development": {
+        "status": {
+          "clarify": 6,
+          "uncovered": 4
+        },
+        "matched_target": 10,
+        "wrong_plan": 0
+      }
+    }
+  },
+  "challenges": {
+    "alternative": 8,
+    "condition": 7,
+    "measurement": 12,
+    "population": 2
+  },
+  "scope": "One author assigned one plausible plan per question. All questions were visible during development. No independent benchmark or estimate of game quality.",
+  "results": [
+    {
+      "id": "d01",
+      "group": "direct",
+      "gold": "trim-or-skip",
+      "ranks": {
+        "lexical": [
+          "trim-or-skip",
+          "formation",
+          "power"
+        ],
+        "vector": [
+          "trim-or-skip",
+          "opening",
+          "power"
+        ],
+        "fusion": [
+          "trim-or-skip",
+          "power",
+          "opening"
+        ],
+        "hybrid": [
+          "trim-or-skip",
+          "power",
+          "opening"
+        ],
+        "flash": [
+          "trim-or-skip"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "trim-or-skip",
+        "alternatives": [
+          "power",
+          "opening",
+          "unlock"
+        ]
+      }
+    },
+    {
+      "id": "d02",
+      "group": "direct",
+      "gold": "opening",
+      "ranks": {
+        "lexical": [
+          "opening",
+          "redraw-toll",
+          "trim-or-skip"
+        ],
+        "vector": [
+          "opening",
+          "trim-or-skip",
+          "redraw-toll"
+        ],
+        "fusion": [
+          "opening",
+          "redraw-toll",
+          "trim-or-skip"
+        ],
+        "hybrid": [
+          "opening",
+          "redraw-toll",
+          "trim-or-skip"
+        ],
+        "flash": [
+          "opening"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "opening",
+        "alternatives": [
+          "redraw-toll",
+          "trim-or-skip",
+          "formation"
+        ]
+      }
+    },
+    {
+      "id": "d03",
+      "group": "direct",
+      "gold": "redraw-toll",
+      "ranks": {
+        "lexical": [
+          "redraw-toll",
+          "opening",
+          "formation"
+        ],
+        "vector": [
+          "redraw-toll",
+          "opening",
+          "trim-or-skip"
+        ],
+        "fusion": [
+          "redraw-toll",
+          "opening",
+          "formation"
+        ],
+        "hybrid": [
+          "redraw-toll",
+          "opening",
+          "formation"
+        ],
+        "flash": [
+          "redraw-toll"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "alternative",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "redraw-toll",
+        "alternatives": [
+          "opening",
+          "formation",
+          "trim-or-skip"
+        ]
+      }
+    },
+    {
+      "id": "d04",
+      "group": "direct",
+      "gold": "shop-offer",
+      "ranks": {
+        "lexical": [
+          "shop-offer",
+          "explicit-intent",
+          "pivot"
+        ],
+        "vector": [
+          "shop-offer",
+          "explicit-intent",
+          "order"
+        ],
+        "fusion": [
+          "shop-offer",
+          "explicit-intent",
+          "pivot"
+        ],
+        "hybrid": [
+          "shop-offer",
+          "explicit-intent",
+          "pivot"
+        ],
+        "flash": [
+          "shop-offer"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "condition",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "shop-offer",
+        "alternatives": [
+          "explicit-intent",
+          "pivot",
+          "order"
+        ]
+      }
+    },
+    {
+      "id": "d05",
+      "group": "direct",
+      "gold": "paid-miss",
+      "ranks": {
+        "lexical": [
+          "paid-miss",
+          "pivot",
+          "loop"
+        ],
+        "vector": [
+          "paid-miss",
+          "loss-retry",
+          "opening"
+        ],
+        "fusion": [
+          "paid-miss",
+          "loss-retry",
+          "pivot"
+        ],
+        "hybrid": [
+          "paid-miss",
+          "loss-retry",
+          "pivot"
+        ],
+        "flash": [
+          "paid-miss"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "alternative",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "paid-miss",
+        "alternatives": [
+          "loss-retry",
+          "pivot",
+          "loop"
+        ]
+      }
+    },
+    {
+      "id": "d06",
+      "group": "direct",
+      "gold": "carried-cost",
+      "ranks": {
+        "lexical": [
+          "carried-cost",
+          "loop",
+          "opening"
+        ],
+        "vector": [
+          "carried-cost",
+          "loop",
+          "pivot"
+        ],
+        "fusion": [
+          "carried-cost",
+          "loop",
+          "pivot"
+        ],
+        "hybrid": [
+          "carried-cost",
+          "loop",
+          "pivot"
+        ],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "carried-cost",
+        "alternatives": [
+          "loop",
+          "pivot",
+          "shop-offer"
+        ]
+      }
+    },
+    {
+      "id": "d07",
+      "group": "direct",
+      "gold": "order",
+      "ranks": {
+        "lexical": [
+          "order",
+          "carried-cost",
+          "redraw-toll"
+        ],
+        "vector": [
+          "order",
+          "targeting",
+          "replay-value"
+        ],
+        "fusion": [
+          "order",
+          "carried-cost",
+          "redraw-toll"
+        ],
+        "hybrid": [
+          "order",
+          "carried-cost",
+          "redraw-toll"
+        ],
+        "flash": [
+          "order"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "condition",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "order",
+        "alternatives": [
+          "carried-cost",
+          "redraw-toll",
+          "targeting"
+        ]
+      }
+    },
+    {
+      "id": "d08",
+      "group": "direct",
+      "gold": "loop",
+      "ranks": {
+        "lexical": [
+          "loop",
+          "targeting",
+          "order"
+        ],
+        "vector": [
+          "loop",
+          "order",
+          "unlock"
+        ],
+        "fusion": [
+          "loop",
+          "order",
+          "targeting"
+        ],
+        "hybrid": [
+          "loop",
+          "order",
+          "targeting"
+        ],
+        "flash": [
+          "loop"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "alternative",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "loop",
+        "alternatives": [
+          "order",
+          "targeting",
+          "opening"
+        ]
+      }
+    },
+    {
+      "id": "d09",
+      "group": "direct",
+      "gold": "explicit-intent",
+      "ranks": {
+        "lexical": [
+          "explicit-intent",
+          "pivot",
+          "order"
+        ],
+        "vector": [
+          "explicit-intent",
+          "order",
+          "pivot"
+        ],
+        "fusion": [
+          "explicit-intent",
+          "order",
+          "pivot"
+        ],
+        "hybrid": [
+          "explicit-intent",
+          "order",
+          "pivot"
+        ],
+        "flash": [
+          "explicit-intent"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "interaction",
+      "concern": "population",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "explicit-intent",
+        "alternatives": [
+          "order",
+          "pivot",
+          "targeting"
+        ]
+      }
+    },
+    {
+      "id": "d10",
+      "group": "direct",
+      "gold": "text-condition",
+      "ranks": {
+        "lexical": [
+          "text-condition",
+          "order",
+          "trim-or-skip"
+        ],
+        "vector": [
+          "text-condition",
+          "explicit-intent",
+          "order"
+        ],
+        "fusion": [
+          "text-condition",
+          "order",
+          "trim-or-skip"
+        ],
+        "hybrid": [
+          "text-condition",
+          "order",
+          "trim-or-skip"
+        ],
+        "flash": [
+          "text-condition"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "interaction",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "text-condition",
+        "alternatives": [
+          "order",
+          "trim-or-skip",
+          "explicit-intent"
+        ]
+      }
+    },
+    {
+      "id": "d11",
+      "group": "direct",
+      "gold": "cooperation",
+      "ranks": {
+        "lexical": [
+          "cooperation",
+          "luck-attribution",
+          "replay-value"
+        ],
+        "vector": [
+          "cooperation",
+          "replay-value",
+          "luck-attribution"
+        ],
+        "fusion": [
+          "cooperation",
+          "luck-attribution",
+          "replay-value"
+        ],
+        "hybrid": [
+          "cooperation",
+          "luck-attribution",
+          "replay-value"
+        ],
+        "flash": [
+          "cooperation"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "cooperation",
+        "alternatives": [
+          "luck-attribution",
+          "replay-value",
+          "pivot"
+        ]
+      }
+    },
+    {
+      "id": "d12",
+      "group": "direct",
+      "gold": "formation",
+      "ranks": {
+        "lexical": [
+          "formation",
+          "trim-or-skip",
+          "cooperation"
+        ],
+        "vector": [
+          "formation",
+          "trim-or-skip",
+          "opening"
+        ],
+        "fusion": [
+          "formation",
+          "trim-or-skip",
+          "cooperation"
+        ],
+        "hybrid": [
+          "formation",
+          "trim-or-skip",
+          "cooperation"
+        ],
+        "flash": [
+          "formation"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "condition",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "formation",
+        "alternatives": [
+          "trim-or-skip",
+          "cooperation",
+          "opening"
+        ]
+      }
+    },
+    {
+      "id": "d13",
+      "group": "direct",
+      "gold": "loss-retry",
+      "ranks": {
+        "lexical": [
+          "loss-retry",
+          "unlock",
+          "replay-value"
+        ],
+        "vector": [
+          "loss-retry",
+          "loop",
+          "replay-value"
+        ],
+        "fusion": [
+          "loss-retry",
+          "replay-value",
+          "loop"
+        ],
+        "hybrid": [
+          "loss-retry",
+          "replay-value",
+          "loop"
+        ],
+        "flash": [
+          "loss-retry"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "loss-retry",
+        "alternatives": [
+          "replay-value",
+          "loop",
+          "pivot"
+        ]
+      }
+    },
+    {
+      "id": "d14",
+      "group": "direct",
+      "gold": "unlock",
+      "ranks": {
+        "lexical": [
+          "unlock"
+        ],
+        "vector": [
+          "unlock",
+          "loop",
+          "pivot"
+        ],
+        "fusion": [
+          "unlock",
+          "loop",
+          "pivot"
+        ],
+        "hybrid": [
+          "unlock",
+          "loop",
+          "pivot"
+        ],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "unlock",
+        "alternatives": [
+          "loop",
+          "pivot",
+          "trim-or-skip"
+        ]
+      }
+    },
+    {
+      "id": "d15",
+      "group": "direct",
+      "gold": "pivot",
+      "ranks": {
+        "lexical": [
+          "pivot",
+          "trim-or-skip",
+          "unlock"
+        ],
+        "vector": [
+          "pivot",
+          "trim-or-skip",
+          "unlock"
+        ],
+        "fusion": [
+          "pivot",
+          "trim-or-skip",
+          "unlock"
+        ],
+        "hybrid": [
+          "pivot",
+          "trim-or-skip",
+          "unlock"
+        ],
+        "flash": [
+          "pivot"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "pivot",
+        "alternatives": [
+          "trim-or-skip",
+          "unlock",
+          "loss-retry"
+        ]
+      }
+    },
+    {
+      "id": "d16",
+      "group": "direct",
+      "gold": "replay-value",
+      "ranks": {
+        "lexical": [
+          "replay-value",
+          "explicit-intent",
+          "luck-attribution"
+        ],
+        "vector": [
+          "replay-value",
+          "luck-attribution",
+          "loss-retry"
+        ],
+        "fusion": [
+          "replay-value",
+          "luck-attribution",
+          "explicit-intent"
+        ],
+        "hybrid": [
+          "replay-value",
+          "luck-attribution",
+          "explicit-intent"
+        ],
+        "flash": [
+          "replay-value"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": "alternative",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "replay-value",
+        "alternatives": [
+          "luck-attribution",
+          "explicit-intent",
+          "targeting"
+        ]
+      }
+    },
+    {
+      "id": "d17",
+      "group": "direct",
+      "gold": "power",
+      "ranks": {
+        "lexical": [
+          "power",
+          "formation",
+          "shop-offer"
+        ],
+        "vector": [
+          "power",
+          "opening",
+          "trim-or-skip"
+        ],
+        "fusion": [
+          "power",
+          "formation",
+          "opening"
+        ],
+        "hybrid": [
+          "power",
+          "formation",
+          "opening"
+        ],
+        "flash": [
+          "power"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "outcome",
+      "concern": "alternative",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "power",
+        "alternatives": [
+          "formation",
+          "opening",
+          "trim-or-skip"
+        ]
+      }
+    },
+    {
+      "id": "d18",
+      "group": "direct",
+      "gold": "luck-attribution",
+      "ranks": {
+        "lexical": [
+          "luck-attribution",
+          "targeting"
+        ],
+        "vector": [
+          "luck-attribution",
+          "replay-value",
+          "loss-retry"
+        ],
+        "fusion": [
+          "luck-attribution",
+          "targeting",
+          "replay-value"
+        ],
+        "hybrid": [],
+        "flash": [
+          "luck-attribution"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": "measurement",
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "d19",
+      "group": "direct",
+      "gold": "targeting",
+      "ranks": {
+        "lexical": [
+          "targeting",
+          "order",
+          "loop"
+        ],
+        "vector": [
+          "targeting",
+          "order",
+          "text-condition"
+        ],
+        "fusion": [
+          "targeting",
+          "order",
+          "text-condition"
+        ],
+        "hybrid": [
+          "targeting",
+          "order",
+          "text-condition"
+        ],
+        "flash": [
+          "targeting"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "alternative",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "targeting",
+        "alternatives": [
+          "order",
+          "text-condition",
+          "formation"
+        ]
+      }
+    },
+    {
+      "id": "h01",
+      "group": "paraphrase",
+      "gold": "trim-or-skip",
+      "ranks": {
+        "lexical": [
+          "formation",
+          "trim-or-skip",
+          "opening"
+        ],
+        "vector": [
+          "opening",
+          "luck-attribution",
+          "formation"
+        ],
+        "fusion": [
+          "formation",
+          "opening",
+          "trim-or-skip"
+        ],
+        "hybrid": [],
+        "flash": [
+          "trim-or-skip"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": "alternative",
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "h02",
+      "group": "paraphrase",
+      "gold": "opening",
+      "ranks": {
+        "lexical": [
+          "opening",
+          "loop",
+          "shop-offer"
+        ],
+        "vector": [
+          "trim-or-skip",
+          "opening",
+          "power"
+        ],
+        "fusion": [
+          "opening",
+          "loop",
+          "order"
+        ],
+        "hybrid": [
+          "opening",
+          "loop",
+          "order"
+        ],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "opening",
+        "alternatives": [
+          "loop",
+          "order",
+          "pivot"
+        ]
+      }
+    },
+    {
+      "id": "h03",
+      "group": "paraphrase",
+      "gold": "redraw-toll",
+      "ranks": {
+        "lexical": [
+          "opening",
+          "redraw-toll",
+          "carried-cost"
+        ],
+        "vector": [
+          "redraw-toll",
+          "opening",
+          "trim-or-skip"
+        ],
+        "fusion": [
+          "opening",
+          "redraw-toll",
+          "carried-cost"
+        ],
+        "hybrid": [
+          "redraw-toll",
+          "opening",
+          "carried-cost"
+        ],
+        "flash": [
+          "redraw-toll"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "condition",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "redraw-toll",
+        "alternatives": [
+          "opening",
+          "carried-cost",
+          "paid-miss"
+        ]
+      }
+    },
+    {
+      "id": "h04",
+      "group": "paraphrase",
+      "gold": "shop-offer",
+      "ranks": {
+        "lexical": [
+          "shop-offer",
+          "pivot"
+        ],
+        "vector": [
+          "shop-offer",
+          "explicit-intent",
+          "replay-value"
+        ],
+        "fusion": [
+          "shop-offer",
+          "pivot",
+          "explicit-intent"
+        ],
+        "hybrid": [
+          "shop-offer",
+          "pivot",
+          "explicit-intent"
+        ],
+        "flash": [
+          "shop-offer"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "condition",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "shop-offer",
+        "alternatives": [
+          "pivot",
+          "explicit-intent",
+          "replay-value"
+        ]
+      }
+    },
+    {
+      "id": "h05",
+      "group": "paraphrase",
+      "gold": "paid-miss",
+      "ranks": {
+        "lexical": [
+          "carried-cost"
+        ],
+        "vector": [
+          "paid-miss",
+          "trim-or-skip",
+          "shop-offer"
+        ],
+        "fusion": [
+          "carried-cost",
+          "paid-miss",
+          "trim-or-skip"
+        ],
+        "hybrid": [
+          "carried-cost",
+          "paid-miss",
+          "trim-or-skip"
+        ],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": [
+          "carried-cost",
+          "paid-miss",
+          "trim-or-skip"
+        ]
+      }
+    },
+    {
+      "id": "h06",
+      "group": "paraphrase",
+      "gold": "carried-cost",
+      "ranks": {
+        "lexical": [
+          "carried-cost",
+          "loop",
+          "opening"
+        ],
+        "vector": [
+          "carried-cost",
+          "trim-or-skip",
+          "opening"
+        ],
+        "fusion": [
+          "carried-cost",
+          "loop",
+          "opening"
+        ],
+        "hybrid": [
+          "carried-cost",
+          "loop",
+          "opening"
+        ],
+        "flash": [
+          "carried-cost"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "carried-cost",
+        "alternatives": [
+          "loop",
+          "opening",
+          "order"
+        ]
+      }
+    },
+    {
+      "id": "h07",
+      "group": "paraphrase",
+      "gold": "order",
+      "ranks": {
+        "lexical": [
+          "order",
+          "carried-cost",
+          "luck-attribution"
+        ],
+        "vector": [
+          "order",
+          "trim-or-skip",
+          "targeting"
+        ],
+        "fusion": [
+          "order",
+          "trim-or-skip",
+          "targeting"
+        ],
+        "hybrid": [
+          "order",
+          "trim-or-skip",
+          "targeting"
+        ],
+        "flash": [
+          "order"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "condition",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "order",
+        "alternatives": [
+          "trim-or-skip",
+          "targeting",
+          "luck-attribution"
+        ]
+      }
+    },
+    {
+      "id": "h08",
+      "group": "paraphrase",
+      "gold": "loop",
+      "ranks": {
+        "lexical": [
+          "loop",
+          "carried-cost",
+          "power"
+        ],
+        "vector": [
+          "loop",
+          "power",
+          "trim-or-skip"
+        ],
+        "fusion": [
+          "loop",
+          "power",
+          "carried-cost"
+        ],
+        "hybrid": [
+          "loop",
+          "power",
+          "carried-cost"
+        ],
+        "flash": [
+          "loop"
+        ]
+      },
+      "invalid": "challenge",
+      "reader_view": "mechanic",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "loop",
+        "alternatives": [
+          "power",
+          "carried-cost",
+          "trim-or-skip"
+        ]
+      }
+    },
+    {
+      "id": "h09",
+      "group": "paraphrase",
+      "gold": "explicit-intent",
+      "ranks": {
+        "lexical": [
+          "explicit-intent",
+          "opening",
+          "loop"
+        ],
+        "vector": [
+          "explicit-intent",
+          "order",
+          "replay-value"
+        ],
+        "fusion": [
+          "explicit-intent",
+          "order",
+          "loop"
+        ],
+        "hybrid": [
+          "explicit-intent",
+          "order",
+          "loop"
+        ],
+        "flash": [
+          "explicit-intent"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "interaction",
+      "concern": "population",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "explicit-intent",
+        "alternatives": [
+          "order",
+          "loop",
+          "luck-attribution"
+        ]
+      }
+    },
+    {
+      "id": "h10",
+      "group": "paraphrase",
+      "gold": "text-condition",
+      "ranks": {
+        "lexical": [
+          "carried-cost",
+          "formation",
+          "power"
+        ],
+        "vector": [
+          "text-condition",
+          "replay-value",
+          "opening"
+        ],
+        "fusion": [
+          "text-condition",
+          "formation",
+          "power"
+        ],
+        "hybrid": [
+          "text-condition",
+          "formation",
+          "power"
+        ],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "text-condition",
+        "alternatives": [
+          "formation",
+          "power",
+          "opening"
+        ]
+      }
+    },
+    {
+      "id": "h11",
+      "group": "paraphrase",
+      "gold": "cooperation",
+      "ranks": {
+        "lexical": [
+          "luck-attribution",
+          "cooperation",
+          "loss-retry"
+        ],
+        "vector": [
+          "explicit-intent",
+          "cooperation",
+          "unlock"
+        ],
+        "fusion": [
+          "cooperation",
+          "luck-attribution",
+          "loss-retry"
+        ],
+        "hybrid": [
+          "cooperation",
+          "luck-attribution",
+          "loss-retry"
+        ],
+        "flash": [
+          "cooperation"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "outcome",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": [
+          "cooperation",
+          "luck-attribution",
+          "loss-retry"
+        ]
+      }
+    },
+    {
+      "id": "h12",
+      "group": "paraphrase",
+      "gold": "formation",
+      "ranks": {
+        "lexical": [
+          "formation",
+          "opening",
+          "power"
+        ],
+        "vector": [
+          "formation",
+          "opening",
+          "trim-or-skip"
+        ],
+        "fusion": [
+          "formation",
+          "opening",
+          "power"
+        ],
+        "hybrid": [
+          "formation",
+          "opening",
+          "power"
+        ],
+        "flash": [
+          "formation"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "condition",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "formation",
+        "alternatives": [
+          "opening",
+          "power",
+          "trim-or-skip"
+        ]
+      }
+    },
+    {
+      "id": "h13",
+      "group": "paraphrase",
+      "gold": "loss-retry",
+      "ranks": {
+        "lexical": [
+          "loss-retry",
+          "replay-value",
+          "pivot"
+        ],
+        "vector": [
+          "loss-retry",
+          "order",
+          "explicit-intent"
+        ],
+        "fusion": [
+          "loss-retry",
+          "replay-value",
+          "explicit-intent"
+        ],
+        "hybrid": [
+          "loss-retry",
+          "replay-value",
+          "explicit-intent"
+        ],
+        "flash": [
+          "loss-retry"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "loss-retry",
+        "alternatives": [
+          "replay-value",
+          "explicit-intent",
+          "trim-or-skip"
+        ]
+      }
+    },
+    {
+      "id": "h14",
+      "group": "paraphrase",
+      "gold": "unlock",
+      "ranks": {
+        "lexical": [
+          "replay-value",
+          "pivot",
+          "formation"
+        ],
+        "vector": [
+          "replay-value",
+          "pivot",
+          "loss-retry"
+        ],
+        "fusion": [
+          "replay-value",
+          "pivot",
+          "loss-retry"
+        ],
+        "hybrid": [
+          "replay-value",
+          "pivot",
+          "loss-retry"
+        ],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "replay-value",
+        "alternatives": [
+          "pivot",
+          "loss-retry",
+          "formation"
+        ]
+      }
+    },
+    {
+      "id": "h15",
+      "group": "paraphrase",
+      "gold": "pivot",
+      "ranks": {
+        "lexical": [
+          "pivot",
+          "carried-cost",
+          "formation"
+        ],
+        "vector": [
+          "pivot",
+          "trim-or-skip",
+          "explicit-intent"
+        ],
+        "fusion": [
+          "pivot",
+          "formation",
+          "replay-value"
+        ],
+        "hybrid": [
+          "pivot",
+          "formation",
+          "replay-value"
+        ],
+        "flash": [
+          "pivot"
+        ]
+      },
+      "invalid": "challenge",
+      "reader_view": "experience",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "pivot",
+        "alternatives": [
+          "formation",
+          "replay-value",
+          "loss-retry"
+        ]
+      }
+    },
+    {
+      "id": "h16",
+      "group": "paraphrase",
+      "gold": "replay-value",
+      "ranks": {
+        "lexical": [
+          "replay-value",
+          "formation",
+          "shop-offer"
+        ],
+        "vector": [
+          "replay-value",
+          "formation",
+          "pivot"
+        ],
+        "fusion": [
+          "replay-value",
+          "formation",
+          "pivot"
+        ],
+        "hybrid": [],
+        "flash": [
+          "replay-value"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": "measurement",
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "h17",
+      "group": "paraphrase",
+      "gold": "power",
+      "ranks": {
+        "lexical": [
+          "power",
+          "formation",
+          "trim-or-skip"
+        ],
+        "vector": [
+          "power",
+          "trim-or-skip",
+          "opening"
+        ],
+        "fusion": [
+          "power",
+          "trim-or-skip",
+          "formation"
+        ],
+        "hybrid": [],
+        "flash": [
+          "power"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "mechanic",
+      "concern": "alternative",
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "h18",
+      "group": "paraphrase",
+      "gold": "luck-attribution",
+      "ranks": {
+        "lexical": [
+          "luck-attribution",
+          "pivot",
+          "replay-value"
+        ],
+        "vector": [
+          "luck-attribution",
+          "trim-or-skip",
+          "explicit-intent"
+        ],
+        "fusion": [
+          "luck-attribution",
+          "replay-value",
+          "explicit-intent"
+        ],
+        "hybrid": [
+          "luck-attribution",
+          "replay-value",
+          "explicit-intent"
+        ],
+        "flash": [
+          "luck-attribution"
+        ]
+      },
+      "invalid": null,
+      "reader_view": "experience",
+      "concern": "measurement",
+      "has_cue": true,
+      "serving": {
+        "status": "plan",
+        "study": "luck-attribution",
+        "alternatives": [
+          "replay-value",
+          "explicit-intent",
+          "pivot"
+        ]
+      }
+    },
+    {
+      "id": "h19",
+      "group": "paraphrase",
+      "gold": "targeting",
+      "ranks": {
+        "lexical": [
+          "targeting",
+          "carried-cost",
+          "redraw-toll"
+        ],
+        "vector": [
+          "targeting",
+          "order",
+          "luck-attribution"
+        ],
+        "fusion": [
+          "targeting",
+          "carried-cost",
+          "redraw-toll"
+        ],
+        "hybrid": [],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "interaction",
+      "concern": null,
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n01",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [
+          "power"
+        ],
+        "vector": [
+          "trim-or-skip",
+          "order",
+          "opening"
+        ],
+        "fusion": [
+          "power",
+          "trim-or-skip",
+          "order"
+        ],
+        "hybrid": [],
+        "flash": []
+      },
+      "invalid": "route",
+      "reader_view": null,
+      "concern": null,
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n02",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [
+          "explicit-intent",
+          "luck-attribution",
+          "order"
+        ],
+        "vector": [
+          "explicit-intent",
+          "luck-attribution",
+          "replay-value"
+        ],
+        "fusion": [
+          "explicit-intent",
+          "luck-attribution",
+          "trim-or-skip"
+        ],
+        "hybrid": [
+          "explicit-intent",
+          "luck-attribution",
+          "trim-or-skip"
+        ],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "outcome",
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "uncovered",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n03",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [],
+        "vector": [
+          "text-condition",
+          "explicit-intent",
+          "formation"
+        ],
+        "fusion": [
+          "text-condition",
+          "explicit-intent",
+          "formation"
+        ],
+        "hybrid": [],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "interaction",
+      "concern": null,
+      "has_cue": false,
+      "serving": {
+        "status": "uncovered",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n04",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [
+          "shop-offer",
+          "explicit-intent",
+          "opening"
+        ],
+        "vector": [
+          "shop-offer",
+          "order",
+          "explicit-intent"
+        ],
+        "fusion": [
+          "shop-offer",
+          "explicit-intent",
+          "opening"
+        ],
+        "hybrid": [
+          "shop-offer",
+          "explicit-intent",
+          "opening"
+        ],
+        "flash": []
+      },
+      "invalid": "route",
+      "reader_view": null,
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "uncovered",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n05",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [
+          "power",
+          "redraw-toll",
+          "unlock"
+        ],
+        "vector": [
+          "paid-miss",
+          "redraw-toll",
+          "power"
+        ],
+        "fusion": [
+          "power",
+          "redraw-toll",
+          "unlock"
+        ],
+        "hybrid": [],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "interaction",
+      "concern": null,
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n06",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [
+          "cooperation"
+        ],
+        "vector": [
+          "explicit-intent",
+          "replay-value",
+          "loss-retry"
+        ],
+        "fusion": [
+          "cooperation",
+          "explicit-intent",
+          "replay-value"
+        ],
+        "hybrid": [],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "outcome",
+      "concern": null,
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n07",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [],
+        "vector": [
+          "trim-or-skip",
+          "carried-cost",
+          "paid-miss"
+        ],
+        "fusion": [
+          "trim-or-skip",
+          "carried-cost",
+          "paid-miss"
+        ],
+        "hybrid": [],
+        "flash": []
+      },
+      "invalid": null,
+      "reader_view": "outcome",
+      "concern": null,
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n08",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [
+          "formation",
+          "opening",
+          "trim-or-skip"
+        ],
+        "vector": [
+          "text-condition",
+          "shop-offer",
+          "formation"
+        ],
+        "fusion": [
+          "formation",
+          "opening",
+          "trim-or-skip"
+        ],
+        "hybrid": [],
+        "flash": []
+      },
+      "invalid": "route",
+      "reader_view": null,
+      "concern": null,
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n09",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [
+          "loss-retry",
+          "order",
+          "paid-miss"
+        ],
+        "vector": [
+          "opening",
+          "text-condition",
+          "targeting"
+        ],
+        "fusion": [
+          "loss-retry",
+          "order",
+          "paid-miss"
+        ],
+        "hybrid": [],
+        "flash": []
+      },
+      "invalid": "route",
+      "reader_view": null,
+      "concern": null,
+      "has_cue": false,
+      "serving": {
+        "status": "clarify",
+        "study": null,
+        "alternatives": []
+      }
+    },
+    {
+      "id": "n10",
+      "group": "outside",
+      "gold": null,
+      "ranks": {
+        "lexical": [
+          "cooperation",
+          "explicit-intent",
+          "formation"
+        ],
+        "vector": [
+          "order",
+          "trim-or-skip",
+          "explicit-intent"
+        ],
+        "fusion": [
+          "explicit-intent",
+          "order",
+          "trim-or-skip"
+        ],
+        "hybrid": [
+          "explicit-intent",
+          "order",
+          "trim-or-skip"
+        ],
+        "flash": []
+      },
+      "invalid": "route",
+      "reader_view": null,
+      "concern": null,
+      "has_cue": true,
+      "serving": {
+        "status": "uncovered",
+        "study": null,
+        "alternatives": []
+      }
+    }
+  ]
+}

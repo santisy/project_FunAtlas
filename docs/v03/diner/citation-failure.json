@@ -1,0 +1,102 @@
+{
+  "request": {
+    "question": "Should I guarantee an opening combo in a small deck so the player can choose between making progress and protecting their light, or leave the opening hand random?"
+  },
+  "source": {
+    "key": "grid-patch05-c",
+    "app": 2576200,
+    "game": "Into The Grid",
+    "kind": "change",
+    "statement": "When a player uses a Bootstrap Node, the next fight gains starting Clock and draw. A tool can also defer the benefit.",
+    "version": "0.3.7",
+    "limit": "Reducing first-turn variance is a stated intention that depends on the deck and costs."
+  },
+  "sessions": [
+    {
+      "type": "stdio",
+      "status": "invalid_answer_after_retry",
+      "receipts": [
+        {
+          "utc": "2026-12-15T09:31:32.101394+00:00",
+          "stage": "understand",
+          "input_sha256": "2ef87a349eacdb62ead77363a97bcb648edd55f83641c88b639871602506583c",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "prompt_tokens": 406,
+          "cache_hits": 256,
+          "completion_tokens": 99,
+          "ms": 818.097,
+          "finish": "stop"
+        },
+        {
+          "utc": "2026-12-15T09:31:33.068466+00:00",
+          "stage": "answer",
+          "input_sha256": "7c95cbc30bc7ddeda53567738782efbdc59aa5a0e3398988f4c278aa39ad9fad",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "prompt_tokens": 1689,
+          "cache_hits": 768,
+          "completion_tokens": 379,
+          "ms": 2298.996,
+          "finish": "stop"
+        },
+        {
+          "utc": "2026-12-15T09:31:35.382209+00:00",
+          "stage": "answer",
+          "input_sha256": "faf7261d789ba79b690903ec6f32e8fecc7e6a2de497844ecf686055cd13b524",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "prompt_tokens": 1762,
+          "cache_hits": 768,
+          "completion_tokens": 415,
+          "ms": 2544.831,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "type": "diagnostic_python_client",
+      "status": "invalid_answer_after_retry",
+      "receipts": [
+        {
+          "utc": "2026-12-15T09:32:17.816208+00:00",
+          "stage": "understand",
+          "input_sha256": "2ef87a349eacdb62ead77363a97bcb648edd55f83641c88b639871602506583c",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "prompt_tokens": 406,
+          "cache_hits": 256,
+          "completion_tokens": 104,
+          "ms": 1423.424,
+          "finish": "stop"
+        },
+        {
+          "utc": "2026-12-15T09:32:19.386292+00:00",
+          "stage": "answer",
+          "input_sha256": "5ef01b2d7d3b18657a7b3a09a2e8571b9231f6ae625e3ffc49a01eb8070f9f40",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "prompt_tokens": 1707,
+          "cache_hits": 768,
+          "completion_tokens": 388,
+          "ms": 2523.646,
+          "finish": "stop"
+        },
+        {
+          "utc": "2026-12-15T09:32:21.924625+00:00",
+          "stage": "answer",
+          "input_sha256": "8b8e1f97fa35af00b6c9429f9b6e9259cc4149b46f23750d1b4d99d5cc877964",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "prompt_tokens": 1780,
+          "cache_hits": 896,
+          "completion_tokens": 326,
+          "ms": 1938.206,
+          "finish": "stop"
+        }
+      ],
+      "observed_wrong_excerpt": "Reducing first-turn variance is a stated intention that depends on the deck and costs."
+    }
+  ],
+  "limit": "Only the diagnostic client recorded the rejected excerpt. The original stdio reply contained a validation error. The specific failing field of that first run was not logged."
+}

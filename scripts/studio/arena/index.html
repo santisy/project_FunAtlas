@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="@CSP@">
+<meta name="theme-color" content="#09151e">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%2308151d'/%3E%3Cpath d='M20 2Q22 18 36 20Q22 22 20 38Q18 22 4 20Q18 18 20 2Z' fill='%23ffdd93'/%3E%3C/svg%3E">
+<title>Wispwood · FunAtlas Playtest</title>
+<style>@STYLE@</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+      <path d="M18 1Q19 14 29 16Q19 18 18 31Q17 18 7 16Q17 14 18 1Z" fill="#ffe3a4"/>
+      <path d="M12 32C4 26 2 20 3 13M24 32C32 26 34 20 33 13" stroke="#b4dbcc" stroke-linecap="round" stroke-width="1.6"/>
+      <path d="M11 28Q12 22 6 20Q7 26 11 28M25 28Q24 22 30 20Q29 26 25 28M4 11Q10 10 12 4Q6 5 4 11M32 11Q26 10 24 4Q30 5 32 11" fill="#b4dbcc"/>
+    </svg>
+    <span>FunAtlas</span>
+    <small>Switch anytime. Both games keep your place.</small>
+  </div>
+  <nav role="tablist" aria-label="Switch games">
+    <button id="tab-A" role="tab" aria-selected="true" aria-controls="panel-A">Test A</button>
+    <button id="tab-B" role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-B">Test B</button>
+  </nav>
+  <button class="vote" id="open" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m5 8 5 5 9-9M20 11v8H4V5h7"/></svg>
+    <span>Vote &amp; reveal</span>
+  </button>
+</header>
+<main>
+  <div class="loading" role="status">Lighting the lanterns…</div>
+  <section role="tabpanel" id="panel-A" aria-labelledby="tab-A"><iframe title="Wispwood · Test A" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></section>
+  <section role="tabpanel" id="panel-B" aria-labelledby="tab-B" inert><iframe title="Wispwood · Test B" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></section>
+</main>
+<dialog aria-labelledby="heading" aria-describedby="explain">
+  <button id="close" aria-label="Close">×</button>
+  <div class="eyebrow">Wispwood &nbsp; ✦ &nbsp; Playtest</div>
+  <h1 id="heading"></h1>
+  <p id="explain"></p>
+  <section id="first" hidden>
+    <button class="primary" id="try-other">Play Test B</button>
+  </section>
+  <form id="ballot" hidden>
+    <fieldset aria-label="Your choice">
+      <label><input type="radio" name="choice" value="A" required>Test A</label>
+      <label><input type="radio" name="choice" value="B" required>Test B</label>
+      <label><input type="radio" name="choice" value="tie" required>Both equally</label>
+      <label><input type="radio" name="choice" value="neither" required>Neither</label>
+    </fieldset>
+    <label class="note" for="notes">What tipped the balance? <span>Optional</span></label>
+    <textarea id="notes" rows="2" maxlength="800" placeholder="A moment, a choice, or something that got in the way…"></textarea>
+    <button class="primary" type="submit" disabled>Confirm &amp; reveal</button>
+  </form>
+  <section id="result" hidden>
+    <div class="assignment" id="mapping"></div>
+    <p id="details"></p>
+    <button class="primary" id="download">Save result · JSON</button>
+  </section>
+  <small id="privacy">Your choice stays in this tab. Nothing is sent.</small>
+</dialog>
+<noscript>Enable JavaScript to play Wispwood.</noscript>
+<script type="application/json" id="pair">@PAYLOAD@</script>
+<script>@SHELL@</script>
+</body>
+</html>

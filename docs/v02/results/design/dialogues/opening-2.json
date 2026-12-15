@@ -1,0 +1,99 @@
+{
+  "request": {
+    "question": "For 10 cards, five drawn, three energy, two one-cost setup cards and two two-cost payoff cards, could a full hand still fail if order or earlier spending blocks the payoff?",
+    "new_project": false
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": {
+      "rule": "Setup and payoff both present and affordable in the opening hand",
+      "behavior": "Player plays the setup before the payoff and reserves energy for it",
+      "experience": "Feeling the combo is reliably available",
+      "alternative": "The player may spend energy on other cards first or draw the setup too late to use it"
+    },
+    "answer": "Yes. The supplied calculation gives 146 payable hands over 252 equally likely hands as a uniform baseline, but it only checks whether a pair is present and affordable at once. It does not model order or earlier spending. A hand with one setup and one payoff can still fail if the setup is played after the payoff is needed, or if energy is spent on other cards first. The count is a ceiling on success, not a guarantee.",
+    "revision": "Turn 1's guaranteed-combo proposal still stands as a proposal, but the calculation shows affordability alone does not secure the payoff.",
+    "references": [],
+    "experiment": {
+      "change": "Compare a fixed opening hand containing one setup and one payoff against the same hand with the setup placed last in draw order",
+      "observe": "Count how many of the first ten turns the payoff is actually played, with the number of turns as the denominator",
+      "reconsider": "If the payoff is played on the intended turn in nearly all cases regardless of order, the order concern is minor"
+    },
+    "question": "Does the player choose which cards to play each turn, or is play order fixed by the draw?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "Turn 2: unresolved whether a 10-card deck, 5-card hand, 3 energy, 2 one-cost setup cards and 2 two-cost payoff cards can still fail if draw order or earlier spending blocks the payoff. Turn 1 guarantee-opening-combo advice remains a proposal, not a confirmed rule; no playtest data yet.",
+    "sources": [],
+    "calculation": {
+      "spec": {
+        "sampling": "uniform_without_replacement",
+        "deck": 10,
+        "hand": 5,
+        "goal": "pair",
+        "a": 2,
+        "b": 2,
+        "flex": 0,
+        "cost_a": 1,
+        "cost_b": 2,
+        "cost_flex": 1,
+        "energy": 3,
+        "fixed": {
+          "a": 0,
+          "b": 0,
+          "flex": 0,
+          "other": 0
+        }
+      },
+      "equally_likely_hands": "252",
+      "available_hands": "146",
+      "payable_hands": "146",
+      "available": 0.5793650793650794,
+      "playable": 0.5793650793650794,
+      "blocked_by_cost": 0.0,
+      "missing": 0.42063492063492064,
+      "example_blocked": null,
+      "example_required_energy": null
+    },
+    "searches": [
+      "Turn 1: undecided whether to guarantee an opening combo in a small deck, letting the player choose between making progress and protecting their light, or keep the opening hand random. No playtest data yet; both options remain proposals. For 10 cards, five drawn, three energy, two one-cost setup cards and two two-cost payoff cards, could a full hand still fail if order or earlier spending blocks the payoff?",
+      "roguelike deckbuilder opening hand draw order energy spending blocks combo",
+      "deckbuilder setup card payoff card sequencing and energy budget",
+      "guaranteed opening hand versus random draw deckbuilder"
+    ],
+    "retrieved": [
+      "m1419510-1",
+      "hellcard-patch03-b",
+      "spire-en11-2",
+      "m4357130-1",
+      "griftlands-patch06-a",
+      "crypt-en18-3",
+      "train-patch04-f",
+      "bayou-en07-36",
+      "m3650350-1",
+      "banners-zh02-2"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "9aeda501d1c65a07dc19829117fde4c4a5ebefc0b46c18a1de0b870911584ba6",
+        "prompt_tokens": 582,
+        "completion_tokens": 147,
+        "cache_hits": 256,
+        "ms": 1023.811
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "b7f23255231112424ed71fc47246a711c616b0108e53562cb43fbf4ecf8b8dfc",
+        "prompt_tokens": 1580,
+        "completion_tokens": 300,
+        "cache_hits": 384,
+        "ms": 1731.109
+      }
+    ],
+    "source_correction": null
+  }
+}

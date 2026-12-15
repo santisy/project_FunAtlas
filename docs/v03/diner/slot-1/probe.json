@@ -1,0 +1,84 @@
+{
+  "description": "Serve the first shift, take the Lucky upgrade and offer the last card in the hand to the right customer with an empty ladle. Check both the preview and what actually changes in the bowl.",
+  "path": [
+    "l0",
+    "r2",
+    "l0",
+    "r0",
+    "l0",
+    "r3",
+    "lucky"
+  ],
+  "choices": [
+    "r4"
+  ],
+  "branches": {
+    "lucky": [
+      "r4"
+    ]
+  },
+  "seed": 733,
+  "draft": "d3335760c9fd38387397f0711d44b2db0c83aa79154d4f81ab87f4879fc06723",
+  "before": {
+    "stage": 2,
+    "turn": 8,
+    "plays": 6,
+    "progress": [
+      [],
+      []
+    ],
+    "hint": "Your first basic card can become free next shift.",
+    "choices": {
+      "r4": {
+        "label": "Give Lucky Scallion to Dot for one play. Adds Scallion for Dot. Makes the ladle wild.",
+        "text": "Dot +1"
+      }
+    },
+    "results": {
+      "lucky": {
+        "plays": 5,
+        "phase": "play",
+        "progress": [
+          [],
+          [
+            4
+          ]
+        ],
+        "ladle": "wild",
+        "served": 2
+      }
+    }
+  },
+  "final": "7670b7f134df8ff6e931a97242b99c5cc6abf43738a43e88345a0d8b5a5483b3",
+  "after": {
+    "stage": 2,
+    "turn": 8,
+    "plays": 6,
+    "progress": [
+      [],
+      []
+    ],
+    "hint": "Open with Lucky for a wild scoop now and on your next play.",
+    "choices": {
+      "r4": {
+        "label": "Give Lucky Scallion to Dot for one play. Adds Scallion, Broth for Dot. Makes the ladle wild.",
+        "text": "Dot +2"
+      }
+    },
+    "results": {
+      "lucky": {
+        "plays": 5,
+        "phase": "play",
+        "progress": [
+          [],
+          [
+            4,
+            1
+          ]
+        ],
+        "ladle": "wild",
+        "served": 2
+      }
+    }
+  }
+}

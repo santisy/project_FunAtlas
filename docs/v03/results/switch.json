@@ -1,0 +1,73 @@
+{
+  "contexts": [
+    {
+      "geometry": {
+        "width": 1366,
+        "height": 768,
+        "overflow": 0,
+        "unclipped": true,
+        "separate": true
+      },
+      "input": "click",
+      "vote": "A",
+      "isolated": true,
+      "preservedOnSwitch": true,
+      "exportChecked": true,
+      "restoredReveal": true,
+      "build": "c0bf0f4a4ac8feecc1e43321117ee5ec4d50252ee487889238112dbc063b6a48"
+    },
+    {
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "unclipped": true,
+        "separate": true
+      },
+      "input": "tap",
+      "vote": "B",
+      "isolated": true,
+      "preservedOnSwitch": true,
+      "exportChecked": true,
+      "restoredReveal": true,
+      "build": "c0bf0f4a4ac8feecc1e43321117ee5ec4d50252ee487889238112dbc063b6a48"
+    },
+    {
+      "geometry": {
+        "width": 320,
+        "height": 640,
+        "overflow": 0,
+        "unclipped": true,
+        "separate": true
+      },
+      "input": "tap",
+      "vote": "tie",
+      "isolated": true,
+      "preservedOnSwitch": true,
+      "exportChecked": true,
+      "restoredReveal": true,
+      "build": "c0bf0f4a4ac8feecc1e43321117ee5ec4d50252ee487889238112dbc063b6a48"
+    },
+    {
+      "geometry": {
+        "width": 1024,
+        "height": 768,
+        "overflow": 0,
+        "unclipped": true,
+        "separate": true
+      },
+      "input": "click",
+      "vote": "neither",
+      "isolated": true,
+      "preservedOnSwitch": true,
+      "exportChecked": true,
+      "restoredReveal": true,
+      "build": "c0bf0f4a4ac8feecc1e43321117ee5ec4d50252ee487889238112dbc063b6a48"
+    }
+  ],
+  "problems": [],
+  "chromium": "160.0.8195.19",
+  "passed": true,
+  "page_sha256": "cf413207929ed8084c7ad3f7f428be9d474582b079ccf87b1f9a8685a60a836a",
+  "suite_sha256": "800e56de832df7eaef2d8ce5717011a0df3c65cfc7baa6cb157874e0badfbdd1"
+}

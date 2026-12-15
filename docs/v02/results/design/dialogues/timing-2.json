@@ -1,0 +1,70 @@
+{
+  "request": {
+    "question": "We are touch only. Players must lift a finger to inspect the intent and releasing it currently commits the card. How does that change your advice?",
+    "new_project": false
+  },
+  "response": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Inspection is a tap or long-press that pins the intent readout independently of any drag.",
+      "behavior": "Player lifts finger to read intent, then starts a separate drag to commit.",
+      "experience": "Confidence that the number read is the number committed.",
+      "alternative": "Players may simply memorize intent values and never inspect."
+    },
+    "answer": "Touch release committing the card breaks the freeze-on-drag advice. Separate inspection from commitment: a long-press or tap on the intent opens a pinned readout that survives finger lift, and only a drag that ends on a valid target commits. Freezing intent during drag still holds, but the player must be able to read it before the drag begins.",
+    "revision": "Touch release now commits, so inspection must be decoupled from the drag gesture rather than relying on a frozen preview during drag.",
+    "references": [],
+    "experiment": {
+      "change": "Compare a build where intent pins on tap against one where intent only shows during drag.",
+      "observe": "Count how many committed cards were preceded by an inspection within the same turn, over total committed cards.",
+      "reconsider": "If players commit without inspecting in both builds, the pin is not the lever."
+    },
+    "question": "Does a tap on the enemy intent currently do anything, or is drag the only gesture that surfaces it?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "Touch-only roguelike deckbuilder. Unresolved UX decision: inspecting enemy intent requires lifting a finger, and releasing currently commits the card. Prior advice to freeze intent during drag is now complicated by touch release semantics. No game name, goals, quantities, or playtest data supplied.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Unresolved UX decision: whether an enemy intent preview should remain visible while dragging a card over a target, and what breaks if intent changes on hover. No game, goals, quantities, or playtest data supplied yet. We are touch only. Players must lift a finger to inspect the intent and releasing it currently commits the card. How does that change your advice?",
+      "touch drag release card commit cancel gesture deckbuilder",
+      "long press inspect enemy intent touch card game",
+      "hover preview versus tap hold confirm mobile card game"
+    ],
+    "retrieved": [
+      "tavern-patch01-b",
+      "m5035250-2",
+      "spire-en11-2",
+      "gordian-patch01-c",
+      "m3316960-1",
+      "grid-zh12-5",
+      "m2054770-1",
+      "hands-zh10-14",
+      "spire-patch02-e",
+      "m3157680-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "7af49b4f72ec353fc7c504363530596f84918be4e20798795ee40a461cdfe15b",
+        "prompt_tokens": 554,
+        "completion_tokens": 101,
+        "cache_hits": 256,
+        "ms": 750.2
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "7cc3020b9e6582fcc03cd9eb2ed402add1ad4e23ef3ab7db40aa23a2239a71dd",
+        "prompt_tokens": 1372,
+        "completion_tokens": 277,
+        "cache_hits": 384,
+        "ms": 2789.283
+      }
+    ],
+    "source_correction": null
+  }
+}

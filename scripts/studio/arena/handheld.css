@@ -1,0 +1,9 @@
+/* Applied unchanged to both viewer frames and both replays. */
+html, body, #game, #shop {overflow:clip !important}
+@media (max-aspect-ratio:6/5) {
+  /* Keep placement separate from the press animation so the deck stays under the pointer. */
+  button.deck[data-ui=deck] {translate:0 50%;transform:none}
+}
+@media (orientation:landscape) and (max-height:460px) {
+  button[data-action], .serve, .upgrade .row button {min-height:25px}
+}

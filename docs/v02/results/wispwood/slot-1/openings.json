@@ -1,0 +1,68 @@
+{
+  "seed": 733,
+  "horizon": "After the first End Turn",
+  "sequences": 43,
+  "outcomePairs": 19,
+  "frontier": [
+    {
+      "steps": 16,
+      "light": 16,
+      "example": [
+        "c3",
+        "c4",
+        "end"
+      ],
+      "count": 1
+    },
+    {
+      "steps": 14,
+      "light": 20,
+      "example": [
+        "c2",
+        "c3",
+        "c1",
+        "end"
+      ],
+      "count": 1
+    }
+  ],
+  "branches": [
+    {
+      "action": "end",
+      "sequences": 1,
+      "maxSteps": 0,
+      "maxLight": 16
+    },
+    {
+      "action": "c1",
+      "sequences": 9,
+      "maxSteps": 11,
+      "maxLight": 20
+    },
+    {
+      "action": "c2",
+      "sequences": 9,
+      "maxSteps": 14,
+      "maxLight": 20
+    },
+    {
+      "action": "c3",
+      "sequences": 11,
+      "maxSteps": 16,
+      "maxLight": 20
+    },
+    {
+      "action": "c4",
+      "sequences": 4,
+      "maxSteps": 11,
+      "maxLight": 20
+    },
+    {
+      "action": "c5",
+      "sequences": 9,
+      "maxSteps": 10,
+      "maxLight": 20
+    }
+  ],
+  "enumeration_sha256": "cfd70393efc2c4ca8984a58d7c824eba867f1108783b18a71a854dbc58cbe2cf"
+}

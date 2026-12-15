@@ -1,0 +1,70 @@
+{
+  "request": {
+    "question": "Should an enemy intent preview stay visible while I drag a card over a target? What might go wrong if the intent changes on hover?",
+    "new_project": true
+  },
+  "response": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Intent preview locks at drag start and stays on screen over the target",
+      "behavior": "Player reads incoming damage and card damage side by side before releasing",
+      "experience": "Confidence that the comparison they made is the one that resolves",
+      "alternative": "Players may ignore the preview entirely and just play cards by habit"
+    },
+    "answer": "Keep the intent preview visible and frozen while a card is dragged over a target. Changing it on hover makes the number the player is reading move under their eyes, so they cannot compare card damage to incoming damage at the moment of commitment. Freeze the preview at drag start and show any hover-triggered change as a separate, clearly marked line.",
+    "revision": null,
+    "references": [],
+    "experiment": {
+      "change": "In one build, freeze intent at drag start and render hover-triggered changes as a second labeled line",
+      "observe": "Count drags where the player releases within two seconds of hovering a target, over total drags, and note any release immediately after the preview value changed",
+      "reconsider": "If players routinely wait for the hover line before releasing, the frozen preview is not the value they act on"
+    },
+    "question": "Does any enemy intent in your game actually change as a result of hovering a card over it, or is that a hypothetical risk?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "Unresolved UX decision: whether an enemy intent preview should remain visible while dragging a card over a target, and what breaks if intent changes on hover. No game, goals, quantities, or playtest data supplied yet.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Should an enemy intent preview stay visible while I drag a card over a target? What might go wrong if the intent changes on hover?",
+      "enemy intent preview visibility during card targeting drag",
+      "targeting hover updates enemy intent mid-drag confusion",
+      "card targeting feedback readability roguelike deckbuilder"
+    ],
+    "retrieved": [
+      "m3302460-1",
+      "tavern-patch01-b",
+      "gordian-patch01-c",
+      "grid-zh12-5",
+      "spire-en11-2",
+      "m5035250-2",
+      "tavern-patch01-c",
+      "spire2-patch03-d",
+      "m3157680-1",
+      "vault-patch03-h"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6d88574cb02e2c0dd980e6765d9a2d04abbb7957cafa8bc8620e56be14c3c89b",
+        "prompt_tokens": 403,
+        "completion_tokens": 90,
+        "cache_hits": 256,
+        "ms": 701.61
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "2499bb9661bdd9b4bdf41530bfaa0c25942ada495fb921d8f652bf41765c2988",
+        "prompt_tokens": 1252,
+        "completion_tokens": 271,
+        "cache_hits": 384,
+        "ms": 1648.79
+      }
+    ],
+    "source_correction": null
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "request": {
+    "question": "My player lacks chips for an insurance card. How is that different? Find a published precedent for that failure and say what it does not establish.",
+    "new_project": false
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "They differ in what fails. In Dungeons & Degenerate Gamblers v1.2.2, lacking chips for Insurance Card is a purchase restriction: the card cannot incur debt, and neither card nor chips are consumed. Chrono Ark 1.0.14 is a compensation case: the ticket was spent and awarded no item, so gold is refunded. The precedent does not establish whether your shortfall should block the purchase, allow debt, or refund anything, nor whether it was a bug fix or design choice.",
+    "revision": "Held: the chip shortfall is a purchase restriction, not a compensation case, so the Chrono Ark refund does not transfer.",
+    "references": [
+      {
+        "key": "tavern-patch01-b",
+        "excerpt": "the card cannot incur debt",
+        "connection": "Closest published precedent for a chip shortfall: it blocks the purchase and consumes nothing. Limit: other payment paths may differ."
+      },
+      {
+        "key": "chrono-patch05-b",
+        "excerpt": "the game refunds the gold",
+        "connection": "Compensation after a spent ticket yields nothing. Limit: it does not cover a purchase that never completed."
+      }
+    ],
+    "experiment": null,
+    "question": "When your player lacks chips for the Insurance Card, is the card simply unplayable, or can it be played into debt or a failed purchase?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "User asks how a player lacking chips for an insurance card differs from Chrono Ark's DLC Special Ticket refund. Prior note: Chrono Ark 1.0.14 refunds gold when a DLC Special Ticket awards no item; this does not establish whether it was a bug fix, compensation rule, or design change, nor cover unwanted items. No game design goal, playtest note, or quantities supplied. Unresolved: whether the chip shortfall is a failure state, a purchase restriction, or a compensation case.",
+    "sources": [
+      {
+        "key": "tavern-patch01-b",
+        "app": 2400510,
+        "game": "Dungeons & Degenerate Gamblers",
+        "kind": "change",
+        "statement": "When a player lacks the chips for Insurance Card, the card cannot incur debt. Neither a card nor chips are consumed on failure.",
+        "version": "v1.2.2",
+        "limit": "Other payment paths may behave differently."
+      },
+      {
+        "key": "chrono-patch05-b",
+        "app": 1188930,
+        "game": "Chrono Ark",
+        "kind": "change",
+        "statement": "When DLC Special Ticket awards no item, the game refunds the gold.",
+        "version": "1.0.14",
+        "limit": "Receiving an unwanted item is a separate outcome."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "User asks how Chrono Ark handled a DLC Special Ticket granting no item, wanting the exact change and version. No game design goal or playtest note given yet; the unresolved decision is whether to treat this as a bug fix, a compensation rule My player lacks chips for an insurance card. How is that different? Find a published precedent for that failure and say what it does not establish.",
+      "roguelike deckbuilder insufficient currency cannot buy insurance card failure state",
+      "deckbuilder shop purchase blocked by lack of currency versus refund on empty reward",
+      "roguelike card game insurance mechanic cost and currency shortfall"
+    ],
+    "retrieved": [
+      "tavern-patch01-b",
+      "chrono-patch05-b",
+      "pirates-patch02-b",
+      "spire-en11-2",
+      "m4248080-2",
+      "m5432450-1",
+      "roguebook-zh15-4",
+      "bayou-patch03-b",
+      "hands-patch04-g",
+      "pirates-zh06-2"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d1db8fd26d7bee1a9d87d220610c99fe701682f19b867317fad3c6fbb765b4c1",
+        "prompt_tokens": 565,
+        "completion_tokens": 162,
+        "cache_hits": 256,
+        "ms": 941.244
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "26ce38f6db8f89858e25417cf8c5c7c45be821b2c34034f109b2ccdac59f989f",
+        "prompt_tokens": 1431,
+        "completion_tokens": 283,
+        "cache_hits": 384,
+        "ms": 1370.774
+      },
+      {
+        "stage": "check",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "c0c312fc8119c48408bffd60e6cf77380938de276d3bf3e4e8707a63cbc87ae0",
+        "prompt_tokens": 572,
+        "completion_tokens": 10,
+        "cache_hits": 0,
+        "ms": 444.619
+      }
+    ],
+    "source_correction": null
+  }
+}

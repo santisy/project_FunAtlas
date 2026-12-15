@@ -1,0 +1,1180 @@
+{
+  "questions_sha256": "433c8c5e664e056db41e4035435147b5e2e71dc5218be9e8a65e9ba434cfdf74",
+  "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+  "summary": {
+    "lexical": {
+      "n": 20,
+      "hit1": 11,
+      "hit5": 17,
+      "hit10": 17,
+      "mrr10": 0.66
+    },
+    "vector": {
+      "n": 20,
+      "hit1": 17,
+      "hit5": 19,
+      "hit10": 20,
+      "mrr10": 0.905
+    },
+    "fusion": {
+      "n": 20,
+      "hit1": 16,
+      "hit5": 18,
+      "hit10": 18,
+      "mrr10": 0.8417
+    },
+    "fusion_with_affinity": {
+      "n": 20,
+      "hit1": 15,
+      "hit5": 18,
+      "hit10": 19,
+      "mrr10": 0.8042
+    }
+  },
+  "rows": [
+    {
+      "family": "agency",
+      "key": "hungry-patch04-v3-04",
+      "question": "When a player backs out of replacing a seasoning, how far should the menu rewind?",
+      "rankings": {
+        "lexical": [
+          "hungry-patch04-v3-04",
+          "griftlands-patch06-a",
+          "hungry-patch02-v3-03",
+          "m1638390-1",
+          "m1732090-1",
+          "m2223420-1",
+          "m2372240-1",
+          "m2793020-1",
+          "m4906610-1",
+          "m698640-1"
+        ],
+        "vector": [
+          "hungry-patch04-v3-04",
+          "m2789810-1",
+          "m2372240-1",
+          "m2940990-1",
+          "m2992190-1",
+          "hungry-patch02-v3-03",
+          "roguebook-patch01-c",
+          "sushiamo-patch02-v3-00",
+          "m3878980-1",
+          "m4906610-1"
+        ],
+        "fusion": [
+          "hungry-patch04-v3-04",
+          "m2372240-1",
+          "roguebook-patch01-c",
+          "m4906610-1",
+          "griftlands-patch06-a",
+          "hungry-patch02-v3-03",
+          "m2789810-1",
+          "m1638390-1",
+          "m1732090-1",
+          "grid-zh12-5"
+        ],
+        "fusion_with_affinity": [
+          "hungry-patch04-v3-04",
+          "m2372240-1",
+          "roguebook-patch01-c",
+          "m4906610-1",
+          "griftlands-patch06-a",
+          "hungry-patch02-v3-03",
+          "m2789810-1",
+          "m1638390-1",
+          "m1732090-1",
+          "grid-zh12-5"
+        ]
+      }
+    },
+    {
+      "family": "agency",
+      "key": "grid-patch04-v3-02",
+      "question": "Was any gate disallowed in a starting layout to avoid a blocked opening?",
+      "rankings": {
+        "lexical": [
+          "cobalt-patch01-b",
+          "balatro-patch06-v3-27",
+          "dice-patch02-a",
+          "grid-patch04-v3-02",
+          "dice-patch05-v3-05",
+          "grid-patch05-b",
+          "grid-patch05-c",
+          "m3641420-1",
+          "omelet-patch07-v3-04",
+          "omelet-patch07-v3-05"
+        ],
+        "vector": [
+          "grid-patch04-v3-02",
+          "dice-patch05-v3-05",
+          "m1201540-1",
+          "sushiamo-patch01-v3-08",
+          "crypt-en01-3",
+          "m5035250-1",
+          "vault-patch02-v3-07",
+          "m4939440-1",
+          "m3641420-1",
+          "cobalt-patch03-v3-09"
+        ],
+        "fusion": [
+          "grid-patch04-v3-02",
+          "dice-patch05-v3-05",
+          "balatro-patch06-v3-27",
+          "m3641420-1",
+          "sushiamo-patch01-v3-08",
+          "cobalt-patch01-b",
+          "crypt-en01-3",
+          "m1201540-1",
+          "alina-patch06-b",
+          "grid-patch05-c"
+        ],
+        "fusion_with_affinity": [
+          "grid-patch04-v3-02",
+          "dice-patch05-v3-05",
+          "balatro-patch06-v3-27",
+          "m3641420-1",
+          "sushiamo-patch01-v3-08",
+          "cobalt-patch01-b",
+          "crypt-en01-3",
+          "m1201540-1",
+          "alina-patch06-b",
+          "grid-patch05-c"
+        ]
+      }
+    },
+    {
+      "family": "agency",
+      "key": "sushiamo-patch05-v3-15",
+      "question": "Can a player redraw the boss once without paying and then face a fee?",
+      "rankings": {
+        "lexical": [
+          "m3947390-1",
+          "m4881390-1",
+          "balatro-patch02-i",
+          "bayou-patch03-b",
+          "chrono-en05-4",
+          "m1102190-2",
+          "m1727590-1",
+          "m2400510-2",
+          "m2650340-1",
+          "m2738210-1"
+        ],
+        "vector": [
+          "sushiamo-patch05-v3-15",
+          "m4881390-1",
+          "m4955350-2",
+          "pirates-patch04-a",
+          "bayou-patch03-b",
+          "m646570-2",
+          "vault-patch02-v3-07",
+          "m2600970-1",
+          "vault-patch06-v3-04",
+          "spire-patch08-v3-13"
+        ],
+        "fusion": [
+          "m4881390-1",
+          "bayou-patch03-b",
+          "sushiamo-patch05-v3-15",
+          "m4955350-2",
+          "chrono-en05-4",
+          "balatro-patch02-i",
+          "m3947390-1",
+          "m3963830-2",
+          "pirates-patch04-a",
+          "vault-patch02-v3-07"
+        ],
+        "fusion_with_affinity": [
+          "m4881390-1",
+          "bayou-patch03-b",
+          "sushiamo-patch05-v3-15",
+          "m4955350-2",
+          "chrono-en05-4",
+          "balatro-patch02-i",
+          "m3947390-1",
+          "m3963830-2",
+          "pirates-patch04-a",
+          "vault-patch02-v3-07"
+        ]
+      }
+    },
+    {
+      "family": "agency",
+      "key": "wildfrost-patch08-v3-01",
+      "question": "What changes if I pick a faction before seeing a few possible leaders?",
+      "rankings": {
+        "lexical": [
+          "m1314770-1",
+          "m4838130-1",
+          "astrea-patch08-c",
+          "backpack-patch01-v3-09",
+          "balatro-patch02-v3-04",
+          "battles-patch03-v3-24",
+          "cobalt-en13-5",
+          "dice-patch08-v3-28",
+          "dice-zh13-3",
+          "grid-zh12-5"
+        ],
+        "vector": [
+          "m5125720-1",
+          "m1314770-1",
+          "m2886470-1",
+          "m4596180-1",
+          "m4838130-1",
+          "m5351930-1",
+          "m1811990-1",
+          "m3911490-1",
+          "m5150160-1",
+          "wildfrost-patch08-v3-01"
+        ],
+        "fusion": [
+          "m1314770-1",
+          "m4838130-1",
+          "astrea-patch08-c",
+          "backpack-patch01-v3-09",
+          "cobalt-en13-5",
+          "m1811990-1",
+          "balatro-patch02-v3-04",
+          "dice-zh13-3",
+          "m5125720-1",
+          "battles-patch03-v3-24"
+        ],
+        "fusion_with_affinity": [
+          "m1314770-1",
+          "m4838130-1",
+          "astrea-patch08-c",
+          "backpack-patch01-v3-09",
+          "cobalt-en13-5",
+          "m1811990-1",
+          "balatro-patch02-v3-04",
+          "dice-zh13-3",
+          "m5125720-1",
+          "battles-patch03-v3-24"
+        ]
+      }
+    },
+    {
+      "family": "cooking",
+      "key": "sushi-patch04-v3-00",
+      "question": "How can a recipe bonus scale differently from what I paid to improve one ingredient?",
+      "rankings": {
+        "lexical": [
+          "hungry-en11-v3-30",
+          "sushi-patch04-v3-00",
+          "sushiamo-patch02-v3-11",
+          "sushiamo-patch07-v3-24",
+          "hungry-patch05-v3-08",
+          "omelet-en17-v3-30",
+          "omelet-patch07-v3-25",
+          "sushi-en03-v3-15",
+          "sushiamo-patch02-v3-00",
+          "sushiamo-patch06-v3-22"
+        ],
+        "vector": [
+          "sushiamo-patch07-v3-24",
+          "sushi-patch04-v3-00",
+          "m5152280-1",
+          "omelet-patch08-v3-27",
+          "omelet-en17-v3-30",
+          "hungry-patch02-v3-15",
+          "sushiamo-patch02-v3-11",
+          "hungry-en11-v3-30",
+          "m2967670-1",
+          "sushiamo-patch06-v3-23"
+        ],
+        "fusion": [
+          "sushi-patch04-v3-00",
+          "hungry-en11-v3-30",
+          "sushiamo-patch07-v3-24",
+          "omelet-en17-v3-30",
+          "m5152280-1",
+          "sushiamo-patch02-v3-11",
+          "m5161560-1",
+          "backpack-en12-v3-16",
+          "m5351930-1",
+          "hungry-patch02-v3-03"
+        ],
+        "fusion_with_affinity": [
+          "sushi-patch04-v3-00",
+          "hungry-en11-v3-30",
+          "sushiamo-patch07-v3-24",
+          "omelet-en17-v3-30",
+          "sushiamo-patch02-v3-11",
+          "m5161560-1",
+          "hungry-patch02-v3-03",
+          "sushiamo-patch02-v3-00",
+          "sushi-en03-v3-15",
+          "m5152280-1"
+        ]
+      }
+    },
+    {
+      "family": "cooking",
+      "key": "sushi-patch07-v3-12",
+      "question": "Could a waiting guest be served a beverage ahead of their order?",
+      "rankings": {
+        "lexical": [
+          "cobalt-patch03-v3-00",
+          "sushi-patch04-v3-08",
+          "chrono-zh10-2",
+          "alina-patch06-b",
+          "backdraft-patch02-b",
+          "backpack-patch01-v3-01",
+          "balatro-patch06-v3-27",
+          "battles-patch08-v3-06",
+          "hungry-patch02-v3-17",
+          "hungry-patch05-v3-09"
+        ],
+        "vector": [
+          "sushi-patch07-v3-12",
+          "sushi-patch04-v3-08",
+          "m2013080-1",
+          "chrono-zh10-2",
+          "m5432450-1",
+          "omelet-patch07-v3-05",
+          "vault-patch01-v3-27",
+          "m5345800-1",
+          "m5155640-1",
+          "m2372240-1"
+        ],
+        "fusion": [
+          "sushi-patch04-v3-08",
+          "chrono-zh10-2",
+          "cobalt-patch03-v3-00",
+          "m2372240-1",
+          "alina-patch06-b",
+          "m2013080-1",
+          "backdraft-patch02-b",
+          "backpack-patch01-v3-01",
+          "m5432450-1",
+          "balatro-patch06-v3-27"
+        ],
+        "fusion_with_affinity": [
+          "sushi-patch04-v3-08",
+          "chrono-zh10-2",
+          "m5432450-1",
+          "sushi-patch07-v3-12",
+          "cobalt-patch03-v3-00",
+          "m4296270-1",
+          "pirates-zh09-1",
+          "m2372240-1",
+          "alina-patch06-b",
+          "backdraft-patch02-b"
+        ]
+      }
+    },
+    {
+      "family": "cooking",
+      "key": "omelet-patch07-v3-25",
+      "question": "What could go wrong when pushing several ingredients off a conveyor?",
+      "rankings": {
+        "lexical": [
+          "omelet-patch07-v3-25",
+          "hungry-en11-v3-30",
+          "sushi-patch04-v3-00",
+          "sushiamo-patch02-v3-11",
+          "sushiamo-patch06-v3-22",
+          "sushiamo-patch07-v3-24",
+          "hungry-patch02-v3-03",
+          "hungry-patch05-v3-08",
+          "m3210490-1",
+          "m3330210-1"
+        ],
+        "vector": [
+          "omelet-patch07-v3-25",
+          "m3330210-1",
+          "hungry-patch02-v3-03",
+          "m3878980-1",
+          "spire-en11-2",
+          "m5541950-1",
+          "m3308190-1",
+          "m5328810-1",
+          "m3048840-1",
+          "m4487360-1"
+        ],
+        "fusion": [
+          "omelet-patch07-v3-25",
+          "hungry-en11-v3-30",
+          "m3330210-1",
+          "sushi-patch04-v3-00",
+          "hungry-patch02-v3-03",
+          "spire-en11-2",
+          "sushiamo-patch02-v3-11",
+          "m3878980-1",
+          "m5541950-1",
+          "pirates-zh09-1"
+        ],
+        "fusion_with_affinity": [
+          "omelet-patch07-v3-25",
+          "hungry-en11-v3-30",
+          "m3330210-1",
+          "sushi-patch04-v3-00",
+          "hungry-patch02-v3-03",
+          "sushiamo-patch02-v3-11",
+          "m5006690-1",
+          "sushiamo-patch06-v3-22",
+          "m5161560-1",
+          "m5345800-1"
+        ]
+      }
+    },
+    {
+      "family": "cooking",
+      "key": "hungry-patch02-v3-15",
+      "question": "In what order should a craving bonus and a doubling effect apply to copied meals?",
+      "rankings": {
+        "lexical": [
+          "hungry-patch02-v3-15",
+          "backdraft-patch02-b",
+          "cobalt-patch03-v3-00",
+          "hungry-patch02-v3-17",
+          "vault-patch01-v3-06",
+          "vault-patch03-f",
+          "alina-patch06-b",
+          "backpack-patch01-v3-01",
+          "battles-patch08-v3-06",
+          "dice-patch02-a"
+        ],
+        "vector": [
+          "hungry-patch02-v3-15",
+          "m5152280-1",
+          "m3500680-2",
+          "hungry-patch05-v3-08",
+          "m2356780-1",
+          "m5125720-1",
+          "m3048840-1",
+          "m3509380-1",
+          "omelet-patch07-v3-19",
+          "sushi-patch03-v3-27"
+        ],
+        "fusion": [
+          "hungry-patch02-v3-15",
+          "backdraft-patch02-b",
+          "cobalt-patch03-v3-00",
+          "m5152280-1",
+          "m3500680-2",
+          "sushiamo-patch02-v3-11",
+          "vault-patch01-v3-06",
+          "m2356780-1",
+          "alina-patch06-b",
+          "m5125720-1"
+        ],
+        "fusion_with_affinity": [
+          "sushiamo-patch02-v3-11",
+          "hungry-patch05-v3-08",
+          "hungry-patch02-v3-15",
+          "sushi-patch04-v3-00",
+          "m5161560-1",
+          "backdraft-patch02-b",
+          "m5152280-1",
+          "cobalt-patch03-v3-00",
+          "m4329970-1",
+          "m3500680-2"
+        ]
+      }
+    },
+    {
+      "family": "communication",
+      "key": "sushiamo-patch02-v3-00",
+      "question": "Did rounding a recipe score make a threshold look reached when it was still just short?",
+      "rankings": {
+        "lexical": [
+          "sushiamo-patch02-v3-11",
+          "hungry-en11-v3-30",
+          "m3820810-1",
+          "sushiamo-patch02-v3-00",
+          "balatro-patch02-v3-03",
+          "m3963830-2",
+          "m4718270-1",
+          "m5150160-1",
+          "m5343970-1",
+          "omelet-patch07-v3-04"
+        ],
+        "vector": [
+          "hungry-en11-v3-30",
+          "sushiamo-patch02-v3-00",
+          "omelet-patch07-v3-05",
+          "omelet-patch08-v3-27",
+          "vault-patch02-v3-07",
+          "omelet-patch07-v3-04",
+          "sushiamo-patch02-v3-11",
+          "omelet-patch07-v3-19",
+          "m4118910-1",
+          "m4225280-2"
+        ],
+        "fusion": [
+          "hungry-en11-v3-30",
+          "sushiamo-patch02-v3-00",
+          "omelet-patch07-v3-05",
+          "m3820810-1",
+          "m4718270-1",
+          "sushiamo-patch02-v3-11",
+          "balatro-patch02-v3-03",
+          "omelet-patch07-v3-04",
+          "m3963830-2",
+          "ranch-patch06-v3-03"
+        ],
+        "fusion_with_affinity": [
+          "sushiamo-patch02-v3-11",
+          "hungry-en11-v3-30",
+          "m3820810-1",
+          "omelet-patch07-v3-19",
+          "m4718270-1",
+          "sushiamo-patch02-v3-00",
+          "balatro-patch02-v3-03",
+          "ranch-patch06-v3-03",
+          "m3963830-2",
+          "m5150160-1"
+        ]
+      }
+    },
+    {
+      "family": "communication",
+      "key": "spire-patch08-v3-15",
+      "question": "How could I show a single-use relic has already been spent?",
+      "rankings": {
+        "lexical": [
+          "m5396100-1",
+          "spire-patch08-v3-15",
+          "m4596180-1",
+          "ring-patch04-b",
+          "backpack-patch01-v3-01",
+          "balatro-patch06-v3-27",
+          "chrono-patch05-a",
+          "chrono-zh12-1",
+          "dice-patch06-v3-06",
+          "grid-patch05-b"
+        ],
+        "vector": [
+          "spire-patch08-v3-15",
+          "m646570-2",
+          "m5152280-1",
+          "m4529660-1",
+          "m4267480-1",
+          "m4596180-1",
+          "m5285090-1",
+          "m4906610-1",
+          "m2853180-1",
+          "m2797650-1"
+        ],
+        "fusion": [
+          "spire-patch08-v3-15",
+          "m4596180-1",
+          "m5396100-1",
+          "ring-patch04-b",
+          "chrono-zh12-1",
+          "backpack-patch01-v3-01",
+          "m5152280-1",
+          "balatro-patch06-v3-27",
+          "grid-zh13-14",
+          "m4529660-1"
+        ],
+        "fusion_with_affinity": [
+          "spire-patch08-v3-15",
+          "m4596180-1",
+          "m5396100-1",
+          "ring-patch04-b",
+          "chrono-zh12-1",
+          "backpack-patch01-v3-01",
+          "m5152280-1",
+          "balatro-patch06-v3-27",
+          "grid-zh13-14",
+          "m4529660-1"
+        ]
+      }
+    },
+    {
+      "family": "communication",
+      "key": "vault-patch02-v3-13",
+      "question": "Did a tooltip clarify whether extra draws beyond the fifth all count?",
+      "rankings": {
+        "lexical": [
+          "vault-patch02-v3-13",
+          "cobalt-patch05-v3-12",
+          "pirates-patch04-a",
+          "train-patch04-f",
+          "bayou-en07-36",
+          "cobalt-patch02-v3-26",
+          "m2656490-1",
+          "m4955350-2",
+          "starvaders-patch08-v3-02",
+          "vault-patch02-v3-07"
+        ],
+        "vector": [
+          "vault-patch02-v3-13",
+          "vault-patch02-v3-07",
+          "bayou-en07-36",
+          "m4366080-1",
+          "cobalt-patch02-v3-26",
+          "m2656490-1",
+          "cobalt-patch05-v3-12",
+          "sushiamo-patch02-v3-00",
+          "obelisk-patch05-b",
+          "pirates-patch04-a"
+        ],
+        "fusion": [
+          "vault-patch02-v3-13",
+          "bayou-en07-36",
+          "cobalt-patch05-v3-12",
+          "pirates-patch04-a",
+          "m2656490-1",
+          "backdraft-en07-4",
+          "balatro-patch02-v3-03",
+          "m4955350-2",
+          "vault-patch02-v3-07",
+          "cobalt-patch02-v3-26"
+        ],
+        "fusion_with_affinity": [
+          "vault-patch02-v3-13",
+          "bayou-en07-36",
+          "cobalt-patch05-v3-12",
+          "sushiamo-patch02-v3-00",
+          "m2656490-1",
+          "pirates-patch04-a",
+          "backdraft-en07-4",
+          "m1102190-2",
+          "balatro-patch02-v3-03",
+          "m4955350-2"
+        ]
+      }
+    },
+    {
+      "family": "communication",
+      "key": "starvaders-patch08-v3-12",
+      "question": "What if a discount makes a card free but its zero-cost synergy fails?",
+      "rankings": {
+        "lexical": [
+          "starvaders-patch08-v3-12",
+          "m2054770-1",
+          "m2924580-1",
+          "m3157680-1",
+          "m5035250-2",
+          "m801210-1",
+          "spire-patch08-v3-13",
+          "tavern-patch01-b",
+          "wildfrost-patch01-d",
+          "balatro-patch02-v3-03"
+        ],
+        "vector": [
+          "starvaders-patch08-v3-12",
+          "m2991450-1",
+          "m3835670-1",
+          "m2181950-1",
+          "wildfrost-patch01-d",
+          "tavern-patch01-a",
+          "m2476640-1",
+          "spire-en11-2",
+          "spire-patch08-v3-13",
+          "m5359260-1"
+        ],
+        "fusion": [
+          "starvaders-patch08-v3-12",
+          "wildfrost-patch01-d",
+          "m2924580-1",
+          "spire-patch08-v3-13",
+          "m2181950-1",
+          "tavern-patch01-b",
+          "m2054770-1",
+          "m1380650-1",
+          "cobalt-en13-5",
+          "m2991450-1"
+        ],
+        "fusion_with_affinity": [
+          "starvaders-patch08-v3-12",
+          "wildfrost-patch01-d",
+          "m2924580-1",
+          "spire-patch08-v3-13",
+          "m2181950-1",
+          "tavern-patch01-b",
+          "m2054770-1",
+          "m1380650-1",
+          "cobalt-en13-5",
+          "m2991450-1"
+        ]
+      }
+    },
+    {
+      "family": "triggers",
+      "key": "train-patch04-v3-18",
+      "question": "Which effect switched from a single activation each turn to firing on every blight card?",
+      "rankings": {
+        "lexical": [
+          "m2054770-1",
+          "m2924580-1",
+          "spire-patch02-e",
+          "spire-patch02-f",
+          "train-patch04-v3-18",
+          "backpack-patch01-v3-01",
+          "hungry-en03-v3-10",
+          "m1102190-1",
+          "m2991450-1",
+          "m3157680-1"
+        ],
+        "vector": [
+          "train-patch04-v3-18",
+          "m2924580-1",
+          "m3369700-1",
+          "m1231940-1",
+          "m3650350-1",
+          "m2714910-1",
+          "m2054770-1",
+          "m3719450-1",
+          "m4945980-1",
+          "m3911490-1"
+        ],
+        "fusion": [
+          "train-patch04-v3-18",
+          "m2924580-1",
+          "m2054770-1",
+          "hungry-en03-v3-10",
+          "backpack-patch01-v3-01",
+          "spire-patch02-e",
+          "vault-patch01-v3-06",
+          "m5573060-1",
+          "spire2-patch03-d",
+          "m3369700-1"
+        ],
+        "fusion_with_affinity": [
+          "train-patch04-v3-18",
+          "m2924580-1",
+          "backpack-patch01-v3-01",
+          "spire-patch02-e",
+          "vault-patch01-v3-06",
+          "spire2-patch03-d",
+          "m2054770-1",
+          "hungry-en03-v3-10",
+          "m3719450-1",
+          "spire-patch02-f"
+        ]
+      }
+    },
+    {
+      "family": "triggers",
+      "key": "wildfrost-patch08-v3-18",
+      "question": "Where should an attacking ally stand to activate a row-specific effect?",
+      "rankings": {
+        "lexical": [
+          "wildfrost-patch08-v3-18",
+          "backpack-patch01-v3-01",
+          "starvaders-patch04-c",
+          "backdraft-patch02-b",
+          "hungry-patch02-v3-17",
+          "m2223420-1",
+          "m2924580-1",
+          "roguebook-patch01-a",
+          "spire2-patch03-d",
+          "sushiamo-patch02-v3-11"
+        ],
+        "vector": [
+          "wildfrost-patch08-v3-18",
+          "m4945980-1",
+          "m1076200-2",
+          "m3284290-1",
+          "m4291760-1",
+          "m3636060-1",
+          "m2095290-1",
+          "m4719460-1",
+          "m5178000-1",
+          "m4515500-2"
+        ],
+        "fusion": [
+          "wildfrost-patch08-v3-18",
+          "backpack-patch01-v3-01",
+          "m2223420-1",
+          "m2924580-1",
+          "starvaders-patch04-c",
+          "backdraft-patch02-b",
+          "m4945980-1",
+          "hungry-patch02-v3-17",
+          "m1076200-2",
+          "m3284290-1"
+        ],
+        "fusion_with_affinity": [
+          "wildfrost-patch08-v3-18",
+          "backpack-patch01-v3-01",
+          "m2924580-1",
+          "starvaders-patch04-c",
+          "m4945980-1",
+          "backdraft-patch02-b",
+          "hungry-patch02-v3-17",
+          "roguebook-patch01-a",
+          "spire2-patch03-d",
+          "m4515500-2"
+        ]
+      }
+    },
+    {
+      "family": "triggers",
+      "key": "cobalt-patch05-v3-12",
+      "question": "Find a card where getting one more draw trades away future uses through exhaust.",
+      "rankings": {
+        "lexical": [
+          "cobalt-patch05-v3-12",
+          "pirates-patch04-a",
+          "starvaders-patch08-v3-02",
+          "m1476400-1",
+          "m1540740-1",
+          "m2054770-1",
+          "m3157680-1",
+          "m3833300-1",
+          "m4246340-1",
+          "m4966990-1"
+        ],
+        "vector": [
+          "cobalt-patch05-v3-12",
+          "m5035250-2",
+          "m5401450-1",
+          "m5308770-1",
+          "m3719450-1",
+          "m2714910-1",
+          "m4366080-1",
+          "m1135810-1",
+          "m5367960-1",
+          "m1217110-1"
+        ],
+        "fusion": [
+          "cobalt-patch05-v3-12",
+          "m5035250-2",
+          "pirates-patch04-a",
+          "starvaders-patch08-v3-02",
+          "m4966990-1",
+          "m1476400-1",
+          "m5401450-1",
+          "m1540740-1",
+          "train2-zh14-2",
+          "m5308770-1"
+        ],
+        "fusion_with_affinity": [
+          "cobalt-patch05-v3-12",
+          "m5035250-2",
+          "pirates-patch04-a",
+          "starvaders-patch08-v3-02",
+          "m4966990-1",
+          "m1476400-1",
+          "m5401450-1",
+          "m1540740-1",
+          "train2-zh14-2",
+          "m5308770-1"
+        ]
+      }
+    },
+    {
+      "family": "triggers",
+      "key": "balatro-patch02-v3-04",
+      "question": "Did a banana become less likely to go extinct?",
+      "rankings": {
+        "lexical": [
+          "hands-en12-6",
+          "balatro-patch02-v3-04",
+          "chrono-en05-4",
+          "cobalt-patch05-v3-11",
+          "crypt-en01-3",
+          "dice-en12-11",
+          "dice-patch08-v3-28",
+          "m3106070-2",
+          "m3636060-1",
+          "omelet-en17-v3-30"
+        ],
+        "vector": [
+          "balatro-patch02-v3-04",
+          "m5348230-1",
+          "m3505230-1",
+          "m646570-2",
+          "m449960-1",
+          "spire-en11-2",
+          "vault-patch01-v3-27",
+          "balatro-patch02-v3-02",
+          "m1201540-1",
+          "m2416920-1"
+        ],
+        "fusion": [
+          "balatro-patch02-v3-04",
+          "hands-en12-6",
+          "chrono-en05-4",
+          "cobalt-patch05-v3-11",
+          "m5348230-1",
+          "dice-en12-11",
+          "crypt-en01-3",
+          "m3505230-1",
+          "m646570-2",
+          "vault-patch01-v3-27"
+        ],
+        "fusion_with_affinity": [
+          "balatro-patch02-v3-04",
+          "hands-en12-6",
+          "chrono-en05-4",
+          "cobalt-patch05-v3-11",
+          "m5348230-1",
+          "dice-en12-11",
+          "crypt-en01-3",
+          "m3505230-1",
+          "m646570-2",
+          "vault-patch01-v3-27"
+        ]
+      }
+    },
+    {
+      "family": "player",
+      "key": "omelet-en17-v3-30",
+      "question": "Did a player repeat similar omelets while waiting to unlock more options?",
+      "rankings": {
+        "lexical": [
+          "omelet-en17-v3-30",
+          "chrono-zh10-2",
+          "m1604210-2",
+          "m1970580-2",
+          "m2383190-1",
+          "sushi-patch04-v3-08",
+          "wildfrost-zh11-2",
+          "astrea-zh17-4",
+          "backpack-en12-v3-16",
+          "balatro-patch02-h"
+        ],
+        "vector": [
+          "omelet-en17-v3-30",
+          "tavern-en01-7",
+          "pirates-zh09-1",
+          "wildfrost-zh11-2",
+          "obelisk-en16-8",
+          "backpack-en12-v3-16",
+          "spire-en11-2",
+          "balatro-patch02-v3-01",
+          "wildfrost-en18-4",
+          "dice-zh13-3"
+        ],
+        "fusion": [
+          "omelet-en17-v3-30",
+          "wildfrost-zh11-2",
+          "balatro-patch02-v3-01",
+          "backpack-en12-v3-16",
+          "m1604210-2",
+          "astrea-zh17-4",
+          "obelisk-en16-8",
+          "chrono-zh10-2",
+          "sushi-patch04-v3-08",
+          "m2383190-1"
+        ],
+        "fusion_with_affinity": [
+          "omelet-en17-v3-30",
+          "wildfrost-zh11-2",
+          "balatro-patch02-v3-01",
+          "pirates-zh09-1",
+          "chrono-zh10-2",
+          "sushi-patch04-v3-08",
+          "banners-en15-6",
+          "backpack-en12-v3-16",
+          "hungry-en11-v3-30",
+          "m1604210-2"
+        ]
+      }
+    },
+    {
+      "family": "player",
+      "key": "hungry-en11-v3-30",
+      "question": "Has anyone said short runs leave too few ingredients to use recipes?",
+      "rankings": {
+        "lexical": [
+          "hungry-en11-v3-30",
+          "sushi-patch04-v3-00",
+          "omelet-patch07-v3-25",
+          "sushiamo-patch02-v3-00",
+          "sushiamo-patch02-v3-11",
+          "sushiamo-patch06-v3-22",
+          "sushiamo-patch07-v3-24",
+          "balatro-patch06-v3-27",
+          "hungry-patch02-v3-03",
+          "hungry-patch05-v3-08"
+        ],
+        "vector": [
+          "hungry-en11-v3-30",
+          "omelet-en17-v3-30",
+          "omelet-patch08-v3-27",
+          "omelet-patch07-v3-05",
+          "sushiamo-patch02-v3-00",
+          "m3330210-1",
+          "hungry-patch04-v3-04",
+          "banners-en15-6",
+          "m5576120-1",
+          "m5161560-1"
+        ],
+        "fusion": [
+          "hungry-en11-v3-30",
+          "sushiamo-patch02-v3-00",
+          "omelet-en17-v3-30",
+          "sushi-patch04-v3-00",
+          "m5161560-1",
+          "m1380650-1",
+          "omelet-patch07-v3-25",
+          "sushiamo-patch02-v3-11",
+          "banners-en15-6",
+          "sushi-en03-v3-15"
+        ],
+        "fusion_with_affinity": [
+          "hungry-en11-v3-30",
+          "sushiamo-patch02-v3-00",
+          "omelet-en17-v3-30",
+          "sushi-patch04-v3-00",
+          "m5161560-1",
+          "omelet-patch07-v3-25",
+          "sushiamo-patch02-v3-11",
+          "m3330210-1",
+          "sushi-en03-v3-15",
+          "hungry-patch02-v3-03"
+        ]
+      }
+    },
+    {
+      "family": "player",
+      "key": "backpack-en15-v3-38",
+      "question": "Does someone describe packing the inventory grid as the real decision rather than the fight?",
+      "rankings": {
+        "lexical": [
+          "backpack-en15-v3-38",
+          "balatro-patch02-h",
+          "grid-patch05-c",
+          "grid-zh12-5",
+          "grid-zh13-14",
+          "m2054770-1",
+          "m2500460-1",
+          "m3415530-1",
+          "astrea-patch08-c",
+          "backdraft-en09-3"
+        ],
+        "vector": [
+          "backpack-en15-v3-38",
+          "m5192020-1",
+          "m3878980-1",
+          "m4118910-1",
+          "grid-zh12-5",
+          "vault-en04-3",
+          "battles-en18-v3-33",
+          "m3060830-1",
+          "m1314770-1",
+          "m4939440-1"
+        ],
+        "fusion": [
+          "backpack-en15-v3-38",
+          "grid-zh12-5",
+          "battles-en18-v3-33",
+          "balatro-patch02-h",
+          "m5192020-1",
+          "grid-patch05-c",
+          "m3878980-1",
+          "vault-en04-3",
+          "m4118910-1",
+          "astrea-patch08-c"
+        ],
+        "fusion_with_affinity": [
+          "backpack-en15-v3-38",
+          "m3878980-1",
+          "grid-zh12-5",
+          "m4118910-1",
+          "m2054770-1",
+          "battles-en18-v3-33",
+          "balatro-patch02-h",
+          "grid-patch05-c",
+          "m2026820-1",
+          "vault-en04-3"
+        ]
+      }
+    },
+    {
+      "family": "player",
+      "key": "backpack-en12-v3-16",
+      "question": "How did a player describe the contrast between the first two characters and the later ones?",
+      "rankings": {
+        "lexical": [
+          "backpack-en12-v3-16",
+          "backpack-patch01-v3-09",
+          "m4291760-1",
+          "spell-en02-20",
+          "backpack-patch01-v3-02",
+          "balatro-patch02-h",
+          "balatro-patch02-v3-04",
+          "battles-en18-v3-33",
+          "dice-zh10-1",
+          "grid-zh12-5"
+        ],
+        "vector": [
+          "backpack-en12-v3-16",
+          "grid-zh12-5",
+          "m4291760-1",
+          "spell-en02-20",
+          "astrea-en04-6",
+          "battles-en18-v3-33",
+          "backdraft-en07-4",
+          "keepers-zh05-9",
+          "astrea-zh17-4",
+          "grid-zh13-14"
+        ],
+        "fusion": [
+          "backpack-en12-v3-16",
+          "spell-en02-20",
+          "m4291760-1",
+          "grid-zh12-5",
+          "battles-en18-v3-33",
+          "balatro-patch02-h",
+          "ranch-en03-v3-31",
+          "m5530330-1",
+          "hungry-en11-v3-30",
+          "backpack-patch01-v3-09"
+        ],
+        "fusion_with_affinity": [
+          "backpack-en12-v3-16",
+          "spell-en02-20",
+          "m4291760-1",
+          "grid-zh12-5",
+          "battles-en18-v3-33",
+          "balatro-patch02-h",
+          "ranch-en03-v3-31",
+          "m5530330-1",
+          "hungry-en11-v3-30",
+          "backpack-patch01-v3-09"
+        ]
+      }
+    }
+  ],
+  "recovered_search": {
+    "filters": {
+      "query": "retain",
+      "match": "anchored",
+      "limit": 10
+    },
+    "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+    "match": "anchored",
+    "apps": [],
+    "no_match": [],
+    "results": [
+      {
+        "key": "m2079160-1",
+        "app": 2079160,
+        "game": "Lust Dungeon",
+        "kind": "lead",
+        "statement": "Choose which cards to retain while building the deck.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      },
+      {
+        "key": "bayou-en07-36",
+        "app": 2190400,
+        "game": "Toads of the Bayou",
+        "kind": "report",
+        "statement": "The reviewer felt retained movement cards could crowd a hand unless the build supplied extra draw.",
+        "version": null,
+        "limit": "Test the interaction between movement demand and drawing capacity."
+      },
+      {
+        "key": "m5193510-1",
+        "app": 5193510,
+        "game": "Mahjong: Bai Xiang Pai",
+        "kind": "lead",
+        "statement": "Bank a simple combination or retain tiles for a larger self-draw multiplier.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      }
+    ],
+    "guidance": "These match the filters. Text retrieval, when used, requires a matching term. Check source limits.",
+    "status": "matches",
+    "related": [],
+    "exact_count": 3
+  }
+}

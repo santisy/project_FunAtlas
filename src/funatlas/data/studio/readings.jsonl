@@ -1,0 +1,731 @@
+{"id":"m646570-1","statement":"Choose a safer or riskier route with different encounters, cards, relics and bosses."}
+{"id":"m646570-2","statement":"A relic can require a payment beyond gold. The resource is unspecified."}
+{"id":"m1102190-1","statement":"Choose destinations to recruit, improve a champion or card, gain a passive effect, or copy a card."}
+{"id":"m1102190-2","statement":"The log tracks runs. Battles show wave counts. The bosses of rings 3 and 6 are visible at the start."}
+{"id":"m1811990-1","statement":"Choose a tribe leader with randomized stats and skills before planning the route."}
+{"id":"m2379780-2","statement":"Pair a legal poker hand with Jokers to build card interactions."}
+{"id":"m1201540-1","statement":"Monster locations affect tactical decisions. No distance rule is specified."}
+{"id":"m1135810-1","statement":"Turn a card you no longer need into energy by discarding it.","role":"exchange"}
+{"id":"m1135810-2","statement":"Inspect the next set of enemies before committing to an encounter."}
+{"id":"m2868840-1","statement":"Multiplayer has its own cards and offers opportunities to combine players' effects."}
+{"id":"m2868840-2","statement":"Repeat attempts expose parts of a timeline and encounters with its early inhabitants."}
+{"id":"m2742830-2","statement":"Runs include random events."}
+{"id":"m1076200-1","statement":"Reposition heroes to combine their different abilities."}
+{"id":"m1076200-2","statement":"Queue actions in anticipation of enemy moves.","role":"choice"}
+{"id":"m1188930-1","statement":"Recruit a party of up to four and combine their cards."}
+{"id":"m2097570-2","statement":"Finishing runs opens new cards, pilots and tougher opponents for later battles."}
+{"id":"m1265820-2","statement":"Random events can involve enhancements or injuries. The player also chooses agent upgrades."}
+{"id":"m2084000-1","statement":"Position the character before building and releasing an attack."}
+{"id":"m1755830-1","statement":"The event pool has more than twenty possibilities, including locations that affect a run."}
+{"id":"m1755830-2","statement":"Choose Purification to pacify enemies or self-corruption to access abilities.","retag":"synergy"}
+{"id":"m1990110-1","statement":"Reroll, copy, split, flip or enchant Mana Dice to adjust outcomes."}
+{"id":"m2400510-2","statement":"Add face cards, aces or unconventional items such as tarot and business cards to the deck."}
+{"id":"m1046300-1","statement":"Choose among cards and relics across seven chapters."}
+{"id":"m998740-1","statement":"Dungeons form randomly generated rings where encounters approach the player."}
+{"id":"m1075740-1","statement":"Cards enter the deck via loot, purchases and unlocks."}
+{"id":"m1668690-1","statement":"Keep selected cards while progressing through randomly arranged levels."}
+{"id":"m981430-1","statement":"Maps and dungeons are generated procedurally. Heroes receive randomized skills.","role":"trigger"}
+{"id":"m981430-2","statement":"Train and equip heroes with weapons, armor or enchanted accessories."}
+{"id":"m2501600-1","statement":"Unlock six mana types and combine them to form six classes."}
+{"id":"m2423290-2","statement":"Heavy plays build cramps that narrow available choices until recovery."}
+{"id":"m1879270-2","statement":"Choose among bargaining, a game of chance or an offer with delayed consequences."}
+{"id":"m4225280-2","statement":"Pair cards with talismans to amplify effects. The scaling rule is unspecified."}
+{"id":"m2218060-2","statement":"Winning a fight earns a blessing that affects later shops."}
+{"id":"m2190400-2","statement":"Choose one of three characters with different traits for grid combat."}
+{"id":"m4955350-1","statement":"Spend coins on cards, upgrades, elements or seals along the chosen route."}
+{"id":"m4955350-2","statement":"Keep the result, reroll one column or buy an extra draw with coins."}
+{"id":"m5371550-1","statement":"Between waves the shop sells cards and artifacts and offers upgrades and deck removal."}
+{"id":"m2338040-1","statement":"Generation varies the content of floors and paths through an act.","role":"trigger"}
+{"id":"m5372430-1","statement":"Spend coins at the merchant and reroll the selection."}
+{"id":"m3007890-1","statement":"Magic cards provide spell mana, while gold cards pay for deck upgrades."}
+{"id":"m3007890-2","statement":"Placing related card types together can produce an upgraded card."}
+{"id":"m3624300-2","statement":"Victory opens higher difficulty through an Ascension system."}
+{"id":"m826740-1","statement":"A changing path includes hazards, shops and hidden entrances to treasure rooms.","retag":"variety"}
+{"id":"m1622400-2","statement":"Beating each of seven factions unlocks its starting deck with a champion and 40 cards."}
+{"id":"m3355940-2","statement":"Beating opponents provides access to loot, shopping and ability components."}
+{"id":"m2261750-1","statement":"Cards can generate currency or mana. Spells can improve towers or redirect opponents."}
+{"id":"m2261750-2","statement":"A preparation phase follows the draw.","role":"information"}
+{"id":"m3649160-1","statement":"A recurring shop sells upgrades between rounds."}
+{"id":"m1937110-2","statement":"Collect shards to unlock permanent bonuses and new heroes."}
+{"id":"m1604210-2","statement":"Between campaigns, unlock options that change cards, enemies, weather and difficulty."}
+{"id":"m2686020-2","statement":"Journal progression accompanies story reveals and new starting decks."}
+{"id":"m3823430-1","statement":"Bounce shots off terrain to hit talismans.","retag":"position"}
+{"id":"m1893620-1","statement":"Scenarios use random modifiers and partially random upgrades.","role":"trigger"}
+{"id":"m1893620-2","statement":"Tooltips supply information on game elements."}
+{"id":"m3966890-1","statement":"Add, change, duplicate, improve or remove cards as the run advances."}
+{"id":"m1494560-2","statement":"Linked modules pass energy through a circuit to set off successive effects."}
+{"id":"m1127610-1","statement":"Each encounter unlocks cards and awards points for improving Iris."}
+{"id":"m1127610-2","statement":"The game offers 51 cards and specialization choices for the character and deck."}
+{"id":"m2095290-1","statement":"Changing position can dodge incoming attacks or cause two opponents to collide."}
+{"id":"m1608040-1","statement":"Each of four classes has an exclusive deck."}
+{"id":"m2719030-1","statement":"Between rounds, spend gold on upgrades at the Jezos shop."}
+{"id":"m449960-1","statement":"Time pressure can prevent clearing every obstacle by clicking, making action order relevant."}
+{"id":"m1108370-1","statement":"Add, remove or improve cards in the deck."}
+{"id":"m266510-1","statement":"The deck assembled by the player is used to generate dungeon floors."}
+{"id":"m2427700-1","statement":"Buy rare items and arrange them into builds."}
+{"id":"m2644610-1","statement":"Build upgrades from gathered materials for use on later trips."}
+{"id":"m3425390-2","statement":"Roll dice or use Tarot abilities to influence the odds while choosing shortcuts.","retag":"agency"}
+{"id":"m4771890-1","statement":"Choose an upgrade target and compare its current and proposed states side by side."}
+{"id":"m4771890-2","statement":"Normal, Hard and Nightmare use 7, 10 and 13 floors. Clearing the game opens Ascension tiers 0–10 with changing rules."}
+{"id":"m3650350-1","statement":"Each turn combines an energy budget with card selection in response to enemy behavior."}
+{"id":"m3650350-2","statement":"Leveling provides points for a skill tree that changes card strength. Gear also alters abilities."}
+{"id":"m3963830-2","statement":"Pay for cursed coins that increase poker combination scores while round penalties vary."}
+{"id":"m3460540-1","statement":"Fights and other encounters yield currency, items and cards."}
+{"id":"m5379690-1","statement":"Pick a road and decide where to stop, including motels and fuel stations."}
+{"id":"m3106070-2","statement":"Victories unlock gallery content. The subject of the gallery is unspecified."}
+{"id":"m3408020-1","statement":"Gain cards through random events or direct purchases."}
+{"id":"m2684510-2","statement":"A hero's remaining lotus petals signal survival. Losing the last one ends that hero's life."}
+{"id":"m3833300-1","statement":"A run allows finding, purchasing, crafting and upgrading cards."}
+{"id":"m3833300-2","statement":"Deck editing permits adding and removing cards at any time."}
+{"id":"m3649690-2","statement":"Unspent battery energy carries into the following turn."}
+{"id":"m1932210-2","statement":"Choose Maneuver and Equipment cards from events, levels and stores.","retag":"draft"}
+{"id":"m2088770-1","statement":"Make cards from collected souls and begin again after death."}
+{"id":"m1924010-1","statement":"Choose tower locations to shape a maze."}
+{"id":"m1769830-2","statement":"Gather supplies for defense and upgrades while crossing three biomes."}
+{"id":"m930780-1","statement":"Both card rewards and encounters with monsters are randomized."}
+{"id":"m930780-2","statement":"Life equals the size of the draw pile.","role":"limit"}
+{"id":"m1142080-1","statement":"Exchange treasure for extra powers on cards."}
+{"id":"m1709900-1","statement":"Pick a risk level for the route, then develop a deck and collect trinkets."}
+{"id":"m1970580-1","statement":"Level generation happens at the beginning of a run."}
+{"id":"m1970580-2","statement":"Trade items, research options and unlock heroes, quests or challenges."}
+{"id":"m2693930-2","statement":"Assign dice rolls in anticipation of monster counters at the end of the turn.","retag":"clarity"}
+{"id":"m3444020-2","statement":"A set of 35 offerings provides abilities including ways to change the hand or deck.","retag":"draw"}
+{"id":"m3784030-1","statement":"Adding plating to coins enhances their effects.","retag":"scaling"}
+{"id":"m3784030-2","statement":"Character selection determines a set of themed coins and a style of play."}
+{"id":"m3265700-2","statement":"A shovel enables digging down to the next floor.","retag":"variety"}
+{"id":"m456670-1","statement":"Choose between fast paired attacks and a heavy two-handed fighting style.","retag":"variety"}
+{"id":"m456670-2","statement":"Fill a combo meter to gain access to special attacks."}
+{"id":"m4827940-1","statement":"Random items and generated events accompany equipment crafting and ability upgrades."}
+{"id":"m4610060-2","statement":"Between cycles, spend part of the winnings on a selection of twelve plugins."}
+{"id":"m3679070-1","statement":"Randomization covers maps, events, relics, card drops and minion behavior.","role":"trigger"}
+{"id":"m3679070-2","statement":"The player has over 200 cards but cannot directly command summoned creatures."}
+{"id":"m3778620-1","statement":"Restock inventory, learn tactics or advertise. A permit can also extend the queue."}
+{"id":"m4693590-1","statement":"Progress persists unless the player wins or dies."}
+{"id":"m4719460-1","statement":"Adjacent matching elements increase Essence, while collisions between opposites yield Catalyst."}
+{"id":"m4719460-2","statement":"Purchase Elixirs, Vouchers or rare Spectrals with gold."}
+{"id":"m918430-2","statement":"Specify the play order of up to 15 cards.","retag":"clarity"}
+{"id":"m2144220-1","statement":"Card effects have range restrictions, making the character's location relevant.","role":"limit"}
+{"id":"m4555040-2","statement":"Choose safer routes or riskier rewards on a map that changes between attempts."}
+{"id":"m3802470-1","statement":"Trinkets unlock combinations and victories open branching hero improvements."}
+{"id":"m2400960-2","statement":"Playing a card levels it up during battle.","role":"trigger"}
+{"id":"m1866630-2","statement":"Victory grants skulls that can be spent as currency."}
+{"id":"m2336590-1","statement":"Skills can shuffle the cards.","role":"choice"}
+{"id":"m3573070-2","statement":"The Doll Chef can fortify positions and control space."}
+{"id":"m317820-1","statement":"Build guild rooms between dungeon runs to attract classes and expand the deck."}
+{"id":"m919370-1","statement":"Random relic drops can alter draw order or improve the deck."}
+{"id":"m4248080-2","statement":"Some cards allow changing rerolls, multipliers or time. The exact rules vary."}
+{"id":"m4718270-1","statement":"Hand scoring multiplies score by a factor that compounds with overlapping combinations."}
+{"id":"m5583980-1","statement":"Earn gold, equip a hero and time the use of carried items."}
+{"id":"m4300160-1","statement":"Collect seed and unlock upgrades while building a deck."}
+{"id":"m4515500-2","statement":"Each cast resolves artifacts in sequence with additive or multiplicative effects."}
+{"id":"m3225940-2","statement":"Choose one or more pre-run pills that influence subsequent build decisions."}
+{"id":"m2340510-2","statement":"The game generates maps at random and has multiple difficulty levels."}
+{"id":"m2449390-1","statement":"Neighborhoods host randomized events that reveal character information."}
+{"id":"m3929350-1","statement":"Generate currency and shop stock to support purchases."}
+{"id":"m3210490-1","statement":"The hero occupies the center of a grid and must respond to threats from several directions."}
+{"id":"m3210490-2","statement":"Merchants let the player buy or sell rare trinkets."}
+{"id":"m4134700-1","statement":"Spend Karma on Zodiac and Arcana cards to improve scoring."}
+{"id":"m4134700-2","statement":"Match pairs to assemble familiar and special poker hands."}
+{"id":"m1016730-2","statement":"Runs can include surprise encounters, disasters and random events."}
+{"id":"m1073320-2","statement":"Monster encounters yield gold for buying dungeon items and abilities."}
+{"id":"m2275940-1","exclude":"marketing"}
+{"id":"m1585910-1","statement":"Dice rolls provide points that can be reinvested in dice upgrades."}
+{"id":"m3500680-1","statement":"The forge increases card levels."}
+{"id":"m3500680-2","statement":"Combine the passive effects of different scarecrows."}
+{"id":"m2140850-1","statement":"The destination tile can grant blessings, permit card trades or start a battle."}
+{"id":"m2140850-2","statement":"Moving forward on the map increases enemy strength and brings potential new allies."}
+{"id":"m463980-1","statement":"Gather wildstone on each journey to unlock upgrades or additional classes."}
+{"id":"m3519530-1","statement":"Each wave presents tougher opponents across multiple difficulty levels.","retag":"scaling"}
+{"id":"m2026820-1","statement":"Placement determines how dice interact and buff other dice."}
+{"id":"m2026820-2","statement":"Combat options include rerolling dice and parrying."}
+{"id":"m3167610-1","statement":"Clearing waves can yield cards, equipment and gold for character development."}
+{"id":"m5035250-1","statement":"Inspect the hand's attack and block values before playing."}
+{"id":"m5035250-2","statement":"Draft cards, forge improvements and remove unwanted cards."}
+{"id":"m5401450-1","statement":"Draft from over 150 cards. Two slots hold trinkets, artifacts last a run and merchants accept Gems."}
+{"id":"m5365780-1","statement":"The hand represents actions such as shielding, summoning or dashing."}
+{"id":"m4443770-1","statement":"Choose between gameplay purchases such as towers and cards or visual customization."}
+{"id":"m4443770-2","statement":"Turrets grow through combat and change form as they level."}
+{"id":"m3843360-2","statement":"Hand composition determines damage potential and access to abilities such as Rage."}
+{"id":"m2116060-1","statement":"The tower shop adds random towers each turn."}
+{"id":"m3219010-2","statement":"At depots and shops, repair the train, trade carriages or potentially unlock upgrades and cards."}
+{"id":"m1394130-1","statement":"Resources found deeper in the Breach fund cards, purchases or town improvements."}
+{"id":"m1394130-2","statement":"Enemies can drop cards specific to them.","role":"trigger"}
+{"id":"m3177890-2","statement":"A turn has a time limit that constrains drawing."}
+{"id":"m3493400-1","statement":"Eleven villager abilities can change the deck and affect the run."}
+{"id":"m2870340-1","statement":"Transfer powers between creatures to combine their effects."}
+{"id":"m823910-1","exclude":"unclear"}
+{"id":"m823910-2","statement":"Spend essence to acquire spells or remove unwanted ones."}
+{"id":"m3608900-1","statement":"Combine dependable Actions with Gambits that must be drafted and drawn."}
+{"id":"m3608900-2","statement":"Enemy plans and anticipated damage are visible before committing to movement."}
+{"id":"m4566390-2","statement":"Choose a betting approach from the hand before spinning a wheel."}
+{"id":"m5173820-1","statement":"The recruiter varies speed and inserts cursed caps into the stack during a combo.","retag":"synergy"}
+{"id":"m5173820-2","statement":"The three worlds have one merchant apiece within a single-life journey."}
+{"id":"m3411620-1","statement":"Add tiles to the deck and acquire permanent effects via enchantments."}
+{"id":"m3411620-2","statement":"Place tiles on a scroll to reveal rewards, items or effects along the path."}
+{"id":"m2946260-1","statement":"Combining pieces into a poker hand activates a multiplier. The pieces are unspecified."}
+{"id":"m1291540-2","statement":"Play cartridge cards to create towers, abilities or upgrades."}
+{"id":"m2452820-2","statement":"More than 300 cards are available to discover and draft."}
+{"id":"m3343940-1","statement":"Activating the slot machine generates a random set of symbols."}
+{"id":"m4358310-1","statement":"Collect coins in a tavern and combine their effects into a build.","retag":"synergy"}
+{"id":"m3351280-1","statement":"Mix parts, upgrades and effects to craft abilities."}
+{"id":"m3690490-2","statement":"Train car placement and upgrades affect production of Happiness."}
+{"id":"m2113040-1","statement":"The hero and opponents act at the same time."}
+{"id":"m2181950-1","statement":"Open shards and draft their cards before a series of increasingly difficult randomized encounters."}
+{"id":"m3048840-1","statement":"Modifiers such as Culinary and Gourmet can stack."}
+{"id":"m3048840-2","statement":"Trade with merchants while pursuing quests and finding artifacts."}
+{"id":"m1793250-1","statement":"Dungeons are generated at random and can include merchants, treasure or story events."}
+{"id":"m4246340-1","statement":"Before playing, spend a Swap Token to put one hand card on the bottom of the deck and draw from the top.","retag":"draw"}
+{"id":"m4246340-2","statement":"Return field cards to their owners' decks, then deal three random cards to each player."}
+{"id":"m5113830-1","statement":"Spend the same currency on a random awakening with Elixirs or a targeted awakening with Shards."}
+{"id":"m2990670-1","statement":"Town expansion uses gold and opens upgrades, characters and per-character purchases."}
+{"id":"m3718740-1","statement":"Move flags with chess pieces, unlock shop slots and improve the deck."}
+{"id":"m2577850-1","statement":"Revise a town deck by adding, deleting or improving cards."}
+{"id":"m3180680-1","statement":"Random events let players edit card properties including color, calories and triggers."}
+{"id":"m1419510-1","statement":"Spend energy to remember random cards or forget a chosen hand card for a chance to recover energy."}
+{"id":"m1566090-1","statement":"Invest resources between runs to unlock features and upgrades."}
+{"id":"m2436970-1","statement":"Cards interact on a hexagonal board that expands."}
+{"id":"m2436970-2","statement":"Run progression opens new cards and difficulty settings."}
+{"id":"m1704120-2","statement":"Play and upgrade Developer Cards while managing burnout."}
+{"id":"m557410-1","statement":"Select from 13 classes to explore generated levels."}
+{"id":"m2348090-1","statement":"Use money to settle a loan or reroll in pursuit of a card."}
+{"id":"m2348090-2","statement":"Cards are drafted within a farming theme."}
+{"id":"m4843210-1","exclude":"unclear"}
+{"id":"m4843210-2","statement":"Returning to the lobby unlocks permanent upgrades."}
+{"id":"m3509380-1","statement":"Dice combinations activate item bonuses and multipliers."}
+{"id":"m3509380-2","statement":"Add dice to a bag for effects such as healing, poison or gold."}
+{"id":"m1071140-1","statement":"Specialize in areas such as fortification or economy and upgrade cards."}
+{"id":"m2289750-1","statement":"Each run randomizes resource placement and supply, affecting production priorities."}
+{"id":"m2289750-2","statement":"Gold output affects how quickly the player can purchase character upgrades."}
+{"id":"m5236680-1","statement":"Catches are randomized and encounters can vary."}
+{"id":"m5236680-2","statement":"Buy fish and strengthen the team with persistent bonuses."}
+{"id":"m5073610-2","statement":"Prediction, live drops and replays share a deterministic physics model."}
+{"id":"m497320-2","statement":"Victory allows choosing a new card for a hero."}
+{"id":"m3226660-2","statement":"Select three heroes per run and combine cards across the team."}
+{"id":"m2771180-1","statement":"Build up funds to buy permanent rights to farmland."}
+{"id":"m5259200-2","statement":"Retreat loses the current round and can end the entire trip.","retag":"loss"}
+{"id":"m4377950-1","statement":"Beating the flagship changes the available story path."}
+{"id":"m1860600-1","statement":"The time budget consists of seven years of six turns each, totaling 42 turns."}
+{"id":"m2105840-1","statement":"Position units and manipulate tiles on a three-by-three ritual grid."}
+{"id":"m3123120-1","statement":"Reroll the store selection when the offer is unsuitable."}
+{"id":"m4206270-1","statement":"Adjust wiring and modules to combine signals."}
+{"id":"m3822990-1","statement":"Completing enemy waves provides gold and access to stronger constellation tiles."}
+{"id":"m3325030-1","statement":"Opponents and obstacles are generated at random.","role":"trigger"}
+{"id":"m4993800-1","statement":"A stockroom functions as the deck. Each day includes restocking, sales and a product draft."}
+{"id":"m5016250-1","statement":"Upgrades bought at the title-screen Essence Shop apply to every subsequent run."}
+{"id":"m4439050-1","statement":"Perform tricks for points and spend the points on stones with special effects."}
+{"id":"m5472240-1","statement":"Lasting four consecutive weeks wins the run.","retag":"loss"}
+{"id":"m5328810-1","statement":"Clearing lines yields Chips. Combinations, materials and Jokers contribute a multiplier."}
+{"id":"m4271680-1","statement":"A technology tree has over 100 persistent upgrades, with progress earned after runs."}
+{"id":"m2356780-1","statement":"Spend gold to improve or modify items and open combinations."}
+{"id":"m3156070-1","statement":"Skill combinations change class, with 33 skills and 21 hero classes in the selection."}
+{"id":"m2500460-1","statement":"Pack items and aliens into an inventory to discover combinations."}
+{"id":"m5530330-1","statement":"Two players can cooperate online, over a local network or with a second controller on one screen."}
+{"id":"m3636060-1","statement":"Dungeons are generated randomly and some opponents may become allies."}
+{"id":"m4482350-1","statement":"Combine active cards with passives, upgrades and traveler strengths for different resource priorities.","retag":"variety"}
+{"id":"m972450-1","statement":"Each run unlocks more cards to discover."}
+{"id":"m5399060-1","statement":"Forge choices include adding one base stat or Combo, reducing cost by one or upgrading a frame."}
+{"id":"m2071390-1","statement":"A randomized story mode unlocks extra pieces."}
+{"id":"m3217480-1","statement":"Maps are generated procedurally and card rewards and encounters are randomized."}
+{"id":"m3457930-1","statement":"Add cards such as Lucky 7, which turns the deck into reels for a slot spin."}
+{"id":"m4574700-1","statement":"Choose a formation before entering the next trial."}
+{"id":"m4906610-1","statement":"Sacrifice allied units to trigger Last Wills, then buy those units back."}
+{"id":"m3609280-1","statement":"Each run opens with 25 random dice arranged in a five-by-five puzzle.","role":"trigger"}
+{"id":"m3349860-1","statement":"Clearing a stage lets the player add or improve gears, with occasional removal options."}
+{"id":"m5255300-1","statement":"Win streak missions open shop items. Spend gold on packs or battlefields."}
+{"id":"m4989970-1","statement":"Shop for matching pieces after a round.","role":"choice"}
+{"id":"m5373600-1","statement":"In local two-player co-op, each person controls a separate pet."}
+{"id":"m5006590-1","statement":"Manage gold, keys and disarming tools while choosing a descent route."}
+{"id":"m5394880-1","statement":"Place dice and use a limited supply of rerolls."}
+{"id":"m4941230-1","statement":"Buy cards and choose upgrades at the Vault between levels."}
+{"id":"m4135380-1","statement":"Both players use the same card shop between rounds."}
+{"id":"m4939440-1","statement":"The options differ in opening deck, resource cycle, passive and three evolution routes."}
+{"id":"m5345800-1","statement":"Spend tips on ingredients and Bartender Tricks, refresh stock or discard unwanted cards."}
+{"id":"m3523760-1","statement":"Defeated opponents yield items. Select which items to carry into a dungeon.","retag":"variety"}
+{"id":"m2671010-1","statement":"Collect orbs to unlock equipment or characters and increase stats."}
+{"id":"m5366920-1","statement":"Online cooperation supports up to four. Local hot-seat and bot seats are also available."}
+{"id":"m4246710-1","statement":"Use the BIOS to alter starting parameters, expand memory and unlock classes."}
+{"id":"m5321090-1","statement":"Choose Charm cards in a shop after each table."}
+{"id":"m3656720-1","statement":"Combine items from chests and shop purchases to improve a character."}
+{"id":"m1494780-1","exclude":"marketing"}
+{"id":"m2730680-1","statement":"Playing cards requires collecting energy first."}
+{"id":"m2665030-1","statement":"Each map is generated randomly on entry."}
+{"id":"m5190040-1","statement":"Every shot changes random modifiers across twelve payout lanes."}
+{"id":"m4874970-1","statement":"Improve cards at rest sites and thin the deck in shops."}
+{"id":"m801210-1","statement":"Obtain cards as loot or in stores. Special recipes craft legendary cards."}
+{"id":"m5178000-1","statement":"Formation and frontline protection interact with action points, armor and counterattacks."}
+{"id":"m3820810-1","statement":"Roll and reroll dice into scoring sets to meet the next-round threshold."}
+{"id":"m2008050-1","statement":"Select a hero, enter randomly generated card dungeons and gain abilities through artifacts."}
+{"id":"m3802930-1","statement":"Deckbuilding options include upgrades, forty charms and sixteen trick cards."}
+{"id":"m4958460-1","statement":"Links switch combination types and stack effects during battle."}
+{"id":"m1408730-1","statement":"Generated maps vary events, artifacts and encounters."}
+{"id":"m5006690-1","statement":"Buy persistent Vault upgrades such as starting crystals or ingredients already on the wheel."}
+{"id":"m3725870-1","statement":"Purchase cards and use them in combinations on a constructed field."}
+{"id":"m4124240-1","statement":"Trigger Cell Modifiers for immediate gains such as coins, free shop items or score multipliers."}
+{"id":"m3813260-1","statement":"A chain moving from a three-match to a five-match triggers a phase change."}
+{"id":"m2386800-1","statement":"A numbered cell reports the energy available on surrounding tiles."}
+{"id":"m1997120-1","statement":"Claiming a bounty yields gold and items for improving the party."}
+{"id":"m5380750-1","statement":"Every run grants crystals to spend on more than two hundred permanent upgrades."}
+{"id":"m3084740-1","statement":"Select cards, recruit officers and improve a ship."}
+{"id":"m5488520-1","statement":"Reveal tiles and swap in pieces from the hand to create an unbroken path."}
+{"id":"m5381550-1","statement":"Shop between stages to purchase packs, conduct research or improve cards."}
+{"id":"m5139480-1","statement":"The Bandit can take shop goods without a normal purchase."}
+{"id":"m5372090-1","statement":"Some between-round items edit cards immediately. Others persist across subsequent runs."}
+{"id":"m4332200-1","statement":"Shop gold buys lasting upgrades, while enemies can yield equipment."}
+{"id":"m4919730-1","statement":"Random skill trees change the options for upgrading from one run to another."}
+{"id":"m5222500-1","statement":"Backtracking rerolls a cleared room into a fight, rest, event or empty result. The boss is among the final nodes."}
+{"id":"m2117190-1","statement":"Draft separate decks for exploration and combat during the same run."}
+{"id":"m4945980-1","statement":"A basic action can gain a trigger tied to an opponent's intent or switch to protecting an ally."}
+{"id":"m3505230-1","statement":"Channel points provide rewards. Bidding on Animons can make adoptions persist across streams."}
+{"id":"m2939570-1","statement":"Playing drawn cards requires energy and gold."}
+{"id":"m2853180-1","statement":"A tool enhances a single card in the current hand."}
+{"id":"m5123560-1","statement":"Choices include trading health for an opening or reducing costs to continue a combination."}
+{"id":"m5152680-1","statement":"Temperament and position together trigger chains with effects including growth and reproduction."}
+{"id":"m2229560-1","statement":"Galaxies are randomly generated."}
+{"id":"m2991450-1","statement":"Talismans add growth bonuses. Card synthesis turns multiple inputs into stronger cards."}
+{"id":"m4210350-1","statement":"Delaying a combination can let a stack exceed the usual thirteen cards.","retag":"synergy"}
+{"id":"m3541000-1","statement":"The store is limited to the current deck. A lap permits adding one random card."}
+{"id":"m965120-1","statement":"The game generates its map randomly."}
+{"id":"m4946100-1","statement":"Make purchases between tables to improve wagers."}
+{"id":"m1540740-1","statement":"The five characters include one that draws multiple cards in exchange for life."}
+{"id":"m2483700-1","statement":"Three artifacts determine the random power of cards during combat."}
+{"id":"m516030-1","statement":"Survival arenas are generated at random.","role":"trigger"}
+{"id":"m3649910-1","statement":"Each round limits card selection to the energy available."}
+{"id":"m4165740-1","statement":"Shuffle the available tiles to search for a particular combination."}
+{"id":"m5333100-1","statement":"Choose positions and combine card effects to start a chain of captures."}
+{"id":"m2714910-1","statement":"Customize both a card's play cost and its effect."}
+{"id":"m2013080-1","statement":"A predictable queue reveals how soon a desired card will arrive."}
+{"id":"m4655010-1","statement":"Improve dice and combine them with modifiers as round difficulty rises."}
+{"id":"m5009290-1","statement":"Chain effects from candy and pantry items."}
+{"id":"m5500260-1","statement":"A teammate can supply Block to a player who spent all their energy attacking."}
+{"id":"m2924580-1","statement":"Sequences of card types activate special effects. Glyphs under each card's cost identify its type."}
+{"id":"m2738210-1","statement":"Each run samples four different bosses from a pool."}
+{"id":"m4717170-1","statement":"Taking a particular card opens a selection of upgrades after the fight."}
+{"id":"m2632650-1","statement":"Choose a path on a hexagonal world map."}
+{"id":"m4267480-1","statement":"Spend the gold earned from stages on dice, relics or upgrades."}
+{"id":"m1140150-1","statement":"Shining Exhibits can permanently increase the mana available for card play."}
+{"id":"m5164100-1","statement":"Spend winnings between fights on tiles or relics. Some builds turn currency into a multiplier."}
+{"id":"m3179860-1","statement":"Opponent abilities can remove gold or place additional cards on the table."}
+{"id":"m1577460-1","statement":"Unlock orbs and develop characters through a skill tree."}
+{"id":"m2797650-1","statement":"Combine relic effects with dice and upgrade combination slots."}
+{"id":"m5432450-1","statement":"Collect new cards and items while customer perks can change the applicable rules."}
+{"id":"m4679490-1","statement":"Three combat roles adjust formation positions between rounds."}
+{"id":"m4996300-1","statement":"Combining cards, abilities and relics can return resources to the hand and trigger successive effects."}
+{"id":"m3670600-1","statement":"Persistent progression covers heroes, cards, ship modifications and synergy between heroes."}
+{"id":"m3381320-1","statement":"The first spin in an event improves the next Wheel up to epic quality before a reset."}
+{"id":"m1964330-1","statement":"Each run grants two random traits drawn from more than eighty possibilities.","role":"trigger"}
+{"id":"m1840710-1","statement":"Choose one of four leaders with different abilities and cards."}
+{"id":"m2950410-1","statement":"Shop for enhancements and equip heroes during a journey."}
+{"id":"m3699850-1","statement":"Swap or conceal cards during battle and interfere with the opponent's draw."}
+{"id":"m4996780-1","statement":"Between runs trade Gems for XP, Salvage, property or a Divine protocol the player does not own."}
+{"id":"m5550020-1","statement":"Taking a card requires giving up one card."}
+{"id":"m1632330-1","statement":"Commands can be improved through upgrades."}
+{"id":"m3531630-1","statement":"Construct a word at the start of a floor to determine the path."}
+{"id":"m4631120-1","statement":"Discover, combine and improve cards."}
+{"id":"m4403010-1","statement":"The store provides access to new pegs and stickers."}
+{"id":"m2180350-1","statement":"Over a hundred cards can appear. The player decides which to add and combine."}
+{"id":"m5306270-1","statement":"Rewards allow adding cards or changing the costs and effects of existing techniques."}
+{"id":"m4878180-1","statement":"Packs supply improved cards with payouts such as chips, Boost or money."}
+{"id":"m3538860-1","statement":"Unlock pieces, boards, tiles and coins for a collection."}
+{"id":"m3799560-1","statement":"A vendor encounter permits trade or a hostile way to take the stock."}
+{"id":"m2987110-1","statement":"Finishing a run adds a random monster to the available starters."}
+{"id":"m4613340-1","statement":"Encounter selection, shop stock and rewards are randomized."}
+{"id":"m4414210-1","statement":"Stacking effects can compound the points from a combination."}
+{"id":"m1953370-1","statement":"Permanent upgrades are available for purchase alongside skill progression."}
+{"id":"m857650-1","statement":"Select up to five soldiers in hand to make combinations such as a pair or straight."}
+{"id":"m3887360-1","statement":"Add and remove cards while seeking items that can be improved."}
+{"id":"m3332060-1","statement":"Tiles, enemies, rewards and card choices are randomized."}
+{"id":"m2870430-1","statement":"Draft spells for their interactions and choose their placement."}
+{"id":"m4475970-1","statement":"Unlock additional dice, upgrades, boxes and features."}
+{"id":"m2216700-1","statement":"Defeated enemies gain a level and are stronger on the next encounter."}
+{"id":"m3860690-1","statement":"Choose the order of skills to create interactions."}
+{"id":"m3634010-1","statement":"Technologies can change tile interactions and scoring rules.","retag":"synergy"}
+{"id":"m4735720-1","statement":"Branching routes connect opponents, shops, treasure, rest stops and events."}
+{"id":"m3458810-1","statement":"One mode uses linear challenges while the roguelike mode includes random enhancements."}
+{"id":"m5377090-1","statement":"Direct falling balls toward slots that multiply scores against a target for the floor."}
+{"id":"m3965860-1","statement":"Select the order of cards in hand according to the song."}
+{"id":"m2633860-1","statement":"Unlock classes, minions and relics as the game progresses."}
+{"id":"m5161560-1","statement":"Completing recipes can apply a whole-burger multiplier and unlock ingredients."}
+{"id":"m4727440-1","statement":"Make words from random letters, then link them by grammatical role into sentences."}
+{"id":"m3842950-1","statement":"Adjust the likelihood of special tiles such as merchants or rest stops.","retag":"agency"}
+{"id":"m1380650-1","statement":"Even a failed run awards credits. Spend them on packs to unlock starting cards for later runs."}
+{"id":"m2940990-1","statement":"Regenerate the maze without a stated limit before play begins."}
+{"id":"m4952090-1","statement":"Advancing in rank unlocks special contract weeks."}
+{"id":"m5175620-1","statement":"Five difficulty settings accompany Classic and Random machines, starting bonuses and seeded runs."}
+{"id":"m1698850-1","statement":"Modify builds by upgrading individual cards."}
+{"id":"m4380280-1","statement":"Card timing and positioning share a constraint with the available mana."}
+{"id":"m4914570-1","statement":"Each card's orientation and position affect the path of a signal."}
+{"id":"m2881800-1","statement":"Randomly moving residents perform tasks and earn rewards on entering a facility."}
+{"id":"m5367680-1","statement":"Personal cases unlock up to 28 heroes without cash payments."}
+{"id":"m3634710-1","statement":"An unlockable ability holds shop inventory for a future purchase."}
+{"id":"m3941130-1","statement":"Outside effects can discard a stack, reorder or forcibly sell items, or skip cards."}
+{"id":"m4474960-1","statement":"A refrigerator stores selected vegetables for later use.","retag":"economy"}
+{"id":"m3929330-1","statement":"A combo can play every copy of a card from both the hand and draw pile."}
+{"id":"m1966810-1","statement":"Adding an Aspect introduces extra cards."}
+{"id":"m4914600-1","statement":"Refresh the shop and arrange acquired items to suit a build."}
+{"id":"m5308770-1","statement":"Between encounters open packs, upgrade and remove cards."}
+{"id":"m5339300-1","statement":"Adoption proceeds pay rent and finance shelter expansion."}
+{"id":"m1134610-1","statement":"Map symbols warn of possible random events in an area."}
+{"id":"m3057670-1","exclude":"unclear"}
+{"id":"m5444430-1","statement":"Each run combines fourteen components from a pool of twenty-eight."}
+{"id":"m2416050-1","statement":"Select a beat according to the cards in hand and incoming actions."}
+{"id":"m4564800-1","statement":"Event decisions, bosses and chapter advancement unlock cards for future attempts."}
+{"id":"m2356470-1","statement":"The starting deck stays fixed, with room to add up to thirty cards on the journey."}
+{"id":"m3889950-1","statement":"Spend gold on animals or tiles. Breeding combines inheritance with possible mutations."}
+{"id":"m2294160-1","statement":"Modify the deck through swaps with defeated characters in place of a three-card draft."}
+{"id":"m3059390-1","statement":"Place hexagonal tiles to use adjacency bonuses."}
+{"id":"m5452920-1","statement":"Invest Sausage Points in persistent improvements between runs."}
+{"id":"m3141720-1","statement":"Purchase monsters and deploy them for matches against other players."}
+{"id":"m3726730-1","statement":"Use points to acquire cards during the purchasing phase."}
+{"id":"m1724390-1","statement":"Choose paths through random encounters and rest stops that allow healing and revival."}
+{"id":"m3835670-1","statement":"Savings earn interest. The shop supports rerolls, holding stock until next round and excluding cards for the run."}
+{"id":"m1863170-1","statement":"Reroll and removal tools change the symbol combination."}
+{"id":"m3369700-1","statement":"The available abilities change randomly each turn."}
+{"id":"m1861090-1","statement":"Random Adventure missions can reward cards and buffs."}
+{"id":"m2358770-1","statement":"Deployment randomly places 25 of the player's units."}
+{"id":"m3442280-1","statement":"Combat draws cards randomly from the player's own deck."}
+{"id":"m4167840-1","statement":"Victories provide new dice and artifacts that can interact."}
+{"id":"m4415640-1","statement":"Buy permanent benefits such as a raised discard limit or delays to the opponent's turn."}
+{"id":"m5335910-1","statement":"Choose between buying cards, improving an employee and dropping a dish."}
+{"id":"m2286790-1","statement":"Leveling up from experience opens a skill selection."}
+{"id":"m1880310-1","statement":"The initial hand contains four cards and the deck is never shuffled."}
+{"id":"m4535170-1","exclude":"unclear"}
+{"id":"m5077820-1","statement":"The Archivist begins combat with extra power and sees one more enemy intent ahead."}
+{"id":"m5150160-1","statement":"Reroll dice, change faces or move between five tiers to make scoring patterns."}
+{"id":"m5383550-1","statement":"Selecting a row reveals its Patches, Synergies and Relics.","retag":"clarity"}
+{"id":"m4802350-1","statement":"Assign hand cards to slots in sequence to set up combinations."}
+{"id":"m3070040-1","statement":"Stacking cards increases power each time."}
+{"id":"m3007390-1","statement":"Mix dice enhancements with trinkets and souvenirs to develop character abilities."}
+{"id":"m3157680-1","statement":"Combine playable cards with upgrade and material cards to improve them."}
+{"id":"m2711190-1","statement":"Unlock faction-specific combination cards, secondary commanders or endgame challenges."}
+{"id":"m4268590-1","statement":"Choose to suspend the spellchecker or convert energy into money."}
+{"id":"m5076510-1","statement":"Place a hand card on a character to merge them for a boost."}
+{"id":"m1535100-1","statement":"Expedition resources expand Nadir and unlock characters, cards and vendors."}
+{"id":"m1780410-1","statement":"Elves benefit neighboring pieces and reindeer move along rows."}
+{"id":"m4047130-1","statement":"Skipping a round can award cash, free packs or a guaranteed rare Joker in the shop."}
+{"id":"m4980910-1","statement":"After completing a contract, earn or purchase skill choices and upgrades."}
+{"id":"m5332060-1","statement":"Twelve materials provide effects such as filling holes, extra Chips or another hand."}
+{"id":"m3256850-1","statement":"Placed tiles persist between attacks, affecting the next match.","retag":"position"}
+{"id":"m3353800-1","statement":"Time card plays to reposition or change the direction of an attack."}
+{"id":"m2079160-1","statement":"Choose which cards to retain while building the deck."}
+{"id":"m3295430-1","statement":"Overlay Cartridges strengthen summoned monsters."}
+{"id":"m5307640-1","statement":"Combining the hand into a longer chain increases its impact."}
+{"id":"m3720630-1","statement":"Adding buildings unlocks cards.","retag":"loss"}
+{"id":"m3682060-1","statement":"Reroll servants' dice to try to reach spaces occupied by heroes."}
+{"id":"m3827220-1","statement":"Draft cards during the week while improving recipes and collecting trinkets."}
+{"id":"m2459750-1","statement":"Quest completion can raise Yohane's power."}
+{"id":"m3656680-1","statement":"Remaining gold contributes to interest and can support deck or team improvements."}
+{"id":"m2730820-1","statement":"Customize tiles by adding runes, raising trigger values or changing types.","retag":"scaling"}
+{"id":"m5020610-1","statement":"Edit the deck through addition, upgrades and removal alongside Relics and Talismans."}
+{"id":"m3167760-1","statement":"Use Loop coins to improve a card's skills."}
+{"id":"m2118580-1","statement":"Spend collected coins to unlock upgrades and hidden equipment."}
+{"id":"m3141630-1","statement":"Combat takes place on a three-by-three grid.","role":"limit"}
+{"id":"m2974540-1","statement":"Play cards in real time to exploit effects that depend on timing."}
+{"id":"m2584850-1","statement":"Assemble a hand of automatically activating cartridges with interacting abilities."}
+{"id":"m4152060-1","statement":"High-ranking pawns can be promoted at no cost even while the shop is closed."}
+{"id":"m4254920-1","statement":"Reroll for both useful cards and favorable opponent matchups."}
+{"id":"m4357130-1","statement":"Select one of three cards to play on each turn.","retag":"draw"}
+{"id":"m2942160-1","statement":"Choose routes, trade resources and adapt to randomized options."}
+{"id":"m1919460-1","statement":"Pick an upgrade on every wave."}
+{"id":"m1775360-1","statement":"Obtain skill cards through combat and relics or scrolls from merchants."}
+{"id":"m3878980-1","statement":"Place, rotate and rearrange modules on the grid to form combinations."}
+{"id":"m4300180-1","statement":"Between-encounter events enable drafting and deck editing."}
+{"id":"m1638390-1","statement":"Replace cards or improve them with runes."}
+{"id":"m3215240-1","statement":"Adjust the sequence of skills each turn in response to enemy plans."}
+{"id":"m3707150-1","statement":"Select routes through generated maps with shops, fights and mystery nodes."}
+{"id":"m1231940-1","statement":"Move effects can grant an extra card or restore action points."}
+{"id":"m1217110-1","statement":"Draft equipment in place of cards after a battle."}
+{"id":"m3035330-1","statement":"A run begins with basic dice. Shops between fights offer ways to expand the collection."}
+{"id":"m3458600-1","statement":"Pick cards for the deck after each fight."}
+{"id":"m2760790-1","statement":"Each level offers a choice of three random upgrades."}
+{"id":"m3814850-1","statement":"Invest skill points earned during the run in temporary improvements."}
+{"id":"m3327710-1","statement":"Equip no more than four abilities at once to build interactions."}
+{"id":"m2071430-1","statement":"Between runs, add or remove building cards in preparation for the next one."}
+{"id":"m3868620-1","statement":"Choose routes through generated maps with combat, rest, shops and other encounters."}
+{"id":"m2906730-1","statement":"After a trial, the Forum offers purchases and improvements for the next trial."}
+{"id":"m5152280-1","statement":"Captures add points. Relics and bonuses can improve both base and multiplier."}
+{"id":"m2726870-1","statement":"Defeated monsters can provide random items as the player travels from a base.","role":"trigger"}
+{"id":"m3085620-1","statement":"Acquire selected tiles at a trading shop to shape the deck."}
+{"id":"m536040-1","statement":"Combat shuffles the cards and deals only three into the hand."}
+{"id":"m4716880-1","statement":"A scratch card can yield a chance-based prize."}
+{"id":"m5490760-1","statement":"Eight cumulative difficulties combine with different bags into forty configurations."}
+{"id":"m4356020-1","statement":"The player and AI alternate drawing from a shared deck of 54 cards."}
+{"id":"m2738490-1","statement":"The landing space is randomly selected from four tiles in a row."}
+{"id":"m5497060-1","statement":"All participants in the daily challenge play from the same shuffle."}
+{"id":"m3438640-1","statement":"Access the store at any time to refresh or restock upgrade options."}
+{"id":"m2888980-1","statement":"After team dungeons open, players can group up for three difficulty levels."}
+{"id":"m698640-1","statement":"Random draws determine turn-based combat actions. Upgrades are available back at base."}
+{"id":"m4564930-1","statement":"Solo play can delegate combat to auto-play while the player handles drafting and exploration."}
+{"id":"m5294190-1","statement":"Use earned coins to acquire cards and passive items."}
+{"id":"m3828280-1","statement":"Select a skill from cards that appear at random."}
+{"id":"m5396100-1","statement":"Two pockets hold single-use tricks, making the timing of use limited."}
+{"id":"m2223420-1","statement":"Recruit allies and assign them to front or back rows."}
+{"id":"m3432200-1","statement":"Start a stage at full strength and choose a randomized modifier."}
+{"id":"m5048870-1","statement":"A SCOPA sweep raises the multiplier. Objectives provide permanent benefits."}
+{"id":"m3100640-1","statement":"Improve numbered tiles, collect special elements and set the sequence."}
+{"id":"m4744730-1","statement":"Sell unwanted cards and buy alternatives while refining a deck."}
+{"id":"m2789810-1","statement":"Failure returns the player to the beginning."}
+{"id":"m5541950-1","statement":"Formation-based combinations can use oil or a line of frozen targets to set up further effects."}
+{"id":"m3911490-1","statement":"Shift or swap runes to make matches of three on a board that persists between turns."}
+{"id":"m4932970-1","statement":"Inspect the opponent's next action and construct a number from cards in hand."}
+{"id":"m3040270-1","statement":"Choose a Queen Bee and recruit an Artisan to build towers on the field."}
+{"id":"m2877770-1","statement":"Position rooms such as libraries, portals or campfires to access effects."}
+{"id":"m2764200-1","statement":"Portals connect levels with randomly selected monster encounters."}
+{"id":"m3126090-1","statement":"Use tile placement on an Arcane Board to form combinations."}
+{"id":"m4542800-1","statement":"Choose a path from ten generated frames."}
+{"id":"m3856480-1","statement":"Combine elements to unlock Dual Passives."}
+{"id":"m5311670-1","statement":"A branching sea chart connects high-risk battles, randomized stories and a night market."}
+{"id":"m3009310-1","statement":"Pay action points each round to deploy mercenaries."}
+{"id":"m4148600-1","statement":"Engagements can yield currency or new cards."}
+{"id":"m2459550-1","statement":"Use blocks to lengthen enemy travel or improve tower positions."}
+{"id":"m5180900-1","statement":"Choose upgrades on level changes and trade existing cards for alternatives."}
+{"id":"m5359260-1","statement":"Select a route and purchase upgrades between encounters."}
+{"id":"m5312040-1","statement":"Branches include merchants, battles and rest sites. Each act ends with a boss."}
+{"id":"m4948610-1","statement":"Place four cards in a cauldron. Their order and position shape combinations."}
+{"id":"m5282000-1","statement":"Inspect the next mercenary's hand before selecting a setup card for their action.","retag":"draw"}
+{"id":"m1660290-1","statement":"Pick cards for character training."}
+{"id":"m1789360-1","statement":"Card rewards and the officers encountered vary between attempts."}
+{"id":"m5391500-1","statement":"The listing rules out randomized sales. It does not specify how stock is generated."}
+{"id":"m4118910-1","statement":"Randomly refreshed caps, their final positions and limited attempts constrain route planning."}
+{"id":"m4487360-1","statement":"Adjacency and patterns create combinations."}
+{"id":"m2758360-1","statement":"Gear can be equipped between dungeon fights."}
+{"id":"m1322100-1","statement":"Earn Tokens from milestones or pass levels and spend them on cosmetics."}
+{"id":"m5375140-1","statement":"Three archetypes use distinct interactions such as stacking and detonating Rust or echoing a card."}
+{"id":"m3579890-1","statement":"Manage a route and resources around randomly acquired cards and items."}
+{"id":"m3937040-1","statement":"A character gains Carrots when drawing cards."}
+{"id":"m2992190-1","statement":"Level up, assign stats and build a deck of revived monsters."}
+{"id":"m2476640-1","statement":"Reorg removes unwanted cards. Other actions collect money or apply lasting improvements."}
+{"id":"m1410140-1","statement":"Dice combinations may unlock rerolls or generate new dice."}
+{"id":"m5588810-1","statement":"Change poker scoring multipliers while facing seven increasingly difficult contracts."}
+{"id":"m4050260-1","statement":"Each night includes a Citizen draft alongside story decisions."}
+{"id":"m5300620-1","statement":"Build a three-by-three slot board that converts randomized words into commands."}
+{"id":"m4554420-1","statement":"Stack tags to enable combinations and specialize chess pieces."}
+{"id":"m3933080-1","statement":"Choose which cards to add, improve or remove.","retag":"draft"}
+{"id":"m2782540-1","statement":"Selected upgrades and equipment contribute to growth between runs."}
+{"id":"m3103620-1","statement":"Correctly timed parries produce mana for card actions."}
+{"id":"m2118810-1","statement":"Crew recruitment and equipment combinations contribute to new card interactions."}
+{"id":"m3641420-1","statement":"Choose starting cards before facing random layouts, encounters, passives and scrolls."}
+{"id":"m5623810-1","statement":"Shop inventory is randomized. Purchased cards support deployment, board upgrades and deck changes."}
+{"id":"m5284650-1","statement":"Each victory pays gold to buy cards from a shop with a pool of 69."}
+{"id":"m3856990-1","statement":"Discovery Packs unlock companions. Chips can be slotted into the starting Portal."}
+{"id":"m2491130-1","statement":"Three random skills from the player's constructed deck are available to clear a room."}
+{"id":"m4075620-1","statement":"Building placement in a small city can set off chains of effects."}
+{"id":"m2469890-1","statement":"At each level select a skill card as additional opponents appear."}
+{"id":"m3682910-1","statement":"At the beginning of a round, monsters and keys enter the shuffled deck."}
+{"id":"m3879180-1","statement":"Talents can unlock and improve knowledge or provide new functions."}
+{"id":"m264690-1","statement":"Procedurally generated levels accompany permanent death."}
+{"id":"m3144340-1","statement":"Eight random table traits can change rules for the remainder of a run."}
+{"id":"m5324490-1","statement":"Spend resources in the Naval Encyclopedia to open additional entries."}
+{"id":"m3316960-1","statement":"Inspect opponent intent and change positions or lines of sight."}
+{"id":"m5022780-1","statement":"Select three of four factions and build a deck for a three-lane board."}
+{"id":"m5430590-1","statement":"Arrange cards around a hero before combat begins. The formation then acts automatically."}
+{"id":"m3349800-1","statement":"A shared background or role among placed skeletons provides effects for the team."}
+{"id":"m3423840-1","statement":"Shop upgrades can add symbols to cards and improve sets."}
+{"id":"m2202010-1","statement":"Choose modules from a store and deploy them on the board."}
+{"id":"m1575810-1","statement":"Explore changing routes with randomized special events."}
+{"id":"m3212590-1","statement":"Spend winnings on deck edits, packs, artifacts or board upgrades such as increasing one area by ten."}
+{"id":"m2967670-1","statement":"Add or remove prizes to shape combinations, then improve the claw."}
+{"id":"m979800-1","exclude":"marketing"}
+{"id":"m5192020-1","statement":"Between fights, resources can buy a gamble on an effect lasting one encounter."}
+{"id":"m5570430-1","statement":"The eighteen opponents impose different restrictions that can include losing a hand or shuffling totems."}
+{"id":"m3412590-1","statement":"Earn skill points through combat and allocate them across upgrades."}
+{"id":"m5006790-1","statement":"Shop tools support builds centered on one color, resource generation or other combinations."}
+{"id":"m2880080-1","statement":"Choose the card entering combat, its target and where it goes."}
+{"id":"m1619570-1","statement":"Card plays can move around obstacles, claim positions or collide with rivals."}
+{"id":"m2656490-1","statement":"Clearing Extra-1 opens Extra-2. Higher numbers increase enemy stats and add restrictions."}
+{"id":"m891370-1","statement":"Camps, cities and events are visible for route planning."}
+{"id":"m3384440-1","statement":"Take turns moving on a three-by-ten grid until either commander falls."}
+{"id":"m4597030-1","statement":"Recruit units from a shop and arrange their deployment."}
+{"id":"m4024660-1","exclude":"unclear"}
+{"id":"m1569090-1","statement":"Duplicate jewels improve their stats."}
+{"id":"m2609810-1","statement":"A cave is generated anew each run.","retag":"agency"}
+{"id":"m1558620-1","statement":"Combine three tiles into a run, triple or flush for rewards such as coins, wind and talismans."}
+{"id":"m5184410-1","statement":"Draft from a pool and manage a move budget. Banking points avoids risking remaining moves on checkmate."}
+{"id":"m5081700-1","statement":"Select branches through encounters and facilities toward the boss of each act."}
+{"id":"m4016940-1","statement":"After events, costumes can be purchased using in-game currency."}
+{"id":"m2600970-1","statement":"Random offers in the purchasing phase use a pool private to that player."}
+{"id":"m3093990-1","statement":"Players can take another player's fire and move onto tiles they control."}
+{"id":"m4275540-1","statement":"Each run generates 216 turns with randomized turn types and selections of tags and cards."}
+{"id":"m1934540-1","statement":"Upgrade a character with cards and combine decks to strengthen effects."}
+{"id":"m2906660-1","statement":"The Unit Change card randomly exchanges units."}
+{"id":"m1535210-1","exclude":"repeat"}
+{"id":"m1291220-1","statement":"A second player can join missions locally or through Steam Remote Play."}
+{"id":"m5155640-1","statement":"During the journey cards can be purchased, forged, improved or removed."}
+{"id":"m4329970-1","statement":"Purchase food, items and chips to form combinations."}
+{"id":"m5029670-1","statement":"The Feds Speak cuts indicator accuracy to half for the day."}
+{"id":"m3509230-1","statement":"Tile enhancements can restrain opponents or turn pieces into income sources."}
+{"id":"m5382240-1","exclude":"unsafe"}
+{"id":"m4596180-1","statement":"Purchase relics, use brews and improve character stats."}
+{"id":"m5417260-1","statement":"A branching map spans nine floors with fights, events, merchants, rewards and rest points."}
+{"id":"m2372240-1","statement":"Rewind to test different positions, card orders and elemental interactions."}
+{"id":"m2886470-1","statement":"Class and faction buildings can unlock bonuses, starting gear or larger parties when upgraded."}
+{"id":"m5370670-1","statement":"Use crowns at the War Council for permanent upgrades, deck choices and rooms."}
+{"id":"m5447340-1","statement":"One selected card is kept at random, mutated and upgraded. Burning the others returns gold."}
+{"id":"m3938190-1","statement":"Rune effects depend on location in a two-by-three grid."}
+{"id":"m3038530-1","statement":"Fights may be followed by a draft of teammates or upgrades."}
+{"id":"m5093600-1","statement":"Set up a group of three, pick a formation and equip it."}
+{"id":"m3298780-1","statement":"Trade a held die for mana or spend mana to place it on the board."}
+{"id":"m5079550-1","statement":"Random routes include battles, elite encounters, shops, gifts and campfires."}
+{"id":"m3402160-1","statement":"Each confrontation leads to a choice among three randomly drawn dungeon cards."}
+{"id":"m3308960-1","statement":"Enter Commanding State to rotate, move or place units."}
+{"id":"m3481360-1","statement":"Turn one presents three randomly selected cards to choose from."}
+{"id":"m4637960-1","statement":"Combine class cards with gear and blessings. Mission rewards allow swaps and improvements."}
+{"id":"m493080-1","statement":"Hero levels raise health and stamina while opening passives and specializations."}
+{"id":"m4959800-1","statement":"Select cards and billiards equipment that affect play and scoring."}
+{"id":"m3449690-1","statement":"Choose between deck edits, restoring Will and buying passive Curios lasting the run."}
+{"id":"m4556750-1","statement":"Each turn involves spinning reels that grant actions or resources such as gold."}
+{"id":"m3446840-1","statement":"Opponent decks and trinkets are randomly set at run start."}
+{"id":"m4157070-1","statement":"Clearing a floor allows the player to take one of three reward cards."}
+{"id":"m2464880-1","statement":"Take a new card, reroll the choices or skip the reward."}
+{"id":"m3284290-1","statement":"Rune interactions depend on location, adjacency, overlap and lasting effects."}
+{"id":"m4957150-1","statement":"Remove cards that slow the deck as opponents grow stronger."}
+{"id":"m4529660-1","statement":"Customize a slot machine by swapping its symbols and multipliers."}
+{"id":"m4709490-1","statement":"Permanent Black Market purchases can reduce shop prices or raise the item limit per visit."}
+{"id":"m2794280-1","statement":"Map expansion and tower placement compete for the same limited mana."}
+{"id":"m3795960-1","statement":"Collect and draw cards to trigger actions in a solitaire-style encounter.","retag":"draw"}
+{"id":"m4967490-1","statement":"Draft cards amid randomized rewards and encounters."}
+{"id":"m4967830-1","statement":"Deeper floors double step value while every move risks permanent loss of a soul for that run."}
+{"id":"m2821380-1","statement":"Buy cards and improve them for the current strategy."}
+{"id":"m2691360-1","statement":"Unlock cards and discover rare items that can help on later attempts."}
+{"id":"m2785570-1","statement":"Collect upgrades and relics and make decisions during randomized events."}
+{"id":"m4577360-1","statement":"Three acts of fifteen floors feature shops, encounters, events and hot springs.","retag":"variety"}
+{"id":"m2837790-1","statement":"A spin is followed by a random board rearrangement. The affected objects are unspecified."}
+{"id":"m4603750-1","statement":"When leveling in combat, choose from random Traits such as speed or defense."}
+{"id":"m4026180-1","statement":"Buy items to improve hand multipliers or increase starting plays and discards per round."}
+{"id":"m2522270-1","statement":"Attach different runes to alter card damage, draw, energy or debuff behavior."}
+{"id":"m3393180-1","statement":"Select desired cards directly from the deck to assemble a combination."}
+{"id":"m1344210-1","statement":"Trade experience points for the ability to choose cards."}
+{"id":"m997710-1","statement":"Every reshuffle adds one insanity debuff, increasing card costs."}
+{"id":"m5459170-1","statement":"Spend chips earned from achievements on persistent upgrades and unlocks."}
+{"id":"m5345290-1","statement":"Use tips to acquire sushi cards or chef improvements."}
+{"id":"m5193510-1","statement":"Bank a simple combination or retain tiles for a larger self-draw multiplier."}
+{"id":"m4090730-1","statement":"Generated routes vary access to duels, merchants and sculptors."}
+{"id":"m3046020-1","statement":"Level up to unlock artifacts or find them in play and purchase them with Essence."}
+{"id":"m2468100-1","statement":"Unlock over 200 relics and more than 100 cards with swaps between encounters."}
+{"id":"m2650340-1","statement":"Runs unlock improved cards while defeating bosses yields special cards."}
+{"id":"m3128280-1","statement":"Certain dice grant additional rerolls or raise a scoring factor."}
+{"id":"m3134570-1","statement":"Link items in slots to improve abilities and equipment."}
+{"id":"m4966990-1","statement":"One example adds a card draw triggered by dealing damage with selected equipment."}
+{"id":"m4454170-1","statement":"Each run randomizes bosses' abilities and vulnerabilities.","role":"trigger"}
+{"id":"m3810920-1","statement":"Meeting stated conditions allows an Experience Card to improve abilities permanently."}
+{"id":"m2793020-1","statement":"Runes modify equipment and upgrading gear raises character stats."}
+{"id":"m5451830-1","statement":"Use a reaction codex to combine effects in custom wands."}
+{"id":"m2605600-1","statement":"Chain the abilities of cards to form combinations."}
+{"id":"m5273150-1","statement":"Between raids the player can select talismans, improve cards and receive rewards."}
+{"id":"m3700250-1","statement":"Paths and opponents are generated randomly alongside varied events.","retag":"agency"}
+{"id":"m3668640-1","statement":"The store offers relics, key cards, a hand-size increase and deck thinning."}
+{"id":"m5576120-1","statement":"Runs yield tips for buying Jokers. Some also come from challenges."}
+{"id":"m1266430-1","statement":"Both chapter maps and combat scenes use random generation."}
+{"id":"m1156060-1","statement":"Choose between closing distance and remaining farther away for spells."}
+{"id":"m3099830-1","statement":"Collect materials to make cards or extract with the materials for an advantage on the next run.","retag":"loss"}
+{"id":"m1842510-1","statement":"Round earnings fund robot purchases and upgrades."}
+{"id":"m5308960-1","statement":"Holding Secret Art allows spending eight Qi to activate a move."}
+{"id":"m3931980-1","statement":"Collect multiple copies of a companion to change its abilities and stats through evolution.","retag":"scaling"}
+{"id":"m2054770-1","statement":"Each turn adds a card to a grid before all grid cards are played.","retag":"synergy"}
+{"id":"m4093240-1","statement":"Battle and event cards can be taken or skipped."}
+{"id":"m3573920-1","statement":"Cards can be improved, traded or removed."}
+{"id":"m2824310-1","statement":"Pieces deploy automatically. Players focus on deck composition and artifact interactions."}
+{"id":"m2652600-1","statement":"Random events can provide items."}
+{"id":"m2758970-1","statement":"Choose defensive ground or seek bonuses tied to specific terrain."}
+{"id":"m2515520-1","statement":"Select cards and purchase additional cards or artifacts with gold at shops."}
+{"id":"m3558240-1","statement":"Choose upgrades during a run and specialize to evolve them."}
+{"id":"m2892060-1","statement":"Stages end with randomly selected bosses."}
+{"id":"m2416920-1","statement":"Failure removes the acquired items and cards and restarts the run."}
+{"id":"m5351930-1","statement":"Recruit and improve monsters with differing traits."}
+{"id":"m4259520-1","statement":"Increasing hoarding rank opens additional foods and survival skills."}
+{"id":"m2638050-1","statement":"Between floors the player can upgrade gear."}
+{"id":"m1716940-1","statement":"Generated events present decisions during the journey."}
+{"id":"m4291760-1","statement":"Two characters differ in approach, one using elemental deckbuilding and the other stacking combinations and experience.","retag":"variety"}
+{"id":"m2655590-1","statement":"Food, timber, gold and stone compete for attention in sustaining a population."}
+{"id":"m5361410-1","statement":"Allocate energy while considering opponent plans and combining skills with other cards."}
+{"id":"m2971360-1","statement":"Stack multiple minions on the same tile."}
+{"id":"m1440350-1","statement":"The entire hand can be played if its cards connect, with neither mana nor action points."}
+{"id":"m1915780-1","statement":"Actions include displacing units, teleporting randomly for energy or causing an effect near a landing site."}
+{"id":"m5501720-1","statement":"Honey expands both the draft pool and the shop inventory."}
+{"id":"m3308190-1","statement":"Apply multiple stickers to alter effects."}
+{"id":"m4159190-1","statement":"Higher-tier artifacts accommodate several inscriptions that combine their effects."}
+{"id":"m5352370-1","statement":"Fate Gambler spends chips to reroll fortune for a turn or cover missing energy."}
+{"id":"m4944200-1","statement":"Drawing a duplicate ends the round."}
+{"id":"m2460070-1","statement":"The map includes random battles along with stores, events and rest areas."}
+{"id":"m2243070-1","statement":"Route choices can alter drop rates or unlock positions."}
+{"id":"m1476400-1","statement":"Use gems to add abilities, forge copies, smelt Mana cards or merge similar cards."}
+{"id":"m3947390-1","statement":"Improve individual die faces at a forge or swap faces between dice."}
+{"id":"m4326740-1","statement":"Fifteen modes emphasize factions and can unlock mechanics and nodes for other modes."}
+{"id":"m5125720-1","statement":"Different modifiers can affect faction trends, roll chances twice or let the shop extend credit."}
+{"id":"m3810010-1","statement":"Each run randomizes possible card values and suits."}
+{"id":"m2798690-1","statement":"Add, remove, improve or downgrade cards. Frequent changes can interfere with combinations."}
+{"id":"m4732700-1","statement":"Every run yields Ash for the Forge, including failures."}
+{"id":"m2775160-1","statement":"More than fifty possible events and encounters are mixed into runs at random."}
+{"id":"m997950-1","statement":"Navigate a randomly arranged hexagonal universe by ship."}
+{"id":"m4269720-1","statement":"Make poker hands from five dice and spend available rerolls."}
+{"id":"m3889600-1","statement":"Recruit units and draft loot after rounds to build an army pool."}
+{"id":"m1184820-1","statement":"Persistent upgrades can be enabled or disabled."}
+{"id":"m5423650-1","statement":"Both forty-card decks are sampled randomly from a single shared pool."}
+{"id":"m1732090-1","statement":"Replace tiles held in hand at any time."}
+{"id":"m2174510-1","statement":"During a race, select from random upgrades and unlock bonuses."}
+{"id":"m4262070-1","exclude":"marketing"}
+{"id":"m5423300-1","statement":"An illustrative transaction spends ten Ancient Coins on a Curio and five on a reroll. Ordinary prices are unspecified."}
+{"id":"m3719450-1","statement":"Assign mana to cards in hand to activate abilities."}
+{"id":"m2663790-1","statement":"Options include removing tiles, reaching undrawn cards, gaining rerolls and skipping."}
+{"id":"m5348230-1","statement":"Winning and losing both provide an unlock. The reward is unspecified."}
+{"id":"m3302460-1","statement":"Cards used by opponents stay visible during combat."}
+{"id":"m3325390-1","statement":"Choose two Aspects and draft from both class pools."}
+{"id":"m2117960-1","statement":"Clearing a wave opens a choice of skills or improvements."}
+{"id":"m3540660-1","statement":"Spend currency earned from run progress to unlock cards and characters."}
+{"id":"m1727520-1","statement":"Each of ten mountain stations offers a card choice and a chance to make gear."}
+{"id":"m4296270-1","statement":"Choose between waiting for a General's countdown and deploying inexpensive Vanguards."}
+{"id":"m2516820-1","statement":"After rotating, the game computes energy from the combination of pieces."}
+{"id":"m3073990-1","statement":"Defeating stronger opponents grants coins usable in five specialized shops."}
+{"id":"m3043320-1","statement":"A Job card selects a crew ability and other cards in hand can increase its output.","retag":"synergy"}
+{"id":"m1582900-1","exclude":"repeat"}
+{"id":"m5573060-1","statement":"Campfires provide healing, a single-card discard and a one-card upgrade."}
+{"id":"m4520900-1","statement":"An upgrade sequence advances from bronze through silver and gold to diamond."}
+{"id":"m2205260-1","statement":"Collect gold and experience dropped in combat for upgrades and character levels."}
+{"id":"m2756460-1","statement":"React to a countdown with shields, repairs or mitigation before it runs out."}
+{"id":"m2074480-1","statement":"Choose from characters whose randomized appearance depends in part on the destination."}
+{"id":"m4838130-1","statement":"Three factions have different units and the campaign changes randomly per run."}
+{"id":"m2383190-1","statement":"Dungeon improvements include raising health or energy and unlocking rest options."}
+{"id":"m5024380-1","statement":"Choose locations, combine cards, equip items and set a formation before battle."}
+{"id":"m3238220-1","statement":"Tower placement directs the path through a maze."}
+{"id":"m3705150-1","statement":"Prepare for an expedition by unlocking permanent shop improvements and assembling the initial deck."}
+{"id":"m5275080-1","statement":"Maps, foes, drops and other rewards are randomized."}
+{"id":"m4366080-1","statement":"Draw from a deck on the table and stack card effects."}
+{"id":"m4881390-1","statement":"Boss modifiers may reduce redraws, hide cards or tax particular suits."}
+{"id":"m1727590-1","statement":"Trying different strategies over multiple runs opens characters, events and bosses."}
+{"id":"m4024470-1","statement":"Cards in hand resolve in sequence from left to right."}
+{"id":"m5343970-1","statement":"Reach a score target within a ball budget and invest in passive effects or upgrades at the shop."}
+{"id":"m2959310-1","statement":"Buy new cards with gold each round."}
+{"id":"m5582200-1","statement":"Merchants remember the player and offer trades involving blood, sleep or a name."}
+{"id":"m3995830-1","statement":"Twenty-two Fluffies have powers that change, remove or improve wall tiles."}
+{"id":"m4224320-1","exclude":"unclear"}
+{"id":"m1314770-1","statement":"Pick a faction, its general and equipment before setting out."}
+{"id":"m4465730-1","statement":"Persistent upgrades, rule unlocks and sector bonuses can alter a run."}
+{"id":"m5041740-1","statement":"Spend resources and reroll the shop selection between encounters."}
+{"id":"m5143840-1","statement":"A branching star map offers events, merchants, forges and gambles."}
+{"id":"m3909120-1","statement":"Endless mode reshuffles decks and increments seeds."}
+{"id":"m3341140-1","statement":"Improve inventory during recurring shop phases."}
+{"id":"m5074650-1","statement":"A limited mana pool forces a choice between reacting to the next announced action and saving a skill."}
+{"id":"m1793900-1","statement":"Match identical tiles and clear the board to advance to another level."}
+{"id":"m3320370-1","statement":"Choose which characters to draw cards from in response to the opponent's plans.","retag":"draw"}
+{"id":"m5285090-1","statement":"Reroll a card reward once for coins. Each merchant offers one oath or relic."}
+{"id":"m3415530-1","statement":"Purchase stickers or packs, reroll the stock and select one of three options per pack."}
+{"id":"m4810320-1","statement":"A run begins with randomized wagons, bells and trinkets."}
+{"id":"m4417700-1","statement":"Recast preserves the roll budget, Chaos ensures at least a triple and Lucky Six fixes one die at six."}
+{"id":"m1135860-1","statement":"The map is generated randomly at the cluster level."}
+{"id":"m4894870-1","statement":"Purchase stones to improve scoring."}
+{"id":"m3902340-1","statement":"Combining tiles of a common color or rank triggers a combo. Linking the whole board unlocks a separate one."}
+{"id":"m3330210-1","statement":"Ingredients fall randomly and can bounce or merge to start reactions."}
+{"id":"m4428910-1","statement":"Shop controls allow rerolling, holding one symbol across visits or pruning a symbol from the pool."}
+{"id":"m4140190-1","statement":"The target rises between rounds. Shop purchases can improve starting dice or add new ones."}
+{"id":"m5515770-1","statement":"The starting deck can include up to four unlocked cards."}
+{"id":"m4459090-1","statement":"Routes with patterns such as consecutive even numbers trigger Trail Bonuses.","retag":"synergy"}
+{"id":"m2228010-1","statement":"Generated card dungeons allow movement only rightward and downward."}
+{"id":"m2631650-1","statement":"Choose ability cards during level progression."}
+{"id":"m5367960-1","statement":"Bet, raise, fold or exchange cards during successive poker hands.","retag":"draw"}
+{"id":"m4623860-1","statement":"A preview reveals the result before the action is confirmed."}
+{"id":"m5301700-1","statement":"Immediate acquisition generates Noise that can draw a response."}
+{"id":"m3060830-1","statement":"Move, exchange and reposition units in a battle queue."}
+{"id":"m1964200-1","statement":"Combat excludes random card draws. The exact ordering rule is unspecified."}
+{"id":"m3462780-1","statement":"Cards place plants or structures on a hexagonal island to terraform it."}
+{"id":"m3760160-1","exclude":"repeat"}
+{"id":"m5513330-1","statement":"Using all twenty cards triggers a reshuffle by the Jester."}
+{"id":"m2889780-1","statement":"Allocate a twelve-hour day to improving a Spelldrive and collecting Technospells."}

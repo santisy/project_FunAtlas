@@ -1,0 +1,54 @@
+{
+  "sha256": "3810ac7e74e8db390ea2ae280ba952f0f9cd243bfe95389b3411c0b6ff0b5216",
+  "problems": [],
+  "scenarios": [
+    {
+      "width": 320,
+      "height": 585,
+      "states": 40,
+      "controls": "help, deck, cancel, audio, refresh, undo, restart, new seed"
+    },
+    {
+      "width": 1366,
+      "height": 710,
+      "states": 40,
+      "controls": "help, deck, cancel, audio, refresh, undo, restart, new seed"
+    },
+    {
+      "width": 390,
+      "height": 790,
+      "states": 40
+    },
+    {
+      "width": 768,
+      "height": 936,
+      "states": 40
+    },
+    {
+      "width": 1024,
+      "height": 650,
+      "states": 40
+    },
+    {
+      "width": 1280,
+      "height": 630,
+      "states": 40
+    },
+    {
+      "width": 1440,
+      "height": 844,
+      "states": 40
+    },
+    {
+      "width": 375,
+      "height": 610,
+      "states": 40
+    },
+    {
+      "width": 844,
+      "height": 368,
+      "states": 40
+    }
+  ],
+  "displayStyle": "b99720e2dbc727f93423eb12d5d855654bb3fae15e52c2ec49228dfd1053eb9a"
+}

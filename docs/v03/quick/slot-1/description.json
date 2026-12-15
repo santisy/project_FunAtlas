@@ -1,0 +1,14 @@
+{
+  "name": "Trade with the spoon",
+  "mechanic": "Pick a card to serve one cat. The ingredient on the spoon goes to the other cat. The card and spoon then trade places.",
+  "deck": "The four cards show both servings. A green check marks a new match. A muted serving adds nothing to the order but can still set up the next spoon.",
+  "decision": {
+    "basis": "The maker tried Noodles and Egg on a small phone. The two servings on each card looked equally useful even when a cat had already received that ingredient.",
+    "before": "After Noodles and Egg, the Noodles card showed the two servings without saying that neither would fill an outstanding request.",
+    "after": "Neither serving gets a green check. Broth now shows a check for Miso. Fish cake and Scallion show checks for Nori.",
+    "limit": "The maker used the visible order lists and its own previews. The check marks show immediate progress. They do not predict a winning sequence."
+  },
+  "evidence": [],
+  "sha256": "d7fb9be781dc648431217f86315f9096a9409406af02b56e41dd2996a20b697e",
+  "draft": "6e88ffa3edfc5455ae048847ffa5be941e7df3b509b16fd13945233592b9f1f4"
+}

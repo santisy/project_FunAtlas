@@ -1,0 +1,94 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"possible\": true,\n  \"viable_first\": [\n    \"wind\"\n  ],\n  \"legal_without_path\": [\n    \"moon\",\n    \"lamp\",\n    \"map\"\n  ],\n  \"blocked_first\": [\n    {\n      \"step\": 1,\n      \"card\": \"boost\",\n      \"reason\": \"missing_marker\",\n      \"markers\": [\n        \"tailwind\"\n      ],\n      \"shortfall\": 0\n    }\n  ],\n  \"shortest_example\": [\n    {\n      \"step\": 1,\n      \"card\": \"wind\",\n      \"before\": 3,\n      \"paid\": 1,\n      \"gained\": 0,\n      \"overflow\": 0,\n      \"after\": 2,\n      \"new_markers\": [\n        \"tailwind\"\n      ],\n      \"goal_still_reachable\": true\n    },\n    {\n      \"step\": 2,\n      \"card\": \"boost\",\n      \"before\": 2,\n      \"paid\": 2,\n      \"gained\": 0,\n      \"overflow\": 0,\n      \"after\": 0,\n      \"new_markers\": [],\n      \"goal_still_reachable\": true\n    }\n  ],\n  \"extra_starting_energy\": 0,\n  \"observed_steps\": [\n    {\n      \"step\": 1,\n      \"card\": \"wind\",\n      \"before\": 3,\n      \"paid\": 1,\n      \"gained\": 0,\n      \"overflow\": 0,\n      \"after\": 2,\n      \"new_markers\": [\n        \"tailwind\"\n      ],\n      \"goal_still_reachable\": true\n    },\n    {\n      \"step\": 2,\n      \"card\": \"boost\",\n      \"before\": 2,\n      \"paid\": 2,\n      \"gained\": 0,\n      \"overflow\": 0,\n      \"after\": 0,\n      \"new_markers\": [],\n      \"goal_still_reachable\": true\n    }\n  ],\n  \"first_lost_opportunity\": null,\n  \"first_invalid\": null,\n  \"observation\": \"achieved\",\n  \"interpretation\": \"Some legal first plays prevent this goal. They may still serve other goals.\",\n  \"assumptions\": \"One fixed hand, each physical copy once. Require all named markers and forbid any listed blocker. Pay before gaining energy up to capacity, then grant permanent markers. No draws, removals, enemy moves or hidden information. Goal means all target ids played. Trace positions start at one. Reachability says nothing about preference or enjoyment.\"\n}"
+    }
+  ],
+  "structuredContent": {
+    "possible": true,
+    "viable_first": [
+      "wind"
+    ],
+    "legal_without_path": [
+      "moon",
+      "lamp",
+      "map"
+    ],
+    "blocked_first": [
+      {
+        "step": 1,
+        "card": "boost",
+        "reason": "missing_marker",
+        "markers": [
+          "tailwind"
+        ],
+        "shortfall": 0
+      }
+    ],
+    "shortest_example": [
+      {
+        "step": 1,
+        "card": "wind",
+        "before": 3,
+        "paid": 1,
+        "gained": 0,
+        "overflow": 0,
+        "after": 2,
+        "new_markers": [
+          "tailwind"
+        ],
+        "goal_still_reachable": true
+      },
+      {
+        "step": 2,
+        "card": "boost",
+        "before": 2,
+        "paid": 2,
+        "gained": 0,
+        "overflow": 0,
+        "after": 0,
+        "new_markers": [],
+        "goal_still_reachable": true
+      }
+    ],
+    "extra_starting_energy": 0,
+    "observed_steps": [
+      {
+        "step": 1,
+        "card": "wind",
+        "before": 3,
+        "paid": 1,
+        "gained": 0,
+        "overflow": 0,
+        "after": 2,
+        "new_markers": [
+          "tailwind"
+        ],
+        "goal_still_reachable": true
+      },
+      {
+        "step": 2,
+        "card": "boost",
+        "before": 2,
+        "paid": 2,
+        "gained": 0,
+        "overflow": 0,
+        "after": 0,
+        "new_markers": [],
+        "goal_still_reachable": true
+      }
+    ],
+    "first_lost_opportunity": null,
+    "first_invalid": null,
+    "observation": "achieved",
+    "interpretation": "Some legal first plays prevent this goal. They may still serve other goals.",
+    "assumptions": "One fixed hand, each physical copy once. Require all named markers and forbid any listed blocker. Pay before gaining energy up to capacity, then grant permanent markers. No draws, removals, enemy moves or hidden information. Goal means all target ids played. Trace positions start at one. Reachability says nothing about preference or enjoyment."
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.2.0"
+    }
+  }
+}

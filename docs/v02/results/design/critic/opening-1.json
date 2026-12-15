@@ -1,0 +1,70 @@
+{
+  "request": {
+    "question": "Should I guarantee an opening combo in a small deck so the player can choose between making progress and protecting their light, or leave the opening hand random?",
+    "new_project": true
+  },
+  "response": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Opening hand always contains the combo pair plus one light-protection card.",
+      "behavior": "On turn one the player either plays the combo to advance or holds the protection card and delays progress.",
+      "experience": "A meaningful first decision with visible stakes for the light.",
+      "alternative": "Players may always pick progress because protection feels passive, not because the choice is interesting."
+    },
+    "answer": "Guarantee the opening combo. In a small deck, a random opening can leave the player with no real choice, so the progress-versus-protect tension you want never appears. A guaranteed combo makes that trade-off the first decision of every run. The risk is that the opening becomes scripted, so test whether players still vary their choice across hands rather than always picking the same branch.",
+    "revision": null,
+    "references": [],
+    "experiment": {
+      "change": "Compare guaranteed-combo opening against random opening in the same small deck across matched sessions.",
+      "observe": "Count how many of the first three turns each player spends protecting versus progressing, and whether the branch differs between runs.",
+      "reconsider": "If guaranteed openings produce the same branch in nearly every run, the choice is scripted and random may be better."
+    },
+    "question": "What does protecting the light cost the player in tempo or resources, so the trade-off has real weight?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "Undecided: guarantee an opening combo in a small deck so the player chooses between progress and protecting their light, versus leaving the opening hand random. No playtest data yet; both options remain proposals.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Should I guarantee an opening combo in a small deck so the player can choose between making progress and protecting their light, or leave the opening hand random?",
+      "deckbuilder opening hand mulligan guaranteed combo vs random draw",
+      "roguelike deckbuilder resource protection versus progress tradeoff",
+      "deckbuilder small deck consistency opening hand design"
+    ],
+    "retrieved": [
+      "griftlands-patch06-a",
+      "banners-zh02-2",
+      "m2079160-1",
+      "spire-en11-2",
+      "m919370-1",
+      "chrono-patch05-a",
+      "bayou-en07-36",
+      "m2794280-1",
+      "m4366080-1",
+      "hellcard-patch03-b"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "2ef87a349eacdb62ead77363a97bcb648edd55f83641c88b639871602506583c",
+        "prompt_tokens": 406,
+        "completion_tokens": 88,
+        "cache_hits": 256,
+        "ms": 1076.432
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "a71327135910165e1d47a6e66c0f3acbc2a66a0e546cbec97582547c513cff19",
+        "prompt_tokens": 1245,
+        "completion_tokens": 310,
+        "cache_hits": 384,
+        "ms": 1937.862
+      }
+    ],
+    "source_correction": null
+  }
+}

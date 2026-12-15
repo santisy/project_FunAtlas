@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "deckbuilder draft pick strategy card pool synergy",
+    "roguelike deckbuilder card rarity draft balance",
+    "deck thinning versus card pool dilution draft"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "c2eb61b41d6149b230c4a02a94d59ffe06311626243beebb460e924a660017a6",
+      "prompt_tokens": 388,
+      "completion_tokens": 103,
+      "cache_hits": 128,
+      "ms": 817.621
+    }
+  ]
+}

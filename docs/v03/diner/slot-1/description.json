@@ -1,0 +1,14 @@
+{
+  "name": "Choose a customer",
+  "mechanic": "Pick a cat on each card. The ladle passes an ingredient to your next customer. In shift three you must alternate cats until one bowl is full. A Shared card can still reach a waiting cat.",
+  "deck": "Your first basic ingredient becomes a Quick offer. Upgrade both copies for a free play, use Lucky to set up a wild ladle or share with the other cat.",
+  "decision": {
+    "basis": "The maker found a misleading total. The old button could say Dot +3 even when two items went to Dot and one to Yuki. The revision separates those gains. A second change makes Lucky useful as an opener.",
+    "before": "In shift two, offering Lucky Scallion to Dot with an empty ladle filled one request and saved a wild scoop.",
+    "after": "The same play fills two requests, Scallion and Broth, and keeps the next wild scoop. The play costs one in both builds.",
+    "limit": "The maker compared upgrade policies with a scripted strategy. The result depends on that strategy. No outside reviewer saw this draft."
+  },
+  "evidence": [],
+  "sha256": "7670b7f134df8ff6e931a97242b99c5cc6abf43738a43e88345a0d8b5a5483b3",
+  "draft": "d3335760c9fd38387397f0711d44b2db0c83aa79154d4f81ab87f4879fc06723"
+}

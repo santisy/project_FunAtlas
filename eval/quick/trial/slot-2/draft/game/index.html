@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midnight Noodle Club</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#391d15;--jade:#086054;--paper:#fff1ce;--gold:#e8b15e;--s: min(1vh, .69vw);--serif:Georgia,"Times New Roman",serif}
+body{margin:0;color:var(--ink);background:#231109;font-family:Arial,sans-serif}
+main{height:100vh;height:100dvh;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(#28090436,transparent 27%,transparent 62%,#2b0a0533 90%,#1c070674),url('assets/scene.png') center/100% 100%;user-select:none}
+main:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 56%,transparent 55%,#2c06063d)}
+.rain{position:absolute;z-index:-1;inset:19% 11% 34%;overflow:hidden;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+.rain i{position:absolute;top:-15%;width:1px;height:9%;background:linear-gradient(transparent,#c9faff80);animation:fall 1s linear infinite}
+@keyframes fall{to{transform:translate(-18px,57vh)}}
+h1,h2,p{margin:0}
+h1{white-space:nowrap;display:flex;align-items:center;justify-content:center;position:absolute;top:0;height:15.8%;width:100%;color:#fff3ca;text-shadow:0 .045em #7a1c0f,0 .087em #471107,0 4px 12px #380500;letter-spacing:-.035em;font:900 min(8.4vh,5.9vw)/1 var(--serif);-webkit-text-stroke:.012em}
+.stars{fill:#ffcf64;width:1.04em;margin:0 .24em;filter:drop-shadow(0 2px 2px #6f1a0b)}
+.stars:last-child{transform:scaleX(-1)}
+.paper{background:linear-gradient(110deg,#ffe5ac55,transparent 27%,#fff9e4aa 55%,transparent),var(--paper);border:2px solid #733515;box-shadow:0 3px 0 #9c542a,0 5px 0 #341909,0 8px 13px #2c090785,inset 0 0 0 3px var(--paper),inset 0 0 0 4px #d89e50}
+#ticket{position:absolute;top:39.7%;left:50%;width:calc(40 * var(--s));transform:translate(-50%,-50%) rotate(-1deg);padding:calc(2.5 * var(--s)) calc(2.3 * var(--s));border-radius:14px;text-align:center;font-size:clamp(14px,2.36 * var(--s),24px);line-height:1.32}
+#ticket:before,#ticket:after{content:"";position:absolute;top:10px;width:7px;height:7px;background:#e49e48;border:1px solid #b87637;box-shadow:inset 0 1px 2px #fff4bd,0 1px 1px #8f492c;border-radius:100%}
+#ticket:before{left:11px}#ticket:after{right:11px}
+h2{font:900 1.55em/1.1 var(--serif);letter-spacing:-.03em}
+#ticket h2{margin-bottom:.36em;color:#732915}
+#ticket strong{color:#934019}
+#ticket .swap{display:block;font-weight:bold;color:#005747;margin-top:.24em}
+#ticket small{display:block;font-size:.9em;margin:.2em 0 .65em}
+.counter{display:inline-flex;align-items:center;justify-content:center;gap:.54em;background:linear-gradient(#087563,#005348);padding:.33em 1em .37em;color:#fff6dc;font-weight:bold;border-radius:2em;box-shadow:0 2px 0 #04342c}
+.dots{display:flex;gap:3px}
+.dots i{background:#ffd570;width:.56em;height:.56em;border-radius:50%;box-shadow:0 1px 0 #46200970}
+.dots .off{background:#123f39;box-shadow:0 0 0 1px #77a89c}
+.guest{position:absolute;left:calc(50% - 36 * var(--s));bottom:37.5%;width:calc(28 * var(--s));text-align:center;--tag:#ad3b13;--tag2:#d05b1f}
+#nori{left:calc(50% + 36 * var(--s));--tag:#242037;--tag2:#423957}
+.guest{transform:translateX(-50%)}
+.guest>*{position:relative}
+main:after{content:"";position:absolute;inset:54% 0 0;z-index:-1;background:linear-gradient(transparent,#3c0e0255),url('assets/scene.png') center bottom/100% 140vh;mask-image:linear-gradient(transparent,#000 4%)}
+.cat{background:url('assets/hero.png') left top/200% 200%;width:calc(37 * var(--s));aspect-ratio:1;margin:0 0 calc(-2.9 * var(--s)) calc(-4.5 * var(--s));filter:drop-shadow(0 4px 5px #24080484);transform-origin:bottom;animation:breathe 4.3s ease-in-out infinite}
+#nori .cat{background-position:right top;animation-delay:-1.3s}
+@keyframes breathe{50%{transform:scale(1.013,.982) rotate(1deg)}}
+.order{border-radius:14px;padding:calc(2.8 * var(--s)) calc(1.45 * var(--s)) calc(1.4 * var(--s))}
+.tag{position:absolute;z-index:1;left:50%;transform:translate(-50%,-50%);top:0;font: bold max(15px,3 * var(--s))/1 var(--serif);background:linear-gradient(var(--tag2),var(--tag));color:#fff4d8;border:2px solid #ffdc92;box-shadow:0 1px 4px #421500a1;border-radius:2em;padding:.13em 1em .18em;display:flex;align-items:center;gap:.36em}
+.paw{width:.8em;height:.8em;fill:currentColor;transform:rotate(-13deg)}
+.slots{display:flex;justify-content:space-between}
+.food{display:block;background-image:url('assets/cards.png');background-size:300% 200%;background-position:var(--x) var(--y)}
+.egg{--x:100%;--y:0%}.fish{--x:0%;--y:100%}.greens{--x:50%;--y:100%}.chili{--x:100%;--y:100%}
+.slot{position:relative;width:22.5%;aspect-ratio:1;border-radius:22%;box-shadow:0 0 0 1px #793512,0 2px 1px #5a231a6b}
+.done:after{content:"✓";display:grid;place-items:center;position:absolute;inset:0;border-radius:inherit;background:#004b3c99;color:white;text-shadow:0 2px 2px #003426;font:bold max(19px,4 * var(--s))/1 Arial;box-shadow:0 0 0 2px #008064}
+.bowl{position:absolute;width:55%;left:-55%;bottom:-5%;filter:drop-shadow(0 4px 2px #30100c80);pointer-events:none}
+#nori .bowl{left:100%}
+.steam{stroke:#fff4df;stroke-linecap:round;stroke-width:3;fill:none;animation:steam 2.4s ease-in-out infinite}
+@keyframes steam{0%,100%{opacity:0;transform:translateY(6px)}50%{opacity:.8;transform:translateY(-6px)}}
+#hand{display:flex;justify-content:center;gap:calc(2.3 * var(--s));position:absolute;inset:auto 0 3.3%;height:32%;font-size:clamp(14px,2.55 * var(--s),28px)}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.card{container-type:inline-size;position:relative;width:calc(28.8 * var(--s));padding:calc(1.26 * var(--s));border-radius:calc(2 * var(--s));display:flex;flex-direction:column;align-items:stretch;transition:translate .15s,filter .12s,box-shadow .13s}
+.card .art{flex:auto;position:relative;overflow:hidden;border-radius:calc(1.12 * var(--s));margin-bottom:.32em;box-shadow:0 0 0 1px #612d16}
+.art .food{position:absolute;top:50%;transform:translateY(-50%);width:100%;aspect-ratio:1}
+.key{position:absolute;top:.24em;left:.24em;border-radius:50%;background:#fff2ce;border:2px solid #773e21;box-shadow:0 2px 4px #43160391;font:900 1.03em/1 var(--serif);width:1.62em;aspect-ratio:1;display:grid;place-items:center}
+.effect{display:flex;align-items:center;gap:.26em;padding:.17em .13em;font:bold 1.06em/1.08 var(--serif);white-space:nowrap;letter-spacing:-.02em}
+.effect+.effect{border-top:1px dashed #c59759}
+.effect b{margin-right:auto;font:bold .78em Arial,sans-serif;color:#9b3614;letter-spacing:-.01em}
+.effect:last-child b{color:#3d3352}
+.head{width:1.3em;height:1.12em;overflow:hidden;position:relative}
+.head:before{content:"";position:absolute;inset:0 0 auto;background:url("assets/hero.png") left top/200% 200%;aspect-ratio:1;transform:scale(1.25);transform-origin:top}
+.effect:last-child .head:before{background-position:right top}
+@media(hover:hover){.card:hover{translate:0 -5px;filter:brightness(1.05);box-shadow:0 0 0 3px #ffcf61,0 9px 14px #32140a}}
+.card:active{translate:0 3px}
+button:focus-visible{outline:4px solid #57ffe5;outline-offset:3px}
+#ending{z-index:6;position:absolute;inset:0;background:linear-gradient(#15081522 30%,#1508178c);display:grid;place-items:end center;padding:0 12px 4vh}
+main:has(#ending:not([hidden])) #ticket{visibility:hidden}
+@media(min-aspect-ratio:9/10) and (max-height:640px){
+ #ending{place-items:center;background:#15081799;padding:10px}
+}
+[hidden]{display:none!important}
+.result{text-align:center;border-radius:18px;padding:1.5em;width:min(100%,420px);font-size:clamp(16px,2.8vh,21px);line-height:1.4}
+.result h2{font-size:1.9em;color:var(--jade);margin-bottom:.36em}
+#replay{display:inline-block;background:var(--jade);color:white;font-weight:bold;padding:.62em 2.2em;border:0;border-radius:2em;box-shadow:0 4px #003e34;margin-top:1.1em}
+.fly{position:absolute;z-index:5;border-radius:18%;pointer-events:none;box-shadow:0 0 0 2px #ffe8aa,0 5px 8px #2c100469}
+.heart{position:absolute;font-size:calc(5 * var(--s));color:#ff7272;text-shadow:0 2px #802d1f;pointer-events:none;-webkit-text-stroke:1px #ffeaa2}
+@media(max-aspect-ratio: 5/4){
+:root{--s:min(.91vh,.95vw)}
+main{background-size:cover}
+h1{height:12%;font-size:7.3vw}
+.guest{left:22%;bottom:40%;width:29%}#nori{left:78%}
+.cat{width:130%;margin-left:-15%}
+.bowl{left:-22%;width:40%;bottom:83%}#nori .bowl{left:82%}
+#ticket{width:36%;font-size:clamp(14px,2.1vw,20px);top:38%}
+#hand{height:32%;gap:1.5vw;bottom:4%;font-size:2.25vw}
+.card{width:22.6vw}
+.order{padding-top:3.2vw}
+}
+@media(max-aspect-ratio: 9/10){
+:root{--s:min(.74vh,1vw)}
+main{background-size:100% 100%,auto 83%;background-position:center,30% top;background-repeat:no-repeat;background-color:#682711}
+main:after{content:"";position:absolute;inset:77% 0 0;z-index:-1;background:linear-gradient(transparent,#3915118f),url('assets/scene.png') center bottom/auto 100vh;mask-image:linear-gradient(transparent,#000 22%)}
+h1{height:9%;font-size:min(7.65vw,5.5vh)}.stars{display:none}
+.guest{left:25.6%;bottom:64.3%;width:min(41vw,25vh)}#nori{left:74.4%}
+.cat{width: min(44vw,21.8vh);margin:0 auto max(-2.4vh,-5vw)}
+.order{padding:min(4vw,2.2vh) min(2vw,1.1vh) min(2vw,1vh);border-radius:11px}
+.tag{font-size:min(4.5vw,2.6vh)}
+.bowl{width:36%;left:-11%;bottom:94%}#nori .bowl{left:75%}
+#ticket{top:45%;width:min(95%,62vh);font-size:clamp(13px,min(3.9vw,2.18vh),20px);padding:.66em 1em;transform:translate(-50%,-50%);line-height:1.23}
+#ticket:before,#ticket:after{display:none}
+#ticket h2{font-size:1.36em;text-align:left;margin-bottom:.3em}
+.counter{position:absolute;top:.64em;right:1em;font-size:.91em;padding:.32em .67em}
+.dots{display:none}
+#ticket .swap,#ticket small{display:inline;margin:0;font-size:1em}
+#hand{height:44%;bottom:2%;display:grid;grid-template-columns:repeat(2,min(46vw,30vh));grid-template-rows:1fr 1fr;gap:1.65vh 2.8vw;font-size:clamp(13px,min(4.35vw,2.25vh),22px)}
+.card{width:100%;border-radius:12px;padding:max(7px,1.1vh)}
+.card .art{border-radius:6px;margin-bottom:.18em}
+.effect{padding:.08em .1em;font-size:1.04em}
+.effect b{font-size:.84em}
+}
+@media(min-aspect-ratio:5/4) and (max-height:540px){
+h1{height:14%;font-size:9vh}
+#ticket{font-size:clamp(12px,min(3.9vh,1.68vw),15px);width:36%;padding:8px 12px;line-height:1.16;top:37.6%}
+#ticket:before,#ticket:after{display:none}
+#ticket h2{font-size:1.32em;margin:0 0 .25em;text-align:left}
+.counter{position:absolute;right:11px;top:8px;font-size:.92em;padding:.22em .6em}
+.dots{display:none}
+#ticket small,#ticket .swap{display:inline;font-size:1em}
+.guest{left:20%;width:min(21vw,37vh);bottom:42%}#nori{left:80%}
+.cat{width:39vh;margin:0 auto -5vh;max-width:112%}
+.order{padding:10px 7px 6px;border-radius:10px}
+.tag{font-size:14px}
+.bowl{width:45%;left:-44%}#nori .bowl{left:99%}
+#hand{height:36.4%;bottom:2.6%;gap:2vw;font-size:clamp(13px,min(4.1vh,2.1vw),17px)}
+.card{width:min(22vw,46vh);padding:7px;border-radius:10px}
+.card .art{border-radius:5px;margin-bottom:2px}
+.effect{padding:.06em .1em}
+.effect b{font-size:.87em}
+}
+.cat{left:50%;translate:-50% 0;margin-left:0}
+.card>*{pointer-events:none}
+@container (max-width:150px){
+ .effect{font-size:min(1.04em,10.4cqw);gap:.22em;padding-inline:0}
+ .head{flex:none;width:1.18em}
+ .effect b{font-size:.82em}
+}
+@container (max-width:119px){
+ .head{display:none}
+ .effect{font-size:min(13px,12cqw)}
+}
+@media(min-aspect-ratio:5/4) and (max-height:540px) and (max-width:780px){
+#ticket h2{text-align:center}
+.counter{position:static;display:flex;width:fit-content;margin:5px auto 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="rain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<path id="twinkle" d="M25 9Q26 24 35 26Q26 29 25 43Q23 29 15 26Q23 24 25 9 M9 0Q10 9 16 10Q10 12 9 20Q7 12 2 10Q7 9 9 0 M5 33Q6 39 10 40Q6 41 5 47Q4 41 0 40Q4 39 5 33"/>
+<g id="pawprint"><ellipse cx="4" cy="10" rx="3" ry="4"/><ellipse cx="10" cy="5" rx="3" ry="4"/><ellipse cx="17" cy="5" rx="3" ry="4"/><ellipse cx="23" cy="10" rx="3" ry="4"/><path d="M5 20Q13 3 22 20Q24 27 15 24Q13 23 10 24Q3 26 5 20"/></g>
+<linearGradient id="glaze" x2="0" y2="1"><stop stop-color="#0c8b75"/><stop offset="1" stop-color="#073335"/></linearGradient>
+<g id="ramen" stroke="#481e15" stroke-width="2.4">
+<path d="M42 97v8q17 6 36 0V97" fill="#ffedbe"/>
+<path d="M4 60Q14 108 60 103Q106 108 116 60" fill="url(#glaze)"/>
+<path d="M10 74Q60 101 110 74M14 80Q60 105 106 80" fill="none" stroke="#ffdf92" stroke-width="2"/>
+<ellipse cx="60" cy="60" rx="56" ry="18" fill="#ffedbe"/>
+<ellipse cx="60" cy="61.5" rx="50" ry="13" fill="#bc5316"/>
+<path d="M19 59q6-7 17-1t18 0t21-1t22 2M16 64q9-7 20-1t18 0t21-1t27 2M26 69q6-5 17-1t18 0t23 0" fill="none" stroke-width="3.4" stroke="#ffc451"/>
+</g>
+</defs>
+</svg>
+<h1><svg class="stars" viewBox="0 0 40 48" aria-hidden="true"><use href="#twinkle"/></svg>Midnight Noodle Club<svg class="stars" viewBox="0 0 40 48" aria-hidden="true"><use href="#twinkle"/></svg></h1>
+<section id="miso" class="guest"></section>
+<section id="nori" class="guest"></section>
+<section class="paper" id="ticket">
+<h2>Fill both orders!</h2>
+<p>Pick a card for <strong>Miso</strong>. <b>Nori</b> gets the next card (4 → 1). <span class="swap">The two cards swap.</span> <small>Extras are OK.</small></p>
+<div class="counter"><span class="dots" aria-hidden="true"></span><span id="remaining"></span></div>
+</section>
+<div id="hand"></div>
+<div id="ending" hidden role="dialog" aria-modal="true" aria-labelledby="outcome" aria-describedby="reason">
+<div class="paper result"><h2 id="outcome"></h2><p id="reason"></p><button id="replay">Replay</button></div>
+</div>
+</main>
+<script id="rules">
+function createKitchen(seed = 733) {
+  const names = {egg:'Egg',fish:'Fish cake',greens:'Scallion',chili:'Chili'};
+  const row = Object.keys(names);
+  const cats = [
+    {name:'Miso',order:['egg','egg','greens','chili'],served:[]},
+    {name:'Nori',order:['fish','fish','greens','chili'],served:[]}
+  ];
+  let plays = 5, last = '';
+  function act(id) {
+    const i = row.indexOf(id);
+    if (!plays || i < 0) return false;
+    const j = (i + 1) % row.length, next = row[j];
+    cats[0].served.push(id);
+    cats[1].served.push(next);
+    [row[i],row[j]] = [next,id];
+    last = 'Miso got '+names[id]+', Nori got '+names[next]+'. Cards '+(i+1)+' and '+(j+1)+' swapped.';
+    plays--;
+    return true;
+  }
+  function state() {
+    const orders = cats.map(({name,order,served}) => {
+      const extra = served.slice(), missing = [];
+      const filled = order.map(id => {
+        const i = extra.indexOf(id);
+        if (i < 0) { missing.push(id); return false; }
+        extra.splice(i,1);
+        return true;
+      });
+      return {name,order:order.slice(),served:served.slice(),filled,missing,extra};
+    });
+    const unmet = orders.filter(cat=>cat.missing.length);
+    const phase = plays ? 'play' : unmet.length ? 'lost' : 'won';
+    const needs = unmet.map(cat=>{
+      const items = [...new Set(cat.missing)].map(id=>
+        (cat.missing.indexOf(id)===cat.missing.lastIndexOf(id)?'':'2 × ')+names[id]);
+      return cat.name+' still needs '+items.join(', ')+'.';
+    }).join(' ');
+    const reason = phase==='won' ? 'Miso and Nori got every topping they asked for. Both bowls are complete!' :
+      phase==='lost' ? 'No plays left. '+needs : '';
+    const actions = plays ? row.slice() : [];
+    const cards = actions.map((id,i)=>{
+      const nori = row[(i+1)%row.length];
+      return {id,miso:id,nori,label:(i+1)+'. Give '+names[id]+' to Miso and '+names[nori]+' to Nori, then swap cards '+(i+1)+' and '+((i+1)%row.length+1)+'.'};
+    });
+    const summary = plays ? 'Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. '+plays+' left. '+(last||'No toppings served yet.')+' '+needs : reason+' '+last;
+    return {phase,stage:1,turn:6-plays,plays,actions,summary,names:{...names},row:row.slice(),orders,cards,last,reason};
+  }
+  return {state,act};
+}
+</script>
+<script>
+'use strict';
+const $ = s=>document.querySelector(s);
+const initial = new URLSearchParams(location.search).get('seed');
+let seed = initial===null?733:Number(initial)>>>0, kitchen;
+const canMove = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const garnish = {
+ egg:'<ellipse rx="13" ry="10" fill="#fff6d4" stroke="#964913" stroke-width="2"/><circle r="6.3" fill="#ff9400"/>',
+ fish:'<circle r="11" fill="#fff3d7" stroke="#b05431" stroke-width="1.5"/><path d="M0 0q4-3 4 1t-6 3t-4-7t11-3" stroke="#ff5774" stroke-width="3" fill="none"/>',
+ greens:'<path d="M-8 5l-4-13M0 6l1-17M6 6l5-12" stroke="#4b9524" stroke-width="6"/><circle cx="-3" r="5" fill="none" stroke="#b7ed43" stroke-width="3"/>',
+ chili:'<path d="M-14 5Q12 9 10-5Q6-10 0-3Q-4 2-14 5" stroke="#8d160c" stroke-width="2" fill="#f43a15"/><path d="M9-5l6-4" stroke="#5d8a14" stroke-width="4"/>'
+};
+function renderOrder(cat,names){
+ const node = $('#'+cat.name.toLowerCase());
+ if(!node.children.length)node.innerHTML='<div class="cat"></div><div class="order paper"><div class="tag"><svg class="paw" viewBox="0 0 27 27"><use href="#pawprint"/></svg>'+cat.name+'</div><div class="slots"></div><svg class="bowl" viewBox="0 0 120 112" aria-hidden="true"><path class="steam" d="M44 41q7-8 0-16t0-15M73 39q-6-7 0-13t0-11"/><use href="#ramen"/><g class="toppings"></g></svg></div>';
+ node.setAttribute('aria-label',cat.name+' order. '+(cat.missing.length?'Still needs '+cat.missing.map(id=>names[id]).join(', '):'Complete'));
+ node.querySelector('.slots').innerHTML=cat.order.map((id,i)=>'<span class="slot food '+id+(cat.filled[i]?' done':'')+'"></span>').join('');
+ node.querySelector('.toppings').innerHTML=cat.served.map((id,i)=>'<g transform="translate('+[41,79,60,26,94][i]+' '+[54,55,60,62,61][i]+') rotate('+[18,-22,6,-25,40][i]+')">'+garnish[id]+'</g>').join('');
+}
+function render(){
+ const s=kitchen.state();
+ s.orders.forEach(cat=>renderOrder(cat,s.names));
+ $('#remaining').textContent=s.plays+(s.plays===1?' play':' plays')+' left';
+ $('.dots').innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(i>=s.plays?'off':'')+'"></i>').join('');
+ $('#hand').innerHTML=s.cards.map(c=>'<button class="paper card" data-action="'+c.id+'" aria-label="'+c.label+'"><span class="art"><span class="food '+c.id+'"></span></span><span class="key">'+(s.actions.indexOf(c.id)+1)+'</span><span class="effect"><span class="head"></span><b>Miso</b>'+s.names[c.id]+'</span><span class="effect"><span class="head"></span><b>Nori</b>'+s.names[c.nori]+'</span></button>').join('');
+ $('#ending').hidden=s.phase==='play';
+ if(s.phase!=='play'){
+   $('#outcome').textContent=s.phase==='won'?'Two happy cats!':'Order incomplete';
+   $('#reason').textContent=s.reason;
+   $('#replay').focus({preventScroll:true});
+ }
+}
+function reset(value=733){
+ seed=Number(value)>>>0;
+ kitchen=createKitchen(seed);
+ document.querySelectorAll('.fly,.heart').forEach(el=>el.remove());
+ render();
+ return kitchen.state();
+}
+function react(s,positions){
+ const after=kitchen.state();
+ document.querySelectorAll('.card').forEach(el=>{
+   const old=positions[el.dataset.action], here=el.getBoundingClientRect();
+   if(old.x!==here.x || old.y!==here.y){
+     const dx=old.x-here.x,dy=old.y-here.y;
+     el.querySelector('.art').animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'translate('+dx*.45+'px,'+(dy*.45+(dx>0?-18:12))+'px) scale(.92)'},{transform:'none'}],{duration:255,easing:'ease-out'});
+   }
+ });
+ after.orders.forEach((cat,i)=>{
+   const guest=$('#'+cat.name.toLowerCase()),id=cat.served.at(-1);
+   const start=positions[id],target=guest.querySelector('.bowl').getBoundingClientRect();
+   const endX=target.x+target.width/2,endY=target.y+target.height*.53;
+   const happy=s.orders[i].missing.length>cat.missing.length;
+   const piece=document.createElement('i'),size=Math.min(68,start.width*.48);
+   piece.className='fly food '+id;
+   piece.style.cssText='width:'+size+'px;height:'+size+'px;left:'+(endX-size/2)+'px;top:'+(endY-size/2)+'px';
+   $('main').append(piece);
+   const x=start.x+start.width/2-endX,y=start.y+start.height*.32-endY;
+   piece.animate([{transform:'translate('+x+'px,'+y+'px)'},{transform:'translate('+x*.4+'px,'+(y*.35-48)+'px) rotate(15deg)'},{transform:'scale(.4)',opacity:0}],{duration:330,easing:'ease-out'}).onfinish=()=>piece.remove();
+   guest.querySelector('.cat').animate(happy?[{transform:'none'},{transform:'translateY(-6%) rotate(-3deg)'},{transform:'none'}]:[{transform:'none'},{transform:'rotate(5deg)'},{transform:'none'}],{duration:365});
+   if(happy){
+    const heart=document.createElement('span');heart.className='heart';heart.textContent='♥';
+    const r=guest.querySelector('.cat').getBoundingClientRect();
+    heart.style.left=(r.x+r.width*(i?.81:.05))+'px';heart.style.top=(r.y+r.height*.21)+'px';
+    $('main').append(heart);
+    heart.animate([{transform:'scale(.4)'},{transform:'translateY(-55%) scale(1.3)'},{opacity:0,transform:'translateY(-115%)'}],600).onfinish=()=>heart.remove();
+   }
+ });
+}
+function act(id){
+ const before=kitchen.state();
+ if(!kitchen.act(id))return false;
+ const positions={};
+ const focus=document.activeElement.dataset.action;
+ document.querySelectorAll('.card').forEach(el=>positions[el.dataset.action]=el.getBoundingClientRect());
+ render();
+ if(focus && kitchen.state().plays)$('#hand').children[before.actions.indexOf(focus)].focus({preventScroll:true});
+ if(canMove)react(before,positions);
+ return true;
+}
+$('#hand').addEventListener('click',event=>{
+ const button=event.target.closest('button[data-action]');
+ if(button)act(button.dataset.action);
+});
+document.addEventListener('keydown',event=>{
+ if(event.repeat && (event.key==='Enter'||event.key===' '))event.preventDefault();
+ if(event.altKey||event.ctrlKey||event.metaKey||event.repeat)return;
+ if(/^[1-5]$/.test(event.key))act(kitchen.state().actions[Number(event.key)-1]);
+});
+$('#replay').addEventListener('click',()=>reset(seed));
+$('.rain').innerHTML=Array.from({length:57},(_,i)=>'<i style="left:'+i*37%100+'%;animation-delay:-'+(i*17%103)/67+'s;animation-duration:'+(680+i*39%410)+'ms"></i>').join('');
+window.gameQA={reset,state:()=>kitchen.state(),act};
+reset(seed);
+</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+--- a/index.html
++++ b/index.html
+@@ -115,5 +115,19 @@
+ #left{left:0}
+ #right{right:0}
+-#energyBadge{text-align:center}
++#energyBadge{position:relative;text-align:center}
++#energyChange{
++ position:absolute;z-index:1;bottom:calc(100% + .52em);left:50%;transform:translateX(-50%);
++ display:flex;align-items:center;gap:.55em;white-space:nowrap;pointer-events:none;
++ padding:.31em .64em;border:1px solid #64e5e6aa;border-radius:2em;
++ background:#041a30;box-shadow:0 0 .85em #46eaff40;
++ color:var(--gold);font:bold .91em/1.15 Arial,sans-serif;
++}
++#energyChange b{color:var(--aqua);border-left:1px solid #92dfeb55;padding-left:.45em}
++#energyChange svg{vertical-align:-.18em;width:1em;height:1.1em}
++#energyChange:not([hidden]) + .orb{border-color:#b5ffff;filter:drop-shadow(0 0 .2em #58ecff)}
++@media(max-aspect-ratio:17/10),(max-width:860px){
++ #energyChange .label{display:none}
++ #energyChange{font-size:max(10px,.94em)}
++}
+ .orb{position:relative;width:1.98em;height:1.98em;font-size:2.25em;box-shadow:0 0 0 3px #503f2e,0 0 0 4px #d9a753,inset 0 0 .33em #052961,inset 0 0 0 .12em #46e1ff80,0 0 .9em #28dfff87;margin:0 auto .26em}
+ .orb small{font-size:.61em;color:#c4faff;padding-top:.25em}
+@@ -207,4 +221,6 @@
+  #right{right:3vw;width:54vw;justify-content:space-between}
+  #energyBadge{display:flex;align-items:center;gap:.38em}
++ #left:has(#energyChange:not([hidden])){translate:0 .85vh}
++ #energyChange{left:0;transform:none;bottom:100%;font-size:clamp(10px,3.2vw,1.56vh);padding:.1em .4em;gap:.4em}
+  .orb{font-size:min(5.2vw,2.9vh);margin:0}
+  .orb:before,.orb:after,#pack span{display:none}
+@@ -378,4 +394,8 @@
+     <div class="wing" id="left">
+       <div id="energyBadge">
++       <span id="energyChange" aria-hidden="true" hidden>
++        <span><span class="label">Card </span><span id="energyCost"></span></span>
++        <b><svg><use href="#wisp"/></svg> <span class="label">Wisp </span><span id="energyRefund"></span></b>
++       </span>
+        <div class="orb"><span id="energy"></span><small>/3</small></div>
+        <span class="caps">Energy</span>
+@@ -618,5 +638,5 @@
+    a.push(landing>=s.goal?"Cross the gate!":"Land on "+landing);
+    if(e.wisp) {
+-     a.push("Wisp! +1 energy");
++     a.push("Wisp! Energy "+s.energy+" − "+cards[id].cost+" + "+e.energy+" = "+(s.energy-cards[id].cost+e.energy));
+      $("wisps").firstElementChild?.classList.toggle("hit",s.wisps[0]===landing);
+      const index=s.wisps.indexOf(landing);
+@@ -652,5 +672,16 @@
+  }
+ }
+-function render(s,prev){
++function renderEnergy(s,prev,action){
++ $("energy").textContent=s.energy;
++ const caught=prev && s.wispsCaught>prev.wispsCaught;
++ $("energyChange").hidden=!caught;
++ if(!caught) return "";
++ const cost=cards[prev.hand[action[1]-1]].cost;
++ const refund=s.energy-prev.energy+cost;
++ $("energyCost").textContent="−"+cost;
++ $("energyRefund").textContent="+"+refund;
++ return "Card cost "+cost+" energy. Wisp restored "+refund+". ";
++}
++function render(s,prev,action){
+  const fresh=!prev||prev.turn!==s.turn||prev.stage!==s.stage;
+  const playing=s.phase==="play";
+@@ -668,4 +699,5 @@
+  $("target").innerHTML=icon("paw")+'<b>'+s.steps+' / '+s.goal+'</b> steps';
+  $("controls").hidden=$("target").hidden=$("wisps").hidden=!playing;
++ const energyNote=renderEnergy(s,prev,action);
+  $("result").hidden=playing;
+  if(!playing) {
+@@ -677,5 +709,4 @@
+  $("wisps").innerHTML=s.wisps.map((n,i)=>'<div class="wisp" style="left:'+point(n,s)+'">'+icon("wisp")+'<b>'+n+'</b></div>').join("");
+  $("road").innerHTML=Array.from({length:s.goal},(_,i)=>'<b style="left:'+(i+1)/s.goal*100+'%"></b>').join("");
+- $("energy").textContent=s.energy;
+  const damage=Math.max(0,s.night-s.ward);
+  $("threat").innerHTML='<div class="caps">Turn '+s.turn+'</div><strong class="'+(damage?"":"safe")+'">'+icon(damage?"moonIcon":"shield")+(damage?"−"+damage+" Light":"Guarded")+'</strong><small>'+(s.ward?s.ward+" Ward vs "+s.night:"at turn end")+'</small>';
+@@ -683,5 +714,5 @@
+  hand(s,fresh);
+  clearPreview();
+- $("announce").textContent=gates[s.stage-1].name+", turn "+s.turn+", "+s.energy+" energy, "+s.steps+" of "+s.goal+" steps, "+s.light+" Light, "+damage+" Light lost at turn end. "+$("hint").textContent;
++ $("announce").textContent=energyNote+gates[s.stage-1].name+", turn "+s.turn+", "+s.energy+" energy, "+s.steps+" of "+s.goal+" steps, "+s.light+" Light, "+damage+" Light lost at turn end. "+$("hint").textContent;
+ }
+ // Cosmetic feedback runs after the rules commit. No animation owns game state.
+@@ -778,5 +809,5 @@
+  }
+  const words=[];
+- if(e.wisp)words.push("Wisp! +1 energy");
++ if(e.wisp)words.push("Wisp! +"+e.energy+" energy back");
+  else if(e.move) words.push("+"+e.move+(e.move===1?" step":" steps"));
+  if(e.heal) words.push("+"+e.heal+" Light");
+@@ -809,5 +840,5 @@
+  dialog("How to play",'<p>Carry the last living Light through <b>three gates</b>. Reach or pass the step target to cross immediately, before night strikes.</p>'+
+  '<p><b>Play cards</b> by tapping them or pressing 1–5. The blue gem is the energy cost. Each turn begins with 3 energy and five cards.</p>'+
+- '<p>'+icon("wisp")+' <b>Land exactly on a wisp</b> to gain 1 energy and restore 2 Light, up to 20. Jumping past it leaves it behind.</p>'+
++ '<p>'+icon("wisp")+' <b>Land exactly on a wisp</b> to get 1 energy back after paying for the card and restore 2 Light, up to 20. A 1-cost card leaves your energy unchanged. Jumping past a wisp skips it.</p>'+
+  '<p><b>End Turn</b> lets night drain your Light. Each Ward blocks one point. Ward and movement bonuses expire, and the whole hand is discarded. At zero Light, the journey ends.</p>'+
+  '<p><b>Try a combo.</b> Moonveil doubles Wayfinder’s distance. Tailwind boosts the next move this turn, even if you play Moonveil in between.</p>'+
+@@ -878,5 +909,5 @@
+  const s=game.state();
+  lift(action);
+- render(s,prev);
++ render(s,prev,action);
+  feedback(action,prev,s);
+  return true;

@@ -1,0 +1,124 @@
+{
+  "description": "Replay the first 18 moves of the independent draft trial. Compare the two cards with zero immediate matches, then try the three-card finish.",
+  "path": [
+    "cook0",
+    "cook1",
+    "cook2",
+    "cook3",
+    "cook4",
+    "cook5",
+    "pair2",
+    "cook5",
+    "cook3",
+    "cook0",
+    "cook4",
+    "cook2",
+    "cook1",
+    "cook5",
+    "pair4",
+    "cook1",
+    "cook3",
+    "cook4"
+  ],
+  "choices": [
+    "cook0",
+    "cook2"
+  ],
+  "branches": {
+    "setup": [
+      "cook2",
+      "cook1",
+      "cook5"
+    ],
+    "single": [
+      "cook0"
+    ]
+  },
+  "seed": 733,
+  "draft": "4b6db59310688cb93f19c26b77436d3bb0688c5d5910d30a55928525e3a205d5",
+  "before": {
+    "stage": 3,
+    "turn": 19,
+    "plays": 3,
+    "progress": [
+      4,
+      2
+    ],
+    "hint": "Match orders left to right. Play a card, then the ladle repeats Scallion + Noodles for free.",
+    "choices": {
+      "cook0": {
+        "label": "Cook Noodles for 1 play. No matches. Fill the ladle with Noodles.",
+        "text": "3 Noodles Ladle only"
+      },
+      "cook2": {
+        "label": "Cook Egg + Noodles for 1 play. No matches. Fill the ladle with Egg + Noodles.",
+        "text": "2 Egg + Noodles Ladle only"
+      }
+    },
+    "results": {
+      "setup": {
+        "plays": 0,
+        "phase": "won",
+        "progress": [
+          5,
+          5
+        ],
+        "ladle": 5,
+        "served": 6
+      },
+      "single": {
+        "plays": 2,
+        "phase": "play",
+        "progress": [
+          4,
+          2
+        ],
+        "ladle": 0,
+        "served": 4
+      }
+    }
+  },
+  "final": "3810ac7e74e8db390ea2ae280ba952f0f9cd243bfe95389b3411c0b6ff0b5216",
+  "after": {
+    "stage": 3,
+    "turn": 19,
+    "plays": 3,
+    "progress": [
+      4,
+      2
+    ],
+    "hint": "If you prep Egg + Noodles, Broth also adds Egg for Yuki.",
+    "choices": {
+      "cook0": {
+        "label": "Cook Noodles for 1 play. No matches now. Fill the ladle with Noodles.",
+        "text": "3 Noodles Ladle only"
+      },
+      "cook2": {
+        "label": "Cook Egg + Noodles for 1 play. No matches now. Fill the ladle with Egg + Noodles. Play Broth next for an extra match from the ladle for Yuki.",
+        "text": "2 Egg + Noodles Prep for Yuki"
+      }
+    },
+    "results": {
+      "setup": {
+        "plays": 0,
+        "phase": "won",
+        "progress": [
+          5,
+          5
+        ],
+        "ladle": 5,
+        "served": 6
+      },
+      "single": {
+        "plays": 2,
+        "phase": "play",
+        "progress": [
+          4,
+          2
+        ],
+        "ladle": 0,
+        "served": 4
+      }
+    }
+  }
+}

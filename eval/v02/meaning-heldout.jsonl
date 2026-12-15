@@ -1,0 +1,100 @@
+{"id":"m3141630-1","state":"masked","grade":"ok","reason":"The 3 by 3 grid is a concrete spatial constraint."}
+{"id":"m5398720-1","state":"masked","grade":"meaning","reason":"Drafting implies selection. Calling it a draw leaves random dealing possible and changes who chooses."}
+{"id":"m2186010-1","state":"masked","grade":"ok","reason":"The tower placement choice is explicit and kept separate from the goal of building a maze."}
+{"id":"m1678320-1","state":"masked","grade":"partial","reason":"The quantities are supported. This inventory gives no build or route interaction."}
+{"id":"m2150910-1","state":"masked","grade":"ok","reason":"The objects of summoning and combining are supported."}
+{"id":"m1260590-1","state":"masked","grade":"ok","reason":"Attribute management and the freedom to combine skills and alliances are explicit."}
+{"id":"m3656680-1","state":"masked","grade":"ok","reason":"The relationship between remaining currency and interest is supported."}
+{"id":"m4329970-1","state":"masked","grade":"ok","reason":"The purchases and their intended combinations are stated."}
+{"id":"m4248080-1","state":"masked","grade":"promise","reason":"The advertisement promises more synergy choices with no observable condition."}
+{"id":"m3410180-1","state":"masked","grade":"topic","reason":"A condition for activating a set was classified as failure or persistent progress."}
+{"id":"m2340510-2","state":"masked","grade":"ok","reason":"The random map and difficulty details agree."}
+{"id":"m4225280-1","state":"masked","grade":"partial","reason":"An existing pact in the story cannot establish a repeatable trade selected by the player."}
+{"id":"m1073320-1","state":"masked","grade":"promise","reason":"The interaction between a grid and a combination is unspecified."}
+{"id":"m4540910-1","state":"masked","grade":"promise","reason":"The text says luck is needed without specifying a random action."}
+{"id":"m3399930-1","state":"masked","grade":"topic","reason":"Betting is supported. The word luck alone gives no randomization or adjustment rule."}
+{"id":"m4968160-1","state":"masked","grade":"topic","reason":"Dice faces can be replaced. A hand is an analogy here with no draw or hand constraint."}
+{"id":"m5093600-1","state":"masked","grade":"ok","reason":"Party size, formation and equipment choices are clear."}
+{"id":"m4362510-1","state":"masked","grade":"topic","reason":"Adjusting critical chance describes neither drafting nor removing a card."}
+{"id":"m3936340-1","state":"masked","grade":"partial","reason":"The passage gives no deck choice changed by a tile."}
+{"id":"m3902340-1","state":"masked","grade":"ok","reason":"Both triggers are preserved, matching color or value and connecting everything."}
+{"id":"m1231940-1","state":"masked","grade":"ok","reason":"Drawing cards and gaining action points are explicitly listed benefits."}
+{"id":"m1727590-1","state":"masked","grade":"ok","reason":"The text links repeated attempts with unlock categories."}
+{"id":"m3833300-2","state":"masked","grade":"ok","reason":"The ability to add and remove at any time is explicit."}
+{"id":"m2954010-1","state":"masked","grade":"ok","reason":"A summon can enable a combination with the new creature. No effects have been added."}
+{"id":"m2758970-1","state":"masked","grade":"ok","reason":"Terrain, defensive positions and location bonuses are observable."}
+{"id":"m2711190-1","state":"masked","grade":"ok","reason":"The three unlock categories match. Their conditions remain unknown."}
+{"id":"m2880080-1","state":"masked","grade":"ok","reason":"Entry, target and placement choices are present."}
+{"id":"m4415040-1","state":"masked","grade":"ok","reason":"A room unlock accompanies leveling. No subject or threshold was inferred."}
+{"id":"m2449390-1","state":"masked","grade":"ok","reason":"Random events in neighborhoods and the objects of interaction are clear."}
+{"id":"m4311010-1","state":"masked","grade":"ok","reason":"Tiers and equipment combinations are present at an overview level."}
+{"id":"m3948580-1","state":"masked","grade":"ok","reason":"The text supports choosing a combination of cards and challenges each run."}
+{"id":"m3349800-1","state":"masked","grade":"ok","reason":"A shared background or shared role can trigger a team effect."}
+{"id":"m2748770-1","state":"masked","grade":"promise","reason":"No particular combination or selection constraint is identified."}
+{"id":"m3917700-1","state":"masked","grade":"partial","reason":"The sentence specifies selecting units. It does not establish a card selection method."}
+{"id":"m3001330-1","state":"masked","grade":"ok","reason":"Both controls match the explicit descriptions."}
+{"id":"m4363410-1","state":"masked","grade":"partial","reason":"The theme and collection goal are present. The text never establishes combinations and auras as build tools."}
+{"id":"m4300160-1","state":"masked","grade":"ok","reason":"The collection and unlock actions have clear objects, with no extension to later runs."}
+{"id":"m3458810-1","state":"masked","grade":"ok","reason":"The differences between modes and random enhancements are explicit."}
+{"id":"m5401450-1","state":"masked","grade":"ok","reason":"Slots, duration, card count and gem destination agree."}
+{"id":"m4152060-1","state":"masked","grade":"ok","reason":"The promotion cost and timing are specified."}
+{"id":"m4134700-2","state":"masked","grade":"ok","reason":"The pairing procedure and hand example are concrete."}
+{"id":"m2812610-1","state":"masked","grade":"partial","reason":"Collection size and the existence of synergies are too general to define a choice."}
+{"id":"m2784470-1","state":"masked","grade":"ok","reason":"The text links making peace, declaring war and using loot to a build path."}
+{"id":"m5394880-1","state":"masked","grade":"ok","reason":"Placement and limited rerolls are supported."}
+{"id":"m3725870-1","state":"masked","grade":"ok","reason":"Purchasing and using an item are clear actions."}
+{"id":"m3453330-2","state":"masked","grade":"partial","reason":"Stronger strategies have no operational definition and the expansion mechanism is missing."}
+{"id":"m516030-1","state":"masked","grade":"ok","reason":"The arena is randomly generated. Survival has not been promised."}
+{"id":"m4709490-1","state":"masked","grade":"ok","reason":"Spending, persistence and both shop effects are preserved."}
+{"id":"m2877770-1","state":"masked","grade":"ok","reason":"The rooms, placement and unlocking are specific."}
+{"id":"m3833300-1","state":"masked","grade":"ok","reason":"Buying, crafting and upgrading during a run are supported."}
+{"id":"m3935440-1","state":"masked","grade":"topic","reason":"Fighting with powerful cards alone gives no progression rule."}
+{"id":"m1635710-1","state":"masked","grade":"ok","reason":"Responding to enemy intent and combining items are specific tactical actions."}
+{"id":"m1860600-1","state":"masked","grade":"ok","reason":"Turns are a finite budget. Three counts and the objective agree."}
+{"id":"m2180350-1","state":"masked","grade":"ok","reason":"Card count, declining additions and combining cards are supported."}
+{"id":"m2453610-1","state":"masked","grade":"promise","reason":"The advice to spend wisely supplies no specific goods, constraints or action."}
+{"id":"m1953370-1","state":"masked","grade":"ok","reason":"Buying permanent upgrades and increasing power are both accurately summarized."}
+{"id":"m1419510-2","state":"masked","grade":"topic","reason":"The order of lessons gives no clear class or build path."}
+{"id":"m2449450-1","state":"masked","grade":"ok","reason":"Upgrading, specializing, buying and collecting match the stated categories."}
+{"id":"m2006990-1","state":"masked","grade":"ok","reason":"Choosing two of five stays distinct from the number of cards used to construct the deck."}
+{"id":"m5365780-2","state":"masked","grade":"topic","reason":"Selecting a card to aim during play is a different action from adding or removing it during construction."}
+{"id":"m2666230-1","state":"masked","grade":"partial","reason":"Only quantities and a general overview are provided."}
+{"id":"m4180100-1","state":"masked","grade":"partial","reason":"Counts and variety claims give no specific build choice or action."}
+{"id":"m1582900-1","state":"masked","grade":"ok","reason":"Changing paths, evading, shopping and exploring are explicit."}
+{"id":"m2198070-1","state":"masked","grade":"promise","reason":"The random festival is supported. A guarantee that every run differs remains a promise."}
+{"id":"m4147140-1","state":"masked","grade":"promise","reason":"Design goals and inspirations do not specify an implementation."}
+{"id":"m5245850-1","state":"masked","grade":"partial","reason":"A resolution change modifies reward cards only. The proposed text expands it to every action listed."}
+{"id":"m3968300-1","state":"masked","grade":"ok","reason":"Dice mana and randomization per turn are supported."}
+{"id":"m2997060-1","state":"masked","grade":"promise","reason":"Adding cards is explicit. Breaking the rules is a promotional claim without details."}
+{"id":"m3481360-1","state":"masked","grade":"ok","reason":"The first turn, selecting one of three random options and the strategic goal are supported."}
+{"id":"m1046300-2","state":"masked","grade":"topic","reason":"Creating an upgrade alone gives no in-game progression rule."}
+{"id":"m3725480-1","state":"masked","grade":"ok","reason":"The level condition, unlock target and resource acquisition are supported."}
+{"id":"m4415640-1","state":"masked","grade":"ok","reason":"The neutral term spendable resource preserves persistence and upgrade categories."}
+{"id":"m1291540-1","state":"masked","grade":"partial","reason":"Omitting the specified mode risks applying a reward to every refresh."}
+{"id":"m1937110-2","state":"masked","grade":"ok","reason":"The text links collection with permanent unlocks."}
+{"id":"m3546440-1","state":"masked","grade":"ok","reason":"Shop add-ons and their purpose are supported without claiming that the purpose is achieved."}
+{"id":"m3308960-1","state":"masked","grade":"ok","reason":"The precondition and three positioning actions are supported."}
+{"id":"m5371550-2","state":"masked","grade":"ok","reason":"Progress persists across runs. The reading leaves its object unspecified."}
+{"id":"m2427450-1","state":"masked","grade":"promise","reason":"No actual trigger is given and the consequence of a mistake is vague."}
+{"id":"m861540-1","state":"masked","grade":"ok","reason":"Hero upgrades are described as a possibility."}
+{"id":"m5312040-1","state":"masked","grade":"ok","reason":"Route branches and the final boss of an act are explicit."}
+{"id":"m905490-2","state":"masked","grade":"promise","reason":"Absolute strength and destructive power are undefined."}
+{"id":"m5381550-1","state":"masked","grade":"ok","reason":"The shop timing and three actions are explicit."}
+{"id":"m5399060-1","state":"masked","grade":"ok","reason":"The item to forge and four values or choices are supported."}
+{"id":"m3548520-1","state":"masked","grade":"partial","reason":"The list gives neither the set interaction nor a reliable progression link."}
+{"id":"m1678320-2","state":"masked","grade":"ok","reason":"The text describes fusing cards in the crafting system."}
+{"id":"m1385380-1","state":"masked","grade":"partial","reason":"General build advice lacks a concrete choice or tradeoff."}
+{"id":"m463980-2","state":"masked","grade":"promise","reason":"The combat style is aspirational. Triggers and combinations are unspecified."}
+{"id":"m5541950-1","state":"masked","grade":"ok","reason":"A concrete example links an enemy formation to the environment."}
+{"id":"m2746910-2","state":"masked","grade":"topic","reason":"An upgraded card in the starting pile alone gives no progression procedure."}
+{"id":"m2398430-1","state":"masked","grade":"topic","reason":"The narrative theme has no random generation mechanic."}
+{"id":"m3210490-2","state":"masked","grade":"ok","reason":"The timing of trading and the objects bought and sold match."}
+{"id":"m1102190-1","state":"masked","grade":"ok","reason":"Location, reward choices and the stated examples agree."}
+{"id":"m5289670-1","state":"masked","grade":"promise","reason":"The advice to find a way to win offers no action."}
+{"id":"m4508290-1","state":"masked","grade":"partial","reason":"Stopping to play it safe does not establish any further card play."}
+{"id":"m1389360-1","state":"masked","grade":"ok","reason":"The component count and assembly choice are supported."}
+{"id":"m5380750-1","state":"masked","grade":"ok","reason":"Per-run resources and the scale of permanent upgrades are supported."}
+{"id":"m2764200-1","state":"masked","grade":"ok","reason":"Level portals and the subjects of random challenges are clear."}
+{"id":"m3167760-1","state":"masked","grade":"ok","reason":"The use of currency and its eligible targets are explicit."}
+{"id":"m2141180-2","state":"masked","grade":"ok","reason":"The sacrifice, incentive and exchange are supported."}
+{"id":"m3444020-1","state":"masked","grade":"ok","reason":"Combining tiles in hand agrees with the stated goal of scoring highly."}

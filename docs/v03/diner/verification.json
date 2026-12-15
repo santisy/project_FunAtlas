@@ -1,0 +1,98 @@
+{
+  "date_utc": "2026-12-15",
+  "release": "FunAtlas v0.3",
+  "environment": {
+    "os": "Linux",
+    "python": "3.13.5",
+    "node": "22.24.0",
+    "hardware_gpu_required": false,
+    "macos_tested": false,
+    "ssh_tunnel_tested": false
+  },
+  "suite": {
+    "passed": 165,
+    "failed": 0,
+    "seconds": 64.75,
+    "command": "pytest --full tests/studio -q -W error::ResourceWarning --cov=funatlas.studio --cov-report=term-missing",
+    "python_studio_coverage": {
+      "statements": 2394,
+      "missed": 183,
+      "rounded_percent": 92
+    },
+    "ruff_check": "pass",
+    "ruff_format": "pass",
+    "mypy": "pass"
+  },
+  "game_reproduction": {
+    "command": "python -m scripts.studio.diner_verify --out NEW_DIRECTORY",
+    "exact_behavior_matches": [
+      "slot-1",
+      "slot-2"
+    ],
+    "seeds_each": 128,
+    "recovery_nodes": 2216,
+    "budget_limit_control": 3
+  },
+  "loopback": {
+    "binding": "127.0.0.1:8866",
+    "root_sha256": "442c96edb330d8c99a643089d208db1c6572fca8ceaa0319334f455efcc2c416",
+    "root_bytes": 373904,
+    "art_bytes": 1015686,
+    "studio_js_sha256": "f52a5555f82a18c4b43bac1ee4104d8285f009916c2cd269ff218136a7242bbf",
+    "smoke": {
+      "chromium": {
+        "version": "160.0.8195.19",
+        "local_both_playable_ms": 2569,
+        "errors": [],
+        "operations": [
+          "Play one legal move per game",
+          "Return to the first game",
+          "Open and close the ballot without writing",
+          "Check the Studio overview and playtesting tab"
+        ]
+      },
+      "webkit": {
+        "version": "27.2",
+        "local_both_playable_ms": 2211,
+        "errors": [],
+        "operations": [
+          "Play one legal move per game",
+          "Return to the first game",
+          "Open and close the ballot without writing",
+          "Check the Studio overview and playtesting tab"
+        ]
+      }
+    },
+    "production_test_ballots": 0
+  },
+  "retrieval_parity": {
+    "identical_saved_results": [
+      "search-replay",
+      "transfer",
+      "retrieval"
+    ],
+    "matched_except_fresh_model_answer": [
+      "recheck"
+    ]
+  },
+  "usage": {
+    "accepted_study_requests": 56,
+    "input": 44267,
+    "included_cache_hits": 3456,
+    "output": 3816,
+    "estimate_cny_at_upper_tariff": 0.11228824,
+    "coverage": "Three design answers, two critiques and forty-six browser actions. Excludes maker costs, data preparation, failed attempts and later diagnostic probes."
+  },
+  "test_instrumentation": {
+    "engine": "WebKit",
+    "failed_check": "Two automated Studio screenshots triggered two errors under the page's existing style policy. All checks rejected that run.",
+    "isolation": "In a fresh browser tab, boot and overview made no errors. Four variants of a Playwright Studio screenshot generated one policy warning apiece.",
+    "change": "Test DOM text, bounds and overflow in Studio. Retain the browser policy, all error assertions and game screenshots."
+  },
+  "limitations": [
+    "Single matched study with required service use",
+    "Visible-state and reachability checks only",
+    "No real-player verdict",
+    "Local wall-clock observations without an SSH tunnel or Mac hardware"
+  ]
+}

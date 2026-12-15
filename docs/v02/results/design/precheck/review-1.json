@@ -1,0 +1,113 @@
+{
+  "request": {
+    "question": "A starter deck feels repetitive. What did a Monster Train player say about duplicates and removal costs? Should I give free removal just because they said it?",
+    "new_project": true
+  },
+  "response": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Offer one discounted removal per run or per act instead of free removal.",
+      "behavior": "Players remove a starter duplicate at the first shop or rest site rather than skipping it.",
+      "experience": "The deck feels less clogged without removal becoming automatic.",
+      "alternative": "Players may remove duplicates because the discount is visible, not because repetition bothered them."
+    },
+    "answer": "One Monster Train player disliked starter duplicates and removal prices (train-en02-2), but that is a single account, not a mandate. Don't make removal free on that basis alone. Free removal is a strong lever: it can erase the cost of a thin deck and make every starter feel disposable. Try a cheaper or conditional removal first, and check whether repetition comes from duplicates or from starters being weak.",
+    "revision": null,
+    "references": [
+      {
+        "key": "train-en02-2",
+        "excerpt": "disliked the number of starter duplicates and the price of removal",
+        "connection": "Supports that duplicates and price can co-occur in one complaint. Limit: one player's reaction, no prevalence or causation."
+      },
+      {
+        "key": "bayou-patch03-b",
+        "excerpt": "removal costs six Oil in the regular mode and eight in Corruption",
+        "connection": "Shows removal priced differently by mode. Limit: no removal or win rates reported, so price effect is unmeasured."
+      },
+      {
+        "key": "crypt-en01-3",
+        "excerpt": "remove starter cards at doors to limit deck growth",
+        "connection": "Shows a player valuing starter removal as deck control. Limit: only endorsement of the use, not free removal."
+      }
+    ],
+    "experiment": {
+      "change": "Run two builds: baseline removal price versus one discounted removal per act.",
+      "observe": "Count discounted removals taken over total runs and how often a starter duplicate is removed in the first two acts.",
+      "reconsider": "If discounted removals are rarely taken or repetition persists, the price is not the driver and free removal is not the fix."
+    },
+    "question": "What is your current removal cost and how many starter duplicates are in the deck?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "Starter deck feels repetitive; user asks what a Monster Train player said about duplicates and removal costs, and whether to give free removal based on that. No playtest data or game details supplied. Free removal is only a proposal, not a confirmed rule; one player's comment is a single observation, not a design mandate.",
+    "sources": [
+      {
+        "key": "train-en02-2",
+        "app": 1102190,
+        "game": "Monster Train",
+        "kind": "reaction",
+        "statement": "The player disliked the number of starter duplicates and the price of removal.",
+        "version": null,
+        "limit": "Starting size and removal costs both feature in this complaint."
+      },
+      {
+        "key": "bayou-patch03-b",
+        "app": 2190400,
+        "game": "Toads of the Bayou",
+        "kind": "change",
+        "statement": "When a player pays to remove a card, removal costs six Oil in the regular mode and eight in Corruption.",
+        "version": "Hotfix 20.43",
+        "limit": "Prices differ by mode. No removal or win rates are reported."
+      },
+      {
+        "key": "crypt-en01-3",
+        "app": 1879270,
+        "game": "Into the Crypt",
+        "kind": "reaction",
+        "statement": "The player liked being able to remove starter cards at doors to limit deck growth.",
+        "version": null,
+        "limit": "Only the player's endorsement of this use is supported."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "A starter deck feels repetitive. What did a Monster Train player say about duplicates and removal costs? Should I give free removal just because they said it?",
+      "deckbuilder duplicate cards removal cost player experience",
+      "card removal gold cost versus free removal balance",
+      "starter deck repetition deck thinning roguelike"
+    ],
+    "retrieved": [
+      "train-en02-2",
+      "crypt-en01-3",
+      "bayou-patch03-b",
+      "tavern-zh15-3",
+      "wildfrost-patch01-d",
+      "hands-en12-6",
+      "m5035250-2",
+      "m1108370-1",
+      "tavern-patch01-b",
+      "m4874970-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "865f35467ad52473a4ace1230848e9f5d99c9c07242ff53450f17c2f6058fe50",
+        "prompt_tokens": 406,
+        "completion_tokens": 106,
+        "cache_hits": 256,
+        "ms": 794.231
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "c7caf6fc3222919c85d8f1b21967783ac6a20654e535327b4a478902888ae171",
+        "prompt_tokens": 1231,
+        "completion_tokens": 423,
+        "cache_hits": 384,
+        "ms": 2263.62
+      }
+    ]
+  }
+}

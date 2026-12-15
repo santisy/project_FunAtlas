@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "upgrade that puts all copies of a card into starting hand",
+    "starting hand guaranteed card copies upgrade roguelike deckbuilder",
+    "draw all copies of a card at start of combat versus tutor effect"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "a8d56de8f3411bbe1cf50df6e5817e9f177d9523c8ea97cb737ac26b62611264",
+      "prompt_tokens": 389,
+      "completion_tokens": 99,
+      "cache_hits": 128,
+      "ms": 871.236
+    }
+  ]
+}

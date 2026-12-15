@@ -1,0 +1,273 @@
+{
+  "status": "found",
+  "checked": 2216,
+  "rows": [
+    {
+      "step": 24,
+      "played": "cook2",
+      "alternatives": [
+        "cook5",
+        "cook3",
+        "cook0"
+      ],
+      "losses": 3,
+      "checked": 3
+    },
+    {
+      "step": 23,
+      "played": "cook1",
+      "alternatives": [
+        "cook5",
+        "cook2",
+        "cook3"
+      ],
+      "losses": 9,
+      "checked": 11
+    },
+    {
+      "step": 22,
+      "played": "undo",
+      "alternatives": [
+        "cook5",
+        "cook2",
+        "cook3",
+        "cook0"
+      ],
+      "losses": 4,
+      "checked": 4
+    },
+    {
+      "step": 21,
+      "played": "cook1",
+      "alternatives": [
+        "cook5",
+        "cook2",
+        "cook3",
+        "undo"
+      ],
+      "losses": 73,
+      "checked": 94
+    },
+    {
+      "step": 20,
+      "played": "refresh",
+      "alternatives": [
+        "cook5",
+        "cook0",
+        "cook4",
+        "cook1",
+        "undo"
+      ],
+      "losses": 393,
+      "checked": 508
+    },
+    {
+      "step": 19,
+      "played": "cook3",
+      "alternatives": [
+        "cook5",
+        "cook0",
+        "cook4",
+        "refresh",
+        "undo"
+      ],
+      "losses": 738,
+      "checked": 1596
+    }
+  ],
+  "seed": 733,
+  "sha256": "3810ac7e74e8db390ea2ae280ba952f0f9cd243bfe95389b3411c0b6ff0b5216",
+  "traceHash": "b044961a4231fe3cd847b7ae95756af24b3d5e7f92801d186624cc580b9ef37f",
+  "step": 19,
+  "solution": [
+    "cook0",
+    "cook1",
+    "cook2",
+    "cook3",
+    "cook4",
+    "cook5",
+    "pair2",
+    "cook5",
+    "cook0",
+    "cook3",
+    "cook2",
+    "cook4",
+    "cook1",
+    "cook5",
+    "pair4",
+    "cook4",
+    "cook1",
+    "cook2",
+    "undo",
+    "cook3",
+    "cook2",
+    "cook1",
+    "cook5"
+  ],
+  "endDigest": "6ebc4fb0c04d72b00a7c080dfe0e00daae387083412814859e2c6cd5be722675",
+  "moves": [
+    {
+      "step": 1,
+      "action": "cook0",
+      "label": "Cook Noodles for 1 play. Add Noodles for Miso. Fill the ladle with Noodles.",
+      "before": "2a38ff84268c03150d8e270e443b8f9d80e312aedea843e06be82b0e0a087fbb",
+      "after": "484e566146abc58793083c276f695f80bb146c4b53e97c3f0b9e51e2baa76cb0"
+    },
+    {
+      "step": 2,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth and Noodles for Pepper. Fill the ladle with Broth.",
+      "before": "484e566146abc58793083c276f695f80bb146c4b53e97c3f0b9e51e2baa76cb0",
+      "after": "414cb57a71af3763ab801a5291f4dafe06fcf5088ddf5752c13e5d8fd47f932f"
+    },
+    {
+      "step": 3,
+      "action": "cook2",
+      "label": "Cook Egg for 1 play. Add Egg and Broth for Miso. Fill the ladle with Egg.",
+      "before": "414cb57a71af3763ab801a5291f4dafe06fcf5088ddf5752c13e5d8fd47f932f",
+      "after": "3ed8b81900bc4ee7399c87649c82a02c1a5f5f58dfc1f7ae21e169e3f00d8123"
+    },
+    {
+      "step": 4,
+      "action": "cook3",
+      "label": "Cook Fish cake for 1 play. Add Fish cake for Miso. Fill the ladle with Fish cake.",
+      "before": "3ed8b81900bc4ee7399c87649c82a02c1a5f5f58dfc1f7ae21e169e3f00d8123",
+      "after": "a561c21ea094740693063d52ba8516b12e2f2482e8e53fa2f10c144f33941381"
+    },
+    {
+      "step": 5,
+      "action": "cook4",
+      "label": "Cook Scallion for 1 play. Add Scallion for Pepper. Fill the ladle with Scallion.",
+      "before": "a561c21ea094740693063d52ba8516b12e2f2482e8e53fa2f10c144f33941381",
+      "after": "846a6944f0bf37fd9c9303dbeac32360798dbf7681a9a49edba84e6ad89a8b53"
+    },
+    {
+      "step": 6,
+      "action": "cook5",
+      "label": "Cook Chili for 1 play. Add Chili for Pepper. Fill the ladle with Chili. Serve both bowls.",
+      "before": "846a6944f0bf37fd9c9303dbeac32360798dbf7681a9a49edba84e6ad89a8b53",
+      "after": "b669f5f69164d1f7bf5119897635acd7feeedb984b209555ea907a8d3be15929"
+    },
+    {
+      "step": 7,
+      "action": "pair2",
+      "label": "Upgrade Egg to cook Egg then Noodles for one play. Free. Start shift 2.",
+      "before": "b669f5f69164d1f7bf5119897635acd7feeedb984b209555ea907a8d3be15929",
+      "after": "c514e607dd9e3e09bae513f19f0fecbd467ddba67b826f302b32ceae7c570018"
+    },
+    {
+      "step": 8,
+      "action": "cook5",
+      "label": "Cook Chili for 1 play. Add Chili for Yuki. Fill the ladle with Chili.",
+      "before": "c514e607dd9e3e09bae513f19f0fecbd467ddba67b826f302b32ceae7c570018",
+      "after": "2d19bbe3e4726c10a34918ad5c54afda00912c1e14fc5d754e92c4a8d0707ba4"
+    },
+    {
+      "step": 9,
+      "action": "cook0",
+      "label": "Cook Noodles for 1 play. No matches now. Fill the ladle with Noodles. Play Fish cake next for an extra match from the ladle for Yuki.",
+      "before": "2d19bbe3e4726c10a34918ad5c54afda00912c1e14fc5d754e92c4a8d0707ba4",
+      "after": "c11fe163245a229ed43949030edfbc0763465d34155a675e79c5f38869ac0808"
+    },
+    {
+      "step": 10,
+      "action": "cook3",
+      "label": "Cook Fish cake for 1 play. Add Fish cake and Noodles for Yuki. Add Fish cake for Pip. Fill the ladle with Fish cake.",
+      "before": "c11fe163245a229ed43949030edfbc0763465d34155a675e79c5f38869ac0808",
+      "after": "3d18e88cfde986272b9631bb6c05554f3b6e108dddcba5c4edcd4b0faa36efdb"
+    },
+    {
+      "step": 11,
+      "action": "cook2",
+      "label": "Cook Egg + Noodles for 1 play. No matches now. Fill the ladle with Egg + Noodles. Play Scallion next for an extra match from the ladle for Pip.",
+      "before": "3d18e88cfde986272b9631bb6c05554f3b6e108dddcba5c4edcd4b0faa36efdb",
+      "after": "f6e123f9ce7e262170af75b8690be8923cf9533697b45c72edc32b22e5375b88"
+    },
+    {
+      "step": 12,
+      "action": "cook4",
+      "label": "Cook Scallion for 1 play. Add Scallion for Yuki. Add Scallion and Egg and Noodles for Pip. Fill the ladle with Scallion.",
+      "before": "f6e123f9ce7e262170af75b8690be8923cf9533697b45c72edc32b22e5375b88",
+      "after": "226a5aaa793018d372857c6be74748b04c817c7e6e66fbe41fe4a3d8ee9a525e"
+    },
+    {
+      "step": 13,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth for Yuki. Fill the ladle with Broth.",
+      "before": "226a5aaa793018d372857c6be74748b04c817c7e6e66fbe41fe4a3d8ee9a525e",
+      "after": "96720182d3ad8e91399bf0a71d8cade8b86f20e49454924f84ed416df42fc15d"
+    },
+    {
+      "step": 14,
+      "action": "cook5",
+      "label": "Cook Chili for 1 play. Add Chili for Pip. Fill the ladle with Chili. Serve both bowls.",
+      "before": "96720182d3ad8e91399bf0a71d8cade8b86f20e49454924f84ed416df42fc15d",
+      "after": "c0ddd64d5139d90a8dbde8e6b34de272f6b13c7efe67be7816d61cec05a91111"
+    },
+    {
+      "step": 15,
+      "action": "pair4",
+      "label": "Upgrade Scallion to cook Scallion then Noodles for one play. Free. Start shift 3.",
+      "before": "c0ddd64d5139d90a8dbde8e6b34de272f6b13c7efe67be7816d61cec05a91111",
+      "after": "427b764e6ebcbdbde6d98ee780983e9281a9c47ad3a3570e47f09f26bda5b0d2"
+    },
+    {
+      "step": 16,
+      "action": "cook4",
+      "label": "Cook Scallion + Noodles for 1 play. No matches now. Fill the ladle with Scallion + Noodles. Play Broth next for an extra match from the ladle for Pepper. Play Fish cake next for an",
+      "before": "427b764e6ebcbdbde6d98ee780983e9281a9c47ad3a3570e47f09f26bda5b0d2",
+      "after": "5560e0432f76f5a9c23c11c78aff7d0d6d194c0f88195f5d8c38d846b7756071"
+    },
+    {
+      "step": 17,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth and Scallion and Noodles for Pepper. Fill the ladle with Broth.",
+      "before": "5560e0432f76f5a9c23c11c78aff7d0d6d194c0f88195f5d8c38d846b7756071",
+      "after": "90bcfb286a2504056972c02836d592b974779af9d8d4bd67f2d0116409b5490e"
+    },
+    {
+      "step": 18,
+      "action": "cook2",
+      "label": "Cook Egg + Noodles for 1 play. No matches now. Fill the ladle with Egg + Noodles. Play Fish cake next for an extra match from the ladle for Yuki.",
+      "before": "90bcfb286a2504056972c02836d592b974779af9d8d4bd67f2d0116409b5490e",
+      "after": "850fc931c5ce76bdaf2d7614a9b57f3a471d58d51a22a00e98ad5cb5c3ff054c"
+    },
+    {
+      "step": 19,
+      "action": "undo",
+      "label": "Undo the last move and restore its cost, once per shift.",
+      "before": "850fc931c5ce76bdaf2d7614a9b57f3a471d58d51a22a00e98ad5cb5c3ff054c",
+      "after": "ff9070dcf00efdacb7c1d776f1617ef5af6c7e067d73f31626054d7bd4df87ab"
+    },
+    {
+      "step": 20,
+      "action": "cook3",
+      "label": "Cook Fish cake for 1 play. Add Fish cake for Pepper. Add Fish cake for Yuki. Fill the ladle with Fish cake.",
+      "before": "ff9070dcf00efdacb7c1d776f1617ef5af6c7e067d73f31626054d7bd4df87ab",
+      "after": "44411269a0fc7cce50347c8cc2bf8c96f0018b67b382e8905fe3f40d9065e23c"
+    },
+    {
+      "step": 21,
+      "action": "cook2",
+      "label": "Cook Egg + Noodles for 1 play. Add Noodles for Yuki. Fill the ladle with Egg + Noodles.",
+      "before": "44411269a0fc7cce50347c8cc2bf8c96f0018b67b382e8905fe3f40d9065e23c",
+      "after": "fb35c6105568bec4060cfb3ac18e86c5b5a687c1dbb58423ea2a22a5a3a6c080"
+    },
+    {
+      "step": 22,
+      "action": "cook1",
+      "label": "Cook Broth for 1 play. Add Broth and Egg for Yuki. Fill the ladle with Broth.",
+      "before": "fb35c6105568bec4060cfb3ac18e86c5b5a687c1dbb58423ea2a22a5a3a6c080",
+      "after": "16508b3c06d84cd14960f794d25268082e08c2029bd9f9ca37ffb8d4e438e377"
+    },
+    {
+      "step": 23,
+      "action": "cook5",
+      "label": "Cook Chili for 1 play. Add Chili for Pepper. Add Chili for Yuki. Fill the ladle with Chili. Serve both bowls.",
+      "before": "16508b3c06d84cd14960f794d25268082e08c2029bd9f9ca37ffb8d4e438e377",
+      "after": "6ebc4fb0c04d72b00a7c080dfe0e00daae387083412814859e2c6cd5be722675"
+    }
+  ],
+  "clicks": 23,
+  "outcome": "won"
+}

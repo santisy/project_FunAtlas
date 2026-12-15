@@ -1,0 +1,26 @@
+{
+  "sha256": "d7fb9be781dc648431217f86315f9096a9409406af02b56e41dd2996a20b697e",
+  "seed": 733,
+  "prefix": [
+    "noodles",
+    "egg"
+  ],
+  "followups": {
+    "broth": {
+      "won": 2,
+      "lost": 14
+    },
+    "noodles": {
+      "won": 0,
+      "lost": 16
+    },
+    "cake": {
+      "won": 2,
+      "lost": 14
+    },
+    "scallion": {
+      "won": 2,
+      "lost": 14
+    }
+  }
+}

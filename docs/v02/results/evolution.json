@@ -1,0 +1,58 @@
+{
+  "scope": "Synthetic single-field edits in an isolated schema. Same real encoder. No source acquisition or production updates.",
+  "note": "grid-patch05-c",
+  "events": [
+    {
+      "case": "initial",
+      "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+      "new_vectors": 863,
+      "reused_edition": false,
+      "seconds": 14.829
+    },
+    {
+      "case": "unchanged",
+      "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+      "new_vectors": 0,
+      "reused_edition": true,
+      "seconds": 0.0901
+    },
+    {
+      "case": "limit",
+      "edition": "9d0420dc3480a411e61fb1f4c1df61d0ee2a27a24987b5192c746ad55bbee1e4",
+      "new_vectors": 0,
+      "reused_edition": false,
+      "seconds": 0.6714,
+      "review": [
+        "opening"
+      ]
+    },
+    {
+      "case": "restore",
+      "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+      "new_vectors": 0,
+      "reused_edition": true,
+      "seconds": 0.1246
+    },
+    {
+      "case": "statement",
+      "edition": "13a93d54b5e9d5b67852ca00573431b6b98f5c071fc68dfa3925d1b61b46d2e5",
+      "new_vectors": 1,
+      "reused_edition": false,
+      "seconds": 0.7506,
+      "review": [
+        "opening"
+      ]
+    },
+    {
+      "case": "restore",
+      "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+      "new_vectors": 0,
+      "reused_edition": true,
+      "seconds": 0.1526
+    }
+  ],
+  "existing_reader_pinned": true,
+  "mixed_edition_blocked": true,
+  "same_count_corruption_rejected": true,
+  "original_reactivated": true
+}

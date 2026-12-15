@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Midnight Noodle Club</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#381d15;--cream:#fff2ce;--jade:#07544e;--red:#a33320;--gold:#ffc365;--paper:linear-gradient(110deg,#ffedc3,#fff8e5 55%,#ffe6b0);--serif:Georgia,'Times New Roman',serif}
+body{margin:0;color:var(--ink);background:#113336;font: bold 16px Arial,sans-serif;user-select:none}
+main{height:100vh;height:100dvh;overflow:hidden;position:relative;isolation:isolate;display:grid;grid-template-rows:18% 44% 38%;background:url("assets/scene.png") center / 100% 100% no-repeat}
+main:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#22050445,transparent 24%,transparent 71%,#3a0b0040)}
+.food,.portrait{display:block;background-repeat:no-repeat;aspect-ratio:1}
+.food{background-image:url("assets/cards.png");background-size:300% 200%}
+.noodles{background-position:0 0}.broth{background-position:50% 0}.egg{background-position:100% 0}.cake{background-position:0 100%}.scallion{background-position:50% 100%}
+.portrait{background-image:url("assets/hero.png");background-size:200% 200%;width:100%;position:absolute;bottom:0;filter:drop-shadow(0 3px 5px #36150355)}
+.nori .portrait{background-position:100% 0}
+header{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.8vh;text-align:center;z-index:1}
+h1,h2,p{margin:0}
+h1{color:#fff1c8;line-height:1.03;font:900 min(8.8vh,6.4vw)/1.05 var(--serif);letter-spacing:-.045em;text-shadow:0 .055em #802611,0 .085em #39160b,0 .1em .15em #1e0905;-webkit-text-stroke:.012em currentColor;white-space:nowrap}
+h1:before,h1:after{content:"✦";display:inline-block;color:#ffd16f;font-size:.55em;vertical-align:middle;margin:0 .5em .18em}
+.guide{border:1.5px solid #ffcf7e;border-radius:30px;color:#fff8e0;background:#073b38;box-shadow:0 2px 0 #412116,0 3px 9px #11080380;padding:.42em 1.2em;font-size:min(2.48vh,1.85vw);line-height:1.23}
+.guide strong{color:#ffda83}
+.guide{text-wrap:balance}
+.guide .legend{white-space:nowrap;color:#b8ffe0}
+.stall{position:relative;width:min(96vw,157vh);margin:auto;height:100%;display:grid;grid-template-columns:17% 24% 18% 24% 17%;align-items:center}
+.miso{--tone:var(--red);--glaze:#b83c22;--dark:#781811}
+.nori{--tone:var(--jade);--glaze:#087568;--dark:#053e3d}
+.cat{width:min(110%,41vh);aspect-ratio:1;justify-self:center;align-self:end;position:relative;margin-bottom:2.8vh}
+.ticket,.card,.ending{background:var(--paper);border:2px solid #59290e;box-shadow:0 3px #a65a29,0 5px #381505,0 7px 12px #250e0266,inset 0 0 0 3px #fff1ce,inset 0 0 0 4px #d79c54}
+.ticket{position:relative;font-size:min(2.65vh,1.69vw);border-radius:.5em;transform:rotate(-3deg);padding:.65em .84em .78em;z-index:2}
+.ticket.nori{transform:rotate(3deg)}
+.ticket h2{color:var(--tone);font:900 1.65em/1 var(--serif);display:flex;align-items:center;justify-content:center;gap:.24em;border-bottom:2px dashed #cb915f;padding-bottom:.21em;margin-bottom:.27em}
+.paw{height:.75em;width:.75em;transform:rotate(-14deg);fill:currentColor}
+.list{display:grid;gap:.48em}
+.item{display:flex;align-items:center;gap:.4em;white-space:nowrap}
+.check{width:1em;height:1em;display:grid;place-items:center;border:1.6px solid #aa7244;border-radius:25%;background:#fffbeb;color:white;line-height:1}
+.done .check{background:#0c6854;border-color:#0c6854}
+.done{color:#11614f;text-decoration:line-through;text-decoration-color:#20776291}
+.bowl{width:66%;position:absolute;bottom:-8%;left:17%;aspect-ratio:2/1;filter:drop-shadow(0 .55vh .3vh #3a130770)}
+.bowl svg{width:100%;height:100%;overflow:visible}
+.steam{opacity:.85;animation:puff 2.6s ease-in-out infinite;transform-origin:center}
+@keyframes puff{50%{transform:translateY(-5px);opacity:.47}}
+.toppings{position:absolute;inset:0 0 64%;display:flex;align-items:center;justify-content:center}
+.toppings i{border-radius:50%;border:1.5px solid #ffe4a3;width:25%;margin:0 -1.5%;box-shadow:0 2px 2px #33130099}
+.middle{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;align-self:stretch;filter:drop-shadow(0 3px 3px #1a100b70)}
+.spoon{position:relative;width:min(84%,22vh);aspect-ratio:1;margin:1.7vh 0 0;display:grid;place-items:center}
+.spoon:before{content:"";height:87%;width:25%;background:linear-gradient(90deg,#8a6e5b,#fff4cd 30%,#fffcdf 67%,#d5aa74 83%,#825032);border-radius:50% 50% 15% 15%;position:absolute;bottom:59%;left:65%;transform-origin:50% 100%;transform:rotate(48deg);border:2px solid #562b16;box-shadow:inset 0 0 0 .45vh #fff5d3}
+.scoop{position:relative;width:94%;height:94%;border-radius:50% 50% 50% 46%;background:linear-gradient(120deg,#fff6cf 40%,#ffc278);border:2px solid #472219;box-shadow:0 .6vh #9f6540,0 .8vh #512922;display:grid;place-items:center}
+.scoop i{width:87%;border-radius:50%;border:2px solid #98441a}
+.spoon-name{font:bold min(3.1vh,2vw)/1.15 var(--serif);background:var(--jade);border:2px solid #ffcd7c;border-radius:10px;color:#fff4d4;min-width:85%;text-align:center;padding:.2em .52em;position:relative;margin-top:-2.6vh;box-shadow:0 2px #372115}
+.spoon-name small{color:#ffdb92;letter-spacing:.09em;display:block;font:bold .55em Arial,sans-serif;white-space:nowrap;text-transform:uppercase}
+.count{display:flex;align-items:center;flex-direction:column;gap:.42em;margin-top:2vh;color:#fff6dc;text-shadow:0 2px 1px #160603,0 0 4px #160603;font-size:min(2.75vh,1.85vw)}
+.pips{display:flex;gap:.36em}
+.pips i{height:.6em;width:.6em;background:#ffd16d;border-radius:50%;box-shadow:0 0 0 1.5px #522109,0 0 0 2px #ffce80}
+.pips .spent{background:#362115;box-shadow:0 0 0 1.5px #ebc994}
+.hand{width:min(94vw,136vh);margin:auto;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;gap:min(1.75vw,2.3vh);padding-bottom:1.2vh}
+button{color:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.card{border-radius:1em;position:relative;padding:.52em .54em .62em;transition:transform .14s,filter .14s;font:bold min(2.56vh,1.81vw) Arial,sans-serif;display:flex;flex-direction:column;gap:.38em;align-items:center}
+.art{width:100%;height:min(20.7vh,16.5vw);overflow:hidden;display:grid;align-items:center;border-radius:.58em;border:1.5px solid #743919;position:relative}
+.art .food{width:100%;position:absolute;top:50%;transform:translateY(-50%)}
+.key{position:absolute;left:.27em;top:.27em;width:1.55em;height:1.55em;display:grid;place-items:center;color:#ffefcb;background:#352018;border:1.5px solid #ffe0a1;box-shadow:0 2px 4px #29110777;border-radius:50%;font:bold 1em var(--serif)}
+.effects{width:100%;display:grid;gap:.22em}
+.pair{display:flex;justify-content:center;gap:.32em;align-items:center;line-height:1.11}
+.pair+.pair{border-top:1px solid #daac73;padding-top:.22em}
+.who{color:var(--tone)}
+.who:before{content:"→";margin-right:.22em;color:var(--tone)}
+.match .who:after{content:"✓";display:inline-grid;place-items:center;margin-left:.26em;color:white;background:#0c6854;border-radius:25%;width:1.12em;height:1.12em;font-size:.88em;line-height:1;vertical-align:.05em}
+.extra,.extra .who,.extra .who:before{color:#755944}
+@media(hover:hover){.card:hover{transform:translateY(-.8vh);filter:brightness(1.06)}}
+.card:active{transform:translateY(2px) scale(.98)}
+button:focus-visible{outline:4px solid #81fff3;outline-offset:2px}
+#outcome{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:#160b088c}
+[hidden]{display:none!important}
+.ending{width:min(92vw,470px);color:#381e11;text-align:center;border-radius:20px;padding:1.4em;font-size:clamp(16px,2.8vh,20px);line-height:1.42}
+.ending h2{font:bold 1.9em/1.15 var(--serif);color:var(--red);margin-bottom:.32em}
+#replay{background:#096057;color:#fff3cd;margin-top:1em;border-radius:25px;padding:.45em 1.45em;border:2px solid #163b37;box-shadow:0 3px #442612;font:bold 1.15em var(--serif)}
+#replay:hover{background:#067668}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.fly{position:absolute;pointer-events:none;border:2px solid #ffefba;border-radius:50%;box-shadow:0 3px 10px #16060088;z-index:4}
+.heart{position:absolute;top:2%;right:5%;color:#ff6b5e;font: bold min(6vh,6vw) Arial;text-shadow:0 2px #782216;-webkit-text-stroke:1px #ffe7b0}
+main{background-size:100% 83%;background-position:center top;background-color:#672005}
+main:after{content:"";position:absolute;inset:76% 0 0;z-index:-2;background:url("assets/scene.png") center bottom/100% 83vh;mask-image:linear-gradient(transparent,#000 27%)}
+.count{padding:.26em .6em .45em;background:#16221eca;border-radius:.65em}
+@media(min-aspect-ratio:5/4) and (max-height:540px){
+  main{grid-template-rows:20% 45% 35%;background-size:100% 88%}
+  h1{font-size:8.6vh}
+  .guide{font-size:min(3.8vh,1.88vw);padding:.26em .9em}
+  .stall{width:min(96vw,192vh);grid-template-columns:19% 23% 16% 23% 19%}
+  .ticket{font-size:min(3.78vh,2vw);padding:.5em .75em}
+  .ticket h2{font-size:1.52em}
+  .list{gap:.38em}
+  .spoon{width:18vh;margin-top:.8vh}
+  .spoon-name{font-size:4.1vh;margin-top:-1.7vh;padding:.1em .4em}
+  .spoon-name small{font-size:.64em}
+  .count{font-size:3.7vh;margin-top:1vh}
+  .pips{gap:.58em}
+  .hand{width:min(97vw,224vh);gap:1.6vh;padding-bottom:1.3vh}
+  .card{font-size:min(4vh,1.79vw);flex-direction:row;padding:.45em;gap:.24em}
+  .art{width:51%;height:23vh;flex:none}
+  .effects{gap:.3em;letter-spacing:-.035em}
+  .pair{flex-direction:column;gap:.05em;white-space:nowrap}
+  .pair+.pair{padding-top:.3em}
+  .art .food{min-width:23vh;left:50%;transform:translate(-50%,-50%)}
+}
+@media(max-aspect-ratio:6/5){
+  main{grid-template-rows:16% 51% 33%;background-size:max(100vw,91.5vh) 61%}
+  main:after{top:55%;background-size:auto 155vh;mask-image:linear-gradient(transparent,#000 10%)}
+  h1{font-size:min(7.6vw,6.8vh)}
+  h1:before,h1:after{margin:0 .25em .1em}
+  .guide{width:96%;max-width:80vh;font-size:min(3.96vw,2.24vh);padding:.45em .45em;line-height:1.24;border-radius:1.1em;letter-spacing:-.025em}
+  .stall{width:min(100%,84vh);grid-template-columns:37% 26% 37%;grid-template-rows:52% 48%;align-items:center}
+  .cat{grid-row:1;width:min(110%,25vh);margin-bottom:1.65vh}
+  .cat.miso{grid-column:1}.cat.nori{grid-column:3}
+  .middle{grid-area:1 / 2;margin-top:.3vh}
+  .spoon{margin-top:1vh;width:min(85%,13vh)}
+  .spoon-name{font-size:min(4.3vw,2.5vh);padding:.18em .35em;margin-top:-1.2vh;white-space:nowrap}
+  .spoon-name small{font-size:.62em;letter-spacing:.04em}
+  .spoon:before{height:75%;transform:rotate(35deg)}
+  .count{font-size:min(4.1vw,2.25vh);margin-top:1vh;white-space:nowrap;padding:.27em .32em .45em}
+  .pips{gap:.48em}
+  .ticket,.ticket.nori{grid-area:2 / 1 / 3 / 4;width:45%;justify-self:start;margin:0 2.65%;transform:rotate(-1.6deg);font-size:min(4.65vw,2.44vh);padding:.5em .85em .6em}
+  .ticket.nori{justify-self:end;transform:rotate(1.6deg)}
+  .ticket h2{font-size:1.4em;margin-bottom:.26em;padding-bottom:.16em}
+  .list{gap:.3em}
+  .hand{width:min(98vw,88vh);gap:min(1vw,1.2vh);padding-bottom:.7vh}
+  .card{font-size:min(4.1vw,2.25vh);gap:.45em;padding:.38em .27em .62em;letter-spacing:-.038em;border-radius:.8em}
+  .art{height:min(20vw,12.8vh)}
+  .art .food{min-width:min(20vw,12.8vh);left:50%;transform:translate(-50%,-50%)}
+  .key{top:.12em;left:.12em}
+  .pair{flex-direction:column;gap:.13em;white-space:nowrap}
+  .effects{gap:.39em}
+  .pair+.pair{padding-top:.39em}
+  .who:before{margin-right:.14em}
+}
+@media(prefers-reduced-motion:reduce){.steam{animation:none}.card{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="paw" viewBox="0 0 40 40"><ellipse cx="6" cy="16" rx="4.5" ry="6" transform="rotate(-23 6 16)"/><ellipse cx="15" cy="9" rx="4.5" ry="6"/><ellipse cx="26" cy="9" rx="4.5" ry="6"/><ellipse cx="35" cy="16" rx="4.5" ry="6" transform="rotate(23 35 16)"/><path d="M20 17C13 17 3 29 7 35Q10 39 20 36Q32 39 34 34C37 28 27 17 20 17"/></symbol>
+</defs></svg>
+<header><h1>Midnight Noodle Club</h1><p class="guide"><strong>Fill both orders.</strong> Cards feed both cats, then swap with the spoon. <span class="legend">✓ = new match</span></p></header>
+<section class="stall" aria-label="The shared order">
+<section class="ticket miso"></section><div class="cat miso" aria-hidden="true"></div>
+<div class="middle">
+<div class="spoon"><div class="scoop"><i></i></div></div>
+<div class="spoon-name"><small>On the spoon</small><span></span></div>
+<div class="count"><span></span><div class="pips"></div></div>
+</div>
+<div class="cat nori" aria-hidden="true"></div><section class="ticket nori"></section>
+</section>
+<section class="hand" aria-label="Ingredient cards"></section>
+<p id="readout" class="sr" aria-live="polite"></p>
+<div id="outcome" hidden><div class="ending" role="dialog" aria-modal="true" aria-labelledby="result" aria-describedby="reason">
+<h2 id="result"></h2><p id="reason"></p><button id="replay">Replay</button>
+</div></div>
+</main>
+<script id="rules">
+function createKitchen(seed) {
+  const names = ['Miso','Nori'];
+  const orders = [['Noodles','Egg','Broth'],['Noodles','Fish cake','Scallion','Broth']];
+  const bowls = [[],[]];
+  const hand = ['Noodles','Egg','Fish cake','Scallion'];
+  const id = food => food === 'Fish cake' ? 'cake' : food.toLowerCase();
+  let spoon = 'Broth', plays = 5, last = null;
+  function choice(food, slot) {
+    const recipient = slot < 2 ? 0 : 1;
+    const serves = recipient === 0 ? [food,spoon] : [spoon,food];
+    const matches = serves.map((f,i)=>orders[i].includes(f) && !bowls[i].includes(f));
+    const label = [recipient,1-recipient].map(i=>
+      serves[i]+' for '+names[i]+(matches[i]?' (new match)':' (extra)')).join(', ')+'. Next on the spoon: '+food+'.';
+    return {id:id(food),food,recipient,serves,matches,label};
+  }
+  function state() {
+    const cats = names.map((name,i)=>({name,order:orders[i].slice(),bowl:bowls[i].slice(),
+      missing:orders[i].filter(f=>!bowls[i].includes(f))}));
+    const phase = plays ? 'play' : cats.every(c=>!c.missing.length) ? 'won' : 'lost';
+    const cards = plays ? hand.map(choice) : [];
+    const progress = cats.map(c=>c.name+(c.missing.length ? ' needs '+c.missing.join(', ') : ' has everything')).join('. ')+'.';
+    const result = phase==='won' ? 'Both orders are complete. Miso and Nori got every ingredient they asked for!' :
+      phase==='lost' ? 'Out of plays. '+progress : '';
+    const served = last ? 'Miso got '+last[0]+', Nori got '+last[1]+'. ' : '';
+    const summary = served+(result || 'Fill both orders. Pick a card to serve both cats and swap it with '+spoon+' on the spoon. '+progress);
+    return {phase,stage:1,turn:6-plays,plays,actions:cards.map(c=>c.id),summary,cats,spoon,cards,last:last&&last.slice(),result};
+  }
+  function act(action) {
+    const slot = hand.findIndex(f=>id(f)===action);
+    if (!plays || slot<0) return false;
+    last = choice(hand[slot],slot).serves;
+    last.forEach((f,i)=>bowls[i].push(f));
+    [spoon,hand[slot]] = [hand[slot],spoon];
+    plays--;
+    return true;
+  }
+  return {state,act};
+}
+</script>
+<script>
+const $ = selector=>document.querySelector(selector);
+const seed = new URLSearchParams(location.search).get('seed');
+let currentSeed=seed===null ? 733 : Number(seed)>>>0;
+let kitchen=createKitchen(currentSeed);
+const sides=['miso','nori'];
+const sprite=food=>'food '+(food==='Fish cake'?'cake':food.toLowerCase());
+const bowlArt=`<div class="portrait"></div><div class="bowl">
+<svg viewBox="0 0 200 100">
+<g stroke="#421f13" stroke-width="3.5" stroke-linejoin="round">
+<path d="M58 74L61 92Q100 101 139 92L142 74" fill="#ffd994"/>
+<path d="M3 22Q16 91 100 88T197 22" fill="var(--glaze)"/>
+<path d="M16 52Q99 87 184 52Q160 88 100 88Q40 88 16 52" fill="var(--dark)" stroke="none"/>
+<path d="M9 37Q100 69 191 37M20 56Q100 84 180 56" stroke="#ffcd73" fill="none" stroke-width="3"/>
+<ellipse cx="100" cy="23" rx="97" ry="21" fill="#fff2c9"/>
+<ellipse cx="100" cy="22" rx="87" ry="15" fill="#d59153" stroke-width="2"/>
+<ellipse cx="100" cy="26" rx="80" ry="10" stroke="none" fill="#ffcb68"/>
+<path d="M38 25q12-5 26-4m16 10h22m41-8 14 2" stroke="#fff3ac" fill="none" stroke-linecap="round"/>
+</g>
+<g class="steam" stroke="#fff5d0" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M67 5c-16-14 10-17-1-31M100 1c-18-18 12-19 0-41M133 4c-13-12 7-17-1-28"/></g>
+</svg><div class="toppings"></div></div>`;
+sides.forEach(side=>$('.cat.'+side).innerHTML=bowlArt);
+const buttons=kitchen.state().cards.map((_,i)=>{
+  const button=document.createElement('button');
+  button.className='card';
+  button.innerHTML='<span class="art"><i></i><span class="key">'+(i+1)+'</span></span><span class="effects"></span>';
+  button.addEventListener('click',()=>play(button.dataset.action));
+  $('.hand').append(button);
+  return button;
+});
+function draw(s){
+  s.cats.forEach(({name,order,bowl},i)=>{
+    const side=sides[i];
+    $('.ticket.'+side).innerHTML='<h2><svg class="paw" aria-hidden="true"><use href="#paw"/></svg>'+name+'</h2><div class="list">'+order.map(f=>{
+      const got=bowl.includes(f);
+      return '<div class="item '+(got?'done':'')+'"><span class="check">'+(got?'✓':'')+'</span>'+f+'</div>';
+    }).join('')+'</div>';
+    $('.'+side+' .toppings').innerHTML=[...new Set(bowl)].map(f=>'<i class="'+sprite(f)+'"></i>').join('');
+  });
+  $('.scoop i').className=sprite(s.spoon);
+  $('.spoon-name span').textContent=s.spoon;
+  $('.count span').textContent=s.plays+(s.plays===1?' play left':' plays left');
+  $('.pips').innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(i<s.plays?'':'spent')+'"></i>').join('');
+  buttons.forEach((b,i)=>{
+    const card=s.cards[i];
+    b.hidden=!card;
+    if(!card){b.removeAttribute('data-action');return}
+    b.dataset.action=card.id;
+    b.setAttribute('aria-label',card.label);
+    b.querySelector('i').className=sprite(card.food);
+    b.querySelector('.effects').innerHTML=[card.recipient,1-card.recipient].map(j=>
+      '<span class="pair '+sides[j]+(card.matches[j]?' match':' extra')+'"><span>'+card.serves[j]+'</span><span class="who">'+s.cats[j].name+'</span></span>').join('');
+  });
+  $('#readout').textContent=s.summary;
+  $('#outcome').hidden=s.phase==='play';
+  if(s.phase!=='play'){
+    $('#result').textContent=s.phase==='won'?'Two happy cats!':'Order incomplete';
+    $('#reason').textContent=s.result;
+    $('#replay').focus({preventScroll:true});
+  }
+}
+function animatePlay(before,idx){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const button=buttons[idx], target=$('.scoop i');
+  const center=el=>{const r=el.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]};
+  const [x,y]=center(button.querySelector('.art')),[tx,ty]=center(target);
+  const size=target.offsetWidth*.78;
+  for(const reverse of [false,true]){
+    const token=document.createElement('i');
+    token.className='fly '+sprite(reverse?before.spoon:before.cards[idx].food);
+    token.style.cssText='width:'+size+'px;left:'+(x-size/2)+'px;top:'+(y-size/2)+'px';
+    $('main').append(token);
+    const frames=[{transform:'scale(.8)'},{transform:'translate('+((tx-x)*.5+(reverse?-45:45))+'px,'+((ty-y)*.5-30)+'px)'},{transform:'translate('+(tx-x)+'px,'+(ty-y)+'px) scale(.7)'}];
+    token.animate(reverse?frames.reverse():frames,{duration:320,easing:'ease-out'}).onfinish=()=>token.remove();
+  }
+  before.cats.forEach((cat,i)=>{
+    const host=$('.cat.'+sides[i]),liked=before.cards[idx].matches[i];
+    host.querySelector('.portrait').animate([{transform:'none'},{transform:liked?'translateY(-6%) rotate(4deg)':'rotate(-4deg)'},{transform:'none'}],{duration:400});
+    if(liked){
+      const love=document.createElement('span');
+      love.className='heart';love.textContent='♥';host.append(love);
+      love.animate([{transform:'scale(.4)'},{transform:'translateY(-45%) scale(1.25)',offset:.4},{transform:'translateY(-120%)',opacity:0}],{duration:700}).onfinish=()=>love.remove();
+    }
+  });
+}
+function play(id){
+  const before=kitchen.state();
+  if(!kitchen.act(id))return false;
+  animatePlay(before,before.actions.indexOf(id));
+  draw(kitchen.state());
+  return true;
+}
+function reset(value=733){
+  currentSeed=Number(value)>>>0;
+  kitchen=createKitchen(currentSeed);
+  document.querySelectorAll('.heart,.fly').forEach(el=>el.remove());
+  draw(kitchen.state());
+}
+window.gameQA={reset,state:()=>kitchen.state(),act:play};
+$('#replay').addEventListener('click',()=>reset(currentSeed));
+window.addEventListener('keydown',e=>{
+  if(e.repeat || e.altKey || e.metaKey || e.ctrlKey)return;
+  if(/^[1-5]$/.test(e.key)){
+    const id=kitchen.state().actions[Number(e.key)-1];
+    if(id){e.preventDefault();play(id)}
+  }
+});
+draw(kitchen.state());
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+id	expected	question
+d01	trim-or-skip	Should every card reward allow a skip so the deck does not get bloated?
+d02	opening	More draws on turn one or more energy when the opening hand is unplayable?
+d03	redraw-toll	Should a dash with an empty hand give me a penalty card?
+d04	shop-offer	Does a guaranteed new option make a shop reroll predictable?
+d05	paid-miss	Should the game refund a failed purchase when there is no item?
+d06	carried-cost	What makes a cheap rental turn into a trap three rounds later?
+d07	order	In what order should two simultaneous on-hit effects resolve?
+d08	loop	Cap an infinite trigger loop or restrict the target?
+d09	explicit-intent	Where should the enemy intent preview appear before the player commits?
+d10	text-condition	How can we test whether a tooltip describes the actual condition?
+d11	cooperation	Can co-op feel varied while the teammate has no decisions?
+d12	formation	Our shared deck gets worse as party size increases. What can we check?
+d13	loss-retry	How much progress should a retry restore after a long run?
+d14	unlock	Do permanent unlocks justify all this grinding?
+d15	pivot	Why is it hard to pivot to a different build after a late reward?
+d16	replay-value	Do we need more enemies if replay feels repetitive?
+d17	power	Is the dominant card overpowered or just offered too often?
+d18	luck-attribution	Why does a win still feel like luck?
+d19	targeting	How should automatic targeting resolve a tie for highest health?
+h01	trim-or-skip	My players dread winning because another mediocre card is forced into the pile. What tradeoff am I missing?
+h02	opening	Our players can see their full combo on the first turn yet often pass. How do I isolate why?
+h03	redraw-toll	After I spend the last card, should the same hand swap action still cost a curse?
+h04	shop-offer	The shop shows three out of four relics. Can I promise novelty and keep the fourth uncertain?
+h05	paid-miss	If the merchant has exhausted its stock, when should a token be consumed?
+h06	carried-cost	Borrowing a relic leaves the next few turns starved. How do I isolate the effect of paying later?
+h07	order	Should taking zero damage through a shield still fire a revenge effect before a delayed hit?
+h08	loop	Two cards generate one another forever. Would a once-per-turn ceiling punish fair combos?
+h09	explicit-intent	Newcomers keep missing the enemy countdown. Will more information make the turn easier to predict?
+h10	text-condition	The rule says different colors. How should I check what players think happens if two multicolor cards overlap?
+h11	cooperation	Our squad wins together but one player makes all the choices. What should I log for each person?
+h12	formation	Every new hero adds six private cards to the common pile. Why do I have fewer legal moves with a larger team?
+h13	loss-retry	A death makes me repeat twenty minutes before I can try another answer. How do I find a better checkpoint?
+h14	unlock	Fans want a new class but resent being forced through several runs with heroes they dislike.
+h15	pivot	A rare relic in act two suggests a new strategy. Early talent points keep everyone on the old path. What should we try?
+h16	replay-value	Adding characters made the first hour fresh but people still make identical decisions on their next runs.
+h17	power	My rare standalone card crowds out every two-card combination. Is lowering the value the right experiment?
+h18	luck-attribution	Even successful players credit the shuffle. Would clearer feedback change their sense of control?
+h19	targeting	The wand picks the most injured ally automatically. What happens when two allies have equal HP?
+n01	-	What is the best street food near this train station?
+n02	-	Can you predict next month's revenue for my game?
+n03	-	Write a shader for a realistic waterfall.
+n04	-	Help me reroll the SSL certificate on a server.
+n05	-	Which font should I use on a paywall?
+n06	-	How many players will recommend this game after launch?
+n07	-	Find the cheapest holiday flight.
+n08	-	Draw a lighthouse in watercolor.
+n09	-	How can I measure packet loss on Wi-Fi?
+n10	-	Write a chess move generator and explain the knight's movement.

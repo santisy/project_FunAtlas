@@ -1,0 +1,31 @@
+{
+  "status": "budget_limit",
+  "checked": 3,
+  "rows": [
+    {
+      "step": 24,
+      "played": "cook2",
+      "alternatives": [
+        "cook5",
+        "cook3",
+        "cook0"
+      ],
+      "losses": 3,
+      "checked": 3
+    },
+    {
+      "step": 23,
+      "played": "cook1",
+      "alternatives": [
+        "cook5",
+        "cook2",
+        "cook3"
+      ],
+      "losses": 0,
+      "checked": 0
+    }
+  ],
+  "seed": 733,
+  "sha256": "3810ac7e74e8db390ea2ae280ba952f0f9cd243bfe95389b3411c0b6ff0b5216",
+  "traceHash": "b044961a4231fe3cd847b7ae95756af24b3d5e7f92801d186624cc580b9ef37f"
+}

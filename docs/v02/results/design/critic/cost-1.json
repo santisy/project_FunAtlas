@@ -1,0 +1,87 @@
+{
+  "request": {
+    "question": "I'm balancing a free-action companion. What exactly happened to a Zoomlin after a free play in Wildfrost? Cite the version.",
+    "new_project": true
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "In Wildfrost 1.2.0, the supplied patch note says that when a Zoomlin supplies a free play, one card can be played for free before the Zoomlin leaves. The note does not state whether the Zoomlin is consumed, discarded, or otherwise removed, nor whether it leaves immediately after that single free play. Treat the exact removal mechanism and timing as unestablished. For balancing, the note supports only a single free play per Zoomlin, not a repeatable waiver.",
+    "revision": null,
+    "references": [
+      {
+        "key": "wildfrost-patch01-d",
+        "excerpt": "one card can be played for free before the Zoomlin leaves",
+        "connection": "Directly states the post-free-play departure in 1.2.0. Boundary: it does not specify the removal type or timing beyond leaving after the free play."
+      }
+    ],
+    "experiment": null,
+    "question": "Do you need the exact removal type (consumed, discarded, or returned) or only the one-free-play-then-leaves rule for your companion balance?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "Balancing a free-action companion in a roguelike deckbuilder. Unresolved: exact post-free-play behavior of a Zoomlin in Wildfrost, with patch version. No playtest data or quantities supplied; no rules confirmed.",
+    "sources": [
+      {
+        "key": "wildfrost-patch01-d",
+        "app": 1811990,
+        "game": "Wildfrost",
+        "kind": "change",
+        "statement": "When a Zoomlin supplies a free play, one card can be played for free before the Zoomlin leaves.",
+        "version": "1.2.0",
+        "limit": "No repeatable waiver is stated."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "I'm balancing a free-action companion. What exactly happened to a Zoomlin after a free play in Wildfrost? Cite the version.",
+      "Wildfrost Zoomlin free play patch notes version",
+      "Wildfrost Zoomlin after free play consumed or retained",
+      "free action companion card balance roguelike deckbuilder"
+    ],
+    "retrieved": [
+      "wildfrost-patch01-d",
+      "astrea-patch08-c",
+      "wildfrost-en18-4",
+      "backdraft-patch02-b",
+      "spire-en11-2",
+      "m1440350-1",
+      "fights-patch02-c",
+      "m4564930-1",
+      "spire-patch02-g",
+      "m4417700-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d99443941728169fe1d91cc288466a5cd81cd30af621f2ca498190a7a33bc111",
+        "prompt_tokens": 403,
+        "completion_tokens": 94,
+        "cache_hits": 256,
+        "ms": 854.516
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "906725777adb8dd7078e55f228246d6fcf3a15a14d5ddbba00b3041f5a9b27b9",
+        "prompt_tokens": 1265,
+        "completion_tokens": 214,
+        "cache_hits": 384,
+        "ms": 1258.15
+      },
+      {
+        "stage": "check",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "74f9173351a1470f2d28caf67a8b839f7ba7b8fe66821ea380e87bd617e31bfd",
+        "prompt_tokens": 424,
+        "completion_tokens": 191,
+        "cache_hits": 0,
+        "ms": 1054.436
+      }
+    ],
+    "source_correction": "The answer says the Zoomlin 'leaves' after the free play, but the patch note only states it leaves; it does not confirm departure is the post-free-play behavior versus a design intention, and the answer's claim that it 'lets one card be played for free before the Zoomlin leaves' is supported, but the framing 'post-free-play behavior is departure' overstates what the note establishes about timing."
+  }
+}

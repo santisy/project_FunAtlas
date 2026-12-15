@@ -1,0 +1,21 @@
+{
+  "source": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "planner": "2a111fd0e07bcd3fc1791d53cd215310dc188a4bb4c1db03117a4fd52b0ac59a",
+  "searches": [
+    "slot machine random resource generation each turn roguelike deckbuilder",
+    "deterministic energy and gold per turn versus random action economy",
+    "slot machine push your luck action points gold design"
+  ],
+  "receipts": [
+    {
+      "stage": "understand",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "input_sha256": "7a9b3461d155c9e02c5ba677cc0fbedfa227a5bc4bc212f962b16c6cef44615a",
+      "prompt_tokens": 386,
+      "completion_tokens": 114,
+      "cache_hits": 128,
+      "ms": 949.795
+    }
+  ]
+}

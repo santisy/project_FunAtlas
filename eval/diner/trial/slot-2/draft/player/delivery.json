@@ -1,0 +1,14 @@
+{
+  "started": "2026-12-15T08:51:31.525381+00:00",
+  "ended": "2026-12-15T08:52:02.183509+00:00",
+  "request": {
+    "tool": "start_playtest",
+    "build": "4b6db59310688cb93f19c26b77436d3bb0688c5d5910d30a55928525e3a205d5"
+  },
+  "delivery": "playtest_report",
+  "report_sha256": "73d48415bcdf1abed18d6f23b2ebeb011d734f9d0aecf1ec236f1e8d017096c8",
+  "returned_moves": 22,
+  "traceHash": "f1da9309addaf4adf1dd25e44f66670ad230835606cbb40d55c4ca314fde1c0a",
+  "outcome": "won",
+  "replayed": 22
+}

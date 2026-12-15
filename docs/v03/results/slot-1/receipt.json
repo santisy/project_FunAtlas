@@ -1,0 +1,75 @@
+{
+  "common": {
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "high",
+    "modelProvider": "openai",
+    "approvalPolicy": "never",
+    "serviceTier": null,
+    "activePermissionProfile": {
+      "id": "maker",
+      "extends": null
+    },
+    "cwd": "/game",
+    "instructionSources": [],
+    "cli": "0.177.4",
+    "skills": [
+      "create-statusline",
+      "imagegen",
+      "openai-docs",
+      "review-agent",
+      "skill-creator",
+      "skill-installer"
+    ],
+    "preview": "preview_game",
+    "prior_turns": 0,
+    "prior_threads": 0,
+    "isolated": true,
+    "base_config_sha256": "b6b4ed5feaddd5596757ec9aeb2588a897afe1e48584ae3d35e77f28d8ce9980",
+    "limits": {
+      "seconds": 1500,
+      "output_tokens": 44000,
+      "command_calls": 180,
+      "agent_turns": 1
+    },
+    "thread_request_sha256": "70de3afea3c356af29425cae955c7be3ae39c6fa8e7d14c080e044a108de62d0"
+  },
+  "tools": {
+    "funatlas": [
+      "analyze_refresh",
+      "bound_observation",
+      "browse_games",
+      "compare_openings",
+      "consult_design",
+      "find_examples",
+      "inspect_evidence",
+      "trace_turn"
+    ]
+  },
+  "thread_sha256": "95c8e5370260e102a69050af73b4f5666b25040b0024fb4f401037e0db321bb4",
+  "started": "2026-12-15T05:18:14.390047+00:00",
+  "input_sha256": "6b0ce41f7edf1d7196e922f97c31ec02661ffe896e7e72bf48769ceaaab7354f",
+  "submitted": "2026-12-15T05:18:14.391443+00:00",
+  "turn_sha256": "4fbe09519fcc79f719bc4a251382d91f6bc63d10ae4cc17485a5809aeb0e5af4",
+  "status": "completed",
+  "ended": "2026-12-15T05:32:45.801765+00:00",
+  "seconds": 871.41,
+  "usage": {
+    "totalTokens": 3683456,
+    "inputTokens": 3653188,
+    "cachedInputTokens": 3551267,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 30268,
+    "reasoningOutputTokens": 5262
+  },
+  "calls": {
+    "userMessage": 1,
+    "agentMessage": 10,
+    "commandExecution": 26,
+    "mcpToolCall": 8,
+    "dynamicToolCall": 24
+  },
+  "reported_input_sha256": "266a8009f18f05d8dc31c3997a71f7030a8659ffc3a006c778f33e7e28531983",
+  "inference_endpoints": {
+    "chatgpt.com": 10
+  }
+}

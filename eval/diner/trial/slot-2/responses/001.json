@@ -1,0 +1,108 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"status\": \"proposal\",\n  \"mechanism\": {\n    \"rule\": \"Steeped cards add flavor tokens to a shared pot; reaching a threshold grants a bonus to the next bowl cooked this shift, and the pot cashes out at shift end.\",\n    \"behavior\": \"Players choose between cooking a card for a visible cat now and steeping it to build toward a stronger later bowl, accepting a thinner hand.\",\n    \"experience\": \"Investment feels worthwhile because the payoff arrives within the same shift and is visible on the pot.\",\n    \"alternative\": \"Players may steep only because they have no cookable card for the current orders, not because the investment feels rewarding.\"\n  },\n  \"answer\": \"Make steeping pay off inside the same shift, not only later. Give the stockpot a visible threshold: steeped cards add flavor tokens, and the next bowl cooked this shift gets a bonus once the pot holds two. That makes the opening choice a real fork: cook now for one cat, or steep to strengthen a later bowl while thinning your hand. To prevent deadlock, guarantee every hand contains at least one card that can be cooked immediately, and let the pot be emptied or cashed in at shift end.\",\n  \"revision\": null,\n  \"references\": [\n    {\n      \"key\": \"hungry-en11-v3-30\",\n      \"excerpt\": \"ingredients scarce on short runs\",\n      \"connection\": \"Supports the risk that scarce ingredients make cooking feel worse than ready-made options; the limit is one player account, so it motivates a same-shift payoff rather than proving prevalence.\"\n    },\n    {\n      \"key\": \"m5335910-1\",\n      \"excerpt\": \"Choose between buying cards, improving an employee and dropping a dish.\",\n      \"connection\": \"Shows a competing spend-or-improve fork as a design pattern; it is an agent-screened lead, so confirm in a dated build before treating it as precedent.\"\n    }\n  ],\n  \"experiment\": {\n    \"change\": \"Compare a build where steeping pays off only in later shifts against one where the pot threshold boosts the next bowl in the same shift.\",\n    \"observe\": \"Across recorded opening hands, count how many times players steep before their first cook and whether any hand has no cookable card; report counts over total hands.\",\n    \"reconsider\": \"If players still steep only when forced, or if the same-shift bonus makes cooking first strictly worse, revise the threshold or the cash-out rule.\"\n  },\n  \"question\": \"Does the stockpot persist across shifts or reset each shift, and can a hand ever contain no card that can be cooked for either visible cat?\",\n  \"edition\": \"5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52\",\n  \"turn\": 1,\n  \"memory\": \"Ramen deckbuilder: 3 shifts, 15-45 decisions, 4-5 card space, 2 visible cat orders, no timer. Proposal: each card either cooked for one cat now or steeped in a shared stockpot to flavor future bowls, depleting the hand. Goal: make scarce-ingredient investment feel worthwhile from opening without a dominant strategy or draws where neither line works. Unresolved: how to guarantee viable opening lines and avoid deadlock.\",\n  \"sources\": [\n    {\n      \"key\": \"hungry-en11-v3-30\",\n      \"app\": 3048840,\n      \"game\": \"Hungry Horrors\",\n      \"kind\": \"attribution\",\n      \"statement\": \"One player found ingredients scarce on short runs and described ready-made dishes as easier to obtain than cooking unlocked recipes.\",\n      \"version\": null,\n      \"limit\": \"A single account. The version, prevalence and cause are uncertain.\"\n    },\n    {\n      \"key\": \"m5335910-1\",\n      \"app\": 5335910,\n      \"game\": \"Wok the Deck\",\n      \"kind\": \"lead\",\n      \"statement\": \"Choose between buying cards, improving an employee and dropping a dish.\",\n      \"version\": null,\n      \"limit\": \"Agent-screened store description. Confirm in a dated build before relying on it.\"\n    }\n  ],\n  \"calculation\": null,\n  \"searches\": [\n    \"Original short roguelike ramen deckbuilder. 3 shifts, 15-45 decisions, space for 4-5 cards, 2 visible cat orders, no timer. I am considering letting each card be either cooked for one cat now or steeped in a shared stockpot to flavor future How can I make investing a scarce ingredient in a future dish feel worth it from the opening without creating a dominant strategy or draws where neither line works? Seek concrete deckbuilder precedents with source keys and a contrasting solution.\",\n    \"deckbuilder delayed payoff investment versus immediate play balance\",\n    \"roguelike deckbuilder resource banking future turns deadlock\",\n    \"deckbuilder card sacrifice for permanent upgrade balance\"\n  ],\n  \"retrieved\": [\n    \"hungry-en11-v3-30\",\n    \"m5335910-1\",\n    \"vault-patch01-v3-01\",\n    \"m5345800-1\",\n    \"cobalt-en13-5\",\n    \"ring-en01-2\",\n    \"balatro-patch02-v3-03\",\n    \"roguebook-zh15-4\",\n    \"landlord-en15-v3-02\",\n    \"backdraft-patch02-b\"\n  ],\n  \"receipts\": [\n    {\n      \"stage\": \"understand\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"39f03fd33e2bab0e1825ea7dea8e8c4c0026f16d793267c74e4b64b0650785db\",\n      \"prompt_tokens\": 500,\n      \"completion_tokens\": 141,\n      \"cache_hits\": 128,\n      \"ms\": 1393.131\n    },\n    {\n      \"stage\": \"answer\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"f2f2a4d1e7aa02d9cbccdf5ea04c449d2ce024f169ec3a5b3c3ec51f15a8775d\",\n      \"prompt_tokens\": 1503,\n      \"completion_tokens\": 503,\n      \"cache_hits\": 384,\n      \"ms\": 2676.825\n    }\n  ],\n  \"source_correction\": null\n}"
+    }
+  ],
+  "structuredContent": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Steeped cards add flavor tokens to a shared pot; reaching a threshold grants a bonus to the next bowl cooked this shift, and the pot cashes out at shift end.",
+      "behavior": "Players choose between cooking a card for a visible cat now and steeping it to build toward a stronger later bowl, accepting a thinner hand.",
+      "experience": "Investment feels worthwhile because the payoff arrives within the same shift and is visible on the pot.",
+      "alternative": "Players may steep only because they have no cookable card for the current orders, not because the investment feels rewarding."
+    },
+    "answer": "Make steeping pay off inside the same shift, not only later. Give the stockpot a visible threshold: steeped cards add flavor tokens, and the next bowl cooked this shift gets a bonus once the pot holds two. That makes the opening choice a real fork: cook now for one cat, or steep to strengthen a later bowl while thinning your hand. To prevent deadlock, guarantee every hand contains at least one card that can be cooked immediately, and let the pot be emptied or cashed in at shift end.",
+    "revision": null,
+    "references": [
+      {
+        "key": "hungry-en11-v3-30",
+        "excerpt": "ingredients scarce on short runs",
+        "connection": "Supports the risk that scarce ingredients make cooking feel worse than ready-made options; the limit is one player account, so it motivates a same-shift payoff rather than proving prevalence."
+      },
+      {
+        "key": "m5335910-1",
+        "excerpt": "Choose between buying cards, improving an employee and dropping a dish.",
+        "connection": "Shows a competing spend-or-improve fork as a design pattern; it is an agent-screened lead, so confirm in a dated build before treating it as precedent."
+      }
+    ],
+    "experiment": {
+      "change": "Compare a build where steeping pays off only in later shifts against one where the pot threshold boosts the next bowl in the same shift.",
+      "observe": "Across recorded opening hands, count how many times players steep before their first cook and whether any hand has no cookable card; report counts over total hands.",
+      "reconsider": "If players still steep only when forced, or if the same-shift bonus makes cooking first strictly worse, revise the threshold or the cash-out rule."
+    },
+    "question": "Does the stockpot persist across shifts or reset each shift, and can a hand ever contain no card that can be cooked for either visible cat?",
+    "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+    "turn": 1,
+    "memory": "Ramen deckbuilder: 3 shifts, 15-45 decisions, 4-5 card space, 2 visible cat orders, no timer. Proposal: each card either cooked for one cat now or steeped in a shared stockpot to flavor future bowls, depleting the hand. Goal: make scarce-ingredient investment feel worthwhile from opening without a dominant strategy or draws where neither line works. Unresolved: how to guarantee viable opening lines and avoid deadlock.",
+    "sources": [
+      {
+        "key": "hungry-en11-v3-30",
+        "app": 3048840,
+        "game": "Hungry Horrors",
+        "kind": "attribution",
+        "statement": "One player found ingredients scarce on short runs and described ready-made dishes as easier to obtain than cooking unlocked recipes.",
+        "version": null,
+        "limit": "A single account. The version, prevalence and cause are uncertain."
+      },
+      {
+        "key": "m5335910-1",
+        "app": 5335910,
+        "game": "Wok the Deck",
+        "kind": "lead",
+        "statement": "Choose between buying cards, improving an employee and dropping a dish.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "Original short roguelike ramen deckbuilder. 3 shifts, 15-45 decisions, space for 4-5 cards, 2 visible cat orders, no timer. I am considering letting each card be either cooked for one cat now or steeped in a shared stockpot to flavor future How can I make investing a scarce ingredient in a future dish feel worth it from the opening without creating a dominant strategy or draws where neither line works? Seek concrete deckbuilder precedents with source keys and a contrasting solution.",
+      "deckbuilder delayed payoff investment versus immediate play balance",
+      "roguelike deckbuilder resource banking future turns deadlock",
+      "deckbuilder card sacrifice for permanent upgrade balance"
+    ],
+    "retrieved": [
+      "hungry-en11-v3-30",
+      "m5335910-1",
+      "vault-patch01-v3-01",
+      "m5345800-1",
+      "cobalt-en13-5",
+      "ring-en01-2",
+      "balatro-patch02-v3-03",
+      "roguebook-zh15-4",
+      "landlord-en15-v3-02",
+      "backdraft-patch02-b"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "39f03fd33e2bab0e1825ea7dea8e8c4c0026f16d793267c74e4b64b0650785db",
+        "prompt_tokens": 500,
+        "completion_tokens": 141,
+        "cache_hits": 128,
+        "ms": 1393.131
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "f2f2a4d1e7aa02d9cbccdf5ea04c449d2ce024f169ec3a5b3c3ec51f15a8775d",
+        "prompt_tokens": 1503,
+        "completion_tokens": 503,
+        "cache_hits": 384,
+        "ms": 2676.825
+      }
+    ],
+    "source_correction": null
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.3.0"
+    }
+  }
+}

@@ -1,0 +1,171 @@
+[
+  {
+    "request": {
+      "question": "Should I guarantee an opening combo in a small deck so the player can choose between making progress and protecting their light, or leave the opening hand random?"
+    },
+    "response": {
+      "status": "proposal",
+      "mechanism": {
+        "rule": "Guarantee the opening combo in the starting hand rather than drawing it randomly.",
+        "behavior": "On turn one the player can choose to spend the combo for progress or hold it to protect light.",
+        "experience": "A reliable early dilemma between advancing and defending.",
+        "alternative": "Players may hold the combo because protecting light feels safer, not because the choice is interesting."
+      },
+      "answer": "Guarantee the opening combo only if the choice between progress and protecting light is the decision you want players to face on turn one. A guaranteed combo makes that tradeoff reliably available but removes the variance that can make a random hand feel like a fresh puzzle. Since no playtest exists, treat this as a design bet: test whether the guaranteed hand produces the intended dilemma or simply makes the opening feel scripted.",
+      "revision": null,
+      "references": [],
+      "experiment": {
+        "change": "Compare a guaranteed opening combo against a random opening hand in the same small deck.",
+        "observe": "Count how many of the first three turns include a deliberate choice to use the combo for progress versus hold it for light, over total observed turns.",
+        "reconsider": "If players almost always pick one option regardless of hand, the guarantee is not creating a real decision."
+      },
+      "question": "What exactly does protecting light cost or prevent on turn one, and what happens if the player has no combo in hand?",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "turn": 1,
+      "memory": "Turn 1: undecided whether to guarantee an opening combo in a small deck, letting the player choose between progress and protecting their light, or keep the opening hand random. No playtest data yet; both options remain proposals.",
+      "sources": [],
+      "calculation": null,
+      "searches": [
+        "Should I guarantee an opening combo in a small deck so the player can choose between making progress and protecting their light, or leave the opening hand random?",
+        "guaranteed opening hand combo versus random draw deckbuilder",
+        "mulligan opening hand consistency deckbuilder player experience",
+        "resource protection versus progress choice card game design"
+      ],
+      "retrieved": [
+        "dice-patch02-a",
+        "griftlands-patch06-a",
+        "roguebook-zh15-4",
+        "m1880310-1",
+        "balatro-patch06-v3-27",
+        "banners-zh02-2",
+        "grid-patch05-c",
+        "m3929330-1",
+        "hands-en09-8",
+        "bayou-en07-36"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "2ef87a349eacdb62ead77363a97bcb648edd55f83641c88b639871602506583c",
+          "prompt_tokens": 406,
+          "completion_tokens": 92,
+          "cache_hits": 256,
+          "ms": 1146.737
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "6daa905a107c8d21ebe72ac24ed8d126ce84453efd0e8a04872e605838986660",
+          "prompt_tokens": 1667,
+          "completion_tokens": 287,
+          "cache_hits": 768,
+          "ms": 1763.899
+        }
+      ],
+      "source_correction": null,
+      "transfer_questions": true,
+      "citation_mode": "record",
+      "payment": null
+    }
+  },
+  {
+    "request": {
+      "question": "For 10 cards, five drawn, three energy, two one-cost setup cards and two two-cost payoff cards, could a full hand still fail if order or earlier spending blocks the payoff?"
+    },
+    "response": {
+      "status": "explanation",
+      "mechanism": null,
+      "answer": "Yes. The uniform baseline is 146 payable hands over 252 total hands, so 106 hands lack the pair entirely. That count assumes no earlier spending and no order restriction. With one A and one B in hand, paying A first leaves 2 energy, then B leaves 0. Any unrelated spend of 1 before the pair blocks B, since after_a would be 1 and after_b null. So a full hand can fail through missing cards or through spending, and the baseline cannot separate those causes.",
+      "revision": "Turn 2 adds the payable count and the blocking-spend threshold, so the failure question now splits into missing cards versus earlier spending.",
+      "references": [],
+      "experiment": null,
+      "question": "Does your game allow any energy spending before the payoff cards are played, and if so what can be bought for 1 energy?",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "turn": 2,
+      "memory": "Turn 2: unresolved whether a 10-card deck, 5-card hand, 3 energy, 2 one-cost setup cards and 2 two-cost payoff cards can still fail if order or earlier spending blocks the payoff. Turn 1 remains undecided between guaranteeing an opening combo (progress vs. protecting light) and random opening hands; both are proposals, with no playtest data.",
+      "sources": [],
+      "calculation": {
+        "spec": {
+          "sampling": "uniform_without_replacement",
+          "deck": 10,
+          "hand": 5,
+          "goal": "pair",
+          "a": 2,
+          "b": 2,
+          "flex": 0,
+          "cost_a": 1,
+          "cost_b": 2,
+          "cost_flex": 1,
+          "energy": 3,
+          "fixed": {
+            "a": 0,
+            "b": 0,
+            "flex": 0,
+            "other": 0
+          }
+        },
+        "equally_likely_hands": "252",
+        "available_hands": "146",
+        "payable_hands": "146",
+        "available": 0.5793650793650794,
+        "playable": 0.5793650793650794,
+        "blocked_by_cost": 0.0,
+        "missing": 0.42063492063492064,
+        "example_blocked": null,
+        "example_required_energy": null
+      },
+      "searches": [
+        "Turn 1: undecided whether to guarantee an opening combo in a small deck, letting the player choose between progress and protecting their light, or keep the opening hand random. No playtest data yet; both options remain proposals. For 10 cards, five drawn, three energy, two one-cost setup cards and two two-cost payoff cards, could a full hand still fail if order or earlier spending blocks the payoff?",
+        "opening hand combo reliability versus random draw in deckbuilders",
+        "energy sequencing and spending order blocking payoff cards",
+        "guaranteed starting hand versus variance in roguelike deckbuilders"
+      ],
+      "retrieved": [
+        "vault-en09-2",
+        "m1419510-1",
+        "starvaders-patch08-v3-02",
+        "hellcard-patch03-b",
+        "m1880310-1",
+        "backpack-patch01-v3-09",
+        "grid-patch05-c",
+        "balatro-patch06-v3-27",
+        "dice-patch02-a",
+        "spire-patch02-e"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "4f03171b17c9908db162714e9435491f84954ddead4d74a3503f415f0109abed",
+          "prompt_tokens": 580,
+          "completion_tokens": 159,
+          "cache_hits": 256,
+          "ms": 1122.736
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "a8577ea4ed306b4196feb1618de22d773e131a10c6e7b2936ab3e7425d359c7f",
+          "prompt_tokens": 2104,
+          "completion_tokens": 187,
+          "cache_hits": 640,
+          "ms": 1372.931
+        }
+      ],
+      "source_correction": null,
+      "transfer_questions": true,
+      "citation_mode": "record",
+      "payment": {
+        "after_a": 2,
+        "after_b": 0,
+        "max_unrelated_spend": 0,
+        "first_blocking_spend": 1
+      }
+    }
+  }
+]

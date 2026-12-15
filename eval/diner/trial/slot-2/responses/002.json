@@ -1,0 +1,122 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"status\": \"proposal\",\n  \"mechanism\": {\n    \"rule\": \"Opening hand guaranteed to hold one card per cat; pot sip copies the last cooked card without removing it from hand; redraw limited to mid-shift dead hands.\",\n    \"behavior\": \"Player cooks for one cat, the other cat sips the copy, and the redraw is held until a hand has no legal play.\",\n    \"experience\": \"Opening feels safe and the sip feels like a reward for sequencing rather than a tax.\",\n    \"alternative\": \"Players may sip every turn because it is free, making the redraw irrelevant and the pot dominant.\"\n  },\n  \"answer\": \"Guarantee opening access with a fixed rule, not a redraw: every opening hand contains at least one card each cat can eat, and the pot's free sip is a copy that does not consume the hand. Spend the limited redraw only on mid-shift dead hands. With 3 ingredients per cat and 6 plays, a two-token threshold is indeed a trap because it can strand both cats. The dated patches supplied cover draw bugs and seeded order, not reroll guarantees, so no reroll precedent can be cited.\",\n  \"revision\": \"The two-token threshold is dropped; the pot now remembers only the last cooked card, and the free sip is a non-consuming copy that displaces a future draw.\",\n  \"references\": [\n    {\n      \"key\": \"pirates-patch04-a\",\n      \"excerpt\": \"infinite-draw bug as fixed\",\n      \"connection\": \"Shows draw loops are a real failure mode; the patch does not describe a reroll guarantee, so it only warns against unbounded free draws.\"\n    },\n    {\n      \"key\": \"dice-patch02-a\",\n      \"excerpt\": \"every copy starts in the hand\",\n      \"connection\": \"A guarantee that specific cards are always available at the start; transfers as a precedent for fixed opening access, but it is a specific episode not a general reroll rule.\"\n    },\n    {\n      \"key\": \"m5345800-1\",\n      \"excerpt\": \"refresh stock or discard unwanted cards\",\n      \"connection\": \"A lead for a paid refresh as a redraw analogue; it is an advertised feature, not a dated patch, so confirm in a build before relying on it.\"\n    }\n  ],\n  \"experiment\": {\n    \"change\": \"Run two versions of the opening: guaranteed one card per cat versus a limited redraw only.\",\n    \"observe\": \"Count hands where neither cat has a legal play at the start, over total opening hands, and count redraws used per shift.\",\n    \"reconsider\": \"If dead openings persist under the guarantee or the redraw is never used, the guarantee is too weak or the redraw is redundant.\"\n  },\n  \"question\": \"Does the free sip consume the copied card from the pot or leave it available for later sips?\",\n  \"edition\": \"5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52\",\n  \"turn\": 2,\n  \"memory\": \"Ramen deckbuilder: 3 shifts, 15-45 decisions, 4-5 card space, 2 visible cat orders, no timer. Proposal: cook a card for one cat now or steep it in a shared stockpot to flavor future bowls, depleting the hand. Newest correction: two-token threshold is a trap if both cats want only 3 ingredients each and budget is 6 plays. Alternative proposal: pot remembers only the last card cooked for free; the other cat can sip a copy of that ingredient, displacing a future draw. Unresolved: balance guaranteed opening access against limited redraw; avoid deadlock.\",\n  \"sources\": [\n    {\n      \"key\": \"pirates-patch04-a\",\n      \"app\": 1046300,\n      \"game\": \"Pirates Outlaws\",\n      \"kind\": \"change\",\n      \"statement\": \"When the Cursed Captain draws cards, the patch lists an infinite-draw bug as fixed.\",\n      \"version\": \"V2.20\",\n      \"limit\": \"The loop and its remedy were not described.\"\n    },\n    {\n      \"key\": \"dice-patch02-a\",\n      \"app\": 861540,\n      \"game\": \"Dicey Dungeons\",\n      \"kind\": \"change\",\n      \"statement\": \"When multiple upgraded Equipment? copies are present in Jester Reunion, every copy starts in the hand.\",\n      \"version\": \"v2.0.1\",\n      \"limit\": \"This specific episode and card need separate handling from a uniform random draw.\"\n    },\n    {\n      \"key\": \"m5345800-1\",\n      \"app\": 5345800,\n      \"game\": \"Nightcap Alchemist\",\n      \"kind\": \"lead\",\n      \"statement\": \"Spend tips on ingredients and Bartender Tricks, refresh stock or discard unwanted cards.\",\n      \"version\": null,\n      \"limit\": \"Agent-screened store description. Confirm in a dated build before relying on it.\"\n    }\n  ],\n  \"calculation\": null,\n  \"searches\": [\n    \"Ramen deckbuilder: 3 shifts, 15-45 decisions, 4-5 card space, 2 visible cat orders, no timer. Proposal: each card either cooked for one cat now or steepe A two-token threshold is a trap if both cats only want three ingredients each and my budget is six plays. Suppose instead the pot remembers just the last card cooked for free and the other cat can sip a copy of that specific ingredient, displacing a future draw. How could I balance guaranteed opening access versus spending a limited redraw? Find actual dated patches on draw guarantees or rerolls, even outside cooking games, and compare risks.\",\n    \"roguelike deckbuilder patch notes draw guarantee reroll redraw risk\",\n    \"deckbuilder opening hand mulligan versus guaranteed card balance\",\n    \"card game patch notes free copy effect displacing draw\"\n  ],\n  \"retrieved\": [\n    \"sushiamo-patch02-v3-11\",\n    \"hungry-en11-v3-30\",\n    \"m5345800-1\",\n    \"backpack-patch01-v3-09\",\n    \"m918430-2\",\n    \"balatro-patch02-v3-03\",\n    \"pirates-patch04-a\",\n    \"roguebook-zh15-4\",\n    \"balatro-patch06-v3-27\",\n    \"dice-patch02-a\"\n  ],\n  \"receipts\": [\n    {\n      \"stage\": \"understand\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"ce45b407a32459ed475f0783534c40a80bdaa9d3e073e571bb1ab1ffc428a0a4\",\n      \"prompt_tokens\": 716,\n      \"completion_tokens\": 184,\n      \"cache_hits\": 128,\n      \"ms\": 1508.787\n    },\n    {\n      \"stage\": \"answer\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"aaebb799c56e2ef523537d556896c8095dda74252d403af05be84d5807d1aaba\",\n      \"prompt_tokens\": 1655,\n      \"completion_tokens\": 549,\n      \"cache_hits\": 384,\n      \"ms\": 2779.272\n    }\n  ],\n  \"source_correction\": null\n}"
+    }
+  ],
+  "structuredContent": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Opening hand guaranteed to hold one card per cat; pot sip copies the last cooked card without removing it from hand; redraw limited to mid-shift dead hands.",
+      "behavior": "Player cooks for one cat, the other cat sips the copy, and the redraw is held until a hand has no legal play.",
+      "experience": "Opening feels safe and the sip feels like a reward for sequencing rather than a tax.",
+      "alternative": "Players may sip every turn because it is free, making the redraw irrelevant and the pot dominant."
+    },
+    "answer": "Guarantee opening access with a fixed rule, not a redraw: every opening hand contains at least one card each cat can eat, and the pot's free sip is a copy that does not consume the hand. Spend the limited redraw only on mid-shift dead hands. With 3 ingredients per cat and 6 plays, a two-token threshold is indeed a trap because it can strand both cats. The dated patches supplied cover draw bugs and seeded order, not reroll guarantees, so no reroll precedent can be cited.",
+    "revision": "The two-token threshold is dropped; the pot now remembers only the last cooked card, and the free sip is a non-consuming copy that displaces a future draw.",
+    "references": [
+      {
+        "key": "pirates-patch04-a",
+        "excerpt": "infinite-draw bug as fixed",
+        "connection": "Shows draw loops are a real failure mode; the patch does not describe a reroll guarantee, so it only warns against unbounded free draws."
+      },
+      {
+        "key": "dice-patch02-a",
+        "excerpt": "every copy starts in the hand",
+        "connection": "A guarantee that specific cards are always available at the start; transfers as a precedent for fixed opening access, but it is a specific episode not a general reroll rule."
+      },
+      {
+        "key": "m5345800-1",
+        "excerpt": "refresh stock or discard unwanted cards",
+        "connection": "A lead for a paid refresh as a redraw analogue; it is an advertised feature, not a dated patch, so confirm in a build before relying on it."
+      }
+    ],
+    "experiment": {
+      "change": "Run two versions of the opening: guaranteed one card per cat versus a limited redraw only.",
+      "observe": "Count hands where neither cat has a legal play at the start, over total opening hands, and count redraws used per shift.",
+      "reconsider": "If dead openings persist under the guarantee or the redraw is never used, the guarantee is too weak or the redraw is redundant."
+    },
+    "question": "Does the free sip consume the copied card from the pot or leave it available for later sips?",
+    "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+    "turn": 2,
+    "memory": "Ramen deckbuilder: 3 shifts, 15-45 decisions, 4-5 card space, 2 visible cat orders, no timer. Proposal: cook a card for one cat now or steep it in a shared stockpot to flavor future bowls, depleting the hand. Newest correction: two-token threshold is a trap if both cats want only 3 ingredients each and budget is 6 plays. Alternative proposal: pot remembers only the last card cooked for free; the other cat can sip a copy of that ingredient, displacing a future draw. Unresolved: balance guaranteed opening access against limited redraw; avoid deadlock.",
+    "sources": [
+      {
+        "key": "pirates-patch04-a",
+        "app": 1046300,
+        "game": "Pirates Outlaws",
+        "kind": "change",
+        "statement": "When the Cursed Captain draws cards, the patch lists an infinite-draw bug as fixed.",
+        "version": "V2.20",
+        "limit": "The loop and its remedy were not described."
+      },
+      {
+        "key": "dice-patch02-a",
+        "app": 861540,
+        "game": "Dicey Dungeons",
+        "kind": "change",
+        "statement": "When multiple upgraded Equipment? copies are present in Jester Reunion, every copy starts in the hand.",
+        "version": "v2.0.1",
+        "limit": "This specific episode and card need separate handling from a uniform random draw."
+      },
+      {
+        "key": "m5345800-1",
+        "app": 5345800,
+        "game": "Nightcap Alchemist",
+        "kind": "lead",
+        "statement": "Spend tips on ingredients and Bartender Tricks, refresh stock or discard unwanted cards.",
+        "version": null,
+        "limit": "Agent-screened store description. Confirm in a dated build before relying on it."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "Ramen deckbuilder: 3 shifts, 15-45 decisions, 4-5 card space, 2 visible cat orders, no timer. Proposal: each card either cooked for one cat now or steepe A two-token threshold is a trap if both cats only want three ingredients each and my budget is six plays. Suppose instead the pot remembers just the last card cooked for free and the other cat can sip a copy of that specific ingredient, displacing a future draw. How could I balance guaranteed opening access versus spending a limited redraw? Find actual dated patches on draw guarantees or rerolls, even outside cooking games, and compare risks.",
+      "roguelike deckbuilder patch notes draw guarantee reroll redraw risk",
+      "deckbuilder opening hand mulligan versus guaranteed card balance",
+      "card game patch notes free copy effect displacing draw"
+    ],
+    "retrieved": [
+      "sushiamo-patch02-v3-11",
+      "hungry-en11-v3-30",
+      "m5345800-1",
+      "backpack-patch01-v3-09",
+      "m918430-2",
+      "balatro-patch02-v3-03",
+      "pirates-patch04-a",
+      "roguebook-zh15-4",
+      "balatro-patch06-v3-27",
+      "dice-patch02-a"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "ce45b407a32459ed475f0783534c40a80bdaa9d3e073e571bb1ab1ffc428a0a4",
+        "prompt_tokens": 716,
+        "completion_tokens": 184,
+        "cache_hits": 128,
+        "ms": 1508.787
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "aaebb799c56e2ef523537d556896c8095dda74252d403af05be84d5807d1aaba",
+        "prompt_tokens": 1655,
+        "completion_tokens": 549,
+        "cache_hits": 384,
+        "ms": 2779.272
+      }
+    ],
+    "source_correction": null
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.3.0"
+    }
+  }
+}

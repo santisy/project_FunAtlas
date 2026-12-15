@@ -1,0 +1,49 @@
+{"note":"spire-patch02-e","phase":"play","operator":"rate","when":"Aggregate resolves","effect":"The card grants energy every four cards.","prior":"Every six cards."}
+{"note":"spire-patch02-f","phase":"play","operator":"rate","when":"Aggregate+ resolves","effect":"The upgraded card grants energy every three cards.","prior":"Every five cards."}
+{"note":"spire-patch02-g","phase":"play","operator":"quantity","when":"Blade Dance is played","effect":"The card creates three Shivs.","prior":"Two Shivs."}
+{"note":"train-patch04-c","phase":"resolve","operator":"target","when":"Cultivate resolves","effect":"The unit with the lowest health in the room gains attack and health.","prior":null}
+{"note":"train-patch04-f","phase":"draw","operator":"timing","when":"Cultivating Sentient affects the draw","effect":"A draw modifier scales with champion level.","prior":"Draw triggered by Revenge."}
+{"note":"train-patch04-g","phase":"resolve","operator":"target","when":"Cultivating Sentient triggers Revenge","effect":"Cultivate improves the lowest-health ally, scaling with champion level.","prior":null}
+{"note":"wildfrost-patch01-d","phase":"play","operator":"cap","when":"A Zoomlin supplies a free play","effect":"One card can be played for free before the Zoomlin leaves.","prior":null}
+{"note":"balatro-patch02-h","phase":"shop","operator":"guarantee","when":"The first shop generates its packs","effect":"One option is always a normal Buffoon pack.","prior":null}
+{"note":"balatro-patch02-i","phase":"shop","operator":"reveal","when":"A boss blind has just been cashed out","effect":"Upcoming blinds and tags are visible from the shop.","prior":null}
+{"note":"balatro-patch02-g","phase":"shop","operator":"price","when":"A Joker has the Rental sticker","effect":"It costs 1 up front and 3 per round and can share specified other stickers.","prior":null}
+{"note":"hellcard-patch03-a","phase":"route","operator":"guarantee","when":"The map is generated","effect":"At least one class-specific location appears during the run.","prior":null}
+{"note":"hellcard-patch03-b","phase":"resolve","operator":"repair","when":"Three Wind Blasts combine with a full hand","effect":"An error involving the resulting Cyclone card was fixed.","prior":null}
+{"note":"vault-patch03-f","phase":"resolve","operator":"cap","when":"Synthetic Stone triggers repeatedly","effect":"Its effect can trigger at most four times per turn.","prior":null}
+{"note":"vault-patch03-h","phase":"resolve","operator":"target","when":"Barbed Wand resolves","effect":"The enemy with the highest health receives two Vulnerable.","prior":"A random enemy."}
+{"note":"cobalt-patch01-b","phase":"start","operator":"layout","when":"Tiderunner starts a run","effect":"The starting artifact was split into two to aid comprehension.","prior":"One artifact."}
+{"note":"roguebook-patch01-a","phase":"resolve","operator":"gate","when":"Sharra's Take Cover checks its trigger","effect":"Sharra must take damage for the talent to activate.","prior":null}
+{"note":"roguebook-patch01-c","phase":"resume","operator":"reveal","when":"A tournament retry is in progress","effect":"The menu shows Resume.","prior":"Retry."}
+{"note":"griftlands-patch06-a","phase":"input","operator":"repair","when":"The player opens the battle deck through the pause menu during combat","effect":"A bug allowing cards to be upgraded through this path was fixed.","prior":null}
+{"note":"spire2-patch03-d","phase":"reward","operator":"target","when":"Beautiful Bracelet activates on the beta branch","effect":"Four randomly selected cards receive enchantments.","prior":"The player selected the cards."}
+{"note":"train2-patch03-a","phase":"input","operator":"layout","when":"A player uses the mouse on Trial or Start Battle","effect":"The two hit regions were separated to reduce accidental clicks.","prior":null}
+{"note":"obelisk-patch05-b","phase":"input","operator":"reveal","when":"A player right-clicks a card","effect":"The details view shows corrupted item variants and additional information.","prior":null}
+{"note":"chrono-patch05-a","phase":"resolve","operator":"repair","when":"Helia uses Fire Arrow with no skills in the deck","effect":"The freeze associated with this state was fixed.","prior":null}
+{"note":"chrono-patch05-b","phase":"resolve","operator":"refund","when":"DLC Special Ticket awards no item","effect":"The game refunds the gold.","prior":null}
+{"note":"starvaders-patch04-c","phase":"resolve","operator":"timing","when":"A delayed attack coincides with Hemophage absorbing Hemocytes","effect":"The delayed attack resolves first.","prior":null}
+{"note":"fights-patch02-c","phase":"play","operator":"quantity","when":"Shimmy is played","effect":"It adds one Dodge.","prior":null}
+{"note":"shogun-patch02-b","phase":"resume","operator":"repair","when":"The player quits and resumes a run","effect":"A bug resetting Thorns retaliation damage to zero was fixed.","prior":null}
+{"note":"dice-patch02-a","phase":"start","operator":"guarantee","when":"Multiple upgraded Equipment? copies are present in Jester Reunion","effect":"Every copy starts in the hand.","prior":null}
+{"note":"astrea-patch08-c","phase":"input","operator":"reveal","when":"The described action depends on a condition","effect":"The current action is highlighted within the changing description.","prior":null}
+{"note":"spell-patch01-b","phase":"reward","operator":"gate","when":"The Mirror Garden event occurs","effect":"Copying and disenchanting an upgraded spell can still yield a Shard.","prior":"The event offered a direct Shard option."}
+{"note":"tavern-patch01-a","phase":"play","operator":"gate","when":"A card fails the exploit requirement","effect":"Eligibility is checked before spending Advantage.","prior":null}
+{"note":"tavern-patch01-b","phase":"play","operator":"gate","when":"A player lacks the chips for Insurance Card","effect":"The card cannot incur debt. Neither a card nor chips are consumed on failure.","prior":null}
+{"note":"tavern-patch01-c","phase":"play","operator":"target","when":"Bounce Card is played from the hand","effect":"It cannot target itself.","prior":null}
+{"note":"pirates-patch04-a","phase":"draw","operator":"repair","when":"The Cursed Captain draws cards","effect":"The patch lists an infinite-draw bug as fixed.","prior":null}
+{"note":"pirates-patch02-b","phase":"shop","operator":"repair","when":"A Caravan item is purchased in the Arena","effect":"The patch lists repeated purchases as a fixed bug.","prior":null}
+{"note":"ring-patch04-b","phase":"reward","operator":"cap","when":"The Wishing Well is used","effect":"Players select which equipped item to give up and can use the well up to three times.","prior":null}
+{"note":"ring-patch04-a","phase":"resume","operator":"save","when":"A run is underway","effect":"The update adds mid-run saving.","prior":null}
+{"note":"banners-patch05-a","phase":"reward","operator":"gate","when":"A post-combat reward is generated","effect":"Red Powder is excluded from these offers.","prior":"Pink Powder was excluded in error."}
+{"note":"alina-patch06-b","phase":"resolve","operator":"gate","when":"Combust resolves","effect":"An unintended trigger of Ember was fixed.","prior":null}
+{"note":"gordian-patch01-c","phase":"route","operator":"layout","when":"Acts two through four load in the preview branch","effect":"Dungeons were shortened with the intent of reducing campaign length.","prior":null}
+{"note":"diceomancer-patch03-b","phase":"input","operator":"reveal","when":"The player reads the Flow condition","effect":"The description requires the card to share no colors with the one last played.","prior":"The wording referred to a completely different color."}
+{"note":"hands-patch04-g","phase":"play","operator":"price","when":"A player corrupts a card","effect":"The action permanently lowers maximum health.","prior":null}
+{"note":"crypt-patch03-c","phase":"input","operator":"target","when":"A player gives a potion to a teammate","effect":"All types can be transferred, including potions aimed at enemies.","prior":null}
+{"note":"keepers-patch03-a","phase":"complete","operator":"grant","when":"A game is completed","effect":"Runes include the current blood level and previously uncleared lower levels.","prior":null}
+{"note":"backdraft-patch02-a","phase":"start","operator":"grant","when":"A hero is selected","effect":"Each of the twelve heroes has a distinct Strike effect.","prior":null}
+{"note":"backdraft-patch02-b","phase":"play","operator":"price","when":"A Strike is played","effect":"All Strikes cost one energy and add a hero effect to a common base damage sequence.","prior":null}
+{"note":"bayou-patch03-b","phase":"reward","operator":"price","when":"A player pays to remove a card","effect":"Removal costs six Oil in the regular mode and eight in Corruption.","prior":"Ten Oil and twelve Oil, respectively."}
+{"note":"bayou-patch03-a","phase":"reward","operator":"rate","when":"A Support Toad drop is rolled","effect":"The rate varies with run progression.","prior":null}
+{"note":"grid-patch05-c","phase":"route","operator":"grant","when":"A player uses a Bootstrap Node","effect":"The next fight gains starting Clock and draw. A tool can also defer the benefit.","prior":null}
+{"note":"grid-patch05-b","phase":"route","operator":"layout","when":"A map layer is created","effect":"Each layer uses a three-by-three layout with nine clusters.","prior":null}

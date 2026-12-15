@@ -1,0 +1,77 @@
+{
+  "request": {
+    "question": "How did Chrono Ark handle a DLC Special Ticket giving no item? Please give me the exact change and version.",
+    "new_project": true
+  },
+  "response": {
+    "status": "explanation",
+    "mechanism": null,
+    "answer": "The supplied patch note for Chrono Ark 1.0.14 states that when a DLC Special Ticket awards no item, the game refunds the gold. That is the exact change and version available here. It does not say whether the ticket is consumed or whether the refund is automatic, so those details cannot be established from this evidence.",
+    "revision": null,
+    "references": [
+      {
+        "key": "chrono-patch05-b",
+        "excerpt": "When DLC Special Ticket awards no item, the game refunds the gold.",
+        "connection": "Directly states the Chrono Ark 1.0.14 handling of a no-item DLC Special Ticket. The note does not cover ticket consumption or refund timing."
+      }
+    ],
+    "experiment": null,
+    "question": null,
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 1,
+    "memory": "User asks how Chrono Ark handled a DLC Special Ticket granting no item, wanting the exact change and version. No game design goal or playtest note given; unresolved: whether a patch note exists and what version it names.",
+    "sources": [
+      {
+        "key": "chrono-patch05-b",
+        "app": 1188930,
+        "game": "Chrono Ark",
+        "kind": "change",
+        "statement": "When DLC Special Ticket awards no item, the game refunds the gold.",
+        "version": "1.0.14",
+        "limit": "Receiving an unwanted item is a separate outcome."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "How did Chrono Ark handle a DLC Special Ticket giving no item? Please give me the exact change and version.",
+      "Chrono Ark Special Ticket DLC no item patch notes version",
+      "Chrono Ark DLC reward bug fix compensation",
+      "roguelike deckbuilder DLC ticket reward not granted hotfix"
+    ],
+    "retrieved": [
+      "chrono-patch05-b",
+      "chrono-en05-4",
+      "pirates-patch02-b",
+      "m2118580-1",
+      "spire-en11-2",
+      "m4996780-1",
+      "banners-patch05-a",
+      "chrono-en09-4",
+      "m1231940-1",
+      "m1861090-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "481524a7ca375cb849a65036ffd2d26eaf7bb0d1e2b0fd497d25b35305375b56",
+        "prompt_tokens": 400,
+        "completion_tokens": 96,
+        "cache_hits": 256,
+        "ms": 820.55
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "76ad978a5ac1c5a1de9859cad061732520db584ba1772486b608f3bcd9be6b15",
+        "prompt_tokens": 1234,
+        "completion_tokens": 167,
+        "cache_hits": 0,
+        "ms": 874.77
+      }
+    ],
+    "source_correction": null
+  }
+}

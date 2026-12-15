@@ -1,0 +1,85 @@
+{
+  "protocol": "independent-builds/1",
+  "created": "2026-12-15T05:18:14.388953+00:00",
+  "instruction_sha256": "57651b772d289eb6c4f52d41c033a66b367f933baad509b192ed5203d7856e54",
+  "input_sha256": "6b0ce41f7edf1d7196e922f97c31ec02661ffe896e7e72bf48769ceaaab7354f",
+  "common": {
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "high",
+    "modelProvider": "openai",
+    "approvalPolicy": "never",
+    "serviceTier": null,
+    "activePermissionProfile": {
+      "id": "maker",
+      "extends": null
+    },
+    "cwd": "/game",
+    "instructionSources": [],
+    "cli": "0.177.4",
+    "skills": [
+      "create-statusline",
+      "imagegen",
+      "openai-docs",
+      "review-agent",
+      "skill-creator",
+      "skill-installer"
+    ],
+    "preview": "preview_game",
+    "prior_turns": 0,
+    "prior_threads": 0,
+    "isolated": true,
+    "base_config_sha256": "b6b4ed5feaddd5596757ec9aeb2588a897afe1e48584ae3d35e77f28d8ce9980",
+    "limits": {
+      "seconds": 1500,
+      "output_tokens": 44000,
+      "command_calls": 180,
+      "agent_turns": 1
+    },
+    "thread_request_sha256": "70de3afea3c356af29425cae955c7be3ae39c6fa8e7d14c080e044a108de62d0"
+  },
+  "arms": [
+    {
+      "tools": {
+        "funatlas": [
+          "analyze_refresh",
+          "bound_observation",
+          "browse_games",
+          "compare_openings",
+          "consult_design",
+          "find_examples",
+          "inspect_evidence",
+          "trace_turn"
+        ]
+      },
+      "thread_sha256": "95c8e5370260e102a69050af73b4f5666b25040b0024fb4f401037e0db321bb4"
+    },
+    {
+      "tools": {},
+      "thread_sha256": "6d078f6c7b295d7b74e8b9514f74d41583cea59b626cc4a1ef9d3635a0d1845b"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/cards.png",
+      "size": 3440034,
+      "sha256": "b008178ae4e58804c6bd32056d83334541159c3cf71a113afcdcc96202f97ad0",
+      "mode": 292,
+      "mtime": 1797292800000000000
+    },
+    {
+      "path": "assets/hero.png",
+      "size": 1860907,
+      "sha256": "7e34628d1fc9ffa10f157555e51bf7d6f7f9b9955024c4736790e014e29b43e1",
+      "mode": 292,
+      "mtime": 1797292800000000000
+    },
+    {
+      "path": "assets/scene.png",
+      "size": 2706377,
+      "sha256": "911bb6225cea1d8a543cbb4dddbe25c60002e01f0b5dba5abd4a9d26bb6fb908",
+      "mode": 292,
+      "mtime": 1797292800000000000
+    }
+  ],
+  "order_randomized": true
+}

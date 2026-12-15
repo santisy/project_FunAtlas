@@ -1,0 +1,125 @@
+{
+  "model_turns": 0,
+  "requests": 8,
+  "successful": 8,
+  "identical_successes": 8,
+  "calls": [
+    {
+      "tool": "consult_design",
+      "args_sha256": "e074bd20c4275df2a887fd8a88f676ab6f39ba7c7a5bba27d40ad132434f6c34",
+      "success": true,
+      "reply_sha256": "a9960a505d7c11b827ed75c18fdfe74a917df32f84fbb044c47b001feb1fdbdc",
+      "identical": true,
+      "replay_sha256": "a9960a505d7c11b827ed75c18fdfe74a917df32f84fbb044c47b001feb1fdbdc",
+      "summary": {
+        "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+        "route": "search"
+      }
+    },
+    {
+      "tool": "consult_design",
+      "args_sha256": "2acb25c04d3f543e82d096a2ece5c96e36aee5344c3f4f0699e0776d431e6b0c",
+      "success": true,
+      "reply_sha256": "ad9225f59c5f981d2b3f5c896cdd800320d346b48fdfc5222ceca2418f58648e",
+      "identical": true,
+      "replay_sha256": "ad9225f59c5f981d2b3f5c896cdd800320d346b48fdfc5222ceca2418f58648e",
+      "summary": {
+        "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+        "route": "pinned"
+      }
+    },
+    {
+      "tool": "consult_design",
+      "args_sha256": "6d1e3532e821b1e61f7797b72b6e201f662ca86345fdbbf559d373695094c8de",
+      "success": true,
+      "reply_sha256": "171c726dd3fbf0a7fe3d021578ba456939e0895c4334b07bb58e5ba97da68bb1",
+      "identical": true,
+      "replay_sha256": "171c726dd3fbf0a7fe3d021578ba456939e0895c4334b07bb58e5ba97da68bb1",
+      "summary": {
+        "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+        "route": "pinned"
+      }
+    },
+    {
+      "tool": "consult_design",
+      "args_sha256": "e15f14168b7a5eb3b618fc6316bdf8a2f78ed477edf4004de4cdeeb9be296f95",
+      "success": true,
+      "reply_sha256": "171c726dd3fbf0a7fe3d021578ba456939e0895c4334b07bb58e5ba97da68bb1",
+      "identical": true,
+      "replay_sha256": "171c726dd3fbf0a7fe3d021578ba456939e0895c4334b07bb58e5ba97da68bb1",
+      "summary": {
+        "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+        "route": "pinned"
+      }
+    },
+    {
+      "tool": "inspect_evidence",
+      "args_sha256": "9a7a59726639508be210da8f6cf28ac315cd473cc5e00787b21d1dacaaacf1e7",
+      "success": true,
+      "reply_sha256": "2f67923e1ed69fdc6e194a2c4ae4d79cc04f9d3de2c97dc946fe53e10a811dba",
+      "identical": true,
+      "replay_sha256": "2f67923e1ed69fdc6e194a2c4ae4d79cc04f9d3de2c97dc946fe53e10a811dba",
+      "summary": {}
+    },
+    {
+      "tool": "compare_openings",
+      "args_sha256": "1eb85a2fcbce24240c31830a4db997c106b8469577dfa5221dd13ca5e1c80115",
+      "success": true,
+      "reply_sha256": "54812bfaa4748c6818c837baff420f3dbaf86b534efa8bb668d11104ca725772",
+      "identical": true,
+      "replay_sha256": "54812bfaa4748c6818c837baff420f3dbaf86b534efa8bb668d11104ca725772",
+      "summary": {
+        "before": {
+          "equally_likely_hands": "792",
+          "payable_hands": "344",
+          "playable": 0.43434343434343436
+        },
+        "after": {
+          "equally_likely_hands": "924",
+          "payable_hands": "532",
+          "playable": 0.5757575757575758
+        }
+      }
+    },
+    {
+      "tool": "compare_openings",
+      "args_sha256": "711e5e8dc8027e138bd419d771b092e11f0f15b00f5a87fa70feaa40ecd30058",
+      "success": true,
+      "reply_sha256": "9fffb95d6cf8b2c2d784074511ae20a9ade3163f590c2493f6cf8ee40bc5cfca",
+      "identical": true,
+      "replay_sha256": "9fffb95d6cf8b2c2d784074511ae20a9ade3163f590c2493f6cf8ee40bc5cfca",
+      "summary": {
+        "before": {
+          "equally_likely_hands": "792",
+          "payable_hands": "344",
+          "playable": 0.43434343434343436
+        },
+        "after": {
+          "equally_likely_hands": "120",
+          "payable_hands": "120",
+          "playable": 1.0
+        }
+      }
+    },
+    {
+      "tool": "trace_turn",
+      "args_sha256": "8845fa0b8b00bf8e04eb8025add420f0dd3a52d09a39f6f449782fb0b256ae13",
+      "success": true,
+      "reply_sha256": "a73b21cc0a4597ca46ba81e3c46887775cccf1cbb920599950b05c6af823656c",
+      "identical": true,
+      "replay_sha256": "a73b21cc0a4597ca46ba81e3c46887775cccf1cbb920599950b05c6af823656c",
+      "summary": {
+        "possible": true,
+        "observation": "invalid",
+        "first_invalid": {
+          "step": 3,
+          "card": "swiftpaw",
+          "reason": "insufficient_energy",
+          "markers": [],
+          "shortfall": 1
+        },
+        "first_lost_opportunity": 1
+      }
+    }
+  ]
+}

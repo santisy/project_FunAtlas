@@ -1,0 +1,13 @@
+{
+  "status": "interrupted",
+  "note": "Both game files and win/loss paths were present before the execution session ended with exit 143. No final model usage or completion receipt is available. Browser routes and a common Node test were run separately on the retained bytes.",
+  "page_sha256": "e0d4a22ff8f907b59b1371be0c85a990a03b821a4940dad1fac8539ee59503aa",
+  "slot-1": {
+    "index.html": "3db2a1f59c1c7a99ab0c1716a224f2fb2ecf9d3ec4f1026644ef4131420ac536",
+    "paths.json": "8f02cc71a411372501825b79fe7744a34c4e8e42f105dd35f27335613e255d27"
+  },
+  "slot-2": {
+    "index.html": "ade1eab627b6ea601b41ef07f911c57c3c32643c5af100869c6ce8f865bf8326",
+    "paths.json": "f4a5af2c44cc2690fbc1643888797e3724a73a769f59b64eaaf37e586e44168e"
+  }
+}

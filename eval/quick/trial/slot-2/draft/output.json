@@ -1,0 +1,44 @@
+[
+  {
+    "path": "assets/cards.png",
+    "size": 2941077,
+    "sha256": "e7c344e0a600d19e404d9a9d65a551b4b11a1576da1cdf7956880491b6b5e2d4",
+    "mode": 292,
+    "mtime": 1797292800000000000
+  },
+  {
+    "path": "assets/hero.png",
+    "size": 2594815,
+    "sha256": "7bba033bf371f51f832e831ef8b7313f7ec641842fa5608e59fc91badf8e6c97",
+    "mode": 292,
+    "mtime": 1797292800000000000
+  },
+  {
+    "path": "assets/scene.png",
+    "size": 3006830,
+    "sha256": "0738eb470446e18cb5e875158ae67784ff7eb05ba583610f557e07fd27aad616",
+    "mode": 292,
+    "mtime": 1797292800000000000
+  },
+  {
+    "path": "index.html",
+    "size": 22403,
+    "sha256": "66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f",
+    "mode": 384,
+    "mtime": 1797329225035727141
+  },
+  {
+    "path": "paths.json",
+    "size": 252,
+    "sha256": "740b2861be21c854fa000de359ddc1a36c5a43e536198a31e526a81a0c0ec6a6",
+    "mode": 384,
+    "mtime": 1797329226675850879
+  },
+  {
+    "path": "verify.cjs",
+    "size": 3633,
+    "sha256": "32e088354469c7b6ce6e8b491d9c839895e330aaee586975f90c7d32ce4718da",
+    "mode": 384,
+    "mtime": 1797329141013388400
+  }
+]

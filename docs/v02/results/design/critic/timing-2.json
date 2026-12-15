@@ -1,0 +1,70 @@
+{
+  "request": {
+    "question": "We are touch only. Players must lift a finger to inspect the intent and releasing it currently commits the card. How does that change your advice?",
+    "new_project": false
+  },
+  "response": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Tap or long-press on an enemy shows its intent without committing a card, and intent is frozen while a card is dragged over that target.",
+      "behavior": "Player inspects intent before choosing a card, then drags and releases without the number changing mid-drag.",
+      "experience": "Confidence that the number read is the number resolved against.",
+      "alternative": "Players may still drag-and-release blindly if the tap target is small or the preview is easy to miss."
+    },
+    "answer": "The correction changes the priority. With lift-to-commit, the drag preview is the only free look, so freezing intent during drag is no longer enough. Decouple inspection from commitment first: a tap or long-press on the enemy should show intent without playing anything. Then keep that preview visible and frozen while a card is dragged over the target, and resolve against the intent shown at drop.",
+    "revision": "The lift-to-commit correction moves the priority from freezing intent during drag to first decoupling inspection from commitment, since the drag preview is now the only free look.",
+    "references": [],
+    "experiment": {
+      "change": "Build A keeps lift-to-commit with intent frozen only during drag. Build B adds tap-to-inspect intent and freezes intent from drag start to drop.",
+      "observe": "Count per turn how often players release a card without having viewed that enemy's intent in the last few seconds, over total card plays.",
+      "reconsider": "If blind releases are rare in both builds, the tap-to-inspect change is not earning its complexity."
+    },
+    "question": "Does a tap on an enemy currently do anything, or is the drag the only touch gesture that targets it?",
+    "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+    "turn": 2,
+    "memory": "Touch-only roguelike deckbuilder. Unresolved: whether enemy intent preview stays visible while dragging a card over a target, and risks if intent changes on hover. New correction: lifting a finger to inspect intent currently commits the card, so inspection and commitment are coupled. Prior advice to freeze intent during drag is a proposal, not a confirmed rule.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Unresolved: whether enemy intent preview should remain visible while dragging a card over a target, and risks if intent changes on hover. No confirmed rule yet. We are touch only. Players must lift a finger to inspect the intent and releasing it currently commits the card. How does that change your advice?",
+      "touch drag release commits card accidental play",
+      "press and hold inspect card without playing mobile",
+      "drag and drop cancel gesture card game"
+    ],
+    "retrieved": [
+      "m3316960-1",
+      "tavern-patch01-b",
+      "grid-zh12-5",
+      "gordian-patch01-c",
+      "m5035250-1",
+      "m3302460-1",
+      "m2054770-1",
+      "hands-zh10-14",
+      "spire-patch02-e",
+      "m3157680-1"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "fcf81cd6283dc64c675348d63d1f2eb2e970bfce73d9090744216e342ccfaf44",
+        "prompt_tokens": 539,
+        "completion_tokens": 110,
+        "cache_hits": 256,
+        "ms": 823.111
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "ed7f0665d756f44146df916a9decc518b1e85d51f1aa83884cc0c56dbc00a5e8",
+        "prompt_tokens": 1373,
+        "completion_tokens": 349,
+        "cache_hits": 384,
+        "ms": 2003.492
+      }
+    ],
+    "source_correction": null
+  }
+}

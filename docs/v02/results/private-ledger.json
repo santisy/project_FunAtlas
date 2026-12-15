@@ -1,0 +1,20 @@
+{
+  "description": "Original prompts and private extraction prose are withheld. Versioned English templates are for fresh runs only.",
+  "scripts": {
+    "extract.py": "2c0545d6a40019d9ba38fb36de10aad7dd0da1c5d97c08e1eaf670861e33795b",
+    "gate.py": "28a26a045566b608d6674c6a2bfdb5a4c94b539d60ba14e4912a221a6c2cd257",
+    "sampling.py": "d906df50a7e313c3cfaffc42af0d52e1e9ddc8e031bb5cdc8f82159b49c97dff"
+  },
+  "original_records": {
+    "extract.jsonl": "f2e7096238c2ada566d6f757d9f102921d037869547490bee2ac98239c30b9d8",
+    "gate.jsonl": "9c4f4db7ee131ba8a7cf9c81ce997befd2c157c7349f11185ec728a76c8c4e80",
+    "judge.jsonl": "c1d13709f81ad349934d5fbbc464d84496332ed5501d8d12e086bcfc9b2ea47d",
+    "more-extract.jsonl": "fd195a124fbd1704a8f63887d5808a98ce5043d7296fe5933cb388ebd6b66438",
+    "more-judge.jsonl": "bfcbe02a7b4bfefb0e2cfab53c2073f6820903bbf47cde257e8adee67a19b455",
+    "recover-extract.jsonl": "6b4ad3fd75c232194361a3c111d61177952e60af52e5df5e73ec89d065dfc712",
+    "recover-judge.jsonl": "849e338c078b6c90bd507cdf0526938023ed8406ae36b8b38bec832117188da4"
+  },
+  "original_topics": "8ab820202dc338ebb9bd3a554490be17503edd2946d2ffcfbe71d2cd306fd3c4",
+  "original_catalog": "b9d905c3e18b478d5c519413c281c152edd2bd1375320b90151fb3c1873bfe3f",
+  "scan_rules": "fa302be6dc2c970997843772c3505770d2a7715406259deb5bd289525a2ae9c5"
+}

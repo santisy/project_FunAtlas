@@ -1,0 +1,58 @@
+[
+  {
+    "attempt": 1,
+    "created": "2026-12-15T05:01:51.639814+00:00",
+    "protocol_sha256": "d85371ca594b7dae636b4d3732ac2c844913055dd8e8bb899335ab0257772511",
+    "input_sha256": "6b0ce41f7edf1d7196e922f97c31ec02661ffe896e7e72bf48769ceaaab7354f",
+    "thread_sha256": [
+      "23d29ff2681fc554a387454929218efb45edf9dce1465404303a89ea81ce2e35",
+      "9cfa1f28c6e137978b44ac5287be70cb04c15e22ce994e8f413bc4f3dbd596dc"
+    ],
+    "disposition": "stopped",
+    "reason": "Both authors reported missing CLI tool execution. Stopped both after the preflight reproduced the missing companion binary.",
+    "game_files_at_stop": [
+      [],
+      []
+    ]
+  },
+  {
+    "attempt": 2,
+    "created": "2026-12-15T05:06:24.629688+00:00",
+    "protocol_sha256": "7bac1d51ddda36547bc82611a001493b94b711c2bf1f5d49edbdb78e355541ea",
+    "input_sha256": "6b0ce41f7edf1d7196e922f97c31ec02661ffe896e7e72bf48769ceaaab7354f",
+    "thread_sha256": [
+      "ae038b7bc553f6d3e6cc23d49969f21ccc46c196d91fce8e64b6d0426152f5ef",
+      "4228768430517ec310261907645bc9423d21f720a6560c886835b393932cbd5d"
+    ],
+    "disposition": "stopped",
+    "reason": "Stopped both after the recorder classified a control-side MCP event as unexpected. The original event type was not retained. The next attempt explicitly classified built-in resource discovery.",
+    "game_files_at_stop": [
+      [],
+      []
+    ]
+  },
+  {
+    "attempt": 3,
+    "created": "2026-12-15T05:07:32.236681+00:00",
+    "protocol_sha256": "cd73b32e11e89f88d07107b98e2a837b8e41ce3d8377a2b83fda2371c1c126be",
+    "input_sha256": "6b0ce41f7edf1d7196e922f97c31ec02661ffe896e7e72bf48769ceaaab7354f",
+    "thread_sha256": [
+      "16d3d3ee06f4bea81b5d7ec8e94d035ac5809ac4a2da8ed450138ff38d859349",
+      "69f9dec36762987588e5eb224c0a27dbb5f381e837e6a73cb94cc3f697f1ecac"
+    ],
+    "disposition": "interrupted_pilot",
+    "reason": "Both games and paths were on disk when the execution session ended with status 143. No completion receipts. Both unedited games retained with independent QA."
+  },
+  {
+    "attempt": 4,
+    "created": "2026-12-15T05:18:14.388953+00:00",
+    "protocol_sha256": "d679b0c92f7467136012d15fbff4629828f101bd131a297caed3edad0300176f",
+    "input_sha256": "6b0ce41f7edf1d7196e922f97c31ec02661ffe896e7e72bf48769ceaaab7354f",
+    "thread_sha256": [
+      "95c8e5370260e102a69050af73b4f5666b25040b0024fb4f401037e0db321bb4",
+      "6d078f6c7b295d7b74e8b9514f74d41583cea59b626cc4a1ef9d3635a0d1845b"
+    ],
+    "disposition": "independent_repeat",
+    "reason": "Repeated the original brief with the same limits, standalone process and incremental metadata checkpoints. No game files or instructions from earlier attempts were mounted."
+  }
+]

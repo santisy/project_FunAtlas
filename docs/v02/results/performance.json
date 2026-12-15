@@ -1,0 +1,229 @@
+{
+  "edition": "b83b978657645bdde3de703230b3ba4ef269c22ee5a9095ea50fb5cfbd819161",
+  "postgres_version": 170012,
+  "filters": [
+    {
+      "filters": {},
+      "original": {
+        "n": 9,
+        "p50_ms": 34.142,
+        "p95_ms": 44.224
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 12.711,
+        "p95_ms": 14.799
+      },
+      "output_sha256": "e6a9b84841ed6d6c98cb9fdf99fc46170e8c220636668d730cd02e5f9ae45f53"
+    },
+    {
+      "filters": {
+        "depth": "focus"
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 6.499,
+        "p95_ms": 8.225
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 5.211,
+        "p95_ms": 6.352
+      },
+      "output_sha256": "4f1ed46ba54a9a89b2959c4ec4cbc0fa004d0dbf20fa64e2e0a30678a6283f80"
+    },
+    {
+      "filters": {
+        "tag": "Poker"
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 5.748,
+        "p95_ms": 6.777
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 5.845,
+        "p95_ms": 7.557
+      },
+      "output_sha256": "92a0b65ecfd830279955e296fb3cd51468ee541136f2ec33a1cb95cccf9f22c4"
+    },
+    {
+      "filters": {
+        "phase": "shop"
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 6.157,
+        "p95_ms": 7.096
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 3.602,
+        "p95_ms": 4.694
+      },
+      "output_sha256": "0a0bcdfe94dea7c924333b9acea791048635ab5208c32525889edd27cc81acc4"
+    },
+    {
+      "filters": {
+        "operator": "cap"
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 6.509,
+        "p95_ms": 8.224
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 3.933,
+        "p95_ms": 5.147
+      },
+      "output_sha256": "ad172a762e777bc13964e814ff12e96c706ce51f102129891ed1cb9bdc5805a9"
+    },
+    {
+      "filters": {
+        "limit": 20,
+        "offset": 80
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 541.372,
+        "p95_ms": 596.75
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 13.968,
+        "p95_ms": 14.814
+      },
+      "output_sha256": "2f96d80708278cbefc78ec066b0b9c74d6d18af4e4276dc03f9046334dc6e385"
+    },
+    {
+      "filters": {
+        "title": "no such title"
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 4.299,
+        "p95_ms": 5.867
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 4.733,
+        "p95_ms": 5.883
+      },
+      "output_sha256": "4c00704eda3a8515936b872ebb6495a674c796ab940a7d6fe7fff2d3c96332b0"
+    },
+    {
+      "filters": {
+        "offset": 8000
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 534.483,
+        "p95_ms": 585.576
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 21.262,
+        "p95_ms": 28.713
+      },
+      "output_sha256": "3a773b4a9060858330a02679ca64818bd58840d0f3b3618f34e39685b77a2ad4"
+    },
+    {
+      "filters": {
+        "topic": "draft"
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 89.414,
+        "p95_ms": 111.676
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 4.891,
+        "p95_ms": 6.218
+      },
+      "output_sha256": "6930a8e63254bfbd571f462e31fa65b52a92fac0493df9d4922f7c0b5b4ec9f5"
+    },
+    {
+      "filters": {
+        "tag": "Card Battler",
+        "limit": 1
+      },
+      "original": {
+        "n": 9,
+        "p50_ms": 19.99,
+        "p95_ms": 24.604
+      },
+      "paged": {
+        "n": 9,
+        "p50_ms": 8.955,
+        "p95_ms": 10.253
+      },
+      "output_sha256": "1270cab47e4103d3563b0dc5c11f1cd59b8089429b5a3286a09cc791d9b71ef7"
+    }
+  ],
+  "plans": {
+    "all_matches": {
+      "force_custom_plan": {
+        "execution_ms": 7.752,
+        "aggregate_loops": [
+          1
+        ],
+        "join_types": [
+          "Hash Join"
+        ]
+      },
+      "force_generic_plan": {
+        "execution_ms": 595.009,
+        "aggregate_loops": [
+          1244
+        ],
+        "join_types": [
+          "Nested Loop"
+        ]
+      }
+    },
+    "paged": {
+      "force_custom_plan": {
+        "execution_ms": 9.576,
+        "aggregate_loops": [
+          1,
+          1,
+          1
+        ],
+        "join_types": [
+          "Hash Join"
+        ]
+      },
+      "force_generic_plan": {
+        "execution_ms": 139.072,
+        "aggregate_loops": [
+          1,
+          1,
+          1
+        ],
+        "join_types": [
+          "Nested Loop"
+        ]
+      }
+    }
+  },
+  "service": [
+    {
+      "workers": 1,
+      "requests_per_second": 71.49,
+      "n": 60,
+      "p50_ms": 15.867,
+      "p95_ms": 20.901
+    },
+    {
+      "workers": 4,
+      "requests_per_second": 135.03,
+      "n": 60,
+      "p50_ms": 30.516,
+      "p95_ms": 41.716
+    }
+  ],
+  "method": "One host. Ten runs per filter, drop the first, compare exact ordered keys and all facet counts. Explicit plan probes use one unfiltered call each. Service cycles three warm public inputs over 60 in-process requests with a three-connection pool. No web or model calls. Timings are descriptive."
+}

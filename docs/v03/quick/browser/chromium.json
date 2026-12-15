@@ -1,0 +1,147 @@
+{
+  "engine": "chromium",
+  "errors": [],
+  "views": [
+    {
+      "width": 1366,
+      "height": 768,
+      "offline": false,
+      "replay": [
+        5,
+        5
+      ],
+      "posts": 2,
+      "images": 12,
+      "bothReadyMs": 2874,
+      "openMs": 56,
+      "menuPreviewsMatched": true,
+      "guides": [
+        "A",
+        "B"
+      ],
+      "restartIsolated": true,
+      "rounds": [
+        {
+          "id": "A",
+          "actions": 5,
+          "outcome": "lost"
+        },
+        {
+          "id": "B",
+          "actions": 5,
+          "outcome": "lost"
+        }
+      ],
+      "helpAfterEnd": true,
+      "reviewChecked": true,
+      "excludedDisputedAdvice": true,
+      "restored": [
+        "opening-final",
+        "studio-final"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "offline": false,
+      "replay": [],
+      "posts": 1,
+      "images": 12,
+      "bothReadyMs": 2743,
+      "openMs": 74,
+      "menuPreviewsMatched": true,
+      "guides": [
+        "A",
+        "B"
+      ],
+      "restartIsolated": true,
+      "rounds": [
+        {
+          "id": "A",
+          "actions": 5,
+          "outcome": "lost"
+        },
+        {
+          "id": "B",
+          "actions": 5,
+          "outcome": "lost"
+        }
+      ],
+      "helpAfterEnd": true,
+      "reviewChecked": true,
+      "excludedDisputedAdvice": true,
+      "restored": [
+        "opening-final",
+        "studio-final"
+      ]
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "offline": false,
+      "replay": [],
+      "posts": 0,
+      "images": 3,
+      "bothReadyMs": 3111,
+      "openMs": 54,
+      "menuPreviewsMatched": true,
+      "guides": [
+        "A",
+        "B"
+      ],
+      "restartIsolated": true,
+      "rounds": [
+        {
+          "id": "A",
+          "actions": 5,
+          "outcome": "lost"
+        },
+        {
+          "id": "B",
+          "actions": 5,
+          "outcome": "lost"
+        }
+      ],
+      "helpAfterEnd": true,
+      "replayReset": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "offline": true,
+      "replay": [
+        5,
+        5
+      ],
+      "posts": 0,
+      "images": 0,
+      "bothReadyMs": 2641,
+      "openMs": 66,
+      "menuPreviewsMatched": true,
+      "guides": [
+        "A",
+        "B"
+      ],
+      "restartIsolated": true,
+      "rounds": [
+        {
+          "id": "A",
+          "actions": 5,
+          "outcome": "lost"
+        },
+        {
+          "id": "B",
+          "actions": 5,
+          "outcome": "lost"
+        }
+      ],
+      "helpAfterEnd": true,
+      "reviewChecked": true
+    }
+  ],
+  "version": "160.0.8195.19",
+  "database_rows": 2,
+  "online_sha256": "fb863f6f8a601eb48fc97fc35e5a485ab4663289dc1ea975be187b7935f8c254",
+  "offline_sha256": "0e00a7af2cfc558449aeef2c26bcaeb118dd7d63bc8ae6fac0ae19dd66846cfa",
+  "pair": "3777339c01a85f59b1531846ea87cd032fd8756295fc6aad68cb957908b16414"
+}

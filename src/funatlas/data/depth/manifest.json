@@ -1,0 +1,61 @@
+{
+  "base": "7777308cbe43752cff910052629322aeb72b1af21b37c8d07320c9cdda1ec65a",
+  "games": [
+    {
+      "key": "omelet",
+      "app_id": 3205380,
+      "name": "Omelet You Cook",
+      "alias": "Omelet You Cook",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "hungry",
+      "app_id": 3048840,
+      "name": "Hungry Horrors",
+      "alias": "Hungry Horrors",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "sushi",
+      "app_id": 3734290,
+      "name": "Goblin Sushi",
+      "alias": "Goblin Sushi",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "sushiamo",
+      "app_id": 4555040,
+      "name": "Sushiamo",
+      "alias": "Sushiamo",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "landlord",
+      "app_id": 1404850,
+      "name": "Luck be a Landlord",
+      "alias": "Luck be a Landlord",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "backpack",
+      "app_id": 1970580,
+      "name": "Backpack Hero",
+      "alias": "Backpack Hero",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "battles",
+      "app_id": 2427700,
+      "name": "Backpack Battles",
+      "alias": "Backpack Battles",
+      "news_before": "2026-12-14"
+    },
+    {
+      "key": "ranch",
+      "app_id": 2797340,
+      "name": "Cat God Ranch",
+      "alias": "Cat God Ranch",
+      "news_before": "2026-12-14"
+    }
+  ]
+}

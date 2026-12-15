@@ -1,0 +1,487 @@
+{
+  "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+  "rows": [
+    {
+      "filters": {
+        "query": "guarantee opening hand",
+        "match": "semantic",
+        "limit": 6
+      },
+      "args_sha256": "8c8fddbff45baa3b55bd676eaaa2f3ee9a5f98014ca1ee40f3fc2dc85bc25e8f",
+      "previous": [
+        "balatro-patch02-h",
+        "m4802350-1",
+        "m4026180-1",
+        "m4566390-2",
+        "m5367960-1",
+        "m2423290-2"
+      ],
+      "status": "neighbors",
+      "matching": [
+        "dice-patch02-a",
+        "hands-en09-8",
+        "grid-patch05-c",
+        "balatro-patch06-v3-27",
+        "vault-patch02-v3-07",
+        "hellcard-patch03-b"
+      ],
+      "related": [],
+      "guidance": "These are ranked similarities. Inspect the actual trigger, resource and scope before drawing a comparison."
+    },
+    {
+      "filters": {
+        "phase": "draw",
+        "operator": "guarantee",
+        "query": "",
+        "limit": 5
+      },
+      "args_sha256": "5fef619118f9836ccf0abd75141969322eff608a414cf22e6c8961f9977de2dd",
+      "previous": "failed",
+      "status": "matches",
+      "matching": [
+        "vault-patch02-v3-07"
+      ],
+      "related": [
+        {
+          "citation": {
+            "key": "dice-patch02-a",
+            "app": 861540,
+            "game": "Dicey Dungeons",
+            "kind": "change",
+            "statement": "When multiple upgraded Equipment? copies are present in Jester Reunion, every copy starts in the hand.",
+            "version": "v2.0.1",
+            "limit": "This specific episode and card need separate handling from a uniform random draw."
+          },
+          "phase": "start",
+          "operator": "guarantee",
+          "differs": [
+            "Different phase: draw \u2192 start"
+          ]
+        },
+        {
+          "citation": {
+            "key": "balatro-patch02-h",
+            "app": 2379780,
+            "game": "Balatro",
+            "kind": "change",
+            "statement": "When the first shop generates its packs, one option is always a normal Buffoon pack.",
+            "version": "1.0.1f",
+            "limit": "The contents, affordability and eventual purchase remain open."
+          },
+          "phase": "shop",
+          "operator": "guarantee",
+          "differs": [
+            "Different phase: draw \u2192 shop"
+          ]
+        },
+        {
+          "citation": {
+            "key": "hellcard-patch03-a",
+            "app": 1201540,
+            "game": "HELLCARD",
+            "kind": "change",
+            "statement": "When the map is generated, at least one class-specific location appears during the run.",
+            "version": "1.0.240223",
+            "limit": "A location can exist without being visited or even lying on a chosen route."
+          },
+          "phase": "route",
+          "operator": "guarantee",
+          "differs": [
+            "Different phase: draw \u2192 route"
+          ]
+        },
+        {
+          "citation": {
+            "key": "sushiamo-patch01-v3-06",
+            "app": 4555040,
+            "game": "Sushiamo",
+            "kind": "change",
+            "statement": "A shared shop sequence limits how much different purchases and rerolls can change the set of offers seen over a run.",
+            "version": "Announcement 2026-12-04",
+            "limit": "A similar set of offers does not guarantee identical choices or ordering."
+          },
+          "phase": "shop",
+          "operator": "guarantee",
+          "differs": [
+            "Different phase: draw \u2192 shop"
+          ]
+        }
+      ],
+      "guidance": "These match the filters. Text retrieval, when used, requires a matching term. Check source limits. Separate analogies relax the stated conditions. Verify the phase and resource."
+    },
+    {
+      "filters": {
+        "phase": "start",
+        "operator": "grant",
+        "query": "",
+        "limit": 5
+      },
+      "args_sha256": "7299a0862495dc69e0825858f4272f8effbaf800fad3db68d70dbfa039136068",
+      "previous": "failed",
+      "status": "matches",
+      "matching": [
+        "backdraft-patch02-a",
+        "wildfrost-patch08-v3-01"
+      ],
+      "related": [
+        {
+          "citation": {
+            "key": "cobalt-patch05-v3-12",
+            "app": 2179850,
+            "game": "Cobalt Core",
+            "kind": "change",
+            "statement": "Quick Thinking B draws an extra card at the cost of exhaustion.",
+            "version": "Announcement 2023-11-15",
+            "limit": "Applies to Quick Thinking B only."
+          },
+          "phase": "draw",
+          "operator": "grant",
+          "differs": [
+            "Different phase: start \u2192 draw"
+          ]
+        },
+        {
+          "citation": {
+            "key": "starvaders-patch08-v3-02",
+            "app": 2097570,
+            "game": "StarVaders",
+            "kind": "change",
+            "statement": "The specified phase transition from one to two replenishes energy and draws three cards.",
+            "version": "Announcement 2025-05-06",
+            "limit": "This is a particular encounter transition, not every phase change."
+          },
+          "phase": "draw",
+          "operator": "grant",
+          "differs": [
+            "Different phase: start \u2192 draw"
+          ]
+        },
+        {
+          "citation": {
+            "key": "vault-patch01-v3-00",
+            "app": 1135810,
+            "game": "Vault of the Void",
+            "kind": "change",
+            "statement": "Pyre awards an energy, requires a discard and adds a Chant on the first Affliction drawn each turn.",
+            "version": "Announcement 2024-06-20",
+            "limit": "This dated change alone cannot establish the current behavior or player response."
+          },
+          "phase": "draw",
+          "operator": "grant",
+          "differs": [
+            "Different phase: start \u2192 draw"
+          ]
+        },
+        {
+          "citation": {
+            "key": "cobalt-patch01-v3-02",
+            "app": 2179850,
+            "game": "Cobalt Core",
+            "kind": "change",
+            "statement": "Launching a Jupiter Drone when the middle row contains no other Jupiter Drone yields one energy.",
+            "version": "Announcement 2023-12-20",
+            "limit": "A conditional resource gain is distinct from reversing a payment."
+          },
+          "phase": "play",
+          "operator": "grant",
+          "differs": [
+            "Different phase: start \u2192 play"
+          ]
+        }
+      ],
+      "guidance": "These match the filters. Text retrieval, when used, requires a matching term. Check source limits. Separate analogies relax the stated conditions. Verify the phase and resource."
+    },
+    {
+      "filters": {
+        "phase": "play",
+        "operator": "refund",
+        "query": "",
+        "limit": 5
+      },
+      "args_sha256": "3cad56108bdff489039e6941227c17b81542cf32237dfad63852d067f82d45b4",
+      "previous": "failed",
+      "status": "alternatives_only",
+      "matching": [],
+      "related": [
+        {
+          "citation": {
+            "key": "chrono-patch05-b",
+            "app": 1188930,
+            "game": "Chrono Ark",
+            "kind": "change",
+            "statement": "When DLC Special Ticket awards no item, the game refunds the gold.",
+            "version": "1.0.14",
+            "limit": "Receiving an unwanted item is a separate outcome."
+          },
+          "phase": "resolve",
+          "operator": "refund",
+          "differs": [
+            "Different phase: play \u2192 resolve"
+          ]
+        },
+        {
+          "citation": {
+            "key": "dice-patch04-v3-19",
+            "app": 861540,
+            "game": "Dicey Dungeons",
+            "kind": "change",
+            "statement": "A fix returns dice lost when a move preview interrupts a transition.",
+            "version": "Announcement 2021-10-22",
+            "limit": "Only mid-transition dice loss."
+          },
+          "phase": "resolve",
+          "operator": "refund",
+          "differs": [
+            "Different phase: play \u2192 resolve"
+          ]
+        },
+        {
+          "citation": {
+            "key": "hungry-patch05-v3-08",
+            "app": 3048840,
+            "game": "Hungry Horrors",
+            "kind": "change",
+            "statement": "The Nessie victory transition now restores bonus stamina supplied by cookware.",
+            "version": "Announcement 2026-10-21",
+            "limit": "Only after the Nessie fight."
+          },
+          "phase": "complete",
+          "operator": "refund",
+          "differs": [
+            "Different phase: play \u2192 complete"
+          ]
+        }
+      ],
+      "guidance": "No direct match. Related entries are separate examples with different conditions or wording. Never cite them as direct matches."
+    },
+    {
+      "filters": {
+        "phase": "draw",
+        "operator": "guarantee",
+        "query": "card",
+        "limit": 5
+      },
+      "args_sha256": "2b49668a80a3df2680057bd225b35b320bca982d8ccdaf7fb66f117b9a7a8659",
+      "previous": [],
+      "status": "alternatives_only",
+      "matching": [],
+      "related": [
+        {
+          "citation": {
+            "key": "vault-patch02-v3-07",
+            "app": 1135810,
+            "game": "Vault of the Void",
+            "kind": "change",
+            "statement": "Delay Draw now resolves even when the hand size would previously interfere.",
+            "version": "Announcement 2024-03-29",
+            "limit": "Only Delay Draw is covered. This cannot establish opening hand composition."
+          },
+          "phase": "draw",
+          "operator": "guarantee",
+          "differs": [
+            "Text match not required"
+          ]
+        },
+        {
+          "citation": {
+            "key": "dice-patch02-a",
+            "app": 861540,
+            "game": "Dicey Dungeons",
+            "kind": "change",
+            "statement": "When multiple upgraded Equipment? copies are present in Jester Reunion, every copy starts in the hand.",
+            "version": "v2.0.1",
+            "limit": "This specific episode and card need separate handling from a uniform random draw."
+          },
+          "phase": "start",
+          "operator": "guarantee",
+          "differs": [
+            "Different phase: draw \u2192 start",
+            "Text match not required"
+          ]
+        },
+        {
+          "citation": {
+            "key": "balatro-patch02-h",
+            "app": 2379780,
+            "game": "Balatro",
+            "kind": "change",
+            "statement": "When the first shop generates its packs, one option is always a normal Buffoon pack.",
+            "version": "1.0.1f",
+            "limit": "The contents, affordability and eventual purchase remain open."
+          },
+          "phase": "shop",
+          "operator": "guarantee",
+          "differs": [
+            "Different phase: draw \u2192 shop",
+            "Text match not required"
+          ]
+        },
+        {
+          "citation": {
+            "key": "hellcard-patch03-a",
+            "app": 1201540,
+            "game": "HELLCARD",
+            "kind": "change",
+            "statement": "When the map is generated, at least one class-specific location appears during the run.",
+            "version": "1.0.240223",
+            "limit": "A location can exist without being visited or even lying on a chosen route."
+          },
+          "phase": "route",
+          "operator": "guarantee",
+          "differs": [
+            "Different phase: draw \u2192 route",
+            "Text match not required"
+          ]
+        }
+      ],
+      "guidance": "No direct match. Related entries are separate examples with different conditions or wording. Never cite them as direct matches."
+    },
+    {
+      "filters": {
+        "phase": "start",
+        "operator": "grant",
+        "query": "card",
+        "limit": 5
+      },
+      "args_sha256": "5f5bd4bb897ce953883b174fce402c1b8b97b470a00f4d82e5e6c6262722f20a",
+      "previous": [],
+      "status": "alternatives_only",
+      "matching": [],
+      "related": [
+        {
+          "citation": {
+            "key": "backdraft-patch02-a",
+            "app": 2218060,
+            "game": "Backdraft",
+            "kind": "change",
+            "statement": "When a hero is selected, each of the twelve heroes has a distinct Strike effect.",
+            "version": "v1.3",
+            "limit": "Different effects may still lead to similar decisions."
+          },
+          "phase": "start",
+          "operator": "grant",
+          "differs": [
+            "Text match not required"
+          ]
+        },
+        {
+          "citation": {
+            "key": "wildfrost-patch08-v3-01",
+            "app": 1811990,
+            "game": "Wildfrost",
+            "kind": "change",
+            "statement": "Selecting a tribe at run start can lead to a choice among three leaders from that tribe.",
+            "version": "Announcement 2023-08-29",
+            "limit": "Only before starting a run."
+          },
+          "phase": "start",
+          "operator": "grant",
+          "differs": [
+            "Text match not required"
+          ]
+        },
+        {
+          "citation": {
+            "key": "cobalt-patch05-v3-12",
+            "app": 2179850,
+            "game": "Cobalt Core",
+            "kind": "change",
+            "statement": "Quick Thinking B draws an extra card at the cost of exhaustion.",
+            "version": "Announcement 2023-11-15",
+            "limit": "Applies to Quick Thinking B only."
+          },
+          "phase": "draw",
+          "operator": "grant",
+          "differs": [
+            "Different phase: start \u2192 draw",
+            "Text match not required"
+          ]
+        },
+        {
+          "citation": {
+            "key": "starvaders-patch08-v3-02",
+            "app": 2097570,
+            "game": "StarVaders",
+            "kind": "change",
+            "statement": "The specified phase transition from one to two replenishes energy and draws three cards.",
+            "version": "Announcement 2025-05-06",
+            "limit": "This is a particular encounter transition, not every phase change."
+          },
+          "phase": "draw",
+          "operator": "grant",
+          "differs": [
+            "Different phase: start \u2192 draw",
+            "Text match not required"
+          ]
+        }
+      ],
+      "guidance": "No direct match. Related entries are separate examples with different conditions or wording. Never cite them as direct matches."
+    },
+    {
+      "filters": {
+        "phase": "play",
+        "operator": "refund",
+        "query": "card",
+        "limit": 5
+      },
+      "args_sha256": "506f797ba578621bcd51b187dce66100992212b11c7236796b8d667cd68fdda6",
+      "previous": [],
+      "status": "alternatives_only",
+      "matching": [],
+      "related": [
+        {
+          "citation": {
+            "key": "chrono-patch05-b",
+            "app": 1188930,
+            "game": "Chrono Ark",
+            "kind": "change",
+            "statement": "When DLC Special Ticket awards no item, the game refunds the gold.",
+            "version": "1.0.14",
+            "limit": "Receiving an unwanted item is a separate outcome."
+          },
+          "phase": "resolve",
+          "operator": "refund",
+          "differs": [
+            "Different phase: play \u2192 resolve",
+            "Text match not required"
+          ]
+        },
+        {
+          "citation": {
+            "key": "dice-patch04-v3-19",
+            "app": 861540,
+            "game": "Dicey Dungeons",
+            "kind": "change",
+            "statement": "A fix returns dice lost when a move preview interrupts a transition.",
+            "version": "Announcement 2021-10-22",
+            "limit": "Only mid-transition dice loss."
+          },
+          "phase": "resolve",
+          "operator": "refund",
+          "differs": [
+            "Different phase: play \u2192 resolve",
+            "Text match not required"
+          ]
+        },
+        {
+          "citation": {
+            "key": "hungry-patch05-v3-08",
+            "app": 3048840,
+            "game": "Hungry Horrors",
+            "kind": "change",
+            "statement": "The Nessie victory transition now restores bonus stamina supplied by cookware.",
+            "version": "Announcement 2026-10-21",
+            "limit": "Only after the Nessie fight."
+          },
+          "phase": "complete",
+          "operator": "refund",
+          "differs": [
+            "Different phase: play \u2192 complete",
+            "Text match not required"
+          ]
+        }
+      ],
+      "guidance": "No direct match. Related entries are separate examples with different conditions or wording. Never cite them as direct matches."
+    }
+  ]
+}

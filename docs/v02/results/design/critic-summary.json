@@ -1,0 +1,164 @@
+{
+  "turns": 17,
+  "excerpts": 10,
+  "retrieved_targets": 6,
+  "cited_targets": 6,
+  "median_model_ms": 2757,
+  "max_model_ms": 3514,
+  "records": {
+    "uncertainty-1": {
+      "status": "insufficient",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "uncertainty-2": {
+      "status": "insufficient",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "ambiguity-1": {
+      "status": "clarify",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "ambiguity-2": {
+      "status": "proposal",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "opening-1": {
+      "status": "proposal",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "opening-2": {
+      "status": "explanation",
+      "sources": [
+        "banners-zh02-2"
+      ],
+      "target": null,
+      "target_position": null,
+      "stage_count": 3,
+      "self_edit": true
+    },
+    "gates-1": {
+      "status": "proposal",
+      "sources": [
+        "m5379690-1",
+        "grid-patch05-c"
+      ],
+      "target": null,
+      "target_position": null,
+      "stage_count": 3,
+      "self_edit": false
+    },
+    "gates-2": {
+      "status": "proposal",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "gates-3": {
+      "status": "clarify",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "timing-1": {
+      "status": "proposal",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "timing-2": {
+      "status": "proposal",
+      "sources": [],
+      "target": null,
+      "target_position": null,
+      "stage_count": 2,
+      "self_edit": false
+    },
+    "refund-1": {
+      "status": "explanation",
+      "sources": [
+        "chrono-patch05-b"
+      ],
+      "target": "chrono-patch05-b",
+      "target_position": 1,
+      "stage_count": 3,
+      "self_edit": false
+    },
+    "refund-2": {
+      "status": "explanation",
+      "sources": [
+        "tavern-patch01-b",
+        "chrono-patch05-b"
+      ],
+      "target": "tavern-patch01-b",
+      "target_position": 1,
+      "stage_count": 3,
+      "self_edit": false
+    },
+    "cost-1": {
+      "status": "explanation",
+      "sources": [
+        "wildfrost-patch01-d"
+      ],
+      "target": "wildfrost-patch01-d",
+      "target_position": 1,
+      "stage_count": 3,
+      "self_edit": true
+    },
+    "cost-2": {
+      "status": "insufficient",
+      "sources": [
+        "wildfrost-patch01-d"
+      ],
+      "target": "wildfrost-patch01-d",
+      "target_position": 1,
+      "stage_count": 3,
+      "self_edit": true
+    },
+    "pace-1": {
+      "status": "explanation",
+      "sources": [
+        "gordian-patch01-c"
+      ],
+      "target": "gordian-patch01-c",
+      "target_position": 1,
+      "stage_count": 3,
+      "self_edit": false
+    },
+    "review-1": {
+      "status": "proposal",
+      "sources": [
+        "train-en02-2"
+      ],
+      "target": "train-en02-2",
+      "target_position": 1,
+      "stage_count": 3,
+      "self_edit": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "capture-check/1",
+  "dataset": "7777308cbe43752cff910052629322aeb72b1af21b37c8d07320c9cdda1ec65a",
+  "checked_utc": "2026-12-15 03:56:51 UTC",
+  "materials": "Transient original capture in memory. Store checks use selected fragments only.",
+  "sources": {
+    "count": 1388,
+    "bytes": 1067225,
+    "sha256": "9a4f921ecd2a4b57e0dc96ba1fd8fd12229b80cedc4d77590be026ec5793e842"
+  },
+  "notes": {
+    "count": 127,
+    "bytes": 20049,
+    "sha256": "8ff3d4250845f4e5b11d742266da74d767236bfa3be66168cad0ca9e701fd6b4"
+  },
+  "store_fragments": {
+    "count": 731,
+    "bytes": 81610,
+    "sha256": "4b1fe07b3941d8f89c6e28c3f289c6b9a98836a5ac61e77da7d885526d8d5267"
+  }
+}

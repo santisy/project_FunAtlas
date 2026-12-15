@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "width": 1390,
+      "height": 945,
+      "touch": false,
+      "issues": [],
+      "external_requests": 0,
+      "passed": true,
+      "actions": 42,
+      "shots": {
+        "desktopGuide": "ab36c62ab0ce57c917e7cf103fcc80882704f6f7b6f032551a8f627a5035568e",
+        "desktopTrace": "df9d195de75e44e593e7355b9cebf11c68af84817cf056ffb1b5c5710cc9ad20",
+        "desktopLibrary": "9ee1f149c3b0a067e39a5f91518483f815be6b89c507fdaf6a2f67bfc7d1559d",
+        "desktopSource": "9f710b1119d751d716996ef8a0203fffb20d71a918efdc2f8c736687aa34731f",
+        "desktopResults": "514f855d9c453e2f511c6318f28fed12332a0c1b8a4efa226295f720056fadaf"
+      }
+    },
+    {
+      "width": 860,
+      "height": 760,
+      "touch": false,
+      "issues": [],
+      "external_requests": 0,
+      "passed": true,
+      "actions": 42,
+      "shots": {}
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "issues": [],
+      "external_requests": 0,
+      "passed": true,
+      "actions": 42,
+      "shots": {
+        "phoneGuide": "c1844c2051aac627cc038d8f1be9acb651dcf5c36c0db43f75c1024ff9d210d7",
+        "phoneTrace": "a3b107aa96af250ddea6088bc93b0a681b60f42b887fe66a80d3785c95a2e192",
+        "phoneLibrary": "92766e4af97ac7a0cdb10d3e03ac4fbe15e15ca4716e598b042e94829f52240f",
+        "phoneSource": "abf4378167431c858366b09d79d72cc311b61c15c9768cda9ddbc4a2832b1224",
+        "phoneResults": "deb03a89d59d15ccaddb17503e2bb7055ca45bd58411de86b42ffb9649eea349"
+      }
+    },
+    {
+      "width": 320,
+      "height": 660,
+      "touch": true,
+      "issues": [],
+      "external_requests": 0,
+      "passed": true,
+      "actions": 42,
+      "shots": {}
+    },
+    {
+      "width": 1190,
+      "height": 715,
+      "touch": false,
+      "issues": [],
+      "external_requests": 0,
+      "passed": true,
+      "actions": 42,
+      "shots": {}
+    }
+  ],
+  "failures": [],
+  "browser": "160.0.8195.19",
+  "passed": true,
+  "asset_sha256": "3538c73c69dd89080a97d7ca9d622a5fa59481529ef9c834b5c60439d33169a5",
+  "suite_sha256": "90fc4b9818c60bbbbe1f47d4589691c094bece5cbf33e3a6395335529b4f955a"
+}
