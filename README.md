@@ -1,10 +1,15 @@
-# FunAtlas
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/funatlas-wordmark-dark.svg">
+    <img src="brand/funatlas-wordmark.svg" width="384" alt="FunAtlas">
+  </picture>
+</h1>
 
 **A game design research and playtesting tool for AI agents.** A game maker can search versioned evidence, challenge a suggestion over MCP and ask a browser player to try a specific build. The maker keeps control of the design.
 
 In one trial, the reviewer suggested a clearer preview on the **fifth and final move**. Replaying the earlier choices showed that the **third move** had already ruled out every win. The maker challenged the advice and changed when the game warns players about extra servings. [Inspect the decision and the possible endings](docs/v03/quick/report.md#check-the-third-decision).
 
-[Try the demo](#play-the-demo) · [Explore the data](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Read the study](docs/v03/quick/report.md)
+[Try the demo](#play-the-demo) · [Explore the data](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Read the study](docs/v03/quick/report.md) · [Logo files](brand/README.md)
 
 ![Midnight Noodle Club. Two cats have different orders, and each card shows what both cats will eat.](docs/v03/quick/midnight-noodle-club.png)
 

@@ -62,6 +62,14 @@ def selected():
         ".python-version",
         "compose.yaml",
         "README.md",
+        "brand/README.md",
+        "brand/favicon.ico",
+        "brand/favicon.svg",
+        "brand/funatlas.svg",
+        "brand/funatlas.png",
+        "brand/funatlas-wordmark.svg",
+        "brand/funatlas-wordmark-dark.svg",
+        "brand/illustration-prompt.txt",
         "docs/v03/quick/midnight-noodle-club.png",
         "scripts/bootstrap-postgres.sql",
     ]:
@@ -300,10 +308,12 @@ def archive(out, label, entries, *, version=VERSION):
             )
             if invalid or not re.fullmatch(r"[-.a-zA-Z0-9_/]+", key):
                 raise ValueError(f"Unsafe archive path {key}")
-            if key.endswith((".png", ".webp")):
+            if key.endswith((".png", ".webp", ".ico")):
                 require(
                     key
                     in {
+                        "brand/favicon.ico",
+                        "brand/funatlas.png",
                         "eval/v02/starter/style-desktop.png",
                         "eval/v02/starter/style-phone.png",
                         "eval/v02/web/scene.webp",
