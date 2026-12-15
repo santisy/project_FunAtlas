@@ -67,6 +67,7 @@ def selected():
         "brand/favicon.svg",
         "brand/funatlas.svg",
         "brand/funatlas.png",
+        "brand/funatlas.stl",
         "brand/funatlas-wordmark.svg",
         "brand/funatlas-wordmark-dark.svg",
         "brand/illustration-prompt.txt",
@@ -308,12 +309,13 @@ def archive(out, label, entries, *, version=VERSION):
             )
             if invalid or not re.fullmatch(r"[-.a-zA-Z0-9_/]+", key):
                 raise ValueError(f"Unsafe archive path {key}")
-            if key.endswith((".png", ".webp", ".ico")):
+            if key.endswith((".png", ".webp", ".ico", ".stl")):
                 require(
                     key
                     in {
                         "brand/favicon.ico",
                         "brand/funatlas.png",
+                        "brand/funatlas.stl",
                         "eval/v02/starter/style-desktop.png",
                         "eval/v02/starter/style-phone.png",
                         "eval/v02/web/scene.webp",

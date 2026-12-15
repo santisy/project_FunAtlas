@@ -1,33 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 8 520 108" role="img" aria-label="FunAtlas">
   <title>FunAtlas</title>
-  <desc>A laughing orange teapot winks. A cork plugs the spout, but one drop escapes below.</desc>
-  <g fill="#ff6710" stroke="#092f36" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- One silhouette for the handle, body and spout. -->
-    <path fill-rule="evenodd" d="M34.6 44.3C33 45.5 31.5 47.1 30.2 48.8
-      C16 43.1 4.7 52.1 4.7 64.9C4.7 77.5 18.7 87 27.1 83.6
-      C38 98.5 71.3 95.9 86.2 83.5C105 67.9 95.4 48.2 111.8 42
-      Q115.5 40.5 112.4 37.9L103.1 32.9C97.5 30 95.3 43.1 88.3 47.3
-      Q83.6 40.4 76.4 36.5Z
-      M24.9 57.3C15 53.4 10.5 63.2 15 70.2Q17.5 74.2 22.7 76Q21 66.7 24.9 57.3Z"/>
-    <!-- Low domed lid. -->
-    <path d="M33 44.4C28.9 43.2 38.6 35 47.4 33.2
-      C39.2 29.1 46.6 19 54.3 21.3C59.1 22.7 60.9 28 57 31
-      C68.7 29.2 77.6 31.6 78.1 35.5C78.4 38.1 37.9 44.6 33 44.4Z"/>
-    <!-- Cork. -->
-    <path fill="#f4b64e" d="M100.5 33L104 22.9C105.6 18.1 123.5 26.4 119.7 31.5
-      L112.4 39.6Q105.5 37.7 100.5 33Z"/>
-    <path fill="none" stroke="#80531e" stroke-width="1.35" d="M105.1 24.8Q106 26.1 108 27.2M112.7 30.1Q115.1 31.5 117.5 31.4M107.7 32.8L111.1 34.3"/>
-    <!-- D-pad and wink. -->
-    <g fill="#092f36" stroke="none" transform="rotate(-9 50 57)">
-      <rect x="39.9" y="53.2" width="20.2" height="7.6" rx="2.25"/>
-      <rect x="46.2" y="47.5" width="7.6" height="19" rx="2.25"/>
+  <desc>A laughing Utah teapot tips forward. A cork holds the water inside the curved mesh.</desc>
+  <g stroke="#092f36" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" fill="#ff7117">
+    <!-- Handle, spout and the cork pressed into its flared lip. -->
+    <path d="M38 38C8 11 -6 41 20 63L23 57C2 37 13 22 33 42Z"/>
+    <path fill="none" stroke-width=".85" d="M30 32Q27 33 26 36M19 28L19 33M8 33L13 36M7 43L13 42M11 53L16 50M16 59L20 54"/>
+    <path fill="#10ced4" d="M82 77C96 78 96 64 105 62L115 68C103 70 102 91 76 93Z"/>
+    <path fill="none" stroke-width=".9" d="M84 85C101 83 100 69 111 65M96 71Q96 76 105 78M89 76Q89 83 95 88"/>
+    <path fill="#ffbf51" d="M104 63L107 54C109 49 124 57 122 61L114 69Z"/>
+    <path fill="none" stroke="#8f511e" stroke-width="1.2" d="M108 54C108 57 118 62 121 60M109 60L110 60.6M113 64L115 64.6M115 56.8L116 57.2"/>
+    <ellipse cx="109" cy="66" rx="8.2" ry="2.3" transform="rotate(25 109 66)" fill="#10ced4" stroke-width="1.6"/>
+    <g fill="white" stroke="none"><circle cx="103" cy="70.5" r="1.5"/><circle cx="100" cy="74" r=".9"/></g>
+    <!-- The mesh tilts with the pot. The water stays level. -->
+    <defs>
+      <path id="pot" d="M37 37C25 45 15 61 18 72C21 84 35 93 51 98C68 103 81 99 86 85C91 75 88 60 84 50Z"/>
+      <clipPath id="belly"><use href="#pot"/></clipPath>
+    </defs>
+    <use href="#pot"/>
+    <g clip-path="url(#belly)" stroke="none">
+      <path fill="#10ced4" d="M13 59Q18 55 23 57.5Q27 59 32 58H89V105H13Z"/>
+      <path fill="#edfffc" d="M21 58Q24 58 27 59Q25 60.5 21 59.5Z"/>
+      <path stroke="#12363d" stroke-width=".81" stroke-opacity=".86" fill="none" d="M42 40C22 54 20 70 26 85M47 43C31 58 25 78 32 90M56 47C45 63 38 86 40 96M68 51Q66 78 55 101M78 52C84 69 80 88 66 101M83 51Q95 85 74 100
+        M26 42C37 58 82 69 90 59M17 53C26 70 77 85 91 72M15 67C25 82 68 94 87 85M22 80Q50 101 79 95"/>
     </g>
-    <path fill="none" stroke-width="4.9" d="M70.3 56.7L76.2 49.6L83.1 54.5"/>
-    <path fill="#092f36" stroke="none" d="M48 68.2C58 69.7 71.8 65.6 78.8 60.9Q79.8 60.2 80 61.6
-      C81.9 77.2 68.3 89.3 55.6 80.8C51.5 78.1 48.6 73.7 47.4 69Q47.1 68.1 48 68.2Z"/>
-    <path fill="#ff6255" stroke="none" d="M55.4 78.4C58.1 72.7 70.5 70.5 74.2 75.9C69.3 82.5 61.8 83.5 55.4 78.4Z"/>
-    <!-- Almost watertight. -->
-    <path fill="#00cac4" stroke-width="2.35" d="M58.4 97.7C57.5 99.2 54 103 54 105.9A4.4 4.4 0 0 0 62.8 105.9C62.8 103 59.3 99.2 58.4 97.7Z"/>
+    <use href="#pot" fill="none"/>
+    <!-- Radial lid and low flared knob. -->
+    <path d="M37 37C36 30 52 31 64 35C76 38 88 46 84 52C81 58 36 44 37 37Z"/>
+    <path fill="none" stroke-width=".93" d="M40 34C40 40 80 53 84 49M44 40Q53 34 63 37M54 45Q57 40 64 38M67 50Q69 43 67 39M78 53Q78 45 68 39M46 33Q57 44 81 46"/>
+    <path d="M61 38L61 31Q62 26 73 33Q75 35 69 41Q65 41 61 38Z" stroke-width="1.7"/>
+    <path fill="none" stroke-width=".9" d="M61 31Q65 36 73 35M65 34L64 39M69 35L67 40"/>
+    <!-- Controller eye, wink and laugh. -->
+    <g fill="#092f36" stroke="none" transform="rotate(7 53 64)">
+      <rect x="35" y="56" width="19" height="7.6" rx="2.5"/>
+      <rect x="40.7" y="50.3" width="7.6" height="19" rx="2.5"/>
+      <path d="M61 63L68 56L75 62" stroke="#092f36" fill="none" stroke-width="5.4"/>
+      <path d="M40 71Q55 75 71 68Q73 67 72 71C68 92 46 93 39 73Q38 70 40 71Z"/>
+      <path fill="#ff6255" d="M48 81C51 77 61 76.4 64 79Q57 86.5 48 81Z"/>
+    </g>
   </g>
   <g fill="none" stroke="#fff4db" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" transform="translate(146 28)">
     <path d="M0 52V6Q0 3 3 3H33M0 28H25"/>

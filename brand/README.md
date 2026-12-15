@@ -1,16 +1,13 @@
 # FunAtlas logo
 
-<img src="funatlas.svg" alt="A winking teapot with a cork in its spout and a drop of water underneath" width="180">
+<img src="funatlas.svg" alt="A laughing wireframe Utah teapot tips forward with water held behind a cork" width="280">
 
-A cork seals the spout of a laughing Utah teapot. A single drop escapes through the base. Its left eye doubles as a gamepad D-pad.
+**Watertight.** Tilt the pot and the water stays level. Pull the cork and the mesh has a hole.
 
-| Asset | Use |
-| --- | --- |
-| [funatlas.svg](funatlas.svg) | Scalable symbol on a transparent canvas |
-| [funatlas-wordmark.svg](funatlas-wordmark.svg) | Horizontal logo for light surfaces |
-| [funatlas-wordmark-dark.svg](funatlas-wordmark-dark.svg) | Horizontal logo for dark surfaces |
-| [favicon.svg](favicon.svg) | Simplified tab icon for 16–32 px |
-| [favicon.ico](favicon.ico) | Browser icon with six sizes from 16 to 256 px |
-| [funatlas.png](funatlas.png) | Original transparent mascot illustration |
+[Rotate the 3D model](funatlas.stl) · [SVG](funatlas.svg) · [Transparent PNG](funatlas.png) · [Light wordmark](funatlas-wordmark.svg) · [Dark wordmark](funatlas-wordmark-dark.svg) · [Tab icon](favicon.svg) · [ICO](favicon.ico)
 
-The PNG concept was generated with the built-in OpenAI image generator using this [prompt](illustration-prompt.txt). The SVGs use custom paths, including the lettering, and require no external fonts, scripts or images.
+The silhouette follows a Modified Utah Teapot, based on Martin Newell’s historic [Utah Teapot at the University of Utah](https://graphics.cs.utah.edu/teapot/). The model uses Blinn proportions, a round bottom, a sealed lid and a tapered cork joined to the 20 edges around the spout.
+
+The STL contains one closed surface with 6,770 triangles. After export, Trimesh found zero boundary or non-manifold edges and libigl's CGAL check found no self-intersections. The face, water and simplified grid are graphic details in the logo.
+
+The [concept prompts](illustration-prompt.txt) were used with OpenAI’s built-in image generator. The final logo uses custom SVG paths and the PNG is rendered from that SVG.
