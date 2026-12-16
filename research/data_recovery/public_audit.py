@@ -34,6 +34,10 @@ HEAD = (
 def table(path, sha, header, key="id"):
     data = path.read_bytes()
     check(not path.is_symlink() and digest(data) == sha, "Changed public table")
+    return parse_table(data, header, key)
+
+
+def parse_table(data, header, key="id"):
     lines = data.decode("ascii").splitlines()
     check(
         bool(lines) and all(line.count("\t") == len(header) - 1 for line in lines), "Malformed row"

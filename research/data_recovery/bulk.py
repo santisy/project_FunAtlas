@@ -1,6 +1,7 @@
-"""Release a checked block in an explicit edition, never autoplay it into a live service."""
+"""Stage a reviewed block in an explicitly selected edition."""
 
 import argparse
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -18,6 +19,9 @@ from . import (
 )
 from .claim_report import AUDITS
 from .queue import file_hash
+from .receipts import canonical, digest
+
+ELIGIBLE = ("id", "origin", "genre", "language", "mode", "topic", "card")
 
 
 def proof(name, source):
@@ -65,7 +69,54 @@ def eligibility(initial, followup):
     return "audited" if initial["qualified"] and followup["qualified"] else "sample-only"
 
 
-def public(name, manifest):
+def eligibility_table(name, candidates):
+    """Commit to every scope pass, including rejected votes and unsampled proposals."""
+    lines = []
+    for c in candidates:
+        if "checked" not in c.result:
+            continue
+        card = c.result["checked"]
+        check(
+            c.scope["verdict"] == "ok" and len(card["topics"]) == 1,
+            "Invalid scope pass",
+        )
+        mask = digest(f"FunAtlas/audit/{name}/blind/{c.ref['item']}".encode())[:16]
+        values = (
+            mask,
+            c.ref["pool"],
+            c.ref["genre"],
+            c.ref["language"],
+            card["mode"],
+            card["topics"][0],
+            digest(canonical(card)),
+        )
+        lines.append("\t".join(values))
+    return ("\n".join(["\t".join(ELIGIBLE), *sorted(lines)]) + "\n").encode()
+
+
+def population(name, data, votes, n):
+    entries = public_audit.parse_table(data, ELIGIBLE)
+    pools = expansion.SEGMENTS[release_sample.GROUPS[name][0]]
+    check(len(entries) == n, "Missing or repeated scope pass")
+    for k, entry in entries.items():
+        check(
+            entry["origin"] in pools
+            and re.fullmatch("[0-9a-f]{16}", k)
+            and re.fullmatch("[0-9a-f]{64}", entry["card"]),
+            "Unexpected origin or mask",
+        )
+        entry["group"] = "passed"
+    for k, rated in votes.items():
+        check((k in entries) == (rated["group"] == "passed"), "Sampled status changed")
+        if k in entries:
+            check(
+                all(rated[col] == entries[k][col] for col in ELIGIBLE[:-1]),
+                "Sampled fields changed",
+            )
+    return entries
+
+
+def public(name, manifest, *, table=None):
     """Recompute the public admission rule; the operator separately replays all private checks."""
     check(name in release_sample.GROUPS and manifest["individual"] is False, "Unknown follow-up")
     initial = breadth_report.verify()
@@ -81,11 +132,14 @@ def public(name, manifest):
         and manifest["scope"] == decisions
         and manifest["admission"] == selection
         and counts["passed"] + counts.get("repeated_claim", 0) == graded["both_yes"] + unsampled
-        and counts["held"] + counts["passed"] + counts.get("repeated_claim", 0)
+        and counts.get("held", 0) + counts["passed"] + counts.get("repeated_claim", 0)
         == sum(decisions.values()),
         "Unknown audit, qualification or admission totals",
     )
-    return rows, pairs
+    if table is None:
+        table = (supplement.DEST / name / "eligible.tsv").read_bytes()
+    check(digest(table) == manifest["files"]["eligible.tsv"], "Changed eligibility table")
+    return population(name, table, rows, decisions["ok"]), pairs
 
 
 def candidates(name, refs, results, checks, masks, pairs):
@@ -118,6 +172,8 @@ def stage(name, previous, *, write=False):
     selection = eligibility(initial, audit)
     rows = candidates(name, refs, final, checks, masks, pairs)
     child, files, manifest = supplement.build(state, rows, individual=selection == "sample-only")
+    files["eligible.tsv"] = eligibility_table(name, rows)
+    manifest["files"]["eligible.tsv"] = digest(files["eligible.tsv"])
     manifest.update(
         stage=name,
         individual=False,
@@ -125,7 +181,7 @@ def stage(name, previous, *, write=False):
         proof=proof(name, source),
         scope=source["dispositions"],
     )
-    public(name, manifest)
+    public(name, manifest, table=files["eligible.tsv"])
     supplement.store(supplement.DEST / name, files, manifest, write=write)
     replayed, _, counts = public_edition.replay(state, name)
     check(replayed.pack.revision == child.pack.revision, "Public replay mismatch")

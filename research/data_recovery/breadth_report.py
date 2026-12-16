@@ -74,13 +74,17 @@ def panel(part):
         readings["agreement"] == audit_table.by_group(ok, votes)
         and readings["qualified"] is audit_table.test_rule(readings["agreement"])
         and len(decisions) == report["groups"]["all"]["passed"]
+        and report["agreement"]["held"]["all_three"]["n"]
+        == min(24, report["groups"]["all"]["proposed"] - len(decisions))
         and manifest["scope"] == Counter(r["scope"] for r in decisions.values())
         and counts["passed"] + counts.get("repeated_claim", 0)
         == readings["agreement"]["all_three"]["both_yes"]
-        and counts["held"] + counts["passed"] + counts.get("repeated_claim", 0) == len(decisions),
+        and counts.get("held", 0) + counts["passed"] + counts.get("repeated_claim", 0)
+        == len(decisions),
         "Incorrect panel outcome",
     )
-    return decisions, votes, report["groups"]["all"], file_hash(manifest_path)
+    graded = {k: {**rows[k], **decision} for k, decision in decisions.items()}
+    return graded, votes, report["groups"]["all"], file_hash(manifest_path)
 
 
 def summarize(data, votes):

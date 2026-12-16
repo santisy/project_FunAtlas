@@ -7,8 +7,10 @@ from pathlib import Path
 
 from funatlas.studio.updates import apply, decode
 from research.label_recovery.panel import check
+from scripts.studio.field.annotation import BAD_OUTPUT, ENGLISH
 from scripts.studio.field.decision_ledger import decode as json_object
-from scripts.studio.field.selection import clean_key
+from scripts.studio.field.release import SENSITIVE
+from scripts.studio.field.selection import UNSAFE, clean_key
 
 from . import breadth, breadth_report, public_audit, stage_breadth, supplement
 from .cards import Card
@@ -53,6 +55,8 @@ def files(folder, state):
     expected = {"reviews.tsv"}
     if meta["individual"]:
         expected.add("assessments.tsv")
+    else:
+        expected.add("eligible.tsv")
     versions = sorted(set(hashes) - expected)
     check(
         bool(versions)
@@ -116,7 +120,27 @@ def observation(record, screening, row):
         and not screening.appraisal_disputed,
         "Incorrect attribution or check for a new observation",
     )
-    Card(statement=note.statement, mode=mode, topics=note.topics, mechanic=x.mechanic)
+    for text in (note.statement, x.mechanic):
+        check(
+            ENGLISH.fullmatch(text)
+            and not any(rx.search(text) for rx in (BAD_OUTPUT, UNSAFE, SENSITIVE)),
+            "Sensitive or unsafe public text",
+        )
+    card = Card(statement=note.statement, mode=mode, topics=note.topics, mechanic=x.mechanic)
+    return digest(canonical(card.model_dump()))
+
+
+def sampled_fields(grade, row, item, genres):
+    """Reunite each sampled vote with its original classification and source stratum."""
+    check(
+        grade["group"] == "passed"
+        and grade["origin"] == row["pool"]
+        and grade["mode"] == row["mode"]
+        and item.note.topics == [grade["topic"]]
+        and grade["language"] == item.source.language
+        and grade["genre"] == genres[item.app],
+        "Sampled field or eligibility changed",
+    )
 
 
 def replay(state, name, *, claims=None):
@@ -161,18 +185,14 @@ def replay(state, name, *, claims=None):
                     and all(decision[k] == row[k] for k in ("pool", "route", "mode")),
                     "Ineligible scope disposition",
                 )
-            elif mask in decisions:
-                decision = decisions[mask]
-                check(
-                    decision["group"] == "passed"
-                    and decision["origin"] == row["pool"]
-                    and decision["mode"] == row["mode"]
-                    and decision["topic"] == note.topics[0],
-                    "Sampled field or eligibility changed",
-                )
+            check(mask in decisions, "No eligible entry for this note")
+            sampled_fields(decisions[mask], row, item, state.pack.genres)
+            fingerprint = observation(item, delta.screening[key], row)
             if not meta["individual"]:
-                check(row["route"] == "prioritize", "Control in release cohort")
-            observation(item, delta.screening[key], row)
+                check(
+                    row["route"] == "prioritize" and decisions[mask]["card"] == fingerprint,
+                    "Control or changed claim in release cohort",
+                )
             games.add(item.app)
             seen[row["mask"] != "unsampled"] += 1
         state = apply(state, delta)

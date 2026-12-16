@@ -177,6 +177,35 @@ def test_rejects_duplicate_missing_or_modified_table_rows(tmp_path):
         public_audit.table(path, digest(b"same"), ("id", "foo"))
 
 
+@pytest.mark.parametrize(
+    ("key", "value"),
+    [
+        ("group", "held"),
+        ("origin", "older"),
+        ("mode", "opinion"),
+        ("topic", "agency"),
+        ("language", "schinese"),
+        ("genre", "idle"),
+    ],
+)
+def test_grade_cannot_transfer_to_another_field_or_source(key, value):
+    grade = dict(
+        group="passed",
+        origin="fresh",
+        mode="rule",
+        topic="puzzle",
+        language="english",
+        genre="puzzle",
+    )
+    item = SimpleNamespace(
+        app=3, note=SimpleNamespace(topics=["puzzle"]), source=SimpleNamespace(language="english")
+    )
+    row = dict(pool="fresh", mode="rule")
+    public_edition.sampled_fields(grade, row, item, {3: "puzzle"})
+    with pytest.raises(ValueError, match="eligibility"):
+        public_edition.sampled_fields({**grade, key: value}, row, item, {3: "puzzle"})
+
+
 def test_changed_stage_rejected_before_decoding(tmp_path):
     source = supplement.DEST / FIRST
     manifest = json.loads((source / "manifest.json").read_bytes())
@@ -203,6 +232,46 @@ def test_first_edition_is_reproducible_offline():
     assert len(deltas) == 4 and state.high_water == {}
     assert state.pack.revision == "263ce35b4e874a269acb632f4daf5788493d759fdc5d8137a7416796a611dbc6"
     assert len(state.pack.notes) == 15922
+
+
+def test_identity_and_fingerprint_of_followup_entries():
+    c = candidate()
+    card = dict(topics=["agency"], mode="rule")
+    extended = replace(
+        c,
+        ref=dict(c.ref, pool="extension", genre="idle", language="english"),
+        result=dict(c.result, checked=card, proposal=card),
+    )
+    data = bulk.eligibility_table("reach", [extended])
+    table = bulk.population("reach", data, {}, 1)
+    mask, fields = next(iter(table.items()))
+    assert fields["card"] == digest(public_edition.canonical(card))
+    assert mask == digest(b"FunAtlas/audit/reach/blind/item")[:16]
+    assert bulk.population("reach", data, table, 1) == table
+    for bad in (dict(fields, group="held"), dict(fields, mode="wish"), dict(fields, topic="tempo")):
+        with pytest.raises(ValueError):
+            bulk.population("reach", data, {mask: bad}, 1)
+    with pytest.raises(ValueError, match="scope pass"):
+        bulk.population("reach", data, {}, 2)
+    with pytest.raises(ValueError, match="origin"):
+        bulk.population("earlier", data, {}, 1)
+    with pytest.raises(ValueError, match="origin"):
+        bulk.population("reach", data.replace(b"extension", b"older"), {}, 1)
+
+
+def test_public_replay_rejects_a_sensitive_field_before_output():
+    stage = supplement.DEST / FIRST
+    delta = public_edition.decode((stage / "update-001.json").read_bytes())
+    item = delta.observations[0]
+    row = (stage / "reviews.tsv").read_text().splitlines()[1].split("\t")
+    facts = dict(zip(supplement.FIELDS, row, strict=True))
+    check = delta.screening[item.note.key]
+    assert public_edition.observation(item, check, facts)
+    altered = item.note.model_copy(
+        update={"statement": "One player says that their address is x@example.invalid"}
+    )
+    with pytest.raises(ValueError, match="Sensitive"):
+        public_edition.observation(item.model_copy(update={"note": altered}), check, facts)
 
 
 def test_complete_breadth_rule_uses_every_panel_except_low_score_controls():
