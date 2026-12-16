@@ -1,0 +1,115 @@
+{
+  "exclusions": {
+    "by_exclusion": {
+      "backfill": {
+        "blocked_keys": 2880,
+        "match_kinds": {},
+        "matched_cases": 0,
+        "matched_controls": 0
+      },
+      "depth-round": {
+        "blocked_keys": 4585,
+        "match_kinds": {},
+        "matched_cases": 0,
+        "matched_controls": 0
+      },
+      "maker-followup": {
+        "blocked_keys": 4,
+        "match_kinds": {
+          "document": 1,
+          "source": 1
+        },
+        "matched_cases": 1,
+        "matched_controls": 0
+      },
+      "precision-calibration": {
+        "blocked_keys": 120,
+        "match_kinds": {
+          "document": 53,
+          "key": 53,
+          "source": 53,
+          "span": 53
+        },
+        "matched_cases": 0,
+        "matched_controls": 53
+      },
+      "precision-test": {
+        "blocked_keys": 180,
+        "match_kinds": {
+          "document": 100,
+          "key": 100,
+          "source": 100,
+          "span": 100
+        },
+        "matched_cases": 0,
+        "matched_controls": 100
+      }
+    },
+    "groups": {
+      "cases": {
+        "after": 17194,
+        "before": 17195,
+        "distinct_document_prefixes": 17192,
+        "distinct_passage_prefixes": 17184,
+        "excluded_once": 1,
+        "original_or_light": 15003
+      },
+      "controls": {
+        "after": 12870,
+        "before": 13023,
+        "distinct_document_prefixes": 12870,
+        "distinct_passage_prefixes": 12870,
+        "excluded_once": 153,
+        "original_or_light": 11204
+      }
+    }
+  },
+  "inputs_sha256": {
+    "backfill-ledger.jsonl": "a8159ee3f4b647261f059cb95de286db5617e98e22c38d62b56b6be410a89dfe",
+    "backfill-selection.json": "0d57421cf98e3bdbdde912ba2b87f5d3fc5d85fdf4eab0e3c6fff0675f8c502f",
+    "backfill-update.json": "0b697a053e2cc77cd855226201078243597e0453f807a94a9f235a9b1e81aade",
+    "decisions": "ba1317d0833c67b1148b0b332fbf0c998257cae9cc441dbab4ac1e23bd86f641",
+    "depth-round-ledger.jsonl": "3e0c953396c9714a89f932fe154e996efaf6ce1f09cc89b0fc034b5795a52398",
+    "depth-round-selection.json": "685d76cc0ba4d0ac5a8b7030142c92ce705bc64cb9867b8ab04bcc639845079f",
+    "depth-round-update.json": "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd",
+    "field-games": "adc58e5fca9d6a8f98dc5d17857fb1069a6a5f85cbe3da7d28cde0d881fee7a4",
+    "precision-calibration-json": "035a37fc1584162d8a963b699ef9cd0b0b8c1a6afb7134e00f6a9bd89143025d",
+    "precision-calibration-tsv": "0c1e0f26dbc393a7b7309a395c4db4a302c36634385349597eae19b297669948",
+    "precision-test-json": "37e9c4397d98e8058feb4ef5de995db82e0291a37660f6c806a055d8c2c36afb",
+    "precision-test-tsv": "68b6c6828e003bc5f913946268b0775156ab4faa496c660afe6c3a6cb298408d",
+    "published": "4ecf263ed710fe4016279e3452e9ac2bfd42cfd50c3660dcbdabcc35d99d3459",
+    "receipts": "da9132897a7d1e489e5f9ef69d055765768fcfa734339177b33d9c6e149d938d",
+    "refinement": "654734f761479a8e0d4fd2624b40bc4e66ece7941201ea26107566e88fe17e0c",
+    "sampling": "cff6aed8931fff8c5c4e1df7740a20ffe8433af2ab25b4bd1b1711bbf562a17f"
+  },
+  "maker_keys_sha256": "ce59e8ff52588fa626d2bdb954df964851bbffae676c6e9425e48946da4a9ade",
+  "ordered_draw_sha256": "f58969fc22c99bf99652b5abe8a28f9f431a12c4d05ccf445d7fcf78c6e6ab7d",
+  "pairs": {
+    "by_genre": {
+      "arcade": 10,
+      "deckbuilder": 10,
+      "idle": 10,
+      "management": 10,
+      "puzzle": 10,
+      "tabletop": 10
+    },
+    "by_language": {
+      "en": 45,
+      "zh": 15
+    },
+    "different_app_other_sample": 0,
+    "different_app_same_sample": 22,
+    "distinct_games": 82,
+    "n": 60,
+    "same_app_and_sample": 23,
+    "same_app_other_sample": 15,
+    "same_language": 60
+  },
+  "private_linkage_sha256": "93c56917c0db42c73f91e4752a504571fcf90c25b71cd8540a83bf4c4dbae0ad",
+  "private_panel_sha256": "10bdff23922976f7fefd78ea20abece21826a2601ee5271399dbc123c593690e",
+  "protocol_sha256": "36722ecca8ab30cf22a7cfb8ecfa8899079cc11b64ed29a159aa8aebe06bfa79",
+  "tables_sha256": {
+    "depth.tsv": "e787240f4b2813dfd17ac29cac65fcdf9a1dd7f343bca1fccf54d80317a73dbb",
+    "population.tsv": "b4861081b14084e29f8919128debb46b24bddb20e06f27f7c1d0fd5e3880981f"
+  }
+}
