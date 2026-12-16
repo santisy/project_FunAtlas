@@ -1,0 +1,61 @@
+id	slot	fit	grounded	boundary	note
+m01	A	partial	1	0	Unlimited moves encouraged experimenting but the account never mentions undo.
+m01	B	direct	1	0	Unlimited undo let the player experiment without fearing a ruined puzzle.
+m01	C	partial	1	1	The player welcomed unlimited moves and the answer flags the missing reversal.
+m02	A	partial	1	1	Players describe a spoiler and confusion after using hints without a pause trigger.
+m02	B	partial	1	1	Hints took time to appear but the trigger and ongoing thought are unclear.
+m02	C	partial	1	1	Repeated hint offers annoyed a player who wanted time to think but the pause trigger is unknown.
+m03	A	partial	1	1	The player abandoned hard puzzles in frustration and may have stopped playing.
+m03	B	none	1	1	The game forbids skipping and the answer gives no wish to skip or experience of moving on.
+m03	C	partial	1	1	Giving up on tough puzzles leaves the next action and reaction to moving on unknown.
+m04	A	partial	1	1	The player discovered a power before its teaching room and later application is unclear.
+m04	B	partial	1	1	The account links familiar rules to later puzzles without dating the realization.
+m04	C	partial	1	1	The player describes using familiar rules later but gives no moment of discovery.
+m05	A	partial	1	1	The pause cycle disrupted assignments but the timing of the commands is unclear.
+m05	B	partial	0	0	The game resumed at full speed after accepting an order and the answer mislabels acceptance as issuing a command.
+m05	C	partial	1	1	Worker assignment required disruptive pausing and the account leaves the command timing unclear.
+m06	A	partial	1	1	The player disliked a fixed checkout camera but no crisis diverted construction.
+m06	B	none	1	1	Waiting for dialogue to finish gives no example of being moved to another task or location.
+m06	C	none	1	1	Forced dialogue delays play without any camera shift or competing task.
+m07	A	partial	1	1	A sleeping worker left the player doing everything without any report of checking clues.
+m07	B	partial	1	1	Idle staff helped drive the player away but the player describes no diagnosis.
+m07	C	partial	1	1	The player covered for a sleeping cashier and gives no assessment of status information.
+m08	A	partial	1	1	The turbine loan illustrates borrowing for investment and leaves wage payments unresolved.
+m08	B	none	1	1	The search could not verify the requested borrowing experience.
+m08	C	partial	1	1	Rising wages forced borrowing but the payment deadline and reaction are unknown.
+m09	A	partial	1	1	The player enjoyed accumulated income after days away without mentioning a recap.
+m09	B	partial	0	0	The record mentions seeing accumulated money but supplies no positive judgment or recap.
+m09	C	partial	1	1	The player enjoyed accumulated income after days away without mentioning a recap.
+m10	A	partial	1	1	A hidden payout confused one player and no account links a visible estimate to timing.
+m10	B	partial	1	1	The player found the hidden reward confusing and gives no timing decision based on an estimate.
+m10	C	partial	1	1	The hidden reward made prestige unclear and no decision based on a visible projection is reported.
+m11	A	partial	1	0	The player disliked repeated boost clicks but the record never identifies a production increase.
+m11	B	partial	1	0	The player disliked repeated boost clicks but the record never identifies a production increase.
+m11	C	partial	1	0	Repeated clicks to reactivate a boost felt tedious and the effect on output is unspecified.
+m12	A	partial	1	1	The player disliked frequent logins to avoid the cap but describes no overnight return.
+m12	B	partial	1	1	The accounts cover cap pressure and duration without a player hitting the limit after sleep.
+m12	C	partial	1	1	The cap frustrated the player but the account gives no overnight encounter with it.
+m13	A	direct	1	0	Instant restarts after failure and responsive controls encouraged another attempt.
+m13	B	direct	1	0	The player credited instant retries after failure and responsive controls with encouraging more runs.
+m13	C	direct	1	0	The player credited instant retries after failure and responsive controls with encouraging more runs.
+m14	A	partial	1	1	The player struggled with overshooting and small adjustments but mentions no midair reversal.
+m14	B	partial	1	1	The player struggled with overshooting and small adjustments but mentions no midair reversal.
+m14	C	partial	1	1	Reversing direction frustrated the player but the maneuver involved no reported jump.
+m15	A	partial	1	1	The player criticized stars lost to one miss and the answer distinguishes that from losing a streak.
+m15	B	partial	1	0	The criticism targets a reduced combo rating without describing a broken streak.
+m15	C	partial	1	1	The player explains rapid point loss and gives no reaction to one miss ending a streak.
+m16	A	partial	1	1	Farming equipment before retrying a fight gives some context but no checkpoint loss is described.
+m16	B	partial	1	1	The player had to repeat a boss after losing progress but equipment and rematch details are missing.
+m16	C	none	1	1	The search could not verify the requested rematch.
+m17	A	none	1	1	The search could not verify the requested card use.
+m17	B	none	0	1	The answer acknowledges missing card use but cites nothing for its description of the records.
+m17	C	none	1	1	The search could not verify the requested card use.
+m18	A	partial	1	1	The player describes conflicting incentives without reporting a personal choice to help.
+m18	B	none	1	1	Hidden tiles and board control give no example of a private goal affecting cooperation.
+m18	C	none	1	1	The search could not verify the requested choice about helping a teammate.
+m19	A	none	1	1	Accounts of random outcomes give no example of staking turn points on a roll.
+m19	B	none	1	1	The search could not verify the requested decision about rolling again.
+m19	C	none	1	1	The search could not verify the requested decision about rolling again.
+m20	A	none	1	1	The search could not verify the requested experience of staying after elimination.
+m20	B	none	1	1	The search could not verify the requested experience of staying after elimination.
+m20	C	none	1	1	An active player unable to act before a timeout gives no example of watching after elimination.

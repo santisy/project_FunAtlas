@@ -156,9 +156,12 @@ def server(
 
     register_local_tools(mcp, lib, current=True)
     if expanded and lib.reviews is not None:
+        from .evidence_requests import register as register_requests
         from .revisions import register
 
         register(mcp, lib)
+        if lib.evidence_preview:
+            register_requests(mcp, lib)
     if handoff is not None:
 
         @mcp.tool(annotations=READ)

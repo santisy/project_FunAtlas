@@ -31,11 +31,20 @@ def libraries(dest, history: Path):
     """One read-only pool for each edition. The maker cannot select the database schema."""
     edition = read(dest / "admission.json")
     parent = history / (edition["parent"] + ".json")
-    child = history / (edition["update"] + ".json")
+    child = history / ((edition["update"] or edition["parent"]) + ".json")
     old = os.environ.get("FUNATLAS_UPDATE")
     try:
         os.environ["FUNATLAS_UPDATE"] = str(parent)
         with open_library(Settings(), expanded=True) as lib:
+            if edition["update"] is None:
+                if edition["observations"] or lib.pack.revision != edition["parent"]:
+                    raise ValueError("Inconsistent empty supplement")
+                yield {
+                    "standard": lib,
+                    "fixed": replace(lib, evidence_preview=True),
+                    "expanded": replace(lib, evidence_preview=True),
+                }
+                return
             os.environ["FUNATLAS_UPDATE"] = str(child)
             alt = replace(Settings(), schema=schema(edition["update"]))
             with open_library(alt, expanded=True) as updated:
@@ -65,13 +74,14 @@ class Calls:
         self.live = live
         self.terms_prefix = terms_prefix
         self.picks = {}
-        self.known = set()
 
     def compare(self, lib, arm, req):
         plan = Tape(self.folder / "common-plan", self.prefix, self.live)
         terms = Tape(self.folder / "terms", self.terms_prefix)
         writer = Tape(self.folder / arm, self.prefix, self.live)
-        used = []
+        action = Tape(self.folder / (arm + "-action"), self.prefix, self.live)
+        contrast = Tape(self.folder / (arm + "-contrast"), self.prefix, self.live)
+        check = Tape(self.folder / (arm + "-check"), self.prefix, self.live)
 
         def call(stage, body):
             digest = request_digest(body)
@@ -79,13 +89,21 @@ class Calls:
                 tape = plan
             elif stage == "facets":
                 tape = terms
-            elif stage == "select-account" and digest in self.picks:
+            elif (
+                stage in {"select-account", "match-links", "essential-action", "compare-action"}
+                and digest in self.picks
+            ):
                 return self.picks[digest]
+            elif stage == "compare-action":
+                tape = contrast
+            elif stage == "essential-action":
+                tape = action
+            elif stage == "match-links":
+                tape = check
             else:
                 tape = writer
-            used.append(digest)
             result = tape(stage, body)
-            if stage == "select-account":
+            if stage in {"select-account", "match-links", "essential-action", "compare-action"}:
                 self.picks[digest] = result
             return result
 
@@ -106,9 +124,12 @@ class Calls:
             }
         plan.complete()
         writer.complete()
+        action.complete()
+        contrast.complete()
+        check.complete()
         if terms.calls:
             terms.complete()
-        same(self.folder / (arm + ".json"), row, self.live)
+        same(self.folder / (arm + "-judged.json"), row, self.live)
         return row
 
 

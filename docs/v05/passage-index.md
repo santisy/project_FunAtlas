@@ -5,10 +5,12 @@ deciding what deserves further review. A hit indicates a lexical match. It
 cannot establish that a player experienced the proposed feature, that a
 reaction was common, or that the feature caused the reaction.
 
-The index and returned text stay on the operator's machine. Keep the directory
-owner-only and outside release bundles. Never forward text, search results or
-SQLite files to MCP, a model, a public page or a serving database. The command
-line reports counts and sizes only.
+Index construction, lookup and replay run offline. Keep the directory
+owner-only and outside release bundles. Never forward raw excerpts or SQLite
+files to MCP, a public page or a serving database. A separate, explicit
+operator study rechecks each selected passage against its source, applies
+the safety filter again and sends those short windows to the configured
+provider for screening. The index command reports counts and sizes only.
 
 ## Build and check
 

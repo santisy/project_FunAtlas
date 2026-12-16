@@ -68,5 +68,28 @@ def development(record):
     return mask(HERE / "development", cases, DESIGN, "design", record)
 
 
+def factual(rows, folder, dest, record=False):
+    cases = {}
+    for row in rows:
+        key = row["id"]
+        answers = {}
+        for arm in FACTS:
+            data = read(folder / key / (arm + "-judged.json"))
+            answers[arm] = {
+                "answer": data["answer"],
+                "citations": [
+                    {field: item[field] for field in ("game", "statement", "limit")}
+                    for item in data["sources"]
+                ],
+            }
+        cases[key] = {
+            "question": row["question"],
+            "genre": row["genre"],
+            "criterion": row["criterion"],
+            "answers": answers,
+        }
+    return mask(dest, cases, FACTS, "facts", record)
+
+
 if __name__ == "__main__":
     development(True)

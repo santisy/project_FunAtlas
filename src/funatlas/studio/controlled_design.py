@@ -118,8 +118,12 @@ def resolve(edit: Intervention, data: dict[str, Any]) -> tuple[Intervention, lis
         raise ValueError("Use a verbatim authority from the maker")
     if not any(edit.action_source in data[k] for k in ("game", "ask", "playtest")):
         raise ValueError("Copy an exact phrase describing the observed player action")
+    numbers = set(re.findall(r"\b[0-9]+\b", edit.change))
+    original = set(re.findall(r"\b[0-9]+\b", data["game"] + " " + data["ask"]))
+    if numbers - original:
+        raise ValueError("Put a new number in the dial and write x in the change")
     if not edit.dial:
-        if len(set(re.findall(r"\b[0-9]+\b", edit.change))) >= 2:
+        if len(numbers) >= 2 or re.search(r"\b(?:to|with)\s+[0-9]", edit.change, re.I):
             raise ValueError(
                 "Use an integer dial and symbolic constraints for a change of quantities"
             )

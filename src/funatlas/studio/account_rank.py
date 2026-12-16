@@ -15,7 +15,41 @@ from .retrieval import STOP
 from .revision_types import ReviewState
 
 NOISE = STOP | set(
-    ["game", "games", "gaming", "make", "real", "when", "out", "there", "too", "other", "feature", "player", "players", "like", "played", "play", "playing", "was", "while", "after", "before", "during", "been", "just", "from", "every", "thing", "got", "has", "having", "want", "much", "doing"]
+    [
+        "game",
+        "games",
+        "gaming",
+        "make",
+        "real",
+        "when",
+        "out",
+        "there",
+        "too",
+        "other",
+        "feature",
+        "player",
+        "players",
+        "like",
+        "played",
+        "play",
+        "playing",
+        "was",
+        "while",
+        "after",
+        "before",
+        "during",
+        "been",
+        "just",
+        "from",
+        "every",
+        "thing",
+        "got",
+        "has",
+        "having",
+        "want",
+        "much",
+        "doing",
+    ]
 )
 
 
