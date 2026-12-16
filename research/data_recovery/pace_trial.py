@@ -1,4 +1,4 @@
-"""Measure scheduling changes on a finite, unprocessed slice of a sealed Decision queue."""
+"""Measure scheduling changes on a finite slice of a sealed Decision queue."""
 
 import argparse
 import json
@@ -11,6 +11,13 @@ from scripts.studio.field.decision_cloud import Decisions
 
 from . import decision_pass
 from .receipts import canonical
+
+
+def prepare_transport(client):
+    """Refresh operator credentials before the group has reserved any send slots."""
+    current = client.auth.token()
+    if client.auth.expires < time.monotonic() + 300:
+        client.auth.token(prior=current)
 
 
 @contextmanager
@@ -47,41 +54,60 @@ def settled(db, start, stop):
     }
 
 
-def run(project, start, take, workers, interval_ms):
+def verify_slice(db, keys, *, allow_cached):
+    """Never duplicate an in-flight request or retry an uncertain one to improve a metric."""
+    if len(set(keys)) != len(keys):
+        raise ValueError("Repeated request in the input")
+    cached = 0
+    for key in keys:
+        existing = db.execute(
+            "SELECT status FROM calls WHERE digest=? ORDER BY id DESC LIMIT 1", (key,)
+        ).fetchone()
+        if existing:
+            if existing[0] != "ok" or not allow_cached:
+                raise ValueError("Unexpected request overlap")
+            cached += 1
+    return cached
+
+
+def run(
+    project, start, take, workers, interval_ms, *, source="older", through=None, allow_cached=False
+):
     from concurrent.futures import ThreadPoolExecutor
     from itertools import islice
 
-    if not (start >= 130464 and 1 <= take <= 8192 and 1 <= workers <= 48):
-        raise ValueError("Choose a bounded sample of the historical continuation")
+    if not (start >= 0 and 1 <= take <= 40000 and 1 <= workers <= 48):
+        raise ValueError("Choose a bounded sample and a supported number of workers")
+    if source not in ("older", "extension") or (through is not None and source != "older"):
+        raise ValueError("Unknown screening queue")
     decision_pass.verify_policy()
-    name = decision_pass.historical_queue(None)
-    source = decision_pass.load(name)
-    items = list(islice(source, start, start + take))
+    name = decision_pass.historical_queue(through) if source == "older" else source
+    items = list(islice(decision_pass.load(name), start, start + take))
     if len(items) != take:
         raise ValueError("Incomplete slice")
     keys = [sha256(decision_pass.model.message(r["passage"])).hexdigest() for r in items]
     account = ledger.Ledger()
     with account.db() as db:
-        if len(set(keys)) != take or any(
-            db.execute("SELECT 1 FROM calls WHERE digest=?", (k,)).fetchone() for k in keys
-        ):
-            raise ValueError("The trial requires only new requests")
+        cached = verify_slice(db, keys, allow_cached=allow_cached)
         if db.execute("SELECT slow_until_ns FROM pacing WHERE id=1").fetchone()[0] > time.time_ns():
             raise ValueError("Let the existing jobs finish backing off first")
         anchor = db.execute("SELECT max(id) FROM calls").fetchone()[0]
     print("starting", name, start, take, workers, interval_ms, anchor, flush=True)
-    started = time.time_ns()
     with (
         pacing(interval_ms),
         Decisions(project) as client,
         ThreadPoolExecutor(max_workers=workers) as pool,
     ):
+        prepare_transport(client)
+        started = time.time_ns()
 
         def one(item):
             return decision_pass.classify(account, client, name, item)
 
         completed = []
         while len(completed) < take:
+            if completed:
+                prepare_transport(client)
             with account.db() as db:
                 if db.execute(
                     "SELECT 1 FROM calls WHERE id>? AND status='http-429'", (anchor,)
@@ -95,6 +121,9 @@ def run(project, start, take, workers, interval_ms):
         raise ValueError("Receipt binding mismatch")
     with account.db() as db:
         metrics = {
+            "queue": name,
+            "cached_at_start": cached,
+            "prewarmed": True,
             "start": start,
             "take": take,
             "workers": workers,
@@ -112,7 +141,21 @@ def run(project, start, take, workers, interval_ms):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--live-project", required=True)
+    cli.add_argument("--source", choices=("extension", "older"), default="older")
+    cli.add_argument("--through", type=int)
+    cli.add_argument(
+        "--allow-cached", action="store_true", help="Reuse validated survey and prior results"
+    )
     for k in ("start", "take", "workers", "interval-ms"):
         cli.add_argument("--" + k, required=True, type=int)
     args = cli.parse_args()
-    run(args.live_project, args.start, args.take, args.workers, args.interval_ms)
+    run(
+        args.live_project,
+        args.start,
+        args.take,
+        args.workers,
+        args.interval_ms,
+        source=args.source,
+        through=args.through,
+        allow_cached=args.allow_cached,
+    )
