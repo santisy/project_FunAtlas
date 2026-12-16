@@ -22,6 +22,11 @@ id_ed25519*
 .mcp.local.json
 auth.json
 credentials*.json
+application_default_credentials.json
+.config/gcloud/
+.gcloud/
+*service-account*.json
+*service_account*.json
 secrets/
 secrets.json
 secrets.*.json

@@ -1,0 +1,449 @@
+{
+  "audit": {
+    "held": {
+      "agreement": {
+        "all_three": {
+          "agree": 34,
+          "agreement": 0.944444,
+          "both_no": 20,
+          "both_yes": 14,
+          "kappa": 0.885714,
+          "n": 36,
+          "primary_only": 1,
+          "secondary_only": 1
+        },
+        "fields": {
+          "agree": 32,
+          "agreement": 0.888889,
+          "both_no": 15,
+          "both_yes": 17,
+          "kappa": 0.779817,
+          "n": 36,
+          "primary_only": 4,
+          "secondary_only": 0
+        },
+        "support": {
+          "agree": 33,
+          "agreement": 0.916667,
+          "both_no": 7,
+          "both_yes": 26,
+          "kappa": 0.769231,
+          "n": 36,
+          "primary_only": 2,
+          "secondary_only": 1
+        },
+        "supported_and_useful": {
+          "agree": 33,
+          "agreement": 0.916667,
+          "both_no": 8,
+          "both_yes": 25,
+          "kappa": 0.785714,
+          "n": 36,
+          "primary_only": 2,
+          "secondary_only": 1
+        },
+        "useful": {
+          "agree": 36,
+          "agreement": 1.0,
+          "both_no": 2,
+          "both_yes": 34,
+          "kappa": 1.0,
+          "n": 36,
+          "primary_only": 0,
+          "secondary_only": 0
+        }
+      },
+      "both_yes_by_mode": {
+        "opinion": {
+          "all_three": 0,
+          "fields": 0,
+          "n": 4,
+          "support": 2,
+          "supported_and_useful": 2,
+          "useful": 4
+        },
+        "played": {
+          "all_three": 5,
+          "fields": 6,
+          "n": 18,
+          "support": 12,
+          "supported_and_useful": 12,
+          "useful": 17
+        },
+        "rule": {
+          "all_three": 7,
+          "fields": 9,
+          "n": 12,
+          "support": 10,
+          "supported_and_useful": 9,
+          "useful": 11
+        },
+        "theory": {
+          "all_three": 1,
+          "fields": 1,
+          "n": 1,
+          "support": 1,
+          "supported_and_useful": 1,
+          "useful": 1
+        },
+        "wish": {
+          "all_three": 1,
+          "fields": 1,
+          "n": 1,
+          "support": 1,
+          "supported_and_useful": 1,
+          "useful": 1
+        }
+      },
+      "both_yes_by_outcome": {
+        "actor": {
+          "all_three": 0,
+          "fields": 2,
+          "n": 2,
+          "support": 0,
+          "supported_and_useful": 0,
+          "useful": 2
+        },
+        "bound": {
+          "all_three": 1,
+          "fields": 1,
+          "n": 1,
+          "support": 1,
+          "supported_and_useful": 1,
+          "useful": 1
+        },
+        "extra": {
+          "all_three": 0,
+          "fields": 1,
+          "n": 1,
+          "support": 0,
+          "supported_and_useful": 0,
+          "useful": 1
+        },
+        "low-mode": {
+          "all_three": 1,
+          "fields": 1,
+          "n": 1,
+          "support": 1,
+          "supported_and_useful": 1,
+          "useful": 1
+        },
+        "low-play": {
+          "all_three": 3,
+          "fields": 3,
+          "n": 7,
+          "support": 5,
+          "supported_and_useful": 4,
+          "useful": 5
+        },
+        "low-support": {
+          "all_three": 6,
+          "fields": 6,
+          "n": 14,
+          "support": 10,
+          "supported_and_useful": 10,
+          "useful": 14
+        },
+        "low-tag": {
+          "all_three": 3,
+          "fields": 3,
+          "n": 7,
+          "support": 7,
+          "supported_and_useful": 7,
+          "useful": 7
+        },
+        "mode": {
+          "all_three": 0,
+          "fields": 0,
+          "n": 1,
+          "support": 1,
+          "supported_and_useful": 1,
+          "useful": 1
+        },
+        "truncated": {
+          "all_three": 0,
+          "fields": 0,
+          "n": 2,
+          "support": 1,
+          "supported_and_useful": 1,
+          "useful": 2
+        }
+      },
+      "both_yes_by_passage_label": {
+        "uncertain": {
+          "all_three": 0,
+          "fields": 0,
+          "n": 1,
+          "support": 0,
+          "supported_and_useful": 0,
+          "useful": 1
+        },
+        "useful": {
+          "all_three": 14,
+          "fields": 17,
+          "n": 35,
+          "support": 26,
+          "supported_and_useful": 25,
+          "useful": 33
+        }
+      },
+      "fields_given_both_claim": {
+        "agree": 25,
+        "agreement": 1.0,
+        "both_no": 11,
+        "both_yes": 14,
+        "kappa": 1.0,
+        "n": 25,
+        "primary_only": 0,
+        "secondary_only": 0
+      }
+    },
+    "passed": {
+      "agreement": {
+        "all_three": {
+          "agree": 109,
+          "agreement": 0.908333,
+          "both_no": 26,
+          "both_yes": 83,
+          "kappa": 0.763271,
+          "n": 120,
+          "primary_only": 6,
+          "secondary_only": 5
+        },
+        "fields": {
+          "agree": 111,
+          "agreement": 0.925,
+          "both_no": 12,
+          "both_yes": 99,
+          "kappa": 0.686047,
+          "n": 120,
+          "primary_only": 8,
+          "secondary_only": 1
+        },
+        "support": {
+          "agree": 113,
+          "agreement": 0.941667,
+          "both_no": 16,
+          "both_yes": 97,
+          "kappa": 0.785714,
+          "n": 120,
+          "primary_only": 3,
+          "secondary_only": 4
+        },
+        "supported_and_useful": {
+          "agree": 111,
+          "agreement": 0.925,
+          "both_no": 16,
+          "both_yes": 95,
+          "kappa": 0.735553,
+          "n": 120,
+          "primary_only": 3,
+          "secondary_only": 6
+        },
+        "useful": {
+          "agree": 118,
+          "agreement": 0.983333,
+          "both_no": 0,
+          "both_yes": 118,
+          "kappa": 0.0,
+          "n": 120,
+          "primary_only": 0,
+          "secondary_only": 2
+        }
+      },
+      "both_yes_by_mode": {
+        "opinion": {
+          "all_three": 13,
+          "fields": 18,
+          "n": 21,
+          "support": 14,
+          "supported_and_useful": 14,
+          "useful": 21
+        },
+        "played": {
+          "all_three": 34,
+          "fields": 40,
+          "n": 54,
+          "support": 42,
+          "supported_and_useful": 41,
+          "useful": 53
+        },
+        "rule": {
+          "all_three": 21,
+          "fields": 25,
+          "n": 27,
+          "support": 24,
+          "supported_and_useful": 23,
+          "useful": 26
+        },
+        "wish": {
+          "all_three": 15,
+          "fields": 16,
+          "n": 18,
+          "support": 17,
+          "supported_and_useful": 17,
+          "useful": 18
+        }
+      },
+      "both_yes_by_outcome": {
+        "supported": {
+          "all_three": 83,
+          "fields": 99,
+          "n": 120,
+          "support": 97,
+          "supported_and_useful": 95,
+          "useful": 118
+        }
+      },
+      "both_yes_by_passage_label": {
+        "uncertain": {
+          "all_three": 0,
+          "fields": 1,
+          "n": 1,
+          "support": 1,
+          "supported_and_useful": 0,
+          "useful": 0
+        },
+        "useful": {
+          "all_three": 83,
+          "fields": 98,
+          "n": 119,
+          "support": 96,
+          "supported_and_useful": 95,
+          "useful": 118
+        }
+      },
+      "fields_given_both_claim": {
+        "agree": 92,
+        "agreement": 0.968421,
+        "both_no": 9,
+        "both_yes": 83,
+        "kappa": 0.839798,
+        "n": 95,
+        "primary_only": 3,
+        "secondary_only": 0
+      }
+    }
+  },
+  "optional_on_passes": {
+    "checked": {
+      "both": 15,
+      "condition": 25,
+      "response": 19
+    },
+    "proposal": {
+      "both": 16,
+      "condition": 25,
+      "response": 22
+    }
+  },
+  "passage_labels": {
+    "checked": {
+      "uncertain": 1,
+      "useful": 119
+    },
+    "draft": {
+      "noise": 198,
+      "uncertain": 229,
+      "useful": 653
+    },
+    "proposal": {
+      "uncertain": 7,
+      "useful": 340
+    },
+    "verdict": {
+      "uncertain": 3,
+      "useful": 184
+    }
+  },
+  "pooled_agreement": {
+    "all_three": {
+      "agree": 143,
+      "agreement": 0.916667,
+      "both_no": 46,
+      "both_yes": 97,
+      "kappa": 0.813397,
+      "n": 156,
+      "primary_only": 7,
+      "secondary_only": 6
+    },
+    "fields": {
+      "agree": 143,
+      "agreement": 0.916667,
+      "both_no": 27,
+      "both_yes": 116,
+      "kappa": 0.754717,
+      "n": 156,
+      "primary_only": 12,
+      "secondary_only": 1
+    },
+    "support": {
+      "agree": 146,
+      "agreement": 0.935897,
+      "both_no": 23,
+      "both_yes": 123,
+      "kappa": 0.782366,
+      "n": 156,
+      "primary_only": 5,
+      "secondary_only": 5
+    },
+    "supported_and_useful": {
+      "agree": 144,
+      "agreement": 0.923077,
+      "both_no": 24,
+      "both_yes": 120,
+      "kappa": 0.752446,
+      "n": 156,
+      "primary_only": 5,
+      "secondary_only": 7
+    },
+    "useful": {
+      "agree": 154,
+      "agreement": 0.987179,
+      "both_no": 2,
+      "both_yes": 152,
+      "kappa": 0.66087,
+      "n": 156,
+      "primary_only": 0,
+      "secondary_only": 2
+    }
+  },
+  "sha256": {
+    "audit": "209ac610432fd0948e57449b4e20817fb748b48a604ea5f7cbad13dd378abc2c",
+    "readers": {
+      "a": "64aa1faf69b021f7bd2eafe5e97f413ea5a31a0b1a62c1a87bea669246b273eb",
+      "b": "baf9dbfbbaacccc8e6766a8b2d767acf5d88cff3f41a2874f770bce0005696ba"
+    },
+    "rule": "a987442c7ab7793f44f7c1e10177ac71e67d4075641eed1049bd296cd3870d0c",
+    "screen": "191ae1a600d43f97c998d273d20cf8aada302e565fa6cfeb24b71b31473ff08b"
+  },
+  "stages": {
+    "critic": {
+      "actor": 5,
+      "bound": 5,
+      "extra": 9,
+      "mechanic": 1,
+      "modality": 2,
+      "mode": 8,
+      "supported": 120,
+      "tag": 3,
+      "truncated": 26,
+      "vague": 8
+    },
+    "draft": {
+      "number": 1,
+      "proposed": 347,
+      "schema": 4,
+      "skipped": 709,
+      "verbatim": 16,
+      "witness": 3
+    },
+    "gate": {
+      "low-mode": 15,
+      "low-play": 24,
+      "low-support": 86,
+      "low-tag": 35,
+      "review": 187
+    }
+  }
+}
