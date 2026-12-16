@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="866" viewBox="0 0 960 866" role="img" aria-labelledby="title desc">
 <title id="title">From Steam reviews to design evidence</title>
-<desc id="desc">929,738 rows yielded 838,910 distinct reviews within games. The first v0.5 wave examined 44,594 passages and added 2,502 notes.</desc>
+<desc id="desc">1,092,860 rows yielded 981,295 distinct reviews within games. The two queues contain 485,324 passages. The first wave examined 44,594 passages from the original pages and added 2,502 notes.</desc>
 <rect width="960" height="866" rx="20" fill="#f7f7f0"/>
 <path d="M20 0H940Q960 0 960 20V234H0V20Q0 0 20 0Z" fill="#10373a"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="32" y="42" text-anchor="start" font-size="29" font-weight="700" fill="#ffffff">From Steam reviews to design evidence</text>
 <text x="925" y="40" text-anchor="end" font-size="16" font-weight="700" fill="#a9ead7">FUNATLAS   /   v0.5</text>
-<text x="32" y="104" text-anchor="start" font-size="46" font-weight="700" fill="#ffffff">929,738</text>
+<text x="32" y="104" text-anchor="start" font-size="38" font-weight="700" fill="#ffffff">1,092,860</text>
 <text x="32" y="134" text-anchor="start" font-size="19" font-weight="400" fill="#a9ead7">Review rows received</text>
 <path d="M267 98h55m-10 -10 10 10-10 10" stroke="#a9ead7" stroke-width="3" fill="none"/>
-<text x="354" y="104" text-anchor="start" font-size="46" font-weight="700" fill="#ffdb88">838,910</text>
+<text x="354" y="104" text-anchor="start" font-size="46" font-weight="700" fill="#ffdb88">981,295</text>
 <text x="354" y="134" text-anchor="start" font-size="19" font-weight="400" fill="#a9ead7">Distinct texts within games</text>
-<text x="926" y="88" text-anchor="end" font-size="19" font-weight="600" fill="#ffffff">89,171 overlaps removed</text>
-<text x="926" y="118" text-anchor="end" font-size="18" font-weight="400" fill="#a9ead7">1,657 invalid rows removed</text>
-<rect x="32" y="161" width="581" height="14" rx="4" fill="#a9ead7"/>
-<rect x="617" y="161" width="311" height="14" rx="4" fill="#ffdb88"/>
+<text x="926" y="88" text-anchor="end" font-size="19" font-weight="600" fill="#ffffff">109,466 overlaps removed</text>
+<text x="926" y="118" text-anchor="end" font-size="18" font-weight="400" fill="#a9ead7">2,099 invalid rows removed</text>
+<rect x="32" y="161" width="496" height="14" rx="4" fill="#a9ead7"/>
+<rect x="532" y="161" width="396" height="14" rx="4" fill="#ffdb88"/>
 <text x="32" y="207" text-anchor="start" font-size="19" font-weight="600" fill="#ffffff">545,678 in the original capture</text>
-<text x="925" y="207" text-anchor="end" font-size="19" font-weight="600" fill="#ffdb88">+293,232 historical reviews collected</text>
+<text x="925" y="207" text-anchor="end" font-size="19" font-weight="600" fill="#ffdb88">+435,617 historical reviews collected</text>
 <rect x="0" y="234" width="960" height="78" rx="0" fill="#d5efe2"/>
-<text x="32" y="267" text-anchor="start" font-size="20" font-weight="700" fill="#10373a">545,678 original texts</text>
-<text x="349" y="267" text-anchor="start" font-size="20" font-weight="700" fill="#10373a">252,836 queued</text>
-<text x="666" y="267" text-anchor="start" font-size="20" font-weight="700" fill="#10373a">78,688 in wave one</text>
-<text x="32" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">Distinct texts per game</text>
-<text x="349" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">One passage per review</text>
-<text x="666" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">Including prior studies</text>
-<path d="M309 268h19m-7 -7 7 7-7 7" stroke="#187364" stroke-width="2.5" fill="none"/>
-<path d="M626 268h19m-7 -7 7 7-7 7" stroke="#187364" stroke-width="2.5" fill="none"/>
+<text x="32" y="267" text-anchor="start" font-size="22" font-weight="700" fill="#10373a">252,836 original</text>
+<text x="339" y="267" text-anchor="start" font-size="22" font-weight="700" fill="#10373a">232,488 historical</text>
+<text x="667" y="267" text-anchor="start" font-size="22" font-weight="700" fill="#10373a">485,324 queued</text>
+<text x="32" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">Includes the first wave</text>
+<text x="339" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">From 1,959 games</text>
+<text x="667" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">One passage per review</text>
+<text x="282" y="279" text-anchor="start" font-size="30" font-weight="700" fill="#187364">+</text>
+<text x="608" y="279" text-anchor="start" font-size="30" font-weight="700" fill="#187364">=</text>
 <g transform="translate(0 78)">
-<text x="32" y="278" text-anchor="start" font-size="26" font-weight="700" fill="#10373a">First review wave</text>
+<text x="32" y="278" text-anchor="start" font-size="25" font-weight="700" fill="#10373a">First wave · original queue</text>
 <text x="925" y="277" text-anchor="end" font-size="18" font-weight="400" fill="#446465">Each count is a subset of the preceding row</text>
 <text x="32" y="313" text-anchor="start" font-size="14" font-weight="700" fill="#446465">PASSAGES</text>
 <text x="305" y="313" text-anchor="end" font-size="14" font-weight="700" fill="#446465">COUNT</text>

@@ -66,6 +66,8 @@ def test_processing_chart_matches_the_release_and_archive(data):
     assert flow["archive"]["previous_captured"] >= flow["queued"] >= flow["frame"]
     for n in (
         flow["queued"],
+        flow["combined"],
+        flow["archive"]["eligible"],
         flow["frame"] - flow["drawn"] - flow["seen"],
         flow["draft"] - flow["reread"],
         flow["reread"] - flow["scope"],
@@ -73,6 +75,20 @@ def test_processing_chart_matches_the_release_and_archive(data):
         assert any(f"{n:,}" in label for label in labels)
     assert "docs/v05/review-pipeline.svg" in Path("README.md").read_text()
     assert "docs/v05/publication.svg" in Path("README.md").read_text()
+
+
+def test_collection_keeps_the_archive_and_published_input_distinct():
+    flow = overview.pipeline_figure.measures()
+    total = flow["archive"]
+    assert flow["combined"] == sum(r["eligible"] for r in flow["groups"].values()) + flow["queued"]
+    before = "\n".join(overview.collection(flow, total["previous_captured"]))
+    after = "\n".join(overview.collection(flow, total["cumulative_captured"]))
+    assert "original" in before and "No observation" in before
+    assert "both sets" in after and "No observation" not in after
+    for values in flow["groups"].values():
+        assert f"{values['added']:,}" in before
+    with pytest.raises(ValueError, match="Unknown release input"):
+        overview.collection(flow, total["previous_captured"] + 1)
 
 
 def test_lookup_matches_every_source_and_both_new_review_audit_statuses(data):

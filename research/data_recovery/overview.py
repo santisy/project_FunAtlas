@@ -249,6 +249,53 @@ def svg(data):
     return "\n".join([*items, "</g>", "</svg>", ""])
 
 
+def collection(flow, captured):
+    """Explain which part of the archive contributed to the release."""
+    t = flow["archive"]
+    check(
+        captured in (t["previous_captured"], t["cumulative_captured"]),
+        "Unknown release input",
+    )
+    reach = (
+        "The installed edition draws from both sets of pages."
+        if captured == t["cumulative_captured"]
+        else f"The installed edition still draws from the original {captured:,} texts. "
+        "No observation from the additional pages is included yet."
+    )
+    median = (
+        f"stayed at {t['median_cumulative']:g}"
+        if t["median_previous"] == t["median_cumulative"]
+        else f"rose from {t['median_previous']:g} to {t['median_cumulative']:g}"
+    )
+    rows = []
+    for tag, label in (*LABEL.items(), (None, "**All games**")):
+        r = flow["groups"][tag] if tag else t
+        rows.append(
+            f"| {label} | {r['previous_captured']:,} | {r['added']:,} | "
+            f"{r['cumulative_captured']:,} | {r['gaining_games']:,} | {r['eligible']:,} |"
+        )
+    return [
+        "## Where did the additional reviews come from?",
+        "",
+        f"We followed {t['streams']:,} game and language pairs across {t['pages']:,} older Steam pages. "
+        f"The [archive](data/capture-depth.tsv) gained **{t['added']:,} distinct texts** "
+        f"({t['added'] / t['previous_captured']:.1%}) across {t['gaining_games']:,} games. "
+        f"The median across all {t['games']:,} games {median} texts. {reach}",
+        "",
+        "| Group | Original texts | Added texts | Combined texts | Games gaining texts | Added to screening |",
+        "| --- | ---: | ---: | ---: | ---: | ---: |",
+        *rows,
+        "",
+        f"The [original queue](data/screen-depth-method.md) supplied {flow['queued']:,} passages. "
+        f"The [historical queue](data/older-queue.tsv) adds {t['eligible']:,} from {t['eligible_games']:,} "
+        f"games for **{flow['combined']:,} total**. A queued passage is eligible for screening. "
+        "A review must also pass extraction, source checks and the applicable audit before a note "
+        "appears in search. The [counting method](data/capture-depth-method.md) explains why an "
+        "edited review or a duplicate across games can count in the archive and miss the queue.",
+        "",
+    ]
+
+
 def render(data):
     t, s = data["total"], data["stats"]
     stages = data["phases"]
@@ -292,7 +339,7 @@ def render(data):
         "",
         "![Processing and release counts for player reviews and developer announcements](publication.svg)",
         "",
-        "| Source | Collected | Previous index | Added | Current index |",
+        "| Source | Input to this edition | Previous index | Added | Current index |",
         "| --- | ---: | ---: | ---: | ---: |",
         f"| [Steam reviews](data/capture-depth-method.md) | {t['captured']:,} texts | {t['previous']:,} | {t['added']:,} | **{t['reviews']:,}** |",
         f"| [Steam announcements](data/news-changes.md) | 100,022 items | {data['earlier_news']:,} | {added_news:,} | **{s['changes']:,}** |",
@@ -307,6 +354,7 @@ def render(data):
         f"The index also has {s['studies']} early research plans, excluded from every record count above. "
         "The public package contains attributed paraphrases, digests and locators. Source bodies remain private.",
         "",
+        *collection(flow, t["captured"]),
         "## How much did the new review process keep?",
         "",
         "![Steam collection and the first v0.5 processing wave](review-pipeline.svg)",
@@ -456,9 +504,11 @@ def readme(text, data):
         f"The first wave examined {flow['drawn']:,} passages and published {flow['released']:,} review notes.]"
         "(docs/v05/review-pipeline.svg)](docs/v05/overview.md#how-much-did-the-new-review-process-keep)"
         "\n\n"
-        f"**Collection checkpoint.** The [reconciled count]({pipeline_figure.CAPTURE}) includes "
-        f"{capture['streams']:,} of 2,650 historical game and language pairs. The installed edition draws on "
-        f"{t['captured']:,} distinct reviews. [See the audit and the six game groups.](#whats-in-the-data)"
+        f"**{flow['combined']:,} passages eligible for screening.** "
+        f"[Older Steam pages](docs/v05/overview.md#where-did-the-additional-reviews-come-from) "
+        f"added {capture['eligible']:,} of them across {capture['eligible_games']:,} games. "
+        f"The installed edition draws from {t['captured']:,} distinct review texts. "
+        "[See what made it into search.](#whats-in-the-data)"
     )
     details = [
         f"The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **{t['reviews']:,} Steam review notes** "

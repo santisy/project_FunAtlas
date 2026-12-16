@@ -7,11 +7,11 @@ from pathlib import Path
 
 from research.label_recovery.panel import check
 
-from . import expansion, inventory, public_edition, supplement
+from . import edition, expansion, inventory, older_queue, public_edition, supplement
 from .claim_report import AUDITS
 
 ROOT = Path("docs/v05")
-CAPTURE = ROOT / "data/capture-progress.json"
+CAPTURE = ROOT / "data/capture-depth.json"
 CHART = ROOT / "review-pipeline.svg"
 WAVE = (*public_edition.PANELS, "reach", "remainder")
 
@@ -23,6 +23,23 @@ def read(path):
 def measures():
     archive = read(CAPTURE)
     total = archive["total"]
+    titles, _ = edition.capture(True)
+    counts = Counter()
+    for title in titles:
+        counts[title["genre"]] += title["captured_docs"]
+    older = read(older_queue.PUBLIC)
+    check(
+        older == read(inventory.OLDER_MANIFEST)["queues"]["older"]
+        and older["eligible"] == total["eligible"]
+        and older["games"] == total["eligible_games"]
+        and archive["by_genre"].keys() == counts.keys()
+        and all(
+            r["cumulative_captured"] == counts[genre] == r["previous_captured"] + r["added"]
+            and r["eligible"] == older["reasons"][genre]["eligible"] <= r["added"]
+            for genre, r in archive["by_genre"].items()
+        ),
+        "Historical review queues disagree",
+    )
     check(
         total["cumulative_received"] - total["cumulative_invalid"] - total["cumulative_overlap"]
         == total["cumulative_captured"]
@@ -30,7 +47,14 @@ def measures():
         and archive["through"] == total["streams"]
         and all(
             sum(r[k] for r in archive["by_genre"].values()) == total[k]
-            for k in ("added", "streams", "cumulative_captured", "cumulative_received")
+            for k in (
+                "previous_captured",
+                "added",
+                "eligible",
+                "streams",
+                "cumulative_captured",
+                "cumulative_received",
+            )
         ),
         "Capture counts disagree",
     )
@@ -77,7 +101,9 @@ def measures():
     )
     return dict(
         archive=total,
+        groups=archive["by_genre"],
         queued=queued,
+        combined=queued + total["eligible"],
         frame=routes.total(),
         seen=seen,
         drawn=drawn,
@@ -104,7 +130,7 @@ def svg(d):
     items = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="866" viewBox="0 0 960 866" role="img" aria-labelledby="title desc">',
         '<title id="title">From Steam reviews to design evidence</title>',
-        f'<desc id="desc">{raw:,} rows yielded {unique:,} distinct reviews within games. The first v0.5 wave examined {d["drawn"]:,} passages and added {d["released"]:,} notes.</desc>',
+        f'<desc id="desc">{raw:,} rows yielded {unique:,} distinct reviews within games. The two queues contain {d["combined"]:,} passages. The first wave examined {d["drawn"]:,} passages from the original pages and added {d["released"]:,} notes.</desc>',
         '<rect width="960" height="866" rx="20" fill="#f7f7f0"/>',
         '<path d="M20 0H940Q960 0 960 20V234H0V20Q0 0 20 0Z" fill="#10373a"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
@@ -125,7 +151,7 @@ def svg(d):
     items.append(
         '<path d="M267 98h55m-10 -10 10 10-10 10" stroke="#a9ead7" stroke-width="3" fill="none"/>'
     )
-    text(354, 104, f"{unique:,}", 46, "#ffdb88", 700)
+    text(354, 104, f"{unique:,}", 38 if unique >= 1_000_000 else 46, "#ffdb88", 700)
     text(354, 134, "Distinct texts within games", 19, mint)
     text(926, 88, f"{t['cumulative_overlap']:,} overlaps removed", 19, white, 600, "end")
     text(926, 118, f"{t['cumulative_invalid']:,} invalid rows removed", 18, mint, 400, "end")
@@ -135,18 +161,16 @@ def svg(d):
     text(32, 207, f"{old:,} in the original capture", 19, white, 600)
     text(925, 207, f"+{extra:,} historical reviews collected", 19, "#ffdb88", 600, "end")
     rect(0, 234, 960, 78, "#d5efe2", 0)
-    text(32, 267, f"{old:,} original texts", 20, ink, 700)
-    text(349, 267, f"{d['queued']:,} queued", 20, ink, 700)
-    text(666, 267, f"{d['frame']:,} in wave one", 20, ink, 700)
-    text(32, 294, "Distinct texts per game", 17, grey)
-    text(349, 294, "One passage per review", 17, grey)
-    text(666, 294, "Including prior studies", 17, grey)
-    for x in (309, 626):
-        items.append(
-            f'<path d="M{x} 268h19m-7 -7 7 7-7 7" stroke="#187364" stroke-width="2.5" fill="none"/>'
-        )
+    text(32, 267, f"{d['queued']:,} original", 22, ink, 700)
+    text(339, 267, f"{t['eligible']:,} historical", 22, ink, 700)
+    text(667, 267, f"{d['combined']:,} queued", 22, ink, 700)
+    text(32, 294, "Includes the first wave", 17, grey)
+    text(339, 294, f"From {t['eligible_games']:,} games", 17, grey)
+    text(667, 294, "One passage per review", 17, grey)
+    text(282, 279, "+", 30, "#187364", 700)
+    text(608, 279, "=", 30, "#187364", 700)
     items.append('<g transform="translate(0 78)">')
-    text(32, 278, "First review wave", 26, ink, 700)
+    text(32, 278, "First wave · original queue", 25, ink, 700)
     text(925, 277, "Each count is a subset of the preceding row", 18, grey, 400, "end")
     text(32, 313, "PASSAGES", 14, grey, 700)
     text(305, 313, "COUNT", 14, grey, 700, "end")

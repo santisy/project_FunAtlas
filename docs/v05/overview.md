@@ -10,7 +10,7 @@
 
 ![Processing and release counts for player reviews and developer announcements](publication.svg)
 
-| Source | Collected | Previous index | Added | Current index |
+| Source | Input to this edition | Previous index | Added | Current index |
 | --- | ---: | ---: | ---: | ---: |
 | [Steam reviews](data/capture-depth-method.md) | 545,678 texts | 13,848 | 2,517 | **16,365** |
 | [Steam announcements](data/news-changes.md) | 100,022 items | 973 | 1,373 | **2,346** |
@@ -23,11 +23,27 @@ The [announcement recheck](data/news-recheck.md) recovered 427 of the 621 propos
 
 The input column counts distinct review texts within a game, individual news items, posts or articles. An article can supply several rules. Coverage and publication counts cannot be added across units. The index also has 19 early research plans, excluded from every record count above. The public package contains attributed paraphrases, digests and locators. Source bodies remain private.
 
+## Where did the additional reviews come from?
+
+We followed 2,650 game and language pairs across 5,796 older Steam pages. The [archive](data/capture-depth.tsv) gained **435,617 distinct texts** (79.8%) across 1,988 games. The median across all 7,300 games stayed at 32 texts. The installed edition still draws from the original 545,678 texts. No observation from the additional pages is included yet.
+
+| Group | Original texts | Added texts | Combined texts | Games gaining texts | Added to screening |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Deckbuilding | 108,040 | 49,979 | 158,019 | 248 | 25,374 |
+| Puzzles | 127,878 | 126,381 | 254,259 | 525 | 70,156 |
+| Management | 96,838 | 99,349 | 196,187 | 412 | 56,259 |
+| Idle | 106,375 | 94,726 | 201,101 | 443 | 49,274 |
+| Arcade | 68,614 | 46,644 | 115,258 | 250 | 21,873 |
+| Tabletop | 37,933 | 18,538 | 56,471 | 110 | 9,552 |
+| **All games** | 545,678 | 435,617 | 981,295 | 1,988 | 232,488 |
+
+The [original queue](data/screen-depth-method.md) supplied 252,836 passages. The [historical queue](data/older-queue.tsv) adds 232,488 from 1,959 games for **485,324 total**. A queued passage is eligible for screening. A review must also pass extraction, source checks and the applicable audit before a note appears in search. The [counting method](data/capture-depth-method.md) explains why an edited review or a duplicate across games can count in the archive and miss the queue.
+
 ## How much did the new review process keep?
 
 ![Steam collection and the first v0.5 processing wave](review-pipeline.svg)
 
-The [capture ledger](data/capture-progress.json) counts collection separately from release. The [first queue](data/screen-depth-method.md) drew 252,836 passages from 545,678 distinct reviews. Each came from a different document. Of 78,688 candidates in wave one, 9,402 were reserved for earlier studies and 24,692 stayed outside this draw. Flash received 44,594 passages. It abstained on 9,893 and returned 8,714 unusable drafts. The remaining 25,987 entered source checks. The first checks and second Decision score left 5,537 for another reading. Of 3,723 reaching the scope check, 2,568 passed. The final blind audits withheld 66, leaving 2,502 new observations. [Why we changed the second classifier](data/index-ablation.md) · [Where player actions were lost](data/player-actions.md)
+The [capture ledger](data/capture-depth.json) counts collection separately from release. The [first queue](data/screen-depth-method.md) drew 252,836 passages from 545,678 distinct reviews. Each came from a different document. Of 78,688 candidates in wave one, 9,402 were reserved for earlier studies and 24,692 stayed outside this draw. Flash received 44,594 passages. It abstained on 9,893 and returned 8,714 unusable drafts. The remaining 25,987 entered source checks. The first checks and second Decision score left 5,537 for another reading. Of 3,723 reaching the scope check, 2,568 passed. The final blind audits withheld 66, leaving 2,502 new observations. [Why we changed the second classifier](data/index-ablation.md) · [Where player actions were lost](data/player-actions.md)
 
 The [earlier study](data/review-loss.md) used 113,151 sampled passages and two updates. The new production batches examined **52,952 review passages**, including 1,334 diagnostic controls. 2,787 proposals survived the model checks. The release added **2,517** after the blind audits and duplicate checks. Some passages come from reviews sampled in the earlier study. Never add these two draw sizes to estimate unique coverage.
 
