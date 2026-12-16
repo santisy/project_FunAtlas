@@ -3,9 +3,12 @@
 import re
 from collections import Counter
 from decimal import Decimal
+from functools import cache
 from pathlib import Path
+from types import MappingProxyType
 
 from funatlas.flash import payload, request_digest
+from funatlas.studio.depth import current_pack
 from funatlas.studio.updates import decode as decode_update
 from research.label_recovery.panel import check
 from scripts.studio.field.decision_ledger import decode
@@ -53,6 +56,27 @@ def sha(value):
     return isinstance(value, str) and re.fullmatch("[0-9a-f]{64}", value) is not None
 
 
+@cache
+def named_games():
+    """The first 40 games retain their original keys in every later field edition."""
+    return MappingProxyType({app: game.key for app, game in current_pack().games.items()})
+
+
+def bound_review(item):
+    source, note = item.source, item.note
+    game = named_games().get(item.app, f"g{item.app}")
+    return (
+        source.game == game
+        and source.channel == "review"
+        and source.sha256 == note.digest
+        and source.key == note.source == f"{game}-r{note.digest[:14]}"
+        and note.key == f"{source.key}-{note.span.sha256[:10]}"
+        and note.experience is not None
+        and not note.experience.condition
+        and not note.experience.response
+    )
+
+
 def cohort(stage, seal):
     """Recover the original stage alone, even when serving a later edition of the pack."""
     grades, proof = link_stage.identity(stage, seal["release"])
@@ -87,14 +111,7 @@ def cohort(stage, seal):
         for item in delta.observations:
             note = item.note
             uid = link_stage.mask(stage, note.key)
-            check(
-                uid not in members
-                and item.source.game == f"g{item.app}"
-                and note.source == f"g{item.app}-r{note.digest[:14]}"
-                and not note.experience.condition
-                and not note.experience.response,
-                "Repeated or unbound review",
-            )
+            check(uid not in members and bound_review(item), "Repeated or unbound review")
             members[uid] = item
     check(
         parent == meta["child"]

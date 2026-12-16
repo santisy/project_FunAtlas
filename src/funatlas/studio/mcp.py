@@ -150,7 +150,7 @@ def register_local_tools[T](mcp: MCPServer[T], lib: Library, *, current: bool = 
         def inspect_snapshot(
             edition: Digest, keys: Annotated[list[Key], Field(min_length=1, max_length=8)]
         ) -> release.Inspection:
-            """Copy edition and 1 to 8 distinct keys from search. Trace source links, dates, digests, byte ranges and the audit status of each snapshot addition."""
+            """Copy edition and 1 to 8 distinct keys from search. Trace source links, dates, digests, byte ranges and audit status. When available, highlights pair a cue with the result described in that same review."""
             return release.inspect(lib, edition, keys)
     else:
 

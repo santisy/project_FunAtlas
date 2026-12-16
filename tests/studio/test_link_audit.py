@@ -31,6 +31,23 @@ def read(path):
     return link_audit.index_report.read_json(path)
 
 
+def test_original_app_bindings_survive_field_expansion():
+    # The registered trial and v0.3 extension both predate numeric game keys.
+    raw = (supplement.DEST / "remainder" / "update-001.json").read_bytes()
+    entries = updates.decode(raw).observations
+    assert len(entries) == 1443
+    assert all(link_audit.bound_review(item) for item in entries)
+    legacy = [r for r in entries if r.source.game != f"g{r.app}"]
+    assert len(legacy) == 43
+    assert {"ring", "battles"} <= {r.source.game for r in legacy}
+    row = next(r for r in legacy if r.source.game == "battles")
+    assert not link_audit.bound_review(row.model_copy(update={"app": 998740}))
+    fake = row.source.model_copy(update={"game": f"g{row.app}"})
+    assert not link_audit.bound_review(row.model_copy(update={"source": fake}))
+    note = row.note.model_copy(update={"digest": "8" * 64})
+    assert not link_audit.bound_review(row.model_copy(update={"note": note}))
+
+
 def setup(tmp_path, monkeypatch, approvals=4, vetoes=2):
     """Use real historical deltas and the frozen deal. Stub the qualification and provider."""
     monkeypatch.setattr(link_stage, "AUDITS", tmp_path / "audits")

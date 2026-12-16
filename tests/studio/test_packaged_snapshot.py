@@ -14,7 +14,7 @@ from psycopg import sql
 
 from funatlas.config import Settings
 from funatlas.db import database
-from funatlas.studio import cli, release, snapshot
+from funatlas.studio import cli, interactions, release, snapshot
 from funatlas.studio.design_mcp import server
 from funatlas.studio.fieldwork import expanded_pack
 from funatlas.studio.updates import initial
@@ -209,6 +209,37 @@ def test_private_feedback_does_not_erase_the_audit_status(restored, field):
     asyncio.run(check())
 
 
+def test_inspection_exposes_only_the_requested_source_local_highlights(restored):
+    hints = interactions.load(restored.pack)
+    assert hints and set(hints) <= restored.grades.keys()
+    k = next(k for k, pair in hints.items() if pair.type == "feeling")
+    other = next(iter(restored.pack.changes))
+    lib = release.SnapshotLibrary(
+        restored.pack, "a" * 64, None, None, grades=restored.grades, highlights=hints
+    )
+    assert not release.inspect(lib, lib.edition, [other]).highlights
+    hint = hints[k]
+    assert hint.cue in hint.statement and hint.result in hint.statement
+    assert hint.statement == restored.pack.notes[k].statement
+    assert hint.limit == restored.pack.notes[k].limit
+    changed = replace(lib, highlights={k: hint.model_copy(update={"statement": "Changed"})})
+    with pytest.raises(ValueError, match="source note"):
+        release.inspect(changed, lib.edition, [k])
+
+    async def check():
+        async with Client(server(lib, None)) as client:
+            result = await client.call_tool(
+                "inspect_evidence", {"edition": lib.edition, "keys": [k, other]}
+            )
+            assert not result.is_error
+            data = result.structured_content
+            assert data["highlights"] == {k: hint.model_dump(mode="json")}
+            assert len(data["records"]) == 2
+            assert "one source" in data["guidance"]
+
+    asyncio.run(check())
+
+
 @pytest.mark.db
 def test_lexical_install_pins_only_the_snapshot_schema(restored, monkeypatch):
     settings = Settings(schema="fa_release_" + uuid4().hex)
@@ -221,6 +252,7 @@ def test_lexical_install_pins_only_the_snapshot_schema(restored, monkeypatch):
             assert cli.install(settings, lexical=True, snapshot=True)["existing"]
             with release.open_snapshot(settings) as lib, lib.read() as conn:
                 assert lib.pack.revision == restored.manifest.revision
+                assert lib.highlights == interactions.load(restored.pack)
                 assert conn.execute("SELECT current_schema() AS s").fetchone()["s"] == target.schema
                 assert (
                     conn.execute("SHOW transaction_read_only").fetchone()["transaction_read_only"]

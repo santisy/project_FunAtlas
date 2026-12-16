@@ -20,7 +20,7 @@ from .updates import HISTORY_START, Window, _check_row
 BUNDLE = PACKAGE / "data/v05_links"
 FILENAME = "links.json"
 # Set only after reviewing a complete projection in a separate staging folder.
-BUNDLE_SHA256: str | None = None
+BUNDLE_SHA256: str | None = "7e3361aec264ca0c4e5f87e7b8557d9e3ea1ff528c654c5d1a18e26e7503db20"
 MAX_BYTES = 24 << 20
 Kind = Literal["system", "behavior", "feeling"]
 Bounds = tuple[int, int]
@@ -139,7 +139,7 @@ def _expand(pack: Pack, bundle: Bundle) -> dict[str, Hint]:
     return hints
 
 
-def _payload(folder: Path) -> bytes:
+def _payload(folder: Path, *, packaged: bool) -> bytes:
     """Open only the regular file in the checked directory, without following links."""
     directory = os.open(folder, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
     try:
@@ -152,7 +152,14 @@ def _payload(folder: Path) -> bytes:
         fd = os.open(FILENAME, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=directory)
         with os.fdopen(fd, "rb") as stream:
             info = os.fstat(fd)
-            if not stat.S_ISREG(info.st_mode) or info.st_nlink != 1:
+            # Installers may hard-link wheel files to a package cache. For that
+            # read-only path we require the compiled digest before decoding.
+            # Operator staging files must still have a single directory entry.
+            if (
+                not stat.S_ISREG(info.st_mode)
+                or info.st_nlink < 1
+                or (not packaged and info.st_nlink != 1)
+            ):
                 raise ValueError("Invalid interaction file")
             if info.st_size > MAX_BYTES:
                 raise ValueError("Oversized interactions")
@@ -169,13 +176,14 @@ def load(pack: Pack, folder: Path | None = None, *, pin: str | None = None) -> d
     folder = BUNDLE if folder is None else folder
     try:
         resolved = folder.resolve()
-        if resolved == BUNDLE.resolve():
+        packaged = resolved == BUNDLE.resolve()
+        if packaged:
             if BUNDLE_SHA256 is None or (pin is not None and pin != BUNDLE_SHA256):
                 raise ValueError("Interactions are not pinned for this release")
             pin = BUNDLE_SHA256
         if not pin or folder.absolute() != resolved:
             raise ValueError("Expected a pinned interaction directory without links or traversal")
-        raw = _payload(folder)
+        raw = _payload(folder, packaged=packaged)
     except (OSError, RuntimeError):
         raise ValueError("Cannot read interaction bundle") from None
     if sha256(raw).hexdigest() != pin:

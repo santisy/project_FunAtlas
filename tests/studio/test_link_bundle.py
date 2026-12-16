@@ -218,6 +218,24 @@ def test_packaged_pin_is_required_and_cannot_be_overridden(tmp_path, release, mo
         interactions.load(release.pack, pin="0" * 64)
 
 
+def test_installer_hardlink_requires_the_packaged_digest(tmp_path, release, monkeypatch):
+    folder = tmp_path / "wheel"
+    report = stage(folder)
+    cached = tmp_path / "cache-copy"
+    cached.hardlink_to(folder / interactions.FILENAME)
+    assert cached.stat().st_nlink == 2
+    with pytest.raises(ValueError, match="Invalid interaction file"):
+        interactions.load(release.pack, folder, pin=report["sha256"])
+    monkeypatch.setattr(interactions, "BUNDLE", folder)
+    monkeypatch.setattr(interactions, "BUNDLE_SHA256", report["sha256"])
+    assert len(interactions.load(release.pack)) == 3
+    with pytest.raises(ValueError, match="Unexpected file"):
+        stage(folder)
+    cached.write_bytes(cached.read_bytes() + b" ")
+    with pytest.raises(ValueError, match="digest mismatch"):
+        interactions.load(release.pack)
+
+
 @pytest.mark.parametrize(
     "case", ["key", "statement_sha256", "document", "passage", "review", "extra"]
 )

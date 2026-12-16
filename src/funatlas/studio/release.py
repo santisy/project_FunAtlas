@@ -3,14 +3,14 @@
 import os
 from collections.abc import Iterator
 from contextlib import contextmanager
-from dataclasses import dataclass, replace
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 from ..config import Settings
 from ..db import database
 from ..embedding import Encoder
 from ..encoder_assets import MODEL_REV
-from . import discovery, service, snapshot, updates
+from . import discovery, interactions, service, snapshot, updates
 from .pack import Pack
 from .sources import Key
 
@@ -18,15 +18,26 @@ from .sources import Key
 @dataclass(frozen=True, kw_only=True)
 class SnapshotLibrary(service.Library):
     grades: dict[str, snapshot.Grade]
+    highlights: dict[str, interactions.Hint] = field(default_factory=dict)
 
 
 class Inspection(discovery.Inspection):
     snapshot_checks: dict[Key, snapshot.Grade]
+    highlights: dict[Key, interactions.Hint]
 
 
 def inspect(lib: SnapshotLibrary, edition: str, keys: list[str]) -> Inspection:
     result = discovery.inspect(lib, edition, keys)
     checks = {k: lib.grades[k] for k in keys if k in lib.grades}
+    highlights = {k: lib.highlights[k] for k in keys if k in lib.highlights}
+    for key, hint in highlights.items():
+        note = lib.pack.notes.get(key)
+        if note is None or (key, note.statement, note.limit) != (
+            hint.key,
+            hint.statement,
+            hint.limit,
+        ):
+            raise ValueError("Interaction no longer matches its source note")
     guidance = result.guidance
     if checks:
         guidance += (
@@ -35,8 +46,18 @@ def inspect(lib: SnapshotLibrary, edition: str, keys: list[str]) -> Inspection:
             " this record was outside the sample. Earlier identifies the two v0.4 review updates."
             " These labels do not indicate human verification."
         )
+    if highlights:
+        guidance += (
+            " Each highlight points to two phrases in one review note. System describes a"
+            " reported game effect, behavior a reported action and feeling an expressed reaction."
+            " Use the complete statement and its limit. Each key still counts as one source."
+        )
     return Inspection(
-        edition=edition, records=result.records, guidance=guidance, snapshot_checks=checks
+        edition=edition,
+        records=result.records,
+        guidance=guidance,
+        snapshot_checks=checks,
+        highlights=highlights,
     )
 
 
@@ -54,8 +75,8 @@ def isolated(settings: Settings) -> Settings:
     return replace(settings, schema=settings.schema + "_v05")
 
 
-def active() -> snapshot.Snapshot:
-    bundle = snapshot.load()
+def active(bundle: snapshot.Snapshot | None = None) -> snapshot.Snapshot:
+    bundle = bundle or snapshot.load()
     path = os.environ.get("FUNATLAS_UPDATE")
     if not path:
         return bundle
@@ -68,10 +89,15 @@ def snapshot_pack() -> Pack:
 
 @contextmanager
 def open_snapshot(settings: Settings) -> Iterator[SnapshotLibrary]:
-    selected = active()
+    # Bind highlights to the pinned base. A later operator update only appends observations.
+    base = snapshot.load()
+    highlights = interactions.load(base.pack)
+    selected = active(base)
     pack = selected.pack
     with database(isolated(settings), max_size=3, read_only=True) as pool:
         with pool.connection() as conn:
             edition, model = service.pin(conn, pack)
         encoder = Encoder(settings.cache) if model == MODEL_REV else None
-        yield SnapshotLibrary(pack, edition, encoder, pool, grades=selected.grades)
+        yield SnapshotLibrary(
+            pack, edition, encoder, pool, grades=selected.grades, highlights=highlights
+        )
