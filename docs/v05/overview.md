@@ -1,6 +1,6 @@
 # What the optional v0.5 edition contains
 
-**19,672 searchable records across 7,300 catalog games.** The [review edition](../../eval/v05/editions/coverage.json) and [change supplement](../../eval/v05/changes/confirmation/manifest.json) add 2,502 Steam review notes and 946 historical changes to [v0.4 with both review updates](../v04/updates.md#use-the-two-historical-updates). The cutoff stays at 2026-12-15 UTC. The [install guide](snapshot.md) covers local use and verification.
+**20,099 searchable records across 7,300 catalog games.** The [review edition](../../eval/v05/editions/coverage.json) and [change supplement](../../eval/v05/changes/recheck/manifest.json) add 2,502 Steam review notes and 1,373 historical changes to [v0.4 with both review updates](../v04/updates.md#use-the-two-historical-updates). The cutoff stays at 2026-12-15 UTC. The [install guide](snapshot.md) covers local use and verification.
 
 [How we judge a review](data-methods.md) · [How to verify the counts](#verify-the-numbers)
 
@@ -13,11 +13,13 @@
 | Source | Collected | Previous index | Added | Current index |
 | --- | ---: | ---: | ---: | ---: |
 | [Steam reviews](data/capture-depth-method.md) | 545,678 texts | 13,848 | 2,502 | **16,350** |
-| [Steam announcements](data/news-changes.md) | 100,022 items | 973 | 946 | **1,919** |
+| [Steam announcements](data/news-changes.md) | 100,022 items | 973 | 1,373 | **2,346** |
 | [Public discussions](../v04/community.md) | 2,740 posts | 205 | 0 | 205 |
 | [Wikipedia](../v04/wiki.md) | 266 articles | 481 | 0 | 481 |
 | [Store descriptions](../v02/data.md) | Earlier study | 717 | 0 | 717 |
-| **Total** | | **16,224** | **3,448** | **19,672** |
+| **Total** | | **16,224** | **3,875** | **20,099** |
+
+The [announcement recheck](data/news-recheck.md) recovered 427 of the 621 proposals with incomplete forms in the original draw. The chart includes 540 additional model approvals. All four AI readers had to endorse each recovered record. The input count stays unchanged.
 
 The input column counts distinct review texts within a game, individual news items, posts or articles. An article can supply several rules. Coverage and publication counts cannot be added across units. The index also has 19 early research plans, excluded from every record count above. The public package contains attributed paraphrases, digests and locators. Source bodies remain private.
 
@@ -25,7 +27,7 @@ The input column counts distinct review texts within a game, individual news ite
 
 ![Steam collection and the first v0.5 processing wave](review-pipeline.svg)
 
-The [capture checkpoint](data/capture-progress.json) records collection separately from release. The first wave drew from the original 545,678 distinct reviews. Of 78,688 candidates, 9,402 were reserved for earlier studies and 24,692 stayed outside this draw. Flash received 44,594 passages. It abstained on 9,893 and returned 8,714 unusable drafts. The remaining 25,987 entered source checks. The first checks and second Decision score left 5,537 for another reading. Of 3,723 reaching the scope check, 2,568 passed. The final blind audits withheld 66, leaving 2,502 new observations. [Why we changed the second classifier](data/index-ablation.md) · [Where player actions were lost](data/player-actions.md)
+The [capture ledger](data/capture-progress.json) counts collection separately from release. The [first queue](data/screen-depth-method.md) drew 252,836 passages from 545,678 distinct reviews. Each came from a different document. Of 78,688 candidates in wave one, 9,402 were reserved for earlier studies and 24,692 stayed outside this draw. Flash received 44,594 passages. It abstained on 9,893 and returned 8,714 unusable drafts. The remaining 25,987 entered source checks. The first checks and second Decision score left 5,537 for another reading. Of 3,723 reaching the scope check, 2,568 passed. The final blind audits withheld 66, leaving 2,502 new observations. [Why we changed the second classifier](data/index-ablation.md) · [Where player actions were lost](data/player-actions.md)
 
 The [earlier study](data/review-loss.md) used 113,151 sampled passages and two updates. The new production batches examined **44,594 review passages**, including 1,334 diagnostic controls. 2,568 proposals survived the model checks. The release added **2,502** after the blind audits and duplicate checks. Some passages come from reviews sampled in the earlier study. Never add these two draw sizes to estimate unique coverage.
 
@@ -67,10 +69,12 @@ Run from the complete checkout with dependencies installed. These commands use t
 
 ```sh
 python -m research.data_recovery.edition coverage --table /tmp/funatlas-coverage.tsv
-python -m research.data_recovery.snapshot coverage confirmation
+python -m research.data_recovery.snapshot coverage recheck
+python -m research.data_recovery.link_bundle coverage recheck
+python -m research.data_recovery.link_report --check
 python -m research.data_recovery.overview --check
 ```
 
 With the web dependencies and Playwright Chromium installed, run `NODE_PATH=web/node_modules node scripts/studio/data_charts.cjs` to check all four charts for clipped labels, text overlaps and network requests.
 
-Combined dataset SHA-256 `4b7249645e2ec343d8cf5475672e6350a497440d958cf1976f2fefc8e3e7055d`.
+Combined dataset SHA-256 `1593fdfefccbcbbb16ed57e37e6b45fbc7dee42035ddbd254856b9b8b6430765`.

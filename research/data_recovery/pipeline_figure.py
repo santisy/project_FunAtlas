@@ -7,7 +7,7 @@ from pathlib import Path
 
 from research.label_recovery.panel import check
 
-from . import expansion, public_edition, supplement
+from . import expansion, inventory, public_edition, supplement
 from .claim_report import AUDITS
 
 ROOT = Path("docs/v05")
@@ -35,6 +35,8 @@ def measures():
         "Capture counts disagree",
     )
     base = read(expansion.PUBLIC / "coverage.json")
+    plan = read(inventory.MANIFEST)
+    queued = sum(batch["eligible"] for batch in plan["queues"].values())
     routes = Counter()
     for pool in base["per_pool"].values():
         routes.update(pool)
@@ -62,6 +64,8 @@ def measures():
     drawn = priority + controls
     check(
         calls["literal-claim"] == drawn == outcomes.total() <= eligible
+        and routes.total() <= queued == sum(plan["cohorts"].values())
+        and set(plan["queues"]) == set(base["per_pool"])
         and priority == routes["prioritize"]
         and calls["clause-review"]
         >= calls["reread"]
@@ -73,6 +77,7 @@ def measures():
     )
     return dict(
         archive=total,
+        queued=queued,
         frame=routes.total(),
         seen=seen,
         drawn=drawn,
@@ -97,10 +102,10 @@ def svg(d):
     mint = "#a9ead7"
     white = "#ffffff"
     items = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="788" viewBox="0 0 960 788" role="img" aria-labelledby="title desc">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="866" viewBox="0 0 960 866" role="img" aria-labelledby="title desc">',
         '<title id="title">From Steam reviews to design evidence</title>',
         f'<desc id="desc">{raw:,} rows yielded {unique:,} distinct reviews within games. The first v0.5 wave examined {d["drawn"]:,} passages and added {d["released"]:,} notes.</desc>',
-        '<rect width="960" height="788" rx="20" fill="#f7f7f0"/>',
+        '<rect width="960" height="866" rx="20" fill="#f7f7f0"/>',
         '<path d="M20 0H940Q960 0 960 20V234H0V20Q0 0 20 0Z" fill="#10373a"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
     ]
@@ -115,7 +120,7 @@ def svg(d):
 
     text(32, 42, "From Steam reviews to design evidence", 29, white, 700)
     text(925, 40, "FUNATLAS   /   v0.5", 16, mint, 700, "end")
-    text(32, 104, f"{raw:,}", 46, white, 700)
+    text(32, 104, f"{raw:,}", 38 if raw >= 1_000_000 else 46, white, 700)
     text(32, 134, "Review rows received", 19, mint)
     items.append(
         '<path d="M267 98h55m-10 -10 10 10-10 10" stroke="#a9ead7" stroke-width="3" fill="none"/>'
@@ -129,26 +134,46 @@ def svg(d):
     rect(32 + width + 2, 161, 894 - width, 14, "#ffdb88")
     text(32, 207, f"{old:,} in the original capture", 19, white, 600)
     text(925, 207, f"+{extra:,} historical reviews collected", 19, "#ffdb88", 600, "end")
+    rect(0, 234, 960, 78, "#d5efe2", 0)
+    text(32, 267, f"{old:,} original texts", 20, ink, 700)
+    text(349, 267, f"{d['queued']:,} queued", 20, ink, 700)
+    text(666, 267, f"{d['frame']:,} in wave one", 20, ink, 700)
+    text(32, 294, "Distinct texts per game", 17, grey)
+    text(349, 294, "One passage per review", 17, grey)
+    text(666, 294, "Including prior studies", 17, grey)
+    for x in (309, 626):
+        items.append(
+            f'<path d="M{x} 268h19m-7 -7 7 7-7 7" stroke="#187364" stroke-width="2.5" fill="none"/>'
+        )
+    items.append('<g transform="translate(0 78)">')
     text(32, 278, "First review wave", 26, ink, 700)
-    text(925, 277, "Drawn from the original capture", 18, grey, 400, "end")
+    text(925, 277, "Each count is a subset of the preceding row", 18, grey, 400, "end")
     text(32, 313, "PASSAGES", 14, grey, 700)
     text(305, 313, "COUNT", 14, grey, 700, "end")
     text(331, 313, "SHARE OF POOL", 14, grey, 700)
     text(530, 313, "WHAT HAPPENED", 14, grey, 700)
     stages = [
-        ("Candidate pool", d["frame"], f"{d['seen']:,} reserved for prior studies"),
         (
-            "Gemini Decision 2",
+            "Candidate pool",
+            d["frame"],
+            f"{d['seen']:,} reserved • {d['frame'] - d['seen'] - d['drawn']:,} outside the draw",
+        ),
+        (
+            "Decision 2 draw",
             d["drawn"],
             f"{d['priority']:,} priority passages + {d['controls']:,} controls",
         ),
         (
-            "DeepSeek Flash",
+            "Flash drafts",
             d["draft"],
             f"{d['skipped']:,} abstentions • {d['drawn'] - d['draft'] - d['skipped']:,} unusable drafts",
         ),
-        ("Second reading", d["reread"], "Check the claim and classification again"),
-        ("Scope check", d["scope"], "Verify the speaker, event and limits"),
+        (
+            "Second reading",
+            d["reread"],
+            f"{d['draft'] - d['reread']:,} held by claim and topic checks",
+        ),
+        ("Scope check", d["scope"], f"{d['reread'] - d['scope']:,} held after the second reading"),
         (
             "Model approvals",
             d["approved"],
@@ -169,11 +194,11 @@ def svg(d):
         rect(331, y - 15, 167, 14, "#dde5dd")
         rect(331, y - 15, round(n * 167 / d["frame"]), 14, "#086557" if i == 6 else "#20947e")
         text(530, y, detail, 18, ink if i == 6 else grey)
-    text(32, 724, f"{d['direct']:,} notes had two direct AI reviews", 20, ink, 700)
+    text(32, 724, f"{d['direct']:,} individually reviewed by two AIs", 20, ink, 700)
     text(
         925,
         724,
-        f"{d['released'] - d['direct']:,} came from sample-audited batches",
+        f"{d['released'] - d['direct']:,} from sample-audited batches",
         20,
         ink,
         700,
@@ -182,8 +207,8 @@ def svg(d):
     text(
         32,
         761,
-        "Each published note describes one account. Multiple passages can come from one review.",
+        "Gemini Decision 2 screens passages. DeepSeek Flash writes and checks individual claims.",
         18,
         grey,
     )
-    return "\n".join([*items, "</g>", "</svg>", ""])
+    return "\n".join([*items, "</g>", "</g>", "</svg>", ""])

@@ -71,7 +71,7 @@ collection, writing the original notes and the separate AI audits.
 ## Reproduce this release
 
 The pinned [review edition](../../../eval/v05/editions/coverage.json)
-and `confirmation` news edition share the
+and `recheck` news edition share the
 [packaged snapshot](../../../src/funatlas/data/v05/manifest.json).
 Run `python -m research.data_recovery.link_report --check` from the checkout
 to replay masked votes, check the public receipt summaries and rebuild
@@ -79,4 +79,4 @@ the [pinned index](../../../src/funatlas/data/v05_links/links.json) offline.
 Use `--write` to regenerate this page. Public files omit the raw passages,
 reader explanations and individual billing records.
 
-Index SHA-256 `7e3361aec264ca0c4e5f87e7b8557d9e3ea1ff528c654c5d1a18e26e7503db20`.
+Index SHA-256 `d99b72214de5d216277c8ee24ca635c570cc61b34a6eac1f0227f25727682f0a`.

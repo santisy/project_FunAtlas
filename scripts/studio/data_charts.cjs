@@ -20,10 +20,11 @@ async function check() {
       await page.goto(pathToFileURL(file).href);
       const report = await page.evaluate(async () => {
         await document.fonts.ready;
-        const box = document.documentElement.viewBox.baseVal;
+        // Compare in viewport coordinates so translated groups count at their painted position.
+        const box = document.documentElement.getBoundingClientRect();
         const labels = [...document.querySelectorAll("text")];
         const errors = [];
-        const bounds = labels.map(label => label.getBBox());
+        const bounds = labels.map(label => label.getBoundingClientRect());
         for (const [i, a] of bounds.entries()) {
           if (a.x < box.x || a.y < box.y || a.x + a.width > box.x + box.width ||
               a.y + a.height > box.y + box.height) {

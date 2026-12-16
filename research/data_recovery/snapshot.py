@@ -15,6 +15,19 @@ from research.label_recovery.panel import check
 
 from . import edition, news_edition, supplement
 
+NEWS = ("pilot", "confirmation", "recheck")
+
+
+def with_announcements(state, name, load):
+    """The recovery study appends to the frozen confirmation replay."""
+    check(name in NEWS, "Unknown news edition")
+    if name != "recheck":
+        return load(state, name)
+    from . import news_recheck
+
+    check(news_recheck.MANIFEST_SHA is not None, "Unpinned recovery study")
+    return news_recheck.replay(load(state, "confirmation"))
+
 
 def review_grades(stages):
     grades = {}
@@ -96,7 +109,7 @@ def prepare(reviews, news, folder, *, write=False):
         Counter(grades.values()) == Counter(paired=record["direct"], cohort=record["unsampled"]),
         "Review grade counts differ",
     )
-    state = news_edition.load(state, news)
+    state = with_announcements(state, news, news_edition.load)
     check(not state.high_water, "Historical release moved a cutoff")
     base, pack = expanded_pack(), state.pack
     doc, payload = projection(base, pack, grades, reviews=reviews, news=news)
@@ -120,7 +133,7 @@ def prepare(reviews, news, folder, *, write=False):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("reviews")
-    cli.add_argument("news", choices=("pilot", "confirmation"))
+    cli.add_argument("news", choices=NEWS)
     cli.add_argument("--folder", type=Path, default=snapshot.BUNDLE)
     cli.add_argument(
         "--write", action="store_true", help="Replace the selected package after verification"

@@ -241,6 +241,18 @@ def render(data):
     checked = all_phases["checked"]
     cohort = t["added"] - checked
     number = data["searchable"]
+    flow = pipeline_figure.measures()
+    receipt = pipeline_figure.CAPTURE.relative_to(ROOT)
+    news_note = ""
+    if news == "recheck":
+        extra = source_figure.recoveries()
+        news_note = (
+            f"The [announcement recheck](data/news-recheck.md) recovered {extra['published']:,} "
+            f"of the {extra['inputs']:,} proposals with incomplete forms in the original draw. "
+            f"The chart includes {extra['approved']:,} additional model approvals. "
+            "All four AI readers had to endorse each recovered record. "
+            "The input count stays unchanged.\n\n"
+        )
     lines = [
         "# What the optional v0.5 edition contains",
         "",
@@ -268,7 +280,8 @@ def render(data):
         f"| [Store descriptions](../v02/data.md) | Earlier study | {data['listings']:,} | 0 | {data['listings']:,} |",
         f"| **Total** | | **{number - t['added'] - added_news:,}** | **{t['added'] + added_news:,}** | **{number:,}** |",
         "",
-        "The input column counts distinct review texts within a game, individual news items, posts or articles. "
+        news_note
+        + "The input column counts distinct review texts within a game, individual news items, posts or articles. "
         "An article can supply several rules. Coverage and publication counts cannot be added across units. "
         f"The index also has {s['studies']} early research plans, excluded from every record count above. "
         "The public package contains attributed paraphrases, digests and locators. Source bodies remain private.",
@@ -277,12 +290,17 @@ def render(data):
         "",
         "![Steam collection and the first v0.5 processing wave](review-pipeline.svg)",
         "",
-        "The [capture checkpoint](data/capture-progress.json) records collection separately from release. "
-        "The first wave drew from the original 545,678 distinct reviews. "
-        "Of 78,688 candidates, 9,402 were reserved for earlier studies and 24,692 stayed outside this draw. "
-        "Flash received 44,594 passages. It abstained on 9,893 and returned 8,714 unusable drafts. "
-        "The remaining 25,987 entered source checks. The first checks and second Decision score left 5,537 for another reading. "
-        "Of 3,723 reaching the scope check, 2,568 passed. The final blind audits withheld 66, leaving 2,502 new observations. "
+        f"The [capture ledger]({receipt}) counts collection separately from release. "
+        f"The [first queue](data/screen-depth-method.md) drew {flow['queued']:,} passages from "
+        f"{flow['archive']['previous_captured']:,} distinct reviews. Each came from a different document. "
+        f"Of {flow['frame']:,} candidates in wave one, {flow['seen']:,} were reserved for earlier studies "
+        f"and {flow['frame'] - flow['seen'] - flow['drawn']:,} stayed outside this draw. "
+        f"Flash received {flow['drawn']:,} passages. It abstained on {flow['skipped']:,} and "
+        f"returned {flow['drawn'] - flow['draft'] - flow['skipped']:,} unusable drafts. "
+        f"The remaining {flow['draft']:,} entered source checks. The first checks and second Decision score "
+        f"left {flow['reread']:,} for another reading. Of {flow['scope']:,} reaching the scope check, "
+        f"{flow['approved']:,} passed. The final blind audits withheld {flow['approved'] - flow['released']:,}, "
+        f"leaving {flow['released']:,} new observations. "
         "[Why we changed the second classifier](data/index-ablation.md) · [Where player actions were lost](data/player-actions.md)",
         "",
         f"The [earlier study](data/review-loss.md) used 113,151 sampled passages and two updates. "
@@ -367,6 +385,8 @@ def render(data):
         "\x60\x60\x60sh",
         f"python -m research.data_recovery.edition {reviews} --table /tmp/funatlas-{reviews}.tsv",
         f"python -m research.data_recovery.snapshot {reviews} {news}",
+        f"python -m research.data_recovery.link_bundle {reviews} {news}",
+        "python -m research.data_recovery.link_report --check",
         "python -m research.data_recovery.overview --check",
         "\x60\x60\x60",
         "",
@@ -392,7 +412,7 @@ def readme(text, data):
         f"The first wave examined {flow['drawn']:,} passages and published {flow['released']:,} review notes.]"
         "(docs/v05/review-pipeline.svg)](docs/v05/overview.md#how-much-did-the-new-review-process-keep)"
         "\n\n"
-        f"**Collection checkpoint.** The [reconciled count](docs/v05/data/capture-progress.json) includes "
+        f"**Collection checkpoint.** The [reconciled count]({pipeline_figure.CAPTURE}) includes "
         f"{capture['streams']:,} of 2,650 historical game and language pairs. The installed edition draws on "
         f"{t['captured']:,} distinct reviews. [See the audit and the six game groups.](#whats-in-the-data)"
     )
@@ -402,6 +422,10 @@ def readme(text, data):
         f"{stats['wiki_rules']:,} Wikipedia rule summaries and {data['listings']:,} store leads. "
         f"Compared with v0.4 and both of its updates, **{t['first']:,} games gained a first review note** "
         f"and {t['with_new_topic']:,} gained a previously unseen review topic.",
+        "",
+        "[![Player reviews and developer announcements from selected passages through model checks "
+        "and independent review to the published index](docs/v05/publication.svg)]"
+        "(docs/v05/overview.md#from-collection-to-searchable-records)",
         "",
         f"![Steam review coverage across six groups. Of {t['games']:,} games, {t['zero']:,} have zero notes, "
         f"{t['one']:,} have one, {t['two_to_nine']:,} have two to nine and {t['ten_plus']:,} have ten or more.](docs/v05/review-coverage.svg)",
@@ -417,6 +441,7 @@ def readme(text, data):
         "or [look up a game](docs/v05/games.csv).",
         "",
         "[Review and announcement pipeline](docs/v05/overview.md#from-collection-to-searchable-records) · "
+        "[What players did](docs/v05/data/interaction-index.md) · "
         "[Evidence policy](docs/v05/data-methods.md) · "
         "[Review losses](docs/v05/data/review-loss.md) · "
         "[Screening cost and recall](docs/v05/data/production-cost.md) · "

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="788" viewBox="0 0 960 788" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="866" viewBox="0 0 960 866" role="img" aria-labelledby="title desc">
 <title id="title">From Steam reviews to design evidence</title>
 <desc id="desc">929,738 rows yielded 838,910 distinct reviews within games. The first v0.5 wave examined 44,594 passages and added 2,502 notes.</desc>
-<rect width="960" height="788" rx="20" fill="#f7f7f0"/>
+<rect width="960" height="866" rx="20" fill="#f7f7f0"/>
 <path d="M20 0H940Q960 0 960 20V234H0V20Q0 0 20 0Z" fill="#10373a"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="32" y="42" text-anchor="start" font-size="29" font-weight="700" fill="#ffffff">From Steam reviews to design evidence</text>
@@ -17,8 +17,18 @@
 <rect x="617" y="161" width="311" height="14" rx="4" fill="#ffdb88"/>
 <text x="32" y="207" text-anchor="start" font-size="19" font-weight="600" fill="#ffffff">545,678 in the original capture</text>
 <text x="925" y="207" text-anchor="end" font-size="19" font-weight="600" fill="#ffdb88">+293,232 historical reviews collected</text>
+<rect x="0" y="234" width="960" height="78" rx="0" fill="#d5efe2"/>
+<text x="32" y="267" text-anchor="start" font-size="20" font-weight="700" fill="#10373a">545,678 original texts</text>
+<text x="349" y="267" text-anchor="start" font-size="20" font-weight="700" fill="#10373a">252,836 queued</text>
+<text x="666" y="267" text-anchor="start" font-size="20" font-weight="700" fill="#10373a">78,688 in wave one</text>
+<text x="32" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">Distinct texts per game</text>
+<text x="349" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">One passage per review</text>
+<text x="666" y="294" text-anchor="start" font-size="17" font-weight="400" fill="#446465">Including prior studies</text>
+<path d="M309 268h19m-7 -7 7 7-7 7" stroke="#187364" stroke-width="2.5" fill="none"/>
+<path d="M626 268h19m-7 -7 7 7-7 7" stroke="#187364" stroke-width="2.5" fill="none"/>
+<g transform="translate(0 78)">
 <text x="32" y="278" text-anchor="start" font-size="26" font-weight="700" fill="#10373a">First review wave</text>
-<text x="925" y="277" text-anchor="end" font-size="18" font-weight="400" fill="#446465">Drawn from the original capture</text>
+<text x="925" y="277" text-anchor="end" font-size="18" font-weight="400" fill="#446465">Each count is a subset of the preceding row</text>
 <text x="32" y="313" text-anchor="start" font-size="14" font-weight="700" fill="#446465">PASSAGES</text>
 <text x="305" y="313" text-anchor="end" font-size="14" font-weight="700" fill="#446465">COUNT</text>
 <text x="331" y="313" text-anchor="start" font-size="14" font-weight="700" fill="#446465">SHARE OF POOL</text>
@@ -27,13 +37,13 @@
 <text x="305" y="351" text-anchor="end" font-size="22" font-weight="700" fill="#10373a">78,688</text>
 <rect x="331" y="336" width="167" height="14" rx="4" fill="#dde5dd"/>
 <rect x="331" y="336" width="167" height="14" rx="4" fill="#20947e"/>
-<text x="530" y="351" text-anchor="start" font-size="18" font-weight="400" fill="#446465">9,402 reserved for prior studies</text>
-<text x="32" y="402" text-anchor="start" font-size="18" font-weight="500" fill="#10373a">Gemini Decision 2</text>
+<text x="530" y="351" text-anchor="start" font-size="18" font-weight="400" fill="#446465">9,402 reserved • 24,692 outside the draw</text>
+<text x="32" y="402" text-anchor="start" font-size="18" font-weight="500" fill="#10373a">Decision 2 draw</text>
 <text x="305" y="402" text-anchor="end" font-size="22" font-weight="700" fill="#10373a">44,594</text>
 <rect x="331" y="387" width="167" height="14" rx="4" fill="#dde5dd"/>
 <rect x="331" y="387" width="95" height="14" rx="4" fill="#20947e"/>
 <text x="530" y="402" text-anchor="start" font-size="18" font-weight="400" fill="#446465">43,260 priority passages + 1,334 controls</text>
-<text x="32" y="453" text-anchor="start" font-size="18" font-weight="500" fill="#10373a">DeepSeek Flash</text>
+<text x="32" y="453" text-anchor="start" font-size="18" font-weight="500" fill="#10373a">Flash drafts</text>
 <text x="305" y="453" text-anchor="end" font-size="22" font-weight="700" fill="#10373a">25,987</text>
 <rect x="331" y="438" width="167" height="14" rx="4" fill="#dde5dd"/>
 <rect x="331" y="438" width="55" height="14" rx="4" fill="#20947e"/>
@@ -42,12 +52,12 @@
 <text x="305" y="504" text-anchor="end" font-size="22" font-weight="700" fill="#10373a">5,537</text>
 <rect x="331" y="489" width="167" height="14" rx="4" fill="#dde5dd"/>
 <rect x="331" y="489" width="12" height="14" rx="4" fill="#20947e"/>
-<text x="530" y="504" text-anchor="start" font-size="18" font-weight="400" fill="#446465">Check the claim and classification again</text>
+<text x="530" y="504" text-anchor="start" font-size="18" font-weight="400" fill="#446465">20,450 held by claim and topic checks</text>
 <text x="32" y="555" text-anchor="start" font-size="18" font-weight="500" fill="#10373a">Scope check</text>
 <text x="305" y="555" text-anchor="end" font-size="22" font-weight="700" fill="#10373a">3,723</text>
 <rect x="331" y="540" width="167" height="14" rx="4" fill="#dde5dd"/>
 <rect x="331" y="540" width="8" height="14" rx="4" fill="#20947e"/>
-<text x="530" y="555" text-anchor="start" font-size="18" font-weight="400" fill="#446465">Verify the speaker, event and limits</text>
+<text x="530" y="555" text-anchor="start" font-size="18" font-weight="400" fill="#446465">1,814 held after the second reading</text>
 <text x="32" y="606" text-anchor="start" font-size="18" font-weight="500" fill="#10373a">Model approvals</text>
 <text x="305" y="606" text-anchor="end" font-size="22" font-weight="700" fill="#10373a">2,568</text>
 <rect x="331" y="591" width="167" height="14" rx="4" fill="#dde5dd"/>
@@ -59,8 +69,9 @@
 <rect x="331" y="642" width="167" height="14" rx="4" fill="#dde5dd"/>
 <rect x="331" y="642" width="5" height="14" rx="4" fill="#086557"/>
 <text x="530" y="657" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">66 withheld after the blind audit</text>
-<text x="32" y="724" text-anchor="start" font-size="20" font-weight="700" fill="#10373a">714 notes had two direct AI reviews</text>
-<text x="925" y="724" text-anchor="end" font-size="20" font-weight="700" fill="#10373a">1,788 came from sample-audited batches</text>
-<text x="32" y="761" text-anchor="start" font-size="18" font-weight="400" fill="#446465">Each published note describes one account. Multiple passages can come from one review.</text>
+<text x="32" y="724" text-anchor="start" font-size="20" font-weight="700" fill="#10373a">714 individually reviewed by two AIs</text>
+<text x="925" y="724" text-anchor="end" font-size="20" font-weight="700" fill="#10373a">1,788 from sample-audited batches</text>
+<text x="32" y="761" text-anchor="start" font-size="18" font-weight="400" fill="#446465">Gemini Decision 2 screens passages. DeepSeek Flash writes and checks individual claims.</text>
+</g>
 </g>
 </svg>

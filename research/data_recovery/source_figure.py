@@ -13,6 +13,21 @@ from .queue import file_hash
 CHART = Path("docs/v05/publication.svg")
 
 
+def recoveries():
+    from . import news_recheck
+
+    path = news_recheck.release.MANIFEST
+    check(file_hash(path) == news_recheck.MANIFEST_SHA, "Changed recovery manifest")
+    info = read(path)
+    check(
+        file_hash(news_recheck.release.DATA) == info["data"]
+        and 0 <= info["published"] <= info["eligible"] <= min(info["prior"], info["second"])
+        and max(info["prior"], info["second"]) <= info["approved"] <= info["inputs"],
+        "Changed recovery counts",
+    )
+    return info
+
+
 def releases(data):
     """Aggregate distinct draws. A later census can add publications without another read."""
     reviews = Counter()
@@ -20,6 +35,7 @@ def releases(data):
     for row in data["phases"]:
         reviews.update({k: v for k, v in row.items() if k != "name"})
     reviews.update(previous=data["total"]["previous"], indexed=data["total"]["reviews"])
+    original = "confirmation" if data["news"] == "recheck" else data["news"]
     for part in news_screen.COHORTS:
         receipt = read(expansion.PUBLIC / f"news-changes-{part}.json")
         screen = read(expansion.PUBLIC / f"news-screen-{part}.json")
@@ -40,10 +56,22 @@ def releases(data):
             "Unreconciled announcement publication",
         )
         changes.update(total=receipt["rows"], candidate=eligible, released=count, checked=count)
-        if part == data["news"]:
+        if part == original:
             break
     else:
         raise ValueError("Unknown announcement edition")
+    if data["news"] == "recheck":
+        recovery = recoveries()
+        check(
+            recovery["inputs"] <= changes["total"] - changes["candidate"],
+            "Recovered passages already counted",
+        )
+        # Re-reading the same proposals adds no passage to the input denominator.
+        changes.update(
+            candidate=recovery["approved"],
+            released=recovery["published"],
+            checked=recovery["published"],
+        )
     changes.update(previous=data["earlier_news"], indexed=data["stats"]["changes"])
     for r in (reviews, changes):
         check(

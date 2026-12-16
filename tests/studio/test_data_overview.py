@@ -63,7 +63,16 @@ def test_processing_chart_matches_the_release_and_archive(data):
     assert flow["released"] == sum(p["released"] for p in data["phases"] if p["name"] in chart.WAVE)
     assert flow["drawn"] == sum(p["total"] for p in data["phases"] if p["name"] in chart.WAVE)
     assert flow["archive"]["cumulative_captured"] >= data["total"]["captured"]
+    assert flow["archive"]["previous_captured"] >= flow["queued"] >= flow["frame"]
+    for n in (
+        flow["queued"],
+        flow["frame"] - flow["drawn"] - flow["seen"],
+        flow["draft"] - flow["reread"],
+        flow["reread"] - flow["scope"],
+    ):
+        assert any(f"{n:,}" in label for label in labels)
     assert "docs/v05/review-pipeline.svg" in Path("README.md").read_text()
+    assert "docs/v05/publication.svg" in Path("README.md").read_text()
 
 
 def test_lookup_matches_every_source_and_both_new_review_audit_statuses(data):
@@ -139,3 +148,38 @@ def test_compare_announcements_and_reviews(data):
         source_figure.releases(dict(data, searchable=data["searchable"] + 1))
     with pytest.raises(ValueError, match="Unknown announcement"):
         source_figure.releases(dict(data, news="unreleased"))
+
+
+def test_incomplete_forms_add_no_new_inputs_to_the_news_chart(data):
+    if data["news"] != "recheck":
+        pytest.skip("No announcement recheck in this edition")
+    extra = source_figure.recoveries()
+    stats = dict(data["stats"])
+    stats["changes"] -= extra["published"]
+    _, before = source_figure.releases(
+        dict(
+            data,
+            stats=stats,
+            news="confirmation",
+            searchable=data["searchable"] - extra["published"],
+        )
+    )
+    _, after = source_figure.releases(data)
+    assert before["total"] == after["total"] == 4343
+    assert after["candidate"] - before["candidate"] == extra["approved"]
+    assert after["released"] - before["released"] == extra["published"]
+
+
+def test_news_recovery_requires_the_original_confirmation_and_an_independent_pin(monkeypatch):
+    from research.data_recovery import news_recheck, snapshot
+
+    def load(state, name):
+        assert name == "confirmation" and state == "review"
+        return "previous"
+
+    monkeypatch.setattr(news_recheck, "replay", lambda state: state + "-supplement")
+    assert snapshot.with_announcements("review", "recheck", load) == "previous-supplement"
+    monkeypatch.setattr(news_recheck, "MANIFEST_SHA", None)
+    with pytest.raises(ValueError, match="Unpinned"):
+        snapshot.with_announcements("review", "recheck", load)
+    assert snapshot.with_announcements("review", "confirmation", load) == "previous"

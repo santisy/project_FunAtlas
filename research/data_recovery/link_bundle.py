@@ -16,6 +16,7 @@ from research.label_recovery.panel import check
 
 from . import edition, link_stage, news_edition
 from .receipts import canonical, digest
+from .snapshot import NEWS, with_announcements
 
 
 class Admission(Record):
@@ -89,7 +90,7 @@ def prepare(reviews, news, folder=None, *, write=False):
     record, order = edition.read(reviews)
     state = edition.load(reviews)
     check(record["revision"] == state.pack.revision, "Changed review edition")
-    state = news_edition.load(state, news)
+    state = with_announcements(state, news, news_edition.load)
     check(not state.high_water, "Historical release moved a cutoff")
     pack = state.pack
     bundle = projection(pack, order)
@@ -132,7 +133,7 @@ def prepare(reviews, news, folder=None, *, write=False):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("reviews")
-    cli.add_argument("news", choices=("pilot", "confirmation"))
+    cli.add_argument("news", choices=NEWS)
     cli.add_argument("--folder", type=Path, default=interactions.BUNDLE)
     cli.add_argument("--write", action="store_true", help="Replace the verified projection")
     print(prepare(**vars(cli.parse_args())))
