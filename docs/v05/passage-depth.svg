@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="456" viewBox="0 0 936 456" role="img" aria-labelledby="title" aria-describedby="desc">
+<title id="title">Games with at least 10 distinct Steam reviews</title>
+<desc id="desc">Bars show the percentage of each cohort. Deckbuilder, 1,244 games. 682 with at least ten searchable reviews and 228 with at least ten retained reviews. Puzzle, 1,244 games. 1,190 with at least ten searchable reviews and 16 with at least ten retained reviews. Management, 1,244 games. 781 with at least ten searchable reviews and 29 with at least ten retained reviews. Idle, 1,244 games. 1,075 with at least ten searchable reviews and 25 with at least ten retained reviews. Arcade, 1,244 games. 765 with at least ten searchable reviews and 29 with at least ten retained reviews. Tabletop, 1,080 games. 386 with at least ten searchable reviews and 11 with at least ten retained reviews. All games, 7,300 games. 4,879 with at least ten searchable reviews and 338 with at least ten retained reviews.</desc>
+<rect width="936" height="456" fill="#fbfcfa"/>
+<rect width="936" height="80" fill="#12393b"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17383c">
+<text x="25" y="35" fill="white" font-size="26" font-weight="700">Games with at least 10 distinct Steam reviews</text>
+<text x="25" y="62" fill="#cfe9df" font-size="17">Each bar shows the share of games in its row, on a scale from 0 to 100%.</text>
+<g font-weight="700" font-size="17">
+<text x="25" y="108">Cohort</text>
+<text x="218" y="108" text-anchor="end">Games</text>
+<text x="251" y="108" fill="#056357">Searchable in private archive</text>
+<text x="598" y="108" fill="#903f1b">Retained in v0.4</text>
+</g>
+<path d="M25 119H909" stroke="#bfcfcb"/>
+<text x="25" y="147" font-weight="700">Deckbuilder</text>
+<text x="218" y="147" text-anchor="end">1,244</text>
+<rect x="251" y="134" width="171" height="14" fill="#dce4e4"/>
+<rect x="251" y="134" width="93.748" height="14" fill="#087568"/>
+<text x="486" y="147" text-anchor="end" font-weight="700">682</text>
+<text x="562" y="147" text-anchor="end" fill="#34505a">54.8%</text>
+<rect x="598" y="134" width="171" height="14" fill="#dce4e4"/>
+<rect x="598" y="134" width="31.341" height="14" fill="#a74a21"/>
+<text x="833" y="147" text-anchor="end" font-weight="700">228</text>
+<text x="909" y="147" text-anchor="end" fill="#34505a">18.3%</text>
+<text x="25" y="188" font-weight="700">Puzzle</text>
+<text x="218" y="188" text-anchor="end">1,244</text>
+<rect x="251" y="175" width="171" height="14" fill="#dce4e4"/>
+<rect x="251" y="175" width="163.577" height="14" fill="#087568"/>
+<text x="486" y="188" text-anchor="end" font-weight="700">1,190</text>
+<text x="562" y="188" text-anchor="end" fill="#34505a">95.7%</text>
+<rect x="598" y="175" width="171" height="14" fill="#dce4e4"/>
+<rect x="598" y="175" width="2.199" height="14" fill="#a74a21"/>
+<text x="833" y="188" text-anchor="end" font-weight="700">16</text>
+<text x="909" y="188" text-anchor="end" fill="#34505a">1.3%</text>
+<text x="25" y="229" font-weight="700">Management</text>
+<text x="218" y="229" text-anchor="end">1,244</text>
+<rect x="251" y="216" width="171" height="14" fill="#dce4e4"/>
+<rect x="251" y="216" width="107.356" height="14" fill="#087568"/>
+<text x="486" y="229" text-anchor="end" font-weight="700">781</text>
+<text x="562" y="229" text-anchor="end" fill="#34505a">62.8%</text>
+<rect x="598" y="216" width="171" height="14" fill="#dce4e4"/>
+<rect x="598" y="216" width="3.986" height="14" fill="#a74a21"/>
+<text x="833" y="229" text-anchor="end" font-weight="700">29</text>
+<text x="909" y="229" text-anchor="end" fill="#34505a">2.3%</text>
+<text x="25" y="270" font-weight="700">Idle</text>
+<text x="218" y="270" text-anchor="end">1,244</text>
+<rect x="251" y="257" width="171" height="14" fill="#dce4e4"/>
+<rect x="251" y="257" width="147.769" height="14" fill="#087568"/>
+<text x="486" y="270" text-anchor="end" font-weight="700">1,075</text>
+<text x="562" y="270" text-anchor="end" fill="#34505a">86.4%</text>
+<rect x="598" y="257" width="171" height="14" fill="#dce4e4"/>
+<rect x="598" y="257" width="3.436" height="14" fill="#a74a21"/>
+<text x="833" y="270" text-anchor="end" font-weight="700">25</text>
+<text x="909" y="270" text-anchor="end" fill="#34505a">2.0%</text>
+<text x="25" y="311" font-weight="700">Arcade</text>
+<text x="218" y="311" text-anchor="end">1,244</text>
+<rect x="251" y="298" width="171" height="14" fill="#dce4e4"/>
+<rect x="251" y="298" width="105.157" height="14" fill="#087568"/>
+<text x="486" y="311" text-anchor="end" font-weight="700">765</text>
+<text x="562" y="311" text-anchor="end" fill="#34505a">61.5%</text>
+<rect x="598" y="298" width="171" height="14" fill="#dce4e4"/>
+<rect x="598" y="298" width="3.986" height="14" fill="#a74a21"/>
+<text x="833" y="311" text-anchor="end" font-weight="700">29</text>
+<text x="909" y="311" text-anchor="end" fill="#34505a">2.3%</text>
+<text x="25" y="352" font-weight="700">Tabletop</text>
+<text x="218" y="352" text-anchor="end">1,080</text>
+<rect x="251" y="339" width="171" height="14" fill="#dce4e4"/>
+<rect x="251" y="339" width="61.117" height="14" fill="#087568"/>
+<text x="486" y="352" text-anchor="end" font-weight="700">386</text>
+<text x="562" y="352" text-anchor="end" fill="#34505a">35.7%</text>
+<rect x="598" y="339" width="171" height="14" fill="#dce4e4"/>
+<rect x="598" y="339" width="1.742" height="14" fill="#a74a21"/>
+<text x="833" y="352" text-anchor="end" font-weight="700">11</text>
+<text x="909" y="352" text-anchor="end" fill="#34505a">1.0%</text>
+<rect y="363" width="936" height="48" fill="#e4f1ec"/>
+<text x="25" y="393" font-weight="700">All games</text>
+<text x="218" y="393" text-anchor="end">7,300</text>
+<rect x="251" y="380" width="171" height="14" fill="#dce4e4"/>
+<rect x="251" y="380" width="114.289" height="14" fill="#087568"/>
+<text x="486" y="393" text-anchor="end" font-weight="700">4,879</text>
+<text x="562" y="393" text-anchor="end" fill="#34505a">66.8%</text>
+<rect x="598" y="380" width="171" height="14" fill="#dce4e4"/>
+<rect x="598" y="380" width="7.918" height="14" fill="#a74a21"/>
+<text x="833" y="393" text-anchor="end" font-weight="700">338</text>
+<text x="909" y="393" text-anchor="end" fill="#34505a">4.6%</text>
+<text x="25" y="440" font-size="16" fill="#34505a">Search covers unedited reviews with an eligible passage. Retained counts include both historical updates.</text>
+</g>
+</svg>

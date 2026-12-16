@@ -25,7 +25,15 @@ def run(live):
 
     def process(batch):
         tap = Tape(BASE / "challenge" / batch[0]["id"], "audit", live)
-        flags = check(tap, [(r["passage"], r["statement"]) for r in batch])
+        try:
+            flags = check(tap, [(r["passage"], r["statement"]) for r in batch])
+        except RuntimeError as err:
+            if str(err) not in {
+                "Flash returned an invalid answer. No turn was saved.",
+                "Incomplete study reply",
+            }:
+                raise
+            flags = ["invalid"] * len(batch)
         tap.complete()
         return [
             {"id": item["id"], "result": flag, "check": tap.calls[-1]["reply"]["input_sha256"]}

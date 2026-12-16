@@ -1,0 +1,61 @@
+{
+  "breakdown_sha256": "afa30192b82cb21fe18accf448abfd869aa9e6bf172671457631527e175d1e16",
+  "endpoints": {
+    "support": {
+      "both": 39,
+      "case_only": 7,
+      "cases": 46,
+      "cases_wilson95": [
+        0.645637,
+        0.855604
+      ],
+      "control_only": 12,
+      "controls": 51,
+      "controls_wilson95": [
+        0.738854,
+        0.919026
+      ],
+      "difference_pp": -8.333,
+      "n": 60,
+      "neither": 2
+    },
+    "supported_and_useful": {
+      "both": 37,
+      "case_only": 8,
+      "cases": 45,
+      "cases_wilson95": [
+        0.627679,
+        0.842235
+      ],
+      "control_only": 12,
+      "controls": 49,
+      "controls_wilson95": [
+        0.700802,
+        0.894422
+      ],
+      "difference_pp": -6.667,
+      "n": 60,
+      "neither": 3
+    },
+    "useful": {
+      "both": 55,
+      "case_only": 3,
+      "cases": 58,
+      "cases_wilson95": [
+        0.886362,
+        0.990811
+      ],
+      "control_only": 2,
+      "controls": 57,
+      "controls_wilson95": [
+        0.862995,
+        0.98285
+      ],
+      "difference_pp": 1.667,
+      "n": 60,
+      "neither": 0
+    }
+  },
+  "private_ratings_sha256": "af69656cb18290faf9dfb4b81aef09114b98b78fb58095dadc66bdfde92cbf3f",
+  "sampling_seal_sha256": "e8614ea735365203c991dc6ca815781aadf3f4585173a292d8a4a87fe6449b65"
+}

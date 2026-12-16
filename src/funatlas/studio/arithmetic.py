@@ -52,7 +52,7 @@ def _value(node: ast.expr) -> Fraction:
     raise ValueError("Unsupported arithmetic")
 
 
-def evaluate(expression: str) -> bool:
+def _parse(expression: str) -> tuple[ast.Compare, list[Fraction]]:
     """Check the stated comparison exactly. This cannot verify the meaning of an operand."""
     if not re.fullmatch(r"[a-z0-9 (),+*/%!=<>-]{3,120}", expression):
         raise ValueError("Expected a short arithmetic comparison")
@@ -65,9 +65,27 @@ def evaluate(expression: str) -> bool:
             and sum(1 for _ in ast.walk(tree)) <= 60
         ):
             terms = [_value(tree.left), *map(_value, tree.comparators)]
-            return all(
-                _RELATIONS[type(op)](terms[i], terms[i + 1]) for i, op in enumerate(tree.ops)
-            )
+            return tree, terms
     except (SyntaxError, ArithmeticError, RecursionError) as err:
         raise ValueError("Invalid arithmetic") from err
     raise ValueError("Expected a bounded comparison")
+
+
+def evaluate(expression: str) -> bool:
+    """Check the stated comparison exactly. This cannot verify the meaning of an operand."""
+    tree, terms = _parse(expression)
+    return all(_RELATIONS[type(op)](terms[i], terms[i + 1]) for i, op in enumerate(tree.ops))
+
+
+def show(expression: str) -> str:
+    """Render the actual rational results of a true comparison using the same interpreter."""
+    tree, terms = _parse(expression)
+    if not evaluate(expression):
+        raise ValueError("Cannot present a failed check")
+    symbols = {ast.Lt: "<", ast.LtE: "<=", ast.Eq: "=", ast.NotEq: "!=", ast.Gt: ">", ast.GtE: ">="}
+    text = str(terms[0])
+    for op, value in zip(tree.ops, terms[1:], strict=True):
+        text += " " + symbols[type(op)] + " " + str(value)
+    if not any(isinstance(t, (ast.BinOp, ast.Call)) for t in ast.walk(tree)):
+        return text
+    return f"{expression} ({text})"

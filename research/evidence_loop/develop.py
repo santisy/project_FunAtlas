@@ -11,7 +11,7 @@ from scripts.studio.first_turn import protocol, run
 
 from .meter import StudyMeter, Tape, exclusive, read
 
-DEV = Path(".cache/v05/dev/dials")
+DEV = Path(".cache/v05/dev/controlled")
 
 
 def previous():
@@ -50,7 +50,7 @@ def main():
 
     def process(i):
         folder = DEV / i
-        tape = Tape(folder / "calls", "dials", live)
+        tape = Tape(folder / "calls", "controlled", live)
         output = attempt(tape, contexts[i])
         tape.complete()
         target = folder / "result.json"

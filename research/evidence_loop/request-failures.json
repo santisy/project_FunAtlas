@@ -1,0 +1,37 @@
+{
+  "stage": "development extraction without explicit JSON instruction",
+  "observed_error": "HTTP 400",
+  "without_usage_receipt": [
+    {
+      "label": "dev-extract",
+      "input_sha256": "ba1c3cab3b8aef575e566bbff8b5479e69a197a0373f300bd1ec549d49aae506",
+      "reserved": 1054600
+    },
+    {
+      "label": "dev-extract",
+      "input_sha256": "9bcc885f6e98304b0179de13dd5835e48f1ead026c94eedeb803a3a80ca71d1e",
+      "reserved": 1072800
+    },
+    {
+      "label": "dev-extract",
+      "input_sha256": "74fbad6f6e68fc815cd207a685314fe6f6868b3f3ed64320f2f528f02d6f1286",
+      "reserved": 1055400
+    },
+    {
+      "label": "dev-extract",
+      "input_sha256": "f83510596875b9329d8530fdcaa56d984d86c7b848b09f1557e81d386205352d",
+      "reserved": 1054200
+    },
+    {
+      "label": "dev-extract",
+      "input_sha256": "316da07b79aae2f983df3f824815dd5655994db198497f707a704ac841b63422",
+      "reserved": 1047000
+    },
+    {
+      "label": "dev-extract",
+      "input_sha256": "3271260e931064100b6126bb4070d8b869feb01acbfb059f3df2cbb12d0cbf03",
+      "reserved": 1078600
+    }
+  ],
+  "recovery": "Add an explicit JSON instruction, use a new request digest and preserve the unsettled reservations."
+}
