@@ -12,7 +12,7 @@ from scripts.studio.field.decision_ledger import decode as json_object
 from scripts.studio.field.release import SENSITIVE
 from scripts.studio.field.selection import UNSAFE, clean_key
 
-from . import breadth, breadth_report, public_audit, stage_breadth, supplement
+from . import breadth, breadth_report, public_audit, single_screen, stage_breadth, supplement
 from .cards import Card
 from .queue import PARENT, file_hash
 from .reading import KIND
@@ -31,6 +31,10 @@ def stage_proof(name, manifest):
             "Changed stage workflow",
         )
         return decisions, pairs
+    if name in single_screen.WAVES:
+        from . import single_stage
+
+        return single_stage.public(name, manifest)
     from . import bulk
 
     return bulk.public(name, manifest)
@@ -41,19 +45,28 @@ def files(folder, state):
     raw = path.read_bytes()
     meta = json_object(raw)
     hashes = meta["files"]
+    primary = folder.name in single_screen.WAVES
+    if primary:
+        from . import single_stage
+
+        marker, module = single_stage.FORMAT, single_stage
+    else:
+        marker, module = "funatlas-review-stage-1", supplement
     check(
         not path.is_symlink()
         and folder.resolve() == folder.absolute()
         and raw == canonical(meta) + b"\n"
-        and meta["format"] == "funatlas-review-stage-1"
+        and meta["format"] == marker
         and meta["stage"] == folder.name
         and meta["baseline"] == PARENT
         and state.pack.revision == meta["parent"]
-        and meta["proof"]["output"] == file_hash(Path(supplement.__file__)),
+        and meta["proof"]["output"] == file_hash(Path(module.__file__)),
         "Invalid or displaced review stage",
     )
     expected = {"reviews.tsv"}
-    if meta["individual"]:
+    if primary:
+        check(meta["individual"] is False, "Incorrect stage type")
+    elif meta["individual"]:
         expected.add("assessments.tsv")
     else:
         expected.add("eligible.tsv")
@@ -75,7 +88,7 @@ def files(folder, state):
     return meta, versions
 
 
-def binding(tag, key, row, pair, *, individual):
+def binding(tag, key, row, pair, *, individual, primary=False):
     """Do not let a known negative vote turn into an apparently unsampled release."""
     mask = digest(f"FunAtlas/audit/{tag}/blind/{key}".encode())[:16]
     if pair is None:
@@ -88,12 +101,17 @@ def binding(tag, key, row, pair, *, individual):
             row["mask"] == mask and len(pair) == 2 and all(v[4] == 1 for v in pair),
             "Masked reader disagreement",
         )
-    requests = [row[k] for k in supplement.FIELDS[6:]]
+    columns = single_screen.STAGES if primary else supplement.FIELDS[6:]
+    check(
+        not primary or (tag in single_screen.WAVES and "classification" not in row),
+        "Unexpected receipt type",
+    )
+    requests = [row[k] for k in columns]
     check(
         row["panel"] == tag
         and row["pool"] in {"fresh", "extension", "recover", "older"}
         and row["route"] in {"prioritize", "audit", "retain"}
-        and len(set(requests)) == 6
+        and len(set(requests)) == len(columns)
         and all(re.fullmatch("[0-9a-f]{64}", x) for x in requests),
         "Invalid or duplicated review receipts",
     )
@@ -148,9 +166,14 @@ def replay(state, name, *, claims=None):
     folder = supplement.DEST / name
     meta, versions = files(folder, state)
     decisions, votes = stage_proof(name, meta)
-    rows = public_audit.table(
-        folder / "reviews.tsv", meta["files"]["reviews.tsv"], supplement.FIELDS, "key"
-    )
+    primary = name in single_screen.WAVES
+    if primary:
+        from . import single_stage
+
+        fields = single_stage.FIELDS
+    else:
+        fields = supplement.FIELDS
+    rows = public_audit.table(folder / "reviews.tsv", meta["files"]["reviews.tsv"], fields, "key")
     sequence = iter(rows)
     games = set()
     prior = (
@@ -176,7 +199,7 @@ def replay(state, name, *, claims=None):
             prior.add(clean_key(note.statement))
             row = rows[key]
             direct = meta["individual"] or meta.get("admission") == "sample-only"
-            binding(name, key, row, votes.get(mask), individual=direct)
+            binding(name, key, row, votes.get(mask), individual=direct, primary=primary)
             if meta["individual"]:
                 decision = decisions.get(mask)
                 check(
@@ -193,6 +216,8 @@ def replay(state, name, *, claims=None):
                     row["route"] == "prioritize" and decisions[mask]["card"] == fingerprint,
                     "Control or changed claim in release cohort",
                 )
+            if primary:
+                single_stage.verify_entry(item, row, decisions[mask], fingerprint)
             games.add(item.app)
             seen[row["mask"] != "unsampled"] += 1
         state = apply(state, delta)
