@@ -92,6 +92,15 @@ on the same 384 passages. None met the admission thresholds.
 The [format experiment](data/format-recovery.md) tracks incomplete
 responses separately from unsupported claims.
 
+Changing the passage can also change the evidence. In a
+[comparison of two passages per review](data/window-study.md) the alternative
+with an action word and connective added 16 accounts of something the
+author did. Only three of those reviews gained an explicit response to a
+gameplay constraint in that passage. The other sampling rule gained one
+response. Neither met the prespecified threshold for further extraction.
+The [first-person reading](data/personal-actions.md) and
+[gameplay response check](data/response-review.md) apply to separate material.
+
 [Research on video game fixes](https://stairs.ics.uci.edu/papers/2021/Well_Fix_It_in_Post_What_Do_Bug_Fixes_in_Video_Game_Update_Notes_Tell_Us.pdf)
 shows why historical changes deserve separate treatment. Our [change
 records](data/news-changes.md) use the announcement date. An update can
