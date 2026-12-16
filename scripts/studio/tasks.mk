@@ -43,6 +43,7 @@ studio-check:
 	$(STUDIO_UV) python -m scripts.studio.v4_constraints --check eval/v04/dialogue/constraints/first | cmp - eval/v04/dialogue/constraints/first/summary.json
 	$(STUDIO_UV) python -m scripts.studio.v4_constraints --check eval/v04/dialogue/constraints/checked | cmp - eval/v04/dialogue/constraints/checked/summary.json
 	$(STUDIO_UV) python -m scripts.studio.field.audit
+	$(STUDIO_UV) python -I scripts/studio/field/review_counts.py
 	$(STUDIO_UV) python -m scripts.studio.field.details
 	$(STUDIO_UV) python -m scripts.studio.field.shortening
 	$(STUDIO_UV) python -m scripts.studio.field.repeatability

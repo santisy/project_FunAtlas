@@ -9,6 +9,8 @@
 
 In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
 
+[**Data at a glance**](#whats-in-the-data) · 7,300 games · 545,678 distinct Steam reviews collected · 13,848 review notes in the combined edition
+
 [Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
 
 ![Sky Post, a five-flight delivery game. Each card previews the next flight.](docs/v04/trials/sky-post.png)
@@ -38,7 +40,37 @@ Each comparison uses two isolated Codex sessions with matching prompts, artwork,
 
 ## What's in the data
 
-The v0.4 catalog contains **7,300 Steam titles** across deckbuilding, puzzles, management, idle, arcade and tabletop games. A discovery group identifies how the title entered the catalog. A [listing audit](docs/v04/catalog.md) found that only 570 of 1,244 titles tagged Roguelike Deckbuilder met both criteria for a clear loop.
+The original study contains 15,487 records. With [both review updates](docs/v04/updates.md#use-the-two-historical-updates), v0.4 has **16,224 searchable records**. Of these, **14,053 player observations** come from Steam reviews and public discussions across **4,099 games**. One note might describe a player waiting for a dice animation while their turn clock kept running.
+
+| Source | Input | Passages sampled | New records | Earlier records | Indexed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Steam reviews](docs/v04/collection.md#how-much-text-entered-the-pipeline) | 545,678 texts | 113,151 | 13,760 | 88 | **13,848** |
+| [Steam news](docs/v04/collection.md#how-much-text-entered-the-pipeline) | 100,022 items | 28,631 | 828 | 145 | **973** |
+| [Public discussions](docs/v04/community.md) | 2,740 posts | 2,391 | 205 | 0 | **205** |
+| [Wikipedia](docs/v04/wiki.md) | 266 articles | 266 | 481 | 0 | **481** |
+| [Store descriptions](docs/v02/data.md#from-a-tag-to-one-bounded-sample) | Earlier study | — | 0 | 717 | **717** |
+| **Total** | | | **15,274** | **950** | **16,224** |
+
+Steam returned 597,497 reviews and 104,691 news items. The input column counts distinct texts within each game after initial checks. A passage can be one or two sentences from a longer review. A Wikipedia passage can supply several rules. Store descriptions provide leads for investigation. [The archive](docs/v04/data.md) contains short attributed notes and source references. Raw captures stay private.
+
+### Why are there so few reviews per game?
+
+![Across 7,300 games, 545,678 Steam review texts supplied 113,151 sampled passages. The index has 13,848 Steam notes including 88 earlier notes. Of all games, 3,218 have none, 1,992 have one, 1,752 have two to nine and 338 have ten or more.](docs/v04/review-flow.svg)
+
+**The median game has one indexed Steam review note.** For 5,656 games we limited the first pass to six excerpts per title. Of these games, 4,328 already had at least ten reviews in the capture. The sampling cap alone put ten retained notes out of reach. Further checks screen for a specific interaction, source support and accurate labels.
+
+| Game | Distinct review texts | Sampled passages | Indexed review notes |
+| --- | ---: | ---: | ---: |
+| Hexcells | 200 | 6 | 1 |
+| Baba Is You | 528 | 72 | 13 |
+| Slay the Spire | 587 | 310 | 37 including 1 earlier note |
+
+[Look up any of the 7,300 titles](docs/v04/reviews.csv) · [Compare six groups](docs/v04/collection.md#how-much-text-entered-the-pipeline) · [Trace the six Hexcells passages](docs/v04/collection.md#why-does-a-game-with-hundreds-of-reviews-have-one-note)
+
+<details>
+<summary>Original study edition by group, before the two review updates</summary>
+
+The catalog covers deckbuilding, puzzles, management, idle, arcade and tabletop games. A discovery group identifies how the title entered the catalog. A [listing audit](docs/v04/catalog.md) found that only 570 of 1,244 titles tagged Roguelike Deckbuilder met both criteria for a clear loop.
 
 The frozen study edition contains **15,487 searchable records**. Its **13,316 player accounts** cover 4,099 games. The table counts retained, attributed observations. The first three numeric columns count games. A listed title can have only metadata.
 
@@ -54,9 +86,11 @@ The frozen study edition contains **15,487 searchable records**. Its **13,316 pl
 
 The original group received a second sampling pass. Each additional group includes an 80-game depth sample. Most of those groups' other titles have fewer observations. 35 pairs link opposed reactions to the same design feature. One link connects an account to an announced change. Neither kind of link proves a causal effect.
 
+</details>
+
 ### Which games benefit from another pass?
 
-Two optional updates add **737 individually checked Steam reviews**, bringing the searchable collection to **16,224 records** including **14,053 player accounts**. The [first study](docs/v04/backfill.md) compares selection by popularity with filling gaps in coverage. The [second](docs/v04/depth-round.md) revisits previously unread passages. Together they raised the number of games with at least ten distinct Steam review texts covering three design topics from 18 to 109 in the five additional groups. Another 227 deckbuilders meet that threshold.
+Two optional updates added **737 individually checked Steam review notes**. The [first study](docs/v04/backfill.md) compares selection by popularity with filling gaps in coverage. The [second](docs/v04/depth-round.md) revisits previously unread passages. Of the 338 games with at least ten indexed reviews, **336** also cover three or more design topics. That includes 227 deckbuilders and 109 games in the five additional groups, up from 18 in those groups.
 
 ### Can a maker find the experience they asked about?
 

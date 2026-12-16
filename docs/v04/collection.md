@@ -69,21 +69,62 @@ Review IDs are hashed within each game for duplicate checks. We also check conte
 
 The Steam reader received **597,497 reviews and 104,691 news items** from 24,222 page requests. After input checks and removal of overlapping IDs or identical content within each title, the frame contained 545,678 reviews and 100,022 news items. A news item can be an event or sale announcement. It needs a further check for a relevant gameplay change. A review can describe several mechanics. These counts say nothing about how many distinct people we reached.
 
-| Discovery group | Titles sampled | Distinct reviews | Distinct news items |
-| --- | ---: | ---: | ---: |
-| Deckbuilder | 1,244 | 108,040 | 21,913 |
-| Puzzle | 1,244 | 127,878 | 15,820 |
-| Management | 1,244 | 96,838 | 22,876 |
-| Idle | 1,244 | 106,375 | 18,293 |
-| Arcade | 1,244 | 68,614 | 13,048 |
-| Tabletop | 1,080 | 37,933 | 8,072 |
-| **All groups** | **7,300** | **545,678** | **100,022** |
+The table includes [both review updates](updates.md#use-the-two-historical-updates). The last three columns count Steam review passages and notes only. The mean includes games with zero indexed reviews.
+
+| Discovery group | Games | Distinct news items | Distinct reviews | Review passages sampled | Review notes indexed | Notes per game |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Deckbuilder | 1,244 | 21,913 | 108,040 | 65,802 | 6,808 | 5.47 |
+| Puzzle | 1,244 | 15,820 | 127,878 | 10,458 | 1,753 | 1.41 |
+| Management | 1,244 | 22,876 | 96,838 | 9,715 | 1,433 | 1.15 |
+| Idle | 1,244 | 18,293 | 106,375 | 10,529 | 1,561 | 1.25 |
+| Arcade | 1,244 | 13,048 | 68,614 | 9,649 | 1,408 | 1.13 |
+| Tabletop | 1,080 | 8,072 | 37,933 | 6,998 | 885 | 0.82 |
+| **All groups** | **7,300** | **100,022** | **545,678** | **113,151** | **13,848** | **1.90** |
 
 The supplementary pass reused pages from the original group. That group therefore received more opportunities to extract observations even though puzzles supplied more distinct reviews. A separate 2,740 public posts came from discussions covering 172 titles. The Wikipedia sample has its [own frame](wiki.md).
 
-The sampler found 491,785 eligible windows across Steam and discussions. It sent **136,708** windows to extraction. The original draw supplied 28,030, the supplement 56,934, the five new groups 49,353 and discussions 2,391. Across these windows 85,213 initial proposals yielded 80,767 aligned candidates, of which 52,308 passed the passage check. At this point 29,327 had eligible index and field verdicts. Further exclusions include edition-wide duplicates, competing field judgments, admission, precision and assessor holds. The [released observations](data.md) use the final decisions.
+In the **original study**, before either review update, the sampler found 491,785 eligible windows across Steam and discussions. It sent **136,708** windows to extraction. The original draw supplied 28,030, the supplement 56,934, the five new groups 49,353 and discussions 2,391. Across these windows 85,213 initial proposals yielded 80,767 aligned candidates, of which 52,308 passed the passage check. At this point 29,327 had eligible index and field verdicts. Further exclusions include edition-wide duplicates, competing field judgments, admission, precision and assessor holds. The [released observations](data.md) use the final decisions.
 
 Inspect `input`, `by_genre` and `outcomes` in the [audit](../../eval/v04/field/audit.json). For one title, see the [per-game table](../../eval/v04/field/by-game.tsv). Both the initial draw and the supplement have their own entries in the [sampling plans](../../eval/v04/field/sampling.jsonl). Only the initial draw contributes page counts.
+
+### Why does a game with hundreds of reviews have one note?
+
+For *Hexcells* we collected 200 distinct Steam review texts, selected six passages and kept one observation. The player reported that restarting helped them notice information they had missed. All six candidate statements passed the source support check. The independent indexing step disagreed with three topic labels, could not locate a supporting phrase for one and skipped one. Those five candidates stayed out of the index. We cannot infer that the other 199 reviews had nothing useful to say.
+
+The [title lookup](reviews.csv) covers all 7,300 games with both historical updates applied. Search by game name or Steam AppID. `review_inputs` counts distinct texts in this capture. `sampled_passages` counts excerpts selected for extraction. `steam_notes` is the sum of `new_notes` and `earlier_notes`. `review_topics` counts distinct topics across the indexed Steam texts for the game. All four measures exclude discussions and developer announcements.
+
+| Sampling plan | Games | Review texts collected | Passages sampled | Review notes indexed | Mean notes per game | Median |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Light, up to six passages per game | 5,656 | 327,330 | 27,885 | 4,566 | 0.81 | 1 |
+| Depth, 80 games per additional group | 400 | 110,308 | 19,464 | 2,474 | 6.19 | 5 |
+| Original deckbuilding group | 1,244 | 108,040 | 65,802 | 6,808 | 5.47 | 1 |
+| **All games** | **7,300** | **545,678** | **113,151** | **13,848** | **1.90** | **1** |
+
+The [selection code](../../scripts/studio/field/selection.py) gave the light sample a small allowance to cover more games. Even among the 4,328 light titles with ten or more collected reviews, none could reach ten indexed reviews under that cap. The depth sample started with up to 32 review passages per game. Two later passes revisited 133 of its games. The original group had a different sampling plan and an additional draw. Differences between groups reflect these choices as well as the available reviews.
+
+**Where did the zeroes come from?** Of 3,218 titles without an indexed Steam review, 236 had no distinct Steam review text in this capture. Another 201 had text but no selected passage. The remaining 2,781 had at least one selected passage but no retained review note. Across just the 4,082 games with an indexed Steam review, the mean rises to 3.39 and the median to two. Including 205 discussion notes raises the player evidence totals to 14,053 observations across 4,099 games.
+
+### How many passages survived review?
+
+The [study ledger](../../eval/v04/field/audit.json) separates Steam reviews from news and discussions under `screening_flow.all.review`. On the first 105,686 review passages, the extractor proposed 69,912 observations. After checking quotations, 66,504 remained. Of those, 43,668 passed the source support check and 26,799 passed the topic and field checks. After [the remaining checks](quality.md), 13,023 entered the study edition. A discarded passage may still contain a different usable observation.
+
+| Source of review notes | Passages sampled in v0.4 | Added to the index |
+| --- | ---: | ---: |
+| [Earlier edition](../v03/diner/data.md) | — | 88 |
+| [Study](../../eval/v04/field/audit.json) | 105,686 | 13,023 |
+| [First update](backfill.md) | 2,880 | 299 |
+| [Second update](depth-round.md) | 4,585 | 438 |
+| **Combined edition** | **113,151** | **13,848** |
+
+These updates used previously unsampled passages from the same captures. The three v0.4 runs retained 13,760 of 113,151 sampled passages (12.2%). The 88 earlier records belong only in the index total. A review note can suggest a design hypothesis. A handful of selected notes cannot measure how common a reaction is.
+
+To check the [chart](review-flow.svg) and [CSV](reviews.csv) from the repository root, use Python and the public ledgers. Add `--write` to regenerate both files. The last two commands trace one accepted and one withheld *Hexcells* example.
+
+```sh
+python -I scripts/studio/field/review_counts.py
+python -I scripts/studio/field/lineage.py g265890-r1c5690a7d8a0a9-2b3bf2f549
+python -I scripts/studio/field/lineage.py g265890-r1dc81d13388ec3-793b2c36f9
+```
 
 ### How many separate accounts back a title?
 

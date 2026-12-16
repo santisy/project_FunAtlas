@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 550" width="960" height="550" role="img" aria-labelledby="title desc">
+<title id="title">Steam reviews across 7,300 games</title>
+<desc id="desc">545,678 distinct reviews supplied 113,151 sampled passages. The index contains 13,760 new notes and 88 earlier notes. The median game has 1 note.</desc>
+<rect width="960" height="550" rx="18" fill="#f6f6ef"/>
+<path d="M18 0H942Q960 0 960 18V212H0V18Q0 0 18 0Z" fill="#10373a"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#10373a" font-size="21">
+  <g fill="#ffffff" text-anchor="middle">
+    <text x="40" y="42" font-size="24" font-weight="700" text-anchor="start">Steam reviews across 7,300 games</text>
+    <text x="920" y="41" font-size="18" text-anchor="end" fill="#bde8da">v0.4 with both updates</text>
+    <g font-size="49" font-weight="700">
+      <text x="160" y="119">545,678</text>
+      <text x="480" y="119">113,151</text>
+      <text x="800" y="119" fill="#ffc184">13,760</text>
+    </g>
+    <path d="M294 110h46m-13 -13 13 13-13 13M614 110h46m-13 -13 13 13-13 13" stroke="#80bcae" stroke-width="3" fill="none"/>
+    <text x="160" y="154">Distinct review texts</text>
+    <text x="480" y="154">Passages sampled</text>
+    <text x="800" y="154">New notes retained</text>
+    <g fill="#bde8da" font-size="18">
+      <text x="160" y="184">74.75 per game</text>
+      <text x="480" y="184">15.50 per game</text>
+      <text x="800" y="184">12.2% of sampled passages</text>
+    </g>
+  </g>
+  <rect y="212" width="960" height="58" fill="#d8eee5"/>
+  <text x="480" y="249" text-anchor="middle" font-size="23" font-weight="700">13,760 new + 88 earlier = 13,848 Steam review notes in the index</text>
+  <g font-size="18" font-weight="700" fill="#466067">
+    <text x="40" y="306">Review notes per game</text>
+    <text x="814" y="306" text-anchor="end">Games</text>
+    <text x="920" y="306" text-anchor="end">Share</text>
+  </g>
+  <g transform="translate(40 340)">
+  <text y="6">None</text>
+  <rect x="138" y="-10" width="520" height="20" rx="4" fill="#e1eae5"/>
+  <rect x="138" y="-10" width="229.23" height="20" rx="4" fill="#67808a"/>
+  <text x="774" y="6" text-anchor="end" font-weight="700">3,218</text>
+  <text x="880" y="6" text-anchor="end">44.1%</text>
+</g>
+<g transform="translate(40 383)">
+  <text y="6">1 note</text>
+  <rect x="138" y="-10" width="520" height="20" rx="4" fill="#e1eae5"/>
+  <rect x="138" y="-10" width="141.90" height="20" rx="4" fill="#cc7132"/>
+  <text x="774" y="6" text-anchor="end" font-weight="700">1,992</text>
+  <text x="880" y="6" text-anchor="end">27.3%</text>
+</g>
+<g transform="translate(40 426)">
+  <text y="6">2–9 notes</text>
+  <rect x="138" y="-10" width="520" height="20" rx="4" fill="#e1eae5"/>
+  <rect x="138" y="-10" width="124.80" height="20" rx="4" fill="#178378"/>
+  <text x="774" y="6" text-anchor="end" font-weight="700">1,752</text>
+  <text x="880" y="6" text-anchor="end">24.0%</text>
+</g>
+<g transform="translate(40 469)">
+  <text y="6">10+ notes</text>
+  <rect x="138" y="-10" width="520" height="20" rx="4" fill="#e1eae5"/>
+  <rect x="138" y="-10" width="24.08" height="20" rx="4" fill="#124544"/>
+  <text x="774" y="6" text-anchor="end" font-weight="700">338</text>
+  <text x="880" y="6" text-anchor="end">4.6%</text>
+</g>
+  <path d="M40 495H920" stroke="#c6d4ce"/>
+  <text x="40" y="528" font-weight="700">Mean 1.90 per game</text>
+  <text x="480" y="528" text-anchor="middle">Median 1</text>
+  <text x="920" y="528" text-anchor="end">4,082 games with notes</text>
+</g>
+</svg>

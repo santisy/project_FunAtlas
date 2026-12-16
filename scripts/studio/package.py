@@ -97,6 +97,8 @@ V04_DOCS = (
     "repeatability-plan.md",
     "replay-bench.json",
     "report.md",
+    "review-flow.svg",
+    "reviews.csv",
     "shortening-plan.md",
     "source-check-plan.md",
     "startup.md",
