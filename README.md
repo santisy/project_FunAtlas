@@ -49,7 +49,7 @@ The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **14,907 Steam revie
 
 **Why keep so few notes?** Many reviews never enter the reading sample. The system checks one passage at a time for a concrete interaction and verifies who did what, under which conditions. Of 1,059 new review notes, 490 were outside the individually reviewed sample. Their batches passed a blind audit. A player account can motivate a test. It cannot establish how most players react.
 
-[Input and output by source](docs/v05/overview.md) · [Review losses](docs/v05/data/review-loss.md) · [Screening cost and recall](docs/v05/data/production-cost.md) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
+[Input and output by source](docs/v05/overview.md) · [Evidence policy](docs/v05/data-methods.md) · [Review losses](docs/v05/data/review-loss.md) · [Screening cost and recall](docs/v05/data/production-cost.md) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
 <!-- /v05-data -->
 
 <details>

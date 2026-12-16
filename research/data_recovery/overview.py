@@ -247,6 +247,8 @@ def render(data):
         f"[v0.4 with both review updates](../v04/updates.md#use-the-two-historical-updates). "
         f"The cutoff stays at {data['cutoff']} UTC. The [install guide](snapshot.md) covers local use and verification.",
         "",
+        "[How we judge a review](data-methods.md) · [How to verify the counts](#verify-the-numbers)",
+        "",
         "![Steam review texts, indexed observations, coverage and distribution by game](review-coverage.svg)",
         "",
         "## From collection to searchable records",
@@ -370,6 +372,7 @@ def readme(text, data):
         "A player account can motivate a test. It cannot establish how most players react.",
         "",
         "[Input and output by source](docs/v05/overview.md) · "
+        "[Evidence policy](docs/v05/data-methods.md) · "
         "[Review losses](docs/v05/data/review-loss.md) · "
         "[Screening cost and recall](docs/v05/data/production-cost.md) · "
         "[Verify the data](docs/v05/overview.md#verify-the-numbers)",

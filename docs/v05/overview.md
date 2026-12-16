@@ -2,6 +2,8 @@
 
 **17,397 searchable records across 7,300 catalog games.** The [review edition](../../eval/v05/editions/reach.json) and [change supplement](../../eval/v05/changes/pilot/manifest.json) add 1,059 Steam review notes and 114 historical changes to [v0.4 with both review updates](../v04/updates.md#use-the-two-historical-updates). The cutoff stays at 2026-12-15 UTC. The [install guide](snapshot.md) covers local use and verification.
 
+[How we judge a review](data-methods.md) · [How to verify the counts](#verify-the-numbers)
+
 ![Steam review texts, indexed observations, coverage and distribution by game](review-coverage.svg)
 
 ## From collection to searchable records
