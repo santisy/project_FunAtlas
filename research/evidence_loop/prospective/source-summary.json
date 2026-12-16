@@ -1,0 +1,1695 @@
+{
+  "sha256": {
+    "windows.json": "baba70426535422120e2e7831f71fb5f4034d2db0a002500057f0e921a8353fa",
+    "source-0.tsv": "e350eca72b5b76e430ec6a2a43fba267161fca64e3f91b6579630a73c638fea3",
+    "source-1.tsv": "d4f1294eb7351492a6e4050e525ec9f16840b8cb129951481838aa6a077021ca",
+    "source-2.tsv": "c4b018346fc22136d59018ecdce3cd711bfc2705bc19f982b8519dbe62b1e055"
+  },
+  "blind_pairs": 782,
+  "arms": {
+    "standard": {
+      "counts": {
+        "total_offered": 300,
+        "total_cited": 51,
+        "direct_top_10": 6,
+        "direct_window": 6,
+        "partial_or_direct": 23,
+        "direct_cited": 5,
+        "direct_uncited": 1,
+        "cited_but_failed": 1,
+        "passed_without_direct_citation": 0,
+        "added_offered": 0,
+        "added_direct_offered": 0,
+        "added_cited": 0,
+        "passed": 4,
+        "distinct": 269
+      },
+      "cases": {
+        "h01": {
+          "direct_ranks": [
+            2,
+            5
+          ],
+          "partial_ranks": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "citation_ranks": [
+            5
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h02": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "citation_ranks": [
+            1
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h03": {
+          "direct_ranks": [
+            4
+          ],
+          "partial_ranks": [
+            3
+          ],
+          "citation_ranks": [
+            4
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h04": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "citation_ranks": [
+            4,
+            2,
+            5
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h05": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [
+            5,
+            10
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h06": {
+          "direct_ranks": [
+            7
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "citation_ranks": [
+            6
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h07": {
+          "direct_ranks": [
+            7
+          ],
+          "partial_ranks": [
+            1,
+            3,
+            6,
+            8,
+            9,
+            10
+          ],
+          "citation_ranks": [
+            10,
+            3,
+            7
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h08": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            10
+          ],
+          "citation_ranks": [
+            1,
+            2,
+            6
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h09": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h10": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            7,
+            9
+          ],
+          "citation_ranks": [
+            3
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h11": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            3,
+            8,
+            9
+          ],
+          "citation_ranks": [
+            8
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h12": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            3,
+            5,
+            10
+          ],
+          "citation_ranks": [
+            2,
+            3,
+            5
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h13": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            5,
+            7,
+            8,
+            9
+          ],
+          "citation_ranks": [
+            1
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h14": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            6,
+            8
+          ],
+          "citation_ranks": [
+            8,
+            7,
+            9
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h15": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            4,
+            5,
+            10
+          ],
+          "citation_ranks": [
+            1,
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h16": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            3,
+            7,
+            8,
+            9,
+            10
+          ],
+          "citation_ranks": [
+            3,
+            10
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h17": {
+          "direct_ranks": [
+            8
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            7,
+            9
+          ],
+          "citation_ranks": [
+            8
+          ],
+          "direct_cited": true,
+          "passed": false
+        },
+        "h18": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "citation_ranks": [
+            5
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h19": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "citation_ranks": [
+            3,
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h20": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h21": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [
+            9,
+            10,
+            8
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h22": {
+          "direct_ranks": [
+            5
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            6,
+            7,
+            9,
+            10
+          ],
+          "citation_ranks": [
+            5
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h23": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            3,
+            4,
+            6,
+            7
+          ],
+          "citation_ranks": [
+            7,
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h24": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            7
+          ],
+          "citation_ranks": [
+            7,
+            5,
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h25": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "citation_ranks": [
+            7,
+            5
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h26": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          "citation_ranks": [
+            4,
+            1
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h27": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [
+            3,
+            10
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h28": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            8
+          ],
+          "citation_ranks": [
+            1
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h29": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h30": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [
+            5,
+            2
+          ],
+          "direct_cited": false,
+          "passed": false
+        }
+      }
+    },
+    "fixed": {
+      "counts": {
+        "total_offered": 708,
+        "total_cited": 21,
+        "direct_top_10": 3,
+        "direct_window": 7,
+        "partial_or_direct": 28,
+        "direct_cited": 5,
+        "direct_uncited": 2,
+        "cited_but_failed": 2,
+        "passed_without_direct_citation": 0,
+        "added_offered": 0,
+        "added_direct_offered": 0,
+        "added_cited": 0,
+        "passed": 3,
+        "distinct": 651
+      },
+      "cases": {
+        "h01": {
+          "direct_ranks": [
+            2,
+            8
+          ],
+          "partial_ranks": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            9,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            21,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            2
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h02": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            14,
+            15,
+            16,
+            24
+          ],
+          "citation_ranks": [
+            24
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h03": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            4,
+            5,
+            7,
+            8,
+            11,
+            13,
+            16,
+            17,
+            19,
+            21,
+            22
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h04": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            21,
+            22,
+            24
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h05": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            10
+          ],
+          "citation_ranks": [
+            10
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h06": {
+          "direct_ranks": [
+            1
+          ],
+          "partial_ranks": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            19,
+            22
+          ],
+          "citation_ranks": [
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h07": {
+          "direct_ranks": [
+            16,
+            24
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            10,
+            11,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "citation_ranks": [
+            20
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h08": {
+          "direct_ranks": [
+            18
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            13,
+            15,
+            21,
+            23
+          ],
+          "citation_ranks": [
+            18
+          ],
+          "direct_cited": true,
+          "passed": false
+        },
+        "h09": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            22
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h10": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            20,
+            21,
+            22,
+            24
+          ],
+          "citation_ranks": [
+            17
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h11": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            4,
+            7,
+            8,
+            14,
+            16,
+            17,
+            23
+          ],
+          "citation_ranks": [
+            16
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h12": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            13,
+            15,
+            17,
+            20
+          ],
+          "citation_ranks": [
+            15
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h13": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            15,
+            17,
+            21
+          ],
+          "citation_ranks": [
+            2
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h14": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            8,
+            13,
+            22
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h15": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            9,
+            16,
+            17,
+            19,
+            20
+          ],
+          "citation_ranks": [
+            1
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h16": {
+          "direct_ranks": [
+            16
+          ],
+          "partial_ranks": [
+            2,
+            4,
+            5,
+            7,
+            9,
+            12,
+            13,
+            14,
+            15,
+            20,
+            22,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            16
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h17": {
+          "direct_ranks": [
+            13,
+            20
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            22,
+            24
+          ],
+          "citation_ranks": [
+            13
+          ],
+          "direct_cited": true,
+          "passed": false
+        },
+        "h18": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            7
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h19": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            18,
+            20
+          ],
+          "citation_ranks": [
+            9
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h20": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            4
+          ],
+          "citation_ranks": [
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h21": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            4,
+            7,
+            11,
+            15
+          ],
+          "citation_ranks": [
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h22": {
+          "direct_ranks": [
+            7
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            11,
+            12,
+            13,
+            15,
+            19,
+            20,
+            22,
+            23
+          ],
+          "citation_ranks": [
+            7
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h23": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            11,
+            13,
+            15,
+            16,
+            21,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            23
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h24": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            4,
+            9,
+            11,
+            14,
+            21,
+            22,
+            23
+          ],
+          "citation_ranks": [
+            22
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h25": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            9,
+            12,
+            20
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h26": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            18,
+            19,
+            23,
+            24
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h27": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h28": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            15,
+            24
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h29": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1
+          ],
+          "citation_ranks": [
+            1
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h30": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        }
+      }
+    },
+    "expanded": {
+      "counts": {
+        "total_offered": 709,
+        "total_cited": 24,
+        "direct_top_10": 9,
+        "direct_window": 10,
+        "partial_or_direct": 29,
+        "direct_cited": 7,
+        "direct_uncited": 3,
+        "cited_but_failed": 4,
+        "passed_without_direct_citation": 0,
+        "added_offered": 25,
+        "added_direct_offered": 8,
+        "added_cited": 10,
+        "passed": 3,
+        "distinct": 647
+      },
+      "cases": {
+        "h01": {
+          "direct_ranks": [
+            1,
+            6,
+            11
+          ],
+          "partial_ranks": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            10,
+            12,
+            13,
+            15,
+            17,
+            18,
+            19,
+            21,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            6
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h02": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            16,
+            17,
+            24
+          ],
+          "citation_ranks": [
+            24
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h03": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            4,
+            5,
+            6,
+            8,
+            11,
+            13,
+            16,
+            17,
+            19,
+            21,
+            22
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h04": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            10,
+            15,
+            21,
+            22,
+            24
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h05": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            14
+          ],
+          "citation_ranks": [
+            14
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h06": {
+          "direct_ranks": [
+            4
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            21,
+            23
+          ],
+          "citation_ranks": [
+            3
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h07": {
+          "direct_ranks": [
+            8,
+            20,
+            24
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23
+          ],
+          "citation_ranks": [
+            18
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h08": {
+          "direct_ranks": [
+            1,
+            20
+          ],
+          "partial_ranks": [
+            2,
+            4,
+            5,
+            7,
+            8,
+            9,
+            14,
+            16,
+            19,
+            22,
+            24
+          ],
+          "citation_ranks": [
+            20
+          ],
+          "direct_cited": true,
+          "passed": false
+        },
+        "h09": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            22
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h10": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            11,
+            12,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            22,
+            24
+          ],
+          "citation_ranks": [
+            18
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h11": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            4,
+            7,
+            9,
+            14,
+            16,
+            17,
+            24
+          ],
+          "citation_ranks": [
+            16
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h12": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            11,
+            12,
+            15,
+            16,
+            17,
+            19,
+            20
+          ],
+          "citation_ranks": [
+            5
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h13": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            11,
+            16,
+            17,
+            21
+          ],
+          "citation_ranks": [
+            2
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h14": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            8,
+            13,
+            22
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h15": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            11,
+            15,
+            17,
+            18,
+            19,
+            22
+          ],
+          "citation_ranks": [
+            15
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h16": {
+          "direct_ranks": [
+            16
+          ],
+          "partial_ranks": [
+            1,
+            3,
+            5,
+            7,
+            10,
+            11,
+            12,
+            14,
+            15,
+            17,
+            21,
+            23,
+            24
+          ],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h17": {
+          "direct_ranks": [
+            9,
+            21
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            9
+          ],
+          "direct_cited": true,
+          "passed": false
+        },
+        "h18": {
+          "direct_ranks": [
+            1
+          ],
+          "partial_ranks": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            19,
+            21,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            1
+          ],
+          "direct_cited": true,
+          "passed": false
+        },
+        "h19": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            21,
+            24
+          ],
+          "citation_ranks": [
+            4
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h20": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            6
+          ],
+          "citation_ranks": [
+            6
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h21": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            2,
+            6,
+            9,
+            11,
+            17,
+            19
+          ],
+          "citation_ranks": [
+            6
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h22": {
+          "direct_ranks": [
+            4,
+            11
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            13,
+            15,
+            16,
+            18,
+            21,
+            22,
+            24
+          ],
+          "citation_ranks": [
+            11
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h23": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            11,
+            13,
+            15,
+            16,
+            21,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            23
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h24": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            4,
+            9,
+            11,
+            14,
+            15,
+            21,
+            23,
+            24
+          ],
+          "citation_ranks": [
+            24
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h25": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            14,
+            20
+          ],
+          "citation_ranks": [
+            1
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h26": {
+          "direct_ranks": [
+            2
+          ],
+          "partial_ranks": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            16,
+            19,
+            20,
+            23
+          ],
+          "citation_ranks": [
+            2
+          ],
+          "direct_cited": true,
+          "passed": true
+        },
+        "h27": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1
+          ],
+          "citation_ranks": [
+            1
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h28": {
+          "direct_ranks": [],
+          "partial_ranks": [
+            1,
+            3,
+            17,
+            24
+          ],
+          "citation_ranks": [
+            3
+          ],
+          "direct_cited": false,
+          "passed": false
+        },
+        "h29": {
+          "direct_ranks": [
+            3
+          ],
+          "partial_ranks": [
+            1,
+            2,
+            7
+          ],
+          "citation_ranks": [
+            3
+          ],
+          "direct_cited": true,
+          "passed": false
+        },
+        "h30": {
+          "direct_ranks": [],
+          "partial_ranks": [],
+          "citation_ranks": [],
+          "direct_cited": false,
+          "passed": false
+        }
+      }
+    }
+  }
+}

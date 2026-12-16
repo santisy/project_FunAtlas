@@ -1,0 +1,251 @@
+question	id	fit	note
+h02	0be03db5256716	none	Cards are spent voluntarily to change mana color
+h02	18667a6687f3d9	partial	Situational holding choices lack a compulsory discard rule
+h02	23614702d9014b	partial	Only one card survives turn end, with no example decision
+h02	2593880a92a860	partial	Describes the opposite rule allowing the whole hand to carry over
+h02	2857a07741e686	none	Shuffled placements affect income without losing unplayed hand cards
+h02	5783681ec46ad8	none	Save checkpoints concern replaying endings
+h02	6023351575203f	none	Holding cards while dashing incurs a penalty unrelated to turns
+h02	61541be29d9332	none	Drawing extends play without a decision about expiring cards
+h02	64337146d866bc	partial	Explicitly describes turn end retention without a timing choice
+h02	78a827c93d6400	partial	Compulsory discard changes draw priorities without a particular play
+h02	7c7a0f55f4d9ea	none	Points reset without evidence that held cards disappear
+h02	9129337d7a2a55	partial	Early hand replacement consumes the turn without mandatory discard
+h02	9e12d4996a80df	partial	Unplayed cards disappear after spending mana, with no timing decision
+h02	9e72a5e766777a	none	Deck size affects draw odds without a hand clearing rule
+h02	a40cc98e9bd5b6	partial	Automatic discard accompanies skipped turns without a card timing decision
+h02	a8f12404c65ca2	partial	Fast discards impede saving cards but turn timing is unclear
+h02	b1b31727195afd	partial	Retention before drawing changes turns without a specific play
+h02	cc1246b6cb2ede	none	Companion buffs trigger at turn end without hand loss
+h02	cf9ffa73a168a7	partial	Describes keeping cards between turns without a play decision
+h02	d1c63486f0bafc	none	A voluntary cycling card improves access to needed draws
+h02	d22d351f440745	none	Hand size ends the turn without specifying lost cards
+h02	d55d3a2aab1268	partial	Holding competes with other plays without mandatory hand loss
+h02	d9c237c7f873c8	none	Drawing every turn leaves the fate of leftovers unspecified
+h02	eebc786109cef0	none	Formation changes require adjustment without discarding held cards
+h02	f0ab0ae5ed7460	partial	Trades draws to retain a card without establishing automatic discard
+h05	07aa229ee2bbce	none	Extra draw risks involve round outcomes without harmful additions
+h05	08089739093c83	none	Removal costs motivate bonus hunting without a bundled bad card
+h05	0b20d68ca02985	none	Blind picks reflect missing information about effects
+h05	0ea487e308ae2c	none	Weak rewards concern difficulty growth without a harmful card
+h05	21c25eab0ba58a	none	Limited variety prompts repetition without a penalty choice
+h05	25339ce0f13b11	none	Reward selection and deck pruning are described separately
+h05	2e3d8c13bd1c40	partial	Takes temporary rewards to limit clutter alongside known removal costs
+h05	34f2be46442d4f	none	Shop removal and combination bonuses are separate features
+h05	37f4b77d534f72	none	Strong cards depend on deck fit without a bundled penalty
+h05	3e7a2813742d24	none	Route risks lack any specific harmful card or removal decision
+h05	4899916b08ea8f	none	Repeated choices suggest limited variety without a penalty
+h05	4be251a1a6feca	none	Rising removal prices concern shop services alone
+h05	538dc0d57d0309	none	Fear of losing cards differs from accepting harmful additions
+h05	55ecbec53b4250	none	Token cards delay power without a bundled harmful card
+h05	5c850551c1a70e	none	Restarts follow poor initial options without deck cleanup
+h05	6dcf05f9023712	partial	Uses removal against harmful cards when rewards are compulsory
+h05	72d836cc50623a	none	Replacing expensive starters lacks a penalty attached to rewards
+h05	790f0357507bde	none	Two sided abilities affect opponent attacks without deck additions
+h05	7d34c5f309e021	none	Removal pays money separately from starting rewards
+h05	853f31c3acf2f6	none	Route icons identify services without a linked reward decision
+h05	8572b86cef6822	none	General pruning preference lacks a specific reward penalty
+h05	aeda8faff9ff79	partial	Removal mitigates forced card rewards without a voluntary bargain
+h05	b23cb6e9fc909d	none	Low value motivates skipping without a harmful extra card
+h05	b83331c74560c8	none	Automatic hand selection concerns a different decision
+h05	bd1c1450c2c830	none	Unclear descriptions lead to unintended poor selections
+h05	bea30141f0d7c4	partial	Rejects rewards with downsides without describing removal or attached cards
+h05	d48c5782afa48a	none	Forced routes restrict navigation without a deck penalty
+h05	f478604d2acc2a	none	Combo previews concern card sequence and compatibility
+h05	fb79fdebf3418f	none	Limited rerolls force item acceptance without a harmful card
+h08	012a16b4570036	none	Contradiction testing reflects difficulty without discovering mechanics
+h08	055f9480599fec	none	Attempt limits discourage learning without showing an experiment
+h08	11d80c7128852f	none	External guides replace an account of discovery through play
+h08	22bd8c654c1384	partial	Repeated jumps expose movement problems without a clear inferred rule
+h08	316ba018c58443	direct	Failed block drags lead to discovering the background moves
+h08	33f099faa6a615	none	Control complaints lack any discovery
+h08	45d7ef12cf0c4b	none	Travel pacing supplies no puzzle experiment
+h08	4b7ffbecb32774	partial	Infers puzzle rules without describing the triggering move
+h08	55eb00b8cbb49f	none	Requests clearer examples without reporting a discovery
+h08	59e83a64601882	partial	Discovers charged shots without specifying the accidental input
+h08	7aa26d776371b4	partial	Tests shapes freely without identifying what the trials taught
+h08	8363fb6e21d2be	none	Outside tips supply the insight instead of play
+h08	8703d9f75b3dc4	partial	Learns grappler controls without detailing a triggering experiment
+h08	af1aaf95d2f6ab	none	Praises instructional tips without describing independent discovery
+h08	b6ec0dc3ff84a3	partial	Reports key insights and chance solutions without a specific rule
+h08	b82650ea354c9d	none	A purchase restriction follows completion without teaching puzzle mechanics
+h08	ba14d27f48ee3a	none	Praises hints and design without recounting a discovery
+h08	c77544e2469ce8	partial	Learning mechanics unlocks solutions without identifying an experiment
+h08	d5c2bc9d176329	partial	Repeated attempts reveal a route without a specific interaction
+h08	d9478530faacb9	none	Criticizes guessing without describing a personal discovery
+h08	db445e3724bcb0	partial	Repeated attempts suggest unwinnable layouts without a demonstrated rule
+h08	dd9ca87a05b4df	direct	Trying log overlaps reveals dependence on orientation, height and terrain
+h08	e19a3a9a797813	partial	Failed attempts reveal a sequence without identifying a general rule
+h08	e4d8701887f0fb	partial	Experiments with tutorial abilities without specifying a discovery
+h08	eff297ec7fba81	none	Tests placements using an established solving strategy
+h08	f24145ba9731fd	none	Delayed program testing concerns workflow without revealing a mechanic
+h11	0f5d49dfb5081c	partial	Cashier stalls under competing priorities without a reported player change
+h11	1d6bc408371af7	none	Development sliders lack worker assignments or responses
+h11	2c90bf06c058a3	none	Tutorial interruptions affect the player's own task order
+h11	2fd2340a6d7a95	none	Order animation changes leave customer service timing unchanged
+h11	36690fe33fcbb3	partial	Plans worker priorities without describing subsequent actions
+h11	38182b3ff368d6	partial	Struggles to keep workers busy without reporting a priority change
+h11	4d2a842b550cd4	none	Building adjustments affect satisfaction without setting work priorities
+h11	553236ca901dc1	none	Input complaints concern switching between orders manually
+h11	7039a0bc2af34b	none	Missing controls concern mouse sensitivity
+h11	7412726d9c3ecb	none	Automatic stock orders show shop progress without worker behavior
+h11	74eace5e554b7b	none	Missing customer details concern trip selection
+h11	7fa168bad8ebf8	none	An unrecognized purchase concerns objective completion
+h11	80c4fc156a00c8	partial	Manages priorities while paused without reporting worker follow through
+h11	8fe381aef8889e	none	Changing settings causes lost progress without worker involvement
+h11	92d33ccf47a75b	none	Price changes affect customers instead of worker tasks
+h11	96078bbae78f27	partial	Sleeping employee illustrates inactivity without a priority change
+h11	a524f6508f3920	none	Lists routine duties without discussing priorities or idleness
+h11	a6d78d897ac2a5	none	Reset graphics settings concern camera and display
+h11	ada4f39e778002	partial	Low robot priority leaves hauling to player without reported adjustment
+h11	bbbf56ee459872	none	Equipment changes interrupt production without changing task rankings
+h11	e20d51f1ec2b2d	none	Limited products and price controls lack worker assignments
+h11	f501baffc634d4	none	Daily menu variety affects pace without reprioritizing workers
+h11	fa5480f0e5cfa9	none	A speed multiplier changes waiting time alone
+h11	fc9584ec1e6882	none	Unauthorized multiplayer changes lack any task priority response
+h11	fdcf7a6cfe6593	partial	Employees stop clearing tables after job changes of unspecified priority
+h14	05d663e88b04d7	none	Delayed hiring unlocks create shortages without substitute workers
+h14	06df02696b7ebe	none	Hiring depends on cash without a coverage problem
+h14	0d2b9e604235de	none	Unclear staffing needs provide no example of worker substitution
+h14	1fd8bc5b1c37b4	partial	Frozen staff prevent service takeover without a trained substitute
+h14	2f65f761831cf1	none	Vehicle queues concern machinery coordination
+h14	556ae879033e65	none	The player stocks shelves until permanent hires become available
+h14	5815e1f3982b3a	partial	Reassigned employees fail to clear tables without an absence described
+h14	5d7a526dd55b61	none	Staffing capacity concerns venue size without covering an absence
+h14	5f83e5772b6190	partial	Distant staff are unavailable and the player waits for them
+h14	77ea0f4b77a837	none	Broad management praise lacks a staffing incident
+h14	7ab740a0ab078f	none	Ordinary food service automation leaves the player idle
+h14	7da3a2f58b7900	none	Repeated pauses concern the assignment interface without job changes
+h14	7edbfefc2b3399	none	Two workers routinely handle operations without substitute duties
+h14	830f2c380b10ff	none	Random stats undermine plans despite training without cross coverage
+h14	85324d6269ece7	none	Selection problems and contract changes lack employee substitution
+h14	85ec6bfde5a365	none	Separate hires automate jobs without covering an absent colleague
+h14	94a429875e426b	none	Early automation leaves little work without an absence
+h14	9a14c38d89b2b0	none	Worker idleness slows days without a reassignment
+h14	a225bde37f1b3c	none	Training energy concerns dogs instead of staff roles
+h14	a30116f5b7d899	none	Keeping workers occupied lacks an example of covering duties
+h14	a9a0ae8c631719	none	Random perks limit staff development without showing multiple roles
+h14	b478ff1ff50e7b	partial	Cashier departs after one day without any account of coverage
+h14	c1437ec8b0a768	none	Assignment controls are cumbersome without a specific job switch
+h14	de82ee8d8aec83	none	Weak training incentives lack a staffing or substitution example
+h17	0baee68bd42d0a	direct	Uses banked offline time for multiple runs upon returning
+h17	1b25baf404aad6	partial	Checks accumulated store cash without describing a spending choice
+h17	1e53acc216e6cd	partial	A crash blocks collection of offline resources before allocation
+h17	287c30fb04d9a0	direct	Collects idle tokens at login and spends them skipping waits
+h17	41ca073af71ba4	partial	Returns to ongoing income without saying how money was used
+h17	457ea8cac261c2	none	Background check ins lack any identified gains
+h17	49864a061b7ca8	partial	Prefers offline cash when short without explaining its use
+h17	4c9f359f09d939	partial	Finds uncapped income after days away without describing allocation
+h17	4ccb8210c795fe	partial	Collects fishing proceeds on return without specifying their use
+h17	50ca88bd7e2f99	partial	Sees business growth from offline earnings without a spending decision
+h17	56e92abb019632	partial	Reports business progress during absence without allocating gains
+h17	58440db6f8ff4b	partial	Changes skill training between absences without spending accrued progress
+h17	58ddb6e8d9582b	none	Returning to activities supplies no account of accumulated gains
+h17	5a57b7a27f63fe	none	Resource labels change after spending without any absence
+h17	7b354d3b2ff6b9	partial	Returns to claim rewards before health runs out without allocation
+h17	7b56f183f7f439	partial	Confirms offline income without a return decision
+h17	7c8ae191656c96	partial	Independent progress continues while away without specified reinvestment
+h17	7dc81881423a9b	partial	Offline rewards motivate return without describing their use
+h17	7ed36dc7e4224a	none	Explicitly reports no offline accumulation
+h17	818d583a3e820b	partial	Checks upgrades after expedition loot without establishing player absence
+h17	914cd53afb726e	none	Accumulation toward upgrades lacks any period away
+h17	93f793b5e90882	partial	Returns wealthy after months without specifying a resource decision
+h17	9755642b332be5	direct	Immediately reinvests accumulated rewards in development upon return
+h17	c0dd19e0368b1c	partial	Offline gold and experience help progression without specific allocation
+h17	c869522f2663bf	partial	Earns gold while away without describing how it was used
+h17	ce350766a84b19	none	Reactor disruption concerns the return interface without identified gains
+h17	dfc9128e0797f8	partial	Checks accumulated loot on return without allocating it
+h17	f16bcef2e6f963	partial	Uncapped accumulation is described hypothetically without a spending choice
+h20	06259b43313d07	none	Rising costs and prestige returns lack a boost offer
+h20	0dc1d2408e7775	none	Ordinary offline income lacks an optional multiplier
+h20	1073d2451b0ac8	none	Watching staff run a shop involves no ad offer
+h20	140bbdc620b57e	none	Uncapped offline earnings lack an offered income boost
+h20	3799b6db76bce0	none	Confirms ordinary offline income alone
+h20	40621f28cacedf	none	Sleeping interrupts earnings without a boost decision
+h20	40994a130e5be2	none	Routine return rewards require no described ad choice
+h20	426a8580cd54bd	none	Closing the computer prevents earnings without an offer
+h20	57b2097e7ee975	none	Compares idle payouts without choosing an advertised boost
+h20	593b61f146ff82	partial	Objects to a logout boost priced in premium currency
+h20	60246168886a14	none	Enjoys offline income without any boost decision
+h20	65669a7f90b904	none	Ascension grants permanent bonuses without a timed ad offer
+h20	766b4e1bd29c6c	none	Missing earnings after window switching lack a boost choice
+h20	87a80675e2fc55	none	Banked hours accelerate later play without any ad exchange
+h20	b439d18b7c79fa	none	Missing offline rewards and confusing resets lack an offer
+h20	b7936833a58b2f	none	Server stalls affect comparative payouts without an optional boost
+h20	becbe93db52d0b	none	Plans to collect rent without considering a departure bonus
+h20	c3ebe4f89b181c	none	Minimizing changes payouts without an offered multiplier
+h20	c4b7395f8be1b7	none	Gold and experience imbalance lacks an advertising decision
+h20	cc0662bafe262f	none	Wants additional offline hours without a specific bonus offer
+h20	cfdeb68e2350d9	none	Long absence yields wealth without a boost choice
+h20	d04746951d554a	none	Equipment changes an income cap without an ad offer
+h20	e8629dc3bf642f	none	Upgrades before closing occur without a timed bonus offer
+h20	f0cfeacf0053c9	none	Absent offline income forces waiting without optional advertising
+h20	f89d158021962a	none	Advertised payouts disappoint without a choice to watch ads
+h20	fe0f5b97039298	none	High costs and missing earnings lack a boost offer
+h23	00c6d62f15644e	none	Restart resets score after exhausting lives without a combo loss
+h23	04260a21aae981	none	Between game score clearing discourages play without a broken streak
+h23	0899c58c59146c	partial	Stuttering interrupts a song during a combo without a response
+h23	0f99baac284751	none	Delayed death restart concerns waiting without score consequences
+h23	1536b897e79821	partial	Stutters break the combo without describing subsequent action
+h23	26222c087248cb	partial	Losing all points redirects goals without a specific multiplier loss
+h23	2912b128003e91	none	Cumulative scoring spans levels without a broken combo
+h23	446fc635c983fd	none	Animation timing concerns displaying a multiplier between plays
+h23	51f8b17512efbc	none	Coin collection determines score without a streak mechanic
+h23	5b1200cc46dd03	partial	Keeps playing as multiplier grows without experiencing a reset
+h23	708629bbf0e8b3	partial	Combo loss message obstructs play without a subsequent choice
+h23	7bc8761d8d960a	partial	Looking at the multiplier causes misses without a subsequent decision
+h23	860c463f785fce	none	Lost checkpoints concern collision problems without score effects
+h23	8b5deb98036b7a	none	Multiplier increases game speed instead of streak scoring
+h23	9fa840a6f508f1	none	Overlapping display hides values without any multiplier loss
+h23	aa7c504991b997	none	Delayed jumps lack a connection to a score chain
+h23	b675c10b5ebdc0	partial	Explains combo rating loss after missing without a response
+h23	bb83125f0e5827	partial	Mistimed jump wipes flawless progress without a reported response
+h23	c6d080579ee431	none	Combat combinations are unrelated to a scoring streak
+h23	d7dc0c2711a9e4	partial	Explains combo scoring without a broken streak or response
+h23	dea47cda28d173	partial	Movement preserves multiplier without describing a response to losing it
+h23	e156bb8600ad79	none	Multiplication concerns enemy counts instead of scoring streaks
+h23	e92827214295b7	partial	Maintaining a scoring chain is described without a break
+h23	ee352d3fefb8bb	none	Persistent upgrades improve scoring without a streak reset
+h23	ef63c8177fada6	partial	Explains death resets and bomb protection without a subsequent action
+h26	1a4158ac339e04	partial	Measures waiting between timed individual turns in multiplayer
+h26	2806f0f13f9115	none	Waits for useful cards instead of other participants
+h26	284ed36615fd5c	partial	Waits through computer opponents' timers without simultaneous choices
+h26	2d5b03a5cc8348	none	A transition bug lacks any account of waiting
+h26	39d63db2f60774	partial	Slow movements prolong waiting for a separate turn
+h26	57b03e1239318e	none	Delayed animal corrections concern editing restrictions without reported downtime
+h26	685410a90b7eb7	partial	Other players wait for a hidden confirmation during sequential turns
+h26	6ce09b6ba3233f	partial	Values thinking time during a computer opponent's move
+h26	793385b9473587	partial	Wants adoption outside individual turns without testing concurrent choices
+h26	915044ae9ea0e2	none	Action limits reveal nothing about simultaneous timing or waiting
+h26	94e2fed6a968e5	none	Waits for a shuffle without linking it to other players
+h26	9a81f3add98bf1	direct	Simultaneous turns leave the player with little downtime
+h26	9d7214291821b2	none	Strategic delay concerns resource timing instead of other players
+h26	9df3154e5ff9c7	none	Chapter saves concern reloading progress
+h26	b6f98a8207862b	partial	Waits for an inactive computer opponent until timeout
+h26	d17be1c03799f5	partial	Explains unlimited sequential turns without reporting experienced downtime
+h26	d38760f040e968	none	Difficulty handling cards supplies no turn timing evidence
+h26	da70a08702a4f7	partial	Simultaneous turns increase overall pace without specifying personal downtime
+h26	dc422b721c8e88	partial	Comfortable turn pacing lacks simultaneous selection or explicit waiting
+h26	e16c37c3c226f1	partial	Reports prolonged waits between turns without simultaneous selection
+h26	e17c1106305dee	partial	Family members grow bored waiting between separate turns
+h26	e456881653fa54	partial	Visible computer actions cause waiting without simultaneous selection
+h26	e60993b8e10fe4	none	Advance information affects risk assessment without turn timing
+h26	f04f661743eba3	none	Strong enemies delay the opening without waiting on opponents
+h26	f32179e0dfcda4	partial	Dislikes waiting to play cards under enforced turn order
+h26	f7d02bdc9dfb5a	partial	An inactive opponent prolongs a separate turn until forfeiture
+h29	02cdb93272a36f	none	Elimination appears as an objective without a victim's experience
+h29	0dbbda4c911701	none	Repeated career losses lack continued play by others
+h29	14415ba973fc6f	none	Wasted time with friends lacks any reported elimination
+h29	4ae100fa931575	none	Lighting and controls concern board presentation
+h29	64c7119982e3d0	none	Interference and positioning lack a player knockout
+h29	6b080a6876fc11	none	Slow computer turns occur without any elimination
+h29	6dcec3f6032b94	partial	Watches computers after elimination with timing and duration unspecified
+h29	71d3aab147b751	none	Chess pieces are removed while the player remains active
+h29	76f4ea9b661905	direct	First round knockout leaves a long wait for three computers
+h29	7869799cc746e0	none	Unskippable victory sequence follows winning without ongoing opponents
+h29	80587f193e1b55	partial	Possible elimination before acting occurs in very brief rounds
+h29	8d10a487f91880	partial	Knockouts force missed turns without showing prolonged early exclusion
+h29	b38006debea277	none	Board occupation objective lacks player elimination
+h29	bacfb7b162710f	none	Clock loss ends a match without continuing table play
+h29	c7bcebcfc4ae42	none	Sluggish menu controls lack an elimination event
+h29	d6325f9bb54e17	none	Repetition across rounds lacks any early exit

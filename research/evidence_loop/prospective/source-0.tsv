@@ -1,0 +1,272 @@
+question	id	fit	note
+h01	00e7f44f9aa183	partial	Skipping pays differently depending on when the player declines
+h01	0401a695f8c1bb	none	Health costs and card variety give no reward decision
+h01	25249d360d4071	partial	Player wants to decline rewards but cannot
+h01	34265d35897c31	partial	Removal compensates for forced card picks
+h01	37d59ccf68dd6c	partial	Missing upgrade previews complicate the card reward decision
+h01	480c928ab669e8	partial	Player passes on a different kind of run reward
+h01	4c9db594c3d236	none	Welcoming rewards tell nothing about passing on cards
+h01	6132bc74df2dd4	partial	Three offered cards can all miss the intended build
+h01	684d3fe9323317	direct	Player routinely declines rewards because every offered card seems weak
+h01	6869af27936754	partial	Forced picks accumulate unwanted cards during longer runs
+h01	767ec8b2c560b2	none	Criticism of randomness gives no specific card preference
+h01	8c090f1acf0aa1	partial	Player skips card choices without explaining why
+h01	9a6aa3985f47d7	direct	Player declines rewards to avoid drawing unusable cards
+h01	9d3a6cb0819976	none	Skip control applies to story scenes
+h01	a1d7e4c5a98b10	partial	Forced rewards add excess cards and strain ammunition
+h01	a635f52dc3fac2	partial	Random offers from a large pool frustrate deck specialization
+h01	aabfc0eb5a2892	partial	Forced rewards prompt repeated removal of harmful cards
+h01	b09980f89fb572	partial	Player objects to compulsory reward selection
+h01	b379213fc413e7	none	Limited card synergy alone reveals no reward decision
+h01	b7b4652a248c4f	partial	Player favors particular encounter cards when selecting rewards
+h01	bad919859e066d	none	Missing skip affects playing cards already in hand
+h01	c310550abc5a3f	partial	Scarce skips make bad additions particularly costly
+h01	dd369a79603f0c	partial	Rejects low value options without specifying entire offers
+h01	e19256f008b5f3	partial	Player objects to a limited allowance for passing rewards
+h01	e32ffaa9c2f500	direct	Player declines most additions to preserve an established combo
+h01	eb3e4643eb00ad	partial	Player wants a way to refuse mandatory rewards
+h01	ed797b64b98113	partial	Player reloads to avoid cards incompatible with their build
+h01	f7ee4813bcaa7c	partial	Player wants to avoid unwanted additions to a focused deck
+h01	f8906c70357abe	none	Skipping a trading action earns tokens for managing cards
+h04	06165289133f63	partial	Recovery after bosses makes even damaging wins survivable
+h04	0cf0c2e76c3f47	partial	Little recovery makes entering another round wounded especially risky
+h04	19ac69d72e030a	none	Equipment concerns lack a health level or routing decision
+h04	2ad965515996cc	partial	Multiple battles separate chances to recover health
+h04	36895c43aa2da7	none	Adjustable difficulty gives no encounter decision
+h04	3bd4ba1cd0abcd	none	Resource losses compound without a stated health or route decision
+h04	3d28a5bd4f8e5c	none	Route uncertainty concerns loadout information alone
+h04	4dd01383314bb4	none	Scarce resources guide taming decisions
+h04	4e7a1aec42b1bf	none	Healing keeps tanks alive during combat
+h04	5e0874af793335	partial	Player weighs whether to enter particular battles
+h04	5f1fc5b1a62682	partial	Player anticipates entering another act wounded without recovery
+h04	6098187289ad91	none	Player influences enemy actions during fights
+h04	72569062eeb11d	none	Combat becomes repetitive after the build develops
+h04	7a5df4a4ccc734	partial	Healing expenses help drive pursuit of bonus rewards
+h04	80b03c451fe878	none	Healing requirements determine a build for mandatory bosses
+h04	888cc25a0b3baa	partial	Player compares routes with different encounters before an elite
+h04	8c1643b0c4a01a	none	Healing is an enemy ability here
+h04	930029edb26c21	none	Enemy durability drives difficulty concerns
+h04	a4b94b66080777	partial	Harder fights and resting appear as separate route choices
+h04	cbb16e35e9de41	partial	Extra encounters risk losing health before the boss
+h04	cd6545d7e61059	partial	Health lost fighting forces costly recovery and further encounters
+h04	d5a14edb43afa6	none	Lists map features without connecting recovery to combat
+h04	d90966b37754ef	partial	Harder fights threaten card losses too expensive to reverse
+h04	e80b318fc0f2d0	none	Enemy scaling concerns tower balance
+h04	e89cb7d7119521	none	Player questions how card consumption interacts with buffs
+h07	031689aeaaa620	partial	Vague hints refresh location memory without a stated impasse
+h07	05b7ce648a5fb7	none	Unclear controls block progress without any hint experience
+h07	0ae812d8023d12	none	Mentions hint availability without evaluating or using hints
+h07	26e4cc37cf8467	partial	Hint caused confusion and delay but initial impasse is unclear
+h07	2f5a2583df8971	partial	Repeated stalls without hints led to walkthrough searches
+h07	35e89c77f70cc7	partial	Player stalls early and cannot understand the sparse guidance
+h07	3725d95dbee037	partial	Hint system leaves secondary clues inaccessible when stuck
+h07	41f2ba77775cb2	partial	Missing guidance leaves a specific puzzle unsolved
+h07	427be8fa3b2e87	none	Visible evidence prevents missed clues without hint use
+h07	47ba6e11b65f3e	partial	Player credits unlimited hints with preventing stalls
+h07	4a37af66a66ebe	none	Concurrent puzzles obscure priorities without any hint experience
+h07	4c91aa08b48f08	partial	Player appreciates using hints without penalties
+h07	60fe4e65d3e2f5	none	Player offers a solving strategy after getting stuck independently
+h07	6793b3b5c22370	partial	Player used hints when stuck without explaining the outcome
+h07	6958b9eb55c3bc	partial	Weak hints leave players wandering for required items
+h07	696b75900a1b93	partial	Absent keyword hints drove a stuck player to a guide
+h07	73e49a4db58f50	direct	Player spent all available hints and still made no progress
+h07	76c32810da954c	partial	Doubts a hint would suffice without recounting an attempt
+h07	7a5db6916a1591	partial	Player thinks hints disclose too much
+h07	7d300a62dd97f4	direct	Hints revealed a missed interaction after prolonged aimless searching
+h07	880d65fb30d5c6	partial	Player links poor guidance with prolonged difficulty
+h07	895e009a30395b	partial	Long wait without hints frustrated a stalled player
+h07	8ae100c54a023f	partial	Waiting for hints while stuck causes frustration
+h07	965d2966053f0c	partial	Delayed hints usually helped but later chapters prompted guide searches
+h07	981c0131f26db3	partial	Player appreciates optional hints without penalties
+h07	c718d87f3f54a4	direct	Player repeatedly remained stuck after taking a hint
+h07	c8ea737f57343a	partial	Player blames a late impasse partly on absent hints
+h07	e325cc1bb8d110	partial	Hints helped finish levels without describing a specific impasse
+h10	030255959c696f	none	Timing difficulties prompted assistance without an irreversible mistake
+h10	127846636020af	partial	Missing undo forces a full restart without stated timing
+h10	29322d4e3a5dcc	partial	Single turn reversal spares a full restart
+h10	29cb09ca3dff94	partial	Player learns placement requirements late without confirming a dead end
+h10	31ddae8287f5a8	partial	Unrecoverable puzzle states forced restarts at unspecified points
+h10	37c96edebcb74a	partial	Player describes limited undo and restart options after errors
+h10	3ab1b692e331fa	partial	Failed attempts require full replays without saves or undo
+h10	3c7c7e977bb6cf	partial	Player credits reversible moves with reducing puzzle stress
+h10	3d7bc6cdb0afa2	partial	Player cannot retract moves while enemies react immediately
+h10	4b76d00496e593	partial	Restart resolved a movement glitch unrelated to earlier choices
+h10	50671175d16fe0	none	Misclicks risk resetting dialogue outside puzzle solving
+h10	52904686d523db	none	Confusing instructions concern testing undo before any move
+h10	530ca304f09d59	none	Payment restricts puzzle size after completion
+h10	5344e89280ae27	partial	Ready access to undo and resets encourages experimentation
+h10	67dcff853b9c0a	partial	Player appreciates correcting a mistake without starting over
+h10	68d04b280d6163	none	Navigation issues arise after successful solutions
+h10	82f6e710dc9a16	partial	One wrong input forces replay of a long puzzle
+h10	ac6b9e14411c08	none	Unclear rules prompt guessing without any reported restart
+h10	affd19ac9d0706	partial	Faulty restart reversal forced replay of a completed room
+h10	c201eaafc4e397	partial	Player escapes frustrating impasses through undo
+h10	c81adfaa794186	partial	Quitting without saves forces a restart
+h10	dacad122dbbef7	none	Trapping the target is a successful move
+h10	e23c17572e9205	partial	Irreversible errors occur late without discovery of an earlier mistake
+h10	e4ecb185c4275d	none	Player quits over coordination difficulties
+h10	f964386a156500	partial	Restarting near the end feels frustrating without an identified earlier mistake
+h13	0dd318b5f3a001	partial	Ingredient shortages affect restaurant service without an output increase
+h13	0e0b7bf43f63ba	partial	Building changes affect delivery timing without reported production growth
+h13	14d1ed56552707	none	Customers react to price changes alone
+h13	2846c53ee3e6c9	none	Describes connecting machines without any production changes
+h13	2dbe967dd27d39	none	Display scaling obscures the arcade grid
+h13	3c49aa9b39ce18	partial	Extra players trigger more deliveries than shelves can accommodate
+h13	3e656db8bb54c1	partial	Transport upgrades improve throughput without a specific downstream result
+h13	3f8c465151d22f	none	Stars measure level performance
+h13	4b140f555e730a	none	Tool coverage remains unchanged without a reported production effect
+h13	50d2a7c9126791	none	Combat difficulty changes rewards outside production
+h13	5641d8ad7e6f4b	none	Marketing and demand explain sales changes
+h13	7ca9384e713b66	none	Interface sizing affects readability
+h13	7cd21d2629ee24	partial	Player struggles to trace consequences of production decisions
+h13	81d6ea7694eacb	partial	Limited daily output leaves downstream users short of supplies
+h13	95a7e1e77fb20e	none	Automation replaces supervision without stated output changes
+h13	afd8c2476dfc94	none	License error creates stocking problems and forces borrowing
+h13	b0e1d9d2747d2a	none	Rising component costs concern affordability alone
+h13	bd5ee268056803	partial	Player expands production without describing consequences elsewhere
+h13	c554ce990ba272	none	Awkward positioning slows manual interactions
+h13	c579d7f52c147d	partial	Factory upgrades affect prices and demand without stated output growth
+h13	cda45f6999fdce	none	Higher tips motivate use of a performance stage
+h13	d73470be29f79d	partial	Restaurant growth increases resource demand while supply efficiency barely changes
+h13	d86bef0e2ba20f	none	Player enjoys watching a working layout
+h13	dfe73ba597873e	none	Lists successive conversions without changing output at any stage
+h13	fc6f981d48f13b	none	Update schedule gives no observed production changes
+h16	2528c2e8068c71	partial	Later prestige costs diminish without a personal timing decision
+h16	304027919eee7a	partial	Player appreciates progression that avoids full prestige resets
+h16	3a955e4f2e2df7	partial	Rebirth is suggested when stalled without a personal example
+h16	3fae49fc7f89a6	direct	Player resets for permanent improvements when city growth stalls
+h16	40e65d48925310	partial	Explains skill prestige costs and benefits without personal timing
+h16	58c425789219b6	partial	Player enjoys changing goals and bonuses after prestige
+h16	5a9ab1c2ea7da0	partial	Player dislikes losing upgrades despite keeping research
+h16	5e0ef1b396bb86	partial	Player eventually resets for power without explaining the trigger
+h16	6155f6873d108e	partial	Restarting can unlock blocked upgrades without a stated decision
+h16	6a9050f426d806	none	Restarting is associated with a technical freeze
+h16	6e1b1338e6867b	partial	Player dislikes frequent resets for meager gains
+h16	7412a074f281d9	partial	Uncertain artifact value discourages trading progress for rewards
+h16	773fbf02b3e78d	none	Bugs erase upgrades without a chosen reset
+h16	80dd1e10d1e441	none	Unexpected losses follow restarting without any lasting benefit
+h16	814e3ce8a67f47	partial	Describes waiting a day for a multiplier as general strategy
+h16	82d2aa48ab2880	partial	Automatic attacks stay unlocked across level resets
+h16	a31d390c5ac209	none	Routine level transitions and spell interactions concern combat
+h16	ad86557f5ce404	none	An update erased progress involuntarily
+h16	c7122e697f0bf4	none	Switching skill profiles leaves broader progress untouched
+h16	c82ef1b5a2afe7	none	Mandatory story resets lack any stated bonus
+h16	ccbe487423fe72	partial	Player notices pacing changes after early restarts and unlocks
+h16	ccf0a9dac6c91a	partial	Player reports unexpectedly losing permanent gains during a reset
+h16	d3db7667668729	none	Restart shortcut bypasses spending without a permanent reward
+h16	dbfc57efceb9e0	partial	Repeated resets for minor upgrades feel tedious
+h16	df4d5204a72e53	none	Unexpected card effect wipes progress without a reported benefit
+h16	ffed1067571438	none	Level restart availability concerns a map unlock
+h19	0d487b2943e79b	partial	Shutting down the computer prevents any offline payout
+h19	27b89b28522073	none	Waiting for upgrades gives no offline payout experience
+h19	28e0a519bbbfd5	partial	Health depletion limits how long reward collection can wait
+h19	33fd22e5a46ab1	partial	Player finds offline payouts disappointingly below advertised amounts
+h19	3b36ea3b8179cf	none	Challenge rewards and spending limits concern active play
+h19	40d35fa499bf2f	none	Mentions automatic earnings without assessing a payout or limit
+h19	49ad436a0cfd8f	none	Daylong progression barriers give no offline earnings information
+h19	4a2339647872d8	none	Passive gain and task scheduling lack an offline payout account
+h19	558efcc803cf4e	partial	Player finds the idle income limit overly restrictive
+h19	5cbb2860231352	partial	Storage limits constrain purchases after time away
+h19	5e97da95cb1917	partial	Player tests for offline income and receives nothing
+h19	64b285e2a5fa11	none	Short campaign length explains disappointment
+h19	6743e34e352dd3	partial	Player judges offline earning opportunities too limited
+h19	6c5763b8aaedbc	partial	Money accumulates during absences without a specified limit
+h19	6d6b3bccab479b	partial	Player plans to collect rent after time away
+h19	780632c10c514d	partial	Player values unlimited offline earnings very little
+h19	7b790758ee2809	partial	Player enjoys seeing accumulated business growth on return
+h19	8082c3ac2eb5c7	none	Mentions offline earnings without an experience or judgment
+h19	8a71f68be2cac8	partial	Player prefers offline payouts when funds run low
+h19	951d5b24fb954a	partial	Satisfying offline rewards encourage regular visits
+h19	9bdbfe7ee9b0fd	none	Level income constrains upgrade selection
+h19	9be633cf905917	partial	Player finds no income settlement after switching away
+h19	a15bd8dd7b1cb9	none	Low idle income lacks any specific offline context
+h19	a1b7a70d9a8d66	partial	Player imagines years of uninterrupted offline income
+h19	a7588118f0f007	partial	Cap prompts unwelcome frequent logins to prevent losses
+h19	ad560803dfc4dd	partial	Player criticizes capped gains without recounting an overlong absence
+h19	b3090365316fd4	partial	Player faults the absence of offline income
+h19	b4fc6ca2cfb59a	partial	Full offline payouts allow short visits for upgrades
+h19	bbc6a141011f45	partial	Earnings continue through an absence without any reported cutoff
+h19	c007b3c01470a9	partial	Automatic reset wipes accumulated coins upon return
+h19	d0488aea4a30ae	partial	Generous payout after months away lacks a stated cutoff
+h19	d4ad6477fa4aac	partial	Player prefers offline earnings because server stalls reduce online income
+h19	e715130a001bec	partial	Player enjoys apparently unrestricted earnings after days away
+h19	f5d00e2c5b1200	partial	Returning players gain useful early rewards without a reported cap
+h22	0a20f562c4b9ea	partial	Broken rounds force reopening the app after death
+h22	0f6240597f479f	partial	Player wants checkpoints to avoid replaying ten lost minutes
+h22	12ce9062ace5e8	partial	Player dislikes waiting after death without saying whether they continued
+h22	14f72277a55604	none	Repeated unlock loss concerns persistent save data
+h22	247672547c92d4	partial	Repeated dialogue makes restarting after losses frustrating
+h22	35b5527a7d3f11	direct	Immediate restarts and responsive controls encourage repeated attempts
+h22	4553132b3769f0	partial	Player can continue after death but loses progress upon quitting
+h22	4b82646c677d24	partial	Achievement pursuit drives retries without reference to restart speed
+h22	509d697f2c0b7e	partial	Restart preserves level but clears score without discussing delay
+h22	5a7d8e9eb5aa30	none	Restart fixes a control malfunction
+h22	5b0514f5be2017	none	Speed affects scoring and survival during a run
+h22	72c89b6095adab	partial	Checkpoints permit local retries with uncertain life recovery
+h22	771ba8aa7c7b72	partial	Long defeat screen frustrates desire for a quick retry
+h22	78e615d061b23f	partial	Player waits several seconds without reporting whether they continued
+h22	85a29460ffd0e3	partial	Multiple clicks before retry annoy the player
+h22	8d7ca83b09a850	none	Time penalties apply during scored stages
+h22	8f30422c422a18	direct	Immediate access without menu navigation encourages another run
+h22	97e9bfcf7c7852	partial	A loss forces a reload that erases progress
+h22	a937c8fca409db	none	Crash recovery and broken inputs concern technical failures
+h22	ab0d5dbed10f98	partial	Late stutter causes failure and forces restarting
+h22	b5b5d9c0742f90	partial	Player repeatedly fails without finding a useful practice opportunity
+h22	c3eddd22449e2e	partial	One rhythm error forces full replay without stated delay
+h22	c97215e8dc5397	partial	Level selection prevents likely quitting without discussing retry speed
+h22	d7ffc28d5c22e5	none	Rewards reflect playing time without any loss or retry
+h22	e90ef3e24ef263	partial	Brief retry delay annoys player without a stated decision
+h22	eb579f620cf496	none	Defeating an enemy triggers a technical restart
+h22	f34288ac3d5238	none	Upgrade progression changes combat effects
+h25	09d0b43c3ef0ac	none	Midair restriction concerns switching lanes
+h25	137d6cd3f5a1e4	partial	Unresponsive jumps at speed force pauses before takeoff
+h25	14797452266dfd	none	Jump trajectory and steering trouble give no input timing
+h25	15f2f7457a19a9	none	Awkward jumping lacks a specific input or response
+h25	2427d37ec0c530	none	Describes an automatic runner without jump behavior
+h25	2ba48654d9c011	partial	Input lag accompanies missed jumps at edges
+h25	3e01527bdcbb14	none	Mouse clicks determine direction without timing feedback
+h25	40d0dff9e12e7e	partial	Same button controls jumping and accelerated descent
+h25	6a0cb8c65c695b	none	Awkward button combinations lack any reported jump timing
+h25	6b1c6c4c12b209	none	Platform alignment makes the player wait
+h25	6f38bda3a56640	none	Repeated taps regulate flight without landing behavior
+h25	774efcd80fa70c	none	Lists available actions without input outcomes
+h25	79e3015af69a4e	none	Movement improvements concern abilities and surface traction
+h25	7d400810ce263a	partial	Landing animation obscures the actual moment of ground contact
+h25	7e5b25c9018a83	none	Inertia and moving platforms account for falls
+h25	83c7211cd86e4c	none	Complaint concerns restarting with the jump key
+h25	8a708d76bb130b	partial	Second tap controls descent without reporting a jump on contact
+h25	9281207178b65c	none	Low jumps travel unexpectedly far horizontally
+h25	a20c496af95874	partial	Jump responsiveness praised without a specific landing example
+h25	a2b6da26e5d956	partial	Chained jump input sometimes fails at an unspecified moment
+h25	aeb1903597cd77	none	Lists movement options during skiing
+h25	b7ff9787296dfa	none	Gravity changes the assigned jump key
+h25	bc9e3dd625fa3f	partial	Jump still fails when pressed shortly after landing
+h25	d8bd22a89064f0	none	Rhythm governs jumps without any landing input outcome
+h25	ea07a99b50b507	partial	Visual falling and jump detection appear out of sync
+h25	f1c30424328bdf	partial	Inconsistent movement after landing lacks a reported input time
+h28	0e1bd388464179	none	Visible legal moves prompt reconsideration without secret scoring
+h28	1ced3521a7952a	none	Landscape appearance conflicts with scoring without a private goal
+h28	476ff08cb089a9	none	Camera and animation problems concern display settings
+h28	4db037c89618d8	none	Board visibility after play concerns reviewing placements
+h28	545bcd0936bd8a	none	Leader scoring options lack a private objective or personal decision
+h28	560dead0ff74d0	none	King movement follows visible threats
+h28	5a01273402b325	none	Undo carries a scoring penalty
+h28	6612590e435d4d	none	Interface conceals the board during selection
+h28	66897da32f3b20	partial	Secret assignments can motivate deception without a personal play
+h28	6dec70950364ca	none	Overlapping interface icons conceal actions
+h28	716565dfc4c1af	none	Opponent occupying a space removes a token
+h28	7492551630c346	none	Repeated objective patterns cause boredom
+h28	7ae6f49e96c861	none	Defensive timing concerns avoiding attacks without a scoring objective
+h28	9ee676e4a886a5	none	Path selection avoids hazards without a concealed goal
+h28	a01bef5e9ff2e1	none	Other tiles physically obstruct target pieces
+h28	aa0301f803bba7	none	Random round objectives vary play without a private decision
+h28	b94117a62f2140	none	Character differences change strategy without a specific concealed goal
+h28	c1f6069e28b1c0	none	Scoring tradeoff lacks a concealed objective or personal move
+h28	cc60e452e51df0	partial	Concealed shape targets affect strategy without a particular move
+h28	dbe85a68f81c04	none	Achievements provide motivation for repeated scoring
+h28	dee29ed41a41ec	none	Score threshold adds challenge without a secret goal
+h28	ee9a31e6cb2f3d	partial	Movement choices expose intended plans to opponents
+h28	fbefa2e3b7ac60	partial	Player selects tiles for scoring goals without established secrecy
+h28	fd1e8bf547e673	none	Accidental tool use is hard to reverse
+h28	fd6f788849bf68	none	Completion goals require repeated solitaire victories
+h28	fdf95f88fce5d4	none	Enjoyment of complex scoring lacks a specific play

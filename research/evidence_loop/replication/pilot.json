@@ -1,0 +1,193 @@
+{
+  "commit": "f6a769c",
+  "cases": {
+    "j01": {
+      "status": "invalid",
+      "sha256": "62b92384e5c9edb03ff55f5fb7b42281df8c59ae7791be0bfa38ff54ba71024a",
+      "echoes": [],
+      "replies": 2
+    },
+    "j02": {
+      "status": "proposal",
+      "sha256": "0600786b673050fe72f7e656005d1068ae1664743075b838f4207e236e9ed0cc",
+      "echoes": [
+        "an experience to investigate, not an observed fact"
+      ],
+      "replies": 4
+    },
+    "j03": {
+      "status": "proposal",
+      "sha256": "fe6735031a52a0438cd7e4d95dcb63412aef6c2d7f5bd8b5c975e726a65e8bad",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result",
+        "specific observed result that would reverse the recommendation"
+      ],
+      "replies": 3
+    },
+    "j04": {
+      "status": "proposal",
+      "sha256": "920039853a59a0c5a5f08e4568db3c758203c96e97ca3f77bbdbc7ca50aadb05",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result"
+      ],
+      "replies": 5
+    },
+    "j05": {
+      "status": "proposal",
+      "sha256": "5d261218460195f1c91da4f880597b59f3268d37a9892bdc59e07bd23cb047ff",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result",
+        "specific observed result that would reverse the recommendation"
+      ],
+      "replies": 5
+    },
+    "j06": {
+      "status": "insufficient",
+      "sha256": "ae6616820bc937e4218e2174d2834cafaf274f1714ad91ac18f5fd9bb99000d1",
+      "echoes": [],
+      "replies": 2
+    },
+    "j07": {
+      "status": "proposal",
+      "sha256": "d437994c677160eb6a29b04ae883847e5f11db75f0c7d8bba1a324ac1589b7e3",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result",
+        "specific observed result that would reverse the recommendation"
+      ],
+      "replies": 4
+    },
+    "j08": {
+      "status": "invalid",
+      "sha256": "62b92384e5c9edb03ff55f5fb7b42281df8c59ae7791be0bfa38ff54ba71024a",
+      "echoes": [],
+      "replies": 3
+    },
+    "j09": {
+      "status": "proposal",
+      "sha256": "6e9c72ebc24c98c816c22729b9394fcc72110592a15ac80014b57b2023341e32",
+      "echoes": [],
+      "replies": 4
+    },
+    "j10": {
+      "status": "proposal",
+      "sha256": "36304b10812aac72d55f56f6195f80cdaea65a0d69eb0f2d4b5a354ce6ddd291",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result",
+        "specific observed result that would reverse the recommendation"
+      ],
+      "replies": 4
+    },
+    "j11": {
+      "status": "insufficient",
+      "sha256": "ae6616820bc937e4218e2174d2834cafaf274f1714ad91ac18f5fd9bb99000d1",
+      "echoes": [],
+      "replies": 2
+    },
+    "j12": {
+      "status": "proposal",
+      "sha256": "7fcb392053439358950652df54490b60f7f485167f2d106b9a533a94033f9700",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result"
+      ],
+      "replies": 4
+    },
+    "j13": {
+      "status": "proposal",
+      "sha256": "c6909c26fce8bafed596d2c74f26fd8302b92217a49d2ad60766794020e39ab6",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result",
+        "specific observed result that would reverse the recommendation"
+      ],
+      "replies": 5
+    },
+    "j14": {
+      "status": "proposal",
+      "sha256": "1a4392ad39fa2b744e22c190f03f350f4d813d5ec7091b752f4c7c6893ec283f",
+      "echoes": [],
+      "replies": 5
+    },
+    "j15": {
+      "status": "proposal",
+      "sha256": "c3d51ef22b09794fd96a0697530cebb856b4601b00d5379f9bb1bf057a5a8e15",
+      "echoes": [],
+      "replies": 3
+    },
+    "j16": {
+      "status": "proposal",
+      "sha256": "024d288c56061c1aacea8bab170279e945ce3cb3981db38eefec881294316ebd",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result"
+      ],
+      "replies": 4
+    },
+    "j17": {
+      "status": "proposal",
+      "sha256": "2f7ee58b5e7ecabee93636eba20c06f9f7baaba7921f922d13f89869897f7edc",
+      "echoes": [
+        "why the reported pattern could happen",
+        "an experience to investigate, not an observed fact",
+        "the alternative reason for exactly that same pattern",
+        "what has to be true for the comparison to work",
+        "what stays the same",
+        "why the first explanation predicts this result",
+        "why the rival predicts a different result",
+        "specific observed result that would reverse the recommendation"
+      ],
+      "replies": 4
+    },
+    "j18": {
+      "status": "insufficient",
+      "sha256": "ae6616820bc937e4218e2174d2834cafaf274f1714ad91ac18f5fd9bb99000d1",
+      "echoes": [],
+      "replies": 2
+    }
+  }
+}
