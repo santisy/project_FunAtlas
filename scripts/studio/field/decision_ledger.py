@@ -91,6 +91,7 @@ def receipt(row):
     raw = row["content"]
     if (
         row["status"] != "ok"
+        or not isinstance(raw, bytes)
         or sha256(raw).hexdigest() != row["checksum"]
         or tokens(raw) != row["units"]
     ):
@@ -107,13 +108,18 @@ class Ledger:
             account = db.execute("SELECT * FROM account WHERE id=1").fetchone()
             if not account or (account["version"], account["cap"]) != (VERSION, LIMIT):
                 raise ValueError("Wrong Decision account or tariff")
-            total, invalid = db.execute(
-                """SELECT coalesce(sum(units),0),coalesce(sum(
-                units<=0 OR units>? OR (status!='ok' AND units!=?)
-                ),0) FROM calls""",
-                (MAX_INPUT, MAX_INPUT),
-            ).fetchone()
-            if total != account["used"] or invalid or total > LIMIT:
+            total = 0
+            for row in db.execute("SELECT * FROM calls"):
+                status = row["status"]
+                if status == "ok":
+                    receipt(row)
+                elif row["units"] != MAX_INPUT or (
+                    status not in {"pending", "invalid", "unsettled"}
+                    and not re.fullmatch(r"http-[1-5][0-9]{2}", status)
+                ):
+                    raise ValueError("Invalid Decision ledger status or reservation")
+                total += row["units"]
+            if total != account["used"] or total > LIMIT:
                 raise ValueError("Decision ledger does not reconcile")
 
     @contextmanager
@@ -143,7 +149,7 @@ class Ledger:
             if row:
                 if row["status"] == "ok":
                     return None, receipt(row)
-                if row["status"] in {"pending", "unsettled", "invalid"}:
+                if not re.fullmatch(r"http-[1-5][0-9]{2}", row["status"]):
                     raise RuntimeError("Unresolved prior call requires reconciliation")
             if not live:
                 raise ValueError("Missing offline Decision receipt")

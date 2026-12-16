@@ -142,23 +142,26 @@ class Decisions:
             raise ValueError("Expected a numeric project number")
         target = f"projects/{project_number}/services/{PLATFORM}"
 
-        def get(resource):
-            return json.loads(
-                self._send("GET", SERVICE + resource), object_pairs_hook=no_duplicates
-            )
+        def fetch(resource, method="GET", data=None):
+            raw = self._send(method, SERVICE + resource, data)
+            try:
+                doc = json.loads(raw, object_pairs_hook=no_duplicates)
+                if not isinstance(doc, dict):
+                    raise ValueError
+            except (ValueError, TypeError, RecursionError):
+                raise CloudError(0, "SERVICE_STATE_UNRESOLVED") from None
+            return doc
 
         def status():
-            doc = get(f"projects/{self.project}/services/{PLATFORM}")
-            if doc.get("name") != target or doc.get("state") not in {"DISABLED", "ENABLED"}:
+            doc = fetch(f"projects/{self.project}/services/{PLATFORM}")
+            if doc.get("name") != target or doc.get("state") not in ("DISABLED", "ENABLED"):
                 raise CloudError(0, "SERVICE_STATE_UNRESOLVED")
             return doc["state"]
 
         state = status()
         if not enable or state == "ENABLED":
             return state
-        result = json.loads(
-            self._send("POST", SERVICE + target + ":enable", b"{}"), object_pairs_hook=no_duplicates
-        )
+        result = fetch(target + ":enable", "POST", b"{}")
         operation = result.get("name")
         if not isinstance(operation, str) or not OPERATION.fullmatch(operation):
             raise CloudError(0, "INVALID_SERVICE_OPERATION")
@@ -168,7 +171,7 @@ class Decisions:
             if result.get("done") is True:
                 return status()
             time.sleep(2)
-            result = get(operation)
+            result = fetch(operation)
         raise CloudError(0, "ENABLE_PENDING")
 
 
