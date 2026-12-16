@@ -20,6 +20,10 @@ LIMIT = 100 * UNITS
 MAX_INPUT = 262_144
 LEDGER = Path.home() / ".local/share/funatlas/engine/decision-2.sqlite3"
 VERSION = "decision-2-global-standard-2026-12-16"
+INTERVAL_NS = 35_000_000
+PACE = """CREATE TABLE IF NOT EXISTS pacing(
+ id INTEGER PRIMARY KEY CHECK(id=1), next_ns INTEGER NOT NULL, slow_until_ns INTEGER NOT NULL
+)"""
 SCHEMA = """
 CREATE TABLE account(
  id INTEGER PRIMARY KEY CHECK(id=1), version TEXT NOT NULL, cap INTEGER NOT NULL,
@@ -99,6 +103,17 @@ def receipt(row):
     return raw
 
 
+def next_slot(db, now):
+    """Share a clock between live workers. Replays consume neither money nor time slots."""
+    db.execute(PACE)
+    db.execute("INSERT OR IGNORE INTO pacing VALUES(1,0,0)")
+    previous, slow_until = db.execute("SELECT next_ns,slow_until_ns FROM pacing").fetchone()
+    send_at = max(previous, now)
+    gap = INTERVAL_NS * (3 if now < slow_until else 1)
+    db.execute("UPDATE pacing SET next_ns=? WHERE id=1", (send_at + gap,))
+    return send_at
+
+
 class Ledger:
     def __init__(self, path=LEDGER):
         self.path = path
@@ -148,7 +163,7 @@ class Ledger:
             ).fetchone()
             if row:
                 if row["status"] == "ok":
-                    return None, receipt(row)
+                    return None, receipt(row), 0
                 if not re.fullmatch(r"http-[1-5][0-9]{2}", row["status"]):
                     raise RuntimeError("Unresolved prior call requires reconciliation")
             if not live:
@@ -166,7 +181,7 @@ class Ledger:
                     "INSERT INTO calls(digest,stage,ts,status,units) VALUES(?,?,?,'pending',?)",
                     (key, stage, time.time_ns(), MAX_INPUT),
                 )
-                return record.lastrowid, None
+                return record.lastrowid, None, next_slot(db, time.time_ns())
         if stopped:
             raise BudgetStop("Global Decision 2 budget reached. No more calls allowed.")
 
@@ -187,6 +202,12 @@ class Ledger:
             )
             if changed.rowcount != 1:
                 raise RuntimeError("Duplicate settlement")
+            if status == "http-429":
+                now = time.time_ns()
+                db.execute(
+                    "UPDATE pacing SET next_ns=max(next_ns,?),slow_until_ns=?",
+                    (now + 2_000_000_000, now + 60_000_000_000),
+                )
             db.execute("UPDATE account SET used=used-? WHERE id=1", (MAX_INPUT - amount,))
 
     def call(self, stage, body, client=None):
@@ -196,9 +217,12 @@ class Ledger:
         if data.get("model") != MODEL or not isinstance(data.get("input"), str):
             raise ValueError("Expected the pinned text deployment")
         key = sha256(body).hexdigest()
-        ident, cached = self._reserve(key, stage, client is not None)
+        ident, cached, send_at = self._reserve(key, stage, client is not None)
         if cached is not None:
             return cached
+        delay = send_at - time.time_ns()
+        if delay > 0:
+            time.sleep(delay / 1_000_000_000)
         start = time.monotonic_ns()
         try:
             raw = client.decide(body)

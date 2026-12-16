@@ -57,12 +57,12 @@ def load(source):
 
 
 def classify(ledger, client, stage, entry):
-    for attempt in range(3):
+    for attempt in range(5):
         try:
             result = model.screen(ledger, client, stage, entry["passage"])
             return dict(key=entry["key"], **result)
         except CloudError as e:
-            if e.code not in (401, 429, 500, 502, 503, 504) or attempt == 2:
+            if e.code not in (401, 429, 500, 502, 503, 504) or attempt == 4:
                 raise
             time.sleep(2**attempt)
 
@@ -80,7 +80,7 @@ def evaluate(source, records, project, workers):
         def one(row):
             return classify(ledger, client, source, row)
 
-        for chunk in batched(records, workers * 8):
+        for chunk in batched(records, min(len(records), workers * 32)):
             part = list(pool.map(one, chunk))
             hist.update(r["action"] for r in part)
             output.extend(part)
@@ -121,7 +121,7 @@ def run(source, project, workers, start=0, take=None):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("source", choices=("study", "fresh", "recover"))
+    cli.add_argument("source", choices=("study", "fresh", "recover", "extension", "confirm"))
     cli.add_argument("--live-project")
     cli.add_argument("--workers", type=int, choices=range(1, 49), default=8)
     cli.add_argument("--start", type=int, default=0)

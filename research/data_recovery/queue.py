@@ -18,6 +18,7 @@ from .restore import RAW, ROOT
 from .run import read_lines, save
 
 FRESH = ROOT / "raw" / "coverage.jsonl"
+EXTENSION = ROOT / "raw" / "extension.jsonl"
 FRAME = Path("docs/v05/passage-depth.tsv")
 PARENT = "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd"
 
@@ -160,13 +161,27 @@ def create(kind):
     if state.pack.revision != PARENT:
         raise ValueError("Select the checked parent")
     recover = kind == "recover"
-    source = RAW if recover else FRESH
+    source = {"recover": RAW, "fresh": FRESH, "extension": EXTENSION}[kind]
     prior = excluded()
     seen = {s.sha256 for s in state.pack.sources.values()} | {
         n.span.sha256 for n in state.pack.notes.values()
     }
     seen.update(s.sha256 for s in state.pack.catalog.values())
     seen.update(p.span.sha256 for p in state.pack.proposals.values())
+    if kind == "extension":
+        for name in ("fresh", "recover"):
+            for earlier in read_lines(ROOT / "private" / (name + ".jsonl")):
+                seen.update(
+                    (
+                        earlier["source"]["sha256"],
+                        earlier["span"]["sha256"],
+                        digest(clean_key(earlier["passage"]).encode()),
+                    )
+                )
+        for audit in read_lines(ROOT / "filter/mapping.jsonl"):
+            seen.update(
+                (audit["source"], audit["span"], digest(clean_key(audit["passage"]).encode()))
+            )
     # The new selection excludes all previous draws. Recheck cross-stream duplicates at merge.
     with FRAME.open(encoding="utf-8") as f:
         depth = {int(r["app"]): int(r["retained_docs"]) for r in csv.DictReader(f, delimiter="\t")}
@@ -199,5 +214,5 @@ def create(kind):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("kind", choices=["recover", "fresh"])
+    parser.add_argument("kind", choices=["recover", "fresh", "extension"])
     create(parser.parse_args().kind)
