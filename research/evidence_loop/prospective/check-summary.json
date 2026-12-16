@@ -1,0 +1,66 @@
+{
+  "sha256": "02e2e66e0909dfbf4c3bf5dfbddb8517ae8a00e2782d43176c6a2e70b810efea",
+  "pairs": 137,
+  "matrix": {
+    "partial_partial": 66,
+    "none_none": 45,
+    "direct_direct": 15,
+    "partial_none": 4,
+    "none_partial": 2,
+    "partial_direct": 1,
+    "direct_partial": 4
+  },
+  "arms": {
+    "standard": {
+      "agreed_direct": [
+        "h01",
+        "h03",
+        "h06",
+        "h07",
+        "h17",
+        "h22"
+      ],
+      "cited_agreed_direct": [
+        "h01",
+        "h03",
+        "h07",
+        "h17",
+        "h22"
+      ]
+    },
+    "fixed": {
+      "agreed_direct": [
+        "h01",
+        "h06",
+        "h07",
+        "h16",
+        "h17",
+        "h22"
+      ],
+      "cited_agreed_direct": [
+        "h01",
+        "h16",
+        "h17",
+        "h22"
+      ]
+    },
+    "expanded": {
+      "agreed_direct": [
+        "h01",
+        "h06",
+        "h07",
+        "h08",
+        "h16",
+        "h18",
+        "h22",
+        "h26"
+      ],
+      "cited_agreed_direct": [
+        "h01",
+        "h18",
+        "h22",
+        "h26"
+      ]
+    }
+  }
+}

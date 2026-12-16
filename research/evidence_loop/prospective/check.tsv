@@ -1,0 +1,138 @@
+question	id	fit	note
+h01	00e7f44f9aa183	partial	The timing of a skip changes the gold payout, but no personal motive is given.
+h01	0401a695f8c1bb	none	Healing prices and varied cards reveal no reward decision.
+h01	684d3fe9323317	direct	The player routinely passes on the entire offer because the choices seem weak.
+h01	9a6aa3985f47d7	direct	The risk of drawing unusable cards led the player to decline rewards.
+h01	e32ffaa9c2f500	direct	Once a combo worked, the player declined most offers because few cards fit it.
+h02	0be03db5256716	none	Discarding for a mana conversion says nothing about saving a card between turns.
+h02	18667a6687f3d9	partial	The player selects cards to retain without identifying any forced discard rule.
+h02	78a827c93d6400	partial	Losing the hand makes draws valuable, but no particular play is described.
+h02	f0ab0ae5ed7460	partial	The player forgoes draws to retain a card without explaining what normally happens at turn end.
+h03	1213d8d7dd7c99	partial	The player favors removal over shop relics without reporting a purchase or later hands.
+h03	16144b6b3b1b9d	partial	The cost of removal discourages experiments, with no subsequent draws reported.
+h03	442aabd6940730	direct	After paying to clear statuses, the player saw enemies replenish them and spoil two turns of draws.
+h04	06165289133f63	partial	Expected boss recovery reduces the risk of a poor fight, but no route decision is described.
+h04	0cf0c2e76c3f47	partial	The player explains the risk of barely surviving without healing between rounds but never chooses a fight.
+h04	5e0874af793335	partial	The player weighs whether to fight without mentioning health or later recovery.
+h04	5f1fc5b1a62682	partial	Low health and no recovery cause anxiety after the act, with no encounter choice.
+h04	888cc25a0b3baa	none	The route layout gives no personal tradeoff involving a difficult encounter or recovery.
+h05	07aa229ee2bbce	none	The gamble concerns drawing again during a round.
+h05	08089739093c83	partial	Removal costs contribute to seeking bonuses, but no reward carries an unwanted card here.
+h05	55ecbec53b4250	none	Choosing cards for power or unlocks gives no evidence that a reward adds a liability.
+h05	72d836cc50623a	none	Swapping expensive starters for cheaper cards involves no attached penalty.
+h05	bea30141f0d7c4	partial	The player avoids risky rewards in favor of cash without considering removal of a bundled card.
+h06	08335ef2f21f50	partial	A mistaken input forces a long restart because undo is unavailable.
+h06	1210de08424f65	partial	The player regrets restarting from scratch and cannot try an undo.
+h06	680005d2096a36	partial	The player reverses mistakes while improvising but describes no deliberate test of a possible solution.
+h06	8c3f965b561401	direct	The player reverses earlier work and tries a revised solution to save resources for later.
+h06	fb46dbbf8f3ad2	direct	The player found rewinding useful in trying out alternative solutions.
+h07	031689aeaaa620	partial	Gentle clues help recall box locations, but no impasse is described.
+h07	05b7ce648a5fb7	none	The player struggles with controls without consulting a hint.
+h07	26e4cc37cf8467	partial	A confusing hint prolongs one level, but the player never says they were stuck beforehand.
+h07	73e49a4db58f50	direct	The player ran out of hints while blocked and still could not advance.
+h07	7d300a62dd97f4	direct	After fruitless searching, hints revealed an overlooked object that opened the puzzle.
+h07	c718d87f3f54a4	direct	The player repeatedly remained unable to work out the next step after consulting a hint.
+h07	e325cc1bb8d110	partial	Hints helped finish levels, but difficulty alone does not establish an impasse.
+h08	012a16b4570036	none	Testing contradictions is a solving technique here, with no discovery of new rules.
+h08	055f9480599fec	none	A limit on free attempts explains no puzzle interaction or insight.
+h08	316ba018c58443	partial	The player drags the background by accident but gives no rule inferred from the result.
+h08	4b7ffbecb32774	partial	The player enjoyed deducing rules without identifying a test or a particular discovery.
+h08	8363fb6e21d2be	none	An external discussion supplied the explanation without a reported experiment in the level.
+h08	af1aaf95d2f6ab	none	Praise for instruction and solving tips describes no personal inference.
+h08	dd9ca87a05b4df	direct	Further log pushing revealed that overlap behavior varies with alignment, elevation and terrain.
+h09	02acbae31446d5	none	Repeating a known pattern under time pressure involves no move benchmark.
+h09	145095b917ac30	partial	The player replays to improve personal scores despite having no move target.
+h09	4a5283c76f02d7	none	Spotting a completed square helps solve a puzzle without any replay decision.
+h10	030255959c696f	none	Needing help with jump timing reveals no earlier irreversible move.
+h10	127846636020af	partial	No undo forces a full restart, but the point of discovery is missing.
+h10	82f6e710dc9a16	partial	A bad input costs the whole puzzle without evidence that its consequences emerged near the end.
+h10	e23c17572e9205	partial	The player resents irreversible errors late in long puzzles without discovering an earlier dead end.
+h11	0f5d49dfb5081c	partial	Task ordering explains stalled cashiers, but the player never reports changing the order.
+h11	1d6bc408371af7	none	Operating sliders reveals nothing about work assignments or worker behavior.
+h12	04c6f85c80a5e0	partial	The player sets local prices and quantities but lacks the town or product figures to judge them.
+h12	09091290ae7e90	partial	The player weighs expenses against upgrades without identifying a finding from itemized accounts.
+h12	3212144205aace	partial	A sample calculation shows expansion funds after fixed costs without reporting an expansion decision.
+h12	87ef9e13200355	partial	The player compares dish costs with outcomes at two prices without tying a price choice to a breakdown.
+h12	bdb2fd50af15d6	partial	The player identifies a loss per serving but reports no response to it.
+h12	cf75434198940d	none	The player tracks when sales register without using a breakdown to change operations.
+h13	0dd318b5f3a001	partial	The player reports a shortage during service alongside supply sales without describing any output increase.
+h13	0e0b7bf43f63ba	partial	Building changes influence deliveries, but the account identifies no production increase.
+h13	3e656db8bb54c1	partial	Transport improvements address bottlenecks without an observed effect at a distinct production stage.
+h14	05d663e88b04d7	none	Level gates delay initial hiring without any attempt to cover an absent worker.
+h14	06df02696b7ebe	none	Affordability determines when staff can be hired, with no role change.
+h14	5815e1f3982b3a	partial	Employees fail to clear tables after reassignment, but training and absence are unspecified.
+h14	85ec6bfde5a365	none	New hires relieve the player of manual work without covering another employee across roles.
+h14	c1437ec8b0a768	none	The time spent assigning staff gives no example of a worker switching jobs.
+h15	0e3f1733b6b7a5	none	A missing customer information list reveals no pricing experiment or shortage.
+h15	10eb1a66bd9722	partial	Customers accept maximum prices without complaint, but stock levels are unknown.
+h15	8c1ccb8c9f449f	partial	Higher menu prices reduce visits without any evidence of scarce stock.
+h15	9d6a740beffb38	partial	Customers react poorly to small price rises, with no shortage reported.
+h15	d35bd7fcce474b	partial	Overpricing can provoke complaints, but the inventory example concerns excess supply.
+h16	2528c2e8068c71	partial	Repeated resets reduce future losses, but the player gives no personal timing decision.
+h16	304027919eee7a	none	Gradual progression avoids the reset mechanism in question.
+h16	3fae49fc7f89a6	direct	The player waited until city growth stalled before resetting for lasting improvements.
+h16	40e65d48925310	partial	The skill reset changes experience and requirements without explaining when the player chose it.
+h16	814e3ce8a67f47	partial	The player describes a daily multiplier cycle without reporting a personal decision to reset then.
+h17	0baee68bd42d0a	partial	Banked time permits extra runs after returning, but the player never reports spending it.
+h17	1b25baf404aad6	partial	The player enjoys checking accumulated revenue without describing its use.
+h17	287c30fb04d9a0	direct	The player logs in to collect idle tokens and spends them to bypass delays.
+h17	9755642b332be5	partial	Immediate reinvestment is available, but the player never reports choosing it.
+h18	054d57e0ad08a8	partial	Restarting disables automatic buying without any account of how the player responds.
+h18	0799f15c9d6fcf	direct	On later runs the player keeps automatic buying active and intervenes only to gather resources occasionally.
+h18	b507d33ab77298	partial	Compulsory random purchases reduce control without a player decision to enable them.
+h19	0d487b2943e79b	partial	Shutting down yields nothing, but no elapsed limit or reaction is described.
+h19	27b89b28522073	none	The complaint concerns slow purchases during idle play without any return payout.
+h19	a7588118f0f007	partial	The player resents frequent check-ins to avoid the cap without describing an overlong absence.
+h19	d0488aea4a30ae	partial	The player welcomes a large payout after months away but identifies no cutoff.
+h19	e715130a001bec	partial	The player enjoys several days of income and perceives no limit.
+h20	06259b43313d07	none	Upgrade prices and prestige returns have no connection to a departure offer.
+h20	0dc1d2408e7775	none	Ordinary offline income gives no evidence of a boost offer or choice.
+h20	593b61f146ff82	partial	The player dislikes a paid boost prompt at logout without reporting an ad decision.
+h21	074a15f85bfde2	partial	Grazing can score points, but the player describes no path taken to earn them.
+h21	1490832759bcb3	none	Unfair pursuit and wide turns reveal no close pass or scoring incentive.
+h21	1af603d8aaec60	none	Points come from hitting beats, with obstacles breaking the streak.
+h21	9a891151ddb6a9	partial	The player explains a winding route and a near miss bonus without saying the bonus motivated that route.
+h21	aa98d4ad5e31de	none	Basic avoidance involves no reported narrow escape or points for proximity.
+h21	bf28d0be8e880e	none	The scoring account concerns survival and the absence of a jumping bonus.
+h22	0a20f562c4b9ea	partial	Broken rounds force a relaunch, but the effect on continuing play is unclear.
+h22	0f6240597f479f	partial	The player wants to recover lost progress without saying whether restart time ended the session.
+h22	35b5527a7d3f11	direct	Restarting immediately after a loss helped persuade the player to try repeatedly.
+h22	8f30422c422a18	direct	The player credits skipping menus after failure with making another attempt easy.
+h23	00c6d62f15644e	none	The score resets after the last life without any streak loss or response.
+h23	04260a21aae981	none	Losing the previous game's score affects motivation between games.
+h23	26222c087248cb	none	The goal shift follows losing every life and all points, with no broken multiplier.
+h23	b675c10b5ebdc0	partial	The player criticizes how one miss hurts combo stars without describing their next move.
+h23	ef63c8177fada6	partial	The player explains when the multiplier survives without reporting a response after losing it.
+h24	055e117c987ab2	partial	Flashing lights leave most position cues readable, but no active boost obscures a danger.
+h24	1b28d2e26c10db	none	Dodging becomes harder over levels without any reported interference from visual effects.
+h24	5e61e0fa6e8ec4	partial	Arrows impair visibility during dodges, but their source is never linked to a power-up.
+h24	892d2e4526640f	partial	Matching particles obscure a bullet collision without evidence that a player boost generated them.
+h24	e0bcc6a9a19046	none	The player discusses strength and difficulty pacing without mentioning visibility.
+h24	fe59255955732c	none	Poor synchronization with music causes the timing problem.
+h25	09d0b43c3ef0ac	none	A blocked lane change reveals nothing about how jump presses register.
+h25	137d6cd3f5a1e4	partial	Unreliable high-speed jumps force stops without any account of a press before touchdown.
+h25	2ba48654d9c011	partial	The player reports sluggish controls and failed edge jumps without specifying landing timing.
+h25	8a708d76bb130b	partial	A second tap changes descent, but the player reports no jump attempt on contact.
+h25	ea07a99b50b507	partial	The player describes confusing jump detection without locating the input relative to landing.
+h26	1a4158ac339e04	partial	The player experiences long waits between sequential turns without simultaneous choices.
+h26	2806f0f13f9115	none	The delay comes from waiting to draw useful cards.
+h26	9a81f3add98bf1	direct	The player credits concurrent turns with spending very little time waiting.
+h26	d17be1c03799f5	partial	The player describes unrestricted sequential turns without reporting personal downtime.
+h26	e16c37c3c226f1	partial	The player spends much of the game waiting without identifying concurrent selection.
+h27	06af247e7dcbb2	none	Automatic card stacking involves no competition for worker spaces.
+h27	0c541ab176c795	none	Chaining dice actions gives no instance of a rival occupying a space.
+h27	908aad0e537ebc	none	The player retraces a route to collect their own assistants without a rival blocking it.
+h27	a3a9d906273ba3	partial	Opponents take desired spaces, but the player never describes adjusting their plan.
+h27	f04e21b5bc0c67	none	Planning around assistant collection exposes intentions without any opponent taking a spot.
+h28	0e1bd388464179	none	Visible move options prompt reconsideration without a secret goal.
+h28	1ced3521a7952a	none	Scoring conflicts with visual preferences without any concealed objective.
+h28	66897da32f3b20	partial	Secret assignments may encourage deception, but the player reports no personal move to earn points.
+h28	a01bef5e9ff2e1	none	Tiles obscured by other tiles give no evidence of a private scoring goal.
+h29	02cdb93272a36f	none	Possible elimination of teammates reveals nothing about the eliminated player's wait.
+h29	0dbbda4c911701	none	Repeated losses during a long session give no example of sitting out continued play.
+h29	76f4ea9b661905	partial	The player wants to speed through a long wait after early elimination against bots, with no shared table described.
+h29	8d10a487f91880	partial	Knockouts cost the player turns, but the duration and timing of exclusion are unspecified.
+h30	0f3605a941c317	none	Ship movement limits provide no example of a newcomer receiving advice.
+h30	11d8d30621310e	none	The player requests restrictions on moving pieces without describing guidance from another player.
+h30	206a184f6b470b	none	A tutorial explains the rules before a bot match without any reported turn advice.
+h30	3bf84f69a8c4e3	partial	A first-time player reconsiders a move after seeing options, with no advice from a veteran.
