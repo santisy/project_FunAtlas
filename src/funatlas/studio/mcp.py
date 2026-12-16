@@ -11,6 +11,7 @@ from mcp.types import ToolAnnotations
 from pydantic import Field
 
 from ..config import Settings
+from . import release
 from .channel_search import EvidencePage, EvidenceQuery, search, with_inspection
 from .consult import Answer, Question, consult
 from .discovery import Browse, Inspection, Page, browse, inspect
@@ -142,13 +143,24 @@ def register_local_tools[T](mcp: MCPServer[T], lib: Library, *, current: bool = 
             """Find citation keys by phrase. Use match=semantic to explore paraphrases. Filter by app, topic, kind, phase or operator before ranking."""
             return find(lib, filters)
 
-    @mcp.tool(annotations=READ)
-    @checked_input
-    def inspect_evidence(
-        edition: Digest, keys: Annotated[list[Key], Field(min_length=1, max_length=8)]
-    ) -> Inspection:
-        """Supply both top-level arguments edition and keys. Copy edition from the search reply and pass keys as a list of 1 to 8 distinct evidence keys, even for one result. Trace dates, source links, byte ranges, hashes and screening locally."""
-        return inspect(lib, edition, keys)
+    if isinstance(lib, release.SnapshotLibrary):
+
+        @mcp.tool(name="inspect_evidence", annotations=READ)
+        @checked_input
+        def inspect_snapshot(
+            edition: Digest, keys: Annotated[list[Key], Field(min_length=1, max_length=8)]
+        ) -> release.Inspection:
+            """Copy edition and 1 to 8 distinct keys from search. Trace source links, dates, digests, byte ranges and the audit status of each snapshot addition."""
+            return release.inspect(lib, edition, keys)
+    else:
+
+        @mcp.tool(annotations=READ)
+        @checked_input
+        def inspect_evidence(
+            edition: Digest, keys: Annotated[list[Key], Field(min_length=1, max_length=8)]
+        ) -> Inspection:
+            """Supply both top-level arguments edition and keys. Copy edition from the search reply and pass keys as a list of 1 to 8 distinct evidence keys, even for one result. Trace dates, source links, byte ranges, hashes and screening locally."""
+            return inspect(lib, edition, keys)
 
     @mcp.tool(annotations=READ)
     def compare_openings(before: Draw, after: Draw) -> Comparison:

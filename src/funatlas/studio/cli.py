@@ -14,7 +14,7 @@ from ..db import database, migrate
 from ..embedding import Encoder
 from ..encoder_assets import MODEL_FILES, acquire
 from ..flash import Completion, Flash, request_digest
-from . import billing, review
+from . import billing, release, review
 from .consult import Question, consult
 from .design_model import DesignModel
 from .discovery import Browse, BrowseChannel, PlayerDetail, browse, inspect, topic_coverage
@@ -22,8 +22,9 @@ from .engine import Prior, Request, advise
 from .genres import LABELS
 from .indexing import publish
 from .pack import load
+from .release import configured_version, isolated, open_snapshot, snapshot_pack
 from .revision import diff
-from .service import Library, configured_version, open_library, select_pack
+from .service import Library, open_library, select_pack
 
 
 def show(value: Any) -> None:
@@ -44,7 +45,10 @@ def install(
     fetch: bool = False,
     current: bool = False,
     expanded: bool = False,
+    snapshot: bool = False,
 ) -> dict[str, Any]:
+    if snapshot and current:
+        raise ValueError("Select a single evidence edition")
     if lexical and fetch:
         raise ValueError("Lexical editions require no downloads")
     if fetch:
@@ -53,7 +57,11 @@ def install(
         raise ValueError(
             "Missing or invalid encoder files. Use install --fetch or install --lexical."
         )
-    pack = select_pack(current=current, expanded=expanded)
+    if snapshot:
+        pack = snapshot_pack()
+        settings = isolated(settings)
+    else:
+        pack = select_pack(current=current, expanded=expanded)
     encoder = None if lexical else Encoder(settings.cache)
     with database(settings) as pool, pool.connection() as conn:
         migrate(conn, settings.schema)
@@ -97,6 +105,13 @@ def parser() -> argparse.ArgumentParser:
         epilog="Default edition is v0.4. An explicit flag takes precedence over FUNATLAS_EDITION.",
     )
     versions = p.add_mutually_exclusive_group()
+    versions.add_argument(
+        "--v05",
+        dest="version",
+        action="store_const",
+        const="v05",
+        help="Use the audited snapshot with additional player accounts and historical changes",
+    )
     versions.add_argument(
         "--v04",
         "--expanded",
@@ -253,7 +268,7 @@ def main() -> None:
             show(diff(load(a.previous), load(a.candidate)))
             return
         version = vars(a).pop("version") or configured_version()
-        current, expanded = version == "v03", version == "v04"
+        current, expanded = version == "v03", version in {"v04", "v05"}
         if a.cmd == "ask" and version != "v02":
             cmd.error("Use chat --live for design advice or --pilot ask for a fixed v0.2 plan.")
         if a.cmd in {"tickets", "review"} and version != "v02":
@@ -261,8 +276,25 @@ def main() -> None:
         if a.cmd == "stats":
             if (a.by_genre or a.by_topic) and not expanded:
                 cmd.error("Use --expanded stats for genre and topic coverage")
-            pack = select_pack(current=current, expanded=expanded)
+            pack = (
+                snapshot_pack()
+                if version == "v05"
+                else select_pack(current=current, expanded=expanded)
+            )
             detail: dict[str, object] = {"by_genre": pack.coverage_by_genre} if a.by_genre else {}
+            if version == "v05":
+                from .snapshot import manifest
+
+                record = manifest()
+                detail["snapshot"] = record.model_dump(exclude={"new_games"})
+                detail["searchable"] = len(pack.apps)
+                detail["titles_with_steam_reviews"] = len(
+                    {
+                        pack.apps[k]
+                        for k, n in pack.notes.items()
+                        if pack.sources[n.source].channel == "review"
+                    }
+                )
             if a.by_topic:
                 detail["channel"] = a.by_topic
                 detail["games_by_topic"] = topic_coverage(pack)[a.by_topic]
@@ -276,14 +308,20 @@ def main() -> None:
                     fetch=a.fetch,
                     current=current,
                     expanded=expanded,
+                    snapshot=version == "v05",
                 )
             )
             return
         if a.cmd == "feedback" and not expanded:
             cmd.error("Use --expanded feedback with a private project")
-        with open_library(
-            settings, feedback=a.cmd == "review", current=current, expanded=expanded
-        ) as lib:
+        selected = (
+            open_snapshot(settings)
+            if version == "v05"
+            else open_library(
+                settings, feedback=a.cmd == "review", current=current, expanded=expanded
+            )
+        )
+        with selected as lib:
             if expanded and a.cmd in {"chat", "feedback"}:
                 from .revisions import enable
 
@@ -343,7 +381,10 @@ def main() -> None:
             elif a.cmd == "ask":
                 ask(lib, a)
             elif a.cmd == "inspect":
-                show(inspect(lib, a.edition, a.keys))
+                if isinstance(lib, release.SnapshotLibrary):
+                    show(release.inspect(lib, a.edition, a.keys))
+                else:
+                    show(inspect(lib, a.edition, a.keys))
             elif a.cmd == "tickets":
                 show(review.tickets(lib, status=a.status))
             elif a.cmd == "review":

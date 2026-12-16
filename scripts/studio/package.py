@@ -277,6 +277,7 @@ def selected():
     yield from sky_post_sources()
     for directory, patterns in [
         ("src/funatlas/studio", ["*.py"]),
+        ("src/funatlas/data/v05", ["manifest.json", "observations.jsonl.gz"]),
         ("src/funatlas/data/depth", ["*.json", "*.jsonl"]),
         (
             "src/funatlas/data/field",
