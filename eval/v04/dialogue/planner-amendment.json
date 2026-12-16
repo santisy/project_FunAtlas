@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-12-15T16:39:47+00:00",
+  "failure": "The independent feedback demonstration sent ten indexed lines on its first turn. Both Flash responses selected all ten. Pydantic rejected both with keep.too_long before history selection.",
+  "request_fixture": "scripts/studio/v4_feedback.py REQUEST",
+  "response_replay": "Checked both original input hashes against the unchanged initial and repair prompts. Replayed each archived completion independently. No new hosted calls or held-out questions.",
+  "input_sha256": [
+    "8c4e6dce90a510e9885269484b3e0c008cb3bf369d03988781d036782c2a80f2",
+    "8df3598d9ed418b8f8eda4be2d252f613729cba6375fe815dcca22401b6d5cb3"
+  ],
+  "before": {
+    "registration": "c4ca62f98b31b3ba727d001b7f514183e084bc2642bb60b0104dcaef1bfcc5ce",
+    "valid_responses": 0,
+    "attempts": 2
+  },
+  "after": {
+    "registration": "4594ee8626205af81094536c16be1f9264fa14d481c3efc205661bc64761fd48",
+    "valid_responses": 2,
+    "proposed_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "retained_indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "attempts_needed": 1
+  },
+  "validation": "Strict integer and range checks apply to the entire list. The original six-line cap remains on retained history.",
+  "test_command": "pytest -q --full tests/studio/test_v4_dialogue.py tests/studio/test_v4_dialogue_genres.py --tb=short",
+  "test_result": "54 passed in 34.34s",
+  "test_sha256": "37c460aa57a7e44df3efdf34fb229570977251481e14c853294b888039f6d655",
+  "byte_identical_development_replay": "421935a59a5e9975cbf1c3608bec3c346ab63d3493f63f8925088e8361024420",
+  "limits": "This isolates a parser failure on two responses for one request. It does not measure generated advice, investigation quality, retention quality or prevalence of this failure."
+}

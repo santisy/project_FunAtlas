@@ -1,0 +1,11 @@
+{"kind": "userMessage", "time": "2026-12-15T22:27:14.746143+00:00", "content_sha256": "40d29f4347f367ed6a4f4c424db02caafb51156cd9a04a52083f24f6110122f4"}
+{"kind": "agentMessage", "time": "2026-12-15T22:27:19.336091+00:00", "message_sha256": "e09d5b2071f2e0423ace04a7bc8c8421213ff915e405aca8574e0c599636b440"}
+{"kind": "commandExecution", "time": "2026-12-15T22:27:20.260219+00:00", "command_sha256": "04cf44af10a1eb7bdfd6ab8c0360bae0449915aae96ed416084ec5f6feea344c", "status": "completed", "exit_code": 0}
+{"kind": "commandExecution", "time": "2026-12-15T22:27:23.276365+00:00", "command_sha256": "040966a1dfb9324195cdbc87dd36e6ee0e9ac0535353ea6142a1a7760c6feb04", "status": "completed", "exit_code": 0}
+{"kind": "dynamicToolCall", "time": "2026-12-15T22:27:31.068728+00:00", "tool": "preview_game", "status": "completed", "arguments": {"width": 1366, "height": 710, "seed": 733}}
+{"kind": "commandExecution", "time": "2026-12-15T22:27:36.851230+00:00", "command_sha256": "71e21b12f8946e1ec47b3a139188d484a9958b4428396b93fbaf03d79ea174f4", "status": "failed", "exit_code": 1}
+{"kind": "commandExecution", "time": "2026-12-15T22:27:43.746368+00:00", "command_sha256": "745280601c69840aec9a2283bcdec29469f5f2053c7ff1b96b24d751789e52d7", "status": "completed", "exit_code": 0}
+{"kind": "dynamicToolCall", "time": "2026-12-15T22:27:53.146692+00:00", "tool": "preview_game", "status": "completed", "arguments": {"width": 320, "height": 585, "seed": 1991, "actions": ["pick1", "pick2"]}}
+{"kind": "dynamicToolCall", "time": "2026-12-15T22:27:58.410596+00:00", "tool": "preview_game", "status": "completed", "arguments": {"width": 1366, "height": 710, "seed": 1991, "actions": ["pick1", "pick2", "pick2", "pick3", "pick1"]}}
+{"kind": "commandExecution", "time": "2026-12-15T22:28:08.453853+00:00", "command_sha256": "2b52a30bec73ce8965619d080499b377580122f4aea394315a9f25143d807ae2", "status": "completed", "exit_code": 0}
+{"kind": "agentMessage", "time": "2026-12-15T22:28:18.197865+00:00", "message_sha256": "0acfcfe0cd1b302ef2672bc7777c827c9d609f7f210143825a11f484b2cd00f6"}

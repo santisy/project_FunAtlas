@@ -1,0 +1,4458 @@
+{
+  "added_by_source": {
+    "announcement": 828,
+    "itch": 204,
+    "lemmy": 1,
+    "review": 13023
+  },
+  "admission": {
+    "checked": 28812,
+    "decisions": {
+      "direct4": {
+        "fact": 1259,
+        "invalid": 94,
+        "labels": 1824,
+        "pass": 25369,
+        "scope": 59,
+        "utility": 207
+      },
+      "fields4": {
+        "fact": 356,
+        "labels": 898,
+        "pass": 23153,
+        "scope": 37,
+        "utility": 4368
+      }
+    },
+    "methods": [
+      "direct4",
+      "fields4"
+    ]
+  },
+  "by_genre": {
+    "arcade": {
+      "candidates": 9757,
+      "catalog": 1244,
+      "change_links": 0,
+      "dated_changes": 57,
+      "depth_sample": 80,
+      "forum_inputs": 105,
+      "listing_loop": {
+        "clear": 740,
+        "invalid": 4,
+        "partial": 407,
+        "unclear": 74,
+        "unmatched": 19
+      },
+      "news_inputs": 13048,
+      "paired_views": 2,
+      "player_document_thresholds": {
+        "1": 670,
+        "10": 5,
+        "25": 0,
+        "3": 111,
+        "5": 37,
+        "50": 0
+      },
+      "player_notes": 1225,
+      "review_inputs": 68614,
+      "store_leads": 0,
+      "titles_with_at_least_ten_player_notes": 5,
+      "titles_with_notes": 700,
+      "titles_with_player_and_developer": 32,
+      "titles_with_players": 670,
+      "titles_with_rules": 29,
+      "titles_with_ten_review_documents_and_three_topics": 4,
+      "wiki_rules": 54
+    },
+    "deckbuilder": {
+      "candidates": 85986,
+      "catalog": 1244,
+      "change_links": 0,
+      "dated_changes": 654,
+      "depth_sample": 0,
+      "forum_inputs": 1213,
+      "listing_loop": {
+        "changed": 3,
+        "clear": 570,
+        "empty": 4,
+        "invalid": 2,
+        "partial": 458,
+        "unclear": 185,
+        "unmatched": 22
+      },
+      "news_inputs": 21913,
+      "paired_views": 28,
+      "player_document_thresholds": {
+        "1": 734,
+        "10": 229,
+        "25": 84,
+        "3": 484,
+        "5": 373,
+        "50": 5
+      },
+      "player_notes": 6882,
+      "review_inputs": 108040,
+      "store_leads": 717,
+      "titles_with_at_least_ten_player_notes": 229,
+      "titles_with_notes": 799,
+      "titles_with_player_and_developer": 255,
+      "titles_with_players": 734,
+      "titles_with_rules": 29,
+      "titles_with_ten_review_documents_and_three_topics": 227,
+      "wiki_rules": 76
+    },
+    "idle": {
+      "candidates": 12564,
+      "catalog": 1244,
+      "change_links": 0,
+      "dated_changes": 83,
+      "depth_sample": 80,
+      "forum_inputs": 1173,
+      "listing_loop": {
+        "clear": 633,
+        "invalid": 1,
+        "oversize": 1,
+        "partial": 484,
+        "unclear": 115,
+        "unmatched": 10
+      },
+      "news_inputs": 18293,
+      "paired_views": 1,
+      "player_document_thresholds": {
+        "1": 783,
+        "10": 5,
+        "25": 0,
+        "3": 155,
+        "5": 44,
+        "50": 0
+      },
+      "player_notes": 1518,
+      "review_inputs": 106375,
+      "store_leads": 0,
+      "titles_with_at_least_ten_player_notes": 5,
+      "titles_with_notes": 802,
+      "titles_with_player_and_developer": 59,
+      "titles_with_players": 783,
+      "titles_with_rules": 7,
+      "titles_with_ten_review_documents_and_three_topics": 3,
+      "wiki_rules": 19
+    },
+    "management": {
+      "candidates": 10100,
+      "catalog": 1244,
+      "change_links": 0,
+      "dated_changes": 59,
+      "depth_sample": 80,
+      "forum_inputs": 40,
+      "listing_loop": {
+        "clear": 760,
+        "invalid": 10,
+        "oversize": 2,
+        "partial": 393,
+        "unclear": 61,
+        "unmatched": 18
+      },
+      "news_inputs": 22876,
+      "paired_views": 1,
+      "player_document_thresholds": {
+        "1": 643,
+        "10": 4,
+        "25": 0,
+        "3": 131,
+        "5": 44,
+        "50": 0
+      },
+      "player_notes": 1240,
+      "review_inputs": 96838,
+      "store_leads": 0,
+      "titles_with_at_least_ten_player_notes": 4,
+      "titles_with_notes": 669,
+      "titles_with_player_and_developer": 40,
+      "titles_with_players": 643,
+      "titles_with_rules": 41,
+      "titles_with_ten_review_documents_and_three_topics": 4,
+      "wiki_rules": 90
+    },
+    "puzzle": {
+      "candidates": 11214,
+      "catalog": 1244,
+      "change_links": 0,
+      "dated_changes": 72,
+      "depth_sample": 80,
+      "forum_inputs": 207,
+      "listing_loop": {
+        "clear": 491,
+        "invalid": 3,
+        "oversize": 1,
+        "partial": 535,
+        "unclear": 204,
+        "unmatched": 10
+      },
+      "news_inputs": 15820,
+      "paired_views": 3,
+      "player_document_thresholds": {
+        "1": 844,
+        "10": 6,
+        "25": 0,
+        "3": 189,
+        "5": 45,
+        "50": 0
+      },
+      "player_notes": 1673,
+      "review_inputs": 127878,
+      "store_leads": 0,
+      "titles_with_at_least_ten_player_notes": 6,
+      "titles_with_notes": 886,
+      "titles_with_player_and_developer": 42,
+      "titles_with_players": 844,
+      "titles_with_rules": 90,
+      "titles_with_ten_review_documents_and_three_topics": 5,
+      "wiki_rules": 222
+    },
+    "tabletop": {
+      "candidates": 7087,
+      "catalog": 1080,
+      "change_links": 1,
+      "dated_changes": 48,
+      "depth_sample": 80,
+      "forum_inputs": 2,
+      "listing_loop": {
+        "clear": 520,
+        "invalid": 1,
+        "oversize": 2,
+        "partial": 394,
+        "unclear": 149,
+        "unmatched": 14
+      },
+      "news_inputs": 8072,
+      "paired_views": 0,
+      "player_document_thresholds": {
+        "1": 425,
+        "10": 2,
+        "25": 0,
+        "3": 69,
+        "5": 27,
+        "50": 0
+      },
+      "player_notes": 778,
+      "review_inputs": 37933,
+      "store_leads": 0,
+      "titles_with_at_least_ten_player_notes": 2,
+      "titles_with_notes": 450,
+      "titles_with_player_and_developer": 23,
+      "titles_with_players": 425,
+      "titles_with_rules": 10,
+      "titles_with_ten_review_documents_and_three_topics": 2,
+      "wiki_rules": 20
+    }
+  },
+  "calibration_sensitivity": {
+    "f_half_margin_range": [
+      -0.00301959,
+      0.00898588
+    ],
+    "omitted_titles": 108,
+    "selected_policy": [
+      "deliberation"
+    ],
+    "top_rank_counts": {
+      "countercheck+deliberation": 2,
+      "deliberation": 106
+    }
+  },
+  "change_links": {
+    "batches": 627,
+    "eligible": 2994,
+    "linked": 1,
+    "proposed": 12,
+    "review_first": 1,
+    "same_operation": 1,
+    "supported": 1,
+    "titles": 1
+  },
+  "coverage": {
+    "anchors": 14770,
+    "catalog": 7300,
+    "catalog_cues": 5231,
+    "catalog_only": 2751,
+    "change_links": 1,
+    "changes": 973,
+    "cross_tag": 1574,
+    "discussion_notes": 205,
+    "discussion_titles": 85,
+    "focus": 451,
+    "genres": 6,
+    "linked_titles": 1,
+    "paired_titles": 32,
+    "paired_views": 35,
+    "player_notes": 13316,
+    "sampled_casual": 400,
+    "screened_apps": 678,
+    "screened_units": 717,
+    "sources": 15921,
+    "steam_reviews": 13111,
+    "structured_experiences": 13228,
+    "studies": 19,
+    "titles_with_evidence": 4549,
+    "titles_with_notes": 4306,
+    "topics": 20,
+    "wiki_rules": 481,
+    "wiki_titles": 206
+  },
+  "discussion_assessment": {
+    "build": {
+      "demo_or_prototype": {
+        "hold": 37,
+        "pass": 73
+      },
+      "unverified": {
+        "hold": 27,
+        "pass": 58
+      }
+    },
+    "decisions": {
+      "hold": 64,
+      "pass": 131
+    },
+    "genre": {
+      "arcade": {
+        "hold": 3,
+        "pass": 4
+      },
+      "idle": {
+        "hold": 56,
+        "pass": 106
+      },
+      "management": {
+        "pass": 4
+      },
+      "puzzle": {
+        "hold": 5,
+        "pass": 17
+      }
+    },
+    "reviewed": 195,
+    "titles": 65
+  },
+  "eligible_windows": 491785,
+  "expansion": {
+    "by_cap": {
+      "1000": {
+        "gap": {
+          "estimated_cny": 2.93961052,
+          "first_review": 0,
+          "new_game_topics": 12,
+          "newly_qualified": 6,
+          "newly_qualified_clear": 1,
+          "packages": 8,
+          "passages": 1000,
+          "retained_review_notes": 98
+        },
+        "listing": {
+          "estimated_cny": 2.77590814,
+          "first_review": 0,
+          "new_game_topics": 15,
+          "newly_qualified": 4,
+          "newly_qualified_clear": 4,
+          "packages": 6,
+          "passages": 1000,
+          "retained_review_notes": 92
+        },
+        "popularity": {
+          "estimated_cny": 2.40723446,
+          "first_review": 0,
+          "new_game_topics": 16,
+          "newly_qualified": 4,
+          "newly_qualified_clear": 2,
+          "packages": 7,
+          "passages": 1000,
+          "retained_review_notes": 68
+        },
+        "shuffled_mean": {
+          "estimated_cny": 2.5239189,
+          "first_review": 2.24,
+          "new_game_topics": 24.24,
+          "newly_qualified": 3.34,
+          "newly_qualified_clear": 1.58,
+          "packages": 20.01,
+          "passages": 1000,
+          "retained_review_notes": 80.48
+        },
+        "shuffled_newly_qualified_range": [
+          1,
+          7
+        ],
+        "yield": {
+          "estimated_cny": 2.38185234,
+          "first_review": 0,
+          "new_game_topics": 25,
+          "newly_qualified": 3,
+          "newly_qualified_clear": 0,
+          "packages": 38,
+          "passages": 1000,
+          "retained_review_notes": 70
+        }
+      },
+      "10000": {
+        "gap": {
+          "estimated_cny": 27.38540438,
+          "first_review": 0,
+          "new_game_topics": 119,
+          "newly_qualified": 44,
+          "newly_qualified_clear": 22,
+          "packages": 47,
+          "passages": 10000,
+          "retained_review_notes": 957
+        },
+        "listing": {
+          "estimated_cny": 27.12642784,
+          "first_review": 0,
+          "new_game_topics": 127,
+          "newly_qualified": 32,
+          "newly_qualified_clear": 32,
+          "packages": 37,
+          "passages": 10000,
+          "retained_review_notes": 927
+        },
+        "popularity": {
+          "estimated_cny": 26.62299958,
+          "first_review": 0,
+          "new_game_topics": 143,
+          "newly_qualified": 34,
+          "newly_qualified_clear": 13,
+          "packages": 37,
+          "passages": 10000,
+          "retained_review_notes": 917
+        },
+        "shuffled_mean": {
+          "estimated_cny": 25.63650622,
+          "first_review": 16.12,
+          "new_game_topics": 230.34,
+          "newly_qualified": 36.75,
+          "newly_qualified_clear": 16.87,
+          "packages": 142.22,
+          "passages": 10000,
+          "retained_review_notes": 832.02
+        },
+        "shuffled_newly_qualified_range": [
+          30,
+          44
+        ],
+        "yield": {
+          "estimated_cny": 24.53263074,
+          "first_review": 0,
+          "new_game_topics": 194,
+          "newly_qualified": 41,
+          "newly_qualified_clear": 11,
+          "packages": 201,
+          "passages": 10000,
+          "retained_review_notes": 827
+        }
+      },
+      "25000": {
+        "gap": {
+          "estimated_cny": 67.0007247,
+          "first_review": 0,
+          "new_game_topics": 349,
+          "newly_qualified": 113,
+          "newly_qualified_clear": 56,
+          "packages": 132,
+          "passages": 25000,
+          "retained_review_notes": 2312
+        },
+        "listing": {
+          "estimated_cny": 64.52313596,
+          "first_review": 9,
+          "new_game_topics": 531,
+          "newly_qualified": 97,
+          "newly_qualified_clear": 97,
+          "packages": 180,
+          "passages": 25000,
+          "retained_review_notes": 2171
+        },
+        "popularity": {
+          "estimated_cny": 67.9008276,
+          "first_review": 0,
+          "new_game_topics": 346,
+          "newly_qualified": 90,
+          "newly_qualified_clear": 42,
+          "packages": 96,
+          "passages": 25000,
+          "retained_review_notes": 2293
+        },
+        "shuffled_mean": {
+          "estimated_cny": 64.20524378,
+          "first_review": 37.64,
+          "new_game_topics": 576.7,
+          "newly_qualified": 92.93,
+          "newly_qualified_clear": 42.3,
+          "packages": 345.52,
+          "passages": 25000,
+          "retained_review_notes": 2099.08
+        },
+        "shuffled_newly_qualified_range": [
+          82,
+          103
+        ],
+        "yield": {
+          "estimated_cny": 64.57932514,
+          "first_review": 0,
+          "new_game_topics": 467,
+          "newly_qualified": 101,
+          "newly_qualified_clear": 46,
+          "packages": 318,
+          "passages": 25000,
+          "retained_review_notes": 2249
+        }
+      },
+      "5000": {
+        "gap": {
+          "estimated_cny": 14.31960432,
+          "first_review": 0,
+          "new_game_topics": 58,
+          "newly_qualified": 24,
+          "newly_qualified_clear": 10,
+          "packages": 27,
+          "passages": 5000,
+          "retained_review_notes": 487
+        },
+        "listing": {
+          "estimated_cny": 13.31285904,
+          "first_review": 0,
+          "new_game_topics": 61,
+          "newly_qualified": 15,
+          "newly_qualified_clear": 15,
+          "packages": 18,
+          "passages": 5000,
+          "retained_review_notes": 485
+        },
+        "popularity": {
+          "estimated_cny": 12.59898836,
+          "first_review": 0,
+          "new_game_topics": 71,
+          "newly_qualified": 17,
+          "newly_qualified_clear": 8,
+          "packages": 20,
+          "passages": 5000,
+          "retained_review_notes": 430
+        },
+        "shuffled_mean": {
+          "estimated_cny": 12.78368578,
+          "first_review": 8.55,
+          "new_game_topics": 116.35,
+          "newly_qualified": 18.28,
+          "newly_qualified_clear": 8.38,
+          "packages": 74.8,
+          "passages": 5000,
+          "retained_review_notes": 413.13
+        },
+        "shuffled_newly_qualified_range": [
+          14,
+          24
+        ],
+        "yield": {
+          "estimated_cny": 11.8562135,
+          "first_review": 0,
+          "new_game_topics": 114,
+          "newly_qualified": 18,
+          "newly_qualified_clear": 7,
+          "packages": 142,
+          "passages": 5000,
+          "retained_review_notes": 381
+        }
+      }
+    },
+    "full": {
+      "estimated_cny": 146.42203826,
+      "first_review": 81,
+      "new_game_topics": 1312,
+      "newly_qualified": 214,
+      "newly_qualified_clear": 98,
+      "packages": 770,
+      "passages": 56934,
+      "retained_review_notes": 4806
+    },
+    "plan_sha256": "3ac1db7d34542036b4b94e8d7960c8ed75d1a87f999c076133e30e3d9867b3ad"
+  },
+  "external_recheck": {
+    "verified": 60
+  },
+  "files": {
+    "admission-study.json": "eb3db8ef526b5a0dbdb882445b9f2cd4d1d8b158f2a731e7ff043f27eb7b7a82",
+    "admission-validation.tsv": "39486584b61eb26f242eb29c539d20072f0338d0de1860ca917ca7138f0951e8",
+    "admission.jsonl": "2c1c0ff335ba6e75c5491dc849d845b246929c1d97d4ea7be31d50e1e74f0f40",
+    "by-game.tsv": "adc58e5fca9d6a8f98dc5d17857fb1069a6a5f85cbe3da7d28cde0d881fee7a4",
+    "casual-validation.tsv": "82aced4db801b8ec03d71285eb2a150837328b5b00bd3289d2d79da4b385c418",
+    "chronology-pilot.tsv": "99e92809eb09473912141c2871618f7b667d21cf4bceda20aee0abd682cc2e3f",
+    "chronology-review.tsv": "64b4216638419f60e520d87a23d8259ba00de60ae2ceabc8ca3bf65966b58682",
+    "chronology.jsonl": "abebd44250e1f0e1e28541594120b0ab5707a6ee275bab18e93fef16cd717124",
+    "comparisons.jsonl": "3736097213ded3b48a3e6c4c2638a1180e925cb133586f4befb2384cea89dd3c",
+    "confirmation.tsv": "4c7dd4325ba5374a56f2dbf59a7b391fc351989f37bf16d566a46cdc59ae6e76",
+    "decisions.tsv": "ba1317d0833c67b1148b0b332fbf0c998257cae9cc441dbab4ac1e23bd86f641",
+    "diagnosis.tsv": "580f47f6b7f41df6f8f427706deb02bdcf68a28948d8ad97d3c576d77af959ee",
+    "discussion-review.tsv": "2d321298a14a41cd2357da0425e272fd07668b3879b9b5a377803dbd8078276f",
+    "discussion-sample.json": "2f9bb0f196f117fb34106c69f5765acc97cbe2a2320262d8e4c125a75228aa07",
+    "expansion.tsv": "186238e0b4573a4c26f8b12a75652f8c95222bdd3553ade518610bcbac3c0710",
+    "gate-study.json": "befc4a78cebb32fb2e9f1b91c9fdc9847bd902cd37e6ea38e2ed6886dbf12b24",
+    "holds.tsv": "46d6b93ab6a0af52289189377580b841aae6e0a67ac49ee4d6f5c73e79a49857",
+    "precision-calibration.json": "035a37fc1584162d8a963b699ef9cd0b0b8c1a6afb7134e00f6a9bd89143025d",
+    "precision-calibration.tsv": "0c1e0f26dbc393a7b7309a395c4db4a302c36634385349597eae19b297669948",
+    "precision-study.json": "761dda7e8b02e541737dea908ba3b14805a6a2bbc4483e7f77add4f30a3b77c3",
+    "precision-test.json": "37e9c4397d98e8058feb4ef5de995db82e0291a37660f6c806a055d8c2c36afb",
+    "precision-test.tsv": "68b6c6828e003bc5f913946268b0775156ab4faa496c660afe6c3a6cb298408d",
+    "precision.jsonl": "47f6d692f668d356c48fdfb19f2f0e45cd710ffa1b090af29efc057e689b5951",
+    "receipts.jsonl": "da9132897a7d1e489e5f9ef69d055765768fcfa734339177b33d9c6e149d938d",
+    "refinement-study.json": "b1041742b89cac44a190633a8d3497c575490239f56fbae882fd5422c913afcb",
+    "refinement.jsonl": "654734f761479a8e0d4fd2624b40bc4e66ece7941201ea26107566e88fe17e0c",
+    "sampling.jsonl": "cff6aed8931fff8c5c4e1df7740a20ffe8433af2ab25b4bd1b1711bbf562a17f",
+    "seed-apps.json": "1889d9e73ddf0a93d2559997cdbdbe3c0561bc30ae0d60b597a7c667819ccc58",
+    "source-check.json": "b35ad8c00a40b05be531cc53dec726d21eda7c7885092813451b384194ed1b3d",
+    "split-retries.tsv": "ba8954bc667da9248b9b217d6c4afdece828c3470879bee67c0388dbebd6ebbd",
+    "steam-spot.tsv": "96f77fe60a10b0238ecf88e253fecb0883fcc578686c4ecfa22219d00e22a85e",
+    "validation.tsv": "168608bcaa5c2d94f0f32f8aa5cbad3609fdc421aa41f3674f14c692ea082fad",
+    "view-review.tsv": "88d70dd9e78e2ea0f779f71e7187a2e6a7876ae991d53c8cd252d10a676ff5db"
+  },
+  "input": {
+    "candidates": 136708,
+    "forum_inputs": 2740,
+    "news_inputs": 100022,
+    "review_inputs": 545678,
+    "steam_pages": 24222
+  },
+  "listing_audit": {
+    "coverage": {
+      "changed": 3,
+      "clear": 3714,
+      "empty": 4,
+      "invalid": 21,
+      "oversize": 6,
+      "partial": 2671,
+      "unclear": 788,
+      "unmatched": 93
+    },
+    "sha256": "2fba2439e1fb23e5d1a8dc37d95fed490e473530b0ff42af3d297b04dc8ad62c",
+    "usage": {
+      "distinct_requests": 7287,
+      "off_peak_cny": 3.579797
+    }
+  },
+  "local_stance_by_game_recommendation": {
+    "discussion_mixed": 1,
+    "discussion_negative": 67,
+    "discussion_neutral": 16,
+    "discussion_positive": 30,
+    "discussion_unassessed": 91,
+    "not_recommended_mixed": 5,
+    "not_recommended_negative": 3857,
+    "not_recommended_neutral": 213,
+    "not_recommended_positive": 83,
+    "not_recommended_unassessed": 1412,
+    "recommended_mixed": 23,
+    "recommended_negative": 2257,
+    "recommended_neutral": 986,
+    "recommended_positive": 2040,
+    "recommended_unassessed": 2092,
+    "unspecified_negative": 18,
+    "unspecified_neutral": 2,
+    "unspecified_positive": 13,
+    "unspecified_unassessed": 22
+  },
+  "outcomes": {
+    "admission": 7607,
+    "calibration": 18,
+    "challenged": 28448,
+    "different-game": 1,
+    "discussion-review": 64,
+    "editorial": 67,
+    "filtered": 51495,
+    "held": 93,
+    "precision": 6952,
+    "published": 14056,
+    "repeated-claim": 2,
+    "repeated-passage": 43,
+    "sensitive": 3,
+    "unclear-subject": 56,
+    "unconfirmed": 4446,
+    "unresolved-fields": 23309,
+    "validation": 48
+  },
+  "per_stage": {
+    "casual": {
+      "admission": 2282,
+      "calibration": 15,
+      "challenged": 9169,
+      "editorial": 33,
+      "filtered": 17852,
+      "precision": 2449,
+      "published": 6622,
+      "repeated-passage": 40,
+      "sensitive": 2,
+      "unclear-subject": 10,
+      "unconfirmed": 1799,
+      "unresolved-fields": 9043,
+      "validation": 37
+    },
+    "forum": {
+      "admission": 86,
+      "calibration": 2,
+      "challenged": 477,
+      "discussion-review": 64,
+      "editorial": 9,
+      "filtered": 885,
+      "held": 22,
+      "precision": 109,
+      "published": 205,
+      "unconfirmed": 185,
+      "unresolved-fields": 343,
+      "validation": 4
+    },
+    "steam": {
+      "admission": 1227,
+      "challenged": 5867,
+      "different-game": 1,
+      "editorial": 7,
+      "filtered": 11204,
+      "held": 50,
+      "precision": 1283,
+      "published": 2229,
+      "repeated-claim": 2,
+      "repeated-passage": 2,
+      "unclear-subject": 34,
+      "unconfirmed": 757,
+      "unresolved-fields": 5364,
+      "validation": 3
+    },
+    "supplement": {
+      "admission": 4012,
+      "calibration": 1,
+      "challenged": 12935,
+      "editorial": 18,
+      "filtered": 21554,
+      "held": 21,
+      "precision": 3111,
+      "published": 5000,
+      "repeated-passage": 1,
+      "sensitive": 1,
+      "unclear-subject": 12,
+      "unconfirmed": 1705,
+      "unresolved-fields": 8559,
+      "validation": 4
+    }
+  },
+  "phrase_boundaries": {
+    "fields": 3014,
+    "with_digits": 86
+  },
+  "pipeline_receipts": {
+    "by_genre": {
+      "arcade": {
+        "cached": 7335551,
+        "estimated_cny": 25.10290302,
+        "generated": 4803199,
+        "off_peak_cny": 25.10290302,
+        "peak_cny": 50.20580604,
+        "prompt": 13078947,
+        "truncated": 85,
+        "truncated_cny": 1.3099844,
+        "unique_requests": 14556
+      },
+      "deckbuilder": {
+        "cached": 38849378,
+        "estimated_cny": 225.50527356,
+        "generated": 45514657,
+        "off_peak_cny": 225.50527356,
+        "peak_cny": 451.01054712,
+        "prompt": 81519036,
+        "truncated": 1169,
+        "truncated_cny": 18.20695936,
+        "unique_requests": 86260
+      },
+      "idle": {
+        "cached": 9509751,
+        "estimated_cny": 37.70776102,
+        "generated": 7374976,
+        "off_peak_cny": 37.70776102,
+        "peak_cny": 75.41552204,
+        "prompt": 17527413,
+        "truncated": 151,
+        "truncated_cny": 2.37036464,
+        "unique_requests": 18729
+      },
+      "management": {
+        "cached": 7711357,
+        "estimated_cny": 28.20519414,
+        "generated": 5432017,
+        "off_peak_cny": 28.20519414,
+        "peak_cny": 56.41038828,
+        "prompt": 14034256,
+        "truncated": 109,
+        "truncated_cny": 1.69606274,
+        "unique_requests": 15237
+      },
+      "puzzle": {
+        "cached": 8634998,
+        "estimated_cny": 33.04381196,
+        "generated": 6363213,
+        "off_peak_cny": 33.04381196,
+        "peak_cny": 66.08762392,
+        "prompt": 16053258,
+        "truncated": 113,
+        "truncated_cny": 1.76912092,
+        "unique_requests": 16964
+      },
+      "shared": {
+        "cached": 896,
+        "estimated_cny": 0.00047292,
+        "generated": 46,
+        "off_peak_cny": 0.00047292,
+        "peak_cny": 0.00094584,
+        "prompt": 1167,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 2
+      },
+      "tabletop": {
+        "cached": 5174270,
+        "estimated_cny": 17.8621864,
+        "generated": 3437633,
+        "off_peak_cny": 17.8621864,
+        "peak_cny": 35.7243728,
+        "prompt": 9182439,
+        "truncated": 66,
+        "truncated_cny": 1.04085604,
+        "unique_requests": 10312
+      }
+    },
+    "by_sample": {
+      "chronology": {
+        "cached": 128512,
+        "estimated_cny": 0.16655324,
+        "generated": 3504,
+        "off_peak_cny": 0.16655324,
+        "peak_cny": 0.33310648,
+        "prompt": 278479,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 639
+      },
+      "comparisons": {
+        "cached": 185728,
+        "estimated_cny": 0.30149856,
+        "generated": 12666,
+        "off_peak_cny": 0.30149856,
+        "peak_cny": 0.60299712,
+        "prompt": 432848,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 1010
+      },
+      "depth": {
+        "cached": 8301042,
+        "estimated_cny": 40.40533784,
+        "generated": 7970866,
+        "off_peak_cny": 40.40533784,
+        "peak_cny": 80.81067568,
+        "prompt": 16656895,
+        "truncated": 172,
+        "truncated_cny": 2.67369326,
+        "unique_requests": 16061
+      },
+      "forum": {
+        "cached": 1299578,
+        "estimated_cny": 6.18955256,
+        "generated": 1228654,
+        "off_peak_cny": 6.18955256,
+        "peak_cny": 12.37910512,
+        "prompt": 2548523,
+        "truncated": 27,
+        "truncated_cny": 0.41283508,
+        "unique_requests": 2711
+      },
+      "light": {
+        "cached": 29146999,
+        "estimated_cny": 97.81120198,
+        "generated": 18734136,
+        "off_peak_cny": 97.81120198,
+        "peak_cny": 195.62240396,
+        "prompt": 51438717,
+        "truncated": 339,
+        "truncated_cny": 5.31845912,
+        "unique_requests": 57524
+      },
+      "shared": {
+        "cached": 2240768,
+        "estimated_cny": 4.51995436,
+        "generated": 294107,
+        "off_peak_cny": 4.51995436,
+        "peak_cny": 9.03990872,
+        "prompt": 5539479,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 5165
+      },
+      "steam": {
+        "cached": 12332661,
+        "estimated_cny": 71.61146622,
+        "generated": 14618765,
+        "off_peak_cny": 71.61146622,
+        "peak_cny": 143.22293244,
+        "prompt": 25222414,
+        "truncated": 412,
+        "truncated_cny": 6.47535036,
+        "unique_requests": 27318
+      },
+      "supplement": {
+        "cached": 23580913,
+        "estimated_cny": 146.42203826,
+        "generated": 30063043,
+        "off_peak_cny": 146.42203826,
+        "peak_cny": 292.84407652,
+        "prompt": 49279161,
+        "truncated": 743,
+        "truncated_cny": 11.51301028,
+        "unique_requests": 51632
+      }
+    },
+    "by_stage": {
+      "admission": {
+        "cached": 10824320,
+        "estimated_cny": 13.7454544,
+        "generated": 884677,
+        "off_peak_cny": 13.7454544,
+        "peak_cny": 27.4909088,
+        "prompt": 20814580,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 21150
+      },
+      "alignment": {
+        "cached": 8807808,
+        "estimated_cny": 15.97353416,
+        "generated": 1131637,
+        "off_peak_cny": 15.97353416,
+        "peak_cny": 31.94706832,
+        "prompt": 20078638,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 17389
+      },
+      "anchors": {
+        "cached": 3684096,
+        "estimated_cny": 6.06368592,
+        "generated": 594766,
+        "off_peak_cny": 6.06368592,
+        "peak_cny": 12.12737184,
+        "prompt": 7295036,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 9816
+      },
+      "chronology": {
+        "cached": 128512,
+        "estimated_cny": 0.16655324,
+        "generated": 3504,
+        "off_peak_cny": 0.16655324,
+        "peak_cny": 0.33310648,
+        "prompt": 278479,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 639
+      },
+      "comparisons": {
+        "cached": 185728,
+        "estimated_cny": 0.30149856,
+        "generated": 12666,
+        "off_peak_cny": 0.30149856,
+        "peak_cny": 0.60299712,
+        "prompt": 432848,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 1010
+      },
+      "entailment": {
+        "cached": 18795987,
+        "estimated_cny": 204.62951574,
+        "generated": 47537156,
+        "off_peak_cny": 204.62951574,
+        "peak_cny": 409.25903148,
+        "prompt": 32900959,
+        "truncated": 1191,
+        "truncated_cny": 20.07842608,
+        "unique_requests": 32042
+      },
+      "extract_and_critique": {
+        "cached": 17284992,
+        "estimated_cny": 47.33021284,
+        "generated": 5517998,
+        "off_peak_cny": 47.33021284,
+        "peak_cny": 94.66042568,
+        "prompt": 42197513,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 44748
+      },
+      "independent": {
+        "cached": 7032832,
+        "estimated_cny": 8.73775164,
+        "generated": 1058775,
+        "off_peak_cny": 8.73775164,
+        "peak_cny": 17.47550328,
+        "prompt": 11394827,
+        "truncated": 0,
+        "truncated_cny": 0.0,
+        "unique_requests": 14128
+      },
+      "precision": {
+        "cached": 10471926,
+        "estimated_cny": 70.47939652,
+        "generated": 16184562,
+        "off_peak_cny": 70.47939652,
+        "peak_cny": 140.95879304,
+        "prompt": 16003636,
+        "truncated": 502,
+        "truncated_cny": 6.31492202,
+        "unique_requests": 21138
+      }
+    },
+    "cached": 77216201,
+    "estimated_cny": 367.42760302,
+    "generated": 72925741,
+    "off_peak_cny": 367.42760302,
+    "peak_cny": 734.85520604,
+    "prompt": 151396516,
+    "token_costs": {
+      "cache_savings_cny": 75.67187698,
+      "input_hit_cny": 1.54432402,
+      "input_miss_cny": 74.180315,
+      "output_cny": 291.702964,
+      "uncached_equivalent_cny": 443.09948
+    },
+    "truncated": 1693,
+    "truncated_cny": 26.3933481,
+    "unique_requests": 162060
+  },
+  "players_per_game": {
+    "both": {
+      "maximum": 63,
+      "median": 4,
+      "minimum": 1,
+      "p25": 2,
+      "p75": 12,
+      "p90": 29
+    },
+    "catalog": {
+      "maximum": 63,
+      "median": 1,
+      "minimum": 0,
+      "p25": 0,
+      "p75": 2,
+      "p90": 3
+    },
+    "thresholds": {
+      "1": 4099,
+      "10": 251,
+      "100": 0,
+      "150": 0,
+      "200": 0,
+      "25": 84,
+      "250": 0,
+      "50": 5
+    },
+    "with_player_notes": {
+      "maximum": 63,
+      "median": 2,
+      "minimum": 1,
+      "p25": 1,
+      "p75": 3,
+      "p90": 6
+    }
+  },
+  "precision_screen": {
+    "additional_holds": {
+      "calibration": 18,
+      "discussion-review": 64,
+      "precision": 6952,
+      "validation": 48
+    },
+    "methods": [
+      "deliberation"
+    ],
+    "outcomes": {
+      "incomplete": 502,
+      "invalid": 44,
+      "label": 5225,
+      "pass": 14186,
+      "scope": 836,
+      "unsupported": 156,
+      "utility": 189
+    },
+    "reviewed_calibration": {
+      "hold": 34,
+      "pass": 86
+    },
+    "reviewed_test": {
+      "hold": 48,
+      "pass": 132
+    }
+  },
+  "raw_steam_rows": 702188,
+  "refinement": {
+    "fields_invalid": 82,
+    "fields_no-appraisal": 8010,
+    "fields_no-lever": 723,
+    "fields_ok": 21317,
+    "fields_vague": 69,
+    "source_agree": 23780,
+    "source_invalid": 606,
+    "source_no-cue": 1441,
+    "source_operator": 1086,
+    "source_phase": 2042,
+    "source_skip": 1233,
+    "source_stance": 6421,
+    "source_topic": 15699
+  },
+  "revision": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "sample_yield": {
+    "discussions_over_all_steam": {
+      "additional_game_topic_pairs": 110,
+      "additional_game_topic_pairs_on_previously_covered_games": 80,
+      "additional_games_with_both": 1,
+      "additional_games_with_player_notes": 17,
+      "games_at_ten_after": 250,
+      "games_at_ten_before": 246,
+      "games_reaching_ten_player_notes": 4
+    },
+    "reviews": {
+      "by_sampling_bucket": {
+        "en-down": {
+          "candidates": 23428,
+          "eligible_windows": 71957,
+          "games": 2114,
+          "retained": 3814,
+          "retained_per_1000_candidates": 162.8,
+          "without_source_vote": 5
+        },
+        "en-up": {
+          "candidates": 46104,
+          "eligible_windows": 206415,
+          "games": 2417,
+          "retained": 4689,
+          "retained_per_1000_candidates": 101.7,
+          "without_source_vote": 17
+        },
+        "zh-down": {
+          "candidates": 11993,
+          "eligible_windows": 31831,
+          "games": 878,
+          "retained": 1770,
+          "retained_per_1000_candidates": 147.59,
+          "without_source_vote": 9
+        },
+        "zh-up": {
+          "candidates": 24161,
+          "eligible_windows": 89965,
+          "games": 1233,
+          "retained": 2750,
+          "retained_per_1000_candidates": 113.82,
+          "without_source_vote": 24
+        }
+      },
+      "criticism_in_recommended_over_not_recommended": {
+        "additional_game_topics": 1326,
+        "additional_games": 649,
+        "additional_reviews": 2257,
+        "base_game_topics": 2987,
+        "base_games": 1943,
+        "base_reviews": 3857,
+        "overlapping_game_topics": 525
+      },
+      "english_over_schinese": {
+        "additional_game_topics": 5083,
+        "additional_games": 2399,
+        "additional_reviews": 8503,
+        "base_game_topics": 3056,
+        "base_games": 1682,
+        "base_reviews": 4520,
+        "overlapping_game_topics": 1072
+      },
+      "praise_in_not_recommended_over_recommended": {
+        "additional_game_topics": 59,
+        "additional_games": 35,
+        "additional_reviews": 83,
+        "base_game_topics": 1719,
+        "base_games": 1249,
+        "base_reviews": 2040,
+        "overlapping_game_topics": 22
+      },
+      "schinese_over_english": {
+        "additional_game_topics": 1984,
+        "additional_games": 564,
+        "additional_reviews": 4520,
+        "base_game_topics": 6155,
+        "base_games": 3517,
+        "base_reviews": 8503,
+        "overlapping_game_topics": 1072
+      }
+    },
+    "samples": {
+      "depth": {
+        "binary_stance_and_vote": 1117,
+        "candidates": 14702,
+        "developer_notes": 94,
+        "game_topic_pairs_in_player_notes": 1218,
+        "games_in_plan": 400,
+        "games_with_both": 77,
+        "games_with_candidates": 400,
+        "games_with_notes": 385,
+        "games_with_player_notes": 382,
+        "not_recommended_positive": 15,
+        "player_notes": 1737,
+        "recommended_negative": 270,
+        "retained_per_1000_candidates": 124.54,
+        "reviews": 1737
+      },
+      "forum": {
+        "binary_stance_and_vote": 0,
+        "candidates": 2391,
+        "developer_notes": 0,
+        "game_topic_pairs_in_player_notes": 165,
+        "games_in_plan": 172,
+        "games_with_both": 0,
+        "games_with_candidates": 171,
+        "games_with_notes": 85,
+        "games_with_player_notes": 85,
+        "not_recommended_positive": 0,
+        "player_notes": 205,
+        "recommended_negative": 0,
+        "retained_per_1000_candidates": 85.74,
+        "reviews": 0
+      },
+      "light": {
+        "binary_stance_and_vote": 2932,
+        "candidates": 34651,
+        "developer_notes": 225,
+        "game_topic_pairs_in_player_notes": 4154,
+        "games_in_plan": 5656,
+        "games_with_both": 119,
+        "games_with_candidates": 5488,
+        "games_with_notes": 3071,
+        "games_with_player_notes": 2971,
+        "not_recommended_positive": 30,
+        "player_notes": 4566,
+        "recommended_negative": 726,
+        "retained_per_1000_candidates": 138.26,
+        "reviews": 4566
+      },
+      "steam": {
+        "binary_stance_and_vote": 1188,
+        "candidates": 28030,
+        "developer_notes": 315,
+        "game_topic_pairs_in_player_notes": 1455,
+        "games_in_plan": 1244,
+        "games_with_both": 153,
+        "games_with_candidates": 1134,
+        "games_with_notes": 733,
+        "games_with_player_notes": 647,
+        "not_recommended_positive": 17,
+        "player_notes": 1914,
+        "recommended_negative": 292,
+        "retained_per_1000_candidates": 79.52,
+        "reviews": 1914
+      },
+      "supplement": {
+        "binary_stance_and_vote": 3000,
+        "candidates": 56934,
+        "developer_notes": 194,
+        "game_topic_pairs_in_player_notes": 2126,
+        "games_in_plan": 1244,
+        "games_with_both": 94,
+        "games_with_candidates": 770,
+        "games_with_notes": 570,
+        "games_with_player_notes": 543,
+        "not_recommended_positive": 21,
+        "player_notes": 4806,
+        "recommended_negative": 969,
+        "retained_per_1000_candidates": 87.82,
+        "reviews": 4806
+      }
+    },
+    "supplement_over_original": {
+      "additional_game_topic_pairs": 1312,
+      "additional_game_topic_pairs_on_previously_covered_games": 1162,
+      "additional_games_with_both": 83,
+      "additional_games_with_player_notes": 81,
+      "games_at_ten_after": 227,
+      "games_at_ten_before": 12,
+      "games_reaching_ten_player_notes": 215
+    }
+  },
+  "screening_flow": {
+    "all": {
+      "all": {
+        "admission": 28812,
+        "aligned": 80767,
+        "fields": 29327,
+        "passed": 14186,
+        "precision": 21138,
+        "proposed": 85213,
+        "published": 14056,
+        "sampled": 136708,
+        "supported": 52308
+      },
+      "announcement": {
+        "admission": 1946,
+        "aligned": 12942,
+        "fields": 2016,
+        "passed": 840,
+        "precision": 1569,
+        "proposed": 13795,
+        "published": 828,
+        "sampled": 28631,
+        "supported": 7796
+      },
+      "discussion": {
+        "admission": 479,
+        "aligned": 1321,
+        "fields": 512,
+        "passed": 275,
+        "precision": 384,
+        "proposed": 1506,
+        "published": 205,
+        "sampled": 2391,
+        "supported": 844
+      },
+      "review": {
+        "admission": 26387,
+        "aligned": 66504,
+        "fields": 26799,
+        "passed": 13071,
+        "precision": 19185,
+        "proposed": 69912,
+        "published": 13023,
+        "sampled": 105686,
+        "supported": 43668
+      }
+    },
+    "arcade": {
+      "all": {
+        "admission": 2237,
+        "aligned": 5466,
+        "fields": 2278,
+        "passed": 1298,
+        "precision": 1740,
+        "proposed": 5790,
+        "published": 1282,
+        "sampled": 9757,
+        "supported": 3694
+      },
+      "announcement": {
+        "admission": 113,
+        "aligned": 647,
+        "fields": 115,
+        "passed": 59,
+        "precision": 87,
+        "proposed": 734,
+        "published": 57,
+        "sampled": 1686,
+        "supported": 407
+      },
+      "discussion": {
+        "admission": 13,
+        "aligned": 35,
+        "fields": 14,
+        "passed": 7,
+        "precision": 12,
+        "proposed": 38,
+        "published": 4,
+        "sampled": 87,
+        "supported": 26
+      },
+      "review": {
+        "admission": 2111,
+        "aligned": 4784,
+        "fields": 2149,
+        "passed": 1232,
+        "precision": 1641,
+        "proposed": 5018,
+        "published": 1221,
+        "sampled": 7984,
+        "supported": 3261
+      }
+    },
+    "deckbuilder": {
+      "all": {
+        "admission": 17080,
+        "aligned": 50304,
+        "fields": 17397,
+        "passed": 7317,
+        "precision": 11757,
+        "proposed": 52846,
+        "published": 7303,
+        "sampled": 85986,
+        "supported": 31264
+      },
+      "announcement": {
+        "admission": 1318,
+        "aligned": 8994,
+        "fields": 1378,
+        "passed": 513,
+        "precision": 1057,
+        "proposed": 9400,
+        "published": 509,
+        "sampled": 19162,
+        "supported": 5276
+      },
+      "discussion": {
+        "admission": 185,
+        "aligned": 560,
+        "fields": 207,
+        "passed": 80,
+        "precision": 126,
+        "proposed": 640,
+        "published": 74,
+        "sampled": 1022,
+        "supported": 333
+      },
+      "review": {
+        "admission": 15577,
+        "aligned": 40750,
+        "fields": 15812,
+        "passed": 6724,
+        "precision": 10574,
+        "proposed": 42806,
+        "published": 6720,
+        "sampled": 65802,
+        "supported": 25655
+      }
+    },
+    "idle": {
+      "all": {
+        "admission": 2927,
+        "aligned": 7963,
+        "fields": 2976,
+        "passed": 1668,
+        "precision": 2317,
+        "proposed": 8477,
+        "published": 1601,
+        "sampled": 12564,
+        "supported": 5579
+      },
+      "announcement": {
+        "admission": 162,
+        "aligned": 1131,
+        "fields": 167,
+        "passed": 87,
+        "precision": 142,
+        "proposed": 1238,
+        "published": 83,
+        "sampled": 2421,
+        "supported": 726
+      },
+      "discussion": {
+        "admission": 239,
+        "aligned": 616,
+        "fields": 248,
+        "passed": 162,
+        "precision": 211,
+        "proposed": 703,
+        "published": 106,
+        "sampled": 1059,
+        "supported": 416
+      },
+      "review": {
+        "admission": 2526,
+        "aligned": 6216,
+        "fields": 2561,
+        "passed": 1419,
+        "precision": 1964,
+        "proposed": 6536,
+        "published": 1412,
+        "sampled": 9084,
+        "supported": 4437
+      }
+    },
+    "management": {
+      "all": {
+        "admission": 2197,
+        "aligned": 6022,
+        "fields": 2226,
+        "passed": 1309,
+        "precision": 1839,
+        "proposed": 6441,
+        "published": 1299,
+        "sampled": 10100,
+        "supported": 4179
+      },
+      "announcement": {
+        "admission": 145,
+        "aligned": 1114,
+        "fields": 146,
+        "passed": 60,
+        "precision": 110,
+        "proposed": 1212,
+        "published": 59,
+        "sampled": 2401,
+        "supported": 693
+      },
+      "discussion": {
+        "admission": 4,
+        "aligned": 12,
+        "fields": 4,
+        "passed": 4,
+        "precision": 4,
+        "proposed": 15,
+        "published": 4,
+        "sampled": 32,
+        "supported": 7
+      },
+      "review": {
+        "admission": 2048,
+        "aligned": 4896,
+        "fields": 2076,
+        "passed": 1245,
+        "precision": 1725,
+        "proposed": 5214,
+        "published": 1236,
+        "sampled": 7667,
+        "supported": 3479
+      }
+    },
+    "puzzle": {
+      "all": {
+        "admission": 2999,
+        "aligned": 7149,
+        "fields": 3047,
+        "passed": 1760,
+        "precision": 2382,
+        "proposed": 7532,
+        "published": 1745,
+        "sampled": 11214,
+        "supported": 5087
+      },
+      "announcement": {
+        "admission": 130,
+        "aligned": 578,
+        "fields": 130,
+        "passed": 72,
+        "precision": 109,
+        "proposed": 675,
+        "published": 72,
+        "sampled": 1624,
+        "supported": 392
+      },
+      "discussion": {
+        "admission": 38,
+        "aligned": 98,
+        "fields": 39,
+        "passed": 22,
+        "precision": 31,
+        "proposed": 110,
+        "published": 17,
+        "sampled": 189,
+        "supported": 62
+      },
+      "review": {
+        "admission": 2831,
+        "aligned": 6473,
+        "fields": 2878,
+        "passed": 1666,
+        "precision": 2242,
+        "proposed": 6747,
+        "published": 1656,
+        "sampled": 9401,
+        "supported": 4633
+      }
+    },
+    "tabletop": {
+      "all": {
+        "admission": 1372,
+        "aligned": 3863,
+        "fields": 1403,
+        "passed": 834,
+        "precision": 1103,
+        "proposed": 4127,
+        "published": 826,
+        "sampled": 7087,
+        "supported": 2505
+      },
+      "announcement": {
+        "admission": 78,
+        "aligned": 478,
+        "fields": 80,
+        "passed": 49,
+        "precision": 64,
+        "proposed": 536,
+        "published": 48,
+        "sampled": 1337,
+        "supported": 302
+      },
+      "discussion": {
+        "admission": 0,
+        "aligned": 0,
+        "fields": 0,
+        "passed": 0,
+        "precision": 0,
+        "proposed": 0,
+        "published": 0,
+        "sampled": 2,
+        "supported": 0
+      },
+      "review": {
+        "admission": 1294,
+        "aligned": 3385,
+        "fields": 1323,
+        "passed": 785,
+        "precision": 1039,
+        "proposed": 3591,
+        "published": 778,
+        "sampled": 5748,
+        "supported": 2203
+      }
+    }
+  },
+  "source_assessment": {
+    "calibration": {
+      "by_genre": {
+        "arcade": {
+          "faithful_and_useful": 18,
+          "fields": {
+            "attachments": {
+              "available": 20,
+              "ok": 19
+            },
+            "classification": {
+              "available": 20,
+              "ok": 20
+            },
+            "condition": {
+              "available": 3,
+              "ok": 3
+            },
+            "kind": {
+              "available": 20,
+              "ok": 20
+            },
+            "mechanic": {
+              "available": 16,
+              "ok": 16
+            },
+            "nuance": {
+              "available": 20,
+              "ok": 20
+            },
+            "operator": {
+              "available": 4,
+              "ok": 4
+            },
+            "phase": {
+              "available": 4,
+              "ok": 4
+            },
+            "response": {
+              "available": 4,
+              "ok": 4
+            },
+            "scope": {
+              "available": 20,
+              "ok": 19
+            },
+            "stance": {
+              "available": 13,
+              "ok": 12
+            },
+            "statement": {
+              "available": 20,
+              "ok": 19
+            },
+            "subject": {
+              "available": 20,
+              "ok": 20
+            },
+            "support": {
+              "available": 20,
+              "ok": 20
+            },
+            "topic": {
+              "available": 20,
+              "ok": 20
+            },
+            "useful": {
+              "available": 20,
+              "ok": 19
+            }
+          },
+          "games": 16,
+          "held_for_attachment_only": 0,
+          "holds": 2,
+          "passes": 18,
+          "selected": 20,
+          "source_keys": 20,
+          "without_assessable_attachments": 0
+        },
+        "deckbuilder": {
+          "faithful_and_useful": 16,
+          "fields": {
+            "attachments": {
+              "available": 20,
+              "ok": 17
+            },
+            "classification": {
+              "available": 20,
+              "ok": 18
+            },
+            "condition": {
+              "available": 1,
+              "ok": 1
+            },
+            "kind": {
+              "available": 20,
+              "ok": 20
+            },
+            "mechanic": {
+              "available": 15,
+              "ok": 14
+            },
+            "nuance": {
+              "available": 20,
+              "ok": 20
+            },
+            "operator": {
+              "available": 5,
+              "ok": 4
+            },
+            "phase": {
+              "available": 5,
+              "ok": 4
+            },
+            "response": {
+              "available": 3,
+              "ok": 3
+            },
+            "scope": {
+              "available": 20,
+              "ok": 19
+            },
+            "stance": {
+              "available": 10,
+              "ok": 10
+            },
+            "statement": {
+              "available": 20,
+              "ok": 18
+            },
+            "subject": {
+              "available": 20,
+              "ok": 19
+            },
+            "support": {
+              "available": 20,
+              "ok": 20
+            },
+            "topic": {
+              "available": 20,
+              "ok": 20
+            },
+            "useful": {
+              "available": 20,
+              "ok": 18
+            }
+          },
+          "games": 20,
+          "held_for_attachment_only": 2,
+          "holds": 6,
+          "passes": 14,
+          "selected": 20,
+          "source_keys": 20,
+          "without_assessable_attachments": 0
+        },
+        "idle": {
+          "faithful_and_useful": 13,
+          "fields": {
+            "attachments": {
+              "available": 20,
+              "ok": 17
+            },
+            "classification": {
+              "available": 20,
+              "ok": 19
+            },
+            "condition": {
+              "available": 0,
+              "ok": 0
+            },
+            "kind": {
+              "available": 20,
+              "ok": 20
+            },
+            "mechanic": {
+              "available": 16,
+              "ok": 16
+            },
+            "nuance": {
+              "available": 20,
+              "ok": 19
+            },
+            "operator": {
+              "available": 4,
+              "ok": 3
+            },
+            "phase": {
+              "available": 4,
+              "ok": 4
+            },
+            "response": {
+              "available": 2,
+              "ok": 2
+            },
+            "scope": {
+              "available": 20,
+              "ok": 17
+            },
+            "stance": {
+              "available": 9,
+              "ok": 7
+            },
+            "statement": {
+              "available": 20,
+              "ok": 15
+            },
+            "subject": {
+              "available": 20,
+              "ok": 19
+            },
+            "support": {
+              "available": 20,
+              "ok": 20
+            },
+            "topic": {
+              "available": 20,
+              "ok": 20
+            },
+            "useful": {
+              "available": 20,
+              "ok": 18
+            }
+          },
+          "games": 17,
+          "held_for_attachment_only": 3,
+          "holds": 10,
+          "passes": 10,
+          "selected": 20,
+          "source_keys": 20,
+          "without_assessable_attachments": 0
+        },
+        "management": {
+          "faithful_and_useful": 15,
+          "fields": {
+            "attachments": {
+              "available": 20,
+              "ok": 16
+            },
+            "classification": {
+              "available": 20,
+              "ok": 19
+            },
+            "condition": {
+              "available": 0,
+              "ok": 0
+            },
+            "kind": {
+              "available": 20,
+              "ok": 20
+            },
+            "mechanic": {
+              "available": 16,
+              "ok": 15
+            },
+            "nuance": {
+              "available": 20,
+              "ok": 17
+            },
+            "operator": {
+              "available": 4,
+              "ok": 4
+            },
+            "phase": {
+              "available": 4,
+              "ok": 4
+            },
+            "response": {
+              "available": 2,
+              "ok": 2
+            },
+            "scope": {
+              "available": 20,
+              "ok": 18
+            },
+            "stance": {
+              "available": 10,
+              "ok": 8
+            },
+            "statement": {
+              "available": 20,
+              "ok": 15
+            },
+            "subject": {
+              "available": 20,
+              "ok": 20
+            },
+            "support": {
+              "available": 20,
+              "ok": 20
+            },
+            "topic": {
+              "available": 20,
+              "ok": 19
+            },
+            "useful": {
+              "available": 20,
+              "ok": 20
+            }
+          },
+          "games": 19,
+          "held_for_attachment_only": 1,
+          "holds": 6,
+          "passes": 14,
+          "selected": 20,
+          "source_keys": 20,
+          "without_assessable_attachments": 0
+        },
+        "puzzle": {
+          "faithful_and_useful": 15,
+          "fields": {
+            "attachments": {
+              "available": 20,
+              "ok": 16
+            },
+            "classification": {
+              "available": 20,
+              "ok": 18
+            },
+            "condition": {
+              "available": 0,
+              "ok": 0
+            },
+            "kind": {
+              "available": 20,
+              "ok": 20
+            },
+            "mechanic": {
+              "available": 16,
+              "ok": 14
+            },
+            "nuance": {
+              "available": 20,
+              "ok": 19
+            },
+            "operator": {
+              "available": 4,
+              "ok": 4
+            },
+            "phase": {
+              "available": 4,
+              "ok": 2
+            },
+            "response": {
+              "available": 4,
+              "ok": 3
+            },
+            "scope": {
+              "available": 20,
+              "ok": 18
+            },
+            "stance": {
+              "available": 10,
+              "ok": 10
+            },
+            "statement": {
+              "available": 20,
+              "ok": 16
+            },
+            "subject": {
+              "available": 20,
+              "ok": 19
+            },
+            "support": {
+              "available": 20,
+              "ok": 20
+            },
+            "topic": {
+              "available": 20,
+              "ok": 20
+            },
+            "useful": {
+              "available": 20,
+              "ok": 19
+            }
+          },
+          "games": 19,
+          "held_for_attachment_only": 3,
+          "holds": 8,
+          "passes": 12,
+          "selected": 20,
+          "source_keys": 20,
+          "without_assessable_attachments": 0
+        },
+        "tabletop": {
+          "faithful_and_useful": 19,
+          "fields": {
+            "attachments": {
+              "available": 20,
+              "ok": 19
+            },
+            "classification": {
+              "available": 20,
+              "ok": 19
+            },
+            "condition": {
+              "available": 5,
+              "ok": 5
+            },
+            "kind": {
+              "available": 20,
+              "ok": 20
+            },
+            "mechanic": {
+              "available": 16,
+              "ok": 16
+            },
+            "nuance": {
+              "available": 20,
+              "ok": 20
+            },
+            "operator": {
+              "available": 4,
+              "ok": 3
+            },
+            "phase": {
+              "available": 4,
+              "ok": 4
+            },
+            "response": {
+              "available": 5,
+              "ok": 5
+            },
+            "scope": {
+              "available": 20,
+              "ok": 19
+            },
+            "stance": {
+              "available": 10,
+              "ok": 10
+            },
+            "statement": {
+              "available": 20,
+              "ok": 19
+            },
+            "subject": {
+              "available": 20,
+              "ok": 20
+            },
+            "support": {
+              "available": 20,
+              "ok": 20
+            },
+            "topic": {
+              "available": 20,
+              "ok": 20
+            },
+            "useful": {
+              "available": 20,
+              "ok": 20
+            }
+          },
+          "games": 17,
+          "held_for_attachment_only": 1,
+          "holds": 2,
+          "passes": 18,
+          "selected": 20,
+          "source_keys": 20,
+          "without_assessable_attachments": 0
+        }
+      },
+      "by_source": {
+        "en": {
+          "faithful_and_useful": 35,
+          "fields": {
+            "attachments": {
+              "available": 45,
+              "ok": 38
+            },
+            "classification": {
+              "available": 45,
+              "ok": 45
+            },
+            "condition": {
+              "available": 6,
+              "ok": 6
+            },
+            "kind": {
+              "available": 45,
+              "ok": 45
+            },
+            "mechanic": {
+              "available": 45,
+              "ok": 41
+            },
+            "nuance": {
+              "available": 45,
+              "ok": 43
+            },
+            "operator": {
+              "available": 0,
+              "ok": 0
+            },
+            "phase": {
+              "available": 0,
+              "ok": 0
+            },
+            "response": {
+              "available": 15,
+              "ok": 14
+            },
+            "scope": {
+              "available": 45,
+              "ok": 41
+            },
+            "stance": {
+              "available": 31,
+              "ok": 28
+            },
+            "statement": {
+              "available": 45,
+              "ok": 38
+            },
+            "subject": {
+              "available": 45,
+              "ok": 44
+            },
+            "support": {
+              "available": 45,
+              "ok": 45
+            },
+            "topic": {
+              "available": 45,
+              "ok": 45
+            },
+            "useful": {
+              "available": 45,
+              "ok": 42
+            }
+          },
+          "games": 45,
+          "held_for_attachment_only": 3,
+          "holds": 13,
+          "passes": 32,
+          "selected": 45,
+          "source_keys": 45,
+          "without_assessable_attachments": 0
+        },
+        "forum": {
+          "faithful_and_useful": 2,
+          "fields": {
+            "attachments": {
+              "available": 5,
+              "ok": 5
+            },
+            "classification": {
+              "available": 5,
+              "ok": 5
+            },
+            "condition": {
+              "available": 1,
+              "ok": 1
+            },
+            "kind": {
+              "available": 5,
+              "ok": 5
+            },
+            "mechanic": {
+              "available": 5,
+              "ok": 5
+            },
+            "nuance": {
+              "available": 5,
+              "ok": 5
+            },
+            "operator": {
+              "available": 0,
+              "ok": 0
+            },
+            "phase": {
+              "available": 0,
+              "ok": 0
+            },
+            "response": {
+              "available": 1,
+              "ok": 1
+            },
+            "scope": {
+              "available": 5,
+              "ok": 4
+            },
+            "stance": {
+              "available": 4,
+              "ok": 4
+            },
+            "statement": {
+              "available": 5,
+              "ok": 3
+            },
+            "subject": {
+              "available": 5,
+              "ok": 4
+            },
+            "support": {
+              "available": 5,
+              "ok": 5
+            },
+            "topic": {
+              "available": 5,
+              "ok": 5
+            },
+            "useful": {
+              "available": 5,
+              "ok": 4
+            }
+          },
+          "games": 5,
+          "held_for_attachment_only": 0,
+          "holds": 3,
+          "passes": 2,
+          "selected": 5,
+          "source_keys": 5,
+          "without_assessable_attachments": 0
+        },
+        "update": {
+          "faithful_and_useful": 22,
+          "fields": {
+            "attachments": {
+              "available": 25,
+              "ok": 19
+            },
+            "classification": {
+              "available": 25,
+              "ok": 19
+            },
+            "condition": {
+              "available": 0,
+              "ok": 0
+            },
+            "kind": {
+              "available": 25,
+              "ok": 25
+            },
+            "mechanic": {
+              "available": 0,
+              "ok": 0
+            },
+            "nuance": {
+              "available": 25,
+              "ok": 25
+            },
+            "operator": {
+              "available": 25,
+              "ok": 22
+            },
+            "phase": {
+              "available": 25,
+              "ok": 22
+            },
+            "response": {
+              "available": 0,
+              "ok": 0
+            },
+            "scope": {
+              "available": 25,
+              "ok": 23
+            },
+            "stance": {
+              "available": 0,
+              "ok": 0
+            },
+            "statement": {
+              "available": 25,
+              "ok": 22
+            },
+            "subject": {
+              "available": 25,
+              "ok": 24
+            },
+            "support": {
+              "available": 25,
+              "ok": 25
+            },
+            "topic": {
+              "available": 25,
+              "ok": 25
+            },
+            "useful": {
+              "available": 25,
+              "ok": 25
+            }
+          },
+          "games": 25,
+          "held_for_attachment_only": 6,
+          "holds": 9,
+          "passes": 16,
+          "selected": 25,
+          "source_keys": 25,
+          "without_assessable_attachments": 0
+        },
+        "zh": {
+          "faithful_and_useful": 37,
+          "fields": {
+            "attachments": {
+              "available": 45,
+              "ok": 42
+            },
+            "classification": {
+              "available": 45,
+              "ok": 44
+            },
+            "condition": {
+              "available": 2,
+              "ok": 2
+            },
+            "kind": {
+              "available": 45,
+              "ok": 45
+            },
+            "mechanic": {
+              "available": 45,
+              "ok": 45
+            },
+            "nuance": {
+              "available": 45,
+              "ok": 42
+            },
+            "operator": {
+              "available": 0,
+              "ok": 0
+            },
+            "phase": {
+              "available": 0,
+              "ok": 0
+            },
+            "response": {
+              "available": 4,
+              "ok": 4
+            },
+            "scope": {
+              "available": 45,
+              "ok": 42
+            },
+            "stance": {
+              "available": 27,
+              "ok": 25
+            },
+            "statement": {
+              "available": 45,
+              "ok": 39
+            },
+            "subject": {
+              "available": 45,
+              "ok": 45
+            },
+            "support": {
+              "available": 45,
+              "ok": 45
+            },
+            "topic": {
+              "available": 45,
+              "ok": 44
+            },
+            "useful": {
+              "available": 45,
+              "ok": 43
+            }
+          },
+          "games": 45,
+          "held_for_attachment_only": 1,
+          "holds": 9,
+          "passes": 36,
+          "selected": 45,
+          "source_keys": 45,
+          "without_assessable_attachments": 0
+        }
+      },
+      "overall": {
+        "faithful_and_useful": 96,
+        "fields": {
+          "attachments": {
+            "available": 120,
+            "ok": 104
+          },
+          "classification": {
+            "available": 120,
+            "ok": 113
+          },
+          "condition": {
+            "available": 9,
+            "ok": 9
+          },
+          "kind": {
+            "available": 120,
+            "ok": 120
+          },
+          "mechanic": {
+            "available": 95,
+            "ok": 91
+          },
+          "nuance": {
+            "available": 120,
+            "ok": 115
+          },
+          "operator": {
+            "available": 25,
+            "ok": 22
+          },
+          "phase": {
+            "available": 25,
+            "ok": 22
+          },
+          "response": {
+            "available": 20,
+            "ok": 19
+          },
+          "scope": {
+            "available": 120,
+            "ok": 110
+          },
+          "stance": {
+            "available": 62,
+            "ok": 57
+          },
+          "statement": {
+            "available": 120,
+            "ok": 102
+          },
+          "subject": {
+            "available": 120,
+            "ok": 117
+          },
+          "support": {
+            "available": 120,
+            "ok": 120
+          },
+          "topic": {
+            "available": 120,
+            "ok": 119
+          },
+          "useful": {
+            "available": 120,
+            "ok": 114
+          }
+        },
+        "games": 108,
+        "held_for_attachment_only": 10,
+        "holds": 34,
+        "passes": 86,
+        "selected": 120,
+        "source_keys": 120,
+        "without_assessable_attachments": 0
+      },
+      "unfilled": {}
+    },
+    "test": {
+      "by_genre": {
+        "arcade": {
+          "faithful_and_useful": 20,
+          "fields": {
+            "attachments": {
+              "available": 30,
+              "ok": 27
+            },
+            "classification": {
+              "available": 30,
+              "ok": 30
+            },
+            "condition": {
+              "available": 5,
+              "ok": 5
+            },
+            "kind": {
+              "available": 30,
+              "ok": 30
+            },
+            "mechanic": {
+              "available": 24,
+              "ok": 23
+            },
+            "nuance": {
+              "available": 30,
+              "ok": 29
+            },
+            "operator": {
+              "available": 6,
+              "ok": 6
+            },
+            "phase": {
+              "available": 6,
+              "ok": 6
+            },
+            "response": {
+              "available": 4,
+              "ok": 4
+            },
+            "scope": {
+              "available": 30,
+              "ok": 28
+            },
+            "stance": {
+              "available": 17,
+              "ok": 15
+            },
+            "statement": {
+              "available": 30,
+              "ok": 27
+            },
+            "subject": {
+              "available": 30,
+              "ok": 30
+            },
+            "support": {
+              "available": 30,
+              "ok": 30
+            },
+            "topic": {
+              "available": 30,
+              "ok": 30
+            },
+            "useful": {
+              "available": 30,
+              "ok": 23
+            }
+          },
+          "games": 30,
+          "held_for_attachment_only": 2,
+          "holds": 12,
+          "passes": 18,
+          "selected": 30,
+          "source_keys": 30,
+          "without_assessable_attachments": 0
+        },
+        "deckbuilder": {
+          "faithful_and_useful": 22,
+          "fields": {
+            "attachments": {
+              "available": 30,
+              "ok": 25
+            },
+            "classification": {
+              "available": 30,
+              "ok": 27
+            },
+            "condition": {
+              "available": 2,
+              "ok": 2
+            },
+            "kind": {
+              "available": 30,
+              "ok": 30
+            },
+            "mechanic": {
+              "available": 24,
+              "ok": 23
+            },
+            "nuance": {
+              "available": 30,
+              "ok": 29
+            },
+            "operator": {
+              "available": 6,
+              "ok": 3
+            },
+            "phase": {
+              "available": 6,
+              "ok": 6
+            },
+            "response": {
+              "available": 5,
+              "ok": 5
+            },
+            "scope": {
+              "available": 30,
+              "ok": 28
+            },
+            "stance": {
+              "available": 16,
+              "ok": 15
+            },
+            "statement": {
+              "available": 30,
+              "ok": 24
+            },
+            "subject": {
+              "available": 30,
+              "ok": 28
+            },
+            "support": {
+              "available": 30,
+              "ok": 29
+            },
+            "topic": {
+              "available": 30,
+              "ok": 30
+            },
+            "useful": {
+              "available": 30,
+              "ok": 28
+            }
+          },
+          "games": 30,
+          "held_for_attachment_only": 3,
+          "holds": 11,
+          "passes": 19,
+          "selected": 30,
+          "source_keys": 30,
+          "without_assessable_attachments": 0
+        },
+        "idle": {
+          "faithful_and_useful": 26,
+          "fields": {
+            "attachments": {
+              "available": 30,
+              "ok": 29
+            },
+            "classification": {
+              "available": 30,
+              "ok": 29
+            },
+            "condition": {
+              "available": 3,
+              "ok": 3
+            },
+            "kind": {
+              "available": 30,
+              "ok": 30
+            },
+            "mechanic": {
+              "available": 24,
+              "ok": 24
+            },
+            "nuance": {
+              "available": 30,
+              "ok": 29
+            },
+            "operator": {
+              "available": 6,
+              "ok": 5
+            },
+            "phase": {
+              "available": 6,
+              "ok": 6
+            },
+            "response": {
+              "available": 6,
+              "ok": 6
+            },
+            "scope": {
+              "available": 30,
+              "ok": 29
+            },
+            "stance": {
+              "available": 21,
+              "ok": 21
+            },
+            "statement": {
+              "available": 30,
+              "ok": 28
+            },
+            "subject": {
+              "available": 30,
+              "ok": 30
+            },
+            "support": {
+              "available": 30,
+              "ok": 30
+            },
+            "topic": {
+              "available": 30,
+              "ok": 30
+            },
+            "useful": {
+              "available": 30,
+              "ok": 28
+            }
+          },
+          "games": 30,
+          "held_for_attachment_only": 1,
+          "holds": 5,
+          "passes": 25,
+          "selected": 30,
+          "source_keys": 30,
+          "without_assessable_attachments": 0
+        },
+        "management": {
+          "faithful_and_useful": 24,
+          "fields": {
+            "attachments": {
+              "available": 30,
+              "ok": 29
+            },
+            "classification": {
+              "available": 30,
+              "ok": 29
+            },
+            "condition": {
+              "available": 0,
+              "ok": 0
+            },
+            "kind": {
+              "available": 30,
+              "ok": 30
+            },
+            "mechanic": {
+              "available": 24,
+              "ok": 24
+            },
+            "nuance": {
+              "available": 30,
+              "ok": 29
+            },
+            "operator": {
+              "available": 6,
+              "ok": 6
+            },
+            "phase": {
+              "available": 6,
+              "ok": 6
+            },
+            "response": {
+              "available": 3,
+              "ok": 3
+            },
+            "scope": {
+              "available": 30,
+              "ok": 26
+            },
+            "stance": {
+              "available": 15,
+              "ok": 15
+            },
+            "statement": {
+              "available": 30,
+              "ok": 24
+            },
+            "subject": {
+              "available": 30,
+              "ok": 29
+            },
+            "support": {
+              "available": 30,
+              "ok": 30
+            },
+            "topic": {
+              "available": 30,
+              "ok": 29
+            },
+            "useful": {
+              "available": 30,
+              "ok": 30
+            }
+          },
+          "games": 29,
+          "held_for_attachment_only": 1,
+          "holds": 7,
+          "passes": 23,
+          "selected": 30,
+          "source_keys": 30,
+          "without_assessable_attachments": 0
+        },
+        "puzzle": {
+          "faithful_and_useful": 26,
+          "fields": {
+            "attachments": {
+              "available": 30,
+              "ok": 28
+            },
+            "classification": {
+              "available": 30,
+              "ok": 30
+            },
+            "condition": {
+              "available": 0,
+              "ok": 0
+            },
+            "kind": {
+              "available": 30,
+              "ok": 30
+            },
+            "mechanic": {
+              "available": 24,
+              "ok": 24
+            },
+            "nuance": {
+              "available": 30,
+              "ok": 30
+            },
+            "operator": {
+              "available": 6,
+              "ok": 6
+            },
+            "phase": {
+              "available": 6,
+              "ok": 6
+            },
+            "response": {
+              "available": 3,
+              "ok": 3
+            },
+            "scope": {
+              "available": 30,
+              "ok": 29
+            },
+            "stance": {
+              "available": 16,
+              "ok": 14
+            },
+            "statement": {
+              "available": 30,
+              "ok": 29
+            },
+            "subject": {
+              "available": 30,
+              "ok": 30
+            },
+            "support": {
+              "available": 30,
+              "ok": 30
+            },
+            "topic": {
+              "available": 30,
+              "ok": 30
+            },
+            "useful": {
+              "available": 30,
+              "ok": 27
+            }
+          },
+          "games": 28,
+          "held_for_attachment_only": 2,
+          "holds": 6,
+          "passes": 24,
+          "selected": 30,
+          "source_keys": 30,
+          "without_assessable_attachments": 0
+        },
+        "tabletop": {
+          "faithful_and_useful": 25,
+          "fields": {
+            "attachments": {
+              "available": 30,
+              "ok": 26
+            },
+            "classification": {
+              "available": 30,
+              "ok": 29
+            },
+            "condition": {
+              "available": 2,
+              "ok": 1
+            },
+            "kind": {
+              "available": 30,
+              "ok": 30
+            },
+            "mechanic": {
+              "available": 24,
+              "ok": 23
+            },
+            "nuance": {
+              "available": 30,
+              "ok": 29
+            },
+            "operator": {
+              "available": 6,
+              "ok": 6
+            },
+            "phase": {
+              "available": 6,
+              "ok": 6
+            },
+            "response": {
+              "available": 7,
+              "ok": 7
+            },
+            "scope": {
+              "available": 30,
+              "ok": 30
+            },
+            "stance": {
+              "available": 18,
+              "ok": 16
+            },
+            "statement": {
+              "available": 30,
+              "ok": 27
+            },
+            "subject": {
+              "available": 30,
+              "ok": 28
+            },
+            "support": {
+              "available": 30,
+              "ok": 30
+            },
+            "topic": {
+              "available": 30,
+              "ok": 29
+            },
+            "useful": {
+              "available": 30,
+              "ok": 28
+            }
+          },
+          "games": 30,
+          "held_for_attachment_only": 2,
+          "holds": 7,
+          "passes": 23,
+          "selected": 30,
+          "source_keys": 30,
+          "without_assessable_attachments": 0
+        }
+      },
+      "by_source": {
+        "en": {
+          "faithful_and_useful": 52,
+          "fields": {
+            "attachments": {
+              "available": 68,
+              "ok": 63
+            },
+            "classification": {
+              "available": 68,
+              "ok": 67
+            },
+            "condition": {
+              "available": 4,
+              "ok": 4
+            },
+            "kind": {
+              "available": 68,
+              "ok": 68
+            },
+            "mechanic": {
+              "available": 68,
+              "ok": 68
+            },
+            "nuance": {
+              "available": 68,
+              "ok": 66
+            },
+            "operator": {
+              "available": 0,
+              "ok": 0
+            },
+            "phase": {
+              "available": 0,
+              "ok": 0
+            },
+            "response": {
+              "available": 16,
+              "ok": 16
+            },
+            "scope": {
+              "available": 68,
+              "ok": 65
+            },
+            "stance": {
+              "available": 52,
+              "ok": 48
+            },
+            "statement": {
+              "available": 68,
+              "ok": 62
+            },
+            "subject": {
+              "available": 68,
+              "ok": 67
+            },
+            "support": {
+              "available": 68,
+              "ok": 68
+            },
+            "topic": {
+              "available": 68,
+              "ok": 67
+            },
+            "useful": {
+              "available": 68,
+              "ok": 58
+            }
+          },
+          "games": 68,
+          "held_for_attachment_only": 5,
+          "holds": 21,
+          "passes": 47,
+          "selected": 68,
+          "source_keys": 68,
+          "without_assessable_attachments": 0
+        },
+        "forum": {
+          "faithful_and_useful": 5,
+          "fields": {
+            "attachments": {
+              "available": 8,
+              "ok": 6
+            },
+            "classification": {
+              "available": 8,
+              "ok": 8
+            },
+            "condition": {
+              "available": 0,
+              "ok": 0
+            },
+            "kind": {
+              "available": 8,
+              "ok": 8
+            },
+            "mechanic": {
+              "available": 8,
+              "ok": 7
+            },
+            "nuance": {
+              "available": 8,
+              "ok": 8
+            },
+            "operator": {
+              "available": 0,
+              "ok": 0
+            },
+            "phase": {
+              "available": 0,
+              "ok": 0
+            },
+            "response": {
+              "available": 1,
+              "ok": 1
+            },
+            "scope": {
+              "available": 8,
+              "ok": 7
+            },
+            "stance": {
+              "available": 5,
+              "ok": 4
+            },
+            "statement": {
+              "available": 8,
+              "ok": 5
+            },
+            "subject": {
+              "available": 8,
+              "ok": 6
+            },
+            "support": {
+              "available": 8,
+              "ok": 8
+            },
+            "topic": {
+              "available": 8,
+              "ok": 8
+            },
+            "useful": {
+              "available": 8,
+              "ok": 8
+            }
+          },
+          "games": 8,
+          "held_for_attachment_only": 1,
+          "holds": 4,
+          "passes": 4,
+          "selected": 8,
+          "source_keys": 8,
+          "without_assessable_attachments": 0
+        },
+        "update": {
+          "faithful_and_useful": 31,
+          "fields": {
+            "attachments": {
+              "available": 36,
+              "ok": 32
+            },
+            "classification": {
+              "available": 36,
+              "ok": 32
+            },
+            "condition": {
+              "available": 0,
+              "ok": 0
+            },
+            "kind": {
+              "available": 36,
+              "ok": 36
+            },
+            "mechanic": {
+              "available": 0,
+              "ok": 0
+            },
+            "nuance": {
+              "available": 36,
+              "ok": 34
+            },
+            "operator": {
+              "available": 36,
+              "ok": 32
+            },
+            "phase": {
+              "available": 36,
+              "ok": 36
+            },
+            "response": {
+              "available": 0,
+              "ok": 0
+            },
+            "scope": {
+              "available": 36,
+              "ok": 34
+            },
+            "stance": {
+              "available": 0,
+              "ok": 0
+            },
+            "statement": {
+              "available": 36,
+              "ok": 31
+            },
+            "subject": {
+              "available": 36,
+              "ok": 36
+            },
+            "support": {
+              "available": 36,
+              "ok": 35
+            },
+            "topic": {
+              "available": 36,
+              "ok": 36
+            },
+            "useful": {
+              "available": 36,
+              "ok": 36
+            }
+          },
+          "games": 36,
+          "held_for_attachment_only": 3,
+          "holds": 8,
+          "passes": 28,
+          "selected": 36,
+          "source_keys": 36,
+          "without_assessable_attachments": 0
+        },
+        "zh": {
+          "faithful_and_useful": 55,
+          "fields": {
+            "attachments": {
+              "available": 68,
+              "ok": 63
+            },
+            "classification": {
+              "available": 68,
+              "ok": 67
+            },
+            "condition": {
+              "available": 8,
+              "ok": 7
+            },
+            "kind": {
+              "available": 68,
+              "ok": 68
+            },
+            "mechanic": {
+              "available": 68,
+              "ok": 66
+            },
+            "nuance": {
+              "available": 68,
+              "ok": 67
+            },
+            "operator": {
+              "available": 0,
+              "ok": 0
+            },
+            "phase": {
+              "available": 0,
+              "ok": 0
+            },
+            "response": {
+              "available": 11,
+              "ok": 11
+            },
+            "scope": {
+              "available": 68,
+              "ok": 64
+            },
+            "stance": {
+              "available": 46,
+              "ok": 44
+            },
+            "statement": {
+              "available": 68,
+              "ok": 61
+            },
+            "subject": {
+              "available": 68,
+              "ok": 66
+            },
+            "support": {
+              "available": 68,
+              "ok": 68
+            },
+            "topic": {
+              "available": 68,
+              "ok": 67
+            },
+            "useful": {
+              "available": 68,
+              "ok": 62
+            }
+          },
+          "games": 68,
+          "held_for_attachment_only": 2,
+          "holds": 15,
+          "passes": 53,
+          "selected": 68,
+          "source_keys": 68,
+          "without_assessable_attachments": 0
+        }
+      },
+      "overall": {
+        "faithful_and_useful": 143,
+        "fields": {
+          "attachments": {
+            "available": 180,
+            "ok": 164
+          },
+          "classification": {
+            "available": 180,
+            "ok": 174
+          },
+          "condition": {
+            "available": 12,
+            "ok": 11
+          },
+          "kind": {
+            "available": 180,
+            "ok": 180
+          },
+          "mechanic": {
+            "available": 144,
+            "ok": 141
+          },
+          "nuance": {
+            "available": 180,
+            "ok": 175
+          },
+          "operator": {
+            "available": 36,
+            "ok": 32
+          },
+          "phase": {
+            "available": 36,
+            "ok": 36
+          },
+          "response": {
+            "available": 28,
+            "ok": 28
+          },
+          "scope": {
+            "available": 180,
+            "ok": 170
+          },
+          "stance": {
+            "available": 103,
+            "ok": 96
+          },
+          "statement": {
+            "available": 180,
+            "ok": 159
+          },
+          "subject": {
+            "available": 180,
+            "ok": 175
+          },
+          "support": {
+            "available": 180,
+            "ok": 179
+          },
+          "topic": {
+            "available": 180,
+            "ok": 178
+          },
+          "useful": {
+            "available": 180,
+            "ok": 164
+          }
+        },
+        "games": 177,
+        "held_for_attachment_only": 11,
+        "holds": 48,
+        "passes": 132,
+        "selected": 180,
+        "source_keys": 180,
+        "without_assessable_attachments": 0
+      },
+      "unfilled": {}
+    }
+  },
+  "source_coverage": {
+    "arcade": {
+      "accounts_with_condition": 68,
+      "accounts_with_condition_and_response": 61,
+      "accounts_with_response": 269,
+      "both": 32,
+      "catalog": 1244,
+      "changes": 57,
+      "cutoff_year": 2026,
+      "discussions": 4,
+      "discussions_demo_or_prototype": 4,
+      "games_with_condition_and_response": 57,
+      "players": 1225,
+      "players_in_cutoff_year": 287,
+      "reviews": 1221,
+      "reviews_early_access": 148,
+      "reviews_english": 968,
+      "reviews_schinese": 253,
+      "rules": 54,
+      "with_notes": 700,
+      "with_players": 670,
+      "with_players_in_cutoff_year": 206,
+      "with_ten_or_more_player_notes": 5
+    },
+    "deckbuilder": {
+      "accounts_with_condition": 290,
+      "accounts_with_condition_and_response": 269,
+      "accounts_with_response": 1114,
+      "both": 255,
+      "catalog": 1244,
+      "changes": 654,
+      "cutoff_year": 2026,
+      "discussions": 74,
+      "discussions_demo_or_prototype": 23,
+      "games_with_condition_and_response": 190,
+      "players": 6882,
+      "players_in_cutoff_year": 2442,
+      "reviews": 6808,
+      "reviews_early_access": 1481,
+      "reviews_english": 3954,
+      "reviews_schinese": 2854,
+      "rules": 76,
+      "with_notes": 799,
+      "with_players": 734,
+      "with_players_in_cutoff_year": 491,
+      "with_ten_or_more_player_notes": 229
+    },
+    "idle": {
+      "accounts_with_condition": 78,
+      "accounts_with_condition_and_response": 70,
+      "accounts_with_response": 280,
+      "both": 59,
+      "catalog": 1244,
+      "changes": 83,
+      "cutoff_year": 2026,
+      "discussions": 106,
+      "discussions_demo_or_prototype": 66,
+      "games_with_condition_and_response": 65,
+      "players": 1518,
+      "players_in_cutoff_year": 972,
+      "reviews": 1412,
+      "reviews_early_access": 165,
+      "reviews_english": 979,
+      "reviews_schinese": 433,
+      "rules": 19,
+      "with_notes": 802,
+      "with_players": 783,
+      "with_players_in_cutoff_year": 571,
+      "with_ten_or_more_player_notes": 5
+    },
+    "management": {
+      "accounts_with_condition": 61,
+      "accounts_with_condition_and_response": 57,
+      "accounts_with_response": 248,
+      "both": 40,
+      "catalog": 1244,
+      "changes": 59,
+      "cutoff_year": 2026,
+      "discussions": 4,
+      "discussions_demo_or_prototype": 0,
+      "games_with_condition_and_response": 55,
+      "players": 1240,
+      "players_in_cutoff_year": 620,
+      "reviews": 1236,
+      "reviews_early_access": 233,
+      "reviews_english": 855,
+      "reviews_schinese": 381,
+      "rules": 90,
+      "with_notes": 669,
+      "with_players": 643,
+      "with_players_in_cutoff_year": 393,
+      "with_ten_or_more_player_notes": 4
+    },
+    "puzzle": {
+      "accounts_with_condition": 77,
+      "accounts_with_condition_and_response": 68,
+      "accounts_with_response": 316,
+      "both": 42,
+      "catalog": 1244,
+      "changes": 72,
+      "cutoff_year": 2026,
+      "discussions": 17,
+      "discussions_demo_or_prototype": 3,
+      "games_with_condition_and_response": 61,
+      "players": 1673,
+      "players_in_cutoff_year": 527,
+      "reviews": 1656,
+      "reviews_early_access": 24,
+      "reviews_english": 1173,
+      "reviews_schinese": 483,
+      "rules": 222,
+      "with_notes": 886,
+      "with_players": 844,
+      "with_players_in_cutoff_year": 352,
+      "with_ten_or_more_player_notes": 6
+    },
+    "tabletop": {
+      "accounts_with_condition": 50,
+      "accounts_with_condition_and_response": 46,
+      "accounts_with_response": 163,
+      "both": 23,
+      "catalog": 1080,
+      "changes": 48,
+      "cutoff_year": 2026,
+      "discussions": 0,
+      "discussions_demo_or_prototype": 0,
+      "games_with_condition_and_response": 38,
+      "players": 778,
+      "players_in_cutoff_year": 184,
+      "reviews": 778,
+      "reviews_early_access": 51,
+      "reviews_english": 623,
+      "reviews_schinese": 155,
+      "rules": 20,
+      "with_notes": 450,
+      "with_players": 425,
+      "with_players_in_cutoff_year": 143,
+      "with_ten_or_more_player_notes": 2
+    }
+  },
+  "split_recovery": {
+    "games_only_with_recovered_notes": 72,
+    "games_with_recovered_notes": 292,
+    "groups": 29660,
+    "initial_cny": 193.62609376,
+    "initial_requests": 29660,
+    "nested_splits": 47,
+    "passages": 80767,
+    "published_after_retry": 394,
+    "retried_passages": 3394,
+    "retry_only_cny": 11.00342198,
+    "retry_only_requests": 2382,
+    "shared_requests": 0,
+    "split_groups": 1144,
+    "supported_after_retry": 1851,
+    "truncated_split_groups": 1142,
+    "unresolved_after_retry": 3
+  },
+  "topic_coverage": {
+    "announcement": {
+      "agency": {
+        "arcade": 0,
+        "deckbuilder": 36,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 1
+      },
+      "automation": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 6,
+        "management": 1,
+        "puzzle": 1,
+        "tabletop": 1
+      },
+      "clarity": {
+        "arcade": 7,
+        "deckbuilder": 141,
+        "idle": 17,
+        "management": 12,
+        "puzzle": 8,
+        "tabletop": 10
+      },
+      "controls": {
+        "arcade": 32,
+        "deckbuilder": 0,
+        "idle": 27,
+        "management": 19,
+        "puzzle": 35,
+        "tabletop": 18
+      },
+      "draft": {
+        "arcade": 0,
+        "deckbuilder": 20,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 1
+      },
+      "draw": {
+        "arcade": 0,
+        "deckbuilder": 59,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "economy": {
+        "arcade": 3,
+        "deckbuilder": 116,
+        "idle": 15,
+        "management": 11,
+        "puzzle": 3,
+        "tabletop": 5
+      },
+      "goals": {
+        "arcade": 5,
+        "deckbuilder": 0,
+        "idle": 1,
+        "management": 5,
+        "puzzle": 6,
+        "tabletop": 5
+      },
+      "loss": {
+        "arcade": 2,
+        "deckbuilder": 45,
+        "idle": 2,
+        "management": 0,
+        "puzzle": 1,
+        "tabletop": 0
+      },
+      "position": {
+        "arcade": 0,
+        "deckbuilder": 29,
+        "idle": 2,
+        "management": 3,
+        "puzzle": 1,
+        "tabletop": 1
+      },
+      "precision": {
+        "arcade": 3,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 1,
+        "puzzle": 1,
+        "tabletop": 0
+      },
+      "pressure": {
+        "arcade": 1,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "puzzle": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 4,
+        "tabletop": 0
+      },
+      "queue": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 1,
+        "management": 2,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "recovery": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 1,
+        "management": 1,
+        "puzzle": 4,
+        "tabletop": 2
+      },
+      "return": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 4,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "scaling": {
+        "arcade": 0,
+        "deckbuilder": 33,
+        "idle": 3,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "synergy": {
+        "arcade": 1,
+        "deckbuilder": 71,
+        "idle": 1,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "tempo": {
+        "arcade": 3,
+        "deckbuilder": 0,
+        "idle": 2,
+        "management": 2,
+        "puzzle": 3,
+        "tabletop": 3
+      },
+      "variety": {
+        "arcade": 0,
+        "deckbuilder": 18,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      }
+    },
+    "discussion": {
+      "agency": {
+        "arcade": 0,
+        "deckbuilder": 4,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "automation": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 5,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "clarity": {
+        "arcade": 0,
+        "deckbuilder": 15,
+        "idle": 14,
+        "management": 0,
+        "puzzle": 4,
+        "tabletop": 0
+      },
+      "controls": {
+        "arcade": 1,
+        "deckbuilder": 0,
+        "idle": 14,
+        "management": 1,
+        "puzzle": 3,
+        "tabletop": 0
+      },
+      "draft": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "draw": {
+        "arcade": 0,
+        "deckbuilder": 4,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "economy": {
+        "arcade": 0,
+        "deckbuilder": 3,
+        "idle": 12,
+        "management": 1,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "goals": {
+        "arcade": 1,
+        "deckbuilder": 0,
+        "idle": 2,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "loss": {
+        "arcade": 0,
+        "deckbuilder": 13,
+        "idle": 6,
+        "management": 1,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "position": {
+        "arcade": 0,
+        "deckbuilder": 10,
+        "idle": 5,
+        "management": 0,
+        "puzzle": 1,
+        "tabletop": 0
+      },
+      "precision": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 2,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "pressure": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 1,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "puzzle": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 1,
+        "tabletop": 0
+      },
+      "queue": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 1,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "recovery": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 3,
+        "management": 0,
+        "puzzle": 1,
+        "tabletop": 0
+      },
+      "return": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 2,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "scaling": {
+        "arcade": 1,
+        "deckbuilder": 8,
+        "idle": 7,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "synergy": {
+        "arcade": 0,
+        "deckbuilder": 6,
+        "idle": 2,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "tempo": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 5,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "variety": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 4,
+        "management": 0,
+        "puzzle": 1,
+        "tabletop": 0
+      }
+    },
+    "players": {
+      "agency": {
+        "arcade": 2,
+        "deckbuilder": 258,
+        "idle": 23,
+        "management": 26,
+        "puzzle": 9,
+        "tabletop": 24
+      },
+      "automation": {
+        "arcade": 12,
+        "deckbuilder": 0,
+        "idle": 213,
+        "management": 80,
+        "puzzle": 10,
+        "tabletop": 18
+      },
+      "clarity": {
+        "arcade": 104,
+        "deckbuilder": 444,
+        "idle": 143,
+        "management": 145,
+        "puzzle": 240,
+        "tabletop": 129
+      },
+      "controls": {
+        "arcade": 327,
+        "deckbuilder": 0,
+        "idle": 107,
+        "management": 189,
+        "puzzle": 238,
+        "tabletop": 99
+      },
+      "draft": {
+        "arcade": 0,
+        "deckbuilder": 61,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 1
+      },
+      "draw": {
+        "arcade": 1,
+        "deckbuilder": 223,
+        "idle": 4,
+        "management": 2,
+        "puzzle": 3,
+        "tabletop": 22
+      },
+      "economy": {
+        "arcade": 40,
+        "deckbuilder": 312,
+        "idle": 164,
+        "management": 121,
+        "puzzle": 38,
+        "tabletop": 36
+      },
+      "goals": {
+        "arcade": 78,
+        "deckbuilder": 0,
+        "idle": 33,
+        "management": 56,
+        "puzzle": 79,
+        "tabletop": 50
+      },
+      "loss": {
+        "arcade": 37,
+        "deckbuilder": 310,
+        "idle": 72,
+        "management": 50,
+        "puzzle": 40,
+        "tabletop": 17
+      },
+      "position": {
+        "arcade": 32,
+        "deckbuilder": 203,
+        "idle": 22,
+        "management": 38,
+        "puzzle": 49,
+        "tabletop": 23
+      },
+      "precision": {
+        "arcade": 95,
+        "deckbuilder": 0,
+        "idle": 11,
+        "management": 12,
+        "puzzle": 43,
+        "tabletop": 8
+      },
+      "pressure": {
+        "arcade": 27,
+        "deckbuilder": 0,
+        "idle": 18,
+        "management": 60,
+        "puzzle": 58,
+        "tabletop": 12
+      },
+      "puzzle": {
+        "arcade": 8,
+        "deckbuilder": 0,
+        "idle": 8,
+        "management": 8,
+        "puzzle": 247,
+        "tabletop": 40
+      },
+      "queue": {
+        "arcade": 10,
+        "deckbuilder": 0,
+        "idle": 5,
+        "management": 28,
+        "puzzle": 3,
+        "tabletop": 8
+      },
+      "recovery": {
+        "arcade": 43,
+        "deckbuilder": 0,
+        "idle": 21,
+        "management": 46,
+        "puzzle": 119,
+        "tabletop": 54
+      },
+      "return": {
+        "arcade": 1,
+        "deckbuilder": 0,
+        "idle": 94,
+        "management": 13,
+        "puzzle": 4,
+        "tabletop": 4
+      },
+      "scaling": {
+        "arcade": 68,
+        "deckbuilder": 355,
+        "idle": 204,
+        "management": 45,
+        "puzzle": 61,
+        "tabletop": 16
+      },
+      "synergy": {
+        "arcade": 12,
+        "deckbuilder": 309,
+        "idle": 19,
+        "management": 2,
+        "puzzle": 8,
+        "tabletop": 7
+      },
+      "tempo": {
+        "arcade": 54,
+        "deckbuilder": 0,
+        "idle": 103,
+        "management": 114,
+        "puzzle": 56,
+        "tabletop": 69
+      },
+      "variety": {
+        "arcade": 63,
+        "deckbuilder": 357,
+        "idle": 45,
+        "management": 42,
+        "puzzle": 74,
+        "tabletop": 35
+      }
+    },
+    "review": {
+      "agency": {
+        "arcade": 2,
+        "deckbuilder": 254,
+        "idle": 23,
+        "management": 26,
+        "puzzle": 9,
+        "tabletop": 24
+      },
+      "automation": {
+        "arcade": 12,
+        "deckbuilder": 0,
+        "idle": 211,
+        "management": 80,
+        "puzzle": 10,
+        "tabletop": 18
+      },
+      "clarity": {
+        "arcade": 104,
+        "deckbuilder": 438,
+        "idle": 131,
+        "management": 145,
+        "puzzle": 238,
+        "tabletop": 129
+      },
+      "controls": {
+        "arcade": 326,
+        "deckbuilder": 0,
+        "idle": 95,
+        "management": 189,
+        "puzzle": 237,
+        "tabletop": 99
+      },
+      "draft": {
+        "arcade": 0,
+        "deckbuilder": 61,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 1
+      },
+      "draw": {
+        "arcade": 1,
+        "deckbuilder": 221,
+        "idle": 4,
+        "management": 2,
+        "puzzle": 3,
+        "tabletop": 22
+      },
+      "economy": {
+        "arcade": 40,
+        "deckbuilder": 311,
+        "idle": 155,
+        "management": 121,
+        "puzzle": 38,
+        "tabletop": 36
+      },
+      "goals": {
+        "arcade": 78,
+        "deckbuilder": 0,
+        "idle": 31,
+        "management": 56,
+        "puzzle": 79,
+        "tabletop": 50
+      },
+      "loss": {
+        "arcade": 37,
+        "deckbuilder": 306,
+        "idle": 67,
+        "management": 49,
+        "puzzle": 40,
+        "tabletop": 17
+      },
+      "position": {
+        "arcade": 32,
+        "deckbuilder": 195,
+        "idle": 17,
+        "management": 38,
+        "puzzle": 48,
+        "tabletop": 23
+      },
+      "precision": {
+        "arcade": 95,
+        "deckbuilder": 0,
+        "idle": 9,
+        "management": 12,
+        "puzzle": 43,
+        "tabletop": 8
+      },
+      "pressure": {
+        "arcade": 27,
+        "deckbuilder": 0,
+        "idle": 17,
+        "management": 60,
+        "puzzle": 58,
+        "tabletop": 12
+      },
+      "puzzle": {
+        "arcade": 8,
+        "deckbuilder": 0,
+        "idle": 8,
+        "management": 8,
+        "puzzle": 246,
+        "tabletop": 40
+      },
+      "queue": {
+        "arcade": 10,
+        "deckbuilder": 0,
+        "idle": 4,
+        "management": 28,
+        "puzzle": 3,
+        "tabletop": 8
+      },
+      "recovery": {
+        "arcade": 43,
+        "deckbuilder": 0,
+        "idle": 18,
+        "management": 46,
+        "puzzle": 118,
+        "tabletop": 54
+      },
+      "return": {
+        "arcade": 1,
+        "deckbuilder": 0,
+        "idle": 93,
+        "management": 13,
+        "puzzle": 4,
+        "tabletop": 4
+      },
+      "scaling": {
+        "arcade": 68,
+        "deckbuilder": 351,
+        "idle": 199,
+        "management": 45,
+        "puzzle": 61,
+        "tabletop": 16
+      },
+      "synergy": {
+        "arcade": 12,
+        "deckbuilder": 307,
+        "idle": 17,
+        "management": 2,
+        "puzzle": 8,
+        "tabletop": 7
+      },
+      "tempo": {
+        "arcade": 54,
+        "deckbuilder": 0,
+        "idle": 99,
+        "management": 114,
+        "puzzle": 56,
+        "tabletop": 69
+      },
+      "variety": {
+        "arcade": 63,
+        "deckbuilder": 357,
+        "idle": 41,
+        "management": 42,
+        "puzzle": 73,
+        "tabletop": 35
+      }
+    },
+    "store": {
+      "agency": {
+        "arcade": 0,
+        "deckbuilder": 118,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "automation": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "clarity": {
+        "arcade": 0,
+        "deckbuilder": 27,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "controls": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "draft": {
+        "arcade": 0,
+        "deckbuilder": 75,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "draw": {
+        "arcade": 0,
+        "deckbuilder": 38,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "economy": {
+        "arcade": 0,
+        "deckbuilder": 157,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "goals": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "loss": {
+        "arcade": 0,
+        "deckbuilder": 56,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "position": {
+        "arcade": 0,
+        "deckbuilder": 62,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "precision": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "pressure": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "puzzle": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "queue": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "recovery": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "return": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "scaling": {
+        "arcade": 0,
+        "deckbuilder": 71,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "synergy": {
+        "arcade": 0,
+        "deckbuilder": 68,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "tempo": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "variety": {
+        "arcade": 0,
+        "deckbuilder": 45,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      }
+    },
+    "wiki": {
+      "agency": {
+        "arcade": 2,
+        "deckbuilder": 2,
+        "idle": 1,
+        "management": 2,
+        "puzzle": 5,
+        "tabletop": 0
+      },
+      "automation": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 4,
+        "management": 3,
+        "puzzle": 2,
+        "tabletop": 0
+      },
+      "clarity": {
+        "arcade": 1,
+        "deckbuilder": 2,
+        "idle": 0,
+        "management": 3,
+        "puzzle": 10,
+        "tabletop": 2
+      },
+      "controls": {
+        "arcade": 10,
+        "deckbuilder": 1,
+        "idle": 1,
+        "management": 1,
+        "puzzle": 27,
+        "tabletop": 2
+      },
+      "draft": {
+        "arcade": 1,
+        "deckbuilder": 12,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 2
+      },
+      "draw": {
+        "arcade": 0,
+        "deckbuilder": 2,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "economy": {
+        "arcade": 6,
+        "deckbuilder": 8,
+        "idle": 4,
+        "management": 19,
+        "puzzle": 13,
+        "tabletop": 1
+      },
+      "goals": {
+        "arcade": 7,
+        "deckbuilder": 13,
+        "idle": 1,
+        "management": 16,
+        "puzzle": 44,
+        "tabletop": 1
+      },
+      "loss": {
+        "arcade": 4,
+        "deckbuilder": 7,
+        "idle": 2,
+        "management": 1,
+        "puzzle": 13,
+        "tabletop": 0
+      },
+      "position": {
+        "arcade": 1,
+        "deckbuilder": 4,
+        "idle": 0,
+        "management": 6,
+        "puzzle": 16,
+        "tabletop": 3
+      },
+      "precision": {
+        "arcade": 3,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "pressure": {
+        "arcade": 1,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 1,
+        "puzzle": 6,
+        "tabletop": 0
+      },
+      "puzzle": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 2,
+        "puzzle": 24,
+        "tabletop": 0
+      },
+      "queue": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 0,
+        "management": 1,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "recovery": {
+        "arcade": 1,
+        "deckbuilder": 1,
+        "idle": 0,
+        "management": 0,
+        "puzzle": 4,
+        "tabletop": 1
+      },
+      "return": {
+        "arcade": 0,
+        "deckbuilder": 0,
+        "idle": 1,
+        "management": 1,
+        "puzzle": 0,
+        "tabletop": 0
+      },
+      "scaling": {
+        "arcade": 3,
+        "deckbuilder": 3,
+        "idle": 0,
+        "management": 7,
+        "puzzle": 8,
+        "tabletop": 1
+      },
+      "synergy": {
+        "arcade": 1,
+        "deckbuilder": 3,
+        "idle": 0,
+        "management": 1,
+        "puzzle": 16,
+        "tabletop": 0
+      },
+      "tempo": {
+        "arcade": 0,
+        "deckbuilder": 3,
+        "idle": 0,
+        "management": 7,
+        "puzzle": 1,
+        "tabletop": 2
+      },
+      "variety": {
+        "arcade": 7,
+        "deckbuilder": 6,
+        "idle": 2,
+        "management": 9,
+        "puzzle": 11,
+        "tabletop": 2
+      }
+    }
+  },
+  "verification": {
+    "causality": 1675,
+    "certainty": 2889,
+    "condition": 2811,
+    "incomplete": 2,
+    "invalid": 17,
+    "nuance": 1732,
+    "operator": 965,
+    "phase": 1346,
+    "role": 355,
+    "scope": 1167,
+    "sentiment": 1120,
+    "topic": 11507,
+    "unsupported": 2827,
+    "weak": 6,
+    "wrong-game": 40,
+    "yes": 52308
+  },
+  "views": {
+    "confirmed": 89,
+    "editorial_rejections": 54,
+    "linked": 35,
+    "proposed": 241
+  }
+}

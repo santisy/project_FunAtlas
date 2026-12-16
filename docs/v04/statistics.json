@@ -1,0 +1,187 @@
+{
+  "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+  "postgres": 170012,
+  "trials": [
+    {
+      "upgrade": false,
+      "before": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 129.647,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "warm": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 118.816,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 112.604,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "analyze_ms": 406.936
+    },
+    {
+      "upgrade": true,
+      "before": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 3228.068,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "warm": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 3668.232,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 111.793,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "analyze_ms": 412.037
+    },
+    {
+      "upgrade": true,
+      "before": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 3747.471,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "warm": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 3235.115,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 110.437,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "analyze_ms": 422.3
+    },
+    {
+      "upgrade": false,
+      "before": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 116.664,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "warm": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 117.867,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 105.57,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "analyze_ms": 425.478
+    },
+    {
+      "upgrade": false,
+      "before": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 118.187,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "warm": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 116.918,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 117.674,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "analyze_ms": 536.123
+    },
+    {
+      "upgrade": true,
+      "before": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 3253.344,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "warm": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 3975.525,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 106.849,
+        "games": 7300,
+        "response_sha256": "7e36a8b020f782d42b61bf84abeb283922dc49c6385e4f8cd6dcfc183aaec819"
+      },
+      "analyze_ms": 476.168
+    }
+  ],
+  "topic_check": {
+    "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+    "queries": 720,
+    "nonempty_by_channel": {
+      "review": 106,
+      "discussion": 36,
+      "announcement": 63,
+      "store": 10,
+      "players": 106,
+      "wiki": 77
+    },
+    "coverage_sha256": "b2ed494fdca7faaacb97183ebb4981fdc1e98c515778f326d23d4f6c7c7aac18"
+  }
+}

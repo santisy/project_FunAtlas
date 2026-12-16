@@ -1,0 +1,5049 @@
+{
+  "queries_sha256": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+  "summary": {
+    "v03": {
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "startup": {
+        "n": 3,
+        "median_ms": 4501.925,
+        "p95_ms": 4553.78,
+        "max_ms": 4553.78
+      },
+      "inventory": {
+        "n": 3,
+        "median_ms": 4516.43,
+        "p95_ms": 4568.27,
+        "max_ms": 4568.27
+      },
+      "tools": {
+        "find_examples": {
+          "n": 123,
+          "median_ms": 30.401,
+          "p95_ms": 83.763,
+          "max_ms": 137.673,
+          "empty": 0,
+          "bytes_max": 1739
+        },
+        "inspect_evidence": {
+          "n": 123,
+          "median_ms": 5.9,
+          "p95_ms": 9.731,
+          "max_ms": 99.964,
+          "empty": 0,
+          "bytes_max": 1499
+        },
+        "browse_games": {
+          "n": 123,
+          "median_ms": 22.972,
+          "p95_ms": 31.196,
+          "max_ms": 54.951,
+          "empty": 0,
+          "bytes_max": 4196
+        }
+      }
+    },
+    "v04": {
+      "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+      "startup": {
+        "n": 3,
+        "median_ms": 6764.454,
+        "p95_ms": 7339.598,
+        "max_ms": 7339.598
+      },
+      "inventory": {
+        "n": 3,
+        "median_ms": 6795.498,
+        "p95_ms": 7360.169,
+        "max_ms": 7360.169
+      },
+      "tools": {
+        "find_examples": {
+          "n": 123,
+          "median_ms": 103.144,
+          "p95_ms": 290.955,
+          "max_ms": 506.906,
+          "empty": 0,
+          "bytes_max": 3414
+        },
+        "inspect_evidence": {
+          "n": 123,
+          "median_ms": 5.782,
+          "p95_ms": 9.313,
+          "max_ms": 95.894,
+          "empty": 0,
+          "bytes_max": 1521
+        },
+        "browse_games": {
+          "n": 123,
+          "median_ms": 127.701,
+          "p95_ms": 160.639,
+          "max_ms": 278.064,
+          "empty": 0,
+          "bytes_max": 11433
+        },
+        "compare_player_views": {
+          "n": 33,
+          "median_ms": 14.58,
+          "p95_ms": 77.559,
+          "max_ms": 81.809,
+          "empty": 0,
+          "bytes_max": 11540
+        },
+        "inspect_change_context": {
+          "n": 33,
+          "median_ms": 7.481,
+          "p95_ms": 61.557,
+          "max_ms": 65.85,
+          "empty": 0,
+          "bytes_max": 3513
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "version": "v03",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "handshake_ms": 4553.78,
+      "inventory_ms": 4568.27,
+      "tools": [
+        "analyze_refresh",
+        "bound_observation",
+        "browse_games",
+        "compare_openings",
+        "consult_design",
+        "find_examples",
+        "inspect_evidence",
+        "trace_turn"
+      ],
+      "responses_sha256": "0ec45adc22852d33a5846c7a868f4e3438caba8780fa186c1a003eb90a327219",
+      "calls": [
+        {
+          "tool": "find_examples",
+          "ms": 137.673,
+          "count": 5,
+          "structured_bytes": 1609
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 59.136,
+          "count": 1,
+          "structured_bytes": 1469
+        },
+        {
+          "tool": "browse_games",
+          "ms": 50.203,
+          "count": 6,
+          "structured_bytes": 3785
+        },
+        {
+          "tool": "find_examples",
+          "ms": 48.068,
+          "count": 5,
+          "structured_bytes": 1706
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 9.731,
+          "count": 1,
+          "structured_bytes": 1445
+        },
+        {
+          "tool": "browse_games",
+          "ms": 28.428,
+          "count": 6,
+          "structured_bytes": 3602
+        },
+        {
+          "tool": "find_examples",
+          "ms": 94.213,
+          "count": 5,
+          "structured_bytes": 1566
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.255,
+          "count": 1,
+          "structured_bytes": 1456
+        },
+        {
+          "tool": "browse_games",
+          "ms": 28.847,
+          "count": 6,
+          "structured_bytes": 3928
+        },
+        {
+          "tool": "find_examples",
+          "ms": 83.763,
+          "count": 5,
+          "structured_bytes": 1667
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.88,
+          "count": 1,
+          "structured_bytes": 1447
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.771,
+          "count": 6,
+          "structured_bytes": 3647
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.309,
+          "count": 5,
+          "structured_bytes": 1739
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.227,
+          "count": 1,
+          "structured_bytes": 1456
+        },
+        {
+          "tool": "browse_games",
+          "ms": 27.662,
+          "count": 6,
+          "structured_bytes": 4032
+        },
+        {
+          "tool": "find_examples",
+          "ms": 33.139,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 9.628,
+          "count": 1,
+          "structured_bytes": 1466
+        },
+        {
+          "tool": "browse_games",
+          "ms": 28.071,
+          "count": 6,
+          "structured_bytes": 4196
+        },
+        {
+          "tool": "find_examples",
+          "ms": 67.247,
+          "count": 5,
+          "structured_bytes": 1671
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.785,
+          "count": 1,
+          "structured_bytes": 1429
+        },
+        {
+          "tool": "browse_games",
+          "ms": 27.77,
+          "count": 6,
+          "structured_bytes": 3438
+        },
+        {
+          "tool": "find_examples",
+          "ms": 38.511,
+          "count": 5,
+          "structured_bytes": 1611
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.689,
+          "count": 1,
+          "structured_bytes": 1430
+        },
+        {
+          "tool": "browse_games",
+          "ms": 27.353,
+          "count": 6,
+          "structured_bytes": 3010
+        },
+        {
+          "tool": "find_examples",
+          "ms": 62.114,
+          "count": 5,
+          "structured_bytes": 1547
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.658,
+          "count": 1,
+          "structured_bytes": 1451
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.026,
+          "count": 6,
+          "structured_bytes": 3048
+        },
+        {
+          "tool": "find_examples",
+          "ms": 34.083,
+          "count": 5,
+          "structured_bytes": 1660
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 9.929,
+          "count": 1,
+          "structured_bytes": 1440
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.775,
+          "count": 6,
+          "structured_bytes": 3107
+        },
+        {
+          "tool": "find_examples",
+          "ms": 79.293,
+          "count": 5,
+          "structured_bytes": 1581
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.335,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.499,
+          "count": 6,
+          "structured_bytes": 3157
+        },
+        {
+          "tool": "find_examples",
+          "ms": 30.377,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.668,
+          "count": 1,
+          "structured_bytes": 1443
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.972,
+          "count": 6,
+          "structured_bytes": 2942
+        },
+        {
+          "tool": "find_examples",
+          "ms": 85.251,
+          "count": 5,
+          "structured_bytes": 1689
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.195,
+          "count": 1,
+          "structured_bytes": 1455
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.868,
+          "count": 6,
+          "structured_bytes": 3055
+        },
+        {
+          "tool": "find_examples",
+          "ms": 62.795,
+          "count": 5,
+          "structured_bytes": 1634
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.318,
+          "count": 1,
+          "structured_bytes": 1430
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.617,
+          "count": 6,
+          "structured_bytes": 2994
+        },
+        {
+          "tool": "find_examples",
+          "ms": 72.056,
+          "count": 5,
+          "structured_bytes": 1606
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.878,
+          "count": 1,
+          "structured_bytes": 1422
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.988,
+          "count": 6,
+          "structured_bytes": 3058
+        },
+        {
+          "tool": "find_examples",
+          "ms": 26.9,
+          "count": 5,
+          "structured_bytes": 1589
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.756,
+          "count": 1,
+          "structured_bytes": 1422
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.378,
+          "count": 6,
+          "structured_bytes": 2961
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.005,
+          "count": 5,
+          "structured_bytes": 1640
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.201,
+          "count": 1,
+          "structured_bytes": 1499
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.674,
+          "count": 6,
+          "structured_bytes": 3156
+        },
+        {
+          "tool": "find_examples",
+          "ms": 23.28,
+          "count": 5,
+          "structured_bytes": 1718
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.507,
+          "count": 1,
+          "structured_bytes": 1450
+        },
+        {
+          "tool": "browse_games",
+          "ms": 19.288,
+          "count": 6,
+          "structured_bytes": 3119
+        },
+        {
+          "tool": "find_examples",
+          "ms": 22.357,
+          "count": 5,
+          "structured_bytes": 1628
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.745,
+          "count": 1,
+          "structured_bytes": 1421
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.544,
+          "count": 6,
+          "structured_bytes": 3124
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.669,
+          "count": 5,
+          "structured_bytes": 1551
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.719,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.292,
+          "count": 6,
+          "structured_bytes": 3097
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.451,
+          "count": 5,
+          "structured_bytes": 1642
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.729,
+          "count": 1,
+          "structured_bytes": 1260
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.77,
+          "count": 6,
+          "structured_bytes": 2936
+        },
+        {
+          "tool": "find_examples",
+          "ms": 23.385,
+          "count": 5,
+          "structured_bytes": 1624
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.07,
+          "count": 1,
+          "structured_bytes": 1290
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.657,
+          "count": 6,
+          "structured_bytes": 3121
+        },
+        {
+          "tool": "find_examples",
+          "ms": 46.261,
+          "count": 5,
+          "structured_bytes": 1673
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.69,
+          "count": 1,
+          "structured_bytes": 1336
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.135,
+          "count": 6,
+          "structured_bytes": 3104
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.779,
+          "count": 5,
+          "structured_bytes": 1660
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.032,
+          "count": 1,
+          "structured_bytes": 1326
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.39,
+          "count": 6,
+          "structured_bytes": 3141
+        },
+        {
+          "tool": "find_examples",
+          "ms": 23.353,
+          "count": 5,
+          "structured_bytes": 1704
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.85,
+          "count": 1,
+          "structured_bytes": 1374
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.201,
+          "count": 6,
+          "structured_bytes": 3186
+        },
+        {
+          "tool": "find_examples",
+          "ms": 45.138,
+          "count": 5,
+          "structured_bytes": 1649
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.832,
+          "count": 1,
+          "structured_bytes": 1260
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.438,
+          "count": 6,
+          "structured_bytes": 3180
+        },
+        {
+          "tool": "find_examples",
+          "ms": 62.395,
+          "count": 5,
+          "structured_bytes": 1722
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.306,
+          "count": 1,
+          "structured_bytes": 1358
+        },
+        {
+          "tool": "browse_games",
+          "ms": 30.66,
+          "count": 6,
+          "structured_bytes": 2979
+        },
+        {
+          "tool": "find_examples",
+          "ms": 32.086,
+          "count": 5,
+          "structured_bytes": 1615
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.595,
+          "count": 1,
+          "structured_bytes": 1386
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.649,
+          "count": 6,
+          "structured_bytes": 3205
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.266,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.218,
+          "count": 1,
+          "structured_bytes": 1332
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.755,
+          "count": 6,
+          "structured_bytes": 3072
+        },
+        {
+          "tool": "find_examples",
+          "ms": 33.77,
+          "count": 5,
+          "structured_bytes": 1711
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.427,
+          "count": 1,
+          "structured_bytes": 1388
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.157,
+          "count": 6,
+          "structured_bytes": 3090
+        },
+        {
+          "tool": "find_examples",
+          "ms": 59.971,
+          "count": 5,
+          "structured_bytes": 1651
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.358,
+          "count": 1,
+          "structured_bytes": 1354
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.657,
+          "count": 6,
+          "structured_bytes": 3051
+        },
+        {
+          "tool": "find_examples",
+          "ms": 25.647,
+          "count": 5,
+          "structured_bytes": 1620
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.061,
+          "count": 1,
+          "structured_bytes": 1273
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.901,
+          "count": 6,
+          "structured_bytes": 3116
+        },
+        {
+          "tool": "find_examples",
+          "ms": 26.648,
+          "count": 5,
+          "structured_bytes": 1628
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.191,
+          "count": 1,
+          "structured_bytes": 1101
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.872,
+          "count": 6,
+          "structured_bytes": 3060
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.169,
+          "count": 5,
+          "structured_bytes": 1651
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.978,
+          "count": 1,
+          "structured_bytes": 1082
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.917,
+          "count": 6,
+          "structured_bytes": 3128
+        },
+        {
+          "tool": "find_examples",
+          "ms": 26.142,
+          "count": 5,
+          "structured_bytes": 1631
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.924,
+          "count": 1,
+          "structured_bytes": 1072
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.748,
+          "count": 6,
+          "structured_bytes": 3195
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.81,
+          "count": 5,
+          "structured_bytes": 1605
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.988,
+          "count": 1,
+          "structured_bytes": 1092
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.718,
+          "count": 6,
+          "structured_bytes": 3002
+        },
+        {
+          "tool": "find_examples",
+          "ms": 26.206,
+          "count": 5,
+          "structured_bytes": 1595
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.859,
+          "count": 1,
+          "structured_bytes": 1090
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.123,
+          "count": 6,
+          "structured_bytes": 3026
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.082,
+          "count": 5,
+          "structured_bytes": 1549
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.08,
+          "count": 1,
+          "structured_bytes": 1079
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.574,
+          "count": 6,
+          "structured_bytes": 3070
+        },
+        {
+          "tool": "find_examples",
+          "ms": 26.059,
+          "count": 5,
+          "structured_bytes": 1666
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.214,
+          "count": 1,
+          "structured_bytes": 1123
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.197,
+          "count": 6,
+          "structured_bytes": 3054
+        },
+        {
+          "tool": "find_examples",
+          "ms": 56.417,
+          "count": 5,
+          "structured_bytes": 1686
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.543,
+          "count": 1,
+          "structured_bytes": 1112
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.673,
+          "count": 6,
+          "structured_bytes": 3089
+        },
+        {
+          "tool": "find_examples",
+          "ms": 29.507,
+          "count": 5,
+          "structured_bytes": 1649
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.399,
+          "count": 1,
+          "structured_bytes": 1113
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.292,
+          "count": 6,
+          "structured_bytes": 3086
+        }
+      ]
+    },
+    {
+      "version": "v04",
+      "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+      "handshake_ms": 7339.598,
+      "inventory_ms": 7360.169,
+      "tools": [
+        "analyze_refresh",
+        "bound_observation",
+        "browse_games",
+        "compare_openings",
+        "compare_player_views",
+        "consult_design",
+        "find_examples",
+        "inspect_change_context",
+        "inspect_evidence",
+        "trace_turn"
+      ],
+      "responses_sha256": "b2f3dbd07cc024d80e6679b49bfbff6d581bf3c7a6d964fdcf01415e86c334a0",
+      "calls": [
+        {
+          "tool": "find_examples",
+          "ms": 231.792,
+          "count": 5,
+          "structured_bytes": 2347
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 60.283,
+          "count": 1,
+          "structured_bytes": 1491
+        },
+        {
+          "tool": "browse_games",
+          "ms": 138.567,
+          "count": 6,
+          "structured_bytes": 5809
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 81.809,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 61.557,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 86.528,
+          "count": 5,
+          "structured_bytes": 2292
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.085,
+          "count": 1,
+          "structured_bytes": 1467
+        },
+        {
+          "tool": "browse_games",
+          "ms": 117.589,
+          "count": 6,
+          "structured_bytes": 8610
+        },
+        {
+          "tool": "find_examples",
+          "ms": 265.033,
+          "count": 5,
+          "structured_bytes": 2425
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.102,
+          "count": 1,
+          "structured_bytes": 1478
+        },
+        {
+          "tool": "browse_games",
+          "ms": 135.379,
+          "count": 6,
+          "structured_bytes": 8087
+        },
+        {
+          "tool": "find_examples",
+          "ms": 317.576,
+          "count": 5,
+          "structured_bytes": 2546
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.431,
+          "count": 1,
+          "structured_bytes": 1469
+        },
+        {
+          "tool": "browse_games",
+          "ms": 116.307,
+          "count": 6,
+          "structured_bytes": 8866
+        },
+        {
+          "tool": "find_examples",
+          "ms": 87.819,
+          "count": 5,
+          "structured_bytes": 2439
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.884,
+          "count": 1,
+          "structured_bytes": 1478
+        },
+        {
+          "tool": "browse_games",
+          "ms": 117.196,
+          "count": 6,
+          "structured_bytes": 9575
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 12.835,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.044,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 97.321,
+          "count": 5,
+          "structured_bytes": 2125
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.266,
+          "count": 1,
+          "structured_bytes": 1488
+        },
+        {
+          "tool": "browse_games",
+          "ms": 126.289,
+          "count": 6,
+          "structured_bytes": 7929
+        },
+        {
+          "tool": "find_examples",
+          "ms": 190.346,
+          "count": 5,
+          "structured_bytes": 2248
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.16,
+          "count": 1,
+          "structured_bytes": 1451
+        },
+        {
+          "tool": "browse_games",
+          "ms": 119.642,
+          "count": 6,
+          "structured_bytes": 7691
+        },
+        {
+          "tool": "find_examples",
+          "ms": 87.962,
+          "count": 5,
+          "structured_bytes": 2413
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.284,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 126.554,
+          "count": 6,
+          "structured_bytes": 7709
+        },
+        {
+          "tool": "find_examples",
+          "ms": 212.994,
+          "count": 5,
+          "structured_bytes": 2305
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.408,
+          "count": 1,
+          "structured_bytes": 1473
+        },
+        {
+          "tool": "browse_games",
+          "ms": 131.541,
+          "count": 6,
+          "structured_bytes": 6271
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 17.516,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.051,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 103.865,
+          "count": 5,
+          "structured_bytes": 2337
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.94,
+          "count": 1,
+          "structured_bytes": 1462
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.909,
+          "count": 6,
+          "structured_bytes": 7692
+        },
+        {
+          "tool": "find_examples",
+          "ms": 248.506,
+          "count": 5,
+          "structured_bytes": 2404
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.491,
+          "count": 1,
+          "structured_bytes": 1474
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.769,
+          "count": 6,
+          "structured_bytes": 7364
+        },
+        {
+          "tool": "find_examples",
+          "ms": 82.626,
+          "count": 5,
+          "structured_bytes": 2042
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.43,
+          "count": 1,
+          "structured_bytes": 1465
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.385,
+          "count": 6,
+          "structured_bytes": 6963
+        },
+        {
+          "tool": "find_examples",
+          "ms": 205.515,
+          "count": 5,
+          "structured_bytes": 2414
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.655,
+          "count": 1,
+          "structured_bytes": 1477
+        },
+        {
+          "tool": "browse_games",
+          "ms": 124.599,
+          "count": 6,
+          "structured_bytes": 6672
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 13.352,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 5.973,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 190.877,
+          "count": 5,
+          "structured_bytes": 2600
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.401,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 127.695,
+          "count": 6,
+          "structured_bytes": 6991
+        },
+        {
+          "tool": "find_examples",
+          "ms": 247.13,
+          "count": 5,
+          "structured_bytes": 2302
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.562,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 136.112,
+          "count": 6,
+          "structured_bytes": 7604
+        },
+        {
+          "tool": "find_examples",
+          "ms": 114.649,
+          "count": 5,
+          "structured_bytes": 2066
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.353,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 156.654,
+          "count": 6,
+          "structured_bytes": 5726
+        },
+        {
+          "tool": "find_examples",
+          "ms": 103.116,
+          "count": 5,
+          "structured_bytes": 2353
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.17,
+          "count": 1,
+          "structured_bytes": 1521
+        },
+        {
+          "tool": "browse_games",
+          "ms": 145.081,
+          "count": 6,
+          "structured_bytes": 11433
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 14.63,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 8.098,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 93.528,
+          "count": 5,
+          "structured_bytes": 2312
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.242,
+          "count": 1,
+          "structured_bytes": 1472
+        },
+        {
+          "tool": "browse_games",
+          "ms": 124.599,
+          "count": 6,
+          "structured_bytes": 9214
+        },
+        {
+          "tool": "find_examples",
+          "ms": 93.849,
+          "count": 5,
+          "structured_bytes": 2094
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.733,
+          "count": 1,
+          "structured_bytes": 1443
+        },
+        {
+          "tool": "browse_games",
+          "ms": 146.611,
+          "count": 6,
+          "structured_bytes": 6796
+        },
+        {
+          "tool": "find_examples",
+          "ms": 123.682,
+          "count": 5,
+          "structured_bytes": 2446
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 9.012,
+          "count": 1,
+          "structured_bytes": 1466
+        },
+        {
+          "tool": "browse_games",
+          "ms": 174.616,
+          "count": 6,
+          "structured_bytes": 7189
+        },
+        {
+          "tool": "find_examples",
+          "ms": 121.018,
+          "count": 5,
+          "structured_bytes": 2127
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.437,
+          "count": 1,
+          "structured_bytes": 1282
+        },
+        {
+          "tool": "browse_games",
+          "ms": 160.639,
+          "count": 6,
+          "structured_bytes": 8235
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 18.591,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 10.83,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 107.106,
+          "count": 5,
+          "structured_bytes": 3247
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 9.06,
+          "count": 1,
+          "structured_bytes": 1312
+        },
+        {
+          "tool": "browse_games",
+          "ms": 134.456,
+          "count": 6,
+          "structured_bytes": 6759
+        },
+        {
+          "tool": "find_examples",
+          "ms": 300.128,
+          "count": 5,
+          "structured_bytes": 3414
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.133,
+          "count": 1,
+          "structured_bytes": 1358
+        },
+        {
+          "tool": "browse_games",
+          "ms": 156.146,
+          "count": 6,
+          "structured_bytes": 7536
+        },
+        {
+          "tool": "find_examples",
+          "ms": 95.498,
+          "count": 5,
+          "structured_bytes": 2238
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.27,
+          "count": 1,
+          "structured_bytes": 1348
+        },
+        {
+          "tool": "browse_games",
+          "ms": 145.937,
+          "count": 6,
+          "structured_bytes": 6871
+        },
+        {
+          "tool": "find_examples",
+          "ms": 90.235,
+          "count": 5,
+          "structured_bytes": 2254
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.704,
+          "count": 1,
+          "structured_bytes": 1396
+        },
+        {
+          "tool": "browse_games",
+          "ms": 126.946,
+          "count": 6,
+          "structured_bytes": 6764
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 13.777,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.817,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 235.581,
+          "count": 5,
+          "structured_bytes": 2238
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.286,
+          "count": 1,
+          "structured_bytes": 1282
+        },
+        {
+          "tool": "browse_games",
+          "ms": 129.827,
+          "count": 6,
+          "structured_bytes": 9111
+        },
+        {
+          "tool": "find_examples",
+          "ms": 486.721,
+          "count": 5,
+          "structured_bytes": 2256
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.714,
+          "count": 1,
+          "structured_bytes": 1380
+        },
+        {
+          "tool": "browse_games",
+          "ms": 117.846,
+          "count": 6,
+          "structured_bytes": 6061
+        },
+        {
+          "tool": "find_examples",
+          "ms": 83.206,
+          "count": 5,
+          "structured_bytes": 2237
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.136,
+          "count": 1,
+          "structured_bytes": 1408
+        },
+        {
+          "tool": "browse_games",
+          "ms": 138.295,
+          "count": 6,
+          "structured_bytes": 8588
+        },
+        {
+          "tool": "find_examples",
+          "ms": 103.706,
+          "count": 5,
+          "structured_bytes": 3409
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 10.093,
+          "count": 1,
+          "structured_bytes": 1354
+        },
+        {
+          "tool": "browse_games",
+          "ms": 145.521,
+          "count": 6,
+          "structured_bytes": 9650
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 14.431,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.165,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 89.315,
+          "count": 5,
+          "structured_bytes": 2464
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.567,
+          "count": 1,
+          "structured_bytes": 1410
+        },
+        {
+          "tool": "browse_games",
+          "ms": 136.238,
+          "count": 6,
+          "structured_bytes": 6150
+        },
+        {
+          "tool": "find_examples",
+          "ms": 255.923,
+          "count": 5,
+          "structured_bytes": 2359
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.218,
+          "count": 1,
+          "structured_bytes": 1376
+        },
+        {
+          "tool": "browse_games",
+          "ms": 121.296,
+          "count": 6,
+          "structured_bytes": 7041
+        },
+        {
+          "tool": "find_examples",
+          "ms": 103.144,
+          "count": 5,
+          "structured_bytes": 1986
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.613,
+          "count": 1,
+          "structured_bytes": 1295
+        },
+        {
+          "tool": "browse_games",
+          "ms": 138.182,
+          "count": 6,
+          "structured_bytes": 7579
+        },
+        {
+          "tool": "find_examples",
+          "ms": 94.048,
+          "count": 5,
+          "structured_bytes": 1923
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.676,
+          "count": 1,
+          "structured_bytes": 1123
+        },
+        {
+          "tool": "browse_games",
+          "ms": 120.267,
+          "count": 6,
+          "structured_bytes": 6053
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 12.989,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 6.484,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 91.34,
+          "count": 5,
+          "structured_bytes": 2152
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.045,
+          "count": 1,
+          "structured_bytes": 1104
+        },
+        {
+          "tool": "browse_games",
+          "ms": 117.27,
+          "count": 6,
+          "structured_bytes": 6364
+        },
+        {
+          "tool": "find_examples",
+          "ms": 80.874,
+          "count": 5,
+          "structured_bytes": 2205
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.744,
+          "count": 1,
+          "structured_bytes": 1094
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.273,
+          "count": 6,
+          "structured_bytes": 7818
+        },
+        {
+          "tool": "find_examples",
+          "ms": 82.998,
+          "count": 5,
+          "structured_bytes": 1887
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.307,
+          "count": 1,
+          "structured_bytes": 1114
+        },
+        {
+          "tool": "browse_games",
+          "ms": 148.918,
+          "count": 6,
+          "structured_bytes": 7552
+        },
+        {
+          "tool": "find_examples",
+          "ms": 89.088,
+          "count": 5,
+          "structured_bytes": 2300
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.354,
+          "count": 1,
+          "structured_bytes": 1112
+        },
+        {
+          "tool": "browse_games",
+          "ms": 122.051,
+          "count": 6,
+          "structured_bytes": 6613
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 13.775,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 6.293,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 79.836,
+          "count": 5,
+          "structured_bytes": 2125
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.181,
+          "count": 1,
+          "structured_bytes": 1101
+        },
+        {
+          "tool": "browse_games",
+          "ms": 119.525,
+          "count": 6,
+          "structured_bytes": 6045
+        },
+        {
+          "tool": "find_examples",
+          "ms": 82.484,
+          "count": 5,
+          "structured_bytes": 3143
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.391,
+          "count": 1,
+          "structured_bytes": 1145
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.377,
+          "count": 6,
+          "structured_bytes": 9660
+        },
+        {
+          "tool": "find_examples",
+          "ms": 200.039,
+          "count": 5,
+          "structured_bytes": 2409
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.782,
+          "count": 1,
+          "structured_bytes": 1134
+        },
+        {
+          "tool": "browse_games",
+          "ms": 129.178,
+          "count": 6,
+          "structured_bytes": 6727
+        },
+        {
+          "tool": "find_examples",
+          "ms": 97.841,
+          "count": 5,
+          "structured_bytes": 2388
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.836,
+          "count": 1,
+          "structured_bytes": 1135
+        },
+        {
+          "tool": "browse_games",
+          "ms": 132.212,
+          "count": 6,
+          "structured_bytes": 9880
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 16.248,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.638,
+          "count": 1,
+          "structured_bytes": 3513
+        }
+      ]
+    },
+    {
+      "version": "v04",
+      "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+      "handshake_ms": 6661.771,
+      "inventory_ms": 6678.785,
+      "tools": [
+        "analyze_refresh",
+        "bound_observation",
+        "browse_games",
+        "compare_openings",
+        "compare_player_views",
+        "consult_design",
+        "find_examples",
+        "inspect_change_context",
+        "inspect_evidence",
+        "trace_turn"
+      ],
+      "responses_sha256": "b2f3dbd07cc024d80e6679b49bfbff6d581bf3c7a6d964fdcf01415e86c334a0",
+      "calls": [
+        {
+          "tool": "find_examples",
+          "ms": 174.477,
+          "count": 5,
+          "structured_bytes": 2347
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 60.023,
+          "count": 1,
+          "structured_bytes": 1491
+        },
+        {
+          "tool": "browse_games",
+          "ms": 133.772,
+          "count": 6,
+          "structured_bytes": 5809
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 71.737,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 61.016,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 83.365,
+          "count": 5,
+          "structured_bytes": 2292
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.058,
+          "count": 1,
+          "structured_bytes": 1467
+        },
+        {
+          "tool": "browse_games",
+          "ms": 127.701,
+          "count": 6,
+          "structured_bytes": 8610
+        },
+        {
+          "tool": "find_examples",
+          "ms": 244.701,
+          "count": 5,
+          "structured_bytes": 2425
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.468,
+          "count": 1,
+          "structured_bytes": 1478
+        },
+        {
+          "tool": "browse_games",
+          "ms": 112.28,
+          "count": 6,
+          "structured_bytes": 8087
+        },
+        {
+          "tool": "find_examples",
+          "ms": 290.955,
+          "count": 5,
+          "structured_bytes": 2546
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.056,
+          "count": 1,
+          "structured_bytes": 1469
+        },
+        {
+          "tool": "browse_games",
+          "ms": 114.54,
+          "count": 6,
+          "structured_bytes": 8866
+        },
+        {
+          "tool": "find_examples",
+          "ms": 84.078,
+          "count": 5,
+          "structured_bytes": 2439
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.998,
+          "count": 1,
+          "structured_bytes": 1478
+        },
+        {
+          "tool": "browse_games",
+          "ms": 135.599,
+          "count": 6,
+          "structured_bytes": 9575
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 15.956,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 10.795,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 119.931,
+          "count": 5,
+          "structured_bytes": 2125
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.815,
+          "count": 1,
+          "structured_bytes": 1488
+        },
+        {
+          "tool": "browse_games",
+          "ms": 115.532,
+          "count": 6,
+          "structured_bytes": 7929
+        },
+        {
+          "tool": "find_examples",
+          "ms": 177.872,
+          "count": 5,
+          "structured_bytes": 2248
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.422,
+          "count": 1,
+          "structured_bytes": 1451
+        },
+        {
+          "tool": "browse_games",
+          "ms": 113.798,
+          "count": 6,
+          "structured_bytes": 7691
+        },
+        {
+          "tool": "find_examples",
+          "ms": 82.086,
+          "count": 5,
+          "structured_bytes": 2413
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.772,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.288,
+          "count": 6,
+          "structured_bytes": 7709
+        },
+        {
+          "tool": "find_examples",
+          "ms": 226.104,
+          "count": 5,
+          "structured_bytes": 2305
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.677,
+          "count": 1,
+          "structured_bytes": 1473
+        },
+        {
+          "tool": "browse_games",
+          "ms": 137.002,
+          "count": 6,
+          "structured_bytes": 6271
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 14.58,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 8.92,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 93.728,
+          "count": 5,
+          "structured_bytes": 2337
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.475,
+          "count": 1,
+          "structured_bytes": 1462
+        },
+        {
+          "tool": "browse_games",
+          "ms": 119.685,
+          "count": 6,
+          "structured_bytes": 7692
+        },
+        {
+          "tool": "find_examples",
+          "ms": 256.571,
+          "count": 5,
+          "structured_bytes": 2404
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.487,
+          "count": 1,
+          "structured_bytes": 1474
+        },
+        {
+          "tool": "browse_games",
+          "ms": 120.857,
+          "count": 6,
+          "structured_bytes": 7364
+        },
+        {
+          "tool": "find_examples",
+          "ms": 81.937,
+          "count": 5,
+          "structured_bytes": 2042
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.947,
+          "count": 1,
+          "structured_bytes": 1465
+        },
+        {
+          "tool": "browse_games",
+          "ms": 131.098,
+          "count": 6,
+          "structured_bytes": 6963
+        },
+        {
+          "tool": "find_examples",
+          "ms": 232.712,
+          "count": 5,
+          "structured_bytes": 2414
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.46,
+          "count": 1,
+          "structured_bytes": 1477
+        },
+        {
+          "tool": "browse_games",
+          "ms": 130.84,
+          "count": 6,
+          "structured_bytes": 6672
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 13.381,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 6.975,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 198.656,
+          "count": 5,
+          "structured_bytes": 2600
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.72,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 119.29,
+          "count": 6,
+          "structured_bytes": 6991
+        },
+        {
+          "tool": "find_examples",
+          "ms": 273.477,
+          "count": 5,
+          "structured_bytes": 2302
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.917,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 154.056,
+          "count": 6,
+          "structured_bytes": 7604
+        },
+        {
+          "tool": "find_examples",
+          "ms": 100.695,
+          "count": 5,
+          "structured_bytes": 2066
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.876,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 119.061,
+          "count": 6,
+          "structured_bytes": 5726
+        },
+        {
+          "tool": "find_examples",
+          "ms": 91.93,
+          "count": 5,
+          "structured_bytes": 2353
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.129,
+          "count": 1,
+          "structured_bytes": 1521
+        },
+        {
+          "tool": "browse_games",
+          "ms": 129.268,
+          "count": 6,
+          "structured_bytes": 11433
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 14.044,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.948,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 90.032,
+          "count": 5,
+          "structured_bytes": 2312
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.308,
+          "count": 1,
+          "structured_bytes": 1472
+        },
+        {
+          "tool": "browse_games",
+          "ms": 125.029,
+          "count": 6,
+          "structured_bytes": 9214
+        },
+        {
+          "tool": "find_examples",
+          "ms": 103.203,
+          "count": 5,
+          "structured_bytes": 2094
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.558,
+          "count": 1,
+          "structured_bytes": 1443
+        },
+        {
+          "tool": "browse_games",
+          "ms": 151.596,
+          "count": 6,
+          "structured_bytes": 6796
+        },
+        {
+          "tool": "find_examples",
+          "ms": 101.772,
+          "count": 5,
+          "structured_bytes": 2446
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.604,
+          "count": 1,
+          "structured_bytes": 1466
+        },
+        {
+          "tool": "browse_games",
+          "ms": 127.884,
+          "count": 6,
+          "structured_bytes": 7189
+        },
+        {
+          "tool": "find_examples",
+          "ms": 83.115,
+          "count": 5,
+          "structured_bytes": 2127
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.866,
+          "count": 1,
+          "structured_bytes": 1282
+        },
+        {
+          "tool": "browse_games",
+          "ms": 116.819,
+          "count": 6,
+          "structured_bytes": 8235
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 14.424,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.175,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 84.921,
+          "count": 5,
+          "structured_bytes": 3247
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.289,
+          "count": 1,
+          "structured_bytes": 1312
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.983,
+          "count": 6,
+          "structured_bytes": 6759
+        },
+        {
+          "tool": "find_examples",
+          "ms": 199.621,
+          "count": 5,
+          "structured_bytes": 3414
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.438,
+          "count": 1,
+          "structured_bytes": 1358
+        },
+        {
+          "tool": "browse_games",
+          "ms": 129.505,
+          "count": 6,
+          "structured_bytes": 7536
+        },
+        {
+          "tool": "find_examples",
+          "ms": 101.168,
+          "count": 5,
+          "structured_bytes": 2238
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.563,
+          "count": 1,
+          "structured_bytes": 1348
+        },
+        {
+          "tool": "browse_games",
+          "ms": 117.438,
+          "count": 6,
+          "structured_bytes": 6871
+        },
+        {
+          "tool": "find_examples",
+          "ms": 87.651,
+          "count": 5,
+          "structured_bytes": 2254
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.244,
+          "count": 1,
+          "structured_bytes": 1396
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.867,
+          "count": 6,
+          "structured_bytes": 6764
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 13.385,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 6.705,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 184.811,
+          "count": 5,
+          "structured_bytes": 2238
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.071,
+          "count": 1,
+          "structured_bytes": 1282
+        },
+        {
+          "tool": "browse_games",
+          "ms": 115.806,
+          "count": 6,
+          "structured_bytes": 9111
+        },
+        {
+          "tool": "find_examples",
+          "ms": 506.906,
+          "count": 5,
+          "structured_bytes": 2256
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.148,
+          "count": 1,
+          "structured_bytes": 1380
+        },
+        {
+          "tool": "browse_games",
+          "ms": 131.792,
+          "count": 6,
+          "structured_bytes": 6061
+        },
+        {
+          "tool": "find_examples",
+          "ms": 84.454,
+          "count": 5,
+          "structured_bytes": 2237
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.675,
+          "count": 1,
+          "structured_bytes": 1408
+        },
+        {
+          "tool": "browse_games",
+          "ms": 124.816,
+          "count": 6,
+          "structured_bytes": 8588
+        },
+        {
+          "tool": "find_examples",
+          "ms": 87.465,
+          "count": 5,
+          "structured_bytes": 3409
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.147,
+          "count": 1,
+          "structured_bytes": 1354
+        },
+        {
+          "tool": "browse_games",
+          "ms": 126.43,
+          "count": 6,
+          "structured_bytes": 9650
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 15.429,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 9.195,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 106.72,
+          "count": 5,
+          "structured_bytes": 2464
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.843,
+          "count": 1,
+          "structured_bytes": 1410
+        },
+        {
+          "tool": "browse_games",
+          "ms": 133.436,
+          "count": 6,
+          "structured_bytes": 6150
+        },
+        {
+          "tool": "find_examples",
+          "ms": 233.169,
+          "count": 5,
+          "structured_bytes": 2359
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.04,
+          "count": 1,
+          "structured_bytes": 1376
+        },
+        {
+          "tool": "browse_games",
+          "ms": 121.13,
+          "count": 6,
+          "structured_bytes": 7041
+        },
+        {
+          "tool": "find_examples",
+          "ms": 86.347,
+          "count": 5,
+          "structured_bytes": 1986
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.017,
+          "count": 1,
+          "structured_bytes": 1295
+        },
+        {
+          "tool": "browse_games",
+          "ms": 128.748,
+          "count": 6,
+          "structured_bytes": 7579
+        },
+        {
+          "tool": "find_examples",
+          "ms": 99.531,
+          "count": 5,
+          "structured_bytes": 1923
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.587,
+          "count": 1,
+          "structured_bytes": 1123
+        },
+        {
+          "tool": "browse_games",
+          "ms": 158.643,
+          "count": 6,
+          "structured_bytes": 6053
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 17.567,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 9.228,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 104.976,
+          "count": 5,
+          "structured_bytes": 2152
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.468,
+          "count": 1,
+          "structured_bytes": 1104
+        },
+        {
+          "tool": "browse_games",
+          "ms": 131.749,
+          "count": 6,
+          "structured_bytes": 6364
+        },
+        {
+          "tool": "find_examples",
+          "ms": 92.743,
+          "count": 5,
+          "structured_bytes": 2205
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.508,
+          "count": 1,
+          "structured_bytes": 1094
+        },
+        {
+          "tool": "browse_games",
+          "ms": 129.9,
+          "count": 6,
+          "structured_bytes": 7818
+        },
+        {
+          "tool": "find_examples",
+          "ms": 99.951,
+          "count": 5,
+          "structured_bytes": 1887
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.368,
+          "count": 1,
+          "structured_bytes": 1114
+        },
+        {
+          "tool": "browse_games",
+          "ms": 128.088,
+          "count": 6,
+          "structured_bytes": 7552
+        },
+        {
+          "tool": "find_examples",
+          "ms": 100.118,
+          "count": 5,
+          "structured_bytes": 2300
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.303,
+          "count": 1,
+          "structured_bytes": 1112
+        },
+        {
+          "tool": "browse_games",
+          "ms": 168.548,
+          "count": 6,
+          "structured_bytes": 6613
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 20.024,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.444,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 127.971,
+          "count": 5,
+          "structured_bytes": 2125
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.292,
+          "count": 1,
+          "structured_bytes": 1101
+        },
+        {
+          "tool": "browse_games",
+          "ms": 139.061,
+          "count": 6,
+          "structured_bytes": 6045
+        },
+        {
+          "tool": "find_examples",
+          "ms": 95.11,
+          "count": 5,
+          "structured_bytes": 3143
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.571,
+          "count": 1,
+          "structured_bytes": 1145
+        },
+        {
+          "tool": "browse_games",
+          "ms": 129.726,
+          "count": 6,
+          "structured_bytes": 9660
+        },
+        {
+          "tool": "find_examples",
+          "ms": 217.957,
+          "count": 5,
+          "structured_bytes": 2409
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.063,
+          "count": 1,
+          "structured_bytes": 1134
+        },
+        {
+          "tool": "browse_games",
+          "ms": 132.957,
+          "count": 6,
+          "structured_bytes": 6727
+        },
+        {
+          "tool": "find_examples",
+          "ms": 100.717,
+          "count": 5,
+          "structured_bytes": 2388
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.511,
+          "count": 1,
+          "structured_bytes": 1135
+        },
+        {
+          "tool": "browse_games",
+          "ms": 137.452,
+          "count": 6,
+          "structured_bytes": 9880
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 13.756,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.481,
+          "count": 1,
+          "structured_bytes": 3513
+        }
+      ]
+    },
+    {
+      "version": "v03",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "handshake_ms": 4501.925,
+      "inventory_ms": 4516.43,
+      "tools": [
+        "analyze_refresh",
+        "bound_observation",
+        "browse_games",
+        "compare_openings",
+        "consult_design",
+        "find_examples",
+        "inspect_evidence",
+        "trace_turn"
+      ],
+      "responses_sha256": "0ec45adc22852d33a5846c7a868f4e3438caba8780fa186c1a003eb90a327219",
+      "calls": [
+        {
+          "tool": "find_examples",
+          "ms": 114.989,
+          "count": 5,
+          "structured_bytes": 1609
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 99.964,
+          "count": 1,
+          "structured_bytes": 1469
+        },
+        {
+          "tool": "browse_games",
+          "ms": 54.951,
+          "count": 6,
+          "structured_bytes": 3785
+        },
+        {
+          "tool": "find_examples",
+          "ms": 35.295,
+          "count": 5,
+          "structured_bytes": 1706
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.397,
+          "count": 1,
+          "structured_bytes": 1445
+        },
+        {
+          "tool": "browse_games",
+          "ms": 31.196,
+          "count": 6,
+          "structured_bytes": 3602
+        },
+        {
+          "tool": "find_examples",
+          "ms": 91.926,
+          "count": 5,
+          "structured_bytes": 1566
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.435,
+          "count": 1,
+          "structured_bytes": 1456
+        },
+        {
+          "tool": "browse_games",
+          "ms": 33.684,
+          "count": 6,
+          "structured_bytes": 3928
+        },
+        {
+          "tool": "find_examples",
+          "ms": 101.407,
+          "count": 5,
+          "structured_bytes": 1667
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.797,
+          "count": 1,
+          "structured_bytes": 1447
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.198,
+          "count": 6,
+          "structured_bytes": 3647
+        },
+        {
+          "tool": "find_examples",
+          "ms": 29.902,
+          "count": 5,
+          "structured_bytes": 1739
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.523,
+          "count": 1,
+          "structured_bytes": 1456
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.826,
+          "count": 6,
+          "structured_bytes": 4032
+        },
+        {
+          "tool": "find_examples",
+          "ms": 29.704,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.376,
+          "count": 1,
+          "structured_bytes": 1466
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.93,
+          "count": 6,
+          "structured_bytes": 4196
+        },
+        {
+          "tool": "find_examples",
+          "ms": 55.052,
+          "count": 5,
+          "structured_bytes": 1671
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.873,
+          "count": 1,
+          "structured_bytes": 1429
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.983,
+          "count": 6,
+          "structured_bytes": 3438
+        },
+        {
+          "tool": "find_examples",
+          "ms": 42.821,
+          "count": 5,
+          "structured_bytes": 1611
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.923,
+          "count": 1,
+          "structured_bytes": 1430
+        },
+        {
+          "tool": "browse_games",
+          "ms": 31.15,
+          "count": 6,
+          "structured_bytes": 3010
+        },
+        {
+          "tool": "find_examples",
+          "ms": 67.951,
+          "count": 5,
+          "structured_bytes": 1547
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.157,
+          "count": 1,
+          "structured_bytes": 1451
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.029,
+          "count": 6,
+          "structured_bytes": 3048
+        },
+        {
+          "tool": "find_examples",
+          "ms": 34.593,
+          "count": 5,
+          "structured_bytes": 1660
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 10.505,
+          "count": 1,
+          "structured_bytes": 1440
+        },
+        {
+          "tool": "browse_games",
+          "ms": 30.732,
+          "count": 6,
+          "structured_bytes": 3107
+        },
+        {
+          "tool": "find_examples",
+          "ms": 70.988,
+          "count": 5,
+          "structured_bytes": 1581
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.083,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 26.352,
+          "count": 6,
+          "structured_bytes": 3157
+        },
+        {
+          "tool": "find_examples",
+          "ms": 31.964,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.483,
+          "count": 1,
+          "structured_bytes": 1443
+        },
+        {
+          "tool": "browse_games",
+          "ms": 29.105,
+          "count": 6,
+          "structured_bytes": 2942
+        },
+        {
+          "tool": "find_examples",
+          "ms": 58.857,
+          "count": 5,
+          "structured_bytes": 1689
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.373,
+          "count": 1,
+          "structured_bytes": 1455
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.244,
+          "count": 6,
+          "structured_bytes": 3055
+        },
+        {
+          "tool": "find_examples",
+          "ms": 67.322,
+          "count": 5,
+          "structured_bytes": 1634
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.519,
+          "count": 1,
+          "structured_bytes": 1430
+        },
+        {
+          "tool": "browse_games",
+          "ms": 26.194,
+          "count": 6,
+          "structured_bytes": 2994
+        },
+        {
+          "tool": "find_examples",
+          "ms": 71.999,
+          "count": 5,
+          "structured_bytes": 1606
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.075,
+          "count": 1,
+          "structured_bytes": 1422
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.583,
+          "count": 6,
+          "structured_bytes": 3058
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.054,
+          "count": 5,
+          "structured_bytes": 1589
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.556,
+          "count": 1,
+          "structured_bytes": 1422
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.95,
+          "count": 6,
+          "structured_bytes": 2961
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.584,
+          "count": 5,
+          "structured_bytes": 1640
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.326,
+          "count": 1,
+          "structured_bytes": 1499
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.669,
+          "count": 6,
+          "structured_bytes": 3156
+        },
+        {
+          "tool": "find_examples",
+          "ms": 23.44,
+          "count": 5,
+          "structured_bytes": 1718
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.381,
+          "count": 1,
+          "structured_bytes": 1450
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.261,
+          "count": 6,
+          "structured_bytes": 3119
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.3,
+          "count": 5,
+          "structured_bytes": 1628
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.9,
+          "count": 1,
+          "structured_bytes": 1421
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.55,
+          "count": 6,
+          "structured_bytes": 3124
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.248,
+          "count": 5,
+          "structured_bytes": 1551
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.317,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.742,
+          "count": 6,
+          "structured_bytes": 3097
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.183,
+          "count": 5,
+          "structured_bytes": 1642
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.821,
+          "count": 1,
+          "structured_bytes": 1260
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.848,
+          "count": 6,
+          "structured_bytes": 2936
+        },
+        {
+          "tool": "find_examples",
+          "ms": 31.274,
+          "count": 5,
+          "structured_bytes": 1624
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.662,
+          "count": 1,
+          "structured_bytes": 1290
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.617,
+          "count": 6,
+          "structured_bytes": 3121
+        },
+        {
+          "tool": "find_examples",
+          "ms": 60.714,
+          "count": 5,
+          "structured_bytes": 1673
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.746,
+          "count": 1,
+          "structured_bytes": 1336
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.695,
+          "count": 6,
+          "structured_bytes": 3104
+        },
+        {
+          "tool": "find_examples",
+          "ms": 29.609,
+          "count": 5,
+          "structured_bytes": 1660
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.269,
+          "count": 1,
+          "structured_bytes": 1326
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.747,
+          "count": 6,
+          "structured_bytes": 3141
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.848,
+          "count": 5,
+          "structured_bytes": 1704
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.394,
+          "count": 1,
+          "structured_bytes": 1374
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.418,
+          "count": 6,
+          "structured_bytes": 3186
+        },
+        {
+          "tool": "find_examples",
+          "ms": 53.574,
+          "count": 5,
+          "structured_bytes": 1649
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.277,
+          "count": 1,
+          "structured_bytes": 1260
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.266,
+          "count": 6,
+          "structured_bytes": 3180
+        },
+        {
+          "tool": "find_examples",
+          "ms": 62.71,
+          "count": 5,
+          "structured_bytes": 1722
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.753,
+          "count": 1,
+          "structured_bytes": 1358
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.331,
+          "count": 6,
+          "structured_bytes": 2979
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.126,
+          "count": 5,
+          "structured_bytes": 1615
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.224,
+          "count": 1,
+          "structured_bytes": 1386
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.925,
+          "count": 6,
+          "structured_bytes": 3205
+        },
+        {
+          "tool": "find_examples",
+          "ms": 31.416,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.101,
+          "count": 1,
+          "structured_bytes": 1332
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.139,
+          "count": 6,
+          "structured_bytes": 3072
+        },
+        {
+          "tool": "find_examples",
+          "ms": 29.563,
+          "count": 5,
+          "structured_bytes": 1711
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.442,
+          "count": 1,
+          "structured_bytes": 1388
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.354,
+          "count": 6,
+          "structured_bytes": 3090
+        },
+        {
+          "tool": "find_examples",
+          "ms": 62.711,
+          "count": 5,
+          "structured_bytes": 1651
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.13,
+          "count": 1,
+          "structured_bytes": 1354
+        },
+        {
+          "tool": "browse_games",
+          "ms": 30.405,
+          "count": 6,
+          "structured_bytes": 3051
+        },
+        {
+          "tool": "find_examples",
+          "ms": 30.401,
+          "count": 5,
+          "structured_bytes": 1620
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.068,
+          "count": 1,
+          "structured_bytes": 1273
+        },
+        {
+          "tool": "browse_games",
+          "ms": 26.334,
+          "count": 6,
+          "structured_bytes": 3116
+        },
+        {
+          "tool": "find_examples",
+          "ms": 30.997,
+          "count": 5,
+          "structured_bytes": 1628
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.857,
+          "count": 1,
+          "structured_bytes": 1101
+        },
+        {
+          "tool": "browse_games",
+          "ms": 26.937,
+          "count": 6,
+          "structured_bytes": 3060
+        },
+        {
+          "tool": "find_examples",
+          "ms": 29.143,
+          "count": 5,
+          "structured_bytes": 1651
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.429,
+          "count": 1,
+          "structured_bytes": 1082
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.901,
+          "count": 6,
+          "structured_bytes": 3128
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.421,
+          "count": 5,
+          "structured_bytes": 1631
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.756,
+          "count": 1,
+          "structured_bytes": 1072
+        },
+        {
+          "tool": "browse_games",
+          "ms": 28.706,
+          "count": 6,
+          "structured_bytes": 3195
+        },
+        {
+          "tool": "find_examples",
+          "ms": 38.591,
+          "count": 5,
+          "structured_bytes": 1605
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.212,
+          "count": 1,
+          "structured_bytes": 1092
+        },
+        {
+          "tool": "browse_games",
+          "ms": 36.215,
+          "count": 6,
+          "structured_bytes": 3002
+        },
+        {
+          "tool": "find_examples",
+          "ms": 37.961,
+          "count": 5,
+          "structured_bytes": 1595
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 10.473,
+          "count": 1,
+          "structured_bytes": 1090
+        },
+        {
+          "tool": "browse_games",
+          "ms": 33.016,
+          "count": 6,
+          "structured_bytes": 3026
+        },
+        {
+          "tool": "find_examples",
+          "ms": 31.642,
+          "count": 5,
+          "structured_bytes": 1549
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.615,
+          "count": 1,
+          "structured_bytes": 1079
+        },
+        {
+          "tool": "browse_games",
+          "ms": 28.236,
+          "count": 6,
+          "structured_bytes": 3070
+        },
+        {
+          "tool": "find_examples",
+          "ms": 35.213,
+          "count": 5,
+          "structured_bytes": 1666
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.988,
+          "count": 1,
+          "structured_bytes": 1123
+        },
+        {
+          "tool": "browse_games",
+          "ms": 27.178,
+          "count": 6,
+          "structured_bytes": 3054
+        },
+        {
+          "tool": "find_examples",
+          "ms": 56.163,
+          "count": 5,
+          "structured_bytes": 1686
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.964,
+          "count": 1,
+          "structured_bytes": 1112
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.391,
+          "count": 6,
+          "structured_bytes": 3089
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.057,
+          "count": 5,
+          "structured_bytes": 1649
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.532,
+          "count": 1,
+          "structured_bytes": 1113
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.723,
+          "count": 6,
+          "structured_bytes": 3086
+        }
+      ]
+    },
+    {
+      "version": "v03",
+      "edition": "5be92e504927b84632147d31e3019ecdfee079a9004632611fce4774a9921c52",
+      "handshake_ms": 3849.975,
+      "inventory_ms": 3864.154,
+      "tools": [
+        "analyze_refresh",
+        "bound_observation",
+        "browse_games",
+        "compare_openings",
+        "consult_design",
+        "find_examples",
+        "inspect_evidence",
+        "trace_turn"
+      ],
+      "responses_sha256": "0ec45adc22852d33a5846c7a868f4e3438caba8780fa186c1a003eb90a327219",
+      "calls": [
+        {
+          "tool": "find_examples",
+          "ms": 73.312,
+          "count": 5,
+          "structured_bytes": 1609
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 59.24,
+          "count": 1,
+          "structured_bytes": 1469
+        },
+        {
+          "tool": "browse_games",
+          "ms": 37.152,
+          "count": 6,
+          "structured_bytes": 3785
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.416,
+          "count": 5,
+          "structured_bytes": 1706
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.203,
+          "count": 1,
+          "structured_bytes": 1445
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.992,
+          "count": 6,
+          "structured_bytes": 3602
+        },
+        {
+          "tool": "find_examples",
+          "ms": 58.845,
+          "count": 5,
+          "structured_bytes": 1566
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.95,
+          "count": 1,
+          "structured_bytes": 1456
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.008,
+          "count": 6,
+          "structured_bytes": 3928
+        },
+        {
+          "tool": "find_examples",
+          "ms": 73.253,
+          "count": 5,
+          "structured_bytes": 1667
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.925,
+          "count": 1,
+          "structured_bytes": 1447
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.631,
+          "count": 6,
+          "structured_bytes": 3647
+        },
+        {
+          "tool": "find_examples",
+          "ms": 25.489,
+          "count": 5,
+          "structured_bytes": 1739
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.848,
+          "count": 1,
+          "structured_bytes": 1456
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.676,
+          "count": 6,
+          "structured_bytes": 4032
+        },
+        {
+          "tool": "find_examples",
+          "ms": 28.722,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.089,
+          "count": 1,
+          "structured_bytes": 1466
+        },
+        {
+          "tool": "browse_games",
+          "ms": 26.939,
+          "count": 6,
+          "structured_bytes": 4196
+        },
+        {
+          "tool": "find_examples",
+          "ms": 60.014,
+          "count": 5,
+          "structured_bytes": 1671
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.098,
+          "count": 1,
+          "structured_bytes": 1429
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.506,
+          "count": 6,
+          "structured_bytes": 3438
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.37,
+          "count": 5,
+          "structured_bytes": 1611
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.294,
+          "count": 1,
+          "structured_bytes": 1430
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.278,
+          "count": 6,
+          "structured_bytes": 3010
+        },
+        {
+          "tool": "find_examples",
+          "ms": 49.749,
+          "count": 5,
+          "structured_bytes": 1547
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.206,
+          "count": 1,
+          "structured_bytes": 1451
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.533,
+          "count": 6,
+          "structured_bytes": 3048
+        },
+        {
+          "tool": "find_examples",
+          "ms": 25.429,
+          "count": 5,
+          "structured_bytes": 1660
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.881,
+          "count": 1,
+          "structured_bytes": 1440
+        },
+        {
+          "tool": "browse_games",
+          "ms": 27.917,
+          "count": 6,
+          "structured_bytes": 3107
+        },
+        {
+          "tool": "find_examples",
+          "ms": 79.966,
+          "count": 5,
+          "structured_bytes": 1581
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.78,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.524,
+          "count": 6,
+          "structured_bytes": 3157
+        },
+        {
+          "tool": "find_examples",
+          "ms": 32.693,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.11,
+          "count": 1,
+          "structured_bytes": 1443
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.939,
+          "count": 6,
+          "structured_bytes": 2942
+        },
+        {
+          "tool": "find_examples",
+          "ms": 52.216,
+          "count": 5,
+          "structured_bytes": 1689
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.623,
+          "count": 1,
+          "structured_bytes": 1455
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.743,
+          "count": 6,
+          "structured_bytes": 3055
+        },
+        {
+          "tool": "find_examples",
+          "ms": 60.388,
+          "count": 5,
+          "structured_bytes": 1634
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.416,
+          "count": 1,
+          "structured_bytes": 1430
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.491,
+          "count": 6,
+          "structured_bytes": 2994
+        },
+        {
+          "tool": "find_examples",
+          "ms": 64.433,
+          "count": 5,
+          "structured_bytes": 1606
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.864,
+          "count": 1,
+          "structured_bytes": 1422
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.853,
+          "count": 6,
+          "structured_bytes": 3058
+        },
+        {
+          "tool": "find_examples",
+          "ms": 25.443,
+          "count": 5,
+          "structured_bytes": 1589
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.99,
+          "count": 1,
+          "structured_bytes": 1422
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.497,
+          "count": 6,
+          "structured_bytes": 2961
+        },
+        {
+          "tool": "find_examples",
+          "ms": 29.718,
+          "count": 5,
+          "structured_bytes": 1640
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.482,
+          "count": 1,
+          "structured_bytes": 1499
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.003,
+          "count": 6,
+          "structured_bytes": 3156
+        },
+        {
+          "tool": "find_examples",
+          "ms": 26.121,
+          "count": 5,
+          "structured_bytes": 1718
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.264,
+          "count": 1,
+          "structured_bytes": 1450
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.799,
+          "count": 6,
+          "structured_bytes": 3119
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.03,
+          "count": 5,
+          "structured_bytes": 1628
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.113,
+          "count": 1,
+          "structured_bytes": 1421
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.919,
+          "count": 6,
+          "structured_bytes": 3124
+        },
+        {
+          "tool": "find_examples",
+          "ms": 29.304,
+          "count": 5,
+          "structured_bytes": 1551
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.017,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.017,
+          "count": 6,
+          "structured_bytes": 3097
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.873,
+          "count": 5,
+          "structured_bytes": 1642
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.048,
+          "count": 1,
+          "structured_bytes": 1260
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.652,
+          "count": 6,
+          "structured_bytes": 2936
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.921,
+          "count": 5,
+          "structured_bytes": 1624
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.823,
+          "count": 1,
+          "structured_bytes": 1290
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.119,
+          "count": 6,
+          "structured_bytes": 3121
+        },
+        {
+          "tool": "find_examples",
+          "ms": 53.34,
+          "count": 5,
+          "structured_bytes": 1673
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.895,
+          "count": 1,
+          "structured_bytes": 1336
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.763,
+          "count": 6,
+          "structured_bytes": 3104
+        },
+        {
+          "tool": "find_examples",
+          "ms": 24.979,
+          "count": 5,
+          "structured_bytes": 1660
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.626,
+          "count": 1,
+          "structured_bytes": 1326
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.247,
+          "count": 6,
+          "structured_bytes": 3141
+        },
+        {
+          "tool": "find_examples",
+          "ms": 25.413,
+          "count": 5,
+          "structured_bytes": 1704
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.907,
+          "count": 1,
+          "structured_bytes": 1374
+        },
+        {
+          "tool": "browse_games",
+          "ms": 20.889,
+          "count": 6,
+          "structured_bytes": 3186
+        },
+        {
+          "tool": "find_examples",
+          "ms": 53.631,
+          "count": 5,
+          "structured_bytes": 1649
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.782,
+          "count": 1,
+          "structured_bytes": 1260
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.795,
+          "count": 6,
+          "structured_bytes": 3180
+        },
+        {
+          "tool": "find_examples",
+          "ms": 70.217,
+          "count": 5,
+          "structured_bytes": 1722
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.355,
+          "count": 1,
+          "structured_bytes": 1358
+        },
+        {
+          "tool": "browse_games",
+          "ms": 28.178,
+          "count": 6,
+          "structured_bytes": 2979
+        },
+        {
+          "tool": "find_examples",
+          "ms": 34.776,
+          "count": 5,
+          "structured_bytes": 1615
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.647,
+          "count": 1,
+          "structured_bytes": 1386
+        },
+        {
+          "tool": "browse_games",
+          "ms": 27.501,
+          "count": 6,
+          "structured_bytes": 3205
+        },
+        {
+          "tool": "find_examples",
+          "ms": 26.837,
+          "count": 5,
+          "structured_bytes": 1643
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.24,
+          "count": 1,
+          "structured_bytes": 1332
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.183,
+          "count": 6,
+          "structured_bytes": 3072
+        },
+        {
+          "tool": "find_examples",
+          "ms": 26.847,
+          "count": 5,
+          "structured_bytes": 1711
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.379,
+          "count": 1,
+          "structured_bytes": 1388
+        },
+        {
+          "tool": "browse_games",
+          "ms": 23.178,
+          "count": 6,
+          "structured_bytes": 3090
+        },
+        {
+          "tool": "find_examples",
+          "ms": 56.547,
+          "count": 5,
+          "structured_bytes": 1651
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.303,
+          "count": 1,
+          "structured_bytes": 1354
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.277,
+          "count": 6,
+          "structured_bytes": 3051
+        },
+        {
+          "tool": "find_examples",
+          "ms": 23.827,
+          "count": 5,
+          "structured_bytes": 1620
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.339,
+          "count": 1,
+          "structured_bytes": 1273
+        },
+        {
+          "tool": "browse_games",
+          "ms": 25.747,
+          "count": 6,
+          "structured_bytes": 3116
+        },
+        {
+          "tool": "find_examples",
+          "ms": 30.145,
+          "count": 5,
+          "structured_bytes": 1628
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.209,
+          "count": 1,
+          "structured_bytes": 1101
+        },
+        {
+          "tool": "browse_games",
+          "ms": 24.031,
+          "count": 6,
+          "structured_bytes": 3060
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.295,
+          "count": 5,
+          "structured_bytes": 1651
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.199,
+          "count": 1,
+          "structured_bytes": 1082
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.527,
+          "count": 6,
+          "structured_bytes": 3128
+        },
+        {
+          "tool": "find_examples",
+          "ms": 25.435,
+          "count": 5,
+          "structured_bytes": 1631
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.336,
+          "count": 1,
+          "structured_bytes": 1072
+        },
+        {
+          "tool": "browse_games",
+          "ms": 22.926,
+          "count": 6,
+          "structured_bytes": 3195
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.042,
+          "count": 5,
+          "structured_bytes": 1605
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.901,
+          "count": 1,
+          "structured_bytes": 1092
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.335,
+          "count": 6,
+          "structured_bytes": 3002
+        },
+        {
+          "tool": "find_examples",
+          "ms": 23.397,
+          "count": 5,
+          "structured_bytes": 1595
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.713,
+          "count": 1,
+          "structured_bytes": 1090
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.972,
+          "count": 6,
+          "structured_bytes": 3026
+        },
+        {
+          "tool": "find_examples",
+          "ms": 22.143,
+          "count": 5,
+          "structured_bytes": 1549
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.033,
+          "count": 1,
+          "structured_bytes": 1079
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.78,
+          "count": 6,
+          "structured_bytes": 3070
+        },
+        {
+          "tool": "find_examples",
+          "ms": 21.808,
+          "count": 5,
+          "structured_bytes": 1666
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.545,
+          "count": 1,
+          "structured_bytes": 1123
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.102,
+          "count": 6,
+          "structured_bytes": 3054
+        },
+        {
+          "tool": "find_examples",
+          "ms": 46.263,
+          "count": 5,
+          "structured_bytes": 1686
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.324,
+          "count": 1,
+          "structured_bytes": 1112
+        },
+        {
+          "tool": "browse_games",
+          "ms": 21.582,
+          "count": 6,
+          "structured_bytes": 3089
+        },
+        {
+          "tool": "find_examples",
+          "ms": 27.95,
+          "count": 5,
+          "structured_bytes": 1649
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.886,
+          "count": 1,
+          "structured_bytes": 1113
+        },
+        {
+          "tool": "browse_games",
+          "ms": 26.231,
+          "count": 6,
+          "structured_bytes": 3086
+        }
+      ]
+    },
+    {
+      "version": "v04",
+      "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+      "handshake_ms": 6764.454,
+      "inventory_ms": 6795.498,
+      "tools": [
+        "analyze_refresh",
+        "bound_observation",
+        "browse_games",
+        "compare_openings",
+        "compare_player_views",
+        "consult_design",
+        "find_examples",
+        "inspect_change_context",
+        "inspect_evidence",
+        "trace_turn"
+      ],
+      "responses_sha256": "b2f3dbd07cc024d80e6679b49bfbff6d581bf3c7a6d964fdcf01415e86c334a0",
+      "calls": [
+        {
+          "tool": "find_examples",
+          "ms": 224.228,
+          "count": 5,
+          "structured_bytes": 2347
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 95.894,
+          "count": 1,
+          "structured_bytes": 1491
+        },
+        {
+          "tool": "browse_games",
+          "ms": 177.983,
+          "count": 6,
+          "structured_bytes": 5809
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 77.559,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 65.85,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 98.692,
+          "count": 5,
+          "structured_bytes": 2292
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.415,
+          "count": 1,
+          "structured_bytes": 1467
+        },
+        {
+          "tool": "browse_games",
+          "ms": 136.826,
+          "count": 6,
+          "structured_bytes": 8610
+        },
+        {
+          "tool": "find_examples",
+          "ms": 247.33,
+          "count": 5,
+          "structured_bytes": 2425
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.005,
+          "count": 1,
+          "structured_bytes": 1478
+        },
+        {
+          "tool": "browse_games",
+          "ms": 142.431,
+          "count": 6,
+          "structured_bytes": 8087
+        },
+        {
+          "tool": "find_examples",
+          "ms": 387.838,
+          "count": 5,
+          "structured_bytes": 2546
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.887,
+          "count": 1,
+          "structured_bytes": 1469
+        },
+        {
+          "tool": "browse_games",
+          "ms": 116.535,
+          "count": 6,
+          "structured_bytes": 8866
+        },
+        {
+          "tool": "find_examples",
+          "ms": 84.837,
+          "count": 5,
+          "structured_bytes": 2439
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.551,
+          "count": 1,
+          "structured_bytes": 1478
+        },
+        {
+          "tool": "browse_games",
+          "ms": 116.741,
+          "count": 6,
+          "structured_bytes": 9575
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 13.298,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 6.411,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 86.495,
+          "count": 5,
+          "structured_bytes": 2125
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.803,
+          "count": 1,
+          "structured_bytes": 1488
+        },
+        {
+          "tool": "browse_games",
+          "ms": 126.922,
+          "count": 6,
+          "structured_bytes": 7929
+        },
+        {
+          "tool": "find_examples",
+          "ms": 203.108,
+          "count": 5,
+          "structured_bytes": 2248
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.95,
+          "count": 1,
+          "structured_bytes": 1451
+        },
+        {
+          "tool": "browse_games",
+          "ms": 121.785,
+          "count": 6,
+          "structured_bytes": 7691
+        },
+        {
+          "tool": "find_examples",
+          "ms": 95.235,
+          "count": 5,
+          "structured_bytes": 2413
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.239,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 128.102,
+          "count": 6,
+          "structured_bytes": 7709
+        },
+        {
+          "tool": "find_examples",
+          "ms": 220.022,
+          "count": 5,
+          "structured_bytes": 2305
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.012,
+          "count": 1,
+          "structured_bytes": 1473
+        },
+        {
+          "tool": "browse_games",
+          "ms": 125.349,
+          "count": 6,
+          "structured_bytes": 6271
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 12.602,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.138,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 105.106,
+          "count": 5,
+          "structured_bytes": 2337
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.002,
+          "count": 1,
+          "structured_bytes": 1462
+        },
+        {
+          "tool": "browse_games",
+          "ms": 151.535,
+          "count": 6,
+          "structured_bytes": 7692
+        },
+        {
+          "tool": "find_examples",
+          "ms": 238.48,
+          "count": 5,
+          "structured_bytes": 2404
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.944,
+          "count": 1,
+          "structured_bytes": 1474
+        },
+        {
+          "tool": "browse_games",
+          "ms": 118.209,
+          "count": 6,
+          "structured_bytes": 7364
+        },
+        {
+          "tool": "find_examples",
+          "ms": 82.703,
+          "count": 5,
+          "structured_bytes": 2042
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.28,
+          "count": 1,
+          "structured_bytes": 1465
+        },
+        {
+          "tool": "browse_games",
+          "ms": 112.695,
+          "count": 6,
+          "structured_bytes": 6963
+        },
+        {
+          "tool": "find_examples",
+          "ms": 180.667,
+          "count": 5,
+          "structured_bytes": 2414
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.518,
+          "count": 1,
+          "structured_bytes": 1477
+        },
+        {
+          "tool": "browse_games",
+          "ms": 120.968,
+          "count": 6,
+          "structured_bytes": 6672
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 14.149,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 8.686,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 195.802,
+          "count": 5,
+          "structured_bytes": 2600
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.761,
+          "count": 1,
+          "structured_bytes": 1452
+        },
+        {
+          "tool": "browse_games",
+          "ms": 115.787,
+          "count": 6,
+          "structured_bytes": 6991
+        },
+        {
+          "tool": "find_examples",
+          "ms": 246.757,
+          "count": 5,
+          "structured_bytes": 2302
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.646,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 122.24,
+          "count": 6,
+          "structured_bytes": 7604
+        },
+        {
+          "tool": "find_examples",
+          "ms": 82.607,
+          "count": 5,
+          "structured_bytes": 2066
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.086,
+          "count": 1,
+          "structured_bytes": 1444
+        },
+        {
+          "tool": "browse_games",
+          "ms": 126.945,
+          "count": 6,
+          "structured_bytes": 5726
+        },
+        {
+          "tool": "find_examples",
+          "ms": 100.549,
+          "count": 5,
+          "structured_bytes": 2353
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.022,
+          "count": 1,
+          "structured_bytes": 1521
+        },
+        {
+          "tool": "browse_games",
+          "ms": 137.943,
+          "count": 6,
+          "structured_bytes": 11433
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 15.74,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.007,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 81.539,
+          "count": 5,
+          "structured_bytes": 2312
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.271,
+          "count": 1,
+          "structured_bytes": 1472
+        },
+        {
+          "tool": "browse_games",
+          "ms": 117.349,
+          "count": 6,
+          "structured_bytes": 9214
+        },
+        {
+          "tool": "find_examples",
+          "ms": 85.693,
+          "count": 5,
+          "structured_bytes": 2094
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.993,
+          "count": 1,
+          "structured_bytes": 1443
+        },
+        {
+          "tool": "browse_games",
+          "ms": 114.218,
+          "count": 6,
+          "structured_bytes": 6796
+        },
+        {
+          "tool": "find_examples",
+          "ms": 82.123,
+          "count": 5,
+          "structured_bytes": 2446
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.164,
+          "count": 1,
+          "structured_bytes": 1466
+        },
+        {
+          "tool": "browse_games",
+          "ms": 115.875,
+          "count": 6,
+          "structured_bytes": 7189
+        },
+        {
+          "tool": "find_examples",
+          "ms": 83.723,
+          "count": 5,
+          "structured_bytes": 2127
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.291,
+          "count": 1,
+          "structured_bytes": 1282
+        },
+        {
+          "tool": "browse_games",
+          "ms": 132.397,
+          "count": 6,
+          "structured_bytes": 8235
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 17.007,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.168,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 88.393,
+          "count": 5,
+          "structured_bytes": 3247
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.887,
+          "count": 1,
+          "structured_bytes": 1312
+        },
+        {
+          "tool": "browse_games",
+          "ms": 115.409,
+          "count": 6,
+          "structured_bytes": 6759
+        },
+        {
+          "tool": "find_examples",
+          "ms": 179.12,
+          "count": 5,
+          "structured_bytes": 3414
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.423,
+          "count": 1,
+          "structured_bytes": 1358
+        },
+        {
+          "tool": "browse_games",
+          "ms": 116.556,
+          "count": 6,
+          "structured_bytes": 7536
+        },
+        {
+          "tool": "find_examples",
+          "ms": 85.737,
+          "count": 5,
+          "structured_bytes": 2238
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 4.755,
+          "count": 1,
+          "structured_bytes": 1348
+        },
+        {
+          "tool": "browse_games",
+          "ms": 114.559,
+          "count": 6,
+          "structured_bytes": 6871
+        },
+        {
+          "tool": "find_examples",
+          "ms": 84.063,
+          "count": 5,
+          "structured_bytes": 2254
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.447,
+          "count": 1,
+          "structured_bytes": 1396
+        },
+        {
+          "tool": "browse_games",
+          "ms": 127.493,
+          "count": 6,
+          "structured_bytes": 6764
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 14.115,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.682,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 203.038,
+          "count": 5,
+          "structured_bytes": 2238
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.255,
+          "count": 1,
+          "structured_bytes": 1282
+        },
+        {
+          "tool": "browse_games",
+          "ms": 119.815,
+          "count": 6,
+          "structured_bytes": 9111
+        },
+        {
+          "tool": "find_examples",
+          "ms": 472.597,
+          "count": 5,
+          "structured_bytes": 2256
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.301,
+          "count": 1,
+          "structured_bytes": 1380
+        },
+        {
+          "tool": "browse_games",
+          "ms": 127.776,
+          "count": 6,
+          "structured_bytes": 6061
+        },
+        {
+          "tool": "find_examples",
+          "ms": 98.357,
+          "count": 5,
+          "structured_bytes": 2237
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 9.313,
+          "count": 1,
+          "structured_bytes": 1408
+        },
+        {
+          "tool": "browse_games",
+          "ms": 155.811,
+          "count": 6,
+          "structured_bytes": 8588
+        },
+        {
+          "tool": "find_examples",
+          "ms": 86.473,
+          "count": 5,
+          "structured_bytes": 3409
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.556,
+          "count": 1,
+          "structured_bytes": 1354
+        },
+        {
+          "tool": "browse_games",
+          "ms": 120.505,
+          "count": 6,
+          "structured_bytes": 9650
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 14.852,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 7.012,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 94.314,
+          "count": 5,
+          "structured_bytes": 2464
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.933,
+          "count": 1,
+          "structured_bytes": 1410
+        },
+        {
+          "tool": "browse_games",
+          "ms": 126.94,
+          "count": 6,
+          "structured_bytes": 6150
+        },
+        {
+          "tool": "find_examples",
+          "ms": 280.373,
+          "count": 5,
+          "structured_bytes": 2359
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 12.713,
+          "count": 1,
+          "structured_bytes": 1376
+        },
+        {
+          "tool": "browse_games",
+          "ms": 178.209,
+          "count": 6,
+          "structured_bytes": 7041
+        },
+        {
+          "tool": "find_examples",
+          "ms": 114.878,
+          "count": 5,
+          "structured_bytes": 1986
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.519,
+          "count": 1,
+          "structured_bytes": 1295
+        },
+        {
+          "tool": "browse_games",
+          "ms": 153.599,
+          "count": 6,
+          "structured_bytes": 7579
+        },
+        {
+          "tool": "find_examples",
+          "ms": 109.415,
+          "count": 5,
+          "structured_bytes": 1923
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.918,
+          "count": 1,
+          "structured_bytes": 1123
+        },
+        {
+          "tool": "browse_games",
+          "ms": 131.638,
+          "count": 6,
+          "structured_bytes": 6053
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 13.211,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 6.77,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 102.223,
+          "count": 5,
+          "structured_bytes": 2152
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 8.456,
+          "count": 1,
+          "structured_bytes": 1104
+        },
+        {
+          "tool": "browse_games",
+          "ms": 278.064,
+          "count": 6,
+          "structured_bytes": 6364
+        },
+        {
+          "tool": "find_examples",
+          "ms": 167.71,
+          "count": 5,
+          "structured_bytes": 2205
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 11.963,
+          "count": 1,
+          "structured_bytes": 1094
+        },
+        {
+          "tool": "browse_games",
+          "ms": 159.719,
+          "count": 6,
+          "structured_bytes": 7818
+        },
+        {
+          "tool": "find_examples",
+          "ms": 114.858,
+          "count": 5,
+          "structured_bytes": 1887
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.228,
+          "count": 1,
+          "structured_bytes": 1114
+        },
+        {
+          "tool": "browse_games",
+          "ms": 155.2,
+          "count": 6,
+          "structured_bytes": 7552
+        },
+        {
+          "tool": "find_examples",
+          "ms": 132.563,
+          "count": 5,
+          "structured_bytes": 2300
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.299,
+          "count": 1,
+          "structured_bytes": 1112
+        },
+        {
+          "tool": "browse_games",
+          "ms": 187.715,
+          "count": 6,
+          "structured_bytes": 6613
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 16.147,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 8.09,
+          "count": 1,
+          "structured_bytes": 3513
+        },
+        {
+          "tool": "find_examples",
+          "ms": 108.631,
+          "count": 5,
+          "structured_bytes": 2125
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.393,
+          "count": 1,
+          "structured_bytes": 1101
+        },
+        {
+          "tool": "browse_games",
+          "ms": 132.806,
+          "count": 6,
+          "structured_bytes": 6045
+        },
+        {
+          "tool": "find_examples",
+          "ms": 92.455,
+          "count": 5,
+          "structured_bytes": 3143
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 7.847,
+          "count": 1,
+          "structured_bytes": 1145
+        },
+        {
+          "tool": "browse_games",
+          "ms": 141.783,
+          "count": 6,
+          "structured_bytes": 9660
+        },
+        {
+          "tool": "find_examples",
+          "ms": 211.225,
+          "count": 5,
+          "structured_bytes": 2409
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 5.579,
+          "count": 1,
+          "structured_bytes": 1134
+        },
+        {
+          "tool": "browse_games",
+          "ms": 121.875,
+          "count": 6,
+          "structured_bytes": 6727
+        },
+        {
+          "tool": "find_examples",
+          "ms": 110.03,
+          "count": 5,
+          "structured_bytes": 2388
+        },
+        {
+          "tool": "inspect_evidence",
+          "ms": 6.603,
+          "count": 1,
+          "structured_bytes": 1135
+        },
+        {
+          "tool": "browse_games",
+          "ms": 152.869,
+          "count": 6,
+          "structured_bytes": 9880
+        },
+        {
+          "tool": "compare_player_views",
+          "ms": 17.358,
+          "count": 3,
+          "structured_bytes": 11540
+        },
+        {
+          "tool": "inspect_change_context",
+          "ms": 8.802,
+          "count": 1,
+          "structured_bytes": 3513
+        }
+      ]
+    }
+  ]
+}

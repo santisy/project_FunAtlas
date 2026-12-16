@@ -6,3 +6,5 @@
 *.woff2 binary
 # Preserve exact bytes in the recorded maker summaries, including Markdown line breaks.
 eval/**/summary.md -text whitespace=-blank-at-eol
+# A final tab represents the empty twelfth column on held or rejected candidates.
+eval/v04/field/decisions.tsv -text whitespace=-blank-at-eol

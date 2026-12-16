@@ -1,0 +1,285 @@
+{
+  "planned": 30,
+  "attempted": 29,
+  "returned": 26,
+  "sessions": 3,
+  "status": {
+    "explanation": 5,
+    "insufficient": 7,
+    "proposal": 13,
+    "clarify": 1
+  },
+  "grounding": {
+    "cited": 14,
+    "uncited": 9,
+    "no_candidates": 3
+  },
+  "inspections": 14,
+  "failed": {
+    "unknown/2": "source_writer_failed_after_retry",
+    "opening/1": "empty_searches_twice",
+    "fresh/1": "empty_searches_twice"
+  },
+  "unavailable_after_failure": [
+    "opening/2"
+  ],
+  "abstentions": [
+    "scope/3"
+  ],
+  "consultations": {
+    "requests": 68,
+    "prompt_tokens": 86480,
+    "cache_hits": 36864,
+    "completion_tokens": 11215,
+    "estimated_peak_cny": 0.19042656,
+    "estimated_offpeak_cny": 0.09521328,
+    "stages": {
+      "understand": 31,
+      "answer": 29,
+      "feasibility": 8
+    }
+  },
+  "withheld": {
+    "requests": 6,
+    "prompt_tokens": 6055,
+    "cache_hits": 4608,
+    "completion_tokens": 1828,
+    "estimated_peak_cny": 0.01770232,
+    "estimated_offpeak_cny": 0.00885116,
+    "stages": {
+      "answer": 6
+    }
+  },
+  "probes": [
+    {
+      "id": "version/1",
+      "status": "explanation",
+      "target": [
+        "wildfrost-patch01-d"
+      ],
+      "checks": {
+        "target_supplied": true,
+        "target_cited": true,
+        "names_build": true
+      }
+    },
+    {
+      "id": "version/2",
+      "status": "insufficient",
+      "target": [
+        "wildfrost-patch01-d"
+      ],
+      "checks": {}
+    },
+    {
+      "id": "account/1",
+      "status": "explanation",
+      "target": [
+        "spire-en11-2"
+      ],
+      "checks": {
+        "target_supplied": true,
+        "target_cited": true
+      }
+    },
+    {
+      "id": "account/2",
+      "status": "insufficient",
+      "target": [
+        "spire-en11-2"
+      ],
+      "checks": {
+        "reopened_previous_source": true
+      }
+    },
+    {
+      "id": "unknown/1",
+      "status": "insufficient",
+      "target": [],
+      "checks": {
+        "empty_refusal": true
+      }
+    },
+    {
+      "id": "commit/1",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "commit/2",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "commit/3",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "mobile/1",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "mobile/2",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "skip/1",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "echo/1",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "echo/2",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "tandem/1",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "garden/1",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "proposal_shape": true
+      }
+    },
+    {
+      "id": "listing/1",
+      "status": "insufficient",
+      "target": [
+        "m1016730-2"
+      ],
+      "checks": {
+        "target_supplied": true,
+        "target_cited": true
+      }
+    },
+    {
+      "id": "gap/1",
+      "status": "insufficient",
+      "target": [],
+      "checks": {
+        "empty_refusal": true
+      }
+    },
+    {
+      "id": "discussion/1",
+      "status": "explanation",
+      "target": [
+        "g1108370-db63db0bfe5b6ab-6a5628820f"
+      ],
+      "checks": {
+        "target_supplied": true,
+        "target_cited": true
+      }
+    },
+    {
+      "id": "discussion/2",
+      "status": "insufficient",
+      "target": [],
+      "checks": {
+        "reopened_previous_source": true
+      }
+    },
+    {
+      "id": "article/1",
+      "status": "explanation",
+      "target": [
+        "astrea-w1375443068-396dc109ae"
+      ],
+      "checks": {
+        "target_supplied": true,
+        "target_cited": true,
+        "attributed_revision": true
+      }
+    },
+    {
+      "id": "metadata/1",
+      "status": "insufficient",
+      "target": [],
+      "checks": {
+        "empty_refusal": true
+      }
+    },
+    {
+      "id": "scope/1",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "hard_genre": true
+      }
+    },
+    {
+      "id": "scope/2",
+      "status": "proposal",
+      "target": [],
+      "checks": {
+        "scope_switched": true
+      }
+    },
+    {
+      "id": "scope/3",
+      "status": "clarify",
+      "target": [],
+      "checks": {
+        "hard_genre": true,
+        "feasible_answer": false
+      }
+    },
+    {
+      "id": "stances/1",
+      "status": "explanation",
+      "target": [
+        "g2784470-r1d35b32b6e52e3-1d35b32b6e",
+        "g2784470-r45f7707b295e94-3aa4313828"
+      ],
+      "checks": {
+        "target_supplied": true,
+        "target_cited": true
+      }
+    },
+    {
+      "id": "stances/2",
+      "status": "proposal",
+      "target": [],
+      "checks": {}
+    }
+  ]
+}

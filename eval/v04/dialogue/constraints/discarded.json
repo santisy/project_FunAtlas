@@ -1,0 +1,25 @@
+{
+  "scope": "Development reproduction using the fixed example. The checker rejected both drafts. This is a failed consultation.",
+  "writer_sha256": "44a199311599d9336b99b7bd24513075725f2f2c7e1da20c3cffa1b3e3c6ca91",
+  "repair_sha256": "7e9770737ca96daa5263a4721f23da9f4f45314f812c572599e107327cc9e2a0",
+  "checker_sha256": "231a172a6dfcd0c264616d824ca612f8097d84ce40a26f852118ca31da031597",
+  "preview_sha256": "892d3ee626a37c0c7e5815d797aaf305fa242d8bc1fd20cf85e7dde2c634eacf",
+  "receipt_stages": [
+    "understand",
+    "answer",
+    "feasibility",
+    "answer",
+    "feasibility"
+  ],
+  "problems": [
+    "Experiment says compare excluding the lock in one fixed 30-second deadline, but excluding it yields 35 total; cannot test both under a fixed 30-second deadline.",
+    "Pausing arm needs 35 elapsed seconds, overrunning the fixed 30-second deadline; true limit is 30 total, so pausing leaves 25 usable."
+  ],
+  "result": {
+    "status": "clarify",
+    "answer": "I could not verify a feasible comparison under the current rules. I have withheld the draft.",
+    "revision": "I cannot stand behind the earlier recommendation under these constraints.",
+    "experiment": null,
+    "question": "Which single change should I check against the fixed rules?"
+  }
+}

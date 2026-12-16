@@ -1,0 +1,16 @@
+{
+  "version": "deckbuilding-v04",
+  "base": "d1aa62a72333f1ac410f05c2472e0e4b560f384da95681b00a86c1cd43036bcd",
+  "cutoff": "2026-12-15T00:00:00Z",
+  "count": 14537,
+  "observations_sha256": "4ecf263ed710fe4016279e3452e9ac2bfd42cfd50c3660dcbdabcc35d99d3459",
+  "screening_sha256": "1d194c1818a1c5645e8d2e280692e1463943059cc891a392c8efb0de61ecd039",
+  "rules_sha256": "bfb154aa2e2abab7365d339ccd9453d971d54b23a19e00fbb6509901594f07f5",
+  "rules": 481,
+  "catalog_sha256": "bddfc3ecd1ca219a8775bb31e5e5e54cc4ec31b62e80446f303a5b76193c4f09",
+  "taxonomy_sha256": "9777104f2fa772ab0a5ace9dc12f98549df823aa84a71ccdc6724e2532f85cf7",
+  "views_sha256": "664e5dc0163705bed44ee060ce9f5a899de438e41b47060c848329e1f4f0de9d",
+  "views": 35,
+  "timeline_sha256": "d51aee01245a43b759d70bcbcf356a21dff79308240ca4009e665dc9cc3a6574",
+  "timeline": 1
+}

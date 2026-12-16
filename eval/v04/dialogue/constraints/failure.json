@@ -1,0 +1,107 @@
+{
+  "source": "scripts/studio/agent_example.py",
+  "edition": "14115e001b167b2265ca7947e9b629feb273b175caafddb4eb2117ffaa135ad7",
+  "brief": "In my tabletop game a turn lasts 30 seconds. A forced dice animation locks input for five.",
+  "questions": [
+    "Should those five seconds count against the turn? What does the pinned player account tell us?",
+    "The online match must keep a fixed 30-second deadline. What could I change and test instead?"
+  ],
+  "failure": {
+    "file_sha256": "343a9e1ddddb5dc77a36165f99bf6a31ea0ae17d8fa4a1884b5b19f1657f33c9",
+    "answers": [
+      {
+        "answer": "The pinned account is one Catan Universe reviewer who was frustrated when a 10-second roll lockout drained limited time; it cannot establish frequency or cause. For your 30-second turn, the choice is whether the 5-second forced animation consumes turn time. I recommend it does not: pause the clock during the lockout. That keeps the player's decision budget at 30 seconds and avoids charging them for input they cannot make.",
+        "revision": null,
+        "experiment": {
+          "change": "Run one table with the clock paused during the animation and one without.",
+          "observe": "Count turns ending in time-out, divided by all turns played.",
+          "reconsider": "If pausing removes intended pressure or slows play, keep the lockout charged."
+        }
+      },
+      {
+        "answer": "Keep the fixed 30-second deadline and test one change: pause the clock during the 5-second forced animation. This preserves the player's decision budget at 30 seconds instead of 25. The alternative is that the lockout is meant to create pressure, so charging it may be deliberate. I recommend pausing because the player cannot act during the lockout, but this is a hypothesis, not a measured effect.",
+        "revision": "Prior advice was to pause the clock during the lockout; that still holds. What changed is the framing: the fixed deadline is now an explicit constraint, so the test compares pause versus charge within it rather than proposing a longer turn.",
+        "experiment": {
+          "change": "Run matched sessions with the clock paused during the animation versus charged, same deadline and animation.",
+          "observe": "Count time-outs per turn and post-match ratings of time pressure, with all turns as the denominator.",
+          "reconsider": "If pausing shows no reduction in time-outs or satisfaction, or players report the format feels too slow, drop the pause."
+        }
+      }
+    ]
+  },
+  "reproduction": {
+    "file_sha256": "6d0f15db039e52a470150981b836e3dbbed631688df6ac4f2e7426386ceb64fa",
+    "answers": [
+      {
+        "answer": "Yes, count the five seconds against the turn. The pinned Catan Universe review is one player's reaction to a roll lockout while their limited time drained; it cannot show frequency or cause. Counting it keeps the 30-second budget honest and makes the lockout a real cost. The alternative is to pause the clock during the animation, which protects the player's time but lets the lockout be free. Test which one players actually prefer.",
+        "revision": null,
+        "experiment": {
+          "change": "Run one table with the clock counting the lockout and one with the clock paused during it.",
+          "observe": "Share of turns where the player rolls before the lockout ends, plus post-turn reports of time pressure.",
+          "reconsider": "If pausing the clock produces no change in roll timing or reported pressure, the lockout length, not the clock rule, is the lever."
+        }
+      },
+      {
+        "answer": "Keep the fixed 30-second deadline and count the five-second lockout against it, as before. What changes is the test: compare that against pausing the clock during the animation, since the deadline is fixed either way. The open question is whether the lockout reads as a cost worth planning around or as lost time. One review of a roll lockout is a single reaction, not evidence of frequency or cause.",
+        "revision": "Held the prior advice to count the lockout against the turn; revised the comparison to pause-versus-count under the fixed deadline, since the designer confirmed the deadline cannot move.",
+        "experiment": {
+          "change": "Pause the clock during the five-second animation in one condition; count it in the other",
+          "observe": "Share of turns ending in timeout and post-turn ratings of fairness, same denominator of turns",
+          "reconsider": "If pausing shows no change in timeouts or fairness, the lockout is not the lever; look elsewhere"
+        }
+      }
+    ],
+    "requests": [
+      {
+        "stage": "understand",
+        "input_sha256": "ccc5e409034c2f466964dd2b8b9bd389f64863288eeebbae7563e5f7156e7eba",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 828.979,
+        "usage": {
+          "prompt_tokens": 785,
+          "completion_tokens": 117,
+          "prompt_cache_hit_tokens": 640
+        }
+      },
+      {
+        "stage": "answer",
+        "input_sha256": "976bfe4b385639aeb83457d9bec4f8f20f915f577e5ba737c7746a898b3eb9e6",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 1960.971,
+        "usage": {
+          "prompt_tokens": 2239,
+          "completion_tokens": 403,
+          "prompt_cache_hit_tokens": 768
+        }
+      },
+      {
+        "stage": "understand",
+        "input_sha256": "93c8b60fd95033f7baa755298498f4a3cd68f0a26087eb8b2f62b2ababc4eb9b",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 870.808,
+        "usage": {
+          "prompt_tokens": 948,
+          "completion_tokens": 118,
+          "prompt_cache_hit_tokens": 640
+        }
+      },
+      {
+        "stage": "answer",
+        "input_sha256": "19e22e2f9936545d88aaa418f8795a9d8998ff3fdb11bdb36f05776341744a8e",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 2466.604,
+        "usage": {
+          "prompt_tokens": 2319,
+          "completion_tokens": 440,
+          "prompt_cache_hit_tokens": 896
+        }
+      }
+    ]
+  },
+  "checks": "The recorded reproduction writer request included the full original brief and the latest question. The new response kept the deadline in the recommendation but proposed a clock pause in one experimental arm.",
+  "limits": "Development preview only. Inputs and answers are excerpts, without private corpus data. Digests identify the complete archived JSON files."
+}

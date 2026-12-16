@@ -1,0 +1,401 @@
+app	genre	loop	reason
+1135690	puzzle	spatial	Find room for each possession while unpacking in a new home.
+736260	puzzle	rules	Rearrange words to change which interactions are legal.
+557600	puzzle	spatial	Align parts of illustrated panels to reveal connections.
+1509960	puzzle	cooperation	Coordinate several players through a common puzzle room.
+1629520	puzzle	sorting	Infer arrangements for familiar household objects.
+1435790	puzzle	deduction	Inspect clues and manipulate objects to open an escape route.
+702670	puzzle	spatial	Choose the order in which a growing hole swallows objects.
+790740	puzzle	cooperation	Exchange clues distributed between two players.
+1260520	puzzle	spatial	Reason about the inside and outside of nested movable boxes.
+2702170	puzzle	assembly	Infer how pieces combine under different jigsaw rules.
+1599600	management	kitchen	Plan the kitchen and automate service as demand grows.
+3070070	management	retail	Stock the shelves and set prices in a trading card shop.
+239820	management	business	Allocate development resources across a studio's projects.
+535930	management	services	Balance room layout and staffing against patient demand.
+448510	management	kitchen	Divide timed orders between cooks in a changing kitchen.
+1258080	management	retail	Craft goods to sell to adventurers in a shop.
+3812600	management	services	Repair customer devices at a small electronics counter.
+3552140	management	retail	Organize a rental shop and handle customers and inventory.
+2291760	management	kitchen	Assemble individual frozen desserts to order.
+38120	management	production	Raise animals and sell the goods they produce.
+363970	idle	combat	Recruit heroes to increase damage over time.
+346900	idle	business	Reinvest earnings to grow automated businesses.
+1468260	idle	automation	Use collected leaves to improve clearing equipment.
+1397920	idle	production	Expand a mine to improve resource output.
+3862670	idle	production	Sell the catch from each dive to fund better equipment.
+1267910	idle	skills	Allocate training time across interdependent skills.
+2763740	idle	automation	Buy multipliers and automate repeated numerical progress.
+1353300	idle	combat	Mix active coin collection with idle character progression.
+2905170	idle	skills	Improve archery practice by upgrading equipment and training.
+2666510	idle	production	Tend a farm that can keep producing in the background.
+1794680	arcade	survival	Move clear of encroaching enemies and outlast a timer.
+977950	arcade	rhythm	Time single-button inputs to follow a winding track.
+1173370	arcade	sports	Time stick movement to control a physics-driven puck.
+732430	arcade	scoring	Trade safe flight for points near mountain faces.
+1477590	arcade	rhythm	Match key presses to notes on a vertical track.
+433950	arcade	survival	Steer a continuously moving ship around incoming hazards.
+442120	arcade	pinball	Use flipper timing to direct a ball at scoring targets.
+1058830	arcade	rhythm	Rotate a wheel and time inputs to music.
+893030	arcade	rhythm	React to a racing track generated from music.
+5037200	arcade	sports	Position a player and return the ball in real time.
+1128810	tabletop	board	Compete for territory on a shared map.
+544730	tabletop	board	Trade resources and build settlements on a modular board.
+282800	tabletop	dice	Move around a board and resolve encounters with dice.
+1054490	tabletop	cards	Combine bird cards into an engine across habitats.
+247000	tabletop	dice	Roll for movement and encounters on a fantasy board.
+1455630	tabletop	board	Make career and family choices along a life path.
+794800	tabletop	deduction	Infer a hidden combination by eliminating possibilities.
+598810	tabletop	tiles	Place terrain tiles and claim connected features for points.
+1455840	tabletop	tiles	Extend a landscape by matching features on adjacent tiles.
+1910150	tabletop	board	Take competing turns to achieve personal milestones.
+621060	management	services	Diagnose computer faults and complete repair jobs to grow the workshop.
+4348910	management	retail	Craft and trade stock at a space station shop.
+1210320	management	retail	Experiment with ingredients to brew potions for customers.
+1977530	management	kitchen	Coordinate cooks despite restricted handling of utensils.
+1584090	management	kitchen	Run a small restaurant and prepare meals for individual guests.
+1149620	management	services	Restore a service station and expand what it offers.
+641320	management	kitchen	Prepare dishes from ingredients with physical interactions.
+1525700	management	services	Expand a tavern from one modest room.
+4380490	management	services	Sort and deliver incoming parcels at a cat post office.
+2133760	management	retail	Choose stock for a small seaside bookshop.
+2422870	management	kitchen	Share work across restaurant roles in a cooperative team.
+1001270	management	kitchen	Set up a restaurant and cook with a small team.
+1009560	management	services	Manage rental properties and tenant requests.
+1874490	management	retail	Run a potion shop while paying off a debt.
+453090	management	business	Plan and operate a theme park.
+770810	management	kitchen	Translate customer requests into individual pizzas.
+2678990	management	retail	Choose and customize shops on a short street.
+1349230	tabletop	board	Extend chess moves across parallel boards and time.
+829660	tabletop	board	Compete with friends over life goals in a turn-based simulation.
+2074800	tabletop	dice	Move around a board and compete to acquire property.
+518060	tabletop	board	Choose chess moves under different time controls.
+2523120	tabletop	deduction	Discover and enforce a troll's altered chess rules.
+1131190	tabletop	cards	Race other players to clear a solitaire layout.
+38600	tabletop	cards	Complete solitaire hands to advance a pet-raising adventure.
+376680	tabletop	cards	Spend gems to acquire production cards and score points.
+1988540	tabletop	cards	Compare solitaire variants built around different deck rules.
+235620	tabletop	board	Trade territory with rivals on a crowded fantasy map.
+1555400	tabletop	board	Race to align five stones on a shared grid.
+893050	tabletop	deduction	Infer where an opponent placed pieces on a concealed grid.
+2338140	tabletop	board	Spin to move through a competitive party board.
+1476970	idle	combat	Spend loot earned by heroes fighting in the player's absence.
+977400	idle	automation	Tap to grow resources and unlock the next evolutionary stage.
+1891700	idle	combat	Use gold from defeating enemies to upgrade a village.
+3370870	idle	production	Grow and deposit berries to finance further production.
+3372980	idle	skills	Expand a wizard tower to study magic and enable further upgrades.
+3769130	idle	production	Spend mined materials on better tools for the next dig.
+1535560	idle	combat	Improve stats and equipment between waves of potatoes.
+3361470	idle	collection	Excavate relics to expand a museum.
+2276930	idle	production	Raise fish in real time and sell mature stock.
+1812820	idle	automation	Write scripts to automate incremental resource gains.
+610080	idle	business	Expand a realm and choose alliances that change its growth.
+734750	idle	production	Break blocks and use collected resources to forge equipment.
+4594150	idle	combat	Improve defenses against an increasing number of orcs.
+385770	idle	combat	Use rewards from clearing targets to upgrade automatic damage.
+1988550	idle	production	Reinvest planetary resources in extraction upgrades.
+1399720	idle	automation	Accumulate antimatter and reset the universe for further growth.
+3416070	idle	production	Upgrade a frog's tools as it cuts grass on the desktop.
+4304930	idle	production	Convert dungeon harvests into food in an incremental cooking loop.
+3454590	idle	collection	Upgrade fishing gear and collect rare catches in the background.
+3224420	idle	skills	Automate resource gathering and train multiple skills.
+4073860	idle	production	Collect and refine pollution to earn further upgrades.
+1059990	arcade	rhythm	Steer pitch continuously while sounding notes to a backing track.
+1137460	arcade	runner	Cross an obstacle course without losing the current run.
+12900	arcade	rhythm	React to a race course whose shape depends on the music.
+236450	arcade	scoring	Route through a maze at rising speed to chase a score.
+513510	arcade	rhythm	Match incoming arcs to a music track.
+238260	arcade	pinball	Control the ball across a collection of pinball tables.
+334940	arcade	pinball	Use flippers to navigate an interconnected island.
+2250500	arcade	rhythm	Aim at musical beats on a three-by-three grid.
+615610	arcade	survival	Maintain an orbit and evade obstacles to score.
+3697340	arcade	scoring	Time a launch and subsequent bounces for distance.
+539720	arcade	runner	Avoid traffic and beat a high score in an endless race.
+943380	arcade	scoring	Race opponents to chop down a tree.
+562360	arcade	survival	Steer through generated tunnels while avoiding enemies.
+1012560	arcade	survival	Steer around the growing tail of a passenger bus.
+317250	arcade	platforming	Adapt jumps to shifting gravity.
+1268960	arcade	minigames	Adapt to a different arcade task every ten seconds.
+715510	arcade	runner	Time jumps against rising difficulty on an endless route.
+4395300	arcade	rhythm	Tap to steer a moving line along a musical route.
+288160	puzzle	deduction	Inspect three-dimensional objects to unlock hidden mechanisms.
+341800	puzzle	cooperation	Share different instructions and observations to solve timed modules.
+224760	puzzle	spatial	Switch views to expose paths through a dimensional world.
+2570630	puzzle	routing	Solve a sequence of small mazes with different constraints.
+3035120	puzzle	sorting	Assign seats while satisfying individual preferences.
+367580	puzzle	sequence	Choose a removal order that clears all hooks.
+1927720	puzzle	spatial	Manipulate impossible architecture to open a route.
+266010	puzzle	routing	Connect like shapes on a constrained board.
+26800	puzzle	sequence	Manipulate time to complete platform puzzles.
+684410	puzzle	construction	Build safe crossings and account for portal interactions.
+3330	puzzle	matching	Aim colored balls to remove groups from an advancing chain.
+2600140	puzzle	deduction	Find objects and repair details in paintings.
+78000	puzzle	matching	Form gem matches under different scoring modes.
+558990	puzzle	construction	Program machines to assemble products from simpler components.
+511470	puzzle	assembly	Fit irregular fragments into stained glass patterns.
+1195290	puzzle	spatial	Connect scenes displayed on different faces of a cube.
+1478220	puzzle	cooperation	Fit jigsaw pieces on a shared multiplayer canvas.
+22000	puzzle	construction	Combine movable creatures into structures.
+234330	puzzle	matching	Make matches to support a team of collectible characters.
+1369340	puzzle	spatial	Rotate cat shapes to fit a confined board.
+397900	tabletop	board	Compete to build a property monopoly with friends.
+1862520	tabletop	board	Advance through leagues by playing Go.
+1337890	tabletop	cards	Choose between cards that change a character's story.
+3330280	tabletop	cards	Switch between many variants of solo card play.
+2248180	tabletop	board	Play opponents using the rules of Chinese chess.
+1737690	tabletop	dice	Assign dice outcomes to scoring combinations.
+1722840	tabletop	cards	Place workers and play cards to grow a woodland village.
+2929170	tabletop	board	Negotiate trades for property around a shared board.
+351090	tabletop	cards	Play solitaire hands to advance a period romance.
+556180	tabletop	deduction	Interpret picture clues from a teammate playing a ghost.
+1993180	tabletop	tiles	Arrange patterned fabric to score a quilt.
+748970	tabletop	deduction	Find the single chess move that delivers mate.
+3703520	tabletop	cards	Counter opposing cards by playing higher ones.
+3547010	tabletop	deduction	Infer the altered rules of an unfamiliar solitaire game.
+3265280	tabletop	deduction	Guess which picture card belongs to the original storyteller.
+883080	tabletop	dice	Race four pawns home by rolling for movement.
+3830210	tabletop	board	Move chess pieces in real time without alternating turns.
+965590	tabletop	dice	Draft colored dice and place them in a window pattern.
+912370	tabletop	tiles	Play mahjong against different club members.
+3201730	tabletop	board	Assign artisan dragons to shops on a shared board.
+3743220	tabletop	cards	Learn solo card variants with experimental rules.
+651470	tabletop	cards	Sequence cards to locate doors in a solo game.
+943410	tabletop	board	Trade goods in a race to collect rubies.
+926520	tabletop	cards	Choose a card to keep while trying to outlast rival suitors.
+251210	tabletop	tiles	Build a shared playing area from the pieces themselves.
+869690	tabletop	cards	Draft food and other resources to care for cats.
+395900	tabletop	dice	Compare moves for a given roll on a backgammon board.
+863400	tabletop	board	Swap pieces to isolate opponents on a four-by-four grid.
+2438970	tabletop	tiles	Place terrain and wildlife to build an ecosystem.
+1354830	management	services	Rebuild a cat cafe in an inherited space.
+1419850	management	retail	Source goods and sell them with other players.
+946720	management	services	Care for shelter dogs and match them with adopters.
+3150440	management	services	Reinvest laundry revenue in better equipment.
+3314340	management	kitchen	Handle individual meal orders at a small desktop kitchen.
+2870920	management	kitchen	Coordinate restaurant tasks in a team of rats.
+1338330	management	production	Grow ingredients and turn them into pastries for a bakery.
+3467040	management	retail	Order books and stock shelves to earn shop revenue.
+2407830	management	retail	Prepare found objects for sale in a relaxed shop.
+949290	management	retail	Lay out and operate a small traditional store.
+3693650	management	retail	Sort boxes of secondhand stock for a thrift shop.
+2594540	management	services	Restore a motel and manage the adjoining shops.
+1040070	management	retail	Gather and sell cargo along an airship route.
+2649080	management	kitchen	Manage a traveling cafe and vary coffee recipes.
+2289650	management	services	Coordinate incoming flight paths in real time.
+1301390	management	retail	Appraise secondhand items before making a deal.
+886900	management	kitchen	Build and run a restaurant around a chef character.
+2789460	management	production	Develop recipes and expand a monastery brewery.
+1289340	management	kitchen	Design a restaurant layout and operate the business.
+1388870	management	business	Convert a laundromat into a working arcade.
+2723430	management	retail	Serve customers in a neighborhood convenience store.
+1543280	management	services	Choose branding and decoration for a coffee shop.
+2836100	management	production	Mine, refine and sell gems under time pressure.
+4493130	management	services	Arrange services as a mountain ski resort grows.
+4521650	management	production	Grow ingredients for a restaurant's daily menu.
+3521410	management	kitchen	Prepare drinks to order for feline customers.
+3589510	management	retail	Assess and resell the contents of returned merchandise pallets.
+1858650	puzzle	cooperation	Coordinate solutions with a partner to escape an island.
+568320	puzzle	deduction	Color cells from numeric clues to uncover a picture.
+2166050	puzzle	sequence	Account for a world that changes with each jump.
+2272400	puzzle	routing	Create rail connections across a landscape.
+2843190	puzzle	spatial	Arrange possessions inside a compact camper.
+3380760	puzzle	deduction	Combine picross and minesweeper clues in a picture grid.
+1812090	puzzle	deduction	Inspect a sequence of escape rooms for clues.
+1334000	puzzle	words	Identify a hidden word within a limited number of guesses.
+1628610	puzzle	routing	Anticipate how rabbits flee to trap them underground.
+923260	puzzle	sequence	Select movement cards to navigate a golf course.
+1599880	puzzle	deduction	Search miniature scenes and solve puzzles to rescue cats.
+5189500	puzzle	sorting	Pour mixed liquids until each bottle contains one color.
+3586660	puzzle	words	Spell words and select perks to survive scoring rounds.
+3255860	puzzle	words	Use conversational text to investigate a computer system.
+1040550	puzzle	routing	Redirect water through terrain to make flowers grow.
+329110	puzzle	matching	Resolve role-playing encounters by matching gems.
+227580	puzzle	matching	Make matches to advance through a dungeon.
+3310	puzzle	matching	Slide rows and columns to form groups of one color.
+971620	puzzle	matching	Create chains of colored pieces against other players.
+2430830	puzzle	matching	Make three-piece matches to progress on a journey.
+614910	puzzle	matching	Combine number merging with three-piece matches.
+272040	puzzle	sequence	Fill an area with one paper color in few moves.
+1916890	puzzle	spatial	Rearrange chunks of the world to change available paths.
+209950	puzzle	matching	Grow a town by combining matching objects.
+3275880	puzzle	sequence	Plan a route within a repeating ten-turn window.
+2207440	puzzle	words	Learn how unfamiliar words transform a puzzle grid.
+487370	puzzle	routing	Flip tile colors along a continuous line.
+2962810	idle	automation	Use resources from each galaxy to improve a spacecraft.
+4279120	idle	production	Catch bugs and upgrade a parakeet shop.
+5138990	idle	production	Drain life from a spreading area in a reversed farming loop.
+5195600	idle	combat	Send a desktop party on autonomous adventures.
+3343160	idle	production	Turn collected trash into funds for further growth.
+3833760	idle	production	Expand underground resource harvesting through repeated digs.
+3208560	idle	production	Improve train cars and use them to gather more resources.
+4304900	idle	collection	Excavate artifacts to advance a campaign.
+1960270	idle	skills	Build up skills and equipment as combat runs automatically.
+3136330	idle	production	Expand a terrace farm tended by tiny workers.
+4877110	idle	automation	Expand a colony from a single wild island.
+1814010	idle	automation	Plan an efficient sequence of actions to run repeatedly.
+3424610	idle	collection	Collect creatures and develop their individual skills.
+5204830	idle	collection	Restore a damaged archive through incremental sorting.
+3916620	idle	automation	Recruit helpers to gather gold and crystals automatically.
+4740930	idle	combat	Grow a defense while battles play out automatically.
+380360	idle	combat	Recruit heroes who continue to fight when unattended.
+1250790	idle	production	Build a production chain that earns money while idle.
+2988300	idle	collection	Breed collected bugs to unlock rarer species.
+3042190	idle	combat	Distribute stat points between automatic enemy waves.
+4194800	idle	production	Expand a factory across a star system.
+4134650	idle	combat	Build a party around synergies for automatic dungeon battles.
+1349540	idle	combat	Collect and upgrade cards to increase automatic damage.
+842150	idle	business	Reinvest click income into frontier businesses.
+2942780	idle	skills	Distribute training across a large set of skills.
+463150	arcade	survival	React to obstacles at rapidly increasing speeds.
+428900	arcade	survival	Dodge moving platforms for a fixed survival interval.
+583760	arcade	typing	React to displayed letters and numbers by typing them.
+862570	arcade	scoring	Switch between edges of the screen to dodge obstacles.
+2756930	arcade	rhythm	Follow incoming dance patterns in time with a beat.
+2008980	arcade	pinball	Keep a pinball in play among moving targets.
+415880	arcade	sports	Throw and return a disc against human opponents.
+1133590	arcade	platforming	Control individual steps on stilts across obstacles.
+1879340	arcade	rhythm	Swipe between two lanes to match a song.
+247140	arcade	survival	Dodge patterns synchronized with music.
+253290	arcade	runner	Time jumps to preserve momentum on a high-speed course.
+1475840	arcade	rhythm	Time movement and boss encounters to a soundtrack.
+2216360	arcade	rhythm	Play an instrument in time with other players.
+2701700	arcade	rhythm	Use hand gestures to conduct a virtual orchestra.
+45400	arcade	scoring	Trace borders to claim territory under pressure.
+207420	arcade	scoring	Bounce a ball to destroy blocks using a moving wand.
+715010	arcade	scoring	Avoid obstacles while filling triangles for a scoring multiplier.
+922400	arcade	scoring	Aim a returning ball at breakable blocks.
+3014860	arcade	platforming	Chain jumps and wall bounces to increase score.
+428080	arcade	sports	Strike a ball with a racket inside an enclosed arena.
+1329600	arcade	sports	Race a kart against records and friends.
+699240	arcade	typing	Press the requested keys to clear approaching meteors.
+1358090	arcade	survival	Time directional movement to fit through shrinking gaps.
+1364690	arcade	sports	Overtake opponents on arcade race courses.
+810500	arcade	rhythm	Dodge and strike targets in time with music.
+2638340	puzzle	spatial	Push blocks to open routes in a connected forest.
+467320	puzzle	words	Solve word challenges using typed input.
+1578290	puzzle	matching	Match colored tiles into smooth visual arrangements.
+2328730	puzzle	deduction	Reconcile nonogram clues with minesweeper deductions.
+3655610	puzzle	matching	Drop pastries so equal pieces merge into larger ones.
+1158290	puzzle	words	Unscramble a restricted vocabulary of English words.
+765940	puzzle	spatial	Push boxes onto designated spaces on a grid.
+501930	puzzle	spatial	Rotate and push blocks into their intended locations.
+2093900	puzzle	assembly	Swap three-dimensional blocks to complete an island town.
+813650	puzzle	matching	Advance through a kingdom using three-piece matches.
+4272020	puzzle	sequence	Push blocks and trigger switches with a moving worm.
+2964540	puzzle	deduction	Infer which cells belong to islands from numbered clues.
+1919350	puzzle	matching	Build an underwater habitat using groups of matching pieces.
+1203570	puzzle	routing	Connect magnetic pieces to activate each board.
+3284270	puzzle	routing	Choose a route that reaches every tile.
+818500	puzzle	matching	Match colors to grow vegetation.
+4054100	puzzle	deduction	Satisfy nonogram clues by pushing boxes into position.
+3500640	puzzle	sequence	Combine number blocks using arithmetic operations.
+1307880	puzzle	sequence	Stack pieces into towers under ordering constraints.
+1226970	management	services	Plan and operate a nightclub.
+4326130	management	retail	Share the work of running a Halloween shop.
+4088520	management	production	Fit automated production lines into limited space.
+2812420	management	services	Clean and repair an aging motel for guests.
+4791730	management	retail	Pick up wholesale supplies to expand a small market.
+3073580	management	retail	Manage inventory for an aquarium shop.
+2196120	management	kitchen	Discover recipes and sell baked goods directly to customers.
+3850970	management	retail	Stock mystery eggs and serve waiting customers.
+3453530	management	services	Run a cafe for a varied set of customers.
+3220460	management	retail	Scoop gems to fill individual gift orders.
+4158040	management	kitchen	Prepare orders in a fast-food kitchen.
+4668870	management	production	Develop juice recipes to sell in villages.
+375250	management	kitchen	Handle orders in a fast-paced pizza restaurant.
+1573700	management	retail	Source low-cost items and sell them through a storefront.
+3291290	management	retail	Fulfill online orders for customers around the world.
+3075020	management	services	Organize the work of a tiny cafe team.
+2682120	management	business	Build up a cinema as a business.
+1272290	management	kitchen	Source ingredients, cook dishes and deliver meals across planets.
+2804490	management	retail	Trade secondhand stock in a pawn shop.
+858630	management	production	Manage the production of freshwater fish.
+1235100	management	kitchen	Improve a sushi menu and customize the dining room.
+3943690	management	retail	Combine plush parts into products to sell.
+4183770	idle	production	Fish for materials that gradually improve a desktop home.
+3720590	idle	production	Dig for gems and spend them on better mining tools.
+4972050	idle	automation	Develop settlements across a series of islands.
+5233680	idle	skills	Gather, craft and trade through an idle text interface.
+3686480	idle	collection	Build a fishing collection on a small desktop island.
+4539530	idle	collection	Upgrade a photography account to discover more cats.
+4218520	idle	combat	Grow stronger through repeated monster encounters.
+4223140	idle	production	Use repeated tending actions to expand a garden.
+2355250	idle	skills	Repeat training to increase a visible strength measure.
+4710400	idle	collection	Convert each catch into gold for better fishing upgrades.
+5317700	idle	production	Improve a crafting process by making different kinds of gems.
+3118290	idle	collection	Grow a herd of animals through repeated clicks.
+3635490	idle	production	Bounce a pickaxe through asteroids to extract resources.
+2067590	idle	automation	Upgrade a file transfer system for greater throughput.
+5073430	idle	production	Grow a population of hungry worms through repeated feeding.
+4932820	idle	skills	Unlock upgrades for repeated bottle flips.
+2895430	idle	production	Grow a village by managing accumulating resources.
+4414430	idle	production	Dig up resources for incremental crafting.
+4261870	idle	skills	Advance through a skill tree while defending the planet.
+4546840	idle	automation	Add clicks and upgrades to a shared worldwide counter.
+2942420	arcade	typing	Type lines of poetry to guide a bird through obstacles.
+2586140	arcade	typing	Type quickly enough to protect cows from incoming threats.
+2009450	arcade	rhythm	Navigate through space in time with a song.
+2465930	arcade	pinball	Control the ball across stylized low-key tables.
+3306800	arcade	platforming	Preserve movement speed through a parkour course.
+4251540	arcade	scoring	Break bricks and react to rebounding walls.
+4664920	arcade	rhythm	Resolve boss patterns with four timed inputs.
+1247720	arcade	minigames	Coordinate rapid pizza assembly with a partner in virtual reality.
+1881800	arcade	scoring	Catch cats in a barrel to set a high score.
+1940410	arcade	rhythm	Match body movements to music using a webcam.
+2485070	arcade	runner	Combine automatic forward movement with real-time encounters.
+3803270	arcade	rhythm	Read incoming notes on a vertically scrolling track.
+356890	arcade	survival	Use a single timed input to steer through space.
+2260930	arcade	scoring	Collect power-ups and clear targets to extend a score run.
+3365470	arcade	runner	Stay on an endless highway at speed.
+2704280	arcade	platforming	Move between gravity fields in a parkour course.
+1543760	arcade	runner	Snowboard down a continuous course.
+1145020	arcade	scoring	Adapt to variations of the paddle and brick formula.
+372690	arcade	rhythm	Use keyboard inputs to play a chiptune melody.
+384120	arcade	runner	Use single-finger input to cross a running course.
+1036490	arcade	survival	Collect energy while the available movement space shrinks.
+731180	arcade	runner	Collect coffee while running through a city.
+538590	arcade	platforming	Complete a platform course without losing the one available life.
+3882520	tabletop	cards	Manage a gorilla herd with a limited banana supply in solo card play.
+1014920	tabletop	board	Assemble a custom set of pieces before a chess match.
+1960400	tabletop	board	Use chess movement rules to push other pieces.
+890130	tabletop	board	Account for captured chess pieces returning on the other side.
+535910	tabletop	tiles	Match pairs of cat tiles to clear a solitaire board.
+4541910	tabletop	tiles	Build and score a hand under Riichi mahjong rules.
+1256490	tabletop	board	Place pieces to flip an opponent's line of discs.
+1161360	tabletop	tiles	Find tile pairs that satisfy a connecting path rule.
+1172500	tabletop	deduction	Capture same-color pieces before taking the king.
+1101670	tabletop	cards	Select emotion cards to steer a narrative.
+806900	tabletop	cooperation	Exchange instructions under a shared countdown.
+1151130	tabletop	board	Plan chess moves with limited visibility.
+4947900	tabletop	board	Adapt to rival interventions during a race to the finish.
+1397470	tabletop	tiles	Extend a tile path while keeping a playing piece on the board.
+1983670	tabletop	board	Trade planets on a shared board.
+5589670	tabletop	deduction	Ask binary questions to identify a card visible only to others.
+2109390	tabletop	tiles	Draft terrain tiles and pair them with monsters.
+705020	tabletop	dice	Resolve a baseball situation using cards and dice.
+1554660	tabletop	tiles	Build a domino route for a cat.
+4537250	tabletop	cards	Compete for tricks in solo or partnership play.
+884960	tabletop	dice	Use dice outcomes to guide a group of fish.
+3029180	tabletop	tiles	Place adjacent terrain tiles to expand a kingdom.
+3194800	tabletop	dice	Combine contested dice rolls with bluffing and investigation.
+1729050	tabletop	cards	Play a two-person trick-taking game.
+5607210	tabletop	board	Use spell cards to change a five-in-a-row board.
+2249890	tabletop	cards	Supplement chess moves with special cards.
+1971570	tabletop	board	Guide a cycling team through a tabletop race.
+2550100	tabletop	dice	Compete with friends through dice-based movement and events.
+3504140	puzzle	sorting	Remove colored screws and place them in matching spaces.
+4211070	puzzle	matching	Connect pairs of dog tiles across a board.
+3192950	puzzle	matching	Layer colored tiles to reconstruct pictures.
+1463350	puzzle	words	Arrange letter tiles on a grid to form words.
+1746700	management	services	Prepare and deliver potions to waiting customers.
+4513300	management	kitchen	Cook a varied menu to run a diner.
+3946330	management	services	Operate a small photo printing counter.
+3919690	management	retail	Stock shelves with games, films and consoles.
+5616510	idle	combat	Choose improvements for a mage fighting waves automatically.
+513770	idle	automation	Reinvest mined resources in upgrades and automation.
+4249200	idle	collection	Unlock friendships with increasingly rare cats.
+3825610	idle	production	Grow a space colony in a persistent desktop window.
+2988830	arcade	rhythm	Time inputs to remove errors from files.
+1494670	arcade	rhythm	Reproduce dance choreography in virtual reality.
+2103320	arcade	survival	Vary sounds to steer a character around traps.
+4781090	arcade	sports	Evade other players during obstacle-filled games of tag.

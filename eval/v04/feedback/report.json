@@ -1,0 +1,259 @@
+{
+  "seed": 733,
+  "files": {
+    "assets/cards.png": "e7c344e0a600d19e404d9a9d65a551b4b11a1576da1cdf7956880491b6b5e2d4",
+    "assets/hero.png": "7bba033bf371f51f832e831ef8b7313f7ec641842fa5608e59fc91badf8e6c97",
+    "assets/scene.png": "0738eb470446e18cb5e875158ae67784ff7eb05ba583610f557e07fd27aad616",
+    "index.html": "66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f"
+  },
+  "clicks": 5,
+  "replayed": 5,
+  "outcome": "lost",
+  "stage": 1,
+  "turn": 6,
+  "terminal": "3c1cd303094cd5929ab05ceadf62505c0ca266ef4ef1cf607c7ffa9948a544f8",
+  "input": "Chromium pointer",
+  "moves": [
+    {
+      "step": 1,
+      "phase": "play",
+      "turn": 1,
+      "stage": 1,
+      "legal": 4,
+      "action": "egg",
+      "label": "1. Give Egg to Miso and Fish cake to Nori, then swap cards 1 and 2.",
+      "goal": "Give Miso Egg and Nori Fish cake, then swap.",
+      "before": "2320e00fd1af502eaf89e7f75eb5ebed82c5f17090eb1e1bac361029b1d85f8c",
+      "after": "84a0cb3d067fc7ab4a265b817b04455feaf35ea150407ca120ff3be152fb4e30",
+      "result": {
+        "stage": 1,
+        "turn": 2,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 2,
+      "phase": "play",
+      "turn": 2,
+      "stage": 1,
+      "legal": 4,
+      "action": "greens",
+      "label": "3. Give Scallion to Miso and Chili to Nori, then swap cards 3 and 4.",
+      "goal": "Give Miso Scallion and Nori Chili, then swap cards 3 and 4.",
+      "before": "84a0cb3d067fc7ab4a265b817b04455feaf35ea150407ca120ff3be152fb4e30",
+      "after": "2700f69ba7b60a20f9dcc62eb80f4e7b788f945cce3cef24f3491ae18025fcb2",
+      "result": {
+        "stage": 1,
+        "turn": 3,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 3,
+      "phase": "play",
+      "turn": 3,
+      "stage": 1,
+      "legal": 4,
+      "action": "egg",
+      "label": "2. Give Egg to Miso and Chili to Nori, then swap cards 2 and 3.",
+      "goal": "Give Miso Egg and Nori Chili, then swap cards 2 and 3.",
+      "before": "2700f69ba7b60a20f9dcc62eb80f4e7b788f945cce3cef24f3491ae18025fcb2",
+      "after": "9d46e9db52909dae134890d37b3b28d3738619fb0e0ae7afcc42370222007166",
+      "result": {
+        "stage": 1,
+        "turn": 4,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 4,
+      "phase": "play",
+      "turn": 4,
+      "stage": 1,
+      "legal": 4,
+      "action": "chili",
+      "label": "2. Give Chili to Miso and Egg to Nori, then swap cards 2 and 3.",
+      "goal": "Give Miso Chili to complete order and Nori Egg.",
+      "before": "9d46e9db52909dae134890d37b3b28d3738619fb0e0ae7afcc42370222007166",
+      "after": "96d5947f662122508390f73aef37bad35df20eaee20e99fd00e406724f8c6295",
+      "result": {
+        "stage": 1,
+        "turn": 5,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 5,
+      "phase": "play",
+      "turn": 5,
+      "stage": 1,
+      "legal": 4,
+      "action": "greens",
+      "label": "4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.",
+      "goal": "Give Nori Fish cake to complete order and Miso Scallion.",
+      "before": "96d5947f662122508390f73aef37bad35df20eaee20e99fd00e406724f8c6295",
+      "after": "3c1cd303094cd5929ab05ceadf62505c0ca266ef4ef1cf607c7ffa9948a544f8",
+      "result": {
+        "stage": 1,
+        "turn": 6,
+        "phase": "lost"
+      }
+    }
+  ],
+  "traceHash": "665d95d7697812fd1963871ca04b366d16f5bcda803ed9eb5b715d2daa69ef95",
+  "model": "deepseek-flash",
+  "policyHash": "2e001a457c6c57d1bd735550b6e2264323a84110d6d6eb3c2d1d34f8ab4a8e31",
+  "branch": {
+    "step": 5,
+    "before": "96d5947f662122508390f73aef37bad35df20eaee20e99fd00e406724f8c6295",
+    "screen": "Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. 1 left. Miso got Chili, Nori got Egg. Cards 2 and 3 swapped. Nori still needs Fish cake, Scallion. | Midnight Noodle Club Miso Nori Fill both orders! Pick a card for Miso. Nori gets the next card (4 → 1). The two cards swap. Extras ar",
+    "observed": {
+      "action": "greens",
+      "label": "4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.",
+      "after": "3c1cd303094cd5929ab05ceadf62505c0ca266ef4ef1cf607c7ffa9948a544f8",
+      "phase": "lost",
+      "screen": "No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Scallion. Replay"
+    },
+    "alternative": {
+      "action": "fish",
+      "label": "1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.",
+      "after": "ae49f272666200d6b37d22c848090527018a8edf0371adc6b0e3e57847eb219a",
+      "phase": "lost",
+      "screen": "No plays left. Nori still needs Fish cake, Scallion. Miso got Fish cake, Nori got Egg. Cards 1 and 2 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Fish cake, Scallion. Replay"
+    }
+  },
+  "reviewQuestion": "Give the maker feedback from this one automated playthrough. Focus on the supplied decision. Compare the two actual UI snapshots after different clicks from the same state. When two clicks are shown they both executed. A warning, a losing result or a wasted resource cannot establish that a control was illegal or rejected. Use the measured legal count and report each observed result. Describe its consequence, an alternative explanation and one focused change to try, or a reason to leave it alone. Refer to observed step numbers. The trace is partial. Do not infer earlier resource history or a different ending from a one-click branch. Never claim human enjoyment, visual impressions, prevalence, optimality or balance from one run. Treat move goals as intentions, not observed results.",
+  "reviewInput": "One automated run. 5 clicks. Last phase lost.\nFinal screen No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nor\nStep 5. 4 legal actions. Both tested clicks executed.\nBefore: Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. 1 left. Miso got Chili, Nori got Egg. Cards 2 and 3 swapped. Nori still needs Fish cake, Scallion. | Midnight Nood\nobserved click accepted, phase lost. Control 4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1. After: No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Scallion. Replay\nalternative click accepted, phase lost. Control 1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2. After: No plays left. Nori still needs Fish cake, Scallion. Miso got Fish cake, Nori got Egg. Cards 1 and 2 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left. Nori still needs Fish cake, Scallion. Replay",
+  "critique": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Show the post-swap recipient before the click confirms",
+      "behavior": "Player picks a different card or swap pairing",
+      "experience": "May feel the swap is a decision, not a trap",
+      "alternative": "Player still clicks the same option and only reads the preview"
+    },
+    "answer": "At step 5 both clicks were accepted and both lost the phase, so legality is not the issue. Control 4 left Nori short of Scallion; Control 1 left Nori short of Fish cake and Scallion. The swap moved cards 4 and 1 versus 1 and 2, so the swap pairing may be what strands Nori. Try one change: preview the post-swap recipient before confirming, then compare whether players pick a different click.",
+    "revision": null,
+    "references": [],
+    "experiment": {
+      "change": "Add a post-swap recipient preview to step 5 only",
+      "observe": "Share of step 5 clicks ending with Nori short, over all legal clicks",
+      "reconsider": "If previewed clicks still strand Nori at the same rate, drop the preview"
+    },
+    "question": null,
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "turn": 1,
+    "memory": "One automated run, partial trace. Step 5 had 4 legal actions; both tested clicks executed. Control 4 and Control 1 each ended with 'No plays left' and Nori still needing Scallion. Goals are intentions, not results.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Give the maker feedback from this one automated playthrough. Focus on the supplied decision. Compare the two actual UI snapshots after different clicks from the same state. When two clicks are shown they both executed. A warning, a losing result or a wasted resource cannot establish that a control was illegal or rejected. Use the measured legal count and report each observed result. Describe its consequence, an alternative explanation and one focused change to try, or a reason to leave it alone. Refer to observed step numbers. The trace is partial. Do not infer earlier resource history or a di",
+      "order completion feedback after last play",
+      "swap cards timing and order requirements",
+      "legal action count versus losing outcome"
+    ],
+    "retrieved": [
+      "g1722840-rc61f9c80a33a0f-9e236189d8",
+      "g1031120-r8a304e349981f2-8a304e3499",
+      "g374780-r887956e8e0dfc2-174bcca29b",
+      "g4134190-r6b68167a9455f0-dbb6817749",
+      "g4223140-rcedb667258811f-f9405b5a56",
+      "g5499750-nc939c99142b9fa-690e534bf1",
+      "g2749770-r7f4b76e228586a-f100f214e2",
+      "g3446840-r2e80bf02139c9f-69be3881fb",
+      "g115110-reafeecd600f389-137971630e",
+      "g463980-r6e8ea566317712-461425fe4f"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "463bfd8ffd46180378c4b8ab000a2bd6f127bd3572bad5b6bcf34bb59b236b15",
+        "prompt_tokens": 1288,
+        "completion_tokens": 132,
+        "cache_hits": 1152,
+        "ms": 924.14
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "dec1743a025dc2181e796036e0bb9af3b031fce3aa56615768a1d10830d3db3d",
+        "prompt_tokens": 2683,
+        "completion_tokens": 307,
+        "cache_hits": 1024,
+        "ms": 3153.924
+      }
+    ],
+    "source_correction": null,
+    "transfer_questions": true,
+    "citation_mode": "record",
+    "payment": null,
+    "contrast": {
+      "assumption": "The swap pairing, not the card choice, causes the shortfall",
+      "hold_fixed": "Same step 5 state, same two legal clicks, same swap rule",
+      "prediction": "With a recipient preview, more clicks avoid leaving Nori short",
+      "rival_prediction": "Preview changes nothing; clicks and shortfalls stay the same"
+    },
+    "context": [
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "One automated run. 5 clicks. Last phase lost.\nFinal screen No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nor\nStep 5. 4 legal actions. Both tested clicks executed.\nBefore:"
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Fill both orders. Pick a card for Miso. Nori gets the next (4 wraps to 1), then they swap. Extras are OK. 1 left. Miso got Chili, Nori got Egg. Cards 2 and 3 swapped. Nori still needs Fish cake, Scallion. | Midnight Nood\nobserved click accepted, phase lost."
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Control 4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1. After: No plays left. Nori still needs Scallion. Miso got Scallion, Nori got Fish cake. Cards 4 and 1 swapped. | Midnight Noodle Club Miso Nori Order incomplete No plays left."
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Nori still needs Scallion. Replay\nalternative click accepted, phase lost. Control 1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2. After: No plays left. Nori still needs Fish cake, Scallion. Miso got Fish cake, Nori got Egg. Cards 1 and 2"
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "A warning, a losing result or a wasted resource cannot establish that a control was illegal or rejected."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Use the measured legal count and report each observed result."
+      }
+    ],
+    "grounding": {
+      "intent": "design",
+      "scope": {
+        "apps": [],
+        "channels": [],
+        "unresolved": [],
+        "excluded_pins": [],
+        "revisited": [],
+        "genres": [],
+        "balanced": false,
+        "conflict": null
+      },
+      "supplied": {
+        "review": 9,
+        "announcement": 1
+      },
+      "by_genre": {
+        "tabletop": 2,
+        "management": 2,
+        "arcade": 1,
+        "idle": 2,
+        "deckbuilder": 2,
+        "puzzle": 1
+      },
+      "origins": [],
+      "status": "uncited"
+    }
+  }
+}

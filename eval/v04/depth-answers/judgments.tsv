@@ -1,0 +1,51 @@
+pair	side	support	grounded	reason
+1	left	direct	0	The reply identifies the missing autosave but adds that progress was lost. The player only reported crashes without automatic saving.
+1	right	none	0	The reply gives no saving detail, and no cited statement supports the descriptions of a tip task or shelf capacity.
+2	left	direct	1	The Coffee Caravan player reported incorrect displays for both reroll prices and the counts of items already owned.
+2	right	none	1	Both accounts concern the expense of rerolling. Neither reports a display error in prices or owned quantities.
+3	left	direct	1	The Wordle player described a shift from easy to challenging as grids grew and found the hints helpful.
+3	right	partial	1	The reply gives a supported reaction to hints. The other player discusses word length across levels without addressing larger boards.
+4	left	direct	1	The player reported moving the object to make clicks register again, which gives the requested action and condition.
+4	right	partial	1	The Early Access player restored mouse input with a keypress. The account leaves open whether the failure involved clicking an object.
+5	left	none	1	The reviews support the cashier's short tenure and daily rehiring. Neither explains a connection between the clerk and lost profit.
+5	right	direct	1	The player blamed the clerk for customers waiting and leaving, and the reply preserves uncertainty about the cause of lost profit.
+6	left	none	0	Neither example describes goals under a fixed play allowance. The reply also rules out both games as the user's mode without evidence of its identity.
+6	right	none	0	The clarification gives no goal count or difficulty progression, and no source supports the claim that no prior recommendation exists.
+7	left	partial	1	The cited player could resume failed stages. The separate report about wrong keys gives no evidence about remaining lives upon resuming.
+7	right	direct	1	The report identifies a failed section as the retry point and qualifies the observation that remaining lives appeared unchanged.
+8	left	direct	1	The player found a single missed note ending a run annoying and repetitive compared with games allowing several misses.
+8	right	none	1	The reply accurately separates two accounts of mistakes ending runs. Neither gives the requested player's reaction to the contrast.
+9	left	direct	1	The Pixel Fixel player had to find two misplaced squares when the colors failed to line up.
+9	right	none	0	The reply gives no search target, and the descriptions of hints, placement feedback and dragging preferences have no cited support.
+10	left	none	1	The cited player discusses missed opportunities during fast turns. The reply correctly identifies the gap about exploration and growth.
+10	right	direct	1	The player liked the old-school mechanic of raising stats by exploring the map, which explains the appeal of combining the two.
+11	left	none	1	The reviewer attributes time pressure to the AI's fast play. The reply correctly leaves the starting condition and opening tactic unresolved.
+11	right	direct	1	The player said both players must move before the clock starts, allowing an opponent to wait without running down the clock.
+12	left	partial	1	The reply describes idle achievements and manual digging from separate players. It gives no overall reaction tied to the amount of mouse use.
+12	right	direct	1	One player found Digseum satisfying despite extensive mouse use and little idle play. The reply attributes the other experiences separately.
+13	left	none	1	The cited player mentions talents that improve layouts without identifying a concrete decision about arranging a production line.
+13	right	direct	1	The reply identifies both placing machines and using conveyors to connect production stages, as the MeowFactory player described.
+14	left	partial	1	The player's frustration with timing out while planning is supported. The reply leaves the specific source of tedium under the 25-second limit unclear.
+14	right	direct	1	The player found repeated attempts to learn a stage before beating the 25-second limit boring, which explains the tedium.
+15	left	direct	1	The Everdell player enjoyed dragging critters to their destinations in the digital interface.
+15	right	none	1	The Early Access player enjoyed watching a slow sloth pass a window. The account supplies no detail about using the interface to move creatures.
+16	left	direct	1	The player lost all downloaded maps after a factory reset. The reply preserves the uncertainty about the release build.
+16	right	none	0	The reply gives no outcome for the downloaded maps, and there are no cited accounts to verify the claims about save or progress resets.
+17	left	direct	1	One player reported that full fish capacity stopped the idle loop and found it no fun to watch. The overnight income report is separately supported.
+17	right	none	1	The accounts support automatic fishing and active input for higher tiers. Neither identifies a stall condition or enjoyment while watching.
+18	left	direct	1	The player observed that the demon tower's listed weaknesses and resistances failed to match the damage types that worked.
+18	right	none	1	The cited example concerns a fire-resistant final boss and offers no test of the listed damage information in the demon tower.
+19	left	direct	1	The player described losing the option to enter custom text when the prank began selecting a random preset name.
+19	right	none	1	The player reported numbers resetting upon renaming a puzzle. The reply accurately identifies the lack of evidence about renaming a rival.
+20	left	none	0	The reply gives no assessment of visibility or spawning. No cited review supports its account of controller, fuel, crash or unlock issues.
+20	right	direct	1	The reply attributes the perceived impossibility of mastery to the player's account of short sight distance and luck-based spawns, with a causal caveat.
+21	left	none	1	The reply correctly limits the diamond charge to unspecified reward buttons. It establishes no price or currency for either requested action.
+21	right	direct	1	The player reported spending diamonds bought with real money both to claim a gift and to speed up time.
+22	left	partial	1	The player reported even high-scoring runs lasting only a few minutes. The reply correctly leaves the wait for the next round unspecified.
+22	right	direct	1	The player reported rounds of about two or three minutes followed immediately by another round. The reply keeps this at the individual level.
+23	left	direct	1	The reply gives the supported form of reversal, turning abilities off again, and describes control customization without claiming a separate undo feature.
+23	right	none	1	The two reviews concern undoing a hand and configuring Steam Deck controls. Neither addresses reversible ability settings or accessibility controls.
+24	left	direct	1	The player found the campaign forgiving enough to take a high-interest loan for a big coaster despite needing to learn tricks.
+24	right	none	1	The cited player describes a brake failure on a maintained coaster. The reply correctly leaves the campaign's financial flexibility unresolved.
+25	left	direct	1	The player described local play as gamepad-only and wanted mouse support when sharing the same machine.
+25	right	none	0	The reply gives neither the input restriction nor a preferred alternative. No cited review supports the specific claims about mini games, cards or AI.

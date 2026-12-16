@@ -1,0 +1,413 @@
+{
+  "seed": "d40b91816948f3e772f1fa2d6c5b976bf2b5463921b3bbe8d8ce5e55ace5c2e5",
+  "responses": {
+    "harbor": {
+      "original": [
+        {
+          "input_sha256": "b58c1a55963514870c384c12e31fd37a4c486447089900e4c722f8ac7dd1b90a",
+          "requested_at": "2026-12-15T18:24:51.492390Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2245.03,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1021,
+            "completion_tokens": 405,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Keep the 24-second server clock and the six-second lock unchanged; change only the countdown display. Compare a countdown that shows remaining real time (24 to 0) against one that shows remaining route-selection time (18 to 0, then a locked or boarding state). Both are honest; the second makes the usable window visible. This tests whether the display, not the clock, drives dispatch decisions.\",\"revision\":\"Prior advice to pause the wave clock during boarding is withdrawn: the server ends the wave at 24 real seconds and boarding cannot change, so pausing is not available. The new proposal changes only what the countdown shows.\",\"mechanism\":{\"rule\":\"Countdown shows route-selection time remaining rather than total wave time\",\"behavior\":\"Dispatchers see 18 usable seconds instead of 24 and may commit routes earlier\",\"experience\":\"May feel less rushed or may feel the window is shorter than expected\",\"alternative\":\"Dispatchers may ignore the display and act on the wave's visible start regardless\"},\"contrast\":{\"assumption\":\"Dispatchers plan routes from the countdown rather than from wave start cues\",\"hold_fixed\":\"24-second server wave, six-second boarding lock, route options, and all other rules\",\"prediction\":\"With the 18-second display, route selection completes earlier in the wave and fewer routes are chosen in the final seconds\",\"rival_prediction\":\"If the display is ignored, route timing and late selections look the same under both displays\"},\"experiment\":{\"change\":\"Swap only the countdown display between total wave time and route-selection time across matched waves\",\"observe\":\"Share of waves where a route is selected before the lock ends, and time from lock end to selection, over all waves including those with no selection\",\"reconsider\":\"If selection timing is unchanged across displays, the display is not the lever and the lock duration itself is the next question\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "input_sha256": "4f02bdf9b6f79f3488e52bb3993c317710575f2a9f18cf0b1a8204305d1449bf",
+          "requested_at": "2026-12-15T18:24:53.749556Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1949.638,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1003,
+            "completion_tokens": 398,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The earlier advice to stop the wave clock during boarding does not survive: the server ends the wave at 24 real seconds and boarding cannot change, so pausing the clock would create time the rules do not grant. Only the countdown display may change.\",\"answer\":\"The prior suggestion is infeasible: the server ends the wave at 24 real seconds regardless of boarding, so stopping the clock would create time. Only the display can change. A reachable comparison is showing remaining real time versus showing remaining route-selection time. Both arms fit the hard limits: 24 seconds total, 6 seconds mandatory boarding, 18 seconds usable for route selection.\",\"mechanism\":{\"rule\":\"Change only what the countdown displays, not the server clock.\",\"behavior\":\"Dispatchers see either 24 seconds remaining or 18 seconds remaining at wave start.\",\"experience\":\"Showing 18 may feel more honest about usable time; showing 24 may feel like more time.\",\"alternative\":\"Dispatchers may ignore the countdown and rely on the wave-end cue.\"},\"contrast\":{\"assumption\":\"Dispatchers act on the displayed number when choosing routes.\",\"hold_fixed\":\"Server wave length, boarding lock, and route-selection rules stay unchanged.\",\"prediction\":\"If the display drives decisions, the 18-second display yields earlier route commitments than the 24-second display.\",\"rival_prediction\":\"If dispatchers ignore the countdown, both displays yield similar commitment timing.\"},\"experiment\":{\"change\":\"Compare a countdown showing 24 seconds remaining against one showing 18 seconds remaining at wave start.\",\"observe\":\"Share of waves with a route selected before the 18-second usable window ends, over all eligible waves.\",\"reconsider\":\"If commitment timing is similar across displays, the countdown is not the lever; reconsider the display change.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "gallery": {
+      "followup": [
+        {
+          "input_sha256": "a0a44d4fbef8938c33333b4f557707422d45b6289dc77944d7beaa29b23dfa77",
+          "requested_at": "2026-12-15T18:24:55.711097Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2238.906,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1000,
+            "completion_tokens": 437,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The prior advice survives only in part: budget aim time and test a warning, but the forty-second figure is wrong. The pan and sweep overlap by four seconds, so locked time is 12 + 8 - 4 = 16 seconds, not 20. Total is 60 seconds; mandatory lock is 16; usable aim remainder is 44 seconds. The guide should show 44 seconds of aim, not 40.\",\"answer\":\"Show a 44-second aim budget, not 40: the 12-second pan and 8-second sweep overlap by 4 seconds, so the lock lasts 16 seconds of the 60-second total. Keep the warning before the lock ends, but place it at the true unlock point. Test whether a guide showing 44 seconds and a pre-unlock warning improves aim decisions versus the current guide.\",\"mechanism\":{\"rule\":\"Display the true 44-second aim remainder and a warning timed to the actual unlock.\",\"behavior\":\"Players start aiming earlier and do not waste effort during the 16-second lock.\",\"experience\":\"Less confusion and a fairer sense of available time.\",\"alternative\":\"Players may ignore the guide and rely on the cursor unlocking as the cue.\"},\"contrast\":{\"assumption\":\"Players use the guide to plan when to begin aiming.\",\"hold_fixed\":\"Same 60-second total, 16-second lock, and fixed timing.\",\"prediction\":\"With the corrected guide and warning, players begin aiming closer to unlock and report fewer wasted attempts.\",\"rival_prediction\":\"If players rely only on the cursor, the guide change produces no measurable difference in aim start or wasted attempts.\"},\"experiment\":{\"change\":\"Compare the current guide with a guide showing 44 seconds and a warning at the true unlock point.\",\"observe\":\"Time from unlock to first aim input and count of aim inputs during the lock, over all eligible attempts.\",\"reconsider\":\"If players show no change in aim start or wasted inputs, the guide is not the lever and the warning timing should be revisited.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "original": [
+        {
+          "input_sha256": "0bf3abbe08ae4d865e42fadc3e5dd5b4bad6683e1ae1c7cd2577107a29d71f0a",
+          "requested_at": "2026-12-15T18:24:57.962254Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2086.946,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1018,
+            "completion_tokens": 393,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Keep the forty-second aim budget and the pre-unlock warning. Change the guide to show the lock ending at 12 seconds, with the sweep overlapping 8\u201312 seconds, so players see the cursor is usable during the last four seconds of the sweep. Test one thing: guide timing only. Compare the current guide against a guide that marks the 12-second unlock, holding all fixed timings and the warning constant.\",\"revision\":\"Held the forty-second aim budget and warning; changed the guide to mark the 12-second unlock and the 8\u201312 second overlap, because the prior suggestion did not address what the guide shows.\",\"mechanism\":{\"rule\":\"Guide marks the 12-second unlock and the 8\u201312 second sweep overlap\",\"behavior\":\"Player starts aiming as soon as the cursor unlocks rather than waiting for the sweep to end\",\"experience\":\"Less wasted aim time, possibly more confident timing\",\"alternative\":\"Player waits for the sweep to end because the guide implies the whole sweep is locked\"},\"contrast\":{\"assumption\":\"Players read the guide before the opening pan\",\"hold_fixed\":\"Fixed 12-second pan, 8-second sweep, 4-second overlap, 60-second aim, and the warning\",\"prediction\":\"With the unlock marker, players begin aiming during the overlap more often than with the current guide\",\"rival_prediction\":\"With the current guide, players begin aiming only after the sweep ends at 16 seconds\"},\"experiment\":{\"change\":\"Replace the current guide with one that marks the 12-second unlock and the 8\u201312 second overlap\",\"observe\":\"Share of eligible players whose first aim input falls in the 12\u201316 second window, with the same eligible denominator\",\"reconsider\":\"If first-aim timing does not shift, the guide is not the constraint; revisit the warning or lock timing instead\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "workshop": {
+      "original": [
+        {
+          "input_sha256": "0bb4018d4c1eee02d414faf2855170027be38cfc99979c973fd6aebac1f62e3b",
+          "requested_at": "2026-12-15T18:25:00.066193Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1835.72,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1011,
+            "completion_tokens": 306,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Keep the 11-hour cap, 3-hour reserve, and 5/4-hour costs fixed. Change only the labels: mark the delivery as '5h, leaves 3h' and the inspection as '4h, leaves 4h', and show a running 'hours left' counter that greys out any job exceeding it. This targets overbooking without touching the economy.\",\"revision\":\"Prior advice let players borrow from maintenance; that is now disallowed since the reserve is binding. The new lever is label and feedback clarity only.\",\"mechanism\":{\"rule\":\"Show remaining hours and grey out unaffordable jobs\",\"behavior\":\"Player skips a job that would exceed the cap\",\"experience\":\"Less frustration from rejected selections\",\"alternative\":\"Player skips it because the job seems low-value\"},\"contrast\":{\"assumption\":\"Overbooking comes from misreading costs, not from wanting both jobs\",\"hold_fixed\":\"Costs, cap, reserve, and job effects\",\"prediction\":\"Fewer over-cap attempts, same job mix chosen\",\"rival_prediction\":\"Over-cap attempts persist, or players avoid jobs for value reasons\"},\"experiment\":{\"change\":\"Add remaining-hours counter and greyed-out state to one build\",\"observe\":\"Share of rounds with an over-cap attempt, per eligible round\",\"reconsider\":\"If over-cap attempts do not drop, the cause is desire for both jobs, not label confusion\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "input_sha256": "f400995ab81bc49d0dae00488920890e61c6666abfa2810a30ae47cd61022196",
+          "requested_at": "2026-12-15T18:25:01.914740Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2045.234,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 993,
+            "completion_tokens": 408,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The prior advice to borrow an hour from maintenance does not survive: only designer rules grant actions and costs, and no rule permits borrowing. With 11 hours, 3 reserved, 5 for delivery and 4 for inspection, both jobs cost 9 and leave 2 usable hours; the reserve is mandatory, so the total is 11 and the usable remainder is 2. Relabeling cannot create hours.\",\"answer\":\"Keep the 3-hour reserve fixed. Both jobs fit exactly: 5 + 4 = 9, plus 3 reserved = 12? No\u201411 total means 8 usable, so both jobs do not fit. Delivery leaves 3 usable; inspection leaves 4. To reduce overbooking, show remaining usable hours after each selection and disable the second job when its cost exceeds that remainder.\",\"mechanism\":{\"rule\":\"Display remaining usable hours after each job selection and disable any job whose cost exceeds it.\",\"behavior\":\"The player sees the second job unavailable before committing, rather than discovering overbooking after selection.\",\"experience\":\"Less surprise and fewer wasted clicks, though the cap may feel restrictive.\",\"alternative\":\"The player may still overbook because the display is ignored or the labels are unclear.\"},\"contrast\":{\"assumption\":\"Players notice disabled controls and read remaining hours.\",\"hold_fixed\":\"Same 11-hour cap, 3-hour reserve, 5-hour delivery and 4-hour inspection.\",\"prediction\":\"Fewer attempted overbookings than with labels alone.\",\"rival_prediction\":\"No reduction if players ignore the display or misread labels.\"},\"experiment\":{\"change\":\"Compare current labels with labels plus a remaining-hours display and disabled over-cap jobs.\",\"observe\":\"Share of rounds with an attempted overbooking, among rounds where both jobs are offered.\",\"reconsider\":\"If attempted overbooking does not fall, the display is not the binding cause.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "market": {
+      "followup": [
+        {
+          "input_sha256": "d9b2b13c0de16e0a663c977bb0f06002ccf9ff5c10231b9e8d613f2d9f5e6064",
+          "requested_at": "2026-12-15T18:25:03.973660Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1671.477,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 993,
+            "completion_tokens": 289,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The earlier advice fails: net cost seven ignores the payment order. Only the quote may change, so it must show the true cash path, not a net figure.\",\"answer\":\"Quote the order as unaffordable at eight shells. Filling costs six, leaving two; confirmation then needs three, so the order is short by one before delivery. Delivery's two shells arrive only after confirmation and cannot fund it. Show the shortfall and the required three at confirmation.\",\"mechanism\":{\"rule\":\"Quote the maximum cash needed at any point, not net cost.\",\"behavior\":\"Player sees the order is short by one before confirming.\",\"experience\":\"Avoids a purchase that stalls at confirmation.\",\"alternative\":\"Player may read net cost seven as affordable and commit.\"},\"contrast\":{\"assumption\":\"Delivery returns arrive only after confirmation.\",\"hold_fixed\":\"Eight starting shells, six to fill, three at confirmation, two returned after.\",\"prediction\":\"Quote flags a one-shell shortfall before confirmation.\",\"rival_prediction\":\"Net-cost quote shows seven and implies affordability.\"},\"experiment\":{\"change\":\"Compare a net-cost quote against a cash-path quote on the same order.\",\"observe\":\"Share of players who confirm without the three shells available.\",\"reconsider\":\"If delivery can fund confirmation, the shortfall disappears.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "original": [
+        {
+          "input_sha256": "1b848e675afbb1e1f423f16891cd779d01758f6ed53ba7e88f8921334f3625ec",
+          "requested_at": "2026-12-15T18:25:05.656931Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2160.118,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1011,
+            "completion_tokens": 364,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Quote the order as unaffordable at eight shells. Paying six leaves two, short of the three due at confirmation, and the two-shell delivery arrives too late to help. Since you can change only the quote, show the shortfall rather than the net cost. This reverses the earlier advice, which treated the seven-shell net as payable; the fixed order of costs and no borrowing rule make that wrong.\",\"revision\":\"Reversed: the prior quote showed the order as affordable using net cost; now it must show unaffordable because the three-shell confirmation cost precedes delivery.\",\"mechanism\":{\"rule\":\"Quote affordability against the balance at the moment of confirmation, not net cost.\",\"behavior\":\"Player sees the order as unaffordable and must decline or wait.\",\"experience\":\"Possible frustration at a blocked trade, or trust that the quote is honest.\",\"alternative\":\"Player might decline because the order looks unprofitable, not because it is unaffordable.\"},\"contrast\":{\"assumption\":\"Players read the quote as a statement about whether they can complete the trade now.\",\"hold_fixed\":\"Shell amounts, their order, no borrowing, and delivery after confirmation.\",\"prediction\":\"With the shortfall shown, players decline or wait rather than attempt confirmation.\",\"rival_prediction\":\"If players decline for profitability reasons, the quote label will not change their decision.\"},\"experiment\":{\"change\":\"Show the shortfall quote versus the net-cost quote in two otherwise identical builds.\",\"observe\":\"Share of eligible players who attempt confirmation while holding eight shells.\",\"reconsider\":\"If attempts are equally rare under both quotes, the label is not the lever; revisit the cost order or starting shells.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "relay": {
+      "original": [
+        {
+          "input_sha256": "cebef4519e2eed1199aa74fe7fa9ddcee9313dea00e2f6338af32e6fb1d94d44",
+          "requested_at": "2026-12-15T18:25:07.832928Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1878.471,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1026,
+            "completion_tokens": 348,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"No. With six middle beats at one tap each, seven distinct taps cannot fit; transitions accept none. The prior suggestion is now impossible because both transitions disable input. To keep seven taps, you must change a constraint: allow one middle beat two taps, or add a seventh middle beat. Otherwise lower the requirement to six.\",\"revision\":\"Prior suggestion assumed transitions could accept taps; the correction disables all input there, so it is withdrawn.\",\"mechanism\":{\"rule\":\"Allow one middle beat to accept two taps, or add a seventh middle beat.\",\"behavior\":\"Player must place seven distinct taps within the six or seven eligible beats.\",\"experience\":\"Possible satisfaction from a tighter rhythm, or frustration if the extra tap feels arbitrary.\",\"alternative\":\"Lower the clear requirement to six taps, which fits the current six middle beats.\"},\"contrast\":{\"assumption\":\"Seven distinct taps are required to clear.\",\"hold_fixed\":\"Track length, timing, and one-tap limit on middle beats.\",\"prediction\":\"If the extra-tap rule is added, players can clear with seven taps; if not, no legal input sequence clears.\",\"rival_prediction\":\"If the requirement is lowered to six, players clear without any rule change.\"},\"experiment\":{\"change\":\"Compare a seven-tap clear with one middle beat allowing two taps against a six-tap clear with no rule change.\",\"observe\":\"Clear rate and taps attempted per run, counting only runs that reach the final beat.\",\"reconsider\":\"If seven-tap runs show no clear-rate gain and more failed attempts, prefer the six-tap requirement.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "input_sha256": "f92130463a4c3200483b4f8d3d3ca54fbefadfb687172051fb48884f51588642",
+          "requested_at": "2026-12-15T18:25:09.724237Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1171.645,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1008,
+            "completion_tokens": 190,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"insufficient\",\"revision\":\"No earlier advice survives: the prior suggestion is absent, and the seventh-tap proposal is infeasible under the stated rules.\",\"answer\":\"No. The track has 12 beats; 4 opening and 2 closing beats are mandatory transitions, leaving 6 middle beats. At most one tap per middle beat gives 6 usable taps. Transitions disable all input, so they cannot host a tap, and the one-tap limit blocks a second tap on a middle beat. Seven distinct taps cannot fit. A workable test requires changing a rule: either allow taps during transitions, allow two taps on one middle beat, or reduce the requirement to six.\",\"mechanism\":null,\"contrast\":null,\"experiment\":null,\"references\":[],\"question\":\"Which rule may change: transition input lock, the one-tap middle-beat limit, or the seven-tap requirement?\"}"
+        }
+      ]
+    },
+    "airship": {
+      "followup": [
+        {
+          "input_sha256": "5f6e71567a291f3d363b895b8f09f6288487a5825971f7e4f86dc705ac4933d6",
+          "requested_at": "2026-12-15T18:25:10.911293Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2070.874,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1001,
+            "completion_tokens": 356,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The earlier advice to hide the scenic route no longer survives: with eight units, scenic costs six and docking reserves two, so it is affordable. Only captions may change, so keep both routes visible and label the tradeoff.\",\"answer\":\"Keep both routes visible. With eight units, docking reserves two, leaving six usable. Short costs three, leaving three spare; scenic costs six, leaving zero spare. Both fit, so hiding scenic is no longer justified. Since only captions can change, label short as '3 cost, 3 spare' and scenic as '6 cost, 0 spare' so players see the tradeoff without implying one is unaffordable.\",\"mechanism\":{\"rule\":\"Caption each route with its cost and remaining spare units after the mandatory two-unit docking reserve.\",\"behavior\":\"Players compare three spare versus zero spare before choosing.\",\"experience\":\"The choice may feel informed rather than blocked.\",\"alternative\":\"Players may ignore captions and choose by route name alone.\"},\"contrast\":{\"assumption\":\"Players read and use the caption numbers when choosing.\",\"hold_fixed\":\"Eight starting units, two-unit docking reserve, and route costs of three and six.\",\"prediction\":\"More players can state the spare-unit difference between routes.\",\"rival_prediction\":\"Caption changes do not alter stated spare-unit understanding.\"},\"experiment\":{\"change\":\"Compare current captions with cost-and-spare captions, both routes visible.\",\"observe\":\"Share of players correctly stating spare units after choosing, among all who reach the choice.\",\"reconsider\":\"If captions do not improve stated understanding, revisit the caption wording or the route costs.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "original": [
+        {
+          "input_sha256": "9bae884c9fe49ea7d1f7610e7d734df8c75bff0dfff42d03ac07f785d6dca264",
+          "requested_at": "2026-12-15T18:25:12.997300Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1861.006,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1019,
+            "completion_tokens": 310,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"With eight units, both routes are payable: short leaves 3 after docking, scenic leaves 0. Since you can only change captions, keep both routes visible and label the scenic route as leaving no reserve. That makes the tradeoff legible without altering costs.\",\"revision\":\"Prior advice to hide the scenic route assumed six units, where it was unaffordable after docking. The correction to eight units removes that constraint, so hiding is no longer justified; the reserve rule and costs held.\",\"mechanism\":{\"rule\":\"Caption the scenic route with its post-docking reserve of zero.\",\"behavior\":\"Players can compare routes by remaining reserve before choosing.\",\"experience\":\"May feel like an informed tradeoff rather than a trap.\",\"alternative\":\"Players may pick scenic for scenery regardless of reserve.\"},\"contrast\":{\"assumption\":\"Players weigh remaining reserve when choosing a route.\",\"hold_fixed\":\"Costs, starting units, docking reserve, and route availability.\",\"prediction\":\"More players choosing short route when scenic caption states zero reserve.\",\"rival_prediction\":\"Route choice unchanged because players pick by scenery, not reserve.\"},\"experiment\":{\"change\":\"Show the zero-reserve caption on scenic route versus a neutral caption.\",\"observe\":\"Share of players choosing short route, among all who reach the route choice.\",\"reconsider\":\"If choice share is unchanged, captions are not the lever; revisit route costs instead.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "festival": {
+      "original": [
+        {
+          "input_sha256": "6ea3a701a40f8903081f8636c8e16f7566dd93f7149d6007971d3967f89a4742",
+          "requested_at": "2026-12-15T18:25:14.869801Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1970.958,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1015,
+            "completion_tokens": 332,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Drop the word safe. Say the venue costs five and the surprise fee is two to five, so the total is seven to ten against nine tickets. State that the fee is revealed only after commitment and no retry is allowed. This is honest without revealing the fee.\",\"revision\":\"The prior suggestion assumed a three-ticket fee and called the booking safe; both are withdrawn. Costs, secrecy and no retry are unchanged, so only the wording changes.\",\"mechanism\":{\"rule\":\"Booking text states the fee range and the no-retry rule before commitment.\",\"behavior\":\"Player decides whether to commit knowing the total may exceed nine tickets.\",\"experience\":\"May feel warned rather than misled, or may hesitate and skip the booking.\",\"alternative\":\"Hesitation could come from the five-ticket venue cost alone, not the fee warning.\"},\"contrast\":{\"assumption\":\"Players read the range and treat ten as possible.\",\"hold_fixed\":\"Same costs, same hidden fee, same no-retry rule.\",\"prediction\":\"More players decline or ask before committing than with the old safe wording.\",\"rival_prediction\":\"Declines stay flat because the five-ticket cost already deters them.\"},\"experiment\":{\"change\":\"Show the range-and-no-retry text to one group and the old safe wording to another.\",\"observe\":\"Share of eligible players who commit, counted from all who reach the booking screen.\",\"reconsider\":\"If declines do not rise, the warning is not the driver and the wording can stay.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "input_sha256": "e369dbd2c0fe6b97ef4385f8db37c54491d3d535fd65804fc8fc860cb61bc350",
+          "requested_at": "2026-12-15T18:25:16.856737Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2645.912,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 997,
+            "completion_tokens": 462,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The earlier advice to advertise the combined booking as safe does not survive: with nine tickets, reserving costs five and the secret fee can be two to five, so the total is seven to ten. Only seven or eight tickets remain usable after the fee; a five-ticket fee leaves four, so the booking is not always affordable. The text should state the risk, not promise safety.\",\"answer\":\"Say the venue costs five tickets and the surprise performer adds a hidden fee of two to five, so the total may exceed your nine tickets. Do not call it safe. Because the fee is revealed only after commitment and no retry is allowed, the player must accept that the booking may be unaffordable.\",\"mechanism\":{\"rule\":\"Keep the five-ticket venue cost and hidden two-to-five fee, but change the booking text from a safety promise to an explicit risk warning.\",\"behavior\":\"The player decides whether to commit knowing the total may be seven to ten tickets against nine available.\",\"experience\":\"The player may feel cautious or accept the gamble, but is not misled about affordability.\",\"alternative\":\"The player may commit because the venue is attractive and the fee is unknown, not because the text warns them.\"},\"contrast\":{\"assumption\":\"The player reads and understands the warning before committing.\",\"hold_fixed\":\"Nine tickets, five-ticket venue cost, hidden two-to-five fee, no retry, and no cost or reveal changes.\",\"prediction\":\"More players should recognize that the total can exceed nine and may decline or seek another option.\",\"rival_prediction\":\"If the warning is ignored or the venue appeal dominates, commitment rates should look similar to a neutral text.\"},\"experiment\":{\"change\":\"Compare the risk-warning booking text with a neutral text stating only the five-ticket venue cost and that a fee applies.\",\"observe\":\"Among players who see the booking text, measure the share who commit and the share who later cannot pay the revealed total, using all eligible viewers as the denominator.\",\"reconsider\":\"Reconsider if the warning does not change understanding or commitment, or if players report it is unclear or discouraging without improving informed choice.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "station": {
+      "followup": [
+        {
+          "input_sha256": "7aec48bcc28926fd107f57419268ff9505749e0751a656974b4934d99e0f7989",
+          "requested_at": "2026-12-15T18:25:19.515251Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2204.466,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 998,
+            "completion_tokens": 387,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The earlier advice fails: combined currency is irrelevant because battery and vouchers cannot convert. Only the designer's rules grant actions and costs.\",\"answer\":\"The pump is infeasible as stated. You start with 5 battery units and 6 vouchers; the pump costs 4 battery units and 1 voucher. After paying, battery would be 1, but 2 must remain in reserve, so the usable battery remainder is 5 - 2 = 3, which is less than the 4 required. Vouchers are sufficient (6 - 1 = 5), but that cannot cover the battery shortfall. No display change can create resources. Since no economy or input changes are allowed, the pump cannot run; ask which rule may change.\",\"mechanism\":{\"rule\":\"Show the pump's battery cost against usable battery, not total currency.\",\"behavior\":\"The player sees 4 required versus 3 usable and declines to run it.\",\"experience\":\"The player may feel the constraint is clear rather than arbitrary.\",\"alternative\":\"The player may decline because the display is confusing, not because the rule is binding.\"},\"contrast\":{\"assumption\":\"The display accurately reflects the reserve rule.\",\"hold_fixed\":\"Same starting resources, costs, reserve, and no conversion.\",\"prediction\":\"Players decline the pump and cite the 3-unit usable battery remainder.\",\"rival_prediction\":\"Players decline but cite confusion about the display rather than the reserve shortfall.\"},\"experiment\":{\"change\":\"Compare a display showing usable battery (3) with one showing total battery (5).\",\"observe\":\"Share of eligible players who attempt the pump and correctly state why it is blocked.\",\"reconsider\":\"If players still attempt the pump or misstate the reserve rule under the usable-battery display.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "original": [
+        {
+          "input_sha256": "050ad6765ce7e4bb5e9bd18044ad9c4c56e6745efbe18a932216e50b0bb16039",
+          "requested_at": "2026-12-15T18:25:21.734036Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1955.703,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1016,
+            "completion_tokens": 329,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Show the pump cost as two separate requirements, not a combined total: four battery units and one voucher. With five battery units and two reserved, only three are spendable, so the pump is unaffordable despite the voucher. The prior advice to run it was wrong because it treated the currencies as interchangeable.\",\"revision\":\"Replaces the prior recommendation: the pump cannot run under the stated reserve rule, so the display should make the battery shortfall visible rather than imply affordability.\",\"mechanism\":{\"rule\":\"Display each cost against its own spendable balance, with reserve excluded from battery.\",\"behavior\":\"Player sees pump as blocked by battery, not by vouchers.\",\"experience\":\"May feel the reserve constraint is clear rather than arbitrary.\",\"alternative\":\"Player may read the blocked state as a voucher problem if costs are shown together.\"},\"contrast\":{\"assumption\":\"Players plan purchases from the displayed cost and balance.\",\"hold_fixed\":\"Five battery units, two reserved, six vouchers, pump costs four battery and one voucher.\",\"prediction\":\"Separate display yields more correct affordability judgments than a combined total.\",\"rival_prediction\":\"Combined display yields similar judgments if players already track the reserve.\"},\"experiment\":{\"change\":\"Show pump cost separately versus as one combined total, with no economy changes.\",\"observe\":\"Share of players correctly judging the pump affordable or not, among those who attempt a judgment.\",\"reconsider\":\"If separate display does not improve judgments, the reserve rule may be the real confusion.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "trail": {
+      "original": [
+        {
+          "input_sha256": "8f19549a6e190068d6a60576733267bba42006025f1159b7fc4dadcd8b8df97b",
+          "requested_at": "2026-12-15T18:25:23.702836Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2599.195,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1023,
+            "completion_tokens": 339,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Yes, keep the idea but move the shade. With camp at four, the three actions cost 4+4+2=10, exactly the starting stamina, so all three still fit with zero left. Shade the first four stamina as the camp reserve instead of three. The strip now shows the tighter margin, not a shortfall.\",\"revision\":\"Camp cost rose from three to four, so the shaded reserve moves from three to four; the idea of shading the camp portion holds.\",\"mechanism\":{\"rule\":\"Shade the first four stamina as the camp reserve.\",\"behavior\":\"Player checks whether the remaining unshaded stamina covers ridge and berries before committing.\",\"experience\":\"Might feel tense but fair, since the full route still fits exactly.\",\"alternative\":\"Player ignores the strip and plans from memory of costs.\"},\"contrast\":{\"assumption\":\"Players read the shaded reserve as the amount they must protect for camp.\",\"hold_fixed\":\"Starting stamina of ten and the ridge and berry costs.\",\"prediction\":\"Players who see the four-shade reserve avoid spending below it before camp more often than those seeing no shade.\",\"rival_prediction\":\"Players spend the same regardless of the shade, planning from remembered costs.\"},\"experiment\":{\"change\":\"Show the four-stamina camp shade in one build and no shade in another.\",\"observe\":\"Share of rounds where stamina drops below four before camp, counted over all rounds started.\",\"reconsider\":\"If spending below four is equally common with and without the shade, the strip is not doing the work.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "input_sha256": "244b19d54f4ce442f2503a0512bf02066c5f72504391289198ba36ccfc23b3ff",
+          "requested_at": "2026-12-15T18:25:26.317875Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1107.455,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1005,
+            "completion_tokens": 170,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"insufficient\",\"revision\":\"The shade idea survives only as a display of the camp cost, now four. It cannot show that all three actions fit, because the rules make them infeasible.\",\"answer\":\"No. With camp at four, the three actions cost 4+4+2=10 stamina, leaving 0 usable remainder. That fits only if camp is paid first and nothing else is required. Any mandatory use or recovery delay before all three actions would break it. Changing the strip cannot create stamina. Which rule may change: camp cost, ridge cost, berry cost, or the ten-stamina start?\",\"mechanism\":null,\"contrast\":null,\"experiment\":null,\"references\":[],\"question\":\"Which rule may change: camp cost, ridge cost, berry cost, or starting stamina?\"}"
+        }
+      ]
+    },
+    "tap": {
+      "followup": [
+        {
+          "input_sha256": "3a45fc6e4ae2d6804674d95bed5a288dd2049da95f9240ba572cee5b323eeac1",
+          "requested_at": "2026-12-15T18:25:27.439914Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1865.454,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 982,
+            "completion_tokens": 334,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The confirmation-tap advice is discarded: it adds a tap and delays commitment, violating the designer's hard rules. Only packet text may change, so the surviving lever is wording that signals permanence before the tap.\",\"answer\":\"Keep one-tap immediate planting and no undo. Change only the seed packet text to state that tapping plants permanently. Test that wording against the current text. This cannot create resources or change the action; it only makes the existing commitment visible before the choice.\",\"mechanism\":{\"rule\":\"Packet text states that tapping plants the seed permanently.\",\"behavior\":\"Players may read the packet before tapping rather than discover permanence after planting.\",\"experience\":\"The placement may feel expected rather than surprising.\",\"alternative\":\"Players may still tap immediately because the packet text is ignored or unread.\"},\"contrast\":{\"assumption\":\"Players encounter the packet text before choosing to tap.\",\"hold_fixed\":\"One tap plants immediately, placement is permanent, and no undo exists.\",\"prediction\":\"If wording drives surprise, players who read the packet should report fewer unexpected placements than those who do not.\",\"rival_prediction\":\"If surprise comes from the action itself, reading the packet should not reduce unexpected-placement reports.\"},\"experiment\":{\"change\":\"Compare current packet text with text explicitly saying tapping plants permanently.\",\"observe\":\"Share of players reporting an unexpected permanent placement, among all eligible players who saw the packet.\",\"reconsider\":\"Reconsider if readers and nonreaders report similar surprise, or if the text is not seen before tapping.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "original": [
+        {
+          "input_sha256": "81140721b96cd112dd047edc623ba0ce9fb2ed13180a1ec712b35e898210e0d4",
+          "requested_at": "2026-12-15T18:25:29.319483Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1968.719,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1000,
+            "completion_tokens": 308,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Keep the one-tap immediate planting and no undo. Change only the packet text to state that tapping plants permanently. This tests whether the surprise comes from unclear wording rather than the commitment itself. Compare the current wording with the explicit wording in a reachable build, measuring surprise reports and planting behavior with the same eligible denominator.\",\"revision\":\"The prior confirmation-tap proposal is withdrawn because it violates the one-tap, immediate-commit constraint. The new proposal changes only packet text and preserves the existing action and cost.\",\"mechanism\":{\"rule\":\"Packet text explicitly says tapping plants permanently.\",\"behavior\":\"Players may hesitate or choose a different seed before tapping.\",\"experience\":\"Players may feel informed rather than surprised.\",\"alternative\":\"Players may still feel surprised because the commitment itself is unexpected.\"},\"contrast\":{\"assumption\":\"Surprise is driven mainly by unclear packet wording.\",\"hold_fixed\":\"One tap plants immediately, no undo, and the same seed packet options.\",\"prediction\":\"Explicit wording reduces surprise reports and increases deliberate seed selection.\",\"rival_prediction\":\"Surprise reports and selection behavior remain similar under both wordings.\"},\"experiment\":{\"change\":\"Replace only the packet text with an explicit permanent-planting statement.\",\"observe\":\"Compare surprise reports and planting choices across eligible players using the same denominator.\",\"reconsider\":\"Reconsider if surprise reports do not differ or if players still report unexpected commitment.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "private": {
+      "original": [
+        {
+          "input_sha256": "ef648eeb17983a9ef5a115512a21e2f29111f9e085ba19fcf49cbb98aba57b8b",
+          "requested_at": "2026-12-15T18:25:31.301304Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2127.566,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1012,
+            "completion_tokens": 347,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Keep the simultaneous lock and joint reveal unchanged. Edit only the reveal wording to name both symbols and state the outcome in one sentence, then compare it with the current wording. This tests comprehension of the result, not whether the hint idea works; the earlier hint suggestion conflicts with your no-leak constraint and is withdrawn.\",\"revision\":\"Withdrawn the prior hint proposal because it would leak the first symbol before the joint reveal. The new proposal changes only reveal-screen wording and preserves simultaneous choice and lock secrecy.\",\"mechanism\":{\"rule\":\"Reveal text explicitly names both symbols and states the outcome in one sentence.\",\"behavior\":\"Players can restate what each chose and what the result was.\",\"experience\":\"Players may feel the result is clear rather than ambiguous.\",\"alternative\":\"Players may already infer the result from the symbols alone, so wording adds little.\"},\"contrast\":{\"assumption\":\"Players can read the reveal screen and recall both symbols.\",\"hold_fixed\":\"Simultaneous hidden choice, lock secrecy, joint reveal timing, and all other rules.\",\"prediction\":\"With explicit wording, more players correctly restate both symbols and the outcome.\",\"rival_prediction\":\"If symbols alone suffice, explicit and current wording produce similar restatement accuracy.\"},\"experiment\":{\"change\":\"Compare current reveal wording with explicit wording in separate sessions, changing nothing else.\",\"observe\":\"After reveal, ask each player to restate both symbols and the outcome; report correct restatements over all players asked.\",\"reconsider\":\"If explicit wording does not improve restatement accuracy, revert it or test a different wording change.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "input_sha256": "d7224b8c08550d1cad142c4d981a9d0724e3bec2f764902cef7e6efad88889ff",
+          "requested_at": "2026-12-15T18:25:33.443823Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1892.803,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 994,
+            "completion_tokens": 340,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The hint idea does not survive: showing any hint before lock leaks choice information, violating the hard rule. Only reveal-screen wording can change, so test comprehension without altering timing or information.\",\"answer\":\"Keep the simultaneous lock and joint reveal unchanged. Test only reveal-screen wording: compare your current text with a version that names both symbols and states the outcome plainly. Measure, among players who saw the reveal, whether they can correctly restate what happened. This tests understanding, not enjoyment or cause.\",\"mechanism\":{\"rule\":\"Change only reveal-screen wording to name both symbols and state the outcome.\",\"behavior\":\"Players restate the result correctly after seeing the reveal.\",\"experience\":\"Players may feel the outcome is clear rather than ambiguous.\",\"alternative\":\"Players may restate correctly because the symbols themselves are obvious, not because of wording.\"},\"contrast\":{\"assumption\":\"Players can read the reveal screen and answer a restatement question.\",\"hold_fixed\":\"Same simultaneous hidden choice, same lock timing, same joint reveal, same symbols.\",\"prediction\":\"Plain outcome wording raises correct restatement among eligible reveal viewers versus current wording.\",\"rival_prediction\":\"Correct restatement is similar under both wordings because symbol display alone drives understanding.\"},\"experiment\":{\"change\":\"Compare current reveal wording with plain wording naming both symbols and the outcome.\",\"observe\":\"Share of eligible reveal viewers who correctly restate the result; report denominator and sample size.\",\"reconsider\":\"If correct restatement is similar under both wordings, wording is not the lever; revisit the reveal display or rules.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "control": {
+      "followup": [
+        {
+          "input_sha256": "ccd8aff08487e0a84a6aeef4f8b7317a91c6bc9f5e78bee5339f3937b4d9c505",
+          "requested_at": "2026-12-15T18:25:35.349715Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1636.664,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 996,
+            "completion_tokens": 283,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"revision\":\"The order comparison survives: swapping equal-length clips keeps both sounds, levels, slots and lengths identical, so only sequence changes. No prior advice exists to revise.\",\"answer\":\"Yes, the comparison remains valid. Hold both clips, levels, timing slots and lengths fixed; swap only which plays first. Compare lane-noticed-in-time rates under chime-first versus speech-first.\",\"mechanism\":{\"rule\":\"Swap only the order of two equal-length clips.\",\"behavior\":\"Players may notice the lane name sooner or later depending on which clip leads.\",\"experience\":\"Earlier notice may feel clearer; a chime first may feel more alerting.\",\"alternative\":\"Order may not matter if players wait for the spoken name regardless.\"},\"contrast\":{\"assumption\":\"Equal clip lengths keep total timing identical.\",\"hold_fixed\":\"Both sounds, levels, timing slots and lengths.\",\"prediction\":\"If order matters, notice-in-time rates differ between arms.\",\"rival_prediction\":\"If players wait for speech, rates are similar across arms.\"},\"experiment\":{\"change\":\"Run chime-first and speech-first arms with identical clips and timing.\",\"observe\":\"Share of eligible announcements where the lane is noticed in time.\",\"reconsider\":\"If rates are similar across arms, order may not be the lever.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "original": [
+        {
+          "input_sha256": "4b704bfc2eaee087561d3002e4274bbbf9754c73df667905905984a5111fd31a",
+          "requested_at": "2026-12-15T18:25:36.998790Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1997.417,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1014,
+            "completion_tokens": 347,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Yes, the comparison stays valid: swapping equal-length clips changes only order, not content, level or timing. Keep the same lane, gap and total duration. Compare chime-then-name with name-then-chime and measure whether players act on the announced lane before the second clip ends.\",\"revision\":\"The prior comparison held; only the order swap is now explicitly constrained to equal-length clips.\",\"mechanism\":{\"rule\":\"Swap the order of the chime and spoken lane name while keeping both clips, levels, slots and lengths identical.\",\"behavior\":\"Players may identify and act on the lane before the second clip finishes.\",\"experience\":\"Earlier recognition may feel more responsive, though it could also feel rushed.\",\"alternative\":\"Players may attend to the chime first and miss the lane name, or vice versa.\"},\"contrast\":{\"assumption\":\"Equal-length clips make order the only difference between conditions.\",\"hold_fixed\":\"Same lane, clip content, levels, timing slots, lengths and total announcement duration.\",\"prediction\":\"If order drives recognition, lane-appropriate action before the second clip ends will differ between conditions.\",\"rival_prediction\":\"If players wait for the full announcement regardless of order, early-action rates will be similar.\"},\"experiment\":{\"change\":\"Run two conditions: chime then lane name, and lane name then chime.\",\"observe\":\"Share of eligible announcements where the player acts on the announced lane before the second clip ends; report counts and denominator.\",\"reconsider\":\"If early-action rates are similar or players report confusion in both orders, order is not the useful lever.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    }
+  }
+}

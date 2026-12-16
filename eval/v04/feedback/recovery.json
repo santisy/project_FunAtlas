@@ -1,0 +1,90 @@
+{
+  "status": "found",
+  "checked": 36,
+  "rows": [
+    {
+      "step": 5,
+      "played": "greens",
+      "alternatives": [
+        "fish",
+        "egg",
+        "chili"
+      ],
+      "losses": 3,
+      "checked": 3
+    },
+    {
+      "step": 4,
+      "played": "chili",
+      "alternatives": [
+        "fish",
+        "egg",
+        "greens"
+      ],
+      "losses": 12,
+      "checked": 15
+    },
+    {
+      "step": 3,
+      "played": "egg",
+      "alternatives": [
+        "fish",
+        "chili",
+        "greens"
+      ],
+      "losses": 2,
+      "checked": 18
+    }
+  ],
+  "seed": 733,
+  "sha256": "66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f",
+  "traceHash": "665d95d7697812fd1963871ca04b366d16f5bcda803ed9eb5b715d2daa69ef95",
+  "step": 3,
+  "solution": [
+    "egg",
+    "greens",
+    "fish",
+    "egg",
+    "chili"
+  ],
+  "endDigest": "6b3413689bf67f58358f1fdf75c334024f156061e0c04f982362640594557dbc",
+  "moves": [
+    {
+      "step": 1,
+      "action": "egg",
+      "label": "1. Give Egg to Miso and Fish cake to Nori, then swap cards 1 and 2.",
+      "before": "2320e00fd1af502eaf89e7f75eb5ebed82c5f17090eb1e1bac361029b1d85f8c",
+      "after": "84a0cb3d067fc7ab4a265b817b04455feaf35ea150407ca120ff3be152fb4e30"
+    },
+    {
+      "step": 2,
+      "action": "greens",
+      "label": "3. Give Scallion to Miso and Chili to Nori, then swap cards 3 and 4.",
+      "before": "84a0cb3d067fc7ab4a265b817b04455feaf35ea150407ca120ff3be152fb4e30",
+      "after": "2700f69ba7b60a20f9dcc62eb80f4e7b788f945cce3cef24f3491ae18025fcb2"
+    },
+    {
+      "step": 3,
+      "action": "fish",
+      "label": "1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.",
+      "before": "2700f69ba7b60a20f9dcc62eb80f4e7b788f945cce3cef24f3491ae18025fcb2",
+      "after": "1553d527b12891ef93a1f605a51653abb6d891935524bf3f6ddff893ed58a837"
+    },
+    {
+      "step": 4,
+      "action": "egg",
+      "label": "1. Give Egg to Miso and Fish cake to Nori, then swap cards 1 and 2.",
+      "before": "1553d527b12891ef93a1f605a51653abb6d891935524bf3f6ddff893ed58a837",
+      "after": "81169a4669f9a47786a9f4ad701dc11868adcf2a4c281af43c82973a72377952"
+    },
+    {
+      "step": 5,
+      "action": "chili",
+      "label": "3. Give Chili to Miso and Scallion to Nori, then swap cards 3 and 4.",
+      "before": "81169a4669f9a47786a9f4ad701dc11868adcf2a4c281af43c82973a72377952",
+      "after": "6b3413689bf67f58358f1fdf75c334024f156061e0c04f982362640594557dbc"
+    }
+  ],
+  "clicks": 5,
+  "outcome": "won"
+}

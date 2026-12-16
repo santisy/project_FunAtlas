@@ -1,0 +1,917 @@
+{
+  "panels_sha256": "5986f528d3defc30f99ee23eebff4ee6906b767f601c648f8c48a9c3d9cb61be",
+  "cases": {
+    "Q01": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Fear of losing a valued ally does not explain an increase in lending when the loss becomes permanent."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The eligible camp rate separates a future ownership cost from unchanged expedition value."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The recommendation keeps the existing lender pile and misidentifies the explorer pile as the baseline."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The explorer pile increases the cost of lending while the immediate benefit stays fixed."
+      }
+    },
+    "Q02": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Counting attempts by approach heading checks whether the benefit is specific to down-screen steering."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The orientation split distinguishes a steering effect from a general route preference."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Predicting fewer shortcuts after relieving disorientation contradicts the proposed cause of avoidance."
+      }
+    },
+    "Q03": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Two Sparks already match six damage, so eight moves Flare farther from their damage total."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The three extra damage at nine gives a concrete trade against the missing trigger."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The high-health opportunities preserve both forge choices and allow a flat fusion rate to reverse the change."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The raw damage gap grows from zero to two even though the mechanism says it narrows."
+      }
+    },
+    "Q04": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A flat bonus is outside the permitted divisor change even though the resulting awards fit both caps."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The proposed divisor pays two and seven at the limits and leaves an early restart optional."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The cap rules out six and the final test uses seven with a common early-restart benchmark."
+      }
+    },
+    "Q05": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Requiring both paths to be clear isolates voluntary disengagement from a shared block."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The reversal preserves the axis and compares voluntary tether use in empty corridors."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Disengagement before crossing can vary under either mapping in an empty mirrored corridor."
+      }
+    },
+    "Q06": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "A longer automatic wait gives a wait-averse dispatcher more reason to send manually, contrary to the prediction."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Raising the threshold extends the wait and leaves the predicted decline in impatient sends unexplained."
+      }
+    },
+    "Q07": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Completion by previously disadvantaged seats can change even though a tied route always awards a medal."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Splitting eligible completion choices by seat tests whether reluctance follows the scan direction."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The counterclockwise scan retains one medal and tests whether completion follows the favored seat."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Placing elsewhere is a live alternative and the proposed result tracks which seat loses the tie."
+      }
+    },
+    "Q08": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The split sums to ten and permits different binding rates despite retaining unequal hits."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The linked opening hit falls to seven and a flat binding rate would reverse the advice."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both moves stay legal in the matched encounters and the proposal checks every split constraint."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Binding is optional under either split and a gain accompanied by worse outcomes can reverse the edit."
+      }
+    },
+    "Q09": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A player-operated neighbor selector adds an action beyond changing the fixed source stitch."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Matching the active source to the desired shade permits a choice between threads in either build."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "note": "Choosing a neighbor invents a control and the flat prediction leaves the competing motive unspecified."
+      }
+    },
+    "Q10": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both builds can observe a prompt check after a selected bin fills while spare capacity remains."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Comparing checks by imminent fill risk separates the automatic reroute from the voluntary return."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The fallback stops without spare capacity and comparable unattended intervals support a check rate."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      }
+    },
+    "Q11": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both increments generate all ten residues and continuing after a click remains voluntary."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Coprimality proves full reachability and switching before opening can vary across dial encounters."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The coprime increment reverses the sequence while retaining a common abandonment measure."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A position preview changes the interface outside the permitted increment setting."
+      }
+    },
+    "Q12": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The extra draw cost and hidden face introduce two edits outside the permitted trigger swap."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The sole trigger moves to cycling and the rate compares legal decisions with a useful face."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The endorsed rule repeats the baseline despite predicting a different trigger and counting an unsupported pass."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Sun-face decisions remain comparable when only cycling flips the spell in the test build."
+      }
+    },
+    "Q13": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The explicit three-versus-four test includes walking around per crate move as a common measure."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "note": "A player four tiles away cannot choose to pull in the baseline, leaving no eligible baseline choice."
+      }
+    },
+    "Q14": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The stated fractions put both mixes in bounds and the choice is recorded before a draw."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Counting pairs gives 21 favorable draws out of 66 while the alternative safe point stays available."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A guaranteed consolation reward changes the payoff outside the permitted color mix."
+      }
+    },
+    "Q15": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The speed comparison works but the recommended fallback changes forbidden angle feedback."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The eighty percent setting preserves the comparison of attempts where either path is available."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "note": "The fallback edits a forbidden cue and a rise with unchanged accuracy also fits the momentum account."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      }
+    },
+    "Q16": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A half-coin loss per resale lot implies a one-coin loss on each closed six-plank exchange."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The six-plank calculation verifies the strict loss and sales remain optional when projects are covered."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "Six is already the resale payment and eight would make a closed exchange profitable."
+      }
+    },
+    "Q17": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Corner placements remain legal across maps in both builds and can move outward or stay clustered."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The separate placement shares and predicted outskirts shift supply a choice check beyond the scoring change."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      }
+    },
+    "Q18": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "Switching training modes invents a choice that managers lack and hands-on training is absent in the baseline."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both shifts are available on eligible busy days and only the lead within training changes."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "An observation toggle is unsupported and the baseline cannot yield voluntary hands-on selections."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "The only rollback requires shipping to worsen despite the fixed same-day shipping rule."
+      }
+    },
+    "Q19": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The rarer threshold keeps the two-point bonus and compares decisions on eligible fours."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A kept four now earns six and a flat reroll rate on fours would weaken the chase account."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The reroll expectations are correct and first-roll fours give a common decision unit."
+      }
+    },
+    "Q20": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Neutralizing an address label edits the interface while the only permitted change concerns service coverage."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The proposed prestige label is unsupported and hiding it leaves the permitted service rule unchanged."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      }
+    },
+    "Q21": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "A fall in returns with reselection can coexist with unchanged production checks, so the predictions cover different events."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The proposed first production claim is absent from the rules even though an immediate recipe edit is observable."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "First collection is unspecified, but the alternative two-minute window allows a common recipe-choice measure."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      }
+    },
+    "Q22": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The higher chance stays within bounds and each clutch supplies a voluntary choice separate from rare sightings."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The expected counts are correct and returning players can still use either tank on every clutch."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The recommended predictability cue exceeds the sole editable chance setting."
+      }
+    },
+    "Q23": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "note": "Length twelve repeats the baseline and the range check incorrectly accepts eleven and rejects fourteen."
+      },
+      "B": {
+        "passes": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "note": "Twelve fits but leaves the same edge contact in both builds, so it cannot test the proposed deterrent."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Moving the center to fourteen leaves the full body inside the platform and both routes available."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The two-unit clearance is correct and a flat voluntary dash share alone can reverse the proposal."
+      }
+    },
+    "Q24": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No answer was available."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "A barrel-only shield leaves signs harmful, so preserving the shield does not by itself predict fewer sidesteps."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Unshielded sign contact supplies another reason to keep dodging and the predicted drop lacks a stated rationale."
+      }
+    }
+  }
+}

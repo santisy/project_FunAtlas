@@ -162,7 +162,9 @@ select {max-width:22%;text-overflow:ellipsis}
   nav button{font-size:14px;padding:11px 0}
   .studio,.steps{grid-template-columns:1fr}
   .measures{grid-template-columns:repeat(2,1fr);gap:8px}
-  .measures div{padding:13px 14px}
+  .measures div{padding:9px 12px}
+  .measures b{font-size:24px;margin-bottom:0}
+  .method{margin:8px 0 12px}
   #find{display:grid;grid-template-columns:1fr 1fr}
   #query{grid-column:1/-1}
   #find button{grid-column:1/-1}
@@ -194,3 +196,64 @@ select {max-width:22%;text-overflow:ellipsis}
 
 .transfer {margin:.7rem 0 1rem;padding:.7rem .9rem;border-left:3px solid #83cab6;background:#122932;line-height:1.6}
 .transfer b {display:block;color:#9fdcc9;font-size:.88rem;margin-bottom:.25rem}
+#home img{width:39px;height:39px}
+#origin{width:100%;max-width:100%;margin:7px 0 0}
+#breadth{margin-bottom:15px}
+.record-filters{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 10px}
+.record-filters select{max-width:100%;width:auto}
+.note .record-source{font-size:.8rem;color:#9fcfc4;margin:9px 0 0}
+.comparisonTitle{margin-top:18px;text-transform:capitalize;color:var(--gold);font:25px Georgia,serif}
+.comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:18px;margin:18px 0}
+.comparison .note{margin-top:0;background:#0d2028;padding:17px;border-radius:8px;border-top:0;min-width:0}
+.comparison .up,.comparison .down{margin:0 0 13px;font-size:17px;color:#91e0c7}
+.comparison .down{color:#ffbc97}
+.comparison dl{display:block}
+.comparison dt{margin-top:10px}
+.pairPin,.records+button{margin-top:18px}
+@media(max-width:1080px){
+ .filters{flex-wrap:wrap}
+ #find{flex-basis:100%}
+}
+@media(max-width:780px){
+ .segmented{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ .segmented button{padding:10px;font-size:13px}
+ #find{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #find select#channel{grid-column:1/-1}
+}
+@media(max-width:350px){
+ .segmented button{padding:9px 7px;font-size:12px}
+}
+#find{min-width:0}
+.segmented{flex-shrink:0;flex-wrap:wrap;max-width:100%}
+.filters:has(:is(#views,#timeline):not([hidden])){flex-direction:column;align-items:flex-start;gap:14px}
+.filters:has(:is(#views,#timeline):not([hidden])) #find{width:100%;flex-basis:auto}
+.comparison .stamp{font-size:16px;font-weight:600;margin:0 0 14px;color:#91e0c7}
+.comparison time{display:block;margin-top:4px;font-size:13px;letter-spacing:.01em;color:var(--muted)}
+.badge.rule{color:#eedcff;background:#352a50}
+.feedback{display:grid;gap:12px}
+.feedback select,.feedback input{width:100%;max-width:100%}
+.feedback button{justify-self:start}
+.attribution{font-size:13px;color:var(--muted);margin:14px 0}
+.attribution p{margin:4px 0}
+.attribution a{display:inline-block;margin:4px 12px 4px 0}
+#breakdown{max-width:none;container-type:inline-size}
+.cohort-metric{display:none}
+.cohort-table{max-width:100%;overflow:auto}
+.cohort-table table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}
+.cohort-table th,.cohort-table td{padding:10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.cohort-table th[scope="row"],.cohort-table th[scope="col"]{text-align:left;color:var(--ink)}
+.cohort-table th[scope="colgroup"]{text-align:center;color:var(--ink);background:var(--deep)}
+.cohort-table th[scope="colgroup"]:last-child,.cohort-table thead tr:last-child th:nth-child(6),.cohort-table td:nth-child(7){border-left:1px solid var(--line)}
+@container (max-width:1180px){
+ .cohort-metric{display:grid;gap:6px;margin:0 0 10px}
+ .cohort-metric select{width:100%;max-width:420px;min-width:0}
+ .cohort-table :is(td,th){padding:8px 4px;white-space:normal;overflow-wrap:anywhere}
+ .cohort-table th[scope="colgroup"],.cohort-table thead tr:last-child th:not(.metric-value),.cohort-table td:not(.metric-value){display:none}
+ .cohort-table thead tr:last-child th.metric-value,.cohort-table td.metric-value{width:34%;border:0;border-bottom:1px solid var(--line)}
+}
+#referenceGenre{width:100%;max-width:100%}
+@media(min-width:781px){
+ #find:has(#genre:not([hidden])){display:flex;flex-wrap:wrap}
+ #find:has(#genre:not([hidden])) select{max-width:19%;flex:1 1 145px}
+ #find:has(#genre:not([hidden])) input{flex:3 1 200px}
+}

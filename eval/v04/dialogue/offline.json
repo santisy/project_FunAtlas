@@ -1,0 +1,67 @@
+{
+  "recorded_utc": "2026-12-15T14:19:36+00:00",
+  "scope": "Development and protocol checks only. No hosted generation or participant data.",
+  "versions": {
+    "python": "3.13.5",
+    "mcp": "2.3.0",
+    "pytest": "9.2.0",
+    "psycopg": "3.3.10",
+    "pydantic": "2.14.4",
+    "onnxruntime": "1.32.0"
+  },
+  "test_command": "pytest -q --full tests/studio/test_v4_dialogue.py tests/studio/test_design.py tests/studio/test_diner.py tests/studio/test_pack.py tests/studio/test_mcp.py tests/studio/test_store.py --tb=short",
+  "result": "84 passed in 59.30s",
+  "regression": {
+    "test": "test_mcp_close_discards_source_context_even_if_server_is_reused",
+    "before": "Second embedded SDK client, first consultation after closing a different project on the same server object. The response carried turn 2 and failed the Turn drift check.",
+    "change": "Allocate a fresh list for each MCP run and clear it at shutdown.",
+    "after": "Sequential client reuse, overlapping clients, reset isolation and a failed project change all passed."
+  },
+  "stdio_probe": {
+    "server": "FunAtlas",
+    "version": "0.3.0",
+    "protocol": "2026-07-28",
+    "tools": 8,
+    "inspected": "spire-en11-2",
+    "credential_supplied": false,
+    "matched_pack": true
+  },
+  "browser_probe": {
+    "engine": "Chromium",
+    "playwright": "1.66.0",
+    "network": "All requests intercepted locally with synthetic responses",
+    "viewport_pixels": [
+      [
+        1440,
+        840
+      ],
+      [
+        390,
+        840
+      ]
+    ],
+    "turns_per_viewport": 4,
+    "checks": [
+      "contrast",
+      "prototype build",
+      "source inspection",
+      "scope",
+      "reopened citation",
+      "designer history",
+      "missing evidence",
+      "tab restore",
+      "horizontal fit"
+    ],
+    "errors": 0
+  },
+  "static_checks": {
+    "ruff_lint_and_format_files": 14,
+    "mypy_strict_modules": 8,
+    "node_syntax": "scripts/studio/workbench/app.js"
+  },
+  "byte_identical_replays": {
+    "dev-v03.json": "421935a59a5e9975cbf1c3608bec3c346ab63d3493f63f8925088e8361024420",
+    "names.json": "746dc29908fa790f15e96589f4237c8733775bee32f29ce5933b6c10aeb2e66e",
+    "retrieval-lock.json": "3d67010bdaec26dd61b4738fb08bb8fead8b274073e27f034221d4d8c6b59607"
+  }
+}

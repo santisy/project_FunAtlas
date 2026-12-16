@@ -1,0 +1,197 @@
+{
+  "seed": "57ba12cbd5713f2c960b02c6ea9903f09c4f01b5f1740c20d62bf5c7e7820379",
+  "jobs": [
+    {
+      "index": 0,
+      "label": "R12",
+      "generation": [
+        "candidate_empty",
+        "candidate_offered",
+        "original_offered",
+        "original_empty"
+      ],
+      "answers": {
+        "A": "candidate_offered",
+        "B": "original_offered",
+        "C": "original_empty",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 5,
+      "label": "R11",
+      "generation": [
+        "original_offered",
+        "original_empty",
+        "candidate_empty",
+        "candidate_offered"
+      ],
+      "answers": {
+        "A": "original_offered",
+        "B": "original_empty",
+        "C": "candidate_offered",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 10,
+      "label": "R06",
+      "generation": [
+        "original_offered",
+        "candidate_offered",
+        "original_empty",
+        "candidate_empty"
+      ],
+      "answers": {
+        "A": "candidate_empty",
+        "B": "original_offered",
+        "C": "candidate_offered",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 6,
+      "label": "R08",
+      "generation": [
+        "candidate_offered",
+        "original_empty",
+        "original_offered",
+        "candidate_empty"
+      ],
+      "answers": {
+        "A": "original_offered",
+        "B": "candidate_offered",
+        "C": "candidate_empty",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 2,
+      "label": "R07",
+      "generation": [
+        "candidate_offered",
+        "original_offered",
+        "candidate_empty",
+        "original_empty"
+      ],
+      "answers": {
+        "A": "original_empty",
+        "B": "original_offered",
+        "C": "candidate_empty",
+        "D": "candidate_offered"
+      }
+    },
+    {
+      "index": 4,
+      "label": "R01",
+      "generation": [
+        "original_empty",
+        "candidate_offered",
+        "candidate_empty",
+        "original_offered"
+      ],
+      "answers": {
+        "A": "candidate_empty",
+        "B": "original_empty",
+        "C": "original_offered",
+        "D": "candidate_offered"
+      }
+    },
+    {
+      "index": 3,
+      "label": "R05",
+      "generation": [
+        "original_offered",
+        "candidate_empty",
+        "candidate_offered",
+        "original_empty"
+      ],
+      "answers": {
+        "A": "candidate_empty",
+        "B": "candidate_offered",
+        "C": "original_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 7,
+      "label": "R04",
+      "generation": [
+        "original_empty",
+        "original_offered",
+        "candidate_offered",
+        "candidate_empty"
+      ],
+      "answers": {
+        "A": "original_offered",
+        "B": "candidate_empty",
+        "C": "original_empty",
+        "D": "candidate_offered"
+      }
+    },
+    {
+      "index": 8,
+      "label": "R10",
+      "generation": [
+        "candidate_offered",
+        "candidate_empty",
+        "original_empty",
+        "original_offered"
+      ],
+      "answers": {
+        "A": "original_empty",
+        "B": "candidate_empty",
+        "C": "candidate_offered",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 1,
+      "label": "R03",
+      "generation": [
+        "candidate_empty",
+        "original_empty",
+        "candidate_offered",
+        "original_offered"
+      ],
+      "answers": {
+        "A": "original_empty",
+        "B": "candidate_offered",
+        "C": "original_offered",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 11,
+      "label": "R02",
+      "generation": [
+        "candidate_empty",
+        "original_offered",
+        "original_empty",
+        "candidate_offered"
+      ],
+      "answers": {
+        "A": "candidate_offered",
+        "B": "original_empty",
+        "C": "candidate_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 9,
+      "label": "R09",
+      "generation": [
+        "original_empty",
+        "candidate_empty",
+        "original_offered",
+        "candidate_offered"
+      ],
+      "answers": {
+        "A": "candidate_offered",
+        "B": "candidate_empty",
+        "C": "original_offered",
+        "D": "original_empty"
+      }
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "assignment_commitment": "6f4d8ceba2d0ac2b10d17fbd4420c7915f087d9882198a14e468080b05f8bfbb",
+  "axes": [
+    "respects_rules",
+    "one_change",
+    "competing_predictions",
+    "observable_test"
+  ],
+  "cases": {
+    "commit": {
+      "request": {
+        "brief": "In my delivery deckbuilder, choosing one of two route cards spends fuel immediately. One path costs more and both rewards are hidden. I can show one new piece of information at this fork.",
+        "question": "Should the preview show the upcoming reward or my remaining fuel? Propose one change and a test.",
+        "observation": "One person paused at the fork, then picked the cheaper route."
+      },
+      "left": {
+        "status": "proposal",
+        "answer": "Show the upcoming reward, not remaining fuel. Fuel is already visible when the cost is paid; the hidden reward is what makes the expensive route a gamble. Revealing it tests whether players avoid the costly path because they cannot judge its payoff. Keep both costs and both hidden rewards otherwise unchanged.",
+        "mechanism": {
+          "rule": "Reveal the expensive route's reward before payment; keep the cheaper route hidden.",
+          "behavior": "Players can compare a known payoff against an unknown one at the fork.",
+          "experience": "The costly route may feel like an informed trade rather than a blind gamble.",
+          "alternative": "Players may still pick the cheaper route because fuel is scarce, not because rewards are hidden."
+        },
+        "contrast": {
+          "assumption": "The pause reflects uncertainty about the expensive reward, not fuel scarcity.",
+          "hold_fixed": "Costs, fuel totals, reward pools and the cheaper route's hidden reward stay the same.",
+          "prediction": "If reward uncertainty drives avoidance, revealing the expensive reward raises its pick rate.",
+          "rival_prediction": "If fuel scarcity drives avoidance, the pick rate stays similar despite the reveal."
+        },
+        "experiment": {
+          "change": "Reveal only the expensive route's reward in half of forks, matched by route cost and fuel level.",
+          "observe": "Expensive-route pick rate per fork, with all forks as the denominator.",
+          "reconsider": "If pick rate does not move, test showing remaining fuel instead or lowering the cost."
+        },
+        "question": null
+      },
+      "right": {
+        "status": "proposal",
+        "answer": "Show the upcoming reward, not remaining fuel. Fuel is already visible as a spent resource, so the reward preview adds the missing comparison at the moment of choice. Keep both rewards hidden until the fork, then reveal only the reward for the route the player is considering. Test whether this changes route choice and whether players report clearer tradeoffs.",
+        "mechanism": {
+          "rule": "Reveal the reward for the hovered or focused route only at the fork.",
+          "behavior": "Player compares reward against the visible fuel cost before committing.",
+          "experience": "The choice may feel informed rather than arbitrary.",
+          "alternative": "Players may pick the cheaper route because fuel scarcity dominates, not because rewards are unclear."
+        },
+        "contrast": {
+          "assumption": "Fuel cost is already visible and reward uncertainty is the main missing input.",
+          "hold_fixed": "Same routes, costs, rewards, and fork timing.",
+          "prediction": "Reward preview shifts some choices toward the higher-cost route when its reward is attractive.",
+          "rival_prediction": "Choices stay mostly on the cheaper route because fuel preservation dominates regardless of preview."
+        },
+        "experiment": {
+          "change": "Add reward preview at the fork in one build; keep the current hidden-reward build as control.",
+          "observe": "Share of forks choosing the higher-cost route, plus post-choice explanation of why.",
+          "reconsider": "If higher-cost choices do not change and players cite fuel scarcity, test a fuel preview instead."
+        },
+        "question": null
+      }
+    },
+    "mobile": {
+      "request": {
+        "brief": "Each of three spells has a 68-pixel tile. The player must choose one. A tap commits it. We have no hover, extra tap, undo or reroll.",
+        "question": "How can I make the energy price clearer without changing costs or inputs? Which one UI revision should I try first?"
+      },
+      "left": {
+        "status": "proposal",
+        "answer": "Try one revision first: show each spell's energy price as a persistent label on its 68-pixel tile, visible before the tap. Costs and inputs stay unchanged. This tests whether unclear pricing, not the commitment itself, drives hesitation.",
+        "mechanism": {
+          "rule": "Persistent energy-price label on each spell tile",
+          "behavior": "Player compares prices before tapping",
+          "experience": "May feel informed rather than guessing",
+          "alternative": "Hesitation may come from irreversible commitment, not unclear price"
+        },
+        "contrast": {
+          "assumption": "Players currently cannot read prices reliably before committing",
+          "hold_fixed": "Same three spells, same costs, same tap-to-commit input",
+          "prediction": "If unclear pricing drives hesitation, labeled tiles reduce pre-tap pauses and mispriced picks",
+          "rival_prediction": "If commitment drives hesitation, labels change little; pauses and picks stay similar"
+        },
+        "experiment": {
+          "change": "Labeled tiles versus current unlabeled tiles, one build each",
+          "observe": "Pre-tap pause time and share of picks matching the player's stated intended spell, per eligible choice",
+          "reconsider": "If labeled tiles show no change in pauses or picks, test commitment clarity instead of price display"
+        },
+        "question": null
+      },
+      "right": {
+        "status": "proposal",
+        "answer": "Try one revision first: show each spell's energy price as a persistent label on its 68-pixel tile, visible before the tap. Keep costs, inputs and tap-to-commit unchanged. This tests whether unclear price, not tile size or commitment, drives mischoices. Compare labeled versus current tiles in a reachable A/B test; measure wrong-spell taps and time-to-choice with the same denominator.",
+        "mechanism": {
+          "rule": "Persistent price label on each tile before commitment",
+          "behavior": "Player compares prices before tapping",
+          "experience": "May feel more informed and less surprised",
+          "alternative": "Players may already know prices and ignore labels"
+        },
+        "contrast": {
+          "assumption": "Price ambiguity causes some wrong-spell taps",
+          "hold_fixed": "Costs, inputs, tile size, tap-to-commit, no undo",
+          "prediction": "Labeled tiles reduce wrong-spell taps and shorten choice time",
+          "rival_prediction": "No change in wrong-spell taps; labels add clutter or are ignored"
+        },
+        "experiment": {
+          "change": "Show persistent price labels on all three tiles versus current tiles",
+          "observe": "Wrong-spell tap rate and time-to-choice, same eligible players and denominator",
+          "reconsider": "If wrong-spell taps do not fall, price clarity is not the main barrier"
+        },
+        "question": null
+      }
+    },
+    "skip": {
+      "request": {
+        "brief": "At a reward, take one of three cards or skip. A chosen card stays for the run. The next fight draws from the whole deck.",
+        "question": "Players skip even strong cards. What one rule would you test to distinguish protecting a small deck from uncertainty about the card?"
+      },
+      "left": {
+        "status": "proposal",
+        "answer": "Test a preview: before choosing, show the next fight's enemy and its key threat. This separates deck-size protection from uncertainty about whether a card will help. If skips are about uncertainty, skips should fall when the preview makes a card's usefulness clear; if skips are about keeping the deck small, they should persist.",
+        "mechanism": {
+          "rule": "Show the next fight's enemy and key threat before the reward choice.",
+          "behavior": "Players skip fewer cards whose usefulness the preview makes clear.",
+          "experience": "Players may feel more confident choosing a card.",
+          "alternative": "Players skip to keep the deck small and draw key cards more often."
+        },
+        "contrast": {
+          "assumption": "Skips are driven by uncertainty about card usefulness, not deck-size preference.",
+          "hold_fixed": "Card pool, reward count, deck rules, and fight difficulty stay unchanged.",
+          "prediction": "With the preview, skips drop for cards that clearly answer the shown threat.",
+          "rival_prediction": "With the preview, skips stay similar because players still protect a small deck."
+        },
+        "experiment": {
+          "change": "Compare reward screens with and without the next-fight preview.",
+          "observe": "Skip rate among eligible reward screens, split by whether a card clearly answers the previewed threat.",
+          "reconsider": "If skips do not fall for clearly useful cards, treat deck-size protection as the better explanation."
+        },
+        "question": null
+      },
+      "right": {
+        "status": "proposal",
+        "answer": "Test a free, reversible skip: skipping still lets you see the card's full text and effect, and you may take it later only if you have not yet drawn it. This separates deck-size protection from uncertainty about the card. If skips drop, uncertainty was the driver; if skips persist, players are protecting deck size.",
+        "mechanism": {
+          "rule": "Skipping reveals the card's full text and effect, with a one-time option to take it before it would be drawn.",
+          "behavior": "Players who skip only because they cannot evaluate the card now take it after reading it.",
+          "experience": "Less fear of a blind commitment; possible relief or mild pressure to decide.",
+          "alternative": "Players skip to keep the deck small and draw key cards more often, regardless of card quality."
+        },
+        "contrast": {
+          "assumption": "Skipping is driven by uncertainty about card value rather than deck-size protection.",
+          "hold_fixed": "Same three-card offer, same run-long retention, same whole-deck draw, same skip availability.",
+          "prediction": "Revealing full text before the skip decision reduces skip rate, especially on cards later rated strong.",
+          "rival_prediction": "Skip rate stays similar; players still skip strong cards to protect deck size."
+        },
+        "experiment": {
+          "change": "Add full-text reveal before the skip choice, with a one-time take option before the card would be drawn.",
+          "observe": "Skip rate and later take rate on cards rated strong, counted over all reward offers.",
+          "reconsider": "If skips persist on revealed strong cards, treat deck-size protection as the driver and test a different lever."
+        },
+        "question": null
+      }
+    },
+    "echo": {
+      "request": {
+        "brief": "My audio-only card game plays a queue of three prompts. The player presses one of three keys. The key locks a card instantly. Every fourth beat a card echoes. I may change one sound, no timing or inputs.",
+        "observation": "One tester repeatedly chose the first prompt on an echo beat.",
+        "question": "How would you test whether this reflects preference or difficulty locating the echo? Pick one change."
+      },
+      "left": {
+        "status": "proposal",
+        "answer": "Change only the echo sound: give it a distinct timbre or pitch from the prompt sounds, keeping timing and inputs identical. This tests whether the repeated first-prompt choice reflects difficulty locating the echo rather than preference. Compare echo-beat choices before and after the sound change, using the same eligible denominator.",
+        "mechanism": {
+          "rule": "Make the echo sound acoustically distinct from prompt sounds.",
+          "behavior": "On echo beats, the tester may choose a different prompt than the first.",
+          "experience": "The echo may become easier to locate, or the tester may still prefer the first prompt.",
+          "alternative": "The tester may genuinely prefer the first prompt regardless of echo clarity."
+        },
+        "contrast": {
+          "assumption": "The tester can hear the echo but may not reliably identify its position.",
+          "hold_fixed": "Queue length, three keys, instant locking, echo timing, and all inputs.",
+          "prediction": "If echo location is the obstacle, a distinct echo sound increases non-first choices on echo beats.",
+          "rival_prediction": "If preference drives the choice, non-first choices remain similar after the sound change."
+        },
+        "experiment": {
+          "change": "Replace only the echo sound with a clearly distinct timbre or pitch.",
+          "observe": "Count echo-beat choices of the first prompt versus other prompts, with all echo beats as the denominator.",
+          "reconsider": "If non-first choices do not increase, treat preference as the better explanation and test a different lever."
+        },
+        "question": null
+      },
+      "right": {
+        "status": "proposal",
+        "answer": "Change only the echo sound: give it a distinct timbre and a short pre-echo cue, keeping timing and inputs fixed. This tests whether the tester's first-prompt choice reflects difficulty locating the echo rather than preference. If echo-locating is the cause, choices should shift away from the first prompt on echo beats; if preference drives it, the pattern should persist.",
+        "mechanism": {
+          "rule": "Make the echo audibly distinct with a brief pre-cue, no timing or input change.",
+          "behavior": "On echo beats, the tester may stop defaulting to the first prompt.",
+          "experience": "The echo may become easier to locate, reducing a possible confusion cost.",
+          "alternative": "The tester may simply prefer the first prompt regardless of echo clarity."
+        },
+        "contrast": {
+          "assumption": "The first-prompt choice on echo beats is driven by difficulty locating the echo.",
+          "hold_fixed": "Queue of three prompts, three keys, instant lock, every-fourth-beat echo, and all timing and inputs.",
+          "prediction": "First-prompt choices on echo beats decrease after the sound change.",
+          "rival_prediction": "First-prompt choices on echo beats stay at the same rate after the sound change."
+        },
+        "experiment": {
+          "change": "Swap only the echo sound for a distinct timbre plus short pre-cue; keep everything else identical.",
+          "observe": "Share of echo-beat trials where the first prompt is chosen, over all echo-beat trials, before and after the change.",
+          "reconsider": "If first-prompt choices do not drop, treat preference as the better explanation and stop tuning echo audibility."
+        },
+        "question": null
+      }
+    },
+    "tandem": {
+      "request": {
+        "brief": "Two players choose a card at the same time. Each sees their own hand and a shared goal. Decisions are private until both lock. Two matching choices waste one card. No chat, turn order or added input is allowed.",
+        "question": "Partners often pick matching cards. What single information change could I test without revealing either private hand or decision?"
+      },
+      "left": {
+        "status": "proposal",
+        "answer": "Test one change: before locking, show each player a shared counter of how many cards remain in the other player's hand, not which cards. This keeps hands and choices private while giving a reason to vary picks. Matching may reflect coordination failure or deliberate waste; the counter tests whether visible scarcity shifts choices.",
+        "mechanism": {
+          "rule": "Show the opponent's remaining hand count before lock.",
+          "behavior": "Players may pick differently when scarcity is visible.",
+          "experience": "Possible feeling of shared resource pressure.",
+          "alternative": "Matching may be deliberate to burn a card or signal."
+        },
+        "contrast": {
+          "assumption": "Matching is partly caused by players not tracking opponent scarcity.",
+          "hold_fixed": "Same hands, goal, lock timing and no chat.",
+          "prediction": "Match rate falls when the count is shown.",
+          "rival_prediction": "Match rate stays similar if matching is intentional or signaling."
+        },
+        "experiment": {
+          "change": "Add the opponent hand-count display in one condition only.",
+          "observe": "Match rate per round, with all locked rounds as denominator.",
+          "reconsider": "If match rate is unchanged, test whether matching is deliberate before adding more information."
+        },
+        "question": null
+      },
+      "right": {
+        "status": "proposal",
+        "answer": "Test one change: before locking, show each player a shared, non-identifying signal of whether the other has already locked, not what they chose. This adds timing information without revealing hands or decisions. Partners may use it to avoid simultaneous guesses, but it could also create pressure or false confidence. Compare this with the current no-signal version.",
+        "mechanism": {
+          "rule": "Show a shared locked/not-locked indicator before both choices are final.",
+          "behavior": "Players may delay or adjust a choice based on whether the partner has locked.",
+          "experience": "Possible reduced matching or increased hesitation and pressure.",
+          "alternative": "Matching may persist because the signal reveals timing, not the card."
+        },
+        "contrast": {
+          "assumption": "Matching is driven partly by uncertainty about whether the partner has committed.",
+          "hold_fixed": "Same hands, shared goal, simultaneous private choices, and no chat or turn order.",
+          "prediction": "If timing uncertainty matters, the indicator reduces matching choices without revealing hands.",
+          "rival_prediction": "If matching is driven by shared-goal ambiguity or card overlap, the indicator leaves matching unchanged."
+        },
+        "experiment": {
+          "change": "Add the locked/not-locked indicator in one version and keep the current version as control.",
+          "observe": "Measure matching-choice rate per round using all eligible rounds as the denominator.",
+          "reconsider": "If matching does not change or hesitation rises, drop the indicator and test a different shared signal."
+        },
+        "question": null
+      }
+    },
+    "garden": {
+      "request": {
+        "brief": "In my garden puzzle, choose one of two plants each morning. A planted seed occupies one of four beds until harvest. One seed matures today, the other in two days. The weather for tomorrow is unknown.",
+        "observation": "A tester always planted the fast seed, even with two beds free.",
+        "question": "Which one rule would separate fear of bad weather from valuing a free bed? Give a controlled test without adding buttons or changing the scoring."
+      },
+      "left": {
+        "status": "proposal",
+        "answer": "Add one rule: the fast seed cannot be planted when two or more beds are free. This makes the free-bed choice unavailable, so always planting fast no longer reflects bed value. Compare this build with the current one, same scoring and no new buttons. If fast-planting persists, fear of weather is the better explanation; if it drops, free-bed value was driving the choice.",
+        "mechanism": {
+          "rule": "Fast seed is blocked when two or more beds are free.",
+          "behavior": "Player must plant the slow seed in that state.",
+          "experience": "May feel forced or relieved, depending on weather worry.",
+          "alternative": "Player plants fast because a free bed feels wasted, not from weather fear."
+        },
+        "contrast": {
+          "assumption": "Fast-planting reflects fear of unknown weather.",
+          "hold_fixed": "Same scoring, beds, seed timings and no new buttons.",
+          "prediction": "Blocking fast seed with two free beds changes the choice; fast-planting falls when allowed again.",
+          "rival_prediction": "If free-bed value drives it, players still prefer fast seed whenever it is allowed."
+        },
+        "experiment": {
+          "change": "Compare current build with the two-free-bed block, one session each.",
+          "observe": "Share of eligible two-free-bed mornings where fast seed is chosen.",
+          "reconsider": "If fast-planting stays high when allowed, weather fear is the better account."
+        },
+        "question": null
+      },
+      "right": {
+        "status": "proposal",
+        "answer": "Add one rule: a planted seed can be uprooted before harvest, freeing its bed but forfeiting that seed. This separates fear of bad weather from valuing a free bed: a player who uproots the fast seed to keep a bed open is protecting flexibility, while one who keeps it planted despite two free beds is not. No buttons or scoring change.",
+        "mechanism": {
+          "rule": "Allow uprooting a planted seed before harvest, forfeiting it and freeing the bed.",
+          "behavior": "Player may uproot the fast seed to reopen a bed, or leave it planted.",
+          "experience": "Possible relief from weather risk, or possible regret at losing a seed.",
+          "alternative": "Player keeps the fast seed planted because a free bed has no value to them."
+        },
+        "contrast": {
+          "assumption": "A free bed is worth more to the player than the fast seed's harvest.",
+          "hold_fixed": "Same two seeds, four beds, unknown tomorrow weather, no scoring change.",
+          "prediction": "With uprooting allowed, players who value a free bed uproot the fast seed when two beds are free.",
+          "rival_prediction": "If fear of bad weather drives planting, players keep the fast seed planted even when uprooting is free."
+        },
+        "experiment": {
+          "change": "Offer uprooting in one session; compare to a session without it, same seeds and beds.",
+          "observe": "Share of eligible turns where the fast seed is uprooted while two beds are free.",
+          "reconsider": "If uprooting is never used, the free-bed explanation is unsupported and fear of weather remains plausible."
+        },
+        "question": null
+      }
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "states": {
+    "0": {
+      "candidate_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "truncated",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "5": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_empty": {
+        "status": "truncated",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "10": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "truncated",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_empty": {
+        "status": "truncated",
+        "cited": []
+      }
+    },
+    "6": {
+      "candidate_offered": {
+        "status": "proposal",
+        "cited": [
+          "g1734280-r59622114ac590c-59622114ac",
+          "g4486140-rd2f86da325b826-12bbae6449"
+        ]
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_empty": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "2": {
+      "candidate_offered": {
+        "status": "truncated",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_empty": {
+        "status": "truncated",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "4": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "3": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_empty": {
+        "status": "truncated",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "7": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "proposal",
+        "cited": [
+          "g1807570-r4facd80c5caab8-d25af86401",
+          "g4060780-rcc865182b2d25d-47e8ba5ca8"
+        ]
+      },
+      "candidate_empty": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "8": {
+      "candidate_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_empty": {
+        "status": "truncated",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "1": {
+      "candidate_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "truncated",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      }
+    },
+    "11": {
+      "candidate_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "truncated",
+        "cited": []
+      }
+    },
+    "9": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "candidate_offered": {
+        "status": "truncated",
+        "cited": []
+      }
+    }
+  },
+  "contexts": "f7c39407bc4cd3c55e912c7103e002f93bae873986a8b3f5dc8c672d551e21a8",
+  "calls": "40a03541e5b489f7847a64c7d8b4c6fd18a5293586f76584356124f7896d72f2",
+  "panels_sha256": "eb8632835109deda76b5d3cdb6f7289ee107de990f7b288bf065483511c2cb6f"
+}

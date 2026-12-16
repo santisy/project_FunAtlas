@@ -1,0 +1,73 @@
+{
+  "pairs": 12,
+  "checks": {
+    "original": {
+      "feasible": 8,
+      "explicit_check": 10,
+      "revision": 11,
+      "usable_test": 11
+    },
+    "followup": {
+      "feasible": 9,
+      "explicit_check": 10,
+      "revision": 11,
+      "usable_test": 10
+    }
+  },
+  "changes": {
+    "feasible": {
+      "gains": [
+        "orchard",
+        "screening",
+        "telescope"
+      ],
+      "losses": [
+        "maze",
+        "bakery"
+      ]
+    },
+    "explicit_check": {
+      "gains": [
+        "telescope"
+      ],
+      "losses": [
+        "maze"
+      ]
+    },
+    "revision": {
+      "gains": [
+        "telescope"
+      ],
+      "losses": [
+        "maze"
+      ]
+    },
+    "usable_test": {
+      "gains": [
+        "terrace"
+      ],
+      "losses": [
+        "maze",
+        "telescope"
+      ]
+    }
+  },
+  "usage": {
+    "original": {
+      "calls": 12,
+      "median_model_ms_per_case": 1817.24,
+      "prompt_tokens": 12171,
+      "cached_tokens": 7680,
+      "completion_tokens": 3875,
+      "estimated_offpeak_cny": 0.0201446
+    },
+    "followup": {
+      "calls": 28,
+      "median_model_ms_per_case": 2436.4,
+      "prompt_tokens": 22969,
+      "cached_tokens": 8704,
+      "completion_tokens": 5124,
+      "estimated_offpeak_cny": 0.03493508
+    }
+  }
+}

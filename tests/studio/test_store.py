@@ -3,6 +3,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from hashlib import sha256
+from typing import get_args
 
 import psycopg
 import pytest
@@ -10,11 +11,14 @@ from pydantic import ValidationError
 
 from funatlas.db import database
 from funatlas.studio.consult import Question, consult
-from funatlas.studio.discovery import Browse, browse, inspect
+from funatlas.studio.design_evidence import Channel, channel_of, channels_for
+from funatlas.studio.discovery import Browse, BrowseChannel, browse, inspect, topic_coverage
 from funatlas.studio.examples import Filter, find
 from funatlas.studio.indexing import publish, verify_index
+from funatlas.studio.records import Experience
 from funatlas.studio.review import Objection, Ruling, Scope, decide, file, tickets
 from funatlas.studio.service import open_library, pin
+from scripts.studio.v4_statistics import query_coverage
 
 pytestmark = pytest.mark.db
 
@@ -26,6 +30,91 @@ def test_default_postgres_sessions_are_read_only(store):
         )
         with pytest.raises(psycopg.errors.ReadOnlySqlTransaction):
             conn.execute("DELETE FROM atlas_ticket WHERE false")
+
+
+def test_matching_channel_counts_only_cover_filtered_keys(library):
+    p = replace(library.pack, genres=dict.fromkeys(library.pack.catalog, "deckbuilder"))
+    grouped = replace(library, pack=p)
+    for filters in (Browse(), Browse(phase="resolve"), Browse(depth="catalog_only", limit=1)):
+        page = browse(grouped, filters)
+        assert page.games
+        for game in page.games:
+            channels = game.matched_sources
+            assert channels is not None and sum(channels.values()) == len(game.matched_keys)
+            if filters.phase:
+                assert set(channels) == {"announcement"}
+            if filters.depth == "catalog_only":
+                assert not channels
+    assert "matched_sources" not in browse(library, Browse()).games[0].model_dump()
+
+
+@pytest.mark.parametrize("channel", get_args(BrowseChannel))
+def test_catalog_topic_and_source_must_match_the_same_note(library, channel):
+    assert set(get_args(BrowseChannel)) == set(get_args(Channel))
+    p = replace(library.pack, genres=dict.fromkeys(library.pack.catalog, "deckbuilder"))
+    grouped = replace(library, pack=p)
+    allowed = channels_for([channel])
+    counts = topic_coverage(p)[channel]
+    for topic in [None, "draw"]:
+        keys = {
+            key
+            for key in p.apps
+            if channel_of(p, key) in allowed
+            and (
+                not topic
+                or (
+                    topic in p.notes[key].topics
+                    if key in p.notes
+                    else topic == p.proposals[key].topic
+                )
+            )
+        }
+        page = browse(grouped, Browse(channel=channel, topic=topic, genre="deckbuilder", limit=4))
+        assert page.total == len({p.apps[k] for k in keys})
+        if topic:
+            assert counts[topic]["deckbuilder"] == page.total
+        for row in page.games:
+            assert row.matched_keys and set(row.matched_keys) == {
+                k for k in keys if p.apps[k] == row.app
+            }
+            assert set(row.matched_sources) <= set(allowed)
+        assert not browse(grouped, Browse(channel=channel, depth="catalog_only")).games
+
+
+def test_player_detail_must_coexist_on_one_account(library):
+    p = library.pack
+    notes = p.notes.copy()
+    records = [key for key, n in p.notes.items() if p.sources[n.source].channel == "review"]
+    assert len(records) >= 3
+    for key, condition, response in zip(
+        records[:3],
+        ["on entering the shop", None, "before a refill"],
+        [None, "ran out of coins", "kept one coin"],
+        strict=True,
+    ):
+        detail = Experience(
+            mechanic="shop roll",
+            condition=condition,
+            response=response,
+            stance="unassessed",
+            review="model-checked",
+        )
+        notes[key] = notes[key].model_copy(update={"experience": detail})
+    p = replace(p, notes=notes, genres=dict.fromkeys(p.catalog, "deckbuilder"))
+    lib = replace(library, pack=p)
+    for field, expected in (
+        ("condition", [records[0], records[2]]),
+        ("response", records[1:3]),
+        ("condition_and_response", [records[2]]),
+    ):
+        page = browse(lib, Browse(channel="players", player_detail=field))
+        assert {k for g in page.games for k in g.matched_keys} == set(expected)
+        assert not browse(lib, Browse(channel="announcement", player_detail=field)).games
+    stats = p.coverage_by_genre["deckbuilder"]
+    assert stats["accounts_with_condition_and_response"] == 1
+    assert stats["games_with_condition_and_response"] == 1
+    assert "search cues" in inspect(lib, lib.edition, [records[2]]).guidance
+    assert not browse(library, Browse(player_detail="response")).games
 
 
 def test_applied_edition_integrity(library):
@@ -42,6 +131,15 @@ def test_applied_edition_integrity(library):
         conn.execute("DELETE FROM atlas_edge WHERE edition=%s", (edition,))
         with pytest.raises(ValueError, match="Incomplete"):
             verify_index(conn, probe, edition, "lexical")
+
+
+def test_every_catalog_topic_including_empty_cells(library):
+    pack = replace(library.pack, genres=dict.fromkeys(library.pack.catalog, "deckbuilder"))
+    result = query_coverage(replace(library, pack=pack))
+    assert result["dataset"] == pack.revision
+    assert result["queries"] == len(pack.topics) * len(get_args(BrowseChannel))
+    assert result["nonempty_by_channel"]["wiki"] == 0
+    assert result["nonempty_by_channel"]["review"] > 0
 
 
 def test_edition_switch_does_not_mix_running_readers(store, library, pack):

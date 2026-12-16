@@ -2,7 +2,7 @@
 
 ## Local MCP
 
-Install one edition first. On a machine with the checkout, test `uv run --offline --frozen funatlas-studio stats` and `uv run --offline --frozen funatlas-studio browse --limit 1`. Run this from the root of the installed source directory.
+Install one edition first. On a machine with the checkout, test `uv run --offline --frozen funatlas-studio --pilot stats` and `uv run --offline --frozen funatlas-studio --pilot browse --limit 1`. Run this from the root of the installed source directory.
 
 ```sh
 .venv/bin/python -I -m funatlas.studio.mcp
@@ -95,7 +95,7 @@ A useful handoff to the game code contains the smallest proposed edit, the condi
 
 ## Optional local review
 
-Only a trusted operator should start `funatlas-mcp --feedback`. It adds `submit_objection` and enables `question.context`. Use opaque project, build and cohort codes. Hashing low-entropy codes is not anonymization. A ticket binds the edition, plan, cited note, concern and context. Repeated identical submissions are idempotent. A pending objection has no effect. Inspect `funatlas-studio tickets` and review with `funatlas-studio review TICKET_ID EXPECTED_STEP accepted` or another valid disposition. Accepted reminders are local to that context. This profile is excluded from the experiment.
+Only a trusted operator should start `funatlas-mcp-pilot --feedback`. It adds `submit_objection` and enables `question.context`. Use opaque project, build and cohort codes. Hashing low-entropy codes is not anonymization. A ticket binds the edition, plan, cited note, concern and context. Repeated identical submissions are idempotent. A pending objection has no effect. Inspect `funatlas-studio --pilot tickets` and review with `funatlas-studio --pilot review TICKET_ID EXPECTED_STEP accepted` or another valid disposition. Accepted reminders are local to that context. This profile is excluded from the experiment.
 
 ## What the isolated check verifies
 

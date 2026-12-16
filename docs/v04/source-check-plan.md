@@ -1,0 +1,19 @@
+# One more search after a missing fact
+
+Recorded on December 15, 2026 after the [reference comparison](reference-plan.md) and two 14-turn diagnostic runs. The candidate planner found more designated records in the original 72 and fewer in the independent 36. It is ineligible to replace primary planning. A source-specific writer returned explanations for two named examples that had received citations and a contradictory insufficient status. A query about a dice shop still failed twice during planning. A drag-and-pause question still searched player accounts alone.
+
+## Policy
+
+Keep the original primary instruction. If two planner completions fail validation, a new, independently worded planning stage may use the alternate instruction. It gets the same two-attempt format bound. A provider error or an exhausted budget still stops the request. An ordinary valid plan, including one that finds no useful material, never takes that branch.
+
+Use the [source writer](../../src/funatlas/studio/source_answer.py) for factual inquiries with evidence. The [additional search](../../src/funatlas/studio/source_review.py) is considered only after an insufficient source answer. Pins, reopened sources, scope conflicts, unresolved names, catalog-only titles and unknown applications are excluded. Preserve all explicit application, source and genre filters. Only the inferred source type can change. Request a single everyday description of the underlying event or no query at all. Keep the first answer unless the next answer cites a new record. A newly cited partial answer may replace a citation-free one, retaining its insufficient status. A second result is never treated as independent confirmation merely because it used another phrasing.
+
+## Check before default use
+
+Send each of the 36 questions in the earlier independent comparison once through the actual MCP tool. All have now been seen in a retrieval study, so count this as development. Also send 18 new questions about narrower factual limits, including timing, intent, causal explanations and transfer to other games. A different assistant wrote the latter from the first three targets per group. Only the question goes to the server for those 18. No key, scoring boundary, source label, answer or title supplied by the evaluation harness may enter a request. Use the frozen base and a clean project for every question. Inspect every citation. Preserve provider failures.
+
+Compare the designated source reaching the first writer, the first citation and the citation selected for delivery on the 36. Count supplementary searches, unresolved questions, skipped searches, schema repairs and estimated token charges. The initial and selected answers share a generation chain. This is a within-request check. It cannot estimate how often a different independent generation would succeed. A citation is a retrieval signal. It does not certify correct interpretation.
+
+For the 18 boundary questions have a separate assistant read the question, its intended missing inference, the selected answer and quoted public evidence. The reviewer will not see the attempts, provider identity or search outcome. Record whether the answer makes the unsupported inference, whether it addresses the gap explicitly and whether narrower factual claims are supported. Keep all rows including errors. A correct explanation can refute a premise. A refusal can contain a factual mistake.
+
+Repeat the 14 diagnostic turns against the changed code, preserving the separate earlier observations. Review scope and request digests offline. A source search may recover a related but incomplete account. Never count it as establishing an unmentioned detail. Do not enable a wider rollout if supplied filters fail, a second search adds unsupported claims in the boundary controls, or no examined question receives a useful additional reference.

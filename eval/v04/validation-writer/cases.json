@@ -1,0 +1,98 @@
+[
+  {
+    "id": "v01",
+    "genre": "deckbuilder",
+    "brief": "In a stamp-cutting deckbuilder each fair opens with 17 wax. The stall reserves 5 for rent and 2 for each of 3 plates. Echo prints a second copy of the next card you play, but takes up a draw. You can buy copies for your deck or pass. Unspent wax scores. Only Echo's whole-wax price can change from 6. Keep enough stock for repeat buys, yet make exactly one copy affordable from this opening budget.",
+    "observation": "Players hover over Echo, inspect their draw pile and pass.",
+    "question": "Would you lower Echo's price? Pick a value to compare with 6 and show the budget. At each fair, what choice would distinguish your explanation from a rival? Give opposing forecasts and the result that would make you restore 6.",
+    "criterion": "Rent and plates consume 5 + 3 x 2 = 11. Spendable wax is 6. One copy requires p <= 6 and two must cost more than 6. The only changed prices are 4 and 5. Compare one with 6. Count fairs with a first Echo purchase over all identical opening offers. Ability to buy one, copies per buyer and payment of rent are fixed. Compare price sensitivity with reluctance to dilute the deck on that same rate. Require a measurable reversal rule."
+  },
+  {
+    "id": "v02",
+    "genre": "deckbuilder",
+    "brief": "In my percussion deck, Retune upgrades a discarded drum for extra applause on replay. It leaves the current hand alone. Rest banks applause immediately. A tutorial demonstrates Retune before the next verse asks players to choose Retune or Rest. Only the Retune badge can change, in tutorial and play together. It shows the old drum today. I can substitute the upgraded drum or the shuffle symbol. Keep words, deck and timing fixed.",
+    "observation": "After Retune, testers check their hands and say the change disappeared.",
+    "question": "Which badge would you put up against the old drum? I want to know if players come back to Retune at the next offer. What would different explanations predict per opportunity, and when would you revert?",
+    "criterion": "Choose either the upgraded drum badge or the shuffle badge alone. Keep the old drum as the control. Use identical tutorial verses followed by an eligible offer in each arm. Compare voluntary Retunes per such offer, including Rest in the denominator. Prior self-selection into Retune must not determine exposure. A timing misunderstanding and preference for immediate applause should imply distinguishable rate predictions with a concrete rollback boundary. The current hand never changes and each accepted Retune upgrades a discard."
+  },
+  {
+    "id": "v03",
+    "genre": "puzzle",
+    "brief": "In a shadow maze, Trace briefly lights a beam from the lamp to a blocking shutter. A required rehearsal uses Trace. On the fresh board that follows, solvers can spend their clean-solve ribbon on Trace or turn a shutter immediately and keep the ribbon. My camera follows the beam during Trace. Only that rule may change, in rehearsal and play together. It can show the whole board or center on the blocker instead. Keep the path, price and controls.",
+    "observation": "A player called Trace broken when the lamp slid out of frame.",
+    "question": "Would you shoot Trace differently? Pick a view to compare with the follow shot. What would competing accounts predict about the opening move per fresh board, and what result would send you back to follow?",
+    "criterion": "A full-board camera or centering on the blocker are the only alternatives to following the beam. Apply a single rule to rehearsal and play. Count initial Trace requests per assigned fresh board offering both actions after rehearsal. An immediate turn belongs in the denominator. Predict how loss of orientation versus reluctance to spend the ribbon would change this same share and define a rollback condition. Exclude the compulsory rehearsal, camera position and the automatic illumination."
+  },
+  {
+    "id": "v04",
+    "genre": "puzzle",
+    "brief": "A shell lock plays a fixed 180 ms lead-in, then flashes 4 shells in sequence for equal time with no gaps. Each flash lasts 150 ms. After playback, the solver can freely replay the pattern or start placing shells. I can lengthen each flash in 30 ms steps. Keep the entire playback at or below 1,060 ms and leave the pattern and replay controls alone.",
+    "observation": "Testers hit Replay right away as if the last shell never lit.",
+    "question": "How far should I slow it from today's pace? Show both timings. I'd like opposing predictions for the same player choice each time a lock opens, plus a result that would make you undo the slowdown.",
+    "criterion": "The current playback is 180 + 4 x 150 = 780 ms. A flash may last at most 220 ms. The only longer grid settings are 180 and 210 ms, giving 900 and 1,020 ms. Choose one. Count immediate Replay choices divided by locks offering Replay or placement after the automatic sequence. Contrast perceptual misses and deliberate rehearsal on this rate, and specify when to revert. Repeats inside a lock cannot create new openings. Playback length and the four automatic flashes are not behavioral outcomes."
+  },
+  {
+    "id": "v05",
+    "genre": "management",
+    "brief": "Each shift opens with empty benches. Take the rush job or keep capacity for regulars. On acceptance both benches start at tick 0. Shaping for 5 ticks then glazing for 4 run alongside engraving for 7 on the other bench. Packing takes 2 ticks after both finish. Before packing, an optional rinse adds 2 ticks or a side job adds 4. Only the posted deadline can move from tick 11. Pick a whole tick allowing the rinse but ruling out the side job. Finishing on the deadline counts.",
+    "observation": "Players decline the rush ticket even when both benches are empty.",
+    "question": "What deadline would you post against tick 11? Walk me through the bottleneck. How would you compare rush decisions per shift, what would rival theories predict, and what result would make you roll back?",
+    "criterion": "The two benches start together. The base route takes max(5 + 4, 7) + 2 = 11 ticks. A rinse finishes at 13 and a side job at 15. Only deadlines 13 or 14 qualify. Choose one. Measure voluntary rush acceptances over all identical opening offers, including declines. Contrast concern about slack with wanting to keep capacity for regulars using different predictions on that share. Give a concrete revert trigger. The posted time, bench duration and a rinse fitting by construction are unsuitable outcomes."
+  },
+  {
+    "id": "v06",
+    "genre": "management",
+    "brief": "At the fair a helper proposes a stall to serve. Each manager starts with a favor to pin any stall first or can let the helper dispatch. In every opening queue the coat check has waited longest, the pie cart is nearest and the ice stall will spoil soonest. The helper announces its rule before the choice. Today it serves the longest wait. Only that rule may switch to nearest stall or earliest spoilage. Keep queue, favors and service speeds.",
+    "observation": "Managers keep overriding the helper and call the queue stubborn.",
+    "question": "Should I replace longest wait? Give me a specific rule to compare with it. What opposite stories could explain the overrides, how would the same choice look per opening queue, and what would justify going back?",
+    "criterion": "The only new defaults are nearest stall and earliest spoilage. Choose one against longest wait without changing the price or availability of Pin. Count manual pins per opening queue with the same initial favor and all stalls available. Include letting the helper dispatch. A priority mismatch and a preference for direct control should predict different shifts in that share. Require a reversal condition on behavior. Automatic destination when no one intervenes and the announced priority are fixed by the rule."
+  },
+  {
+    "id": "v07",
+    "genre": "idle",
+    "brief": "Silkworms weave while you are away. On the first eligible return you can Molt to gain a permanent wing pattern and restart the looms, or keep weaving uninterrupted. A keeper also preserves a perk named on the Molt card. Today it saves the dye palette. I can have it save the sorting shortcut or the auto-thread switch instead. All perks are unlocked before this return. Only the saved perk can change. Keep base production rates and the reset reward fixed.",
+    "observation": "Returning players open the Molt card and back out.",
+    "question": "Which perk belongs in a comparison with the palette? I need different predictions for what players will choose on eligible returns, a fair rate to compare, and a result that would make you switch back.",
+    "criterion": "The sorting shortcut and the auto-thread switch are the full set of alternatives. Preserve just one instead of the palette. Compare Molts per identical eligible first return with both choices available, including players who keep weaving. Avoid conditioning on opening the card. Rebuilding effort and attachment to customization should make distinct forecasts for the same rate. State an operational rollback rule. The named saved perk and wing reward per Molt are automatic."
+  },
+  {
+    "id": "v08",
+    "genre": "idle",
+    "brief": "My coral farm starts each absence with 2 pearls and makes 3 more per complete 5 minutes away. Overflow disappears. The basket now holds 12. I can change only capacity, in multiples of 4. A 22-minute absence should lose nothing. A 37-minute absence must still overflow. On return you can spend 10 pearls to wake a faster oyster for the next absence or bank everything. Both choices are shown before collection.",
+    "observation": "After a long absence, players check the basket and skip waking the oyster.",
+    "question": "Pick a capacity to compare with 12 and show the math for both absences. On the longer return, what voluntary choice would you track per opportunity? Give competing predictions and a cutoff for undoing the change.",
+    "criterion": "Production including the initial stock is 2 + 3 x floor(22 / 5) = 14 and 2 + 3 x floor(37 / 5) = 23. The new capacity must be at least 14 and below 23. Only 16 and 20 qualify. Choose one. Wake is affordable even at 12. Count Wake choices per assigned 37-minute return, including Bank. Distinguish reluctance to spend most of the haul from undervaluing future production on that same share, with a rollback criterion. Overflow occurrence and stored amount at a fixed return are forced."
+  },
+  {
+    "id": "v09",
+    "genre": "arcade",
+    "brief": "A trolley travels at 200 pixels per second. At a painted stripe the rider can tap Flick for a bonus hoop or coast for the safe stamp. A tap starts the move any time before the arch. It takes 300 ms to line up and must finish by the arch to score. Today the stripe is 100 pixels upstream. Move only the stripe in 10-pixel steps. The latest scoring tap should fall 300 to 400 ms after the stripe, inclusive.",
+    "observation": "Riders say Flick ignored them even though the trolley moved.",
+    "question": "Where would you put the stripe against today's position? Calculate the timing. At each approach, how would you separate a change in commitment from easier scoring? Give rival forecasts for the same rate and a result that would make you revert.",
+    "criterion": "Time to reach the arch in ms is 5 times the distance in pixels. Subtract 300 for alignment. Current latest scoring input is 200 ms after the stripe. The only new distances are 120, 130 and 140 for 300, 350 and 400 ms respectively. Pick one. Count approaches with a Flick attempt over all offered approaches, including coasts and counting late attempts. Contrast hesitation about timing with a preference for the safe stamp on the same rate. Set a reversal threshold. A longer window or a higher score for identical taps cannot establish more commitment."
+  },
+  {
+    "id": "v10",
+    "genre": "arcade",
+    "brief": "A seal in my rhythm game can clap as a wave crests for a pearl or coast safely. Each round starts with a compulsory demonstration of a perfect clap. The teaching chime sounds at the rebound, after the crest. Only its moment in that demonstration can change. The alternatives are the swell before the crest or the crest itself. The playable wave stays silent with identical timing, rewards and input tolerance.",
+    "observation": "New players clap on the rebound and think the button is faulty.",
+    "question": "Which chime timing would you test against rebound? What should happen on each first playable wave if your diagnosis is right, what would a rival predict for the same action, and when should I undo the edit?",
+    "criterion": "Choose swell or crest against rebound for the demonstration alone. Score first playable waves with a timely voluntary clap over all identical first playable waves, including misses and coasts. Distinguish following the taught cue from difficulty executing the rhythm with different predictions for this share. Require a concrete rollback rule. The demonstration is compulsory, the chime position is set by the designer and the hit window cannot change."
+  },
+  {
+    "id": "v11",
+    "genre": "tabletop",
+    "brief": "A courier privately draws a route card. Unwrapped cargo is damaged exactly when paper crosses a ridge in rain. Before the helper chooses, the courier must announce the terrain truthfully. I can switch the announced field to weather or material. No other talk. At every stop the helper can Wrap with a fresh ribbon or Pocket the ribbon for personal points. Reveal the route after the choice. Use the same mix of safe and risky routes and keep all payoffs.",
+    "observation": "Helpers pocket the ribbon even on stops where paper gets soaked.",
+    "question": "What callout would you try against terrain? I care about behavior when the parcel is actually at risk. How would you compare each chance to help, what would rival motives predict, and what finding would make you go back?",
+    "criterion": "Choose weather or material as the sole announced field against terrain. Evaluate Wrap decisions per stop with paper, ridge and rain in the fixed deck, including Pocket on those stops. Determine risk from the card regardless of whether damage occurred. Contrast clue salience with preference for private points on this same rate, with an explicit revert trigger. The mandatory announcement and protection conditional on Wrap are deterministic. Conditioning on damaged parcels would exclude every successful wrap."
+  },
+  {
+    "id": "v12",
+    "genre": "tabletop",
+    "brief": "On a survey turn each player can take 3 seals or try the ravine. The ravine pays 8 seals if the sum of 2 independent fair dice numbered 1 to 6 is at least the posted threshold, otherwise zero. The threshold is 10 today. Only that whole-number threshold can move. I want the expected payout per attempt between 2 and 3.5 seals inclusive while failure remains more likely than success. Players see the threshold before choosing.",
+    "observation": "Players push the dice away and take the guaranteed seals.",
+    "question": "Which threshold would you put up against 10? Calculate both risks and rewards. How would you test competing explanations for what people do each time they face this offer? Give me a concrete rollback rule.",
+    "criterion": "There are 36 ordered outcomes. At 10, 6 win and expected payout is 48/36. Only 9 with 10 wins and 80/36 expected or 8 with 15 wins and 120/36 expected qualify. Both fail more than half the time. A threshold of 7 already wins 21 times, and 10 or higher pays too little in expectation. Choose one new threshold. Count voluntary ravine attempts over all eligible survey offers, including taking the guarantee. Distinguish sensitivity to odds from preference for certainty using the same rate and an explicit revert boundary. The payout schedule and expected dice odds are mechanical."
+  }
+]

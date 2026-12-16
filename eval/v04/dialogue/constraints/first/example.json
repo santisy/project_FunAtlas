@@ -1,0 +1,122 @@
+{
+  "edition": "14115e001b167b2265ca7947e9b629feb273b175caafddb4eb2117ffaa135ad7",
+  "brief": "In my tabletop game a turn lasts 30 seconds. A forced dice animation locks input for five.",
+  "turns": [
+    {
+      "question": "Should those five seconds count against the turn? What does the pinned player account tell us?",
+      "answer": "Yes, count the five seconds against the turn. The pinned Catan Universe review is one player's frustration that a roll lockout drained limited time; it cannot show frequency or cause. Counting it keeps the 30-second budget honest and makes the lockout a real cost. The alternative is to pause the clock during the animation, which protects the player's time but weakens pressure. Test which one you want before tuning the animation length.",
+      "revision": null,
+      "experiment": {
+        "change": "Run one table where the lockout counts against the turn and one where it pauses the clock.",
+        "observe": "Share of turns ending by timeout and player reports of time pressure, per table.",
+        "reconsider": "If pausing shows no reduction in timeout or reported pressure, counting is not the lever."
+      },
+      "grounding": "cited",
+      "cited": [
+        "g544730-r0abaf730568148-8f4bb32d19"
+      ],
+      "provider_stages": [
+        "understand",
+        "answer"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "ccc5e409034c2f466964dd2b8b9bd389f64863288eeebbae7563e5f7156e7eba",
+          "prompt_tokens": 785,
+          "completion_tokens": 108,
+          "cache_hits": 640,
+          "ms": 664.366
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "976bfe4b385639aeb83457d9bec4f8f20f915f577e5ba737c7746a898b3eb9e6",
+          "prompt_tokens": 2239,
+          "completion_tokens": 373,
+          "cache_hits": 2048,
+          "ms": 2091.565
+        }
+      ],
+      "status": "proposal",
+      "mechanism": {
+        "rule": "Count the five-second dice lockout against the 30-second turn clock.",
+        "behavior": "Players must decide and roll within the remaining 25 seconds.",
+        "experience": "Possible time pressure and frustration during the lockout.",
+        "alternative": "Pausing the clock during the lockout could feel fairer but reduce urgency."
+      },
+      "contrast": {
+        "assumption": "The lockout is unavoidable and the clock is the binding constraint.",
+        "hold_fixed": "Same 30-second turn, same five-second animation, same dice outcomes.",
+        "prediction": "If counting causes frustration, players report time pressure during the lockout.",
+        "rival_prediction": "If the lockout is not the cause, frustration tracks other delays or turn length instead."
+      }
+    },
+    {
+      "question": "The online match must keep a fixed 30-second deadline. What could I change and test instead?",
+      "answer": "Keep the 30-second deadline and count the five-second lock. Binding arithmetic: 30 total, 5 mandatory lock, 25 usable. The lock is spent before any input, so the player has 25 controllable seconds. A display change cannot add time. Test one reachable change: pause the clock during the lock, giving 30 usable seconds. Both arms fit the hard limit.",
+      "revision": "The earlier advice survives: count the five seconds against the turn. The designer's correction fixes the deadline at 30 seconds and the lock at five, so the lock is a real cost. Only designer rules grant actions and costs; no display change creates time.",
+      "experiment": {
+        "change": "Compare counting the lock against pausing the clock during the lock.",
+        "observe": "Share of turns ending in time-out, with eligible denominator all turns.",
+        "reconsider": "If pausing removes pressure without changing time-outs, keep counting."
+      },
+      "grounding": "uncited",
+      "cited": [],
+      "provider_stages": [
+        "understand",
+        "answer"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "ad7828e72a1c7a51c1a5bf9593fba82abfa435acadefbd4078f22321d759c8bf",
+          "prompt_tokens": 931,
+          "completion_tokens": 117,
+          "cache_hits": 512,
+          "ms": 950.912
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "ef02e6143be91a749608b6cd174bd6bdc31443a96281b10fb8dd2db143f73cf2",
+          "prompt_tokens": 2284,
+          "completion_tokens": 346,
+          "cache_hits": 640,
+          "ms": 1912.112
+        }
+      ],
+      "status": "proposal",
+      "mechanism": {
+        "rule": "Count the five-second lock against the 30-second turn.",
+        "behavior": "Player must act within 25 controllable seconds.",
+        "experience": "Pressure and a felt cost for the forced animation.",
+        "alternative": "The lock may feel like lost time rather than tension."
+      },
+      "contrast": {
+        "assumption": "The 30-second deadline is fixed and the lock is mandatory.",
+        "hold_fixed": "Same 30-second deadline, same five-second lock, same dice outcome.",
+        "prediction": "Counting the lock yields 25 usable seconds and more time-outs or rushed moves.",
+        "rival_prediction": "Pausing the clock yields 30 usable seconds and fewer time-outs."
+      }
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "prompt_tokens": 6239,
+    "cache_hits": 3840,
+    "completion_tokens": 944,
+    "estimated_peak_cny": 0.0125036
+  },
+  "scope": "Read-only QA preview with verified MCP calls. Results apply to this development edition.",
+  "client_sha256": "9190aeb152e28fd0c262946056733d9fee43fea4f36afa27519d6a4f83ca8ec0",
+  "transcript_sha256": "34c872c9a3b2c377b0f6b5eaef7c1c0510ed3e16c6f3c1d56a2ae01687f24c42",
+  "example_sha256": "aa6ae63d2c430aa5100eb7825968a9fb33db193f75f1f714099d16a30c43465b",
+  "pin": "g544730-r0abaf730568148-8f4bb32d19"
+}

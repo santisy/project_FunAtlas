@@ -1,0 +1,155 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"status\": \"complete\",\n  \"build\": \"80b4e29f336ca4b896260d02c1bc04abe11bdfc0b20ec7ca9c52f98ddfecffc0\",\n  \"seed\": 733,\n  \"outcome\": \"won\",\n  \"clicks\": 6,\n  \"replayed\": 6,\n  \"traceHash\": \"bae35e49d0d6031c6823036fdf8ff1546f9b56d28d6fb90bba9bde7378e2c8d4\",\n  \"observations\": \"Sky Post. In one automated run the pilot won after five flights and a card draft.\\nStep 5. 3 legal controls. Each was clicked and accepted.\\nObserved choice Sun Sail. Fly 4 km, gain 1 fuel. Reach 15 km with 9 fuel. Next, 9 fuel. Bolt 8 km.\\nState before the click. Reach 22 km in five flights. 11 km flown, 8 fuel, 2 flights left. Each note shows how far you could fly on your last flight.\\nExhaustive endings count different sequences of button positions. They are not player odds.\\nSun Sail left 9 fuel at 15 km. 2 of 3 continuations win.\\nFuel Stop left 9 fuel at 13 km. 0 of 3 continuations win.\\nBolt left 3 fuel at 19 km. 2 of 3 continuations win.\\nNo implementation defect was observed in these transitions. Human response is unknown.\",\n  \"decision\": {\n    \"chart\": \"4c46b167e8e6a37888491ed5db6c4ac5015eab58736557ce0d6826b00ebb1939\",\n    \"step\": 5,\n    \"reason\": \"won_with_losing_alternative\",\n    \"prefix\": \"1111\",\n    \"played\": \"pick1\",\n    \"before\": \"256fa30d2cc1b308b89de8924457cee4834a45bb1b0dc9b8bdcc300ecc24144f\",\n    \"choices\": [\n      {\n        \"action\": \"pick1\",\n        \"name\": \"Sun Sail\",\n        \"km\": 15,\n        \"fuel\": 9,\n        \"phase\": \"play\",\n        \"winning\": 2,\n        \"endings\": 3,\n        \"witness\": \"111100\",\n        \"after\": \"9dea02f590ed0bc0278c3665be6af39e5d49ee5769b902bdab5de691bcf0bbc2\",\n        \"winEnd\": \"50a687e26b920d2f0f938f868e8db3dcdda03b8201dd336646f4153727011475\"\n      },\n      {\n        \"action\": \"pick2\",\n        \"name\": \"Fuel Stop\",\n        \"km\": 13,\n        \"fuel\": 9,\n        \"phase\": \"play\",\n        \"winning\": 0,\n        \"endings\": 3,\n        \"witness\": null,\n        \"after\": \"f81188a8e3186cc9422b4c61c95be7a08660c02190357f5bd8b0d6516fd3e714\"\n      },\n      {\n        \"action\": \"pick3\",\n        \"name\": \"Bolt\",\n        \"km\": 19,\n        \"fuel\": 3,\n        \"phase\": \"play\",\n        \"winning\": 2,\n        \"endings\": 3,\n        \"witness\": \"111120\",\n        \"after\": \"a87077fba9bedc6f48e445a1c5c86dc2c309c7f69670451e10c63d76108115d1\",\n        \"winEnd\": \"3c0251dd8f9c208f937b5bf7a7b6854917ca34f81268a0ec5bc62ba14cfae1de\"\n      }\n    ]\n  },\n  \"feedback\": {\n    \"status\": \"proposal\",\n    \"answer\": \"Test one cue: show each control's projected fuel and distance after the click, not just the current note. Sun Sail and Bolt both had 2 of 3 winning continuations, so the choice is not about picking the unique winner. A player may prefer the safer-looking fuel margin or the longer reach. Compare the same step with and without the projection cue; measure which control is chosen and whether the choice matches the player's stated goal.\",\n    \"mechanism\": {\n      \"rule\": \"Add a post-click projection cue showing resulting distance and fuel for each control.\",\n      \"behavior\": \"Player compares projected outcomes before choosing among Sun Sail, Bolt, or Fuel Stop.\",\n      \"experience\": \"May feel more informed or more pressured by visible tradeoffs.\",\n      \"alternative\": \"Player may already infer outcomes from the existing last-flight note and choose on fuel margin alone.\"\n    },\n    \"experiment\": {\n      \"change\": \"Show projected distance and fuel per control on this step only.\",\n      \"observe\": \"Share of choices matching the player's stated goal, with eligible players who reached the step as denominator.\",\n      \"reconsider\": \"If choices do not shift and players report the cue as noise, keep the current note and drop the projection.\"\n    },\n    \"references\": [],\n    \"sources\": [],\n    \"question\": null,\n    \"contrast\": {\n      \"assumption\": \"Players do not reliably compute post-click distance and fuel from current notes.\",\n      \"hold_fixed\": \"Same step, same three legal controls, same reach target and flight count.\",\n      \"prediction\": \"With the cue, choices shift toward the control matching the player's stated goal more often.\",\n      \"rival_prediction\": \"Choices stay the same because players already read the existing note and decide on fuel margin.\"\n    }\n  },\n  \"actions\": [\n    {\n      \"step\": 1,\n      \"action\": \"pick2\",\n      \"label\": \"Sun Sail. Fly 4 km, gain 1 fuel. Reach 4 km with 5 fuel. Next, 5 fuel. Express 5 km.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 2,\n        \"phase\": \"play\"\n      }\n    },\n    {\n      \"step\": 2,\n      \"action\": \"pick2\",\n      \"label\": \"Tailwind. Fly 3 km, gain 2 fuel. Reach 7 km with 7 fuel. Next, 7 fuel. Bolt 8 km.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 3,\n        \"phase\": \"reward\"\n      }\n    },\n    {\n      \"step\": 3,\n      \"action\": \"pick2\",\n      \"label\": \"Add Bolt for the next three flights. 8 km for 5 fuel, else 2 km free.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 4,\n        \"phase\": \"play\"\n      }\n    },\n    {\n      \"step\": 4,\n      \"action\": \"pick2\",\n      \"label\": \"Sun Sail. Fly 4 km, gain 1 fuel. Reach 11 km with 8 fuel. Next, 8 fuel. Bolt 8 km.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 5,\n        \"phase\": \"play\"\n      }\n    },\n    {\n      \"step\": 5,\n      \"action\": \"pick1\",\n      \"label\": \"Sun Sail. Fly 4 km, gain 1 fuel. Reach 15 km with 9 fuel. Next, 9 fuel. Bolt 8 km.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 6,\n        \"phase\": \"play\"\n      }\n    },\n    {\n      \"step\": 6,\n      \"action\": \"pick1\",\n      \"label\": \"Express. Fly 7 km, spend 4 fuel. Reach 22 km with 5 fuel. 7 or more fuel powers full speed.\",\n      \"result\": {\n        \"stage\": 1,\n        \"turn\": 7,\n        \"phase\": \"won\"\n      }\n    }\n  ]\n}"
+    }
+  ],
+  "structuredContent": {
+    "status": "complete",
+    "build": "80b4e29f336ca4b896260d02c1bc04abe11bdfc0b20ec7ca9c52f98ddfecffc0",
+    "seed": 733,
+    "outcome": "won",
+    "clicks": 6,
+    "replayed": 6,
+    "traceHash": "bae35e49d0d6031c6823036fdf8ff1546f9b56d28d6fb90bba9bde7378e2c8d4",
+    "observations": "Sky Post. In one automated run the pilot won after five flights and a card draft.\nStep 5. 3 legal controls. Each was clicked and accepted.\nObserved choice Sun Sail. Fly 4 km, gain 1 fuel. Reach 15 km with 9 fuel. Next, 9 fuel. Bolt 8 km.\nState before the click. Reach 22 km in five flights. 11 km flown, 8 fuel, 2 flights left. Each note shows how far you could fly on your last flight.\nExhaustive endings count different sequences of button positions. They are not player odds.\nSun Sail left 9 fuel at 15 km. 2 of 3 continuations win.\nFuel Stop left 9 fuel at 13 km. 0 of 3 continuations win.\nBolt left 3 fuel at 19 km. 2 of 3 continuations win.\nNo implementation defect was observed in these transitions. Human response is unknown.",
+    "decision": {
+      "chart": "4c46b167e8e6a37888491ed5db6c4ac5015eab58736557ce0d6826b00ebb1939",
+      "step": 5,
+      "reason": "won_with_losing_alternative",
+      "prefix": "1111",
+      "played": "pick1",
+      "before": "256fa30d2cc1b308b89de8924457cee4834a45bb1b0dc9b8bdcc300ecc24144f",
+      "choices": [
+        {
+          "action": "pick1",
+          "name": "Sun Sail",
+          "km": 15,
+          "fuel": 9,
+          "phase": "play",
+          "winning": 2,
+          "endings": 3,
+          "witness": "111100",
+          "after": "9dea02f590ed0bc0278c3665be6af39e5d49ee5769b902bdab5de691bcf0bbc2",
+          "winEnd": "50a687e26b920d2f0f938f868e8db3dcdda03b8201dd336646f4153727011475"
+        },
+        {
+          "action": "pick2",
+          "name": "Fuel Stop",
+          "km": 13,
+          "fuel": 9,
+          "phase": "play",
+          "winning": 0,
+          "endings": 3,
+          "witness": null,
+          "after": "f81188a8e3186cc9422b4c61c95be7a08660c02190357f5bd8b0d6516fd3e714"
+        },
+        {
+          "action": "pick3",
+          "name": "Bolt",
+          "km": 19,
+          "fuel": 3,
+          "phase": "play",
+          "winning": 2,
+          "endings": 3,
+          "witness": "111120",
+          "after": "a87077fba9bedc6f48e445a1c5c86dc2c309c7f69670451e10c63d76108115d1",
+          "winEnd": "3c0251dd8f9c208f937b5bf7a7b6854917ca34f81268a0ec5bc62ba14cfae1de"
+        }
+      ]
+    },
+    "feedback": {
+      "status": "proposal",
+      "answer": "Test one cue: show each control's projected fuel and distance after the click, not just the current note. Sun Sail and Bolt both had 2 of 3 winning continuations, so the choice is not about picking the unique winner. A player may prefer the safer-looking fuel margin or the longer reach. Compare the same step with and without the projection cue; measure which control is chosen and whether the choice matches the player's stated goal.",
+      "mechanism": {
+        "rule": "Add a post-click projection cue showing resulting distance and fuel for each control.",
+        "behavior": "Player compares projected outcomes before choosing among Sun Sail, Bolt, or Fuel Stop.",
+        "experience": "May feel more informed or more pressured by visible tradeoffs.",
+        "alternative": "Player may already infer outcomes from the existing last-flight note and choose on fuel margin alone."
+      },
+      "experiment": {
+        "change": "Show projected distance and fuel per control on this step only.",
+        "observe": "Share of choices matching the player's stated goal, with eligible players who reached the step as denominator.",
+        "reconsider": "If choices do not shift and players report the cue as noise, keep the current note and drop the projection."
+      },
+      "references": [],
+      "sources": [],
+      "question": null,
+      "contrast": {
+        "assumption": "Players do not reliably compute post-click distance and fuel from current notes.",
+        "hold_fixed": "Same step, same three legal controls, same reach target and flight count.",
+        "prediction": "With the cue, choices shift toward the control matching the player's stated goal more often.",
+        "rival_prediction": "Choices stay the same because players already read the existing note and decide on fuel margin."
+      }
+    },
+    "actions": [
+      {
+        "step": 1,
+        "action": "pick2",
+        "label": "Sun Sail. Fly 4 km, gain 1 fuel. Reach 4 km with 5 fuel. Next, 5 fuel. Express 5 km.",
+        "result": {
+          "stage": 1,
+          "turn": 2,
+          "phase": "play"
+        }
+      },
+      {
+        "step": 2,
+        "action": "pick2",
+        "label": "Tailwind. Fly 3 km, gain 2 fuel. Reach 7 km with 7 fuel. Next, 7 fuel. Bolt 8 km.",
+        "result": {
+          "stage": 1,
+          "turn": 3,
+          "phase": "reward"
+        }
+      },
+      {
+        "step": 3,
+        "action": "pick2",
+        "label": "Add Bolt for the next three flights. 8 km for 5 fuel, else 2 km free.",
+        "result": {
+          "stage": 1,
+          "turn": 4,
+          "phase": "play"
+        }
+      },
+      {
+        "step": 4,
+        "action": "pick2",
+        "label": "Sun Sail. Fly 4 km, gain 1 fuel. Reach 11 km with 8 fuel. Next, 8 fuel. Bolt 8 km.",
+        "result": {
+          "stage": 1,
+          "turn": 5,
+          "phase": "play"
+        }
+      },
+      {
+        "step": 5,
+        "action": "pick1",
+        "label": "Sun Sail. Fly 4 km, gain 1 fuel. Reach 15 km with 9 fuel. Next, 9 fuel. Bolt 8 km.",
+        "result": {
+          "stage": 1,
+          "turn": 6,
+          "phase": "play"
+        }
+      },
+      {
+        "step": 6,
+        "action": "pick1",
+        "label": "Express. Fly 7 km, spend 4 fuel. Reach 22 km with 5 fuel. 7 or more fuel powers full speed.",
+        "result": {
+          "stage": 1,
+          "turn": 7,
+          "phase": "won"
+        }
+      }
+    ]
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.4.0"
+    }
+  }
+}

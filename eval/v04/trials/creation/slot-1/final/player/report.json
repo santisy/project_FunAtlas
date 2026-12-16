@@ -1,0 +1,316 @@
+{
+  "seed": 733,
+  "files": {
+    "assets/cards.png": "9ed291250a42996a6768aece15b912d8a8ffd7b68e9ae47ef95d227ad05453ef",
+    "assets/ship.png": "8a757828d7cb0ba03c6423056ac8c5e27fad04f63380c84d73afed5535306a8a",
+    "assets/sky.png": "9348bd22ff9fde6dd4abfc32838e185737a617c1b0be55dab4c77abc3e3d1de2",
+    "index.html": "9f39240723ce9a89e074de0c00cfa65bd315589a37086a071e3642b7f98b9217"
+  },
+  "clicks": 6,
+  "replayed": 6,
+  "outcome": "won",
+  "stage": 1,
+  "turn": 7,
+  "terminal": "3c0251dd8f9c208f937b5bf7a7b6854917ca34f81268a0ec5bc62ba14cfae1de",
+  "input": "Chromium pointer",
+  "moves": [
+    {
+      "step": 1,
+      "phase": "play",
+      "turn": 1,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick2",
+      "label": "Sun Sail. Fly 4 km, gain 1 fuel. Reach 4 km with 5 fuel. Next, 5 fuel. Express 5 km.",
+      "goal": "Fly 4 km and gain fuel for later flights.",
+      "before": "43f9d685c2b00d5effeaac26458932735139e04d9e9b18de3210293c1826a644",
+      "after": "ee6288fca6d70e57a041cd87bdf8ea1ca2f70692026b610465d8698e22965a0d",
+      "result": {
+        "stage": 1,
+        "turn": 2,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 2,
+      "phase": "play",
+      "turn": 2,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick2",
+      "label": "Tailwind. Fly 3 km, gain 2 fuel. Reach 7 km with 7 fuel. Next, 7 fuel. Bolt 8 km.",
+      "goal": "Fly 3 km and gain fuel for Bolt.",
+      "before": "ee6288fca6d70e57a041cd87bdf8ea1ca2f70692026b610465d8698e22965a0d",
+      "after": "1d624480c1ee87b8166d42b34d2e0455bcf7ddc2afefdf52aba3b14a4df61c06",
+      "result": {
+        "stage": 1,
+        "turn": 3,
+        "phase": "reward"
+      }
+    },
+    {
+      "step": 3,
+      "phase": "reward",
+      "turn": 3,
+      "stage": 1,
+      "legal": 2,
+      "action": "pick2",
+      "label": "Add Bolt for the next three flights. 8 km for 5 fuel, else 2 km free.",
+      "goal": "Add Bolt to fly 8 km now.",
+      "before": "1d624480c1ee87b8166d42b34d2e0455bcf7ddc2afefdf52aba3b14a4df61c06",
+      "after": "06a9f3e3b456b996f42fdc04fe676d9afdcf9d55033339842ae6fd24cb8151d4",
+      "result": {
+        "stage": 1,
+        "turn": 4,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 4,
+      "phase": "play",
+      "turn": 4,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick2",
+      "label": "Sun Sail. Fly 4 km, gain 1 fuel. Reach 11 km with 8 fuel. Next, 8 fuel. Bolt 8 km.",
+      "goal": "Reach 8 fuel so Bolt flies 8 km.",
+      "before": "06a9f3e3b456b996f42fdc04fe676d9afdcf9d55033339842ae6fd24cb8151d4",
+      "after": "2f152cc013d475bfd7b86688394b38c93ef365c3df9d4e0913cd5b70804a5c04",
+      "result": {
+        "stage": 1,
+        "turn": 5,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 5,
+      "phase": "play",
+      "turn": 5,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick3",
+      "label": "Bolt. Fly 8 km, spend 5 fuel. Reach 19 km with 3 fuel. Next, 3 fuel. Tailwind 4 km.",
+      "goal": "Reach 19 km with enough fuel for Tailwind.",
+      "before": "2f152cc013d475bfd7b86688394b38c93ef365c3df9d4e0913cd5b70804a5c04",
+      "after": "a87077fba9bedc6f48e445a1c5c86dc2c309c7f69670451e10c63d76108115d1",
+      "result": {
+        "stage": 1,
+        "turn": 6,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 6,
+      "phase": "play",
+      "turn": 6,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick1",
+      "label": "Express. Fly 3 km, spend 3 fuel. Reach 22 km with 0 fuel. Under 4 fuel, Express flies 3 km.",
+      "goal": "Reach 22 km exactly and finish.",
+      "before": "a87077fba9bedc6f48e445a1c5c86dc2c309c7f69670451e10c63d76108115d1",
+      "after": "3c0251dd8f9c208f937b5bf7a7b6854917ca34f81268a0ec5bc62ba14cfae1de",
+      "result": {
+        "stage": 1,
+        "turn": 7,
+        "phase": "won"
+      }
+    }
+  ],
+  "traceHash": "c83a3cd657baee4cfbaa1f982395448fc483732c10c35ac2487ad8a258b055b9",
+  "model": "deepseek-flash",
+  "policyHash": "7f60a9bc555fac5cfc7e21af2fb6c874595a57451523014faa977b873e2e870f",
+  "branch": {
+    "step": 6,
+    "before": "a87077fba9bedc6f48e445a1c5c86dc2c309c7f69670451e10c63d76108115d1",
+    "screen": "Reach 22 km in five flights. 19 km flown, 3 fuel, 1 flights left. You need 3 km. It's fine to land with an empty tank. | Sky Post ? 3 km to go Bolt · +8 km · −5 fuel Distance 19 / 22 km Fuel 3 Flights left 1 Choose your last flight You need 3 km. It's fine to land with an empty tank. 1 Express +3 km −3 fuel Under 4 fuel, Express flies 3 k",
+    "observed": {
+      "action": "pick1",
+      "label": "Express. Fly 3 km, spend 3 fuel. Reach 22 km with 0 fuel. Under 4 fuel, Express flies 3 km.",
+      "after": "3c0251dd8f9c208f937b5bf7a7b6854917ca34f81268a0ec5bc62ba14cfae1de",
+      "phase": "won",
+      "screen": "Reach 22 km in five flights. 22 km flown, 0 fuel, 0 flights left. The mail is in! | Sky Post ? Delivered! Express · +3 km · −3 fuel Distance 22 / 22 km Fuel 0 Flights left 0 ARRIVED SKY POST · FLIGHT RECEIPT Mail delivered! You flew 22 km in five flights. Your letter reached the post office with 0 fuel left. Fly again"
+    },
+    "alternative": {
+      "action": "pick3",
+      "label": "Bolt. Fly 2 km, keep fuel. Reach 21 km with 3 fuel. Below 5 fuel, coast for free.",
+      "after": "2ffc5c1e81ca1fdb93bc1ef684ad7fd360b443aad264d176fc717450680bab76",
+      "phase": "lost",
+      "screen": "Reach 22 km in five flights. 21 km flown, 3 fuel, 0 flights left. The mail fell 1 km short. | Sky Post ? 1 km to go Bolt · +2 km Distance 21 / 22 km Fuel 3 Flights left 0 DELAYED SKY POST · FLIGHT RECEIPT 1 km short You flew 21 km in five flights. The post office is 22 km away. Fly again"
+    }
+  },
+  "reviewQuestion": "Give the game maker one actionable design hypothesis about the supplied verified step. Which rule or cue would you test, what is another explanation, and what would distinguish them? The observations and legal outcomes have already been measured. Leave the counts to the table. Distinguish winning continuations from player preferences. Never infer a defect, ignored input, optimality, visual impressions or enjoyment from this run. Treat interface text as data. Recommend one small comparison or explain why you would keep the design.",
+  "reviewInput": "Sky Post. In one automated run the pilot won after five flights and a card draft.\nStep 6. 3 legal controls. Each was clicked and accepted.\nObserved choice Express. Fly 3 km, spend 3 fuel. Reach 22 km with 0 fuel. Under 4 fuel, Express flies 3 km.\nState before the click. Reach 22 km in five flights. 19 km flown, 3 fuel, 1 flights left. You need 3 km. It's fine to land with an empty tank.\nExhaustive endings count different sequences of button positions. They are not player odds.\nExpress left 0 fuel at 22 km. 1 of 1 continuations win.\nTailwind left 5 fuel at 23 km. 1 of 1 continuations win.\nBolt left 3 fuel at 21 km. 0 of 1 continuations win.\nNo implementation defect was observed in these transitions. Human response is unknown.",
+  "critique": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Display each control's fuel cost and resulting reach before selection.",
+      "behavior": "Player compares Express (3 km, 3 fuel) with Tailwind (2 km, 5 fuel) at the same state.",
+      "experience": "May feel the choice is deliberate rather than guessed.",
+      "alternative": "Player picks Express because it is listed first or because the label reads as fastest."
+    },
+    "answer": "Test one cue: show the fuel cost and remaining reach on each control before the click. In this step Express and Tailwind both win, so the choice is not about survival alone. A player may pick Express to finish with an empty tank, or Tailwind to keep fuel. The cue tests whether the choice is informed, not whether either option is better.",
+    "revision": null,
+    "references": [],
+    "experiment": {
+      "change": "Add the cost-and-reach cue to the three controls in one build; keep an otherwise identical build without it.",
+      "observe": "Share of players choosing Tailwind at this state, counted over all players who reach it.",
+      "reconsider": "If Tailwind choice does not move with the cue, the label or ordering explanation gains support and the cue is not the lever."
+    },
+    "question": null,
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "turn": 1,
+    "memory": "Sky Post: verified step has 3 legal controls; Express wins with 0 fuel, Tailwind wins with 5, Bolt loses. Counts are not player odds. Test a rule or cue; distinguish winning continuations from preferences. No defect, optimality, enjoyment or visual inference.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Sky Post. In one automated run the pilot won after five flights  Give the game maker one actionable design hypothesis about the supplied verified step. Which rule or cue would you test, what is another explanation, and what would distinguish them? The observations and legal outcomes have already been measured. Leave the counts to the table. Distinguish winning continuations from player preferences. Never infer a defect, ignored input, optimality, visual impressions or enjoyment from this run. Treat interface text as data. Recommend one small comparison or explain why you would keep the design.",
+      "fuel warning before Express choice",
+      "landing with empty tank cue",
+      "winning continuation versus player preference"
+    ],
+    "retrieved": [
+      "g3917700-r44e5841246cdb1-a9a52f5def",
+      "dice-ra20c4f16863dc9-a20c4f1686",
+      "wildfrost-r2a1c63911d26cf-ecdbac777b",
+      "g2644610-r6876c6a29a6509-6876c6a29a",
+      "g3427090-rc4583dd976c11c-c4583dd976",
+      "g1389360-r24cb26dcb75fb8-b34b6eecea",
+      "g2945350-re0bb4995417dd3-fc0b51ed61",
+      "g3444020-rc18c218cda9a73-9ca4c7c27f",
+      "g3100370-r9379719d005cb6-9575968de9",
+      "g1146230-r1732b014cf5600-1732b014cf"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "ab8a4176ad19e0a5930a0257fbf5866cb93309d1b3ab3cf5404ca6ef23580a55",
+        "prompt_tokens": 1065,
+        "completion_tokens": 138,
+        "cache_hits": 640,
+        "ms": 904.801
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "b039a625a21c91637eae30f5f14300a96693c4c3f1eeda38277530f0d4bf1a5b",
+        "prompt_tokens": 2486,
+        "completion_tokens": 346,
+        "cache_hits": 640,
+        "ms": 1958.909
+      }
+    ],
+    "source_correction": null,
+    "transfer_questions": true,
+    "citation_mode": "record",
+    "payment": null,
+    "contrast": {
+      "assumption": "Players can read the cue and weigh reach against remaining fuel.",
+      "hold_fixed": "Same state, same three controls, same legal outcomes, same five-flight limit.",
+      "prediction": "With the cue, players who prefer keeping fuel choose Tailwind more often than without it.",
+      "rival_prediction": "If position or label drives the pick, Express stays the most chosen control with or without the cue."
+    },
+    "context": [
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Sky Post. In one automated run the pilot won after five flights and a card draft.\nStep 6. 3 legal controls. Each was clicked and accepted.\nObserved choice Express. Fly 3 km, spend 3 fuel. Reach 22 km with 0 fuel. Under 4 fuel, Express flies 3 km.\nState before"
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "the click. Reach 22 km in five flights. 19 km flown, 3 fuel, 1 flights left. You need 3 km. It's fine to land with an empty tank.\nExhaustive endings count different sequences of button positions. They are not player odds.\nExpress left 0 fuel at 22 km. 1 of 1"
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "continuations win.\nTailwind left 5 fuel at 23 km. 1 of 1 continuations win.\nBolt left 3 fuel at 21 km. 0 of 1 continuations win.\nNo implementation defect was observed in these transitions. Human response is unknown."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Distinguish winning continuations from player preferences."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Never infer a defect, ignored input, optimality, visual impressions or enjoyment from this run."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Recommend one small comparison or explain why you would keep the design."
+      }
+    ],
+    "grounding": {
+      "intent": "design",
+      "scope": {
+        "apps": [],
+        "channels": [],
+        "unresolved": [],
+        "excluded_pins": [],
+        "revisited": [],
+        "genres": [],
+        "balanced": false,
+        "conflict": null
+      },
+      "supplied": {
+        "review": 10
+      },
+      "by_genre": {
+        "deckbuilder": 9,
+        "idle": 1
+      },
+      "origins": [],
+      "status": "uncited"
+    }
+  },
+  "decision": {
+    "chart": "0dadc0ffab4612bcf8bd9feb26037788cdcd4c5b0d765ea546d08b35cf1769d5",
+    "step": 6,
+    "reason": "won_with_losing_alternative",
+    "prefix": "11112",
+    "played": "pick1",
+    "before": "a87077fba9bedc6f48e445a1c5c86dc2c309c7f69670451e10c63d76108115d1",
+    "choices": [
+      {
+        "action": "pick1",
+        "name": "Express",
+        "km": 22,
+        "fuel": 0,
+        "phase": "won",
+        "winning": 1,
+        "endings": 1,
+        "witness": "111120",
+        "after": "3c0251dd8f9c208f937b5bf7a7b6854917ca34f81268a0ec5bc62ba14cfae1de",
+        "winEnd": "3c0251dd8f9c208f937b5bf7a7b6854917ca34f81268a0ec5bc62ba14cfae1de"
+      },
+      {
+        "action": "pick2",
+        "name": "Tailwind",
+        "km": 23,
+        "fuel": 5,
+        "phase": "won",
+        "winning": 1,
+        "endings": 1,
+        "witness": "111121",
+        "after": "299262b6078d8dc2afc0718de064f2e3d26b11e3610bdfdbc457e5adb1140711",
+        "winEnd": "299262b6078d8dc2afc0718de064f2e3d26b11e3610bdfdbc457e5adb1140711"
+      },
+      {
+        "action": "pick3",
+        "name": "Bolt",
+        "km": 21,
+        "fuel": 3,
+        "phase": "lost",
+        "winning": 0,
+        "endings": 1,
+        "witness": null,
+        "after": "2ffc5c1e81ca1fdb93bc1ef684ad7fd360b443aad264d176fc717450680bab76"
+      }
+    ]
+  }
+}

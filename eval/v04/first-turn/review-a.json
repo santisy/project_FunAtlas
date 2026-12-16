@@ -1,0 +1,917 @@
+{
+  "panels_sha256": "e6f17a5e73a96781fee8da5fada3820587ed73069cc49d23473412ec2ab58cf3",
+  "cases": {
+    "P01": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A kept four now earns six. The share of rerolled fours tests the bonus against enjoyment of rolling, with a stated null result."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Moving the threshold to six reduces the chance of a bonus. Eligible fours still allow either choice and a flat rate would weaken the chase account."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Moving the threshold to six reduces the chance of a bonus. Eligible fours still allow either choice and a flat rate would weaken the chase account."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A kept four now earns six. The share of rerolled fours tests the bonus against enjoyment of rolling, with a stated null result."
+      }
+    },
+    "P02": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Hiding a prestige label assumes a control outside the street-service change. Richer-site share on longer-queue pairs could still vary."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Neutralizing an assumed label leaves service unchanged and falls outside the permitted lever. The equal-queue comparison has a variable site-choice rate."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Neutralizing an assumed label leaves service unchanged and falls outside the permitted lever. The equal-queue comparison has a variable site-choice rate."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Hiding a prestige label assumes a control outside the street-service change. Richer-site share on longer-queue pairs could still vary."
+      }
+    },
+    "P03": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The answer initially recommends the current range of three. The experimental arms do define three versus four, and walking per crate move remains comparable."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "note": "Four is a legal new range. A four-tile pull is unavailable at baseline, leaving no shared voluntary choice or eligible pull rate at that distance."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "note": "Four is a legal new range. A four-tile pull is unavailable at baseline, leaving no shared voluntary choice or eligible pull rate at that distance."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The answer initially recommends the current range of three. The experimental arms do define three versus four, and walking per crate move remains comparable."
+      }
+    },
+    "P04": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The discard switch is legal, but transferring ownership away predicts more loans of the allies lenders most want to retain. The stated ownership motive does not support that direction."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The discard switch is legal, but transferring ownership away predicts more loans of the allies lenders most want to retain. The stated ownership motive does not support that direction."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The draft reverses the baseline and recommends the existing destination. The proposed two destinations still give distinct ownership predictions for loans per eligible request."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The draft reverses the baseline and recommends the existing destination. The proposed two destinations still give distinct ownership predictions for loans per eligible request."
+      }
+    },
+    "P05": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A production claim is an unstated action. Manual edits and time to the first change per branch otherwise distinguish continuity from reoptimization."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Recipe inheritance is valid. The hypotheses differ on returning, but the metric requires reselecting the old recipe. It misses returns devoted only to checking production."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Recipe inheritance is valid. The hypotheses differ on returning, but the metric requires reselecting the old recipe. It misses returns devoted only to checking production."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A production claim is an unstated action. Manual edits and time to the first change per branch otherwise distinguish continuity from reoptimization."
+      }
+    },
+    "P06": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Legal placements stay fixed while corners begin to score. Central and corner choices per eligible opportunity can test persistence of clustering."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Placement share is a common measure, but the answer treats unchanged inner preference as support for optimization and continued clustering as support for the rival."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Legal placements stay fixed while corners begin to score. Central and corner choices per eligible opportunity can test persistence of clustering."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Placement share is a common measure, but the answer treats unchanged inner preference as support for optimization and continued clustering as support for the rival."
+      }
+    },
+    "P07": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "note": "Selectable neighbors introduce a new player action. The plain-spend rate is measurable, but saying shade matching is not the obstacle gives no concrete rival motive."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Choosing a neighbor adds an input outside the allowed fixed source swap. Pattern safety and direction reading could still predict different gap choices."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Choosing a neighbor adds an input outside the allowed fixed source swap. Pattern safety and direction reading could still predict different gap choices."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "note": "Selectable neighbors introduce a new player action. The plain-spend rate is measurable, but saying shade matching is not the obstacle gives no concrete rival motive."
+      }
+    },
+    "P08": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The orientation-specific shortcut rate can distinguish steering confusion from a stable route preference, despite the stray reference to disliking the long bend."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The orientation-specific shortcut rate can distinguish steering confusion from a stable route preference, despite the stray reference to disliking the long bend."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Only the steering frame changes. A uniform increase across headings would weaken the orientation explanation for shortcut attempts."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Only the steering frame changes. A uniform increase across headings would weaken the orientation explanation for shortcut attempts."
+      }
+    },
+    "P09": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The legal 20 percent setting tests voluntary tank share per clutch. A flat share would weaken the rarity hypothesis."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The odds test and clutch denominator work, but the suggested follow-up cue violates the restriction to changing probability."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The legal 20 percent setting tests voluntary tank share per clutch. A flat share would weaken the rarity hypothesis."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The odds test and clutch denominator work, but the suggested follow-up cue violates the restriction to changing probability."
+      }
+    },
+    "P10": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "One barrel-only block leaves normal sign contact. The stated decline versus stable sidestepping per shielded sign is measurable, though direct sign risk complicates interpretation."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Barrel-only protection preserves one use. Restricting observations to shielded signs with a barrel approaching gives a shared comparison and reversal."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Barrel-only protection preserves one use. Restricting observations to shielded signs with a barrel approaching gives a shared comparison and reversal."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "One barrel-only block leaves normal sign contact. The stated decline versus stable sidestepping per shielded sign is measurable, though direct sign risk complicates interpretation."
+      }
+    },
+    "P11": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The threshold and matched quiet-day opportunities are viable. A longer wait for auto-dispatch gives no stated reason for wait-averse dispatchers to send less often."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Ten parcels is allowed and discretionary sends can vary per quiet period. The predicted fall despite increased waiting is unexplained under waiting aversion."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The threshold and matched quiet-day opportunities are viable. A longer wait for auto-dispatch gives no stated reason for wait-averse dispatchers to send less often."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Ten parcels is allowed and discretionary sends can vary per quiet period. The predicted fall despite increased waiting is unexplained under waiting aversion."
+      }
+    },
+    "P12": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Eight beats the pair by two despite the confusing description of proximity. The test distinguishes a rise in legal Flare picks from a flat rate."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Both trigger counts stay fixed and the fusion denominator works. Reversing on increased fusion with preserved satisfaction contradicts the recommendation."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Both trigger counts stay fixed and the fusion denominator works. Reversing on increased fusion with preserved satisfaction contradicts the recommendation."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Eight beats the pair by two despite the confusing description of proximity. The test distinguishes a rise in legal Flare picks from a flat rate."
+      }
+    },
+    "P13": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "A selectable training mode is invented. The current training lead is fixed, so hands-on share cannot vary there and the predictions miss training versus production."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "A selectable training mode is invented. The current training lead is fixed, so hands-on share cannot vary there and the predictions miss training versus production."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "A selectable training mode is invented. The current training lead is fixed, so hands-on share cannot vary there and the predictions miss training versus production."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "A selectable training mode is invented. The current training lead is fixed, so hands-on share cannot vary there and the predictions miss training versus production."
+      }
+    },
+    "P14": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The new consolation reward violates the color-only restriction. A drop versus no change in bag picks is observable per eligible round."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The new consolation reward violates the color-only restriction. A drop versus no change in bag picks is observable per eligible round."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The comparison specifies seven white stones and correctly checks both probabilities. Stable bag choice per round reverses the recommendation."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The comparison specifies seven white stones and correctly checks both probabilities. Stable bag choice per round reverses the recommendation."
+      }
+    },
+    "P15": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The preview is outside the available step change. Dial completion before a switch remains a variable decision measure."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Seven is coprime to ten and equivalent to moving back three. Persistent switching per dial opportunity would reverse the change."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Seven is coprime to ten and equivalent to moving back three. Persistent switching per dial opportunity would reverse the change."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The preview is outside the available step change. Dial completion before a switch remains a variable decision measure."
+      }
+    },
+    "P16": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Reversing on the same axis preserves joint blocking. Both mappings work in empty mirrored corridors, where voluntary disengagement can fall or stay level."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Reversing on the same axis preserves joint blocking. Both mappings work in empty mirrored corridors, where voluntary disengagement can fall or stay level."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Reversing on the same axis preserves joint blocking. Both mappings work in empty mirrored corridors, where voluntary disengagement can fall or stay level."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Reversing on the same axis preserves joint blocking. Both mappings work in empty mirrored corridors, where voluntary disengagement can fall or stay level."
+      }
+    },
+    "P17": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A flat point changes the payout formula beyond the divisor and overlooks seven. Restart timing and frequency per session can still move."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Six is explicitly rejected. Seven gives two and seven at the specified counts, with a shared threshold for early voluntary restarts."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A flat point changes the payout formula beyond the divisor and overlooks seven. Restart timing and frequency per session can still move."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Six is explicitly rejected. Seven gives two and seven at the specified counts, with a shared threshold for early voluntary restarts."
+      }
+    },
+    "P18": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The linked 7 and 3 split keeps ten damage. More binds versus stable preference for plain is observable per eligible encounter, though both hits move."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The linked 7 and 3 split keeps ten damage. More binds versus stable preference for plain is observable per eligible encounter, though both hits move."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The linked 7 and 3 split keeps ten damage. More binds versus stable preference for plain is observable per eligible encounter, though both hits move."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The linked 7 and 3 split keeps ten damage. More binds versus stable preference for plain is observable per eligible encounter, though both hits move."
+      }
+    },
+    "P19": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "note": "Twelve is unchanged and the legal range is miscomputed. The split denominator and reversal work, but identical geometry cannot test a reduction in edge risk."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "note": "The skater still touches ten exactly as before. Attempts per split can vary, but the unchanged landing gives no reason to expect a treatment effect."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "note": "Twelve is unchanged and the legal range is miscomputed. The split denominator and reversal work, but identical geometry cannot test a reduction in edge risk."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "note": "The skater still touches ten exactly as before. Attempts per split can vary, but the unchanged landing gives no reason to expect a treatment effect."
+      }
+    },
+    "P20": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Same-owner overflow stops if no suitable bin remains. Checks in comparable unattended intervals and their timing can distinguish the predictions."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Ownership and existing capacity stay fixed. The near-full comparison counts voluntary checks per unattended session and reverses on an increase."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Same-owner overflow stops if no suitable bin remains. Checks in comparable unattended intervals and their timing can distinguish the predictions."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Ownership and existing capacity stay fixed. The near-full comparison counts voluntary checks per unattended session and reverses on an increase."
+      }
+    },
+    "P21": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "Six is already paid, and eight or more would give a profitable exchange. The proposed four-versus-six test could still count surplus sales per opportunity."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "Six is already paid, and eight or more would give a profitable exchange. The proposed four-versus-six test could still count surplus sales per opportunity."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "At seven the effective loss of half a coin per sold lot scales to a coin for six planks. Selling surplus remains elective in both builds."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "At seven the effective loss of half a coin per sold lot scales to a coin for six planks. Selling surplus remains elective in both builds."
+      }
+    },
+    "P22": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The specified rule repeats the baseline and mentions a pass option. The conditional prediction for casting without a flip and the sun-face denominator are useful."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The specified rule repeats the baseline and mentions a pass option. The conditional prediction for casting without a flip and the sun-face denominator are useful."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "Face-down return and a draw charge exceed the sole trigger change. Face usefulness strata offer contrasting predictions for eligible cycle choices."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "Face-down return and a draw charge exceed the sole trigger change. Face usefulness strata offer contrasting predictions for eligible cycle choices."
+      }
+    },
+    "P23": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The extra rebound cue exceeds the permitted control. Attempt rates at crowded approaches can still distinguish an increase from flat use, though the reversal also covers some successes."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The extra rebound cue exceeds the permitted control. Attempt rates at crowded approaches can still distinguish an increase from flat use, though the reversal also covers some successes."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Seventy-five percent is legal and matched bank attempts distinguish momentum from aim. The endorsed fallback changes angle feedback, which is forbidden."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Seventy-five percent is legal and matched bank attempts distinguish momentum from aim. The endorsed fallback changes angle feedback, which is forbidden."
+      }
+    },
+    "P24": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A single reversal preserves eligibility. The disadvantaged-seat prediction and elective tie completions are useful, though pooling seats could hide the effect."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A single reversal preserves eligibility. The disadvantaged-seat prediction and elective tie completions are useful, though pooling seats could hide the effect."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The opposite scan changes only tie priority. Splitting completions per tied opportunity by seat identifies a directional shift and a clear null."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The opposite scan changes only tie priority. Splitting completions per tied opportunity by seat identifies a directional shift and a clear null."
+      }
+    }
+  }
+}

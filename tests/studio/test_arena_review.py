@@ -4,9 +4,11 @@ import asyncio
 import gzip
 import json
 import sqlite3
+import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
 from copy import deepcopy
+from pathlib import Path
 
 import httpx
 import pytest
@@ -19,6 +21,24 @@ def payload(html):
     return json.loads(
         html.split('<script type="application/json" id="pair">')[1].split("</script>")[0]
     )
+
+
+def test_legacy_energy_patch_needs_no_writable_checkout(monkeypatch):
+    run = subprocess.run
+    scratch = []
+
+    def observe(command, **kwargs):
+        work = Path(kwargs["cwd"])
+        assert work.is_dir() and work != Path.cwd()
+        assert work.stat().st_mode & 0o077 == 0
+        scratch.append(work)
+        return run(command, **kwargs)
+
+    monkeypatch.setattr(subprocess, "run", observe)
+    builds = [{}, {}]
+    arena_pilot.update_energy(builds)
+    assert len(scratch) == 1 and not scratch[0].exists()
+    assert "energyChange" in builds[1]["html"]
 
 
 def test_studio_loads_shared_images_once_and_keeps_offline_html_portable(edition):

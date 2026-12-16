@@ -95,6 +95,7 @@ async def run(folder: Path, cases, check=False) -> None:
         command=sys.executable,
         args=["-B", "-m", "funatlas.studio.design_mcp"],
         env={
+            "FUNATLAS_EDITION": "v03",
             "FUNATLAS_SCHEMA": settings.schema,
             "FUNATLAS_DB": settings.dsn,
             "FUNATLAS_CACHE": str(settings.cache),

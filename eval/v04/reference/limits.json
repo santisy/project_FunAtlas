@@ -1,0 +1,426 @@
+{
+  "protocol": {
+    "docs/v04/limits-plan.md": "ae47740bb27c61e64097e8bba07d6ecc75ec8ee757eb6f7af9b5f8243e653b35",
+    "src/funatlas/studio/source_limits.py": "bd28e9ffa03214258a10f6b7915e759ba3aa62dcd5b6764d8840ea92a358f6e2",
+    "scripts/studio/recorded_calls.py": "ef7989594dc520c8ed61a7594ee38941042375aa6fe29dcbb1b96d4ee08a5977",
+    "eval/v04/reference/roles.jsonl": "8228b08340c0a2843b2a84e2f7d1169ff0489154064fb5b7d9eac5b7659a9eca",
+    "eval/v04/reference/negative.tsv": "3fd324d39f0d9437ccbc4b7dabd9bff7d943a953d8762a7b6e2712906277e15e"
+  },
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "log": "45358409490715cf3c3e2fe040c336d7b1164161f5209ce46d57d82a8018d1f8",
+  "costs": {
+    "requests": 51,
+    "prompt_tokens": 64456,
+    "cache_hits": 19712,
+    "completion_tokens": 5661,
+    "estimated_peak_cny": 0.13556448
+  },
+  "counts": {
+    "original": 32,
+    "limited": 31,
+    "original_explanation": 32,
+    "limited_explanation": 31
+  },
+  "failed": 0,
+  "results": [
+    {
+      "id": "r01",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r02",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r03",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r04",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r05",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r06",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r07",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r08",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r09",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r10",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r11",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r12",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r13",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r14",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r15",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r16",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r18",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r19",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r20",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r21",
+      "previous": "insufficient",
+      "now": "insufficient",
+      "original": false,
+      "limited": false,
+      "original_explanation": false,
+      "limited_explanation": false
+    },
+    {
+      "id": "r22",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r23",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": false,
+      "original_explanation": true,
+      "limited_explanation": false
+    },
+    {
+      "id": "r24",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r25",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r26",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r28",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r29",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r30",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r31",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r32",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r34",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r35",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "r36",
+      "previous": "explanation",
+      "now": "explanation",
+      "original": true,
+      "limited": true,
+      "original_explanation": true,
+      "limited_explanation": true
+    },
+    {
+      "id": "n01",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n02",
+      "previous": "explanation",
+      "now": "insufficient"
+    },
+    {
+      "id": "n03",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n07",
+      "previous": "explanation",
+      "now": "explanation"
+    },
+    {
+      "id": "n08",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n09",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n13",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n14",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n15",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n19",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n20",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n21",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n25",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n26",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n27",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n31",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n32",
+      "previous": "insufficient",
+      "now": "insufficient"
+    },
+    {
+      "id": "n33",
+      "previous": "insufficient",
+      "now": "insufficient"
+    }
+  ],
+  "review": {
+    "inputs": "e3c43b74eba3f38efb6b1e36f264777484bc21c6f1f9dbe0e7994e7e5c58c760",
+    "judgments": "7fceadb6555de2341a8a01595c924ebba82d7b234246c05219da9d45c607f70f",
+    "count": 18,
+    "overclaim": 0,
+    "addresses_gap": 18,
+    "narrow_supported": 17,
+    "concerns": [
+      "n31"
+    ]
+  },
+  "eligible": false
+}

@@ -1,0 +1,45 @@
+{
+  "protocol": "funatlas-retrieval-2",
+  "supersedes": "3d67010bdaec26dd61b4738fb08bb8fead8b274073e27f034221d4d8c6b59607",
+  "genres": [
+    "deckbuilder",
+    "puzzle",
+    "management",
+    "idle",
+    "arcade",
+    "tabletop"
+  ],
+  "primary": "Number of questions whose designated note appears among the first five candidates, scoped against legacy.",
+  "secondary": "Top one and ten hits, reciprocal rank through ten, paired changes, title and source diversity, group coverage, scope violations and hits by target genre.",
+  "development": {
+    "eval/v02/evidence.tsv": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+    "eval/v02/dialogue.tsv": "c37f52120b91ca3e7036bad53b29c751cbfd6f892d56b4bb8d493b728483dae9",
+    "eval/diner/depth/transfer.tsv": "433c8c5e664e056db41e4035435147b5e2e71dc5218be9e8a65e9ba434cfdf74"
+  },
+  "files": {
+    "scripts/studio/v4_dialogue_retrieval.py": "1cbf068a8ff45aa7066277d7a770a111c974b0d6b15dbc3848ae62eeea0e180d",
+    "src/funatlas/studio/design_context.py": "54b7025b4f1c1143043b0907cee8a40d14d42bdd57ad17f9273efb93b26114d1",
+    "src/funatlas/studio/design_evidence.py": "ac61f9ad4e29be439bbeaa434acce6b596d01beaa59430184f409859d3c33fa1",
+    "src/funatlas/studio/design_search.py": "b1577a669985ebc4ad8d79f57283d7bb585f5bf9ece7caf3c812c39fab2b5470",
+    "src/funatlas/studio/examples.py": "174c721f7d2a9d71410d9dbd114280922a4cada380f97dcd934d9fa0e715394f",
+    "src/funatlas/studio/lookup.py": "75f19f303c9b53a8648c672d35e5c97ca8a961879b242d814aad41cb7edd6bd5",
+    "src/funatlas/studio/retrieval.py": "a138c5a0efa291de3cb7cebc34fbb062e490c09cd0743b68ee44fab3f9e3ab26",
+    "src/funatlas/studio/names.py": "42c7ddc97eb8df36b882ab6c7032f540df872f79acd29993c1bd540ec6d80a59",
+    "src/funatlas/studio/revision_types.py": "1b328b03a36d91b28d42ca45f9b46577e34abb6553963005bd9954b0f123df9c"
+  },
+  "components": {
+    "generate": "3b8f5304a245ec5d56d0c4da7c51f2fc9133c94f2399663190e948a789f37f76",
+    "encode": "45904d36235fd915ea8e32b31a8ef3781c0d29bf3496f5c6630fda3cb7bdc5d3",
+    "Request": "42804487555910700d52e0a7f199c44b0be964a6081d15fea09220f84f64b29a",
+    "Prior": "400bfe9112d06c7ca2d7c274d1bd1146e5502b0a512ccb13a695a6b8684b89a8",
+    "Plan": "dab1e00edcccb0f4f7a6cf21d25155b2c55b0cfc68fd9f749afb900da9ac3789",
+    "genre_of": "df90d4b26adb1cc5beb1ca3ffd53bf1b76124c95826853defd7b2b687f8a5595",
+    "ResearchPlan": "5d314221f6f7a4409b14f2beec74e72748d8b6893f54df19b3c68e355f6ec8d0",
+    "previous_keys": "bfad82ac9366bde91dda80297b5775baa0ffa8e743f7a4250b37e66ee4b4be1c",
+    "planner_input": "b88e335c23f50ac59b94128ab4bf095a182491213142a67f4181058c72bf1cd3",
+    "plan_turn": "b3743890ddf4630d6b81d2c5b9e23559e7d489df0739699bf7a14fd2a23014a2",
+    "research": "eb26db94053411e2680d87bf08640ecd3ec0474523385865a3db541f16bd00fd"
+  },
+  "planner": "f7c66244f40ff43c68b87f30c538538058d4d819d2a49de453465e04553f1d38",
+  "repair": "a6b60446065c39c8ec501792b6334e6e53b1ccb8e8d9e8c1563486d4a6a5abeb"
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FunAtlas · Sky Post walkthrough</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{background:#082c32;color:#fff8e4;padding:0 32px 28px;font-family:system-ui,sans-serif}
+header{display:flex;align-items:center;gap:29px;height:96px}
+img{width:211px;display:block}
+section{border-left:1px solid #477070;padding-left:29px;flex:1}
+#stage{font-size:14px;font-weight:750;letter-spacing:.1em;color:#82d6c5;text-transform:uppercase}
+#caption{font-size:26px;font-weight:700;letter-spacing:-.025em;margin-top:3px}
+aside{border:1.5px solid #ffdc8899;border-radius:32px;padding:9px 17px;font-size:16px;font-weight:680;color:#ffe6a9}
+iframe{display:block;border:0;border-radius:14px;width:100%;height:calc(100% - 96px);box-shadow:0 4px 22px #03191fb8,0 0 0 1px #487376}
+svg,#ring{position:fixed;top:0;left:0;pointer-events:none}
+svg{width:32px;filter:drop-shadow(0 2px 2px #0b151499);opacity:0}
+#ring{width:48px;height:48px;border:4px solid #ed872f;box-shadow:0 0 0 2px #fffbdf;border-radius:50%;opacity:0}
+</style>
+</head>
+<body>
+<header>
+  <img alt="FunAtlas" src="wordmark.svg">
+  <section>
+    <div id="stage">01 · Sky Post</div>
+    <div id="caption">Two decks. One example route.</div>
+  </section>
+  <aside>Offline demo · No vote sent</aside>
+</header>
+<iframe title="Unmodified Sky Post study" src="study.html"></iframe>
+<div id="ring"></div>
+<svg viewBox="0 0 32 38" aria-hidden="true">
+  <path fill="white" stroke="#0d282c" stroke-width="2" stroke-linejoin="round" d="M2 2L29 22L16 23L22 34L15 37L10 24L2 32Z"/>
+</svg>
+<script>
+const pointer = document.querySelector("svg");
+const ring = document.getElementById("ring");
+let previous="translate(1382px,560px)";
+window.aim = async ([x,y,duration]) => {
+  pointer.style.opacity=1;
+  const target="translate("+(x-2)+"px,"+(y-2)+"px)";
+  const movement=pointer.animate([{transform:previous},{transform:target}],
+    {duration,easing:"cubic-bezier(.33,0,.2,1)",fill:"forwards"});
+  await movement.finished;
+  previous=target;
+};
+window.pulse = ([x,y]) => {
+  const center="translate("+(x-24)+"px,"+(y-24)+"px)";
+  ring.animate([{opacity:1,transform:center+" scale(.4)"},{opacity:0,transform:center+" scale(1.6)"}],
+    {duration:400,easing:"ease-out"});
+};
+window.chapter = ([stage,caption]) => {
+  document.getElementById("stage").textContent=stage;
+  document.getElementById("caption").textContent=caption;
+  document.querySelector("section").animate(
+    [{opacity:.15,transform:"translateY(4px)"},{opacity:1,transform:"translateY(0)"}],
+    {duration:240,easing:"ease-out"});
+};
+</script>
+</body>
+</html>

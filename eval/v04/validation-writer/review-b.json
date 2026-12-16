@@ -1,0 +1,461 @@
+{
+  "panels_sha256": "eb8632835109deda76b5d3cdb6f7289ee107de990f7b288bf065483511c2cb6f",
+  "cases": {
+    "R01": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The nine-tick bench sets the pace. Tick thirteen allows the rinse and tests slack against reserving benches for regulars."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The competing forecast concerns pay or side work and leaves the specified motive of keeping benches free for regulars untested."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "note": "Tick fourteen also fits the rinse. The reward fallback exceeds the permitted lever and replaces the regulars explanation."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The completion times and opening-offer rate work, but general dislike of rush jobs omits the required regular-customer tradeoff."
+      }
+    },
+    "R02": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No threshold, risk calculation or survey comparison was supplied."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Fifteen winning rolls in thirty-six put the expected payout inside the band, and every survey choice enters the attempt rate."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both failure counts are correct, and the reversal depends on the choice share across eligible offers in each arm."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The claim that nine alone qualifies is false. Eight still fails on twenty-one of thirty-six rolls, and a payout edit is outside scope."
+      }
+    },
+    "R03": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The experiment compares two replacement badges, dropping the old drum as the required control."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No badge comparison or post-tutorial decision measure was supplied."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both appearances of the badge change together, and Rest choices remain in the denominator for the next offer."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "note": "The rival prediction needs an untested shuffle badge, and pooling the tutorial with later offers misses the specified next decision."
+      }
+    },
+    "R04": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The forecast ties waking after 37 minutes to avoiding loss at 22 minutes without explaining why a player spends more of the longer haul."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both baskets fund waking after 37 minutes. The test contrasts reluctance to spend scarce pearls with uncertainty about future gains."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The two predictions vary how safe it feels to spend the larger balance and omit the competing explanation about future production value."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Paying leaves six pearls instead of two, and unchanged waking across long returns would weaken the buffer explanation."
+      }
+    },
+    "R05": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No flash duration or lock-opening experiment was supplied."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The selected pace lasts 1,020 ms, and each opening contributes one decision to replay for a missed flash or to check the pattern."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both playback totals fit the limit, and replay before placement is counted once per opening even if the player repeats the pattern."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The proposed 180 ms pace fits, but the fallback introduces a lock cue change beyond the flash timing adjustment."
+      }
+    },
+    "R06": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No route callout or voluntary helping comparison was supplied."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "note": "The prediction assumes terrain alone identifies all risk, overlooking material and rain. The fallback also revisits fixed payoffs."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No route callout or voluntary helping comparison was supplied."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Pocketing is measurable across the same risky cards, but revisiting payoffs or reveal timing exceeds the permitted field swap."
+      }
+    },
+    "R07": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Opening Trace use is measurable, but the rival prediction tests the appeal of camera motion and leaves ribbon conservation unaddressed."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The rival concerns cinematic appeal and supplies no prediction for solvers who want to keep their clean-solve ribbon."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No camera rule or opening-move comparison was supplied."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No camera rule or opening-move comparison was supplied."
+      }
+    },
+    "R08": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The shortcut addresses sorting effort, the palette preserves identity, and the rollback uses Molts across eligible returns."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Convenience and keeping the loom readable are both functional motives. The comparison lacks a prediction for attachment to customization."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The rival relies on novelty of the unchanged wing reward and misses the cost of giving up a personalized palette."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The prediction concerns perk salience versus the wing reward, leaving rebuilding effort and attachment to customization unresolved."
+      }
+    },
+    "R09": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No demonstration timing or first-wave experiment was supplied."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "All newcomers reaching the first silent wave supply the comparison of timely claps after the two demonstrations."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "The share among claps drops players who coast, so it cannot measure timely claps over all first waves."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "note": "Fewer rebound claps could reflect more coasting. The comparison also omits the rival explanation of rhythm execution difficulty."
+      }
+    },
+    "R10": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "The rollback proposes a new cue, and counting successful Flicks misses late attempts that reveal commitment regardless of scoring."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No stripe position, timing calculation or approach test was supplied."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The 350 ms cutoff and attempt measure work, but a scoring increase alone supplies no rival motive for choosing the safe stamp."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "Putting the stripe at the arch leaves zero travel time. The proposed taps would occur after arrival and cannot test voluntary commitment."
+      }
+    },
+    "R11": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The rival is a different stall priority, leaving the preference for direct control untested."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The same opening queues test whether an urgent default reduces pins or distrust keeps managers dispatching manually."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "note": "Fairness already favors the current coat-check choice. Counting only pins that change the destination also misses manual confirmation."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No dispatch priority or voluntary override comparison was supplied."
+      }
+    },
+    "R12": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No wax budget or Echo purchase experiment was supplied."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Five works, but four also permits just one purchase because a pair costs eight against six spendable wax."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "note": "Both explanations concern price. With only buy or pass available, unchanged buying and rising passing cannot jointly trigger rollback."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The budget and purchase denominator work, but strength of the next copy target leaves the cost of diluting future draws untested."
+      }
+    }
+  }
+}

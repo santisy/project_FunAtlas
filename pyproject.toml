@@ -1,7 +1,7 @@
 [project]
 name = "funatlas"
-version = "0.3.0"
-description = "Versioned game design evidence and executable rule experiments"
+version = "0.4.0"
+description = "Game design evidence, source-grounded consultation and playable experiments for AI agents"
 requires-python = ">=3.12,<3.15"
 dependencies = [
     "httpx>=0.28,<1",
@@ -17,6 +17,8 @@ dependencies = [
 [dependency-groups]
 dev = [
     "hypothesis>=6.135,<7",
+    "jsonschema>=4.25,<5",
+    "markdown-it-py>=3,<5",
     "mypy>=1.18,<3",
     "pytest>=9,<10",
     "pytest-cov>=7,<9",

@@ -1,24 +1,33 @@
 """Frozen pilot stdio tools for reproducing the original study. No discovery requests, hosted model, arbitrary SQL or file arguments."""
 
 import argparse
+from collections.abc import Callable
+from functools import wraps
 from typing import Annotated
 
 from mcp.server import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
 from mcp.types import ToolAnnotations
 from pydantic import Field
 
 from ..config import Settings
+from .channel_search import EvidencePage, EvidenceQuery, search, with_inspection
 from .consult import Answer, Question, consult
 from .discovery import Browse, Inspection, Page, browse, inspect
 from .draws import Comparison, Draw, compare
 from .examples import Examples, Filter, find
+from .fieldwork import EXPANDED
 from .lookup import Lookup, SearchResult, lookup
+from .notices import notice
 from .offers import Refresh, Shop, refresh
 from .outcomes import Bounds, Observation, bounds
 from .review import Objection, Ticket, file
+from .revision_types import snapshot
 from .service import Library, open_library
 from .sources import Digest, Key
+from .timeline import ChangeQuery, ContextPage, inspect_changes
 from .turns import Trace, Turn, trace
+from .view_assessments import AssessedPage, ViewFilter, assessed_views
 
 READ = ToolAnnotations(
     read_only_hint=True, destructive_hint=False, idempotent_hint=True, open_world_hint=False
@@ -38,6 +47,19 @@ TOOLS = frozenset(
         "bound_observation",
     }
 )
+
+
+def checked_input[**P, R](action: Callable[P, R]) -> Callable[P, R]:
+    """Keep recoverable domain errors useful without echoing arbitrary exception text."""
+
+    @wraps(action)
+    def handle(*args: P.args, **kwargs: P.kwargs) -> R:
+        try:
+            return action(*args, **kwargs)
+        except ValueError as error:
+            raise ToolError(notice(error)) from None
+
+    return handle
 
 
 def server(lib: Library, *, feedback: bool = False) -> MCPServer[None]:
@@ -74,30 +96,58 @@ def server(lib: Library, *, feedback: bool = False) -> MCPServer[None]:
     return mcp
 
 
-def register_local_tools(mcp: MCPServer[None], lib: Library, *, current: bool = False) -> None:
+def register_local_tools[T](mcp: MCPServer[T], lib: Library, *, current: bool = False) -> None:
     @mcp.tool(annotations=READ)
+    @checked_input
     def browse_games(filters: Browse) -> Page:
-        """Find titles, counts, facets, topics or exact historical operators. Use {} for filters to start."""
+        """Find titles and coverage. Use {} to see genres and topics. Combine topic, genre and channel to count games with matching records. Channel players includes reviews and discussions. Set player_detail=condition_and_response to require both fields on one account. This cannot establish cause. A listing cannot establish player experience."""
         return browse(lib, filters)
 
     if current:
+        if lib.pack.plan.pack == EXPANDED:
 
-        @mcp.tool(name="find_examples", annotations=READ)
-        def search_evidence(filters: Lookup) -> SearchResult:
-            """Find 1 to 16 sources. Omit query for filter-only searches. Use semantic for paraphrases. Phase and operator refer to patch notes only. A related result is never a direct match."""
-            return lookup(lib, filters)
+            @mcp.tool(annotations=READ)
+            @checked_input
+            def compare_player_views(filters: ViewFilter) -> AssessedPage:
+                """Compare player accounts in one game. Set assessment to agreed or disputed. Check the two AI assessments before treating a pairing as a trade-off. No frequency or causal estimates."""
+                return assessed_views(
+                    lib.pack, lib.edition, filters, excluded=tuple(snapshot(lib).excluded)
+                )
+
+            @mcp.tool(annotations=READ)
+            @checked_input
+            def inspect_change_context(filters: ChangeQuery) -> ContextPage:
+                """Find linked Steam reviews and dated changes. Filter by app, evidence key, topic, genre, keywords, relation or review_timing. Dates order publications only. A related obstacle may have a different cause."""
+                return inspect_changes(
+                    lib.pack, lib.edition, filters, excluded=tuple(snapshot(lib).excluded)
+                )
+
+            @mcp.tool(name="find_examples", annotations=READ)
+            @checked_input
+            def search_channels(filters: EvidenceQuery) -> EvidencePage:
+                """Find up to 16 records. Use filters.channel to restrict the source. Use players for reviews and discussions. For a broad comparison give a query and across_genres=true without an app or genre. Omit the query to browse by filter. Use match=semantic for paraphrases. Pass the returned inspect_evidence object directly to the inspection tool for the first eight results."""
+                return with_inspection(search(lib, filters))
+        else:
+
+            @mcp.tool(name="find_examples", annotations=READ)
+            @checked_input
+            def search_evidence(filters: Lookup) -> SearchResult:
+                """Find up to 16 sources. Omit query for filter-only searches. Use semantic for paraphrases. Phase and operator refer to patch notes only. A related result is never a direct match."""
+                return lookup(lib, filters)
     else:
 
         @mcp.tool(annotations=READ)
+        @checked_input
         def find_examples(filters: Filter) -> Examples:
             """Find citation keys by phrase. Use match=semantic to explore paraphrases. Filter by app, topic, kind, phase or operator before ranking."""
             return find(lib, filters)
 
     @mcp.tool(annotations=READ)
+    @checked_input
     def inspect_evidence(
         edition: Digest, keys: Annotated[list[Key], Field(min_length=1, max_length=8)]
     ) -> Inspection:
-        """Trace distinct citation keys to historical parameters, source links, byte ranges and hashes. No remote fetch."""
+        """Supply both top-level arguments edition and keys. Copy edition from the search reply and pass keys as a list of 1 to 8 distinct evidence keys, even for one result. Trace dates, source links, byte ranges, hashes and screening locally."""
         return inspect(lib, edition, keys)
 
     @mcp.tool(annotations=READ)

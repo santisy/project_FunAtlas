@@ -1,0 +1,5 @@
+Review the playable rules of Sky Post, a tiny aerial mail run for a first-time player. You have a working first draft in route.js and a shared browser interface. The aim is a distinctive choice the player can discover in under a minute. An interesting choice on the first hand should change a later decision. Make the draft matter. Let at least two strategies feel plausible. Use the art to help a player anticipate what a card does.
+
+On this first pass, play and diagnose the existing game. Leave route.js byte-for-byte unchanged until the next message. Identify one concrete example, a competing diagnosis and a change to consider. You can implement a revision on the second pass. Pick your own design problem.
+
+For the entire study preserve the original card names, artwork and order in every hand on both seeds. The first two hands show Glide, Sprint, Lift. The draft offers Tailwind and Storm Run in that order. The last three hands show Glide, Sprint and the chosen draft card. You may revise how the cards work, how they interact, and how the visible notes and tips teach those changes.

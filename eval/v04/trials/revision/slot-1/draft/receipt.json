@@ -1,0 +1,78 @@
+{
+  "common": {
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "high",
+    "modelProvider": "openai",
+    "approvalPolicy": "never",
+    "serviceTier": null,
+    "activePermissionProfile": {
+      "id": "maker",
+      "extends": null
+    },
+    "cwd": "/game",
+    "instructionSources": [],
+    "cli": "0.177.4",
+    "skills": [
+      "create-statusline",
+      "imagegen",
+      "openai-docs",
+      "review-agent",
+      "skill-creator",
+      "skill-installer"
+    ],
+    "preview": "preview_game",
+    "prior_turns": 0,
+    "prior_threads": 0,
+    "isolated": true,
+    "base_config_sha256": "b6b4ed5feaddd5596757ec9aeb2588a897afe1e48584ae3d35e77f28d8ce9980",
+    "limits": {
+      "seconds": 1800,
+      "output_tokens": 64000,
+      "command_calls": 230,
+      "agent_turns": 2
+    },
+    "thread_request_sha256": "70de3afea3c356af29425cae955c7be3ae39c6fa8e7d14c080e044a108de62d0"
+  },
+  "tools": {
+    "funatlas": [
+      "analyze_refresh",
+      "bound_observation",
+      "browse_games",
+      "compare_openings",
+      "compare_player_views",
+      "consult_design",
+      "find_examples",
+      "inspect_change_context",
+      "inspect_evidence",
+      "playtest_report",
+      "trace_turn"
+    ]
+  },
+  "thread_sha256": "5bba3b532cb249c6e21d679c7afcb36e7ae71aba5764490ab7590ce67c0becef",
+  "started": "2026-12-15T22:27:14.398160+00:00",
+  "input_sha256": "7071455b2bda5700c572b0789981cb53c86a72c271ff8ab2af1dda20d7efb644",
+  "submitted": "2026-12-15T22:27:14.398926+00:00",
+  "turn_sha256": "96c94ec2654531c2fb8828b94c32e03ab4d577b4e26d98d1279d69978afef0e3",
+  "status": "completed",
+  "ended": "2026-12-15T22:29:07.418081+00:00",
+  "seconds": 113.02,
+  "usage": {
+    "totalTokens": 544160,
+    "inputTokens": 541176,
+    "cachedInputTokens": 503130,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 2984,
+    "reasoningOutputTokens": 552
+  },
+  "calls": {
+    "userMessage": 1,
+    "agentMessage": 3,
+    "commandExecution": 4,
+    "dynamicToolCall": 5,
+    "mcpToolCall": 7
+  },
+  "reported_input_sha256": "40d29f4347f367ed6a4f4c424db02caafb51156cd9a04a52083f24f6110122f4",
+  "inference_endpoints": {
+    "chatgpt.com": 7
+  }
+}

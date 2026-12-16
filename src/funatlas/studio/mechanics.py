@@ -23,10 +23,24 @@ FACETS = {
     "variety": r"\b(?:variety|repeat\w*|repetiti\w*|diversity|same|replay\w*|stale|boring)\b",
 }
 
+# The expressions use lowercase ASCII literals and no captures. Their union
+# locates the earliest possible hit, but a single match can hide other labels.
+_FIRST = re.compile("|".join(FACETS.values()), re.ASCII)
+_PATTERNS = {key: re.compile(pattern, re.ASCII) for key, pattern in FACETS.items()}
+
 
 @lru_cache(maxsize=8192)
 def facets(text: str) -> frozenset[str]:
-    return frozenset(k for k, p in FACETS.items() if re.search(p, text, re.I))
+    if not isinstance(text, str) or not text.isascii():
+        # Unicode word boundaries and IGNORECASE cannot be reproduced by lower().
+        return frozenset(k for k, p in FACETS.items() if re.search(p, text, re.I))
+    lowered = text.lower()
+    first = _FIRST.search(lowered)
+    if first is None:
+        return frozenset()
+    # Search independently from this offset to retain overlapping matches.
+    start = first.start()
+    return frozenset(k for k, p in _PATTERNS.items() if p.search(lowered, start))
 
 
 def vocabulary(statement: str, change: Transition | None) -> str:

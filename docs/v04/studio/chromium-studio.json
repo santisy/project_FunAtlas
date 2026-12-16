@@ -1,0 +1,100 @@
+{
+  "engine": "chromium",
+  "version": "160.0.8195.19",
+  "pages": [
+    {
+      "width": 1366,
+      "height": 850,
+      "channels": [
+        "review",
+        "announcement",
+        "store",
+        "discussion",
+        "wiki"
+      ],
+      "comparisons": 35,
+      "changeLinks": 1,
+      "sameGame": true,
+      "pinsRestored": 2,
+      "overflow": false,
+      "routes": [
+        "/api/evidence",
+        "/api/overview",
+        "/api/perspectives",
+        "/api/search",
+        "/api/timeline",
+        "/api/titles",
+        "/art/ship-c56bc5e4a9f3e8c3.webp",
+        "/art/sky-723c7b1f0d754082.webp",
+        "/brand.svg",
+        "/studio",
+        "/studio.css",
+        "/studio.js"
+      ],
+      "edition": "253945655a6f6df314ff19edb42e840772e259d247a82a8ce4e3912a9a946f24"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "channels": [
+        "review",
+        "announcement",
+        "store",
+        "discussion",
+        "wiki"
+      ],
+      "comparisons": 35,
+      "changeLinks": 1,
+      "sameGame": true,
+      "pinsRestored": 2,
+      "overflow": false,
+      "routes": [
+        "/api/evidence",
+        "/api/overview",
+        "/api/perspectives",
+        "/api/search",
+        "/api/timeline",
+        "/api/titles",
+        "/art/ship-c56bc5e4a9f3e8c3.webp",
+        "/art/sky-723c7b1f0d754082.webp",
+        "/brand.svg",
+        "/studio",
+        "/studio.css",
+        "/studio.js"
+      ],
+      "edition": "253945655a6f6df314ff19edb42e840772e259d247a82a8ce4e3912a9a946f24"
+    },
+    {
+      "width": 320,
+      "height": 690,
+      "channels": [
+        "review",
+        "announcement",
+        "store",
+        "discussion",
+        "wiki"
+      ],
+      "comparisons": 35,
+      "changeLinks": 1,
+      "sameGame": true,
+      "pinsRestored": 2,
+      "overflow": false,
+      "routes": [
+        "/api/evidence",
+        "/api/overview",
+        "/api/perspectives",
+        "/api/search",
+        "/api/timeline",
+        "/api/titles",
+        "/art/ship-c56bc5e4a9f3e8c3.webp",
+        "/art/sky-723c7b1f0d754082.webp",
+        "/brand.svg",
+        "/studio",
+        "/studio.css",
+        "/studio.js"
+      ],
+      "edition": "253945655a6f6df314ff19edb42e840772e259d247a82a8ce4e3912a9a946f24"
+    }
+  ],
+  "failures": []
+}

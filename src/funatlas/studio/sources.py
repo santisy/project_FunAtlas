@@ -1,4 +1,4 @@
-"""Version and locate sources without storing bodies, recommendations or accounts."""
+"""Version and locate sources without storing original bodies, review IDs or accounts."""
 
 from datetime import UTC, date, datetime, time
 from hashlib import sha256
@@ -8,11 +8,12 @@ from urllib.parse import urlencode
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, model_validator
 
 from ..steam import ENDPOINT, AppId, ReviewQuery
+from .wiki import WikiReference
 
 Key = Annotated[str, StringConstraints(pattern=r"^[a-z][a-z0-9-]{0,59}$")]
 Digest = Annotated[str, Field(pattern=r"^[a-f0-9]{64}$")]
 Language = Literal["english", "schinese"]
-Channel = Literal["listing", "announcement", "review"]
+Channel = Literal["listing", "announcement", "review", "discussion", "wiki"]
 
 
 class Record(BaseModel):
@@ -35,12 +36,18 @@ class Plan(Record):
     pack: Key
     cutoff: datetime
     languages: list[Language] = Field(min_length=1, max_length=2)
-    reviews_per_language: int = Field(ge=1, le=50)
-    announcements_per_game: int = Field(ge=1, le=20)
-    games: list[Game] = Field(min_length=1, max_length=40)
+    reviews_per_language: int = Field(ge=1, le=300)
+    announcements_per_game: int = Field(ge=1, le=60)
+    games: list[Game] = Field(min_length=1, max_length=8000)
 
     @model_validator(mode="after")
     def valid(self) -> Self:
+        if self.pack != "deckbuilding-v04" and (
+            self.reviews_per_language > 50
+            or self.announcements_per_game > 20
+            or len(self.games) > 40
+        ):
+            raise ValueError("Legacy acquisition bounds exceeded")
         if self.cutoff.tzinfo is None or any(
             game.news_cutoff > self.cutoff.timestamp() for game in self.games
         ):
@@ -77,6 +84,18 @@ class Span(Record):
             return False
 
 
+class Discussion(Record):
+    site: Literal["itch", "lemmy"]
+    post: str = Field(pattern=r"^[1-9][0-9]{0,18}$")
+    thread: Key
+    build: Literal["demo_or_prototype", "unverified"]
+
+    @property
+    def url(self) -> str:
+        base = "https://itch.io/post/" if self.site == "itch" else "https://lemmy.world/comment/"
+        return base + self.post
+
+
 class Source(Record):
     key: Key
     game: Key
@@ -88,12 +107,36 @@ class Source(Record):
     sha256: Digest
     nbytes: int = Field(gt=0)
     fetched: datetime
+    wiki: WikiReference | None = Field(default=None, exclude_if=lambda v: v is None)
+    discussion: Discussion | None = None
+    recommended: bool | None = Field(default=None, strict=True)
+    early_access: bool | None = Field(default=None, strict=True)
 
     @model_validator(mode="after")
     def metadata(self) -> Self:
         if self.fetched.tzinfo is None:
             raise ValueError("Source needs a retrieval timezone")
-        if self.channel == "listing":
+        if (self.channel == "discussion") != (self.discussion is not None):
+            raise ValueError("Only a discussion has a post locator")
+        if self.channel != "review" and (
+            self.recommended is not None or self.early_access is not None
+        ):
+            raise ValueError("Only a Steam review can have recommendation metadata")
+        if (self.channel == "wiki") != (self.wiki is not None):
+            raise ValueError("Only a rule source can carry article attribution")
+        if self.wiki:
+            valid = (
+                self.language == "english"
+                and self.created == int(self.wiki.timestamp.timestamp())
+                and self.gid is None
+                and self.updated is None
+                and self.fetched == self.wiki.fetched
+                and self.nbytes == self.wiki.nbytes
+                and self.sha256 == self.wiki.sha256
+            )
+        elif self.channel == "discussion":
+            valid = self.gid is None and self.updated is None
+        elif self.channel == "listing":
             valid = (
                 self.created is None
                 and self.updated is None
@@ -120,6 +163,12 @@ class Source(Record):
         return self
 
     def link(self, app_id: int) -> str:
+        if self.wiki:
+            if app_id != self.wiki.app:
+                raise ValueError("Wrong Wikipedia game identity")
+            return self.wiki.url
+        if self.discussion:
+            return self.discussion.url
         if self.channel == "listing":
             return f"https://store.steampowered.com/app/{app_id}/?l=english"
         if self.channel == "announcement":

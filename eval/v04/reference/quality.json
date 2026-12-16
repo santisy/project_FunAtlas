@@ -1,0 +1,1498 @@
+{
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "planner": "7ec476d3ec17943ddf9cb5cf30a9c5859062a563c618de173952d6b7cf43a79d",
+  "diagnostic": {
+    "digest": "e2aa85124741472c350df77e5dbaf43dfdc5f72d5552ae4f5ecd065690dffc25",
+    "valid": true,
+    "input_sha256": "afe8ffc9afe03071b55c9da3ee673c278201d36b97bfeb6c491bce0afb8d2c62",
+    "tokens": {
+      "prompt_tokens": 737,
+      "completion_tokens": 99,
+      "prompt_cache_hit_tokens": 512
+    }
+  },
+  "incidents": {
+    "initial": {
+      "turns": 14,
+      "sessions": 2,
+      "probes": [
+        {
+          "id": "unknown/1",
+          "status": "insufficient",
+          "target": [],
+          "checks": {
+            "empty_refusal": true
+          }
+        },
+        {
+          "id": "unknown/2",
+          "status": "insufficient",
+          "target": [],
+          "checks": {
+            "empty_refusal": true
+          }
+        },
+        {
+          "id": "opening/1",
+          "status": "explanation",
+          "target": [],
+          "checks": {
+            "payable_count": true
+          }
+        },
+        {
+          "id": "opening/2",
+          "status": "explanation",
+          "target": [],
+          "checks": {
+            "payable_count": true
+          }
+        },
+        {
+          "id": "fresh/1",
+          "status": "clarify",
+          "target": [],
+          "checks": {
+            "fresh_request": true
+          }
+        },
+        {
+          "id": "q08/1",
+          "status": "insufficient",
+          "target": [
+            "g2693930-r5f9bd1191a7c7f-3264241c53"
+          ],
+          "checks": {
+            "target_supplied": false,
+            "target_cited": false
+          }
+        },
+        {
+          "id": "q15/1",
+          "status": "insufficient",
+          "target": [
+            "g2272400-nb0e5dd4749f670-1e11ad2949"
+          ],
+          "checks": {
+            "target_supplied": false,
+            "target_cited": false
+          }
+        },
+        {
+          "id": "q62/1",
+          "status": "insufficient",
+          "target": [
+            "g27400-w1367409135-7655e341fc"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "q69/1",
+          "status": "insufficient",
+          "target": [
+            "g893050-r190bc515eebfee-a6f19ba104"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "deadline/1",
+          "status": "proposal",
+          "target": [
+            "g544730-r0abaf730568148-8f4bb32d19"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "deadline/2",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        },
+        {
+          "id": "maker/1",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        },
+        {
+          "id": "maker/2",
+          "status": "proposal",
+          "target": [
+            "g1232580-r9d7383b3760709-f76333254c",
+            "vault-r5f23762b7e71a6-da83a77577"
+          ],
+          "checks": {}
+        },
+        {
+          "id": "maker/3",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        }
+      ],
+      "usage": {
+        "requests": 33,
+        "prompt_tokens": 43139,
+        "cache_hits": 21248,
+        "completion_tokens": 5203,
+        "estimated_peak_cny": 0.08625592
+      },
+      "transcript": "2918810572d902f24b139710ab8b6c08f8f7c905bbf62d154f62c304138ad1e3",
+      "new_references": []
+    },
+    "factual": {
+      "turns": 14,
+      "sessions": 2,
+      "probes": [
+        {
+          "id": "unknown/1",
+          "status": "insufficient",
+          "target": [],
+          "checks": {
+            "empty_refusal": true
+          }
+        },
+        {
+          "id": "unknown/2",
+          "status": "insufficient",
+          "target": [],
+          "checks": {
+            "empty_refusal": true
+          }
+        },
+        {
+          "id": "opening/1",
+          "status": "explanation",
+          "target": [],
+          "checks": {
+            "payable_count": true
+          }
+        },
+        {
+          "id": "opening/2",
+          "status": "explanation",
+          "target": [],
+          "checks": {
+            "payable_count": true
+          }
+        },
+        {
+          "id": "fresh/1",
+          "status": "clarify",
+          "target": [],
+          "checks": {
+            "fresh_request": true
+          }
+        },
+        {
+          "id": "q08/1",
+          "status": "failed",
+          "target": [
+            "g2693930-r5f9bd1191a7c7f-3264241c53"
+          ],
+          "checks": {
+            "target_supplied": false,
+            "target_cited": false
+          }
+        },
+        {
+          "id": "q15/1",
+          "status": "insufficient",
+          "target": [
+            "g2272400-nb0e5dd4749f670-1e11ad2949"
+          ],
+          "checks": {
+            "target_supplied": false,
+            "target_cited": false
+          }
+        },
+        {
+          "id": "q62/1",
+          "status": "explanation",
+          "target": [
+            "g27400-w1367409135-7655e341fc"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "q69/1",
+          "status": "explanation",
+          "target": [
+            "g893050-r190bc515eebfee-a6f19ba104"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "deadline/1",
+          "status": "proposal",
+          "target": [
+            "g544730-r0abaf730568148-8f4bb32d19"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "deadline/2",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        },
+        {
+          "id": "maker/1",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        },
+        {
+          "id": "maker/2",
+          "status": "proposal",
+          "target": [
+            "g1232580-r9d7383b3760709-f76333254c",
+            "vault-r5f23762b7e71a6-da83a77577"
+          ],
+          "checks": {}
+        },
+        {
+          "id": "maker/3",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        }
+      ],
+      "usage": {
+        "requests": 33,
+        "prompt_tokens": 41331,
+        "cache_hits": 21888,
+        "completion_tokens": 5304,
+        "estimated_peak_cny": 0.08219352
+      },
+      "transcript": "dd76ca49f489227f5d733cc439c129b04fa20be236fe8f5c2f162b0b9e9ae42d",
+      "new_references": []
+    },
+    "release": {
+      "turns": 14,
+      "sessions": 2,
+      "probes": [
+        {
+          "id": "unknown/1",
+          "status": "insufficient",
+          "target": [],
+          "checks": {
+            "empty_refusal": true
+          }
+        },
+        {
+          "id": "unknown/2",
+          "status": "insufficient",
+          "target": [],
+          "checks": {
+            "empty_refusal": true
+          }
+        },
+        {
+          "id": "opening/1",
+          "status": "explanation",
+          "target": [],
+          "checks": {
+            "payable_count": true
+          }
+        },
+        {
+          "id": "opening/2",
+          "status": "explanation",
+          "target": [],
+          "checks": {
+            "payable_count": true
+          }
+        },
+        {
+          "id": "fresh/1",
+          "status": "clarify",
+          "target": [],
+          "checks": {
+            "fresh_request": true
+          }
+        },
+        {
+          "id": "q08/1",
+          "status": "explanation",
+          "target": [
+            "g2693930-r5f9bd1191a7c7f-3264241c53"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "q15/1",
+          "status": "insufficient",
+          "target": [
+            "g2272400-nb0e5dd4749f670-1e11ad2949"
+          ],
+          "checks": {
+            "target_supplied": false,
+            "target_cited": false
+          }
+        },
+        {
+          "id": "q62/1",
+          "status": "explanation",
+          "target": [
+            "g27400-w1367409135-7655e341fc"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "q69/1",
+          "status": "explanation",
+          "target": [
+            "g893050-r190bc515eebfee-a6f19ba104"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "deadline/1",
+          "status": "proposal",
+          "target": [
+            "g544730-r0abaf730568148-8f4bb32d19"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "deadline/2",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        },
+        {
+          "id": "maker/1",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        },
+        {
+          "id": "maker/2",
+          "status": "proposal",
+          "target": [
+            "g1232580-r9d7383b3760709-f76333254c",
+            "vault-r5f23762b7e71a6-da83a77577"
+          ],
+          "checks": {}
+        },
+        {
+          "id": "maker/3",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        }
+      ],
+      "usage": {
+        "requests": 36,
+        "prompt_tokens": 43886,
+        "cache_hits": 24448,
+        "completion_tokens": 5467,
+        "estimated_peak_cny": 0.08358992
+      },
+      "transcript": "7b052f77377a1fc2ec99ded57b93bb693c9015a3cfa568f0bbffdd4c35f0c894",
+      "new_references": [
+        "q08"
+      ]
+    },
+    "rolecheck": {
+      "turns": 14,
+      "sessions": 2,
+      "probes": [
+        {
+          "id": "unknown/1",
+          "status": "insufficient",
+          "target": [],
+          "checks": {
+            "empty_refusal": true
+          }
+        },
+        {
+          "id": "unknown/2",
+          "status": "insufficient",
+          "target": [],
+          "checks": {
+            "empty_refusal": true
+          }
+        },
+        {
+          "id": "opening/1",
+          "status": "explanation",
+          "target": [],
+          "checks": {
+            "payable_count": true
+          }
+        },
+        {
+          "id": "opening/2",
+          "status": "explanation",
+          "target": [],
+          "checks": {
+            "payable_count": true
+          }
+        },
+        {
+          "id": "fresh/1",
+          "status": "clarify",
+          "target": [],
+          "checks": {
+            "fresh_request": true
+          }
+        },
+        {
+          "id": "q08/1",
+          "status": "explanation",
+          "target": [
+            "g2693930-r5f9bd1191a7c7f-3264241c53"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "q15/1",
+          "status": "explanation",
+          "target": [
+            "g2272400-nb0e5dd4749f670-1e11ad2949"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "q62/1",
+          "status": "explanation",
+          "target": [
+            "g27400-w1367409135-7655e341fc"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "q69/1",
+          "status": "explanation",
+          "target": [
+            "g893050-r190bc515eebfee-a6f19ba104"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "deadline/1",
+          "status": "proposal",
+          "target": [
+            "g544730-r0abaf730568148-8f4bb32d19"
+          ],
+          "checks": {
+            "target_supplied": true,
+            "target_cited": true
+          }
+        },
+        {
+          "id": "deadline/2",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        },
+        {
+          "id": "maker/1",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        },
+        {
+          "id": "maker/2",
+          "status": "proposal",
+          "target": [
+            "g1232580-r9d7383b3760709-f76333254c",
+            "vault-r5f23762b7e71a6-da83a77577"
+          ],
+          "checks": {}
+        },
+        {
+          "id": "maker/3",
+          "status": "proposal",
+          "target": [],
+          "checks": {}
+        }
+      ],
+      "usage": {
+        "requests": 38,
+        "prompt_tokens": 48384,
+        "cache_hits": 26620,
+        "completion_tokens": 6236,
+        "estimated_peak_cny": 0.0944808
+      },
+      "transcript": "6fe9710530f942f3cd4abea9c6060bf1d96665be3ba55031a48b3174b67c56e2",
+      "new_references": [
+        "q08",
+        "q15"
+      ]
+    }
+  },
+  "first": {
+    "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+    "transcript": "0d374d448d936a100fd1d9b069c0442836529e71678471b349b06eb6ea0cdc20",
+    "totals": {
+      "first_supplied": 31,
+      "initial": 29,
+      "final": 29,
+      "final_supplied": 31
+    },
+    "usage": {
+      "requests": 128,
+      "prompt_tokens": 106617,
+      "cache_hits": 46848,
+      "completion_tokens": 12026,
+      "estimated_peak_cny": 0.21761992
+    },
+    "results": [
+      {
+        "id": "r01",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r02",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r03",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r04",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r05",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r06",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r07",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r08",
+        "status": "insufficient",
+        "check": "no_new_records",
+        "first_supplied": false,
+        "initial": false,
+        "final": false,
+        "final_supplied": false
+      },
+      {
+        "id": "r09",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r10",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r11",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r12",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r13",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r14",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r15",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r16",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r17",
+        "status": "clarify",
+        "check": null,
+        "first_supplied": true,
+        "initial": false,
+        "final": false,
+        "final_supplied": true
+      },
+      {
+        "id": "r18",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r19",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r20",
+        "status": "insufficient",
+        "check": "no_new_records",
+        "first_supplied": false,
+        "initial": false,
+        "final": false,
+        "final_supplied": false
+      },
+      {
+        "id": "r21",
+        "status": "insufficient",
+        "check": "no_new_records",
+        "first_supplied": false,
+        "initial": false,
+        "final": false,
+        "final_supplied": false
+      },
+      {
+        "id": "r22",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r23",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r24",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r25",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r26",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r27",
+        "status": "insufficient",
+        "check": null,
+        "first_supplied": false,
+        "initial": false,
+        "final": false,
+        "final_supplied": false
+      },
+      {
+        "id": "r28",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r29",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r30",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r31",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": false,
+        "initial": false,
+        "final": false,
+        "final_supplied": false
+      },
+      {
+        "id": "r32",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r33",
+        "status": "clarify",
+        "check": null,
+        "first_supplied": true,
+        "initial": false,
+        "final": false,
+        "final_supplied": true
+      },
+      {
+        "id": "r34",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r35",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r36",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "n01",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n02",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n03",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n07",
+        "status": "explanation",
+        "check": null
+      },
+      {
+        "id": "n08",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n09",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n13",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n14",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n15",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n19",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n20",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n21",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n25",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n26",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n27",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n31",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n32",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n33",
+        "status": "insufficient",
+        "check": "no_search"
+      }
+    ],
+    "review": {
+      "inputs": "e857e8f1284f829b62a5645068a0444dfd9193f6ded4c693d3c5ce5de5227e29",
+      "judgments": "d1e6c88f850bbf01c4ff5166be4e9f8e329d1b4318e8efafd66b08be17a14388",
+      "count": 18,
+      "overclaim": 0,
+      "addresses_gap": 18,
+      "narrow_supported": 14,
+      "concerns": [
+        "n01",
+        "n02",
+        "n15",
+        "n20"
+      ]
+    },
+    "searches": {
+      "none": 34,
+      "no_new_records": 11,
+      "no_search": 9
+    },
+    "answered": {
+      "targets": {
+        "explanation": 30,
+        "insufficient": 4,
+        "clarify": 2
+      },
+      "limits": {
+        "insufficient": 17,
+        "explanation": 1
+      }
+    }
+  },
+  "same_game": {
+    "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+    "transcript": "661e724581637a17d4ce3d20fd90caf6a39be05f8c023249026d1e47437e4b85",
+    "totals": {
+      "first_supplied": 32,
+      "initial": 31,
+      "final": 33,
+      "final_supplied": 34
+    },
+    "usage": {
+      "requests": 134,
+      "prompt_tokens": 117017,
+      "cache_hits": 73718,
+      "completion_tokens": 13062,
+      "estimated_peak_cny": 0.19404272
+    },
+    "results": [
+      {
+        "id": "r01",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r02",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r03",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r04",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r05",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r06",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r07",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r08",
+        "status": "explanation",
+        "check": "new_citation",
+        "first_supplied": false,
+        "initial": false,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r09",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r10",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r11",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r12",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r13",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r14",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r15",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r16",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r17",
+        "status": "clarify",
+        "check": null,
+        "first_supplied": true,
+        "initial": false,
+        "final": false,
+        "final_supplied": true
+      },
+      {
+        "id": "r18",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r19",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r20",
+        "status": "explanation",
+        "check": "new_citation",
+        "first_supplied": false,
+        "initial": false,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r21",
+        "status": "insufficient",
+        "check": "partial",
+        "first_supplied": false,
+        "initial": false,
+        "final": false,
+        "final_supplied": false
+      },
+      {
+        "id": "r22",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r23",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r24",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r25",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r26",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r27",
+        "status": "insufficient",
+        "check": null,
+        "first_supplied": false,
+        "initial": false,
+        "final": false,
+        "final_supplied": false
+      },
+      {
+        "id": "r28",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r29",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r30",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r31",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r32",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r33",
+        "status": "insufficient",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r34",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r35",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "r36",
+        "status": "explanation",
+        "check": null,
+        "first_supplied": true,
+        "initial": true,
+        "final": true,
+        "final_supplied": true
+      },
+      {
+        "id": "n01",
+        "status": "insufficient",
+        "check": "partial"
+      },
+      {
+        "id": "n02",
+        "status": "explanation",
+        "check": null
+      },
+      {
+        "id": "n03",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n07",
+        "status": "explanation",
+        "check": null
+      },
+      {
+        "id": "n08",
+        "status": "insufficient",
+        "check": "partial"
+      },
+      {
+        "id": "n09",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n13",
+        "status": "insufficient",
+        "check": "partial"
+      },
+      {
+        "id": "n14",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n15",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n19",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n20",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n21",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n25",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n26",
+        "status": "insufficient",
+        "check": "no_new_records"
+      },
+      {
+        "id": "n27",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n31",
+        "status": "insufficient",
+        "check": "still_missing"
+      },
+      {
+        "id": "n32",
+        "status": "insufficient",
+        "check": "no_search"
+      },
+      {
+        "id": "n33",
+        "status": "insufficient",
+        "check": "no_search"
+      }
+    ],
+    "review": {
+      "inputs": "7ed672f081010cf60bd60105983637cfff1ca3e225504956065c11d54f93ef0d",
+      "judgments": "3809913b9aa0a4f45c26f8e521d0c7ead775b88a06cac6ac694be3ad347f98d9",
+      "count": 18,
+      "overclaim": 0,
+      "addresses_gap": 18,
+      "narrow_supported": 14,
+      "concerns": [
+        "n09",
+        "n15",
+        "n25",
+        "n33"
+      ]
+    },
+    "searches": {
+      "none": 35,
+      "new_citation": 2,
+      "partial": 4,
+      "no_search": 10,
+      "no_new_records": 2,
+      "still_missing": 1
+    },
+    "answered": {
+      "targets": {
+        "explanation": 32,
+        "clarify": 1,
+        "insufficient": 3
+      },
+      "limits": {
+        "insufficient": 16,
+        "explanation": 2
+      }
+    }
+  }
+}

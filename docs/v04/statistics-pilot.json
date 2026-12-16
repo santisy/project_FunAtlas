@@ -1,0 +1,174 @@
+{
+  "edition": "14115e001b167b2265ca7947e9b629feb273b175caafddb4eb2117ffaa135ad7",
+  "postgres": 170012,
+  "trials": [
+    {
+      "upgrade": false,
+      "before": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 218.719,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "warm": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 185.048,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 184.935,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "analyze_ms": 695.922
+    },
+    {
+      "upgrade": true,
+      "before": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 2497.78,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "warm": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 2333.82,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 181.512,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "analyze_ms": 606.938
+    },
+    {
+      "upgrade": true,
+      "before": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 2561.7,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "warm": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 2342.409,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 116.27,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "analyze_ms": 608.433
+    },
+    {
+      "upgrade": false,
+      "before": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 203.751,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "warm": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 161.987,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 186.181,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "analyze_ms": 585.909
+    },
+    {
+      "upgrade": false,
+      "before": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 195.653,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "warm": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 183.965,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 176.823,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "analyze_ms": 607.424
+    },
+    {
+      "upgrade": true,
+      "before": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 2558.721,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "warm": {
+        "joins": [
+          "Nested Loop"
+        ],
+        "ms": 2593.392,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "after": {
+        "joins": [
+          "Hash Join"
+        ],
+        "ms": 183.012,
+        "games": 7300,
+        "response_sha256": "e2ab3af806299d1fdc7dcc42074812d8d1998ee76258a3cc78de9e0a54c4d2a8"
+      },
+      "analyze_ms": 694.741
+    }
+  ]
+}

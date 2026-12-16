@@ -4,6 +4,7 @@ import argparse
 import json
 import subprocess
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from .arena_exchange import PILOT, review
 from .arena_feedback import from_export, metadata, pair_id
@@ -94,11 +95,15 @@ def playtest(*, online=False, repeat=False, result=None, studio=False):
 def update_energy(builds):
     # Apply the UI revision to stdout only. Keep the measured builds and their votes separate.
     game = PILOT / "slot-2/game/index.html"
-    updated = subprocess.run(
-        ["patch", "-s", "-f", "-F0", "-r", "-", "-o", "-", game, UI / "wisp-energy.patch"],
-        check=True,
-        stdout=subprocess.PIPE,
-    ).stdout
+    # Even with stdout as its destination, GNU patch creates a temporary output file.
+    # A read-only checkout must be sufficient for the workbench to start.
+    with TemporaryDirectory() as scratch:
+        updated = subprocess.run(
+            ["patch", "-s", "-f", "-F0", "-r", "-", "-o", "-", game, UI / "wisp-energy.patch"],
+            cwd=scratch,
+            check=True,
+            stdout=subprocess.PIPE,
+        ).stdout
     builds[1].update(html=updated.decode(), sha256=sha(updated))
 
 

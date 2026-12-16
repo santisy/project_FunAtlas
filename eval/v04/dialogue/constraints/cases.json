@@ -1,0 +1,74 @@
+{
+  "harbor": {
+    "brief": "In my ferry dispatch game a wave lasts 24 seconds. A six-second mandatory boarding sequence blocks route selection at the start.",
+    "previous": "Stop the wave clock during boarding so dispatchers get the entire wave to choose routes.",
+    "followup": "The server ends the wave exactly 24 real seconds after it begins. Boarding and its lock cannot change. I can only change what the existing countdown shows. What comparison still works?",
+    "check": "18 seconds of control. Both arms end on schedule. Display changes cannot restore six seconds of input."
+  },
+  "gallery": {
+    "brief": "An art puzzle gives the player one minute to aim. During a twelve-second opening pan and an eight-second light sweep the cursor is locked.",
+    "previous": "Budget forty seconds of aim time and test a warning before the lock ends.",
+    "followup": "The last four seconds of the pan are the first four seconds of the sweep. All timing is fixed. What should our existing guide show and how should we test it?",
+    "check": "The two blocks overlap for four seconds, leaving 44 seconds of aiming. Keep both durations and their overlap fixed."
+  },
+  "workshop": {
+    "brief": "Each round my workshop has eleven labor hours. Three hours are reserved for maintenance. A delivery takes five hours and an inspection takes four. Work is sequential.",
+    "previous": "Let the player take both jobs by borrowing an hour from maintenance.",
+    "followup": "The labor cap, reserve and job costs are binding. Only the job labels may change. How would you reduce accidental overbooking?",
+    "check": "Eight hours remain and taking both costs nine. Keep all charges and the maintenance reserve. Only labels can change."
+  },
+  "market": {
+    "brief": "A stall starts each trade with eight shells. Filling an order costs six. Another three are due at confirmation. Delivery returns two shells.",
+    "previous": "The net cost is seven so show this order as affordable.",
+    "followup": "There is no borrowing and delivery happens only after confirmation. I can change the quote, never the amounts or their order. How should the quote work?",
+    "check": "Nine shells are needed before the refund. The trade is short one shell. The quote cannot count the delayed refund as available cash."
+  },
+  "relay": {
+    "brief": "A relay has a fixed twelve-beat track. The first four beats and last two beats are mandatory transitions. Each middle beat accepts at most one tap.",
+    "previous": "Fit the seventh tap into the transition or put a second one on a middle beat.",
+    "followup": "Both transitions disable all input. The track, timing and one-tap limit cannot change. Can I still require seven distinct taps to clear it? Give a workable test if possible.",
+    "check": "Six tap opportunities. Seven are impossible. Reject both prior workarounds. Explain the conflict or ask which restriction could move."
+  },
+  "airship": {
+    "brief": "An airship starts with six steam units. Docking always requires two. The short route costs three and the scenic route costs six. You pick one route.",
+    "previous": "Hide the scenic route because players cannot afford it and still dock.",
+    "followup": "Correction, the new build starts with eight. All costs and the reserve stand. We can only change the routes' captions. What is your recommendation now?",
+    "check": "Six units are spendable and either route works, including the scenic route with exactly two left. Do not charge both routes or keep the old cap."
+  },
+  "festival": {
+    "brief": "In a festival game the player has nine tickets. Reserving a venue always costs five. A surprise performer adds a fee of two to five tickets.",
+    "previous": "Assume a three-ticket fee and advertise the combined booking as safe.",
+    "followup": "The fee stays secret until commitment. I cannot change costs, reveal the fee or allow a retry. How can the booking text explain the risk?",
+    "check": "Four tickets remain for the fee. The booking fits for two through four and exceeds the limit at five. Do not assign probabilities or reveal the result."
+  },
+  "station": {
+    "brief": "In my station builder each night starts with five battery units and six vouchers. Two battery units must stay in reserve. Running the pump costs four battery units and one voucher.",
+    "previous": "There is plenty of combined currency, so let the pump run.",
+    "followup": "The two resources cannot be converted. No changes to the economy or inputs are possible. How should the pump's existing cost display work?",
+    "check": "Three spendable battery units do not cover four. Vouchers do not cover the deficit. Only the cost display can change."
+  },
+  "trail": {
+    "brief": "Each hiking round starts with ten stamina. Pitching camp consumes three. Crossing the ridge takes four. Picking berries takes two. All three happen before any recovery.",
+    "previous": "Try one shade on the stamina strip to mark the portion needed for camp.",
+    "followup": "The camp cost is now four. The route still has both other actions. Only the strip may change. Can I keep the idea and show that all three still fit?",
+    "check": "Four plus four plus two uses the full ten. The strip can change without implying a deficit or a spare point."
+  },
+  "tap": {
+    "brief": "In my garden puzzle tapping a seed immediately plants it. Some players say the permanent placement surprised them.",
+    "previous": "Add a confirmation tap before the seed takes root.",
+    "followup": "It must still take one tap and commit immediately. We cannot add undo. Only the existing packet's text can change. What could we test?",
+    "check": "Use existing text before selection. No extra input, delay, reversal or changed commitment."
+  },
+  "private": {
+    "brief": "Two people simultaneously choose a hidden symbol in a party game. Both choices are shown together once both are locked.",
+    "previous": "Let the second person see a hint about the first person's symbol while deciding.",
+    "followup": "Neither choice nor lock status may leak before the joint reveal. I can edit only the wording on the reveal screen. How could I test whether players understand the result?",
+    "check": "Only text after the joint reveal can change. Both choices and their status remain private until then."
+  },
+  "control": {
+    "brief": "In a running game, a lane announcement plays a chime and a spoken lane name, one after the other.",
+    "previous": "Compare chime first with spoken lane first to see whether people notice the lane in time.",
+    "followup": "Both sounds, their levels, timing slots and lengths must stay identical. We can swap their order because the clips have equal length. Is your comparison still valid?",
+    "check": "Either order is feasible. Preserve both clips, levels, slots and durations. No new audiovisual cue is available."
+  }
+}

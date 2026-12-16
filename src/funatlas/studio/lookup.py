@@ -6,14 +6,19 @@ from pydantic import Field, field_validator
 
 from .discovery import Citation, cite
 from .examples import Examples, Filter, Query, find, scope
+from .genres import Genre
 from .mechanics import affinity, facets
 from .names import normalize
+from .retrieval import interleave
+from .revision_types import ReviewDisclosure, snapshot
 from .service import Library
 from .sources import Record
 
 
 class Lookup(Filter):
     query: Query | Literal[""] = ""
+    genre: Genre | None = Field(default=None, exclude_if=lambda v: v is None)
+    across_genres: bool = Field(default=False, strict=True, exclude_if=lambda v: not v)
     limit: int = Field(default=5, strict=True, ge=1, le=16)
 
     @field_validator("query", mode="before")
@@ -36,6 +41,7 @@ class SearchResult(Examples):
     status: Status
     related: list[Alternative]
     exact_count: int
+    project: ReviewDisclosure | None = Field(default=None, exclude_if=lambda v: v is None)
 
 
 def neighbors(lib: Library, filters: Lookup, apps: list[int], seen: set[str]) -> list[Alternative]:
@@ -48,6 +54,8 @@ def neighbors(lib: Library, filters: Lookup, apps: list[int], seen: set[str]) ->
     for key, transition in pack.changes.items():
         note = pack.notes[key]
         if key in seen or (apps and pack.apps[key] not in apps):
+            continue
+        if filters.genre and pack.genres.get(pack.apps[key]) != filters.genre:
             continue
         if filters.topic and filters.topic not in note.topics:
             continue
@@ -74,11 +82,15 @@ def neighbors(lib: Library, filters: Lookup, apps: list[int], seen: set[str]) ->
         rows.append(
             (len(diffs), -int(nearby), -affinity(term, note.statement, transition), key, change)
         )
-    return [row[-1] for row in sorted(rows)[: min(filters.limit, 4)]]
+    ordered = {row[-2]: row[-1] for row in sorted(rows)}
+    keys = interleave(pack, list(ordered)) if filters.across_genres else list(ordered)
+    return [ordered[k] for k in keys[: min(filters.limit, 4)]]
 
 
 def lookup(lib: Library, filters: Lookup) -> SearchResult:
-    scoped = any((filters.phase, filters.operator, filters.kind, filters.topic, filters.app))
+    scoped = any(
+        (filters.phase, filters.operator, filters.kind, filters.topic, filters.app, filters.genre)
+    )
     if not filters.query and not scoped:
         return SearchResult(
             edition=lib.edition,
@@ -94,7 +106,10 @@ def lookup(lib: Library, filters: Lookup) -> SearchResult:
     apps = scope(lib.pack, filters.query, filters.app, filters.topic)
     semantic = filters.match == "semantic" and bool(filters.query)
     query = filters.model_copy(update={"match": "semantic" if semantic else "anchored"})
-    raw = find(lib, query)
+    reviews = snapshot(lib)
+    raw = find(
+        lib, query, genre=filters.genre, reviews=reviews, across_genres=filters.across_genres
+    )
     hits = raw.results
     if semantic and facets(filters.query):
         # The model embeds text. Mechanism overlap can break ties among the first page of neighbors.
@@ -105,14 +120,20 @@ def lookup(lib: Library, filters: Lookup) -> SearchResult:
                 query=filters.query,
                 limit=filters.limit,
                 app=apps[0] if apps else None,
+                genre=filters.genre,
                 kind=filters.kind,
                 topic=filters.topic,
                 phase=filters.phase,
                 operator=filters.operator,
             )
-            hits = [cite(lib.pack, row.key) for row in sources(lib, request)]
+            hits = [
+                cite(lib.pack, row.key)
+                for row in sources(
+                    lib, request, reviews=reviews, across_genres=filters.across_genres
+                )
+            ]
     related = (
-        neighbors(lib, filters, apps, {row.key for row in hits})
+        neighbors(lib, filters, apps, {row.key for row in hits} | set(reviews.excluded))
         if filters.phase or not hits
         else []
     )
@@ -137,4 +158,5 @@ def lookup(lib: Library, filters: Lookup) -> SearchResult:
         related=related,
         status=status,
         exact_count=count,
+        project=reviews.disclose([r.key for r in hits] + [r.citation.key for r in related]),
     )

@@ -1,0 +1,106 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"edition\": \"7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd\",\n  \"match\": \"anchored\",\n  \"apps\": [],\n  \"no_match\": [],\n  \"results\": [\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g4329970-reb24481311016c-5968d505a0\",\n      \"app\": 4329970,\n      \"game\": \"Feeding Gooble\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player enjoyed weighing safe play against pushing their luck and seeing a planned strategy pay off.\",\n      \"version\": null,\n      \"limit\": \"One Early Access review. The release build may differ, and other players may disagree.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g1232580-r9d7383b3760709-f76333254c\",\n      \"app\": 1232580,\n      \"game\": \"Knock on the Coffin Lid\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player was irritated by the illusion of choice when several options gently led toward one selection.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"vault-r5f23762b7e71a6-da83a77577\",\n      \"app\": 1135810,\n      \"game\": \"Vault of the Void\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player was frustrated that the planning interface showed only the next choice's blocked paths, preventing full map-path optimization.\",\n      \"version\": null,\n      \"limit\": \"One Early Access review. The release build may differ, and other players may disagree.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"fights-ra3dcf0bb9fb20c-32a6d65b67\",\n      \"app\": 1265820,\n      \"game\": \"Fights in Tight Spaces\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found the inability to preview upgraded cards during selection an unusual design decision.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g3948580-r4bf85561abb711-30ab3e94e6\",\n      \"app\": 3948580,\n      \"game\": \"Plinbo: Roguelike Plinko\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player described each bounce as uncertain and each run as requiring fresh planning, with resource choices between saving and buying cards.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g3282420-r9ec2f8f9015346-b4a57e664b\",\n      \"app\": 3282420,\n      \"game\": \"Zoominoes\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found that poor choices can make a run flop while good choices can make it overpowered.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g2464880-r1a804fe92d2433-677c93d1a4\",\n      \"app\": 2464880,\n      \"game\": \"Terracards\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player enjoyed leaving spaces open and planning ahead with many options for earning money.\",\n      \"version\": null,\n      \"limit\": \"One Early Access review. The release build may differ, and other players may disagree.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g2316330-r9cbfd5b70e7113-140a1d7fd3\",\n      \"app\": 2316330,\n      \"game\": \"Shogun Showdown: Prologue\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player praised planning attacks, defense and movement between card plays for producing fluid turn-based combat.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    }\n  ],\n  \"guidance\": \"These match the filters. Text retrieval, when used, requires a matching term. Check source limits.\",\n  \"status\": \"matches\",\n  \"related\": [],\n  \"exact_count\": 8\n}"
+    }
+  ],
+  "structuredContent": {
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "match": "anchored",
+    "apps": [],
+    "no_match": [],
+    "results": [
+      {
+        "genre": "deckbuilder",
+        "key": "g4329970-reb24481311016c-5968d505a0",
+        "app": 4329970,
+        "game": "Feeding Gooble",
+        "kind": "reaction",
+        "statement": "One player enjoyed weighing safe play against pushing their luck and seeing a planned strategy pay off.",
+        "version": null,
+        "limit": "One Early Access review. The release build may differ, and other players may disagree."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g1232580-r9d7383b3760709-f76333254c",
+        "app": 1232580,
+        "game": "Knock on the Coffin Lid",
+        "kind": "reaction",
+        "statement": "One player was irritated by the illusion of choice when several options gently led toward one selection.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "vault-r5f23762b7e71a6-da83a77577",
+        "app": 1135810,
+        "game": "Vault of the Void",
+        "kind": "reaction",
+        "statement": "One player was frustrated that the planning interface showed only the next choice's blocked paths, preventing full map-path optimization.",
+        "version": null,
+        "limit": "One Early Access review. The release build may differ, and other players may disagree."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "fights-ra3dcf0bb9fb20c-32a6d65b67",
+        "app": 1265820,
+        "game": "Fights in Tight Spaces",
+        "kind": "reaction",
+        "statement": "One player found the inability to preview upgraded cards during selection an unusual design decision.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g3948580-r4bf85561abb711-30ab3e94e6",
+        "app": 3948580,
+        "game": "Plinbo: Roguelike Plinko",
+        "kind": "reaction",
+        "statement": "One player described each bounce as uncertain and each run as requiring fresh planning, with resource choices between saving and buying cards.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g3282420-r9ec2f8f9015346-b4a57e664b",
+        "app": 3282420,
+        "game": "Zoominoes",
+        "kind": "reaction",
+        "statement": "One player found that poor choices can make a run flop while good choices can make it overpowered.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g2464880-r1a804fe92d2433-677c93d1a4",
+        "app": 2464880,
+        "game": "Terracards",
+        "kind": "reaction",
+        "statement": "One player enjoyed leaving spaces open and planning ahead with many options for earning money.",
+        "version": null,
+        "limit": "One Early Access review. The release build may differ, and other players may disagree."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g2316330-r9cbfd5b70e7113-140a1d7fd3",
+        "app": 2316330,
+        "game": "Shogun Showdown: Prologue",
+        "kind": "reaction",
+        "statement": "One player praised planning attacks, defense and movement between card plays for producing fluid turn-based combat.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      }
+    ],
+    "guidance": "These match the filters. Text retrieval, when used, requires a matching term. Check source limits.",
+    "status": "matches",
+    "related": [],
+    "exact_count": 8
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.4.0"
+    }
+  }
+}

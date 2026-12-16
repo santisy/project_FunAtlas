@@ -1,0 +1,305 @@
+{
+  "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+  "postgres": 170012,
+  "prepare_threshold": 5,
+  "profiles": {
+    "auto": {
+      "mode": "auto",
+      "timeout": "5s",
+      "samples": [
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 235.322
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 102.966
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 109.637
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 107.287
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 123.333
+        },
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 228.124
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 108.235
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 114.838
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 99.04
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 99.604
+        },
+        {
+          "channel": "review",
+          "result": null,
+          "elapsed_ms": 6634.892
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 105.263
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 109.432
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 102.451
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 126.062
+        }
+      ]
+    },
+    "studio": {
+      "mode": "force_custom_plan",
+      "timeout": "5s",
+      "samples": [
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 296.595
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 129.697
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 111.887
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 105.373
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 97.412
+        },
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 219.218
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 124.429
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 167.032
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 154.376
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 158.089
+        },
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 346.002
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 180.391
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 187.944
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 158.394
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 154.711
+        },
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 354.441
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 167.145
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 178.708
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 162.719
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 153.17
+        },
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 347.539
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 167.013
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 173.918
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 130.647
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 101.372
+        },
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 216.034
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 107.493
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 112.019
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 104.745
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 108.292
+        },
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 226.192
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 107.949
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 113.095
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 99.492
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 129.847
+        },
+        {
+          "channel": "review",
+          "result": "15248871fcd68980d10cabaf626fc5054d4b84d5497dd150843788a71d0f7a46",
+          "elapsed_ms": 361.606
+        },
+        {
+          "channel": "announcement",
+          "result": "61d9455f6d20097a4d36fa4323bff8489b9a53ee6b42b8224ce8016011d6e7dd",
+          "elapsed_ms": 174.86
+        },
+        {
+          "channel": "catalog",
+          "result": "8ae7a2013d051eeff06d2defa2cec83b89f67e069cd65ebc8e5648cb7b232448",
+          "elapsed_ms": 177.706
+        },
+        {
+          "channel": "discussion",
+          "result": "53488208333172aa083b6cd23aa1532d8befd447ac45199c66695ca9326dd003",
+          "elapsed_ms": 156.65
+        },
+        {
+          "channel": "wiki",
+          "result": "3e5008fb94d73e789ba0d0cf923c3c9ac98fc3a20d01214719a7206809c33b75",
+          "elapsed_ms": 157.228
+        }
+      ]
+    },
+    "force_generic_plan": {
+      "mode": "force_generic_plan",
+      "timeout": "5s",
+      "samples": [
+        {
+          "channel": "review",
+          "result": null,
+          "elapsed_ms": 7258.444
+        }
+      ]
+    }
+  }
+}

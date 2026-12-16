@@ -28,13 +28,14 @@ web_search = "disabled"
 [analytics]
 enabled = false
 """
-TREATMENT = """
+SERVER_PROFILE = """
 [mcp_servers.funatlas]
 command = "/usr/bin/socat"
 args = ["STDIO", "UNIX-CONNECT:/bridge/mcp.sock"]
 startup_timeout_sec = 45
-tool_timeout_sec = 30
+tool_timeout_sec = {timeout}
 """
+TREATMENT = SERVER_PROFILE.format(timeout=30)
 HOME = "/home/runner"
 ENV = {"CODEX_HOME": HOME + "/.codex"}
 PROBE = """

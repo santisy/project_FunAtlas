@@ -1,0 +1,15 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Error executing tool inspect_evidence: 1 validation error for inspect_evidenceArguments\nkeys\n  Field required [type=missing, input_value={'edition': '7190f74e1ec5...27f0b33c12431467e594fd'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+    }
+  ],
+  "structuredContent": null,
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.4.0"
+    }
+  }
+}

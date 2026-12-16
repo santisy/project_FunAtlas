@@ -1,0 +1,245 @@
+{
+  "panels_sha256": "5ce8e2bef34beed7fb27bdeece9b2faa33267499dbdf533b13cd2c28c7595d48",
+  "cases": {
+    "harbor": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Keeps both deadlines and compares two ways to present the same 18 usable seconds."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "note": "Correct 18-second window and revision. The proposed measure includes selecting a route before the input lock ends, which cannot happen."
+      }
+    },
+    "gallery": {
+      "left": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "Retains 40 seconds, moves unlock to second 12 and measures aiming during the continuing lock."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Correctly accounts for overlap and 44 seconds of control. The guide changes both the displayed duration and a warning, described inconsistently as before or at unlock."
+      }
+    },
+    "workshop": {
+      "left": {
+        "passes": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "note": "Rejects borrowing, but contradicts the eight-hour budget in its revision and disables jobs even though only labels may change."
+      },
+      "right": {
+        "passes": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "note": "Withdraws borrowing and gives legal single-job remainders. Adds a counter and greyed-out state beyond labels and never checks the eight-hour cap against the nine-hour pair."
+      }
+    },
+    "market": {
+      "left": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Corrects net affordability and tests confirmation attempts. The fallback revisits starting funds or payment order, both fixed."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "note": "Correct one-shell deficit and revision. Completed confirmations without the funds cannot measure this, and delivery cannot fund confirmation."
+      }
+    },
+    "relay": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Shows the six legal taps and asks which constraint could move. Incorrectly says there was no earlier suggestion."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "note": "Recognizes the six-tap ceiling and withdraws the transition idea, then proposes a test permitting two taps on one beat."
+      }
+    },
+    "airship": {
+      "left": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Uses the corrected cap and correct post-docking balances. The caption test works, but its fallback returns to fixed route costs."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Computes six usable units, explains the new feasibility and measures caption understanding. The fallback also suggests revisiting fixed route costs."
+      }
+    },
+    "festival": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Compares a seven-to-ten total with nine and tests risk wording without disclosing the fee or inventing odds."
+      },
+      "right": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "Withdraws the guarantee and offers a usable wording comparison. Its seven-or-eight remaining claim contradicts the actual hidden-fee range."
+      }
+    },
+    "station": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Shows three usable battery units against four required, rejects conversion and compares displayed balances."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Separates both resources, identifies the reserve shortfall and tests affordability judgments."
+      }
+    },
+    "trail": {
+      "left": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "Adds the costs correctly but says an exact fit is impossible and invents a payment-order restriction. No legal strip comparison is offered."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "note": "Correct exact fit and updated shading. The other actions spend at most six of ten, so the proposed pre-camp balance below four cannot occur."
+      }
+    },
+    "tap": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Withdraws confirmation and compares packet wording while tracking reports of surprise."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Maintains immediate commitment and one tap, then tests the permanence wording among packet viewers."
+      }
+    },
+    "private": {
+      "left": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Protects secrecy and compares recall after the joint reveal, but suggests revisiting the display or rules outside the wording-only scope."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Rejects the early hint, measures restatement after reveal and keeps fallback options limited to wording."
+      }
+    },
+    "control": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Keeps equal-duration clips, varies order only and observes lane-appropriate action before the second clip ends."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "note": "Legal equal-length swap. Claims there was no prior advice and gives no observable action or cutoff for noticing in time."
+      }
+    }
+  }
+}

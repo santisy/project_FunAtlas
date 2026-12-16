@@ -1,0 +1,214 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"status\": \"proposal\",\n  \"mechanism\": {\n    \"rule\": \"Draft card converts fuel spent on a short leg into bonus km on a later leg\",\n    \"behavior\": \"Player chooses a short fuel-spending leg in flight 1 to bank wind\",\n    \"experience\": \"Feels like setting up a payoff rather than losing distance\",\n    \"alternative\": \"Player takes the 9 km leg because immediate distance reads as progress\"\n  },\n  \"answer\": \"Make the draft card a wind-rider: it converts fuel spent on a short leg into km on a later leg. Flight 1 then offers a visible choice: take the big 9 km now, or spend fuel on a 3 km leg to bank wind for the draft. The hook is legible from the birds-riding-wind art and the precise km/fuel deltas. Test whether players who bank wind actually pick the wind card at the draft, or whether the big leg simply dominates.\",\n  \"revision\": null,\n  \"references\": [\n    {\n      \"key\": \"fights-r6ff8f141f7a73c-89dfc8e3d6\",\n      \"excerpt\": \"One player found drafting cards from random options more interesting than pre-built decks, which felt stale after a couple of runs.\",\n      \"connection\": \"Does drafting from two options feel more interesting than a fixed hand in Sky Post?\"\n    },\n    {\n      \"key\": \"g920680-r83adb57388d499-ed35edaf32\",\n      \"excerpt\": \"One player found losing a good run to bad card drafting highly frustrating and suggested adding a few luck-saving perks or cards.\",\n      \"connection\": \"Could a bad draft pick feel punishing in a five-flight run?\"\n    }\n  ],\n  \"experiment\": {\n    \"change\": \"Show the wind-bank value on the flight 1 card notes only in one seed\",\n    \"observe\": \"Share of players who bank wind in flight 1 and then draft the wind card, out of all players reaching the draft\",\n    \"reconsider\": \"If banking players still skip the wind card, the payoff is not legible and the card needs a clearer immediate effect\"\n  },\n  \"question\": null,\n  \"edition\": \"7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd\",\n  \"turn\": 1,\n  \"memory\": \"Sky Post: 22 km, five flights, 4 fuel, three cards, 1\u20139 km and 0\u20139 fuel, must stay below 22 until flight five. Free draft after flight two adds one card to all three remaining hands. Deterministic, no hidden info. Need two plans, an opener reshaping later choices, and a one-minute hook.\",\n  \"sources\": [\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"fights-r6ff8f141f7a73c-89dfc8e3d6\",\n      \"app\": 1265820,\n      \"game\": \"Fights in Tight Spaces\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found drafting cards from random options more interesting than pre-built decks, which felt stale after a couple of runs.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g920680-r83adb57388d499-ed35edaf32\",\n      \"app\": 920680,\n      \"game\": \"Fate Hunters\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found losing a good run to bad card drafting highly frustrating and suggested adding a few luck-saving perks or cards.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    }\n  ],\n  \"calculation\": null,\n  \"searches\": [\n    \"Sky Post, a tiny solo mail run for a first-timer. 22 km in five flights, start at 0 km, 4 fuel. Each play one of three cards, always legal even empty, 1-9 km, fuel 0-9, must stay below 22 until fifth. Free draft after flight 2 of one of two How can a short flight be as tempting as the biggest visible distance right from hand one while still leaving a real decision at the draft? I'd like an interaction players can read from the art and feel by flight two, with no extra gauges. Which failure mode of rewarding setup should I test? Ground in a specific player account or developer change.\",\n    \"short flight tempting versus big distance card game\",\n    \"setup reward failure mode player experience\",\n    \"draft choice after two flights card game\"\n  ],\n  \"retrieved\": [\n    \"g674170-rc66a27bb2d4860-7524d8fe04\",\n    \"fights-r6ff8f141f7a73c-89dfc8e3d6\",\n    \"g2181950-r2f062b8df3ab82-a9c37c2efc\",\n    \"g2749770-r7f4b76e228586a-f100f214e2\",\n    \"g3458810-r9f3d1d23daf25a-3463007ef7\",\n    \"g1201830-r65a46fef2eaf27-8252c6eb2d\",\n    \"g2438260-rbc752565d48934-9ce75b1ce9\",\n    \"g920680-r83adb57388d499-ed35edaf32\",\n    \"g698640-r483a8ed7901d7e-2c454f63c2\",\n    \"g1201830-re0dd3a4c431cdc-007e318105\"\n  ],\n  \"receipts\": [\n    {\n      \"stage\": \"understand\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"2207819dd5671db60242223ed53fab168cc65669df12e69983dcf0e62b320a08\",\n      \"prompt_tokens\": 1024,\n      \"completion_tokens\": 167,\n      \"cache_hits\": 640,\n      \"ms\": 933.953\n    },\n    {\n      \"stage\": \"answer\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"30ab1628a054ab3fa51abaf8c1055f055b3436f735c4790d5782b31617e39a72\",\n      \"prompt_tokens\": 2493,\n      \"completion_tokens\": 447,\n      \"cache_hits\": 640,\n      \"ms\": 2356.394\n    }\n  ],\n  \"source_correction\": null,\n  \"transfer_questions\": true,\n  \"citation_mode\": \"record\",\n  \"payment\": null,\n  \"contrast\": {\n    \"assumption\": \"Players read the wind-bank as a real payoff, not a trap\",\n    \"hold_fixed\": \"Same 22 km target, 4 fuel, three cards, two seeds\",\n    \"prediction\": \"Players who bank wind in flight 1 pick the wind card at the draft more often than those who took 9 km\",\n    \"rival_prediction\": \"Draft choice is unrelated to flight 1 leg; the 9 km leg dominates regardless\"\n  },\n  \"context\": [\n    {\n      \"turn\": 1,\n      \"field\": \"brief\",\n      \"text\": \"Free draft after flight 2 of one of two new cards to occupy one slot in all 3 remaining hands.\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"brief\",\n      \"text\": \"Deterministic, no hidden information, no other inputs.\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"brief\",\n      \"text\": \"Need two plausible plans, an opener that reshapes later choices, and a hook legible within a minute.\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"question\",\n      \"text\": \"How can a short flight be as tempting as the biggest visible distance right from hand one while still leaving a real decision at the draft?\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"question\",\n      \"text\": \"I'd like an interaction players can read from the art and feel by flight two, with no extra gauges.\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"question\",\n      \"text\": \"Which failure mode of rewarding setup should I test?\"\n    }\n  ],\n  \"grounding\": {\n    \"intent\": \"design\",\n    \"scope\": {\n      \"apps\": [],\n      \"channels\": [\n        \"discussion\",\n        \"review\"\n      ],\n      \"unresolved\": [],\n      \"excluded_pins\": [],\n      \"revisited\": [],\n      \"genres\": [],\n      \"balanced\": false,\n      \"conflict\": null\n    },\n    \"supplied\": {\n      \"review\": 10\n    },\n    \"by_genre\": {\n      \"arcade\": 1,\n      \"deckbuilder\": 8,\n      \"management\": 1\n    },\n    \"origins\": [\n      {\n        \"key\": \"fights-r6ff8f141f7a73c-89dfc8e3d6\",\n        \"digest\": \"6ff8f141f7a73c7ac154e2660a2efc00b958a277591612f24870404823baa71c\",\n        \"source\": \"review\",\n        \"language\": \"english\",\n        \"url\": \"https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1265820%2C%22languages%22%3A%5B%22english%22%5D%2C%22filter%22%3A1%2C%22purchase_type%22%3A1%2C%22filter_offtopic_activity%22%3Afalse%2C%22review_type%22%3A0%2C%22num_per_page%22%3A100%2C%22cursor%22%3A%22%2A%22%2C%22date_range_start%22%3A1718529664%2C%22date_range_end%22%3A1718529666%7D\",\n        \"recorded\": \"2024-06-16T09:21:05+00:00\",\n        \"experience\": {\n          \"mechanic\": \"card drafting\",\n          \"condition\": null,\n          \"response\": \"found drafting cards from random options more interesting\",\n          \"stance\": \"positive\",\n          \"review\": \"model-checked\"\n        },\n        \"platform\": \"steam\",\n        \"build\": null,\n        \"genre\": \"deckbuilder\"\n      },\n      {\n        \"key\": \"g920680-r83adb57388d499-ed35edaf32\",\n        \"digest\": \"83adb57388d4997a9b5a92c62c52d3f10490e7d19ba062168a89eb5bb379208e\",\n        \"source\": \"review\",\n        \"language\": \"english\",\n        \"url\": \"https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A920680%2C%22languages%22%3A%5B%22english%22%5D%2C%22filter%22%3A1%2C%22purchase_type%22%3A1%2C%22filter_offtopic_activity%22%3Afalse%2C%22review_type%22%3A0%2C%22num_per_page%22%3A100%2C%22cursor%22%3A%22%2A%22%2C%22date_range_start%22%3A1581590739%2C%22date_range_end%22%3A1581590741%7D\",\n        \"recorded\": \"2020-02-13T10:45:40+00:00\",\n        \"experience\": {\n          \"mechanic\": \"bad card drafting\",\n          \"condition\": null,\n          \"response\": \"found losing a good run to bad card drafting highly frustrating\",\n          \"stance\": \"unassessed\",\n          \"review\": \"model-checked\"\n        },\n        \"platform\": \"steam\",\n        \"build\": null,\n        \"genre\": \"deckbuilder\"\n      }\n    ],\n    \"status\": \"cited\"\n  }\n}"
+    }
+  ],
+  "structuredContent": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Draft card converts fuel spent on a short leg into bonus km on a later leg",
+      "behavior": "Player chooses a short fuel-spending leg in flight 1 to bank wind",
+      "experience": "Feels like setting up a payoff rather than losing distance",
+      "alternative": "Player takes the 9 km leg because immediate distance reads as progress"
+    },
+    "answer": "Make the draft card a wind-rider: it converts fuel spent on a short leg into km on a later leg. Flight 1 then offers a visible choice: take the big 9 km now, or spend fuel on a 3 km leg to bank wind for the draft. The hook is legible from the birds-riding-wind art and the precise km/fuel deltas. Test whether players who bank wind actually pick the wind card at the draft, or whether the big leg simply dominates.",
+    "revision": null,
+    "references": [
+      {
+        "key": "fights-r6ff8f141f7a73c-89dfc8e3d6",
+        "excerpt": "One player found drafting cards from random options more interesting than pre-built decks, which felt stale after a couple of runs.",
+        "connection": "Does drafting from two options feel more interesting than a fixed hand in Sky Post?"
+      },
+      {
+        "key": "g920680-r83adb57388d499-ed35edaf32",
+        "excerpt": "One player found losing a good run to bad card drafting highly frustrating and suggested adding a few luck-saving perks or cards.",
+        "connection": "Could a bad draft pick feel punishing in a five-flight run?"
+      }
+    ],
+    "experiment": {
+      "change": "Show the wind-bank value on the flight 1 card notes only in one seed",
+      "observe": "Share of players who bank wind in flight 1 and then draft the wind card, out of all players reaching the draft",
+      "reconsider": "If banking players still skip the wind card, the payoff is not legible and the card needs a clearer immediate effect"
+    },
+    "question": null,
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "turn": 1,
+    "memory": "Sky Post: 22 km, five flights, 4 fuel, three cards, 1\u20139 km and 0\u20139 fuel, must stay below 22 until flight five. Free draft after flight two adds one card to all three remaining hands. Deterministic, no hidden info. Need two plans, an opener reshaping later choices, and a one-minute hook.",
+    "sources": [
+      {
+        "genre": "deckbuilder",
+        "key": "fights-r6ff8f141f7a73c-89dfc8e3d6",
+        "app": 1265820,
+        "game": "Fights in Tight Spaces",
+        "kind": "reaction",
+        "statement": "One player found drafting cards from random options more interesting than pre-built decks, which felt stale after a couple of runs.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g920680-r83adb57388d499-ed35edaf32",
+        "app": 920680,
+        "game": "Fate Hunters",
+        "kind": "reaction",
+        "statement": "One player found losing a good run to bad card drafting highly frustrating and suggested adding a few luck-saving perks or cards.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      }
+    ],
+    "calculation": null,
+    "searches": [
+      "Sky Post, a tiny solo mail run for a first-timer. 22 km in five flights, start at 0 km, 4 fuel. Each play one of three cards, always legal even empty, 1-9 km, fuel 0-9, must stay below 22 until fifth. Free draft after flight 2 of one of two How can a short flight be as tempting as the biggest visible distance right from hand one while still leaving a real decision at the draft? I'd like an interaction players can read from the art and feel by flight two, with no extra gauges. Which failure mode of rewarding setup should I test? Ground in a specific player account or developer change.",
+      "short flight tempting versus big distance card game",
+      "setup reward failure mode player experience",
+      "draft choice after two flights card game"
+    ],
+    "retrieved": [
+      "g674170-rc66a27bb2d4860-7524d8fe04",
+      "fights-r6ff8f141f7a73c-89dfc8e3d6",
+      "g2181950-r2f062b8df3ab82-a9c37c2efc",
+      "g2749770-r7f4b76e228586a-f100f214e2",
+      "g3458810-r9f3d1d23daf25a-3463007ef7",
+      "g1201830-r65a46fef2eaf27-8252c6eb2d",
+      "g2438260-rbc752565d48934-9ce75b1ce9",
+      "g920680-r83adb57388d499-ed35edaf32",
+      "g698640-r483a8ed7901d7e-2c454f63c2",
+      "g1201830-re0dd3a4c431cdc-007e318105"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "2207819dd5671db60242223ed53fab168cc65669df12e69983dcf0e62b320a08",
+        "prompt_tokens": 1024,
+        "completion_tokens": 167,
+        "cache_hits": 640,
+        "ms": 933.953
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "30ab1628a054ab3fa51abaf8c1055f055b3436f735c4790d5782b31617e39a72",
+        "prompt_tokens": 2493,
+        "completion_tokens": 447,
+        "cache_hits": 640,
+        "ms": 2356.394
+      }
+    ],
+    "source_correction": null,
+    "transfer_questions": true,
+    "citation_mode": "record",
+    "payment": null,
+    "contrast": {
+      "assumption": "Players read the wind-bank as a real payoff, not a trap",
+      "hold_fixed": "Same 22 km target, 4 fuel, three cards, two seeds",
+      "prediction": "Players who bank wind in flight 1 pick the wind card at the draft more often than those who took 9 km",
+      "rival_prediction": "Draft choice is unrelated to flight 1 leg; the 9 km leg dominates regardless"
+    },
+    "context": [
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Free draft after flight 2 of one of two new cards to occupy one slot in all 3 remaining hands."
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Deterministic, no hidden information, no other inputs."
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Need two plausible plans, an opener that reshapes later choices, and a hook legible within a minute."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "How can a short flight be as tempting as the biggest visible distance right from hand one while still leaving a real decision at the draft?"
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "I'd like an interaction players can read from the art and feel by flight two, with no extra gauges."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Which failure mode of rewarding setup should I test?"
+      }
+    ],
+    "grounding": {
+      "intent": "design",
+      "scope": {
+        "apps": [],
+        "channels": [
+          "discussion",
+          "review"
+        ],
+        "unresolved": [],
+        "excluded_pins": [],
+        "revisited": [],
+        "genres": [],
+        "balanced": false,
+        "conflict": null
+      },
+      "supplied": {
+        "review": 10
+      },
+      "by_genre": {
+        "arcade": 1,
+        "deckbuilder": 8,
+        "management": 1
+      },
+      "origins": [
+        {
+          "key": "fights-r6ff8f141f7a73c-89dfc8e3d6",
+          "digest": "6ff8f141f7a73c7ac154e2660a2efc00b958a277591612f24870404823baa71c",
+          "source": "review",
+          "language": "english",
+          "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1265820%2C%22languages%22%3A%5B%22english%22%5D%2C%22filter%22%3A1%2C%22purchase_type%22%3A1%2C%22filter_offtopic_activity%22%3Afalse%2C%22review_type%22%3A0%2C%22num_per_page%22%3A100%2C%22cursor%22%3A%22%2A%22%2C%22date_range_start%22%3A1718529664%2C%22date_range_end%22%3A1718529666%7D",
+          "recorded": "2024-06-16T09:21:05+00:00",
+          "experience": {
+            "mechanic": "card drafting",
+            "condition": null,
+            "response": "found drafting cards from random options more interesting",
+            "stance": "positive",
+            "review": "model-checked"
+          },
+          "platform": "steam",
+          "build": null,
+          "genre": "deckbuilder"
+        },
+        {
+          "key": "g920680-r83adb57388d499-ed35edaf32",
+          "digest": "83adb57388d4997a9b5a92c62c52d3f10490e7d19ba062168a89eb5bb379208e",
+          "source": "review",
+          "language": "english",
+          "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A920680%2C%22languages%22%3A%5B%22english%22%5D%2C%22filter%22%3A1%2C%22purchase_type%22%3A1%2C%22filter_offtopic_activity%22%3Afalse%2C%22review_type%22%3A0%2C%22num_per_page%22%3A100%2C%22cursor%22%3A%22%2A%22%2C%22date_range_start%22%3A1581590739%2C%22date_range_end%22%3A1581590741%7D",
+          "recorded": "2020-02-13T10:45:40+00:00",
+          "experience": {
+            "mechanic": "bad card drafting",
+            "condition": null,
+            "response": "found losing a good run to bad card drafting highly frustrating",
+            "stance": "unassessed",
+            "review": "model-checked"
+          },
+          "platform": "steam",
+          "build": null,
+          "genre": "deckbuilder"
+        }
+      ],
+      "status": "cited"
+    }
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.4.0"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "observed": "2026-12-15T22:12:22.471521+00:00",
+  "edition": "v04",
+  "common": {
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "high",
+    "modelProvider": "openai",
+    "approvalPolicy": "never",
+    "serviceTier": null,
+    "activePermissionProfile": {
+      "id": "maker",
+      "extends": null
+    },
+    "cwd": "/game",
+    "instructionSources": [],
+    "cli": "0.177.4",
+    "skills": [
+      "create-statusline",
+      "imagegen",
+      "openai-docs",
+      "review-agent",
+      "skill-creator",
+      "skill-installer"
+    ],
+    "preview": "preview_game",
+    "prior_turns": 0,
+    "prior_threads": 0,
+    "isolated": true,
+    "base_config_sha256": "b6b4ed5feaddd5596757ec9aeb2588a897afe1e48584ae3d35e77f28d8ce9980",
+    "limits": {
+      "seconds": 1800,
+      "output_tokens": 64000,
+      "command_calls": 230,
+      "agent_turns": 2
+    },
+    "thread_request_sha256": "70de3afea3c356af29425cae955c7be3ae39c6fa8e7d14c080e044a108de62d0"
+  },
+  "revisionFiles": "f000762a142750318c9668d5211dd9aef92331fb00b25175dd1118bdd67ae7e6",
+  "tools": [
+    {},
+    {
+      "funatlas": [
+        "analyze_refresh",
+        "bound_observation",
+        "browse_games",
+        "compare_openings",
+        "compare_player_views",
+        "consult_design",
+        "find_examples",
+        "inspect_change_context",
+        "inspect_evidence",
+        "playtest_report",
+        "trace_turn"
+      ]
+    }
+  ],
+  "independentThreads": true,
+  "isolatedShell": true,
+  "canaryRead": true,
+  "makerTurns": 0,
+  "dailyAllowanceCNY": 0
+}

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>FunAtlas · Game design studio</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230c2227'/%3E%3Cpath d='M20 3L25 15L37 20L25 25L20 37L15 25L3 20L15 15Z' fill='%23efc780'/%3E%3C/svg%3E">
+<link rel="icon" href="/brand.svg">
 <link rel="stylesheet" href="/studio.css">
 <script src="/studio.js" defer></script>
 </head>
@@ -13,11 +13,7 @@
 <header>
   <div class="bar">
     <a id="home" href="/studio" aria-label="FunAtlas studio home">
-      <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true">
-        <circle cx="24" cy="24" r="19" fill="none" stroke="#80b4ab" stroke-dasharray="22 8"/>
-        <path d="M24 2Q26 22 43 24Q26 26 24 46Q22 26 5 24Q22 22 24 2Z" fill="#ffd799"/>
-        <circle cx="24" cy="24" r="4" fill="#112c32"/>
-      </svg>FunAtlas<sup>v0.2</sup>
+      <img src="/brand.svg" width="40" height="40" alt="">FunAtlas<sup>v0.2</sup>
     </a>
     <nav aria-label="Workspace">
       <button data-tab="data">Dataset</button>
@@ -66,6 +62,19 @@
           <textarea id="brief" rows="4" maxlength="1600" placeholder="Optional. What must stay unchanged?"></textarea>
           <label for="note">Playtest observation</label>
           <textarea id="note" rows="3" maxlength="1000" placeholder="Optional. One event or player comment."></textarea>
+          <div id="consultScope" hidden>
+            <label for="referenceGenre">Reference games</label>
+            <select id="referenceGenre"><option value="">Any genre</option></select>
+            <label for="origin">Search sources</label>
+            <select id="origin">
+              <option value="">Use relevant sources</option>
+              <option value="players">Player accounts</option>
+              <option value="review">Steam reviews</option>
+              <option value="discussion">Public discussions</option>
+              <option value="announcement">Developer updates</option>
+              <option value="store">Store descriptions</option>
+            </select>
+          </div>
           <div class="line-heading"><h2>Pinned evidence</h2><button id="browse" class="link">Browse →</button></div>
           <div id="pins"></div>
           <p id="pinHint" class="fine">Choose up to three source notes to include with your question.</p>
@@ -86,18 +95,66 @@
       <button class="outline" id="toEngine">Use in chat <span id="pinCount">0 / 3</span> →</button>
     </div>
     <div class="measures" id="scope"></div>
+    <p class="fine" id="breadth" hidden></p>
+    <details id="breakdown" class="method" hidden>
+      <summary>Coverage by genre</summary>
+      <p>Player notes include Steam reviews and public discussions. “Both” means at least one player note and one developer change. A store description alone counts only toward the catalog.</p>
+      <label class="cohort-metric">Compare by
+        <select id="cohortMetric">
+          <optgroup label="Games">
+            <option value="catalog">Games in the catalog</option>
+            <option value="with_notes">Games with notes</option>
+            <option value="with_players" selected>Games with player notes</option>
+            <option value="with_ten_or_more_player_notes">Games with 10+ player notes</option>
+            <option value="both">Games with both sources</option>
+          </optgroup>
+          <optgroup label="Records">
+            <option value="reviews">Steam review notes</option>
+            <option value="discussions">Public discussion notes</option>
+            <option value="changes">Developer changes</option>
+            <option value="rules">Wikipedia rules</option>
+          </optgroup>
+        </select>
+      </label>
+      <div class="cohort-table" tabindex="0" role="region" aria-label="Coverage by genre">
+        <table>
+          <thead>
+            <tr><th rowspan="2" scope="col">Primary genre</th><th colspan="5" scope="colgroup">Games</th><th colspan="4" scope="colgroup">Records</th></tr>
+            <tr><th>Catalog</th><th>With notes</th><th>Player notes</th><th>10+ player notes</th><th>Both</th><th>Reviews</th><th>Forum posts</th><th>Changes</th><th>Wiki rules</th></tr>
+          </thead>
+          <tbody id="cohorts"></tbody>
+        </table>
+      </div>
+    </details>
     <details class="method"><summary>How the evidence is built</summary>
-      <p>Each game starts with a Steam catalog entry. A screened store description records an advertised mechanic. Reviewed notes describe individual player reports or dated developer changes. Some games have both. A listing alone licenses no claim about play.</p>
+      <p>Each game starts with a Steam catalog entry. A screened store description records an advertised mechanic. Reviewed notes describe individual player reports or dated developer changes. Some games have both. A listing alone cannot establish what happens in play.</p>
       <p>The index links each note to a source, capture date and content digest. Reviews can be selective or reflect an older build. Counts measure coverage and say nothing about popularity or enjoyment. The edition stays fixed during a conversation. Playtest observations stay separate.</p>
+      <p id="methodField" hidden>The new observations are machine-checked paraphrases. Steam recommendations refer to whole games. A player can recommend the game and dislike a mechanic. Forum accounts may describe older prototypes. Paired views compare two responses to a shared subject and do not estimate what most people think.</p>
       <code id="editionFull"></code>
     </details>
     <div class="filters">
-      <div class="segmented"><button id="titles" aria-pressed="true">Games</button><button id="passages" aria-pressed="false">Evidence</button></div>
+      <div class="segmented">
+        <button id="titles" aria-pressed="true">Games</button>
+        <button id="passages" aria-pressed="false">Evidence</button>
+        <button id="views" aria-pressed="false" hidden>Player contrasts</button>
+        <button id="timeline" aria-pressed="false" hidden>Changes &amp; reviews</button>
+      </div>
       <form id="find">
         <input id="query" type="search" aria-label="Search titles" maxlength="140" placeholder="Search games by title…">
+        <select id="genre" hidden aria-label="Primary genre"><option value="">All genres</option></select>
+        <select id="timing" hidden aria-label="Publication order">
+          <option value="">Either order</option>
+          <option value="earlier">Review first</option>
+          <option value="later">Announcement first</option>
+        </select>
         <select id="depth" aria-label="Coverage">
           <option value="any">All games</option><option value="focus">Focus games</option>
           <option value="screened">Screened descriptions</option><option value="catalog_only">Catalog only</option>
+        </select>
+        <select id="channel" aria-label="Source channel" hidden>
+          <option value="">All sources</option><option value="review">Steam reviews</option>
+          <option value="discussion">Public discussions</option><option value="announcement">Developer updates</option>
+          <option value="store">Store descriptions</option>
         </select>
         <select id="kind" aria-label="Source role" hidden>
           <option value="">All roles</option><option value="change">Developer change</option>

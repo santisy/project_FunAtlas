@@ -1,0 +1,62 @@
+{
+  "status": "verified_terminal",
+  "seed": 733,
+  "limit": 5,
+  "build": "66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f",
+  "files": {
+    "index.html": "66fcace61c068a70979e31aa7a7d53a84eb79082b3c2c3e09a32c8ead8dc407f",
+    "assets/cards.png": "e7c344e0a600d19e404d9a9d65a551b4b11a1576da1cdf7956880491b6b5e2d4",
+    "assets/hero.png": "7bba033bf371f51f832e831ef8b7313f7ec641842fa5608e59fc91badf8e6c97",
+    "assets/scene.png": "0738eb470446e18cb5e875158ae67784ff7eb05ba583610f557e07fd27aad616"
+  },
+  "runtime": "f2b905ae95fc7b51400545d21579226504028702aade24ad5c84ca3f71be2d79",
+  "clicks": 5,
+  "replayed": 5,
+  "apiChecked": true,
+  "outcome": "lost",
+  "traceSHA256": "8c808ce41010c340e0df36ac8aafc4ddf2ab942d751532d56e378fccfce5bf65",
+  "sample": [
+    {
+      "phase": "play",
+      "legal": 4,
+      "state": "2320e00fd1af502eaf89e7f75eb5ebed82c5f17090eb1e1bac361029b1d85f8c",
+      "view": "31276a33d36831204a2c6966a0eab67c3e3ed1f6ad232c221e62bbf2d14ac636",
+      "position": 2
+    },
+    {
+      "phase": "play",
+      "legal": 4,
+      "state": "1e2bf6da757ed40cdd497b04f8ba984f8104d3fc8951206566542bccc6be713d",
+      "view": "6edf708a47d1ffc40dcf4746ca02753d1c703ed68ced876a6ccc3e4b9529230a",
+      "position": 1
+    },
+    {
+      "phase": "play",
+      "legal": 4,
+      "state": "b2aa4c946f3d2e854437595c13104cdc88c8bad68b8a1b03e585c9fbe13ca634",
+      "view": "d780c72759235e77a91dfde458be23babe04e7187bb965f568bb07aa5dfafc1d",
+      "position": 1
+    },
+    {
+      "phase": "play",
+      "legal": 4,
+      "state": "854a942f1c25e3147ae4a469b6b186bfb605f1ae2f72f98d3ebed77c6e017d66",
+      "view": "2ac1633db7da8500b9d1d51ea19c4ec4b4a477b89c7ff4d255d7b05ec7105b7a",
+      "position": 2
+    },
+    {
+      "phase": "play",
+      "legal": 4,
+      "state": "5a1d867f1f90ad3ff38fdfa1b5f0e84303e433398e3938e7cbc5cf8fa57aa513",
+      "view": "23d62827a2d34da175b937ce014b1b96f0fd7516569f1d3325354fb9a24e9c86",
+      "position": 3
+    },
+    {
+      "phase": "lost",
+      "legal": 0,
+      "state": "9d1b108ea401549cbc2469ec78e741a7df5b1d4db9402ccc3b7724e61f4d5def",
+      "view": "1442fda2520c2d39c416616a6b91467b31c3d535aade44f72bc62a47cb7777b3"
+    }
+  ],
+  "limits": "One sampled path at 1366 by 768. Other paths, hidden state and enjoyment are untested."
+}

@@ -1,0 +1,58 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"edition\": \"7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd\",\n  \"match\": \"anchored\",\n  \"apps\": [\n    1265820\n  ],\n  \"no_match\": [],\n  \"results\": [\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"fights-r6ff8f141f7a73c-89dfc8e3d6\",\n      \"app\": 1265820,\n      \"game\": \"Fights in Tight Spaces\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found drafting cards from random options more interesting than pre-built decks, which felt stale after a couple of runs.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"fights-r90577019f7da2a-63c8f90a3e\",\n      \"app\": 1265820,\n      \"game\": \"Fights in Tight Spaces\",\n      \"kind\": \"attribution\",\n      \"statement\": \"One player said custom deck building is random because three-card choices may not offer the desired archetype.\",\n      \"version\": null,\n      \"limit\": \"This is the writer's explanation. Other causes have not been ruled out.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"fights-r6e63e489a6e102-2da0e9c65a\",\n      \"app\": 1265820,\n      \"game\": \"Fights in Tight Spaces\",\n      \"kind\": \"report\",\n      \"statement\": \"One player drafted a starting deck and felt powerful from the level bonuses, including momentum, combos and movement cards.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    }\n  ],\n  \"guidance\": \"These match the filters. Text retrieval, when used, requires a matching term. Check source limits.\",\n  \"status\": \"matches\",\n  \"related\": [],\n  \"exact_count\": 3\n}"
+    }
+  ],
+  "structuredContent": {
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "match": "anchored",
+    "apps": [
+      1265820
+    ],
+    "no_match": [],
+    "results": [
+      {
+        "genre": "deckbuilder",
+        "key": "fights-r6ff8f141f7a73c-89dfc8e3d6",
+        "app": 1265820,
+        "game": "Fights in Tight Spaces",
+        "kind": "reaction",
+        "statement": "One player found drafting cards from random options more interesting than pre-built decks, which felt stale after a couple of runs.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "fights-r90577019f7da2a-63c8f90a3e",
+        "app": 1265820,
+        "game": "Fights in Tight Spaces",
+        "kind": "attribution",
+        "statement": "One player said custom deck building is random because three-card choices may not offer the desired archetype.",
+        "version": null,
+        "limit": "This is the writer's explanation. Other causes have not been ruled out."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "fights-r6e63e489a6e102-2da0e9c65a",
+        "app": 1265820,
+        "game": "Fights in Tight Spaces",
+        "kind": "report",
+        "statement": "One player drafted a starting deck and felt powerful from the level bonuses, including momentum, combos and movement cards.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      }
+    ],
+    "guidance": "These match the filters. Text retrieval, when used, requires a matching term. Check source limits.",
+    "status": "matches",
+    "related": [],
+    "exact_count": 3
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.4.0"
+    }
+  }
+}

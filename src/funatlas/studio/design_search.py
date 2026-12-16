@@ -15,9 +15,12 @@ from ..steam import AppId
 from .depth import CURRENT
 from .discovery import Evidence, Kind, describe
 from .examples import Query
+from .fieldwork import EXPANDED
+from .genres import Genre
 from .mechanics import affinity, facets
 from .records import Operator, Phase
-from .retrieval import rank
+from .retrieval import rank, validate_genre
+from .revision_types import ReviewState, snapshot
 from .service import Library
 from .sources import Key, Record
 
@@ -25,6 +28,7 @@ from .sources import Key, Record
 class Search(Record):
     query: Query
     app: AppId | None = None
+    genre: Genre | None = Field(default=None, exclude_if=lambda v: v is None)
     kind: Kind | None = None
     topic: Key | None = None
     phase: Phase | None = None
@@ -39,17 +43,24 @@ def sources(
     extra: Sequence[str] = (),
     pins: Sequence[str] = (),
     use_affinity: bool = True,
+    reviews: ReviewState | None = None,
+    across_genres: bool = False,
 ) -> list[Evidence]:
     """Fuse independent searches. Every candidate belongs to the pinned edition."""
     pack = lib.pack
+    reviews = reviews or snapshot(lib)
     if request.topic and request.topic not in pack.topics:
         raise ValueError("Unknown topic")
     if request.app and request.app not in pack.catalog:
         raise ValueError("Game is outside this edition")
     if any(k not in pack.apps for k in pins):
         raise ValueError("Unknown evidence key")
+    if set(pins).intersection(reviews.excluded):
+        raise ValueError("A pinned note was excluded by the reviewed project")
     if request.app and any(pack.apps[k] != request.app for k in pins):
         raise ValueError("Pinned references and game scope disagree")
+    selected = [request.app] if request.app else []
+    validate_genre(pack, request.genre, [*selected, *(pack.apps[k] for k in pins)])
 
     scores: defaultdict[str, float] = defaultdict(float)
     with lib.read() as conn:
@@ -60,6 +71,9 @@ def sources(
                 phrase,
                 study=False,
                 apps=[request.app] if request.app else None,
+                genres=[request.genre] if request.genre else [],
+                balanced=across_genres,
+                excluded=reviews.excluded,
                 topic=request.topic,
                 phase=request.phase,
                 operator=request.operator,
@@ -73,6 +87,7 @@ def sources(
     # Mix independent games and evidence roles. A developer description is a lead.
     chosen = list(dict.fromkeys(pins))
     games = Counter(pack.apps[k] for k in chosen)
+    groups = Counter(pack.genres[pack.apps[k]] for k in chosen) if across_genres else Counter()
     kinds = Counter(pack.notes[k].kind if k in pack.notes else "lead" for k in chosen)
     pool = set(scores).difference(chosen)
 
@@ -80,7 +95,7 @@ def sources(
     for key in pool:
         kind = pack.notes[key].kind if key in pack.notes else "lead"
         score = scores[key] * (1.22 if kind != "lead" else 1.0)
-        if use_affinity and pack.plan.pack == CURRENT:
+        if use_affinity and pack.plan.pack in (CURRENT, EXPANDED):
             row = pack.notes[key] if key in pack.notes else pack.proposals[key]
             overlap = max(
                 affinity(q, row.statement, pack.changes.get(key)) for q in [request.query, *extra]
@@ -88,15 +103,18 @@ def sources(
             score *= 1 + 1.75 * overlap
         weighted[key] = score
 
-    def priority(key: str) -> tuple[float, str]:
+    def priority(key: str) -> tuple[int, float, str]:
         kind = pack.notes[key].kind if key in pack.notes else "lead"
         discount = 1 + 0.8 * games[pack.apps[key]] + 0.12 * kinds[kind]
-        return -weighted[key] / discount, key
+        count = groups[pack.genres[pack.apps[key]]] if across_genres else 0
+        return count, -weighted[key] / discount, key
 
     while pool and len(chosen) < request.limit:
         key = min(pool, key=priority)
         chosen.append(key)
         games[pack.apps[key]] += 1
+        if across_genres:
+            groups[pack.genres[pack.apps[key]]] += 1
         kinds[pack.notes[key].kind if key in pack.notes else "lead"] += 1
         pool.remove(key)
     return describe(pack, lib.edition, chosen).records
@@ -167,7 +185,11 @@ def contextual_sources(
     primary = sources(lib, Search(query=direct, limit=10), pins=pins)
     related = sources(lib, Search(query=expansions[0], limit=10), extra=expansions[1:])
     ordered = [*primary[:6], *related, *primary[6:]]
-    if separate_patches and lib.pack.plan.pack == CURRENT and (focus := patch_request(question)):
+    if (
+        separate_patches
+        and lib.pack.plan.pack in (CURRENT, EXPANDED)
+        and (focus := patch_request(question))
+    ):
         dated = patch_examples(lib, focus, expansions)
         # Preserve supplied evidence, then prefer dated reports before store leads.
         ordered = [

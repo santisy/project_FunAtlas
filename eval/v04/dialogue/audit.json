@@ -1,0 +1,592 @@
+{
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "vector_edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+  "files": {
+    "collection.tsv": "4a06adaf8f63070317741908534c65fa31601a3bc4f7946dbfe62b118da89a5d",
+    "collection-lock.json": "1f63b9be32efa92e18af12d65fd7307647764561576dcd85384faf98bed96a8b",
+    "holdout.tsv": "2cf11d447d4eefe7d5ea63847a04f8a54886e7a9c972811ad1d3576c1dfc3702",
+    "holdout-lock.json": "07f23b8cdec9c505ee77fc83ca1f07b004b55ef864e1dd961c23f59090107b15",
+    "retrieval-lock.json": "4594ee8626205af81094536c16be1f9264fa14d481c3efc205661bc64761fd48",
+    "dev-v03.json": "421935a59a5e9975cbf1c3608bec3c346ab63d3493f63f8925088e8361024420",
+    "dev-v04.json": "902478c8f5e6c4714acae72bcc8653992d6af79c238d6e73161995e502e24d14",
+    "retrieval.json": "c8d3276d0c255f0cb4ea2c3752b2aa09bd76773ad482b5eef96e67a965f7b6f7",
+    "plans.json": "9ff3cad610fdd244670a87a454400b0619844cbb0a69cbd86039b86b13bb3b18",
+    "consult/transport.json": "75e0b9e46a3b1f9e177dcae9e96561523abcfd87e636b7eabed8a853c2877c48",
+    "consult/turns.json": "b29909ba60c3dd5149c27f0822e1c3da9154d2eb3f7d52e6376aff7e7cd49a8d",
+    "consult/summary.json": "19463a0c256c79ae54c1b12730c1545596d5bf4ec6bc07fc8eed744952283925",
+    "consult/assignment.json": "6ebc43e60baf8f68240cac7595e12d88d2206ae8c5a6f8702fdeb2755e484415",
+    "consult/panels.json": "1fd758c5795ee287acb673c714b6d9fcc223e7b3fdadc187bda6dc7a3d39a30d",
+    "consult/review.json": "d820019ff9041ca1bddf6f2e32567eb3088d84ce5d78fdafed7c195cf2e6d48d",
+    "consult/review-2.json": "495dcc029ddedbcd578e58a41ace296cb838f2497697337be725d56d8ced3795",
+    "consult/ratings.json": "fa4c7b549d69f860a5073b72b9d25a4e23fc8b345fb4262691b06a34c075b007"
+  },
+  "retrieval": {
+    "all": {
+      "n": 72,
+      "top5": {
+        "question_vector": 43,
+        "context_lexical": 36,
+        "context_vector": 55,
+        "legacy": 52,
+        "without_expansions": 57,
+        "without_diversity": 62,
+        "combined": 61,
+        "without_genre_balance": 63,
+        "scoped": 63
+      },
+      "gains": [
+        "q01",
+        "q02",
+        "q10",
+        "q13",
+        "q18",
+        "q21",
+        "q24",
+        "q32",
+        "q43",
+        "q44",
+        "q57",
+        "q67",
+        "q68"
+      ],
+      "losses": [
+        "q62",
+        "q69"
+      ],
+      "missed": [
+        "q08",
+        "q11",
+        "q15",
+        "q47",
+        "q56",
+        "q59",
+        "q62",
+        "q69",
+        "q71"
+      ]
+    },
+    "completed": {
+      "n": 71,
+      "top5": {
+        "question_vector": 43,
+        "context_lexical": 36,
+        "context_vector": 55,
+        "legacy": 52,
+        "without_expansions": 57,
+        "without_diversity": 62,
+        "combined": 61,
+        "without_genre_balance": 63,
+        "scoped": 63
+      },
+      "gains": [
+        "q01",
+        "q02",
+        "q10",
+        "q13",
+        "q18",
+        "q21",
+        "q24",
+        "q32",
+        "q43",
+        "q44",
+        "q57",
+        "q67",
+        "q68"
+      ],
+      "losses": [
+        "q62",
+        "q69"
+      ],
+      "missed": [
+        "q11",
+        "q15",
+        "q47",
+        "q56",
+        "q59",
+        "q62",
+        "q69",
+        "q71"
+      ]
+    },
+    "rejected": [
+      "q08"
+    ],
+    "cuts": {
+      "brief": {
+        "n": 30,
+        "top5": {
+          "question_vector": 11,
+          "context_lexical": 19,
+          "context_vector": 23,
+          "legacy": 24,
+          "without_expansions": 27,
+          "without_diversity": 28,
+          "combined": 27,
+          "without_genre_balance": 28,
+          "scoped": 28
+        },
+        "gains": [
+          "q01",
+          "q13",
+          "q21",
+          "q24",
+          "q57"
+        ],
+        "losses": [
+          "q69"
+        ],
+        "missed": [
+          "q15",
+          "q69"
+        ]
+      },
+      "named": {
+        "n": 60,
+        "top5": {
+          "question_vector": 40,
+          "context_lexical": 36,
+          "context_vector": 52,
+          "legacy": 49,
+          "without_expansions": 54,
+          "without_diversity": 58,
+          "combined": 57,
+          "without_genre_balance": 57,
+          "scoped": 57
+        },
+        "gains": [
+          "q01",
+          "q02",
+          "q10",
+          "q13",
+          "q18",
+          "q21",
+          "q24",
+          "q43",
+          "q57",
+          "q67"
+        ],
+        "losses": [
+          "q62",
+          "q69"
+        ],
+        "missed": [
+          "q15",
+          "q62",
+          "q69"
+        ]
+      },
+      "wiki": {
+        "n": 10,
+        "top5": {
+          "question_vector": 7,
+          "context_lexical": 5,
+          "context_vector": 9,
+          "legacy": 7,
+          "without_expansions": 8,
+          "without_diversity": 9,
+          "combined": 9,
+          "without_genre_balance": 9,
+          "scoped": 9
+        },
+        "gains": [
+          "q01",
+          "q02",
+          "q13"
+        ],
+        "losses": [
+          "q62"
+        ],
+        "missed": [
+          "q62"
+        ]
+      },
+      "deckbuilder": {
+        "n": 12,
+        "top5": {
+          "question_vector": 7,
+          "context_lexical": 5,
+          "context_vector": 7,
+          "legacy": 7,
+          "without_expansions": 7,
+          "without_diversity": 9,
+          "combined": 8,
+          "without_genre_balance": 10,
+          "scoped": 10
+        },
+        "gains": [
+          "q01",
+          "q02",
+          "q10"
+        ],
+        "losses": [],
+        "missed": [
+          "q08",
+          "q11"
+        ]
+      },
+      "direct": {
+        "n": 30,
+        "top5": {
+          "question_vector": 29,
+          "context_lexical": 17,
+          "context_vector": 29,
+          "legacy": 25,
+          "without_expansions": 27,
+          "without_diversity": 30,
+          "combined": 30,
+          "without_genre_balance": 29,
+          "scoped": 29
+        },
+        "gains": [
+          "q02",
+          "q10",
+          "q18",
+          "q43",
+          "q67"
+        ],
+        "losses": [
+          "q62"
+        ],
+        "missed": [
+          "q62"
+        ]
+      },
+      "announcement": {
+        "n": 12,
+        "top5": {
+          "question_vector": 8,
+          "context_lexical": 7,
+          "context_vector": 11,
+          "legacy": 11,
+          "without_expansions": 12,
+          "without_diversity": 12,
+          "combined": 12,
+          "without_genre_balance": 11,
+          "scoped": 11
+        },
+        "gains": [],
+        "losses": [],
+        "missed": [
+          "q15"
+        ]
+      },
+      "discussion": {
+        "n": 2,
+        "top5": {
+          "question_vector": 1,
+          "context_lexical": 2,
+          "context_vector": 1,
+          "legacy": 2,
+          "without_expansions": 2,
+          "without_diversity": 2,
+          "combined": 2,
+          "without_genre_balance": 2,
+          "scoped": 2
+        },
+        "gains": [],
+        "losses": [],
+        "missed": []
+      },
+      "english": {
+        "n": 25,
+        "top5": {
+          "question_vector": 13,
+          "context_lexical": 11,
+          "context_vector": 19,
+          "legacy": 17,
+          "without_expansions": 20,
+          "without_diversity": 21,
+          "combined": 21,
+          "without_genre_balance": 20,
+          "scoped": 20
+        },
+        "gains": [
+          "q21",
+          "q43",
+          "q57",
+          "q67"
+        ],
+        "losses": [
+          "q69"
+        ],
+        "missed": [
+          "q11",
+          "q47",
+          "q59",
+          "q69",
+          "q71"
+        ]
+      },
+      "implicit": {
+        "n": 12,
+        "top5": {
+          "question_vector": 3,
+          "context_lexical": 0,
+          "context_vector": 3,
+          "legacy": 3,
+          "without_expansions": 3,
+          "without_diversity": 4,
+          "combined": 4,
+          "without_genre_balance": 6,
+          "scoped": 6
+        },
+        "gains": [
+          "q32",
+          "q44",
+          "q68"
+        ],
+        "losses": [],
+        "missed": [
+          "q08",
+          "q11",
+          "q47",
+          "q56",
+          "q59",
+          "q71"
+        ]
+      },
+      "schinese": {
+        "n": 23,
+        "top5": {
+          "question_vector": 14,
+          "context_lexical": 11,
+          "context_vector": 15,
+          "legacy": 15,
+          "without_expansions": 15,
+          "without_diversity": 18,
+          "combined": 17,
+          "without_genre_balance": 21,
+          "scoped": 21
+        },
+        "gains": [
+          "q10",
+          "q18",
+          "q24",
+          "q32",
+          "q44",
+          "q68"
+        ],
+        "losses": [],
+        "missed": [
+          "q08",
+          "q56"
+        ]
+      },
+      "puzzle": {
+        "n": 12,
+        "top5": {
+          "question_vector": 6,
+          "context_lexical": 3,
+          "context_vector": 6,
+          "legacy": 7,
+          "without_expansions": 9,
+          "without_diversity": 10,
+          "combined": 10,
+          "without_genre_balance": 11,
+          "scoped": 11
+        },
+        "gains": [
+          "q13",
+          "q18",
+          "q21",
+          "q24"
+        ],
+        "losses": [],
+        "missed": [
+          "q15"
+        ]
+      },
+      "management": {
+        "n": 12,
+        "top5": {
+          "question_vector": 8,
+          "context_lexical": 6,
+          "context_vector": 11,
+          "legacy": 11,
+          "without_expansions": 11,
+          "without_diversity": 11,
+          "combined": 11,
+          "without_genre_balance": 12,
+          "scoped": 12
+        },
+        "gains": [
+          "q32"
+        ],
+        "losses": [],
+        "missed": []
+      },
+      "idle": {
+        "n": 12,
+        "top5": {
+          "question_vector": 6,
+          "context_lexical": 6,
+          "context_vector": 10,
+          "legacy": 9,
+          "without_expansions": 9,
+          "without_diversity": 11,
+          "combined": 11,
+          "without_genre_balance": 11,
+          "scoped": 11
+        },
+        "gains": [
+          "q43",
+          "q44"
+        ],
+        "losses": [],
+        "missed": [
+          "q47"
+        ]
+      },
+      "arcade": {
+        "n": 12,
+        "top5": {
+          "question_vector": 8,
+          "context_lexical": 7,
+          "context_vector": 11,
+          "legacy": 9,
+          "without_expansions": 11,
+          "without_diversity": 11,
+          "combined": 11,
+          "without_genre_balance": 10,
+          "scoped": 10
+        },
+        "gains": [
+          "q57"
+        ],
+        "losses": [],
+        "missed": [
+          "q56",
+          "q59"
+        ]
+      },
+      "tabletop": {
+        "n": 12,
+        "top5": {
+          "question_vector": 8,
+          "context_lexical": 9,
+          "context_vector": 10,
+          "legacy": 9,
+          "without_expansions": 10,
+          "without_diversity": 10,
+          "combined": 10,
+          "without_genre_balance": 9,
+          "scoped": 9
+        },
+        "gains": [
+          "q67",
+          "q68"
+        ],
+        "losses": [
+          "q62",
+          "q69"
+        ],
+        "missed": [
+          "q62",
+          "q69",
+          "q71"
+        ]
+      }
+    },
+    "scope": {
+      "checked": 307,
+      "violations": 0,
+      "requested_groups": 65,
+      "covered_groups10": 65,
+      "target_genre_excluded": 0,
+      "balanced": 0,
+      "unresolved": [
+        "q62",
+        "q69"
+      ],
+      "excluded_channel": [
+        "q15"
+      ]
+    },
+    "broad": {
+      "unbalanced": {
+        "distinct5": [
+          2,
+          2,
+          3,
+          2,
+          4,
+          3
+        ],
+        "distinct10": [
+          3,
+          4,
+          4,
+          2,
+          5,
+          5
+        ]
+      },
+      "balanced": {
+        "distinct5": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "distinct10": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    "usage": {
+      "requests": 73,
+      "prompt_tokens": 53321,
+      "cache_hits": 37376,
+      "completion_tokens": 7994,
+      "estimated_peak_cny": 0.09733704,
+      "estimated_offpeak_cny": 0.04866852,
+      "stages": {
+        "understand": 73
+      }
+    }
+  },
+  "retired": {
+    "unscored": 30,
+    "missing_from_final": {
+      "design03": "g1071140-rec4ec8648a857e-4a91304402",
+      "design06": "g905490-r5a7560e75118b2-9a6b1036ac",
+      "design07": "g1766390-r311d5ac43652a1-a1cab67902",
+      "design08": "g2026820-r5e4db5b4b1c080-e054211e31",
+      "design09": "backpack-rfc2f96f13b0609-fbbb392b13",
+      "design12": "griftlands-r7b2e884bdcf5cf-cf8b4430a9",
+      "design13": "g891370-rf179c06616bc9a-f179c06616",
+      "design16": "g2348090-rc7c2f5dfac9b43-476ab55d5f",
+      "design17": "g1958340-n71a95df641e58c-34d9f5ea7d",
+      "design18": "g463980-n6864440f100bf0-56b7e66ca4",
+      "design19": "g1073320-nbaea9286fbb8ed-5165dc4fdd",
+      "design22": "ring-n00f9f1124aa560-d69e1482e8",
+      "design23": "g1142080-ndee79a69181e58-82accdd7a4",
+      "design24": "dice-ne997ff7956dcb0-ab69488e13",
+      "design26": "g3493400-ddd02d403dd576f-1a003f7dbb",
+      "design27": "g3457930-d211851bbd7142d-211851bbd7",
+      "design28": "tavern-d1cba3a11479796-1cba3a1147",
+      "design29": "g2438260-d5a8b1e4baa62bc-e75c9510f2"
+    }
+  },
+  "all_metered_calls": {
+    "projection_sha256": "869f974bf4a3ebeb2fafe96325ce64fa5aaabd78fad3b1035ed6701af96c7ec7",
+    "requests": 147,
+    "prompt_tokens": 145856,
+    "cache_hits": 78848,
+    "completion_tokens": 21037,
+    "estimated_peak_cny": 0.30546592,
+    "estimated_offpeak_cny": 0.15273296,
+    "stages": {
+      "understand": 104,
+      "answer": 35,
+      "feasibility": 8
+    }
+  }
+}

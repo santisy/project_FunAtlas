@@ -1,0 +1,457 @@
+{
+  "contexts": "560495b5db5aff832e484743d176639395a67019ccd3b33aa2a25b7235143ab0",
+  "calls": "92ba9133d601b39c5089c6ea1ee0efe9fb7fd319badc65dc248f0a22c87add34",
+  "states": {
+    "9": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "16": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": [
+          "g428080-rc4ef3f97f7b7ec-d5ff6dbee4",
+          "g4546900-r03179e9d6c716a-21798e8276"
+        ]
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": [
+          "g428080-rc4ef3f97f7b7ec-d5ff6dbee4",
+          "g4546900-r03179e9d6c716a-21798e8276"
+        ]
+      }
+    },
+    "5": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "18": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "19": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "6": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "21": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "23": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "7": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "8": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "20": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "1": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "22": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "10": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "2": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "11": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "0": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "17": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "4": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "3": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "15": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "14": {
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_offered": {
+        "status": "proposal",
+        "cited": [
+          "g2895430-ra53c53df5884a4-d985ec99fb",
+          "g3882730-r57ae3f47322005-0c53dad5d7"
+        ]
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": [
+          "g2895430-ra53c53df5884a4-d985ec99fb",
+          "g3882730-r57ae3f47322005-0c53dad5d7"
+        ]
+      }
+    },
+    "12": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": [
+          "g3573000-r9effb4a8903f79-191dc849a7",
+          "g3686480-ra8518ac0b76ddd-d4245ecd9d"
+        ]
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": [
+          "g3573000-r9effb4a8903f79-191dc849a7",
+          "g3686480-ra8518ac0b76ddd-d4245ecd9d"
+        ]
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    },
+    "13": {
+      "original_offered": {
+        "status": "proposal",
+        "cited": []
+      },
+      "original_empty": {
+        "status": "proposal",
+        "cited": []
+      },
+      "checked_offered": {
+        "status": "kept",
+        "cited": []
+      },
+      "checked_empty": {
+        "status": "kept",
+        "cited": []
+      }
+    }
+  },
+  "panels_sha256": "e6f17a5e73a96781fee8da5fada3820587ed73069cc49d23473412ec2ab58cf3"
+}

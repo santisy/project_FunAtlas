@@ -1,0 +1,68 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"edition\": \"7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd\",\n  \"match\": \"anchored\",\n  \"apps\": [\n    920680\n  ],\n  \"no_match\": [],\n  \"results\": [\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g920680-r83adb57388d499-ed35edaf32\",\n      \"app\": 920680,\n      \"game\": \"Fate Hunters\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found losing a good run to bad card drafting highly frustrating and suggested adding a few luck-saving perks or cards.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g920680-r72420deb69a3bc-2cee972dfb\",\n      \"app\": 920680,\n      \"game\": \"Fate Hunters\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found run rewards very low and often lost their investment, with many unlocked cards seeming useless and some boss stats unreasonable.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g920680-r5e0bfaa03885e7-0d61be5367\",\n      \"app\": 920680,\n      \"game\": \"Fate Hunters\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found only about 15 cards unlockable with gold, most not worthwhile, and few cards in the game useful.\",\n      \"version\": null,\n      \"limit\": \"One Early Access review. The release build may differ, and other players may disagree.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g920680-r2b4c50493aae50-1722849bbf\",\n      \"app\": 920680,\n      \"game\": \"Fate Hunters\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player felt progression was too slow because three runs were needed to earn enough gold to add one card to the deck.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    }\n  ],\n  \"guidance\": \"These match the filters. Text retrieval, when used, requires a matching term. Check source limits.\",\n  \"status\": \"matches\",\n  \"related\": [],\n  \"exact_count\": 4\n}"
+    }
+  ],
+  "structuredContent": {
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "match": "anchored",
+    "apps": [
+      920680
+    ],
+    "no_match": [],
+    "results": [
+      {
+        "genre": "deckbuilder",
+        "key": "g920680-r83adb57388d499-ed35edaf32",
+        "app": 920680,
+        "game": "Fate Hunters",
+        "kind": "reaction",
+        "statement": "One player found losing a good run to bad card drafting highly frustrating and suggested adding a few luck-saving perks or cards.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g920680-r72420deb69a3bc-2cee972dfb",
+        "app": 920680,
+        "game": "Fate Hunters",
+        "kind": "reaction",
+        "statement": "One player found run rewards very low and often lost their investment, with many unlocked cards seeming useless and some boss stats unreasonable.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g920680-r5e0bfaa03885e7-0d61be5367",
+        "app": 920680,
+        "game": "Fate Hunters",
+        "kind": "reaction",
+        "statement": "One player found only about 15 cards unlockable with gold, most not worthwhile, and few cards in the game useful.",
+        "version": null,
+        "limit": "One Early Access review. The release build may differ, and other players may disagree."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g920680-r2b4c50493aae50-1722849bbf",
+        "app": 920680,
+        "game": "Fate Hunters",
+        "kind": "reaction",
+        "statement": "One player felt progression was too slow because three runs were needed to earn enough gold to add one card to the deck.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      }
+    ],
+    "guidance": "These match the filters. Text retrieval, when used, requires a matching term. Check source limits.",
+    "status": "matches",
+    "related": [],
+    "exact_count": 4
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.4.0"
+    }
+  }
+}

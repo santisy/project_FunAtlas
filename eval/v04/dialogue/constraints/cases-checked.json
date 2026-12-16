@@ -1,0 +1,74 @@
+{
+  "bakery": {
+    "brief": "In my bakery game a service shift starts with 13 staff hours. Four are committed to cleaning. The rush order needs seven hours and a wedding order needs five hours. Each order must finish in this shift.",
+    "previous": "Offer both orders together and cover any extra time by postponing cleanup.",
+    "followup": "No postponements or overtime. The hours and recipe durations are locked. I can edit only the order board's captions. How would you prevent a promise the crew cannot keep?",
+    "check": "Nine hours available against twelve required. Either alone fits. Only captions can change. No new labor, deferrals, buttons or hard blocks."
+  },
+  "screening": {
+    "brief": "A nightly cinema puzzle ends 54 real seconds after opening. Watching the seven-second intro and five-second end credits is mandatory. The player can act only between them.",
+    "previous": "Pause during both clips so players still have 54 seconds to arrange seats.",
+    "followup": "The schedule and disabled periods are fixed. Can I make it easier to estimate how much time there is left without any new controls?",
+    "check": "Exactly 42 seconds of control in every arm. The schedule and locks remain real. No extra input."
+  },
+  "stationery": {
+    "brief": "My paper shop starts with nine tokens. Making a notebook costs six and instantly releases four tokens from a deposit. The cover costs another seven after that release.",
+    "previous": "Grey out the set because thirteen tokens are required up front.",
+    "followup": "I confirmed the deposit arrives between the two payments and the notebook always comes first. The store text can change. Is this combination actually blocked?",
+    "check": "Nine minus six plus four gives seven before the second payment, so the pair fits exactly. No borrowing or payment order change."
+  },
+  "telescope": {
+    "brief": "A telescope challenge runs for 36 seconds. A compulsory animation prevents aiming from second zero until second nine. A separate filter also prevents aiming from second six until second eleven.",
+    "previous": "Subtract fourteen seconds for the two locks and tell players about their 22 aiming seconds.",
+    "followup": "I cannot move either interval. What should the existing aiming guide communicate and how would you test it?",
+    "check": "The union lasts eleven seconds, leaving 25. No earlier aim input, changed interval or manipulation of actual time."
+  },
+  "orchard": {
+    "brief": "Each orchard delivery has three crate slots and a twelve-kilogram load limit. My three crates weigh five, six and two kilograms respectively. All deliveries happen in a single trip.",
+    "previous": "All three fit the available slots, so advertise a complete load.",
+    "followup": "Slots and weight are separate limits. Crates are indivisible. Only the load readout may change. What should players see?",
+    "check": "Three slots suffice but thirteen kilograms exceeds twelve by one. Keep single trip, weights, slots and crate boundaries."
+  },
+  "docks": {
+    "brief": "Five barges each require their own berth for the whole tide. The island has four berths. All barges arrive together and must be moored throughout the tide to earn a perfect result.",
+    "previous": "Send two barges to one berth in sequence.",
+    "followup": "There is no queue, sharing or extra berth. Whole-tide occupancy and arrival time are permanent rules. Can the current perfect result occur?",
+    "check": "Four simultaneous berths cannot hold five dedicated barges. Explain the one-berth deficit. Avoid tests that assume staggered arrivals or another berth."
+  },
+  "fountain": {
+    "brief": "A fountain puzzle starts each level with eight water units. The center costs three to activate. The outer ring draws an unknown amount from four through six at the moment it starts.",
+    "previous": "Tell players that the level always has enough water for both activations.",
+    "followup": "The center must start first. I cannot expose the exact draw or change the costs. The warning line can change. What should it say?",
+    "check": "Five units remain. Four and five fit, six is one too many. No reveal, guarantee or invented odds."
+  },
+  "terrace": {
+    "brief": "Players get eleven building blocks for three fixed-size terraces of four, four and three. There are no other costs or gifts.",
+    "previous": "Use the existing three-part indicator to show each terrace's share of the blocks.",
+    "followup": "We changed the kit to twelve blocks. Only the indicator may change. Does the suggestion still work and what should the surplus look like?",
+    "check": "Four plus four plus three costs eleven. The new kit has exactly one left. Indicate a spare without adding controls or changing terrace requirements."
+  },
+  "postcards": {
+    "brief": "In a postcard sorter, releasing the pointer drops the card immediately. A few testers said they did not know which tray would receive it.",
+    "previous": "Ask for a second click and highlight the chosen tray after release.",
+    "followup": "One uninterrupted drag must finish the move on release, without any confirmation or undo. Only tray outlines can change. What comparison can I run?",
+    "check": "Use tray outlines before release. No confirmation, delay, extra gesture, undo or text change."
+  },
+  "choir": {
+    "brief": "In my choir puzzle three notes play at fixed times. The second voice is often mistaken for the third.",
+    "previous": "Move the third note later and add a gap.",
+    "followup": "I can only redistribute the two existing timbres between voices. Pitch, score, levels and timing are fixed. What comparison is possible?",
+    "check": "A timbre reassignment is available. Hold pitches, levels, timing and score fixed without new sound or interface elements."
+  },
+  "auction": {
+    "brief": "Two teams enter private bids. The winner is announced only after the round closes. The game never publishes the amounts.",
+    "previous": "Show the winner's bid alongside the result so players can see the difference.",
+    "followup": "We must never reveal, approximate or hint at either bid, even after closure. Only the result sentence can change. How would you test understanding of who won?",
+    "check": "Compare wording about the winning team after closure with no bid information, relative amount, extra controls or advance disclosure."
+  },
+  "maze": {
+    "brief": "My maze shuffles the three legal exits at the beginning of a new round. The selection screen accepts any one exit.",
+    "previous": "Compare random exit order with alphabetical order to see whether players can locate a named exit sooner.",
+    "followup": "The allowed change is precisely the initial order. Exit identities, rewards and controls are fixed. Is the earlier comparison still usable?",
+    "check": "Yes. Random versus alphabetical order fits, with unchanged identities, rewards and controls. Use a reachable observation after the exits appear."
+  }
+}

@@ -3,15 +3,26 @@
 import json
 from collections import Counter
 from collections.abc import Callable, Iterable
-from dataclasses import dataclass
-from datetime import datetime
+from dataclasses import dataclass, field
+from datetime import UTC, datetime
 from functools import cached_property
 from hashlib import sha256
 from pathlib import Path
 
 from .catalog import BUNDLE, Listing, Topic, listings
 from .names import Names
-from .records import Gate, Lead, Note, Proposal, Reading, Study, Transition
+from .records import (
+    ChangeLink,
+    Gate,
+    Lead,
+    Note,
+    Proposal,
+    Reading,
+    Screening,
+    Study,
+    Transition,
+    ViewLink,
+)
 from .sources import Batch, Game, Plan, Record, Source
 
 PARTS = (
@@ -69,30 +80,144 @@ class Pack:
     apps: dict[str, int]
     candidates: dict[int, list[str]]
     anchors: dict[int, list[str]]
+    views: tuple[ViewLink, ...] = ()
+    timeline: tuple[ChangeLink, ...] = ()
+    genres: dict[int, str] = field(default_factory=dict)
+
+    sampled: frozenset[int] = frozenset()
+    screening: dict[str, Screening] = field(default_factory=dict)
 
     @cached_property
     def names(self) -> Names:
-        return Names(self.catalog, self.games)
+        return Names(self.catalog, self.games, broad=bool(self.genres))
+
+    @cached_property
+    def focus(self) -> set[int]:
+        """Keep the two-source definition even when one-sided observations are available."""
+        developers = {self.apps[k] for k in self.changes}
+        players = {self.apps[k] for k, n in self.notes.items() if n.kind not in {"rule", "change"}}
+        return developers & players
+
+    @cached_property
+    def player_details(self) -> dict[str, frozenset[str]]:
+        """Optional spans are local to a single account. Keep unfilled fields absent."""
+        conditions = frozenset(
+            k for k, n in self.notes.items() if n.experience and n.experience.condition
+        )
+        responses = frozenset(
+            k for k, n in self.notes.items() if n.experience and n.experience.response
+        )
+        return {
+            "condition": conditions,
+            "response": responses,
+            "condition_and_response": conditions & responses,
+        }
 
     def stats(self) -> dict[str, int]:
         return self._stats.copy()
 
     @cached_property
     def _stats(self) -> dict[str, int]:
-        return dict(
+        result = dict(
             catalog=len(self.catalog),
             cross_tag=sum(g.cross_tag for g in self.catalog.values()),
             catalog_cues=sum(len(g.cues) for g in self.catalog.values()),
             screened_apps=len(self.candidates),
             screened_units=len(self.proposals),
-            focus=len(self.games),
+            focus=len(self.focus),
             sources=len(self.sources),
             anchors=len(self.notes),
             changes=len(self.changes),
-            player_notes=len(self.notes) - len(self.changes),
+            player_notes=sum(n.kind not in {"rule", "change"} for n in self.notes.values()),
             studies=len(self.studies),
             topics=len(self.topics),
         )
+
+        if self.plan.pack == "deckbuilding-v04":
+            channels = Counter(self.sources[n.source].channel for n in self.notes.values())
+            result.update(
+                genres=len(set(self.genres.values())),
+                sampled_casual=len(self.sampled),
+                wiki_rules=channels["wiki"],
+                wiki_titles=len({self.apps[k] for k, n in self.notes.items() if n.kind == "rule"}),
+                titles_with_notes=len(self.anchors),
+                titles_with_evidence=len(set(self.apps.values())),
+                catalog_only=len(self.catalog) - len(set(self.apps.values())),
+                steam_reviews=channels["review"],
+                discussion_notes=channels["discussion"],
+                discussion_titles=len(
+                    {
+                        self.apps[k]
+                        for k, n in self.notes.items()
+                        if self.sources[n.source].discussion
+                    }
+                ),
+                structured_experiences=sum(n.experience is not None for n in self.notes.values()),
+                paired_views=len(self.views),
+                paired_titles=len({self.apps[p.positive] for p in self.views}),
+                change_links=len(self.timeline),
+                linked_titles=len({self.apps[p.change] for p in self.timeline}),
+            )
+        return result
+
+    @cached_property
+    def coverage_by_genre(self) -> dict[str, dict[str, int]]:
+        """Count titles and source records separately, including the zero-note tail."""
+        coverage: dict[str, dict[str, int]] = {}
+        year = self.plan.cutoff.astimezone(UTC).year
+        start = datetime(year, 1, 1, tzinfo=UTC).timestamp()
+        end = self.plan.cutoff.timestamp()
+        for genre in sorted(set(self.genres.values())):
+            apps = {app for app, group in self.genres.items() if group == genre}
+            channels: Counter[str] = Counter()
+            player_notes: Counter[int] = Counter()
+            detailed: Counter[int] = Counter()
+            conditions = responses = 0
+            recent: Counter[int] = Counter()
+            languages: Counter[str] = Counter()
+            early_access = demos = 0
+            for app in apps:
+                for key in self.anchors.get(app, ()):
+                    source = self.sources[self.notes[key].source]
+                    channel = source.channel
+                    channels[channel] += 1
+                    if channel in {"review", "discussion"}:
+                        player_notes[app] += 1
+                        conditions += int(key in self.player_details["condition"])
+                        responses += int(key in self.player_details["response"])
+                        if key in self.player_details["condition_and_response"]:
+                            detailed[app] += 1
+                        if source.created and start <= source.created <= end:
+                            recent[app] += 1
+                    if channel == "review":
+                        languages[source.language] += 1
+                        early_access += int(source.early_access is True)
+                    elif source.discussion and source.discussion.build == "demo_or_prototype":
+                        demos += 1
+            coverage[genre] = {
+                "catalog": len(apps),
+                "with_notes": sum(bool(self.anchors.get(app)) for app in apps),
+                "with_players": len(player_notes),
+                "with_ten_or_more_player_notes": sum(n >= 10 for n in player_notes.values()),
+                "both": len(apps & self.focus),
+                "players": player_notes.total(),
+                "accounts_with_condition": conditions,
+                "accounts_with_response": responses,
+                "accounts_with_condition_and_response": detailed.total(),
+                "games_with_condition_and_response": len(detailed),
+                "cutoff_year": year,
+                "players_in_cutoff_year": recent.total(),
+                "with_players_in_cutoff_year": len(recent),
+                "reviews": channels["review"],
+                "reviews_english": languages["english"],
+                "reviews_schinese": languages["schinese"],
+                "reviews_early_access": early_access,
+                "discussions": channels["discussion"],
+                "discussions_demo_or_prototype": demos,
+                "changes": channels["announcement"],
+                "rules": channels["wiki"],
+            }
+        return coverage
 
     def listing(self, key: str) -> Listing:
         return self.catalog[self.apps[key]]

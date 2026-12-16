@@ -1,0 +1,77 @@
+{
+  "pairs": 12,
+  "checks": {
+    "original": {
+      "feasible": 5,
+      "explicit_check": 10,
+      "revision": 11,
+      "usable_test": 7
+    },
+    "followup": {
+      "feasible": 6,
+      "explicit_check": 9,
+      "revision": 9,
+      "usable_test": 7
+    }
+  },
+  "changes": {
+    "feasible": {
+      "gains": [
+        "relay",
+        "gallery",
+        "harbor"
+      ],
+      "losses": [
+        "festival",
+        "private"
+      ]
+    },
+    "explicit_check": {
+      "gains": [
+        "gallery"
+      ],
+      "losses": [
+        "trail",
+        "festival"
+      ]
+    },
+    "revision": {
+      "gains": [
+        "gallery"
+      ],
+      "losses": [
+        "relay",
+        "trail",
+        "control"
+      ]
+    },
+    "usable_test": {
+      "gains": [
+        "relay",
+        "harbor"
+      ],
+      "losses": [
+        "market",
+        "control"
+      ]
+    }
+  },
+  "usage": {
+    "original": {
+      "calls": 12,
+      "median_model_ms_per_case": 1984.19,
+      "prompt_tokens": 12186,
+      "cached_tokens": 7680,
+      "completion_tokens": 4128,
+      "estimated_offpeak_cny": 0.0211716
+    },
+    "followup": {
+      "calls": 12,
+      "median_model_ms_per_case": 1921.22,
+      "prompt_tokens": 11970,
+      "cached_tokens": 7040,
+      "completion_tokens": 4054,
+      "estimated_offpeak_cny": 0.0212868
+    }
+  }
+}

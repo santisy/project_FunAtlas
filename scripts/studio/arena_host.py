@@ -14,7 +14,7 @@ from pathlib import Path
 
 from funatlas.config import Settings
 
-from .arms import TREATMENT
+from .arms import SERVER_PROFILE, TREATMENT
 from .bridge import bridge, close, copy
 from .host import native_cli, verify
 from .isolation import EPOCH, binary, isolate
@@ -80,6 +80,9 @@ CONSULTATION = """
 [mcp_servers.funatlas.tools.consult_design]
 approval_mode = "approve"
 """
+# A consultation can include planning, writing and a schema retry. The maker's
+# overall wall-clock and token limits stay the same in both conditions.
+DESIGN_PROFILE = SERVER_PROFILE.format(timeout=180) + CONSULTATION
 
 
 @asynccontextmanager
@@ -142,7 +145,7 @@ def command(folder, game, transport, service_socket=None, *, authorize_consultat
     config.parent.mkdir(mode=0o700, parents=True)
     profile = TREATMENT if service_socket else ""
     if authorize_consultation and service_socket:
-        profile += CONSULTATION
+        profile = DESIGN_PROFILE
     config.write_text(CLI_CONFIG + profile)
     config.chmod(0o600)
     os.utime(config, (EPOCH, EPOCH))

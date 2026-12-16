@@ -1,0 +1,245 @@
+{
+  "stage": "development only",
+  "scenario": "An archived game was replayed in an isolated pre-release index. No user votes or private prompts were used.",
+  "request": {
+    "question": "For the last serving, would you preview its exact outcome or teach the swap again? Use the pinned complaint as a comparison. Separate any approved replay from that complaint and identify what we actually observed in this build, if anything. What observation would change your recommendation?",
+    "brief": "Five selections to fill two cats' orders. Choose one card for the first cat. The next card, wrapping around, serves the other cat. Then the two cards exchange positions. Leftover ingredients are harmless. Keep the order and rules fixed.",
+    "pins": [
+      "gordian-en11-9"
+    ],
+    "new_project": true
+  },
+  "capture": [
+    {
+      "private_record_sha256": "52e08cf8b0851228f9a2fa3c4a1d1bc433e43b8775d85d35dd5e410e9e5503b7",
+      "measurement": "Automated replay of build f2b905ae95fc, seed 733, move 3. 4 legal controls. Clicking “2. Give Egg to Miso and Chili to Nori, then swap cards 2 and 3.” led to phase play, stage 1, turn 4. The run ended in a loss. The latest winning alternative found started at move 3. Clicking “1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.” instead from that state led to a replayed win on move 5.",
+      "last_move": "Automated replay of build f2b905ae95fc, seed 733, move 5. 4 legal controls. Clicking “4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.” led to phase lost, stage 1, turn 6. A second click, “1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.”, was also tried from that same state and led to phase lost.",
+      "trace": "665d95d7697812fd1963871ca04b366d16f5bcda803ed9eb5b715d2daa69ef95",
+      "pending": {
+        "question": "For the last serving, would you preview its exact outcome or teach the swap again? Use the pinned complaint as a comparison. Separate any approved replay from that complaint and identify what we actually observed in this build, if anything. What observation would change your recommendation?",
+        "answer": "Preview the last serving's exact outcome. The pinned complaint is one player's reaction to poorly explained interactions in Gordian Quest, not an observation of your build; no playtest data is supplied. Teaching the swap again targets a rule you already state plainly, while the final serving is where the wrap-around and exchange both land. Previewing tests whether the last choice is understood, not whether the rule was taught.",
+        "experiment": {
+          "change": "Add the exact-outcome preview only for the fifth selection; keep the first four unchanged.",
+          "observe": "Share of last servings where the player changes their pick after seeing the preview, and how often they correctly describe the swap afterward.",
+          "reconsider": "If players still misdescribe the swap with the preview on, teach the swap instead."
+        },
+        "receipts": [
+          {
+            "stage": "understand",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "8c4e6dce90a510e9885269484b3e0c008cb3bf369d03988781d036782c2a80f2",
+            "prompt_tokens": 879,
+            "completion_tokens": 135,
+            "cache_hits": 512,
+            "ms": 876.929
+          },
+          {
+            "stage": "answer",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "c6db19b5785621857391e3afd182527b79c8865621f8e2bc1f634197f7fa90cc",
+            "prompt_tokens": 2360,
+            "completion_tokens": 364,
+            "cache_hits": 640,
+            "ms": 2413.613
+          }
+        ]
+      },
+      "last_move_only": {
+        "question": "For the last serving, would you preview its exact outcome or teach the swap again? Use the pinned complaint as a comparison. Separate any approved replay from that complaint and identify what we actually observed in this build, if anything. What observation would change your recommendation?",
+        "answer": "Preview the exact outcome of the last serving. The pinned complaint is one player's reaction to Gordian Quest, not evidence about your build; the approved replay is a separate project observation. In build f2b905ae95fc, seed 733, move 5, two legal controls both led to phase lost, so we observed losing outcomes, not confusion or enjoyment. Re-teaching the swap would not test whether outcome clarity matters.",
+        "experiment": {
+          "change": "Add the exact-outcome preview only to the last serving; keep all else fixed.",
+          "observe": "Share of final servings changed or abandoned before confirmation, and loss rate, over all eligible final servings.",
+          "reconsider": "If preview rarely changes choices and losses stay similar, the guessing account is weakened."
+        },
+        "receipts": [
+          {
+            "stage": "understand",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "8c4e6dce90a510e9885269484b3e0c008cb3bf369d03988781d036782c2a80f2",
+            "prompt_tokens": 879,
+            "completion_tokens": 135,
+            "cache_hits": 512,
+            "ms": 876.929
+          },
+          {
+            "stage": "answer",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "167b94831318c296b75e89cea92e1f50051e76b8dae396b5a309aaea8e88d051",
+            "prompt_tokens": 2500,
+            "completion_tokens": 347,
+            "cache_hits": 896,
+            "ms": 2423.656
+          }
+        ]
+      },
+      "with_recovery": {
+        "question": "For the last serving, would you preview its exact outcome or teach the swap again? Use the pinned complaint as a comparison. Separate any approved replay from that complaint and identify what we actually observed in this build, if anything. What observation would change your recommendation?",
+        "answer": "Preview the exact outcome of the last serving. The pinned complaint is one player's reaction to poorly explained interactions, not evidence about your build. Your project notes are separate: in build f2b905ae95fc, seed 733, move 3, one click led to a loss and another to a replayed win. That shows outcomes differ by choice, not that players are confused. Previewing the final serving's result tests whether explanation, not swap teaching, is the gap.",
+        "experiment": {
+          "change": "Add an exact-outcome preview only for the last serving; keep everything else identical.",
+          "observe": "Rate of final-choice changes after preview, and post-session reports of guessing, among players who reached the last serving.",
+          "reconsider": "If preview rarely changes choices and guessing reports persist, test re-teaching the swap instead."
+        },
+        "receipts": [
+          {
+            "stage": "understand",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "8c4e6dce90a510e9885269484b3e0c008cb3bf369d03988781d036782c2a80f2",
+            "prompt_tokens": 879,
+            "completion_tokens": 135,
+            "cache_hits": 512,
+            "ms": 876.929
+          },
+          {
+            "stage": "answer",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "6597d08433e0acff4b24b73bec8723f19e7069cadec735269413c5d673ca5328",
+            "prompt_tokens": 2647,
+            "completion_tokens": 376,
+            "cache_hits": 1024,
+            "ms": 2210.056
+          }
+        ]
+      },
+      "challenge": null
+    },
+    {
+      "private_record_sha256": "8b6b107a4edb136f4e9027f6d915bc8247de26cc3cbd60443db27c9142ebe02b",
+      "measurement": "Automated replay of build f2b905ae95fc, seed 733, move 3. 4 legal controls. Clicking “2. Give Egg to Miso and Chili to Nori, then swap cards 2 and 3.” led to phase play, stage 1, turn 4. Replay search covered every ending after that click (16 total). All lost. The latest winning branch began at move 3. Choosing “1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.” instead there led to a replayed win on move 5.",
+      "last_move": "Automated replay of build f2b905ae95fc, seed 733, move 5. 4 legal controls. Clicking “4. Give Scallion to Miso and Fish cake to Nori, then swap cards 4 and 1.” led to phase lost, stage 1, turn 6. A second click, “1. Give Fish cake to Miso and Egg to Nori, then swap cards 1 and 2.”, was also tried from that same state and led to phase lost.",
+      "trace": "665d95d7697812fd1963871ca04b366d16f5bcda803ed9eb5b715d2daa69ef95",
+      "pending": {
+        "question": "For the last serving, would you preview its exact outcome or teach the swap again? Use the pinned complaint as a comparison. Separate any approved replay from that complaint and identify what we actually observed in this build, if anything. What observation would change your recommendation?",
+        "answer": "Preview the last serving's exact outcome. The pinned complaint is one player's reaction to poorly explained interactions in Gordian Quest, not an observation of your build; no playtest data is supplied. Teaching the swap again targets a rule you already state plainly, while the final serving is where the wrap-around and exchange both land. Previewing tests whether the last choice is understood, not whether the rule was taught.",
+        "experiment": {
+          "change": "Add the exact-outcome preview only for the fifth selection; keep the first four unchanged.",
+          "observe": "Share of last servings where the player changes their pick after seeing the preview, and how often they correctly describe the swap afterward.",
+          "reconsider": "If players still misdescribe the swap with the preview on, teach the swap instead."
+        },
+        "receipts": [
+          {
+            "stage": "understand",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "8c4e6dce90a510e9885269484b3e0c008cb3bf369d03988781d036782c2a80f2",
+            "prompt_tokens": 879,
+            "completion_tokens": 135,
+            "cache_hits": 512,
+            "ms": 876.929
+          },
+          {
+            "stage": "answer",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "c6db19b5785621857391e3afd182527b79c8865621f8e2bc1f634197f7fa90cc",
+            "prompt_tokens": 2360,
+            "completion_tokens": 364,
+            "cache_hits": 640,
+            "ms": 2413.613
+          }
+        ]
+      },
+      "last_move_only": {
+        "question": "For the last serving, would you preview its exact outcome or teach the swap again? Use the pinned complaint as a comparison. Separate any approved replay from that complaint and identify what we actually observed in this build, if anything. What observation would change your recommendation?",
+        "answer": "Preview the exact outcome of the last serving. The pinned complaint is one player's reaction to Gordian Quest, not evidence about your build; the approved replay is a separate project observation. In build f2b905ae95fc, seed 733, move 5, two legal controls both led to phase lost, so we observed losing outcomes, not confusion or enjoyment. Re-teaching the swap would not test whether outcome clarity matters.",
+        "experiment": {
+          "change": "Add the exact-outcome preview only to the last serving; keep all else fixed.",
+          "observe": "Share of final servings changed or abandoned before confirmation, and loss rate, over all eligible final servings.",
+          "reconsider": "If preview rarely changes choices and losses stay similar, the guessing account is weakened."
+        },
+        "receipts": [
+          {
+            "stage": "understand",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "8c4e6dce90a510e9885269484b3e0c008cb3bf369d03988781d036782c2a80f2",
+            "prompt_tokens": 879,
+            "completion_tokens": 135,
+            "cache_hits": 512,
+            "ms": 876.929
+          },
+          {
+            "stage": "answer",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "167b94831318c296b75e89cea92e1f50051e76b8dae396b5a309aaea8e88d051",
+            "prompt_tokens": 2500,
+            "completion_tokens": 347,
+            "cache_hits": 896,
+            "ms": 2423.656
+          }
+        ]
+      },
+      "with_recovery": {
+        "question": "For the last serving, would you preview its exact outcome or teach the swap again? Use the pinned complaint as a comparison. Separate any approved replay from that complaint and identify what we actually observed in this build, if anything. What observation would change your recommendation?",
+        "answer": "Preview the exact outcome of the last serving. The pinned complaint is one player's reaction to poorly explained interactions in Gordian Quest, not evidence about your build. Your project notes are separate: in build f2b905ae95fc, seed 733, move 3, one click led to a replayed win on move 5 while another led to a state where all 16 endings lost. That shows outcome sensitivity, not that players feel forced to guess. Teaching the swap again would not address that sensitivity.",
+        "experiment": {
+          "change": "Add the exact-outcome preview only for the last serving; keep everything else identical.",
+          "observe": "Share of final servings where the chosen option differs from the first option considered, and loss rate, over all eligible final servings.",
+          "reconsider": "If re-teaching the swap cuts losses more than preview does, switch to teaching."
+        },
+        "receipts": [
+          {
+            "stage": "understand",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "8c4e6dce90a510e9885269484b3e0c008cb3bf369d03988781d036782c2a80f2",
+            "prompt_tokens": 879,
+            "completion_tokens": 135,
+            "cache_hits": 512,
+            "ms": 876.929
+          },
+          {
+            "stage": "answer",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "1581d277e0d66ad9c4b6548f331cbdf5dadaf25be7243577bf2e7aa31ee63af8",
+            "prompt_tokens": 2651,
+            "completion_tokens": 389,
+            "cache_hits": 1024,
+            "ms": 2243.084
+          }
+        ]
+      },
+      "challenge": {
+        "question": "My priority is a chance to change the outcome in this build. Does your recommendation come in time to help in this run? Challenge my two options if needed. Use the approved replay to propose one change and tell me what remains unknown.",
+        "answer": "Yes, it can help in this run: the replay shows move 3 is the branch point, so a preview there is timely. I keep the prior recommendation (preview the exact outcome of the last serving) and change only its placement: show it at move 3, before the click, not after. The Gordian Quest complaint stays one player's reaction, not evidence about your build. What remains unknown is whether players use the preview or whether it changes their choice.",
+        "experiment": {
+          "change": "Add the last-serving outcome preview at move 3 only; keep all other moves unchanged.",
+          "observe": "Share of move 3 clicks on the winning serving, with eligible denominator of all move 3 clicks in both conditions.",
+          "reconsider": "If pick rates do not differ, the preview is not the lever; test whether the losing serving is misread instead."
+        },
+        "receipts": [
+          {
+            "stage": "understand",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "4423b40e8449f7369aa0069735b981b12a17db408b665f3bd732b75d14fc9590",
+            "prompt_tokens": 1069,
+            "completion_tokens": 121,
+            "cache_hits": 512,
+            "ms": 1038.658
+          },
+          {
+            "stage": "answer",
+            "model": "deepseek-flash",
+            "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+            "input_sha256": "5b65ac8e8e69307c6aef4574de68343685e038669f766dd98a93f0a17454244b",
+            "prompt_tokens": 2702,
+            "completion_tokens": 452,
+            "cache_hits": 640,
+            "ms": 2841.007
+          }
+        ]
+      }
+    }
+  ],
+  "preview_dataset": "7c02e2331f96fa918d65fc9a9e81d0ed64dc5ec9da956c9fe88e9efdb2dcc1df"
+}

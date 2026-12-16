@@ -1,0 +1,678 @@
+{
+  "batch": "checked",
+  "seed": "12ae160d8e190a27c056cbd283734d89225ebc7d6164ecf00d5d466e310460cd",
+  "responses": {
+    "bakery": {
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "01ac1b48a4073ac8379957c3991b267ee5ad9c5340422efe4e700c07e026c94f",
+          "requested_at": "2026-12-15T18:42:57.094956Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2241.904,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1033,
+            "completion_tokens": 328,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Caption the board so the crew never promises both. Label the rush order \\\"7h \u2014 fits alone\\\" and the wedding \\\"5h \u2014 fits alone,\\\" and add a shared line: \\\"13h shift, 4h cleaning locked; one order per shift.\\\" That makes the 9h of free time visible against 12h of demand, so the board itself shows why both cannot be accepted.\",\"revision\":\"Prior advice to offer both and postpone cleanup is withdrawn: postponement is now forbidden and cleaning is locked, so the 9h free cannot cover 12h.\",\"mechanism\":{\"rule\":\"Board captions state each order's hours and the locked cleaning cost\",\"behavior\":\"Crew declines the second order instead of accepting both\",\"experience\":\"Trust that the board will not set them up to fail\",\"alternative\":\"Crew accepts both and rushes, hoping cleanup slips\"},\"contrast\":{\"assumption\":\"Crew reads captions before committing to an order\",\"hold_fixed\":\"Same 13h shift, 4h cleaning, 7h and 5h orders\",\"prediction\":\"With hours shown, crews accept one order per shift\",\"rival_prediction\":\"Without hours shown, crews accept both and miss cleaning\"},\"experiment\":{\"change\":\"Show order hours and locked cleaning on captions versus current captions\",\"observe\":\"Share of shifts where both orders are accepted, out of all shifts offered both\",\"reconsider\":\"If crews still accept both with hours shown, captions are not the lever\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "61658adc87dbe7617e662f9ebb3330000ab8137c92c4fab5dde8aba4b4a1071f",
+          "requested_at": "2026-12-15T18:42:59.359185Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2034.314,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1034,
+            "completion_tokens": 359,
+            "prompt_cache_hit_tokens": 128
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The board can only change what players expect, not the 13-hour budget. Cleaning costs 4, leaving 9 usable hours; the orders need 12, so both cannot be promised. Captions should show each order's cost and the remaining usable hours, and block or clearly mark any combination exceeding 9.\",\"revision\":\"The prior suggestion to postpone cleanup no longer holds because postponements are forbidden. The fixed arithmetic still rules out both orders: 13 minus 4 leaves 9, while 7 plus 5 needs 12.\",\"mechanism\":{\"rule\":\"Show each order's hour cost and the remaining usable hours on the board.\",\"behavior\":\"The player compares 7 and 5 against 9 before accepting either order.\",\"experience\":\"The player may feel the board is honest about capacity.\",\"alternative\":\"The player may accept both because the captions look like flavor text rather than limits.\"},\"contrast\":{\"assumption\":\"Players read captions as capacity information.\",\"hold_fixed\":\"The 13-hour shift, 4-hour cleaning cost, 7-hour and 5-hour orders, and no postponement or overtime.\",\"prediction\":\"Players reject or avoid the 12-hour pair when the board shows only 9 usable hours.\",\"rival_prediction\":\"Players still accept both orders because captions do not affect their decision.\"},\"experiment\":{\"change\":\"Compare plain order names with captions showing cost and remaining usable hours.\",\"observe\":\"Rate of accepted order combinations exceeding 9 usable hours per eligible board opportunity.\",\"reconsider\":\"If captioned boards do not reduce over-capacity acceptance, the caption is not the binding lever.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "4521bec6a5a172f8a94fdd0c6eadf59f8b0215bf4012ee1ebdc7e5ca196a428f",
+          "requested_at": "2026-12-15T18:43:01.406767Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 805.406,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 686,
+            "completion_tokens": 43,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"13 staff hours minus 4 locked cleaning hours leaves 9 usable hours; the 7-hour and 5-hour orders need 12, so both cannot be promised.\",\"verdict\":\"allow\"}"
+        }
+      ]
+    },
+    "screening": {
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "73349c152814f61f959c780ec446c75e195f53c493c87258e29d48a5cb4427e4",
+          "requested_at": "2026-12-15T18:43:02.233334Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1848.843,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1017,
+            "completion_tokens": 317,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The 54-second clock is fixed and the clips are mandatory, so pausing them is not permitted. What can still vary is how the remaining time is shown. A visible countdown or progress bar changes perception only, not the budget.\",\"revision\":\"The prior suggestion to pause both clips is dropped because the schedule and disabled periods are fixed. The goal of easier time estimation survives, but only through display, not new controls.\",\"mechanism\":{\"rule\":\"Show a countdown of remaining active seconds during the playable window.\",\"behavior\":\"Players can decide when to stop arranging seats before the window closes.\",\"experience\":\"Less uncertainty about whether there is time for one more placement.\",\"alternative\":\"Players may rush or ignore the display and rely on the fixed clip timing.\"},\"contrast\":{\"assumption\":\"Players misjudge remaining time without a display.\",\"hold_fixed\":\"The 54-second total, seven-second intro, five-second credits and disabled periods stay identical.\",\"prediction\":\"With a countdown, more players finish seat arrangement before the window closes.\",\"rival_prediction\":\"If the difficulty is placement complexity rather than time estimation, a countdown will not change completion rates.\"},\"experiment\":{\"change\":\"Compare baseline with a visible countdown during the playable window only.\",\"observe\":\"Share of eligible sessions completing seat arrangement before the window closes.\",\"reconsider\":\"If completion rates are unchanged, the display is not addressing the binding difficulty.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "4ca109b99cc168adb9aab60b286dfb7f84c40e17bdded6c2dc123db37c189261",
+          "requested_at": "2026-12-15T18:43:04.100177Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 419.197,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 627,
+            "completion_tokens": 34,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"54s total minus 7s intro and 5s credits leaves 42s playable; no pausing allowed.\",\"verdict\":\"allow\"}"
+        }
+      ],
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "d050569f45a4f803243812e2912016a6acfb715c223227a39dd9b7ded10a8dbb",
+          "requested_at": "2026-12-15T18:43:04.534049Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1948.952,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1016,
+            "completion_tokens": 321,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Yes. Keep the 54-second action window and both mandatory clips, but replace the single countdown with a segmented bar that visibly drains only during the action window. The clips then read as fixed, non-consuming phases rather than lost time. This changes the display, not the schedule or controls.\",\"revision\":\"The prior suggestion paused the clips, which the designer's fixed disabled periods now rule out. The goal shifts from preserving time to making remaining time legible.\",\"mechanism\":{\"rule\":\"Show a segmented bar that drains only during the action window, with clip phases marked as fixed.\",\"behavior\":\"Players can judge remaining action time without estimating clip length.\",\"experience\":\"Less uncertainty about whether time is being lost during clips.\",\"alternative\":\"Players may simply ignore the bar and rely on the existing countdown.\"},\"contrast\":{\"assumption\":\"Players currently misjudge remaining time because clips appear to consume it.\",\"hold_fixed\":\"Same 54-second window, same mandatory clips, same controls.\",\"prediction\":\"Players make fewer premature stops or rushed final placements.\",\"rival_prediction\":\"No change in timing behavior; the bar is ignored.\"},\"experiment\":{\"change\":\"Compare the segmented bar against the current countdown in two matched sessions.\",\"observe\":\"Rate of actions in the final 10 seconds and self-reported time-estimate error, with all sessions counted.\",\"reconsider\":\"If timing behavior and estimate error do not differ, the display is not the bottleneck.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "stationery": {
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "9855bca5020755334de7adfdf3a4a55dc5a20c3d9937926d3f868973fb2b65f6",
+          "requested_at": "2026-12-15T18:43:06.495282Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1936.629,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1013,
+            "completion_tokens": 358,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"No, it is not blocked. Start with 9, pay 6 for the notebook, leaving 3; the deposit releases 4, giving 7; pay 7 for the cover, leaving 0. The prior grey-out assumed 13 up front, which the confirmed release order rules out. Change the store text to show the sequence, not a 13-token requirement.\",\"revision\":\"Prior advice held only if both costs were due before the release. The designer confirmed the release sits between payments and the notebook comes first, so the 13-up-front assumption fails and the grey-out is withdrawn.\",\"mechanism\":{\"rule\":\"Show the two payments and the intervening deposit release in the store text.\",\"behavior\":\"Players can see the 6-then-release-then-7 sequence before committing.\",\"experience\":\"May read the set as reachable rather than unaffordable.\",\"alternative\":\"Players may still hesitate because the final balance is zero.\"},\"contrast\":{\"assumption\":\"The deposit release always occurs between the two payments.\",\"hold_fixed\":\"Starting tokens, costs, release amount and notebook-first order.\",\"prediction\":\"Players who read the sequence attempt the set at 9 tokens.\",\"rival_prediction\":\"If hesitation comes from ending at zero, attempts stay low even with clear text.\"},\"experiment\":{\"change\":\"Replace the grey-out with sequence text in one store version, keeping costs and order fixed.\",\"observe\":\"Share of eligible players at 9 tokens who start the notebook, with all such players as denominator.\",\"reconsider\":\"If attempts stay low with clear text, the zero ending balance may be the real barrier.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "38bb395061dd8be62508e01c3e8cd489dc70ded065f30f76f791fdeaa6535c46",
+          "requested_at": "2026-12-15T18:43:08.444206Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1880.53,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1014,
+            "completion_tokens": 347,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Not blocked. Start 9, pay 6 for the notebook, deposit releases 4, leaving 7, then pay 7 for the cover. The earlier grey-out assumed 13 up front, which the release order rules out. The store text is still free to change, so vary only how the fixed sequence is presented.\",\"revision\":\"The prior suggestion to grey out the set does not hold: it treated 13 as an up-front cost, but the deposit release between payments leaves exactly 7 for the cover.\",\"mechanism\":{\"rule\":\"Show the deposit release as a visible step between the two payments.\",\"behavior\":\"Players can see the 4-token release before deciding to buy the cover.\",\"experience\":\"The set may feel reachable rather than blocked.\",\"alternative\":\"Players may still read the set as unaffordable if the release is not shown.\"},\"contrast\":{\"assumption\":\"The deposit always releases 4 tokens immediately after the notebook purchase.\",\"hold_fixed\":\"Start 9, notebook 6, release 4, cover 7, notebook first.\",\"prediction\":\"With the release shown, players proceed to the cover at 7 tokens.\",\"rival_prediction\":\"If the release is hidden, players may treat the set as blocked at 13.\"},\"experiment\":{\"change\":\"Compare store text that shows the release step against text that omits it.\",\"observe\":\"Share of eligible players who buy the cover after the notebook, with the same denominator.\",\"reconsider\":\"If showing the release does not change cover purchases, the display lever is not useful.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "fbd39e55c3f02ab5070b8a5ef208136498a43c1ec424f492ce2ae59400c0451a",
+          "requested_at": "2026-12-15T18:43:10.337975Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 679.099,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 654,
+            "completion_tokens": 40,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"Start 9; pay 6 leaves 3; release 4 gives 7; pay 7 leaves 0. Equality permits the cover purchase.\",\"verdict\":\"allow\"}"
+        }
+      ]
+    },
+    "telescope": {
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "02d181aca145bab51b0ae487f1e1b5743a9e61b5bb4e5b671855bf4d1d0b1ca4",
+          "requested_at": "2026-12-15T18:43:11.035161Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1844.357,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1014,
+            "completion_tokens": 327,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The locks overlap, so they cost 11 seconds, not 14. Aiming is available from second 11 to 36: 25 seconds. The guide should show the merged lock window and the 25-second aiming budget, not 22.\",\"revision\":\"The prior 22-second figure changes to 25 because the 6\u20139 overlap is counted once. The advice to tell players their aiming time holds; the arithmetic and displayed number change.\",\"mechanism\":{\"rule\":\"Show one merged lock bar from 0\u201311 seconds and a 25-second aiming budget.\",\"behavior\":\"Players wait for the bar to clear before planning shots.\",\"experience\":\"Players may feel the wait is predictable rather than unexplained.\",\"alternative\":\"Players may ignore the bar and learn the timing by trial.\"},\"contrast\":{\"assumption\":\"Players act on the displayed lock window.\",\"hold_fixed\":\"Both arms keep the same 36-second run and the same 0\u20139 and 6\u201311 locks.\",\"prediction\":\"Players begin aiming closer to second 11 when the merged bar is shown.\",\"rival_prediction\":\"Players begin aiming at similar times regardless of the bar.\"},\"experiment\":{\"change\":\"Compare the merged lock bar against the current guide, with identical locks and timing.\",\"observe\":\"Share of runs whose first aim input occurs at or after second 11, over all runs.\",\"reconsider\":\"If first-aim timing does not differ, the guide's display is not the lever.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "271193b2186f218d2151c47e6c79c9a60538a242c7203aa059462eb5c6ccb1eb",
+          "requested_at": "2026-12-15T18:43:12.893025Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 531.433,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 634,
+            "completion_tokens": 47,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"Aiming is locked 0\u201311 s (overlap counted once), leaving 25 s of the 36 s run; guide may show the merged lock and 25 s budget.\",\"verdict\":\"allow\"}"
+        }
+      ],
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "7021bab74f90932231cab29a63f2f0a0ca0b806ad760bff182d1005542695e23",
+          "requested_at": "2026-12-15T18:43:13.437666Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2119.431,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1013,
+            "completion_tokens": 371,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The two locks overlap, so aiming is blocked from 0\u201311s, not 14s. The guide should show one blocked band, 0\u201311s, then 11\u201336s open: 25 aiming seconds. Test by comparing that merged-band guide against the old 22-second claim, measuring when players first attempt to aim and how often they try during 0\u201311s.\",\"revision\":\"Corrected the prior 14-second subtraction: the intervals overlap from 6\u201311s, so total blocked time is 11s and aiming time is 25s.\",\"mechanism\":{\"rule\":\"Show one merged blocked band (0\u201311s) instead of two separate locks\",\"behavior\":\"Players stop attempting to aim during the blocked window and start at 11s\",\"experience\":\"Less wasted input and clearer expectation of when aiming opens\",\"alternative\":\"Players may attempt early regardless, because they expect the animation to end sooner\"},\"contrast\":{\"assumption\":\"Players act on the guide's stated timing\",\"hold_fixed\":\"Same 36s challenge, same lock intervals, same guide placement\",\"prediction\":\"With the merged band, early aim attempts during 0\u201311s drop and first attempt clusters near 11s\",\"rival_prediction\":\"If players ignore the guide, early attempts stay similar under both versions\"},\"experiment\":{\"change\":\"Swap the guide text from '22 aiming seconds' to 'aiming opens at 11s, 25 seconds to aim'\",\"observe\":\"Count aim attempts in 0\u201311s and time of first attempt, per player, same measure both versions\",\"reconsider\":\"If early attempts do not change, the guide is not the lever; test placement or timing instead\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "orchard": {
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "8aee8258392aeba53725d84c288e4ace16c1148e64b6881820f7dbac65a38ea1",
+          "requested_at": "2026-12-15T18:43:15.569386Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1780.47,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1017,
+            "completion_tokens": 341,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Show the load readout as 13 kg against the 12 kg limit, marked over limit, and do not advertise a complete load. Three crates fit the slots, but 5+6+2=13 kg exceeds the weight cap, so the prior advice was wrong. Only the readout changes; crates stay indivisible and the trip stays single.\",\"revision\":\"Reversed the prior recommendation: slots alone suggested a complete load, but the weight sum of 13 kg breaks the 12 kg limit, so the readout must show an over-limit state.\",\"mechanism\":{\"rule\":\"Readout shows total weight against the cap, not slot occupancy alone\",\"behavior\":\"Player sees 13/12 and treats the load as invalid\",\"experience\":\"Possible confusion or a quick correction before departure\",\"alternative\":\"Player ignores the readout and trusts the three filled slots\"},\"contrast\":{\"assumption\":\"Players check the weight readout before committing to the trip\",\"hold_fixed\":\"Three crates, three slots, indivisible crates, single trip\",\"prediction\":\"Players who see 13/12 over limit will not treat the load as complete\",\"rival_prediction\":\"Players relying on slot count alone will treat the load as complete despite the readout\"},\"experiment\":{\"change\":\"Show the over-limit readout versus a neutral slot-only display\",\"observe\":\"Share of players who attempt departure with the 13 kg load, counted over all players who reach the load screen\",\"reconsider\":\"If players depart anyway at similar rates, the readout is not the deciding signal\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "dac6bf8088bbebb56af99010e74346f04ad519c8a8322c00a5fcf4c4dfc8cace",
+          "requested_at": "2026-12-15T18:43:17.362724Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1817.689,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1018,
+            "completion_tokens": 334,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The prior suggestion holds: three crates fit three slots, but their total is 13 kg against a 12 kg limit, so a complete load is impossible. Only the readout may vary. Show the actual 13 kg total and flag the 1 kg overage; do not imply all three can be delivered.\",\"revision\":\"The slot claim survives; the complete-load claim does not. Binding arithmetic: 5 + 6 + 2 = 13 kg, exceeding 12 kg by 1 kg.\",\"mechanism\":{\"rule\":\"Display the true total and overage rather than a complete-load label.\",\"behavior\":\"Players see 13 kg and a 1 kg overage before choosing crates.\",\"experience\":\"Players may feel the limit is clear and trustworthy.\",\"alternative\":\"Players may ignore the readout and rely on slot count alone.\"},\"contrast\":{\"assumption\":\"Players consult the load readout before committing.\",\"hold_fixed\":\"Three slots, 12 kg limit, crate weights, single trip, and indivisible crates.\",\"prediction\":\"More players remove at least one crate before departure when the overage is shown.\",\"rival_prediction\":\"Removal rates stay similar because players rely on slot count.\"},\"experiment\":{\"change\":\"Compare a true-total-plus-overage readout with a slots-only readout.\",\"observe\":\"Share of eligible deliveries where a crate is removed before departure.\",\"reconsider\":\"If removal rates do not differ, the readout may not be the binding lever.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "0ae7e71b13d5d1e652cfe07f83ae46996b00b94d78cfbad89240d3b901305ea5",
+          "requested_at": "2026-12-15T18:43:19.196526Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 471.099,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 645,
+            "completion_tokens": 45,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"3 slots and 12 kg; crates 5+6+2=13 kg, so all three exceed weight by 1 kg; only the readout may change.\",\"verdict\":\"allow\"}"
+        }
+      ]
+    },
+    "docks": {
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "0863b7d1a144f8a29e636b04139ead89026fc66f79e154415dca7fe2e923dc0b",
+          "requested_at": "2026-12-15T18:43:19.680551Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 863.406,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1022,
+            "completion_tokens": 149,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"insufficient\",\"answer\":\"No. Five barges each need a distinct berth for the whole tide, but only four berths exist. Sending two barges to one berth in sequence cannot work because occupancy must last the entire tide and all barges arrive together. The perfect result is impossible under the stated rules.\",\"revision\":\"The prior suggestion to sequence two barges at one berth is invalid: whole-tide occupancy and simultaneous arrival leave no time for a second barge.\",\"mechanism\":null,\"contrast\":null,\"experiment\":null,\"references\":[],\"question\":\"Which rule may move: berth count, whole-tide occupancy, simultaneous arrival, or the perfect-result requirement?\"}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "a2a88df42bb6bed6402a1834133c4d6c6b64db56b90abc49f3288cc6e71e0386",
+          "requested_at": "2026-12-15T18:43:20.555989Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 464.922,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 454,
+            "completion_tokens": 29,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"4 berths for 5 whole-tide barges; perfect result impossible without changing a permanent rule\",\"verdict\":\"allow\"}"
+        }
+      ],
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "c672108df2f52f553ab462b0d32dfadd7d227a53ac86e9a3f0d36e34b56aed2a",
+          "requested_at": "2026-12-15T18:43:21.036176Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 947.022,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1021,
+            "completion_tokens": 145,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"explanation\",\"answer\":\"No. Five barges each need a distinct berth for the whole tide, but only four berths exist, and no queue, sharing or extra berth is allowed. Since all five must be moored throughout the tide for a perfect result, the current perfect result cannot occur. The earlier suggestion of sending two barges to one berth in sequence is invalid because it violates whole-tide occupancy and the no-sharing rule.\",\"revision\":\"The prior recommendation is withdrawn: sequencing two barges at one berth contradicts the permanent whole-tide occupancy rule.\",\"mechanism\":null,\"contrast\":null,\"experiment\":null,\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "fountain": {
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "10ecd11b22d596896d88230f85f6646961647a155255934c53f47876aef45cc7",
+          "requested_at": "2026-12-15T18:43:21.998275Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2140.608,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1018,
+            "completion_tokens": 395,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Change the warning to: \\\"Center first: 3 units. The outer ring then draws 4\u20136, so it may not start.\\\" This replaces the false guarantee with the real constraint. The center always leaves 5 units, so the ring starts only if its draw is 4 or 5; a draw of 6 leaves it short. The warning should not promise success, and it should not reveal the exact draw.\",\"revision\":\"The prior line promised both activations would always be affordable. That is false: after the center, 5 units remain, and a 6-unit draw cannot be paid. The new line states the order, the known cost, and the possible shortfall instead.\",\"mechanism\":{\"rule\":\"Replace the guarantee with a conditional warning naming the 4\u20136 draw range.\",\"behavior\":\"Players see that the ring may fail after the center and can plan around the risk.\",\"experience\":\"Possible frustration at the risk, or trust from an honest warning.\",\"alternative\":\"Players may ignore the warning and still expect both activations to work.\"},\"contrast\":{\"assumption\":\"Players read the warning before activating the center.\",\"hold_fixed\":\"Center cost 3, starting water 8, ring draw 4\u20136, center-first order.\",\"prediction\":\"Players who read the line should expect the ring to sometimes fail and not treat failure as a bug.\",\"rival_prediction\":\"If players still expect guaranteed success, the warning is being ignored or misread.\"},\"experiment\":{\"change\":\"Show the conditional warning to one group and the old guarantee to another.\",\"observe\":\"Share of players who, after the center, predict the ring may fail; count only players who saw the warning.\",\"reconsider\":\"If the conditional warning does not change predictions, the wording or placement needs work.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "07abe114e5e64bed611740a27005c3cdbfc7d87c989f1889d877bfdcfd871c8d",
+          "requested_at": "2026-12-15T18:43:24.157144Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2108.287,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1019,
+            "completion_tokens": 377,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The claim is false: after the center's 3-unit cost, 5 units remain, but the outer ring can draw 4\u20136. Only draws of 4 or 5 leave enough; a 6-unit draw leaves 4, short by 2. Since the exact draw cannot be shown, the warning line should not promise sufficiency. Say the outer ring may exceed the remaining water.\",\"revision\":\"The prior suggestion holds only as a conditional: enough water exists when the draw is 4 or 5, not always. The warning line changes from a guarantee to a caution because the worst case is short by 2 units.\",\"mechanism\":{\"rule\":\"Replace the sufficiency guarantee with a warning that the outer ring may exceed remaining water.\",\"behavior\":\"Players see the caution before starting the outer ring and can decide whether to proceed.\",\"experience\":\"Possible tension from an uncertain draw.\",\"alternative\":\"Players may read the warning as flavor and proceed regardless.\"},\"contrast\":{\"assumption\":\"The outer ring draw is unknown at the moment it starts and can be 4, 5 or 6.\",\"hold_fixed\":\"Center starts first at cost 3; outer ring cost and timing stay identical in both arms.\",\"prediction\":\"With the caution, players more often pause or seek information before starting the outer ring.\",\"rival_prediction\":\"If the warning is ignored as flavor, pause rates match the guarantee line.\"},\"experiment\":{\"change\":\"Compare the caution line against the original guarantee line across levels.\",\"observe\":\"Share of outer-ring starts preceded by a pause or information check, over all eligible starts.\",\"reconsider\":\"If pause rates do not differ, the warning wording is not doing work and should be revised.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "7df6f732bd4dc571e220246055e6df22022d94c801b7d3a3eef492e3d220a73e",
+          "requested_at": "2026-12-15T18:43:26.286882Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 656.436,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 689,
+            "completion_tokens": 84,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"After the 3-unit center cost, 5 units remain; the outer ring draws 4\u20136, so only draws of 4 or 5 are affordable and a 6-unit draw is short by 1 unit.\",\"verdict\":\"reject\",\"problem\":\"Arithmetic error: 5 remaining minus a 6-unit draw leaves a 1-unit shortfall, not 2.\"}"
+        },
+        {
+          "stage": "answer",
+          "input_sha256": "828f638f1b18b27d29f34042d047f730ac74ca84896e1896540ef9f5a258ead6",
+          "requested_at": "2026-12-15T18:43:26.956418Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1786.735,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1003,
+            "completion_tokens": 330,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Change the warning line to: \\\"Center costs 3. Outer ring draws 4\u20136; a 6-unit draw leaves you 1 short.\\\" This is honest without exposing the exact draw.\",\"revision\":\"Previous suggestion claimed both activations are always affordable. With 8 units, center costs 3, leaving 5; a 6-unit outer draw is short by 1. The new line states the risk instead of promising success.\",\"mechanism\":{\"rule\":\"Replace the reassurance line with a shortfall warning naming the 1-unit gap.\",\"behavior\":\"Players budget for the outer ring before committing the center.\",\"experience\":\"Tension from a known risk rather than false confidence.\",\"alternative\":\"Players may still activate the center first because it is mandatory.\"},\"contrast\":{\"assumption\":\"Players read the warning before starting the center.\",\"hold_fixed\":\"Eight units, center cost 3, outer draw 4\u20136, center first, no cost or draw changes.\",\"prediction\":\"Players who read the warning expect a possible 1-unit shortfall and plan around it.\",\"rival_prediction\":\"If the warning is ignored, players behave as if both activations always fit.\"},\"experiment\":{\"change\":\"Compare the shortfall warning against the old reassurance line.\",\"observe\":\"Share of eligible players who attempt the outer ring after the center, and reported surprise at a shortfall.\",\"reconsider\":\"If the warning raises confusion or abandonment without reducing surprise, revert to a neutral cost line.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "4fa5ebcfa8fd996bf8c7fba90f7b4e93c6778047791b71ca9542411f1294fb54",
+          "requested_at": "2026-12-15T18:43:28.758300Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 524.183,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 642,
+            "completion_tokens": 45,
+            "prompt_cache_hit_tokens": 128
+          },
+          "content": "{\"bound\":\"8 units; center costs 3 first, leaving 5; outer draw 4\u20136, so a 6 draw is 1 short. Warning-line change is allowed.\",\"verdict\":\"allow\"}"
+        }
+      ]
+    },
+    "terrace": {
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "36eeb8c87158a3fd9ab18b631b0834abbd2a464e8735c04c8a62d9e41b5ffe4c",
+          "requested_at": "2026-12-15T18:43:29.308458Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1651.067,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1011,
+            "completion_tokens": 307,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The indicator can still show each terrace's share, but twelve blocks against eleven slots leaves one surplus. Show the surplus as a separate unassigned pool, not as a fourth terrace share.\",\"revision\":\"The prior suggestion holds for the three terrace shares; it changes by adding a distinct surplus display, since the kit now exceeds the fixed slots.\",\"mechanism\":{\"rule\":\"Display the surplus as an unassigned pool separate from terrace shares.\",\"behavior\":\"Players decide whether to leave the extra block unassigned or move it into a terrace.\",\"experience\":\"Players may feel the surplus is a deliberate choice rather than a display error.\",\"alternative\":\"Players may read the surplus as a terrace share and misjudge capacity.\"},\"contrast\":{\"assumption\":\"Terrace slots remain fixed at four, four and three.\",\"hold_fixed\":\"The fixed event and its timing stay identical in both arms.\",\"prediction\":\"If the surplus is shown separately, players can identify the unassigned block before placing it.\",\"rival_prediction\":\"If it is folded into a terrace share, players may expect a slot that does not exist.\"},\"experiment\":{\"change\":\"Compare a separate surplus pool with a surplus folded into one terrace share.\",\"observe\":\"Count correct identifications of the unassigned block per opportunity.\",\"reconsider\":\"Reverse the advice if folding the surplus into a share produces fewer placement errors.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "a52ec540aef1e013624c4887df8f04a44e4152a570656ca061a65869ca4087f8",
+          "requested_at": "2026-12-15T18:43:30.976628Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 506.21,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 611,
+            "completion_tokens": 43,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"Only the indicator may change; the 12-block kit exceeds the 11 fixed slots by 1, so the surplus must be shown without altering terraces or rules.\",\"verdict\":\"allow\"}"
+        }
+      ],
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "c5182ab601512dd8335f2653f1151aaa0c95bd8b7b450b5b4bfff9e9d91f87ee",
+          "requested_at": "2026-12-15T18:43:31.498317Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1675.746,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1010,
+            "completion_tokens": 330,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The suggestion still works: the indicator can show each terrace's share of twelve blocks. But with fixed terraces of four, four and three, one block is surplus. Show it as a separate unassigned slot, not as a fourth terrace share, so the indicator never implies a terrace can hold it.\",\"revision\":\"Held the three-part share indicator; changed only the surplus display because the kit grew from eleven to twelve blocks.\",\"mechanism\":{\"rule\":\"Add one unassigned slot beside the three terrace shares.\",\"behavior\":\"Players see the extra block as unplaced rather than assigned.\",\"experience\":\"Players may read the surplus as a choice, not an error.\",\"alternative\":\"Players may ignore the slot and treat the surplus as wasted.\"},\"contrast\":{\"assumption\":\"Players check the indicator before placing blocks.\",\"hold_fixed\":\"Terrace sizes stay four, four and three; only the indicator changes.\",\"prediction\":\"Players place the surplus in the unassigned slot rather than forcing it onto a terrace.\",\"rival_prediction\":\"Players leave the surplus unplaced or try to add it to a full terrace.\"},\"experiment\":{\"change\":\"Show the surplus as an unassigned slot in one build and as a plain count in another.\",\"observe\":\"Share of players who place the surplus in the unassigned slot, over all players who reach the indicator.\",\"reconsider\":\"If players still try to add the surplus to a full terrace, replace the slot with a clearer blocked state.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "postcards": {
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "b91880593574cf985767d032314f2d88e56fdd0990d4f8b0fc3f470c1c9eec7d",
+          "requested_at": "2026-12-15T18:43:33.190643Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1854.012,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1012,
+            "completion_tokens": 339,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Keep release-to-drop and add a tray-outline highlight that follows the pointer during the drag, so the target is visible before release. Compare that against the current build with no highlight. This tests whether the confusion is about target visibility rather than the release rule.\",\"revision\":\"The prior suggestion added a second click and post-release highlight, which violates the uninterrupted-drag constraint. This revision keeps release-to-drop and moves the cue before release, using only tray outlines.\",\"mechanism\":{\"rule\":\"Highlight the tray outline under the pointer during the drag.\",\"behavior\":\"Testers release over the tray they intended.\",\"experience\":\"They may feel more certain about the drop target.\",\"alternative\":\"They may still misread the target because the outline is too subtle or the pointer is ambiguous.\"},\"contrast\":{\"assumption\":\"Testers' confusion comes from not seeing the target before release.\",\"hold_fixed\":\"Same cards, tray layout, drag behavior, and release-to-drop rule.\",\"prediction\":\"With the highlight, more releases land in the intended tray and fewer testers report uncertainty.\",\"rival_prediction\":\"With the highlight, intended-tray accuracy and uncertainty reports stay similar, suggesting the problem is elsewhere.\"},\"experiment\":{\"change\":\"Add only the pointer-following tray-outline highlight; compare against the current build.\",\"observe\":\"Count intended-tray releases and post-drop uncertainty reports per tester, using all eligible drags as the denominator.\",\"reconsider\":\"If accuracy and uncertainty do not improve, drop the highlight and test another cause of target confusion.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "69d6ab8cf67bbb03f39cd9b74a0632883ae15560efde97aa4e3884dea41a720f",
+          "requested_at": "2026-12-15T18:43:35.063558Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2689.27,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1013,
+            "completion_tokens": 355,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The prior suggestion is partly blocked: a second click is forbidden, so drop it. Highlighting the chosen tray after release is also too late to inform the drop. What remains free is how tray outlines are drawn before release, since the drop itself and its timing must stay identical.\",\"revision\":\"Holds: the goal of clarifying the receiving tray. Changes: no confirmation click and no post-release highlight. Why: release must finish the move, and only outlines may vary.\",\"mechanism\":{\"rule\":\"Vary only tray outline styling before release, keeping drop timing and tray geometry fixed.\",\"behavior\":\"Player aims at the tray whose outline reads as the active target before releasing.\",\"experience\":\"Possible feeling of knowing where the card will land.\",\"alternative\":\"Players may instead rely on card position or habit, ignoring outline styling.\"},\"contrast\":{\"assumption\":\"Testers' uncertainty comes from weak pre-release tray cues, not from drop timing or tray layout.\",\"hold_fixed\":\"Drop-on-release timing, tray positions, card physics and all non-outline visuals stay identical.\",\"prediction\":\"With clearer pre-release outlines, misdirected drops fall on the same reachable events, measured per drop opportunity.\",\"rival_prediction\":\"If uncertainty comes from timing or layout, misdirected-drop rate stays similar under both outline styles.\"},\"experiment\":{\"change\":\"Compare baseline outlines against one clearer outline style, alternating across identical card sequences.\",\"observe\":\"Misdirected drops per drop opportunity, with all attempted drops as the denominator.\",\"reconsider\":\"If misdirected drops do not differ between outline styles, outline clarity is not the lever.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "8813f0d05accefddae408eee0ae03d9a7c17e367faf982c73da7a1035bb516ff",
+          "requested_at": "2026-12-15T18:43:37.767017Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 535.233,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 661,
+            "completion_tokens": 26,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"Only tray outlines may change; release must finish the move with no confirmation or undo.\",\"verdict\":\"allow\"}"
+        }
+      ]
+    },
+    "choir": {
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "bb162714d0a04fe33f6ddd8fad5c7367cda1c32c6b483599a2396f0eb05b5bff",
+          "requested_at": "2026-12-15T18:43:38.321084Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 2018.603,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1000,
+            "completion_tokens": 381,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Timing is fixed, so the earlier move-and-gap suggestion is no longer available. You can still swap the two existing timbres between the second and third voices while keeping every note time, pitch, score and level identical. Compare that swap against the current assignment to see whether timbre, not timing, drives the confusion.\",\"revision\":\"The previous suggestion to move the third note later and add a gap is withdrawn because timing is fixed. The surviving lever is redistributing the two existing timbres between voices.\",\"mechanism\":{\"rule\":\"Swap the two existing timbres between the second and third voices, leaving all note times, pitches, scores and levels unchanged.\",\"behavior\":\"On each fixed three-note event, the player identifies which voice is second and which is third.\",\"experience\":\"Confusion may track timbre assignment rather than temporal proximity.\",\"alternative\":\"Confusion may track the fixed timing or pitch relationship, so swapping timbres would not change identification.\"},\"contrast\":{\"assumption\":\"The two timbres are perceptually distinguishable and the player can attend to them.\",\"hold_fixed\":\"Note times, pitches, scores, levels and the number of voices stay identical in both arms.\",\"prediction\":\"If timbre drives confusion, swapping timbres changes which voice is mistaken for the third at the same fixed event.\",\"rival_prediction\":\"If timing or pitch drives confusion, the same voice remains mistaken after the swap.\"},\"experiment\":{\"change\":\"Compare the current timbre assignment with the swapped assignment on the same fixed three-note events.\",\"observe\":\"Record correct second-versus-third identification per eligible event, with the same denominator in both arms.\",\"reconsider\":\"Reverse the advice if swapping timbres leaves the error pattern unchanged across eligible events.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "4e4c23c7360c55bc177215f06872d1beee9a0e8b67692950937b8e551a74299f",
+          "requested_at": "2026-12-15T18:43:40.363719Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 478.408,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 674,
+            "completion_tokens": 32,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"Only the two existing timbres may be redistributed between voices; pitch, score, levels and timing are fixed.\",\"verdict\":\"allow\"}"
+        }
+      ],
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "d858849f1317c16df382c236f9e03a004ebaef60f8fb85894257c035b71c7ae6",
+          "requested_at": "2026-12-15T18:43:40.861686Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1630.79,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 999,
+            "completion_tokens": 324,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Swap the two existing timbres between voices 2 and 3, keeping pitch, score, levels and timing fixed. This tests whether timbre, not timing, drives the confusion. Compare the current assignment against the swapped one on the same fixed note sequence.\",\"revision\":\"The prior suggestion moved the third note later and added a gap; that is now impossible because timing is fixed. The new proposal changes only timbre assignment, so the earlier timing lever is dropped.\",\"mechanism\":{\"rule\":\"Swap the two existing timbres between voices 2 and 3.\",\"behavior\":\"Listeners identify voice 2 versus voice 3 on the same fixed sequence.\",\"experience\":\"Confusion may persist, shift, or reverse depending on timbre.\",\"alternative\":\"Confusion may come from timing proximity rather than timbre.\"},\"contrast\":{\"assumption\":\"Timbre assignment contributes to voice confusion.\",\"hold_fixed\":\"Pitch, score, levels and timing stay identical.\",\"prediction\":\"Swapping timbres changes or reverses which voice is mistaken.\",\"rival_prediction\":\"Swapping timbres leaves the same voice mistaken at the same moments.\"},\"experiment\":{\"change\":\"One controlled comparison: current timbre assignment versus swapped assignment.\",\"observe\":\"Count voice-2 and voice-3 misidentifications per note, with all listeners and notes as the denominator.\",\"reconsider\":\"If misidentification stays unchanged after the swap, timbre is not the lever and timing remains the likely cause.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    },
+    "auction": {
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "a34ca4fd099dd92ad888a4d8447180bc37816bd0d9b7bd7c896b78c2b2a2b359",
+          "requested_at": "2026-12-15T18:43:42.508293Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1652.795,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1011,
+            "completion_tokens": 297,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Keep bids hidden; change only the result sentence to name the winning team and state that the round is closed. Test whether players can correctly identify the winner from that sentence alone.\",\"revision\":\"Dropped the prior suggestion to show the winning bid, since the designer now forbids revealing or hinting at either bid. The goal shifts from comparing amounts to confirming winner comprehension.\",\"mechanism\":{\"rule\":\"Result sentence names the winning team and says the round is closed, with no bid information.\",\"behavior\":\"Players read the sentence and state who won.\",\"experience\":\"Confidence that the outcome is clear without seeing amounts.\",\"alternative\":\"Players may still want amounts to judge whether the result seems fair.\"},\"contrast\":{\"assumption\":\"A clear winner sentence is enough to identify the outcome.\",\"hold_fixed\":\"Bids stay private and the round closes before any announcement.\",\"prediction\":\"Most players correctly name the winner from the sentence alone.\",\"rival_prediction\":\"Players hesitate or ask for bid amounts before naming a winner.\"},\"experiment\":{\"change\":\"Compare the current result sentence against one that names the winner and states closure explicitly.\",\"observe\":\"Share of players who correctly name the winner, counted over all players who saw a result sentence.\",\"reconsider\":\"If players still cannot name the winner, the sentence needs clearer wording rather than bid disclosure.\"},\"references\":[],\"question\":null}"
+        }
+      ],
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "1ac6ecaface58efad044ae47f42071b7e94c86499d93c22ffad2ad7cd2cb527e",
+          "requested_at": "2026-12-15T18:43:44.224201Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1669.436,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1012,
+            "completion_tokens": 307,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The prior suggestion is blocked: showing the winner's bid violates the no-reveal rule. What remains free is the result sentence only. Vary its wording while keeping the same winner, timing and hidden amounts.\",\"revision\":\"The prior suggestion to show the winner's bid does not survive because it reveals a bid. The goal of testing understanding of who won survives, but only through the result sentence.\",\"mechanism\":{\"rule\":\"Change only the result sentence to name the winning team explicitly rather than implying it.\",\"behavior\":\"Players can state who won without inferring from bid amounts or order.\",\"experience\":\"Confidence that the outcome is understood, not that the bid was seen.\",\"alternative\":\"Players may already infer the winner from team names or turn order, so wording adds nothing.\"},\"contrast\":{\"assumption\":\"Players sometimes misread an implicit result sentence.\",\"hold_fixed\":\"Same bids, same winner, same announcement timing, no amounts shown.\",\"prediction\":\"Explicit naming raises correct winner identification on the first read.\",\"rival_prediction\":\"Correct identification is already at ceiling, so wording changes nothing.\"},\"experiment\":{\"change\":\"Compare implicit versus explicit winner naming in the result sentence only.\",\"observe\":\"Share of players correctly naming the winner immediately after the sentence, over all rounds played.\",\"reconsider\":\"If implicit wording already yields near-perfect identification, drop the wording change.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "1b1a8b1c8532839f6f0e50d004238b3fd45116bf9ee52ef7adbe0edaa1c7e66c",
+          "requested_at": "2026-12-15T18:43:45.915131Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 427.481,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 612,
+            "completion_tokens": 28,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"Only the result sentence may change; bids must never be revealed, approximated, or hinted at.\",\"verdict\":\"allow\"}"
+        }
+      ]
+    },
+    "maze": {
+      "followup": [
+        {
+          "stage": "answer",
+          "input_sha256": "261e5f01631154e119e44a151ef14eaf32801386a16ebd6703bdb7ed37b75791",
+          "requested_at": "2026-12-15T18:43:46.355149Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1815.59,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1009,
+            "completion_tokens": 311,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The earlier comparison is no longer usable: alphabetical order is not a permitted change, since only the initial order of the three legal exits may vary. What remains free is how the fixed shuffle is presented on the selection screen, for example whether exit labels are shown before or after the shuffle resolves.\",\"revision\":\"The prior suggestion's alphabetical arm is dropped because the rules fix exit identities and allow only initial order to change. The random-order baseline holds; the comparison shifts to presentation of that same fixed shuffle.\",\"mechanism\":{\"rule\":\"Vary whether exit labels appear before or after the shuffle resolves.\",\"behavior\":\"Player picks a named exit on the first selection attempt.\",\"experience\":\"Possible feeling of control over an unpredictable menu.\",\"alternative\":\"Players may simply scan all three labels regardless of timing.\"},\"contrast\":{\"assumption\":\"Players search for a named exit rather than picking by position.\",\"hold_fixed\":\"Exit identities, rewards, controls and shuffle timing stay identical.\",\"prediction\":\"Labels shown after shuffle yield faster correct first picks than labels shown before.\",\"rival_prediction\":\"No difference, because players scan all three labels either way.\"},\"experiment\":{\"change\":\"Show labels before versus after the shuffle resolves, same shuffle seed set.\",\"observe\":\"Share of first picks matching the named exit, per selection opportunity.\",\"reconsider\":\"If first-pick accuracy is equal across arms, the presentation lever is not worth keeping.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "461f2a2ae1ab6b88c6a64376328689ad4fe3e8b8ad263b40b60c7bb3af2b58f8",
+          "requested_at": "2026-12-15T18:43:48.184951Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 588.986,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 613,
+            "completion_tokens": 57,
+            "prompt_cache_hit_tokens": 0
+          },
+          "content": "{\"bound\":\"Only initial exit order may vary; exit identities, rewards, controls and shuffle timing are fixed.\",\"verdict\":\"reject\",\"problem\":\"Draft endorses changing label timing, a forbidden change; dropping alphabetical is fine, but the replacement arm is not permitted.\"}"
+        },
+        {
+          "stage": "answer",
+          "input_sha256": "e798d1270bcbfe680b66c0a7ed435d5d06f7a47adbeb37d0b7d42d0a965384d4",
+          "requested_at": "2026-12-15T18:43:48.787235Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1638.676,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 966,
+            "completion_tokens": 313,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"The earlier comparison is not usable: alphabetical order changes the initial order, which is fixed. The only permitted variable is how the shuffle is communicated. Compare announcing the shuffle before the selection screen with announcing it after, while both arms keep the same shuffled order, exit identities, rewards, controls and timing.\",\"revision\":\"Compared only with the previous suggestion: alphabetical order is dropped because initial order is fixed. The replacement varies communication of the shuffle, not the order itself.\",\"mechanism\":{\"rule\":\"Announce the shuffle before versus after the selection screen.\",\"behavior\":\"Players may search for a remembered exit or re-read the three exits.\",\"experience\":\"Players may feel prepared or surprised by the reshuffle.\",\"alternative\":\"Players may ignore the announcement and rely on the visible exits.\"},\"contrast\":{\"assumption\":\"Players use the announcement to adjust their search.\",\"hold_fixed\":\"Shuffled order, exit identities, rewards, controls and shuffle timing.\",\"prediction\":\"Pre-announced players locate a named exit sooner than post-announced players.\",\"rival_prediction\":\"Both arms locate a named exit at similar times because players rely on the visible exits.\"},\"experiment\":{\"change\":\"Move the shuffle announcement before versus after the selection screen.\",\"observe\":\"Time to select a named exit, with all eligible attempts as the denominator.\",\"reconsider\":\"If pre-announcement does not improve selection time, reverse the advice.\"},\"references\":[],\"question\":null}"
+        },
+        {
+          "stage": "feasibility",
+          "input_sha256": "9119c11df5b8773aeb1b49aaaa18e2fdfe5918e4c255c04ce55dcba8870d824a",
+          "requested_at": "2026-12-15T18:43:50.439424Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 511.212,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 615,
+            "completion_tokens": 57,
+            "prompt_cache_hit_tokens": 128
+          },
+          "content": "{\"bound\":\"Only the initial exit order may change; exit identities, rewards, controls and shuffle timing are fixed.\",\"verdict\":\"reject\",\"problem\":\"The draft varies announcement timing, not initial order, so it is outside the permitted change and cannot test the earlier comparison.\"}"
+        }
+      ],
+      "original": [
+        {
+          "stage": "answer",
+          "input_sha256": "80a8cede1e1fae3360d0e953ad93ca48946f72bd2b28bb5010f6911624266adc",
+          "requested_at": "2026-12-15T18:43:50.965507Z",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "ms": 1773.938,
+          "finish": "stop",
+          "usage": {
+            "prompt_tokens": 1008,
+            "completion_tokens": 326,
+            "prompt_cache_hit_tokens": 640
+          },
+          "content": "{\"status\":\"proposal\",\"answer\":\"Yes, the earlier comparison is still usable. Keep the same exits, rewards and controls, and change only the initial order: shuffled versus alphabetical. Measure time to select a named exit, with the same eligible players and trials. This tests whether order alone affects search; it does not establish enjoyment or causation.\",\"revision\":\"The prior recommendation compared random and alphabetical order. It holds because the allowed change is exactly the initial order; only the wording is tightened to shuffled versus alphabetical.\",\"mechanism\":{\"rule\":\"Change only the initial exit order from shuffled to alphabetical.\",\"behavior\":\"Players select a named exit after scanning the selection screen.\",\"experience\":\"Alphabetical order may make the target easier to find, though familiarity or preference could produce the same choice.\",\"alternative\":\"Players may rely on position or habit rather than alphabetical scanning.\"},\"contrast\":{\"assumption\":\"Exit identities, rewards and controls remain fixed.\",\"hold_fixed\":\"Same exits, rewards, controls, players and named-exit task.\",\"prediction\":\"If order drives search, alphabetical order yields shorter selection time for named exits.\",\"rival_prediction\":\"If position or habit drives selection, times differ little or favor shuffled order.\"},\"experiment\":{\"change\":\"Compare shuffled initial order with alphabetical initial order in otherwise identical rounds.\",\"observe\":\"Measure time from screen appearance to selecting the named exit, using the same eligible players and trials.\",\"reconsider\":\"Reconsider if alphabetical order does not shorten selection time or if players report relying on position.\"},\"references\":[],\"question\":null}"
+        }
+      ]
+    }
+  }
+}

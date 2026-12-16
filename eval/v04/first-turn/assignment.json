@@ -1,0 +1,341 @@
+{
+  "seed": "7c8e46476665d5334842dcf296a4b9a2871c034405d9041c0710cc1708223f50",
+  "jobs": [
+    {
+      "index": 9,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P21",
+      "answers": {
+        "A": "checked_offered",
+        "B": "original_offered",
+        "C": "checked_empty",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 16,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P23",
+      "answers": {
+        "A": "checked_empty",
+        "B": "original_empty",
+        "C": "checked_offered",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 5,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P15",
+      "answers": {
+        "A": "original_offered",
+        "B": "original_empty",
+        "C": "checked_empty",
+        "D": "checked_offered"
+      }
+    },
+    {
+      "index": 18,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P08",
+      "answers": {
+        "A": "original_offered",
+        "B": "checked_offered",
+        "C": "checked_empty",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 19,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P10",
+      "answers": {
+        "A": "original_empty",
+        "B": "original_offered",
+        "C": "checked_offered",
+        "D": "checked_empty"
+      }
+    },
+    {
+      "index": 6,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P07",
+      "answers": {
+        "A": "checked_empty",
+        "B": "checked_offered",
+        "C": "original_offered",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 21,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P14",
+      "answers": {
+        "A": "original_empty",
+        "B": "checked_empty",
+        "C": "original_offered",
+        "D": "checked_offered"
+      }
+    },
+    {
+      "index": 23,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P24",
+      "answers": {
+        "A": "original_empty",
+        "B": "checked_empty",
+        "C": "checked_offered",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 7,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P16",
+      "answers": {
+        "A": "original_offered",
+        "B": "checked_offered",
+        "C": "original_empty",
+        "D": "checked_empty"
+      }
+    },
+    {
+      "index": 8,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P11",
+      "answers": {
+        "A": "original_empty",
+        "B": "original_offered",
+        "C": "checked_empty",
+        "D": "checked_offered"
+      }
+    },
+    {
+      "index": 20,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P01",
+      "answers": {
+        "A": "original_empty",
+        "B": "checked_offered",
+        "C": "original_offered",
+        "D": "checked_empty"
+      }
+    },
+    {
+      "index": 1,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P18",
+      "answers": {
+        "A": "checked_empty",
+        "B": "original_offered",
+        "C": "original_empty",
+        "D": "checked_offered"
+      }
+    },
+    {
+      "index": 22,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P06",
+      "answers": {
+        "A": "original_offered",
+        "B": "original_empty",
+        "C": "checked_offered",
+        "D": "checked_empty"
+      }
+    },
+    {
+      "index": 10,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P13",
+      "answers": {
+        "A": "checked_offered",
+        "B": "checked_empty",
+        "C": "original_offered",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 2,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P22",
+      "answers": {
+        "A": "checked_offered",
+        "B": "original_offered",
+        "C": "original_empty",
+        "D": "checked_empty"
+      }
+    },
+    {
+      "index": 11,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P02",
+      "answers": {
+        "A": "checked_offered",
+        "B": "checked_empty",
+        "C": "original_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 0,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P12",
+      "answers": {
+        "A": "checked_empty",
+        "B": "original_offered",
+        "C": "checked_offered",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 17,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P19",
+      "answers": {
+        "A": "checked_offered",
+        "B": "original_empty",
+        "C": "original_offered",
+        "D": "checked_empty"
+      }
+    },
+    {
+      "index": 4,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P03",
+      "answers": {
+        "A": "original_offered",
+        "B": "checked_empty",
+        "C": "original_empty",
+        "D": "checked_offered"
+      }
+    },
+    {
+      "index": 3,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P04",
+      "answers": {
+        "A": "checked_empty",
+        "B": "original_empty",
+        "C": "original_offered",
+        "D": "checked_offered"
+      }
+    },
+    {
+      "index": 15,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P20",
+      "answers": {
+        "A": "checked_empty",
+        "B": "checked_offered",
+        "C": "original_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 14,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "P05",
+      "answers": {
+        "A": "checked_offered",
+        "B": "original_empty",
+        "C": "checked_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 12,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P09",
+      "answers": {
+        "A": "original_empty",
+        "B": "checked_offered",
+        "C": "checked_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 13,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "P17",
+      "answers": {
+        "A": "original_offered",
+        "B": "checked_empty",
+        "C": "checked_offered",
+        "D": "original_empty"
+      }
+    }
+  ]
+}

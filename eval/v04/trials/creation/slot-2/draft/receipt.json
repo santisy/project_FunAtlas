@@ -1,0 +1,64 @@
+{
+  "common": {
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "high",
+    "modelProvider": "openai",
+    "approvalPolicy": "never",
+    "serviceTier": null,
+    "activePermissionProfile": {
+      "id": "maker",
+      "extends": null
+    },
+    "cwd": "/game",
+    "instructionSources": [],
+    "cli": "0.177.4",
+    "skills": [
+      "create-statusline",
+      "imagegen",
+      "openai-docs",
+      "review-agent",
+      "skill-creator",
+      "skill-installer"
+    ],
+    "preview": "preview_game",
+    "prior_turns": 0,
+    "prior_threads": 0,
+    "isolated": true,
+    "base_config_sha256": "b6b4ed5feaddd5596757ec9aeb2588a897afe1e48584ae3d35e77f28d8ce9980",
+    "limits": {
+      "seconds": 1800,
+      "output_tokens": 64000,
+      "command_calls": 230,
+      "agent_turns": 2
+    },
+    "thread_request_sha256": "70de3afea3c356af29425cae955c7be3ae39c6fa8e7d14c080e044a108de62d0"
+  },
+  "tools": {},
+  "thread_sha256": "a38458b54017a8c17b192e628147d068374e4eb27eccdaaddacc115f062837c3",
+  "started": "2026-12-15T22:12:47.971633+00:00",
+  "input_sha256": "a970fd3e3b74e7e6d6cb3f8fa9fd8710f4fa71e59c169edb6f0f43c50c5c1cbd",
+  "submitted": "2026-12-15T22:12:47.971739+00:00",
+  "turn_sha256": "cf56d48340a39ff57728805bd5b9c23396e82b5881ac835db4a59cc3c418411c",
+  "status": "completed",
+  "ended": "2026-12-15T22:20:33.018611+00:00",
+  "seconds": 465.05,
+  "usage": {
+    "totalTokens": 2222706,
+    "inputTokens": 2207821,
+    "cachedInputTokens": 2128760,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 14885,
+    "reasoningOutputTokens": 7983
+  },
+  "calls": {
+    "userMessage": 1,
+    "agentMessage": 6,
+    "commandExecution": 42,
+    "dynamicToolCall": 3,
+    "fileChange": 2
+  },
+  "reported_input_sha256": "5ff19593f052968d0446836711767e9c6544554c78ad5027798203722703fee8",
+  "inference_endpoints": {
+    "chatgpt.com": 8
+  }
+}

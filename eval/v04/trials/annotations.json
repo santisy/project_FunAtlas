@@ -1,0 +1,22 @@
+{
+  "511146833f6e14ef796af449df58387bc06902eca12b46d53880666a1569e279": {
+    "title": "Search filter rejected",
+    "note": "The maker tried to use the channel filter from design consultations. This search tool did not accept that filter. The maker later ran the same query without it and received records."
+  },
+  "1642b601ddba052be5180a4be76c9fc212bc2c62f5fc8acb567a65b4625bee7e": {
+    "title": "Missing record keys",
+    "note": "The request supplied the edition but omitted the list of records to open. The maker later sent both review keys and received the full records."
+  },
+  "4a323c938149c518555b7c0c9d77bb1d5bb2a6ebd5b1a00e0e552bedc2e6f051": {
+    "title": "Two proposals withheld",
+    "note": "The service could not verify a fair test of the wind idea. It returned a clarification after rejecting two drafts. The maker then described a design without stored wind and challenged how well the earlier review applied."
+  },
+  "25b2b758fde1e2f60d3e8d2869dd51e3cc333811bd88beb57dcd8de74f4263dd": {
+    "title": "What the pilot could see",
+    "note": "The service overstated the display. Accessible labels include the resulting totals. The visible cards show changes alongside current counters. The Step 5 fuel cap was real, but a browser replay cannot tell us why a person would choose Sun Sail."
+  },
+  "5986dfc1e82d586542a65434929e309020ad6be2bbc808e2f865bc9677e018ec": {
+    "title": "An unsupported rule",
+    "note": "The draft has no mandatory fuel event. Fuel costs depend on the card played. The proposed test changes the explanation and keeps Sprint fixed. It cannot answer whether changing Sprint would make the card pick irrelevant."
+  }
+}

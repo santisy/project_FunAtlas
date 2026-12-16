@@ -12,6 +12,7 @@ from ..db import Conn
 from ..embedding import Encoder
 from ..encoder_assets import MODEL_REV
 from .depth import CURRENT
+from .fieldwork import EXPANDED
 from .mechanics import FACETS, vocabulary
 from .pack import Pack
 from .records import Transition
@@ -38,8 +39,10 @@ class Unit:
 
 def edition_id(pack: Pack, encoder: str) -> str:
     layout = INDEX_FORMAT
-    if pack.plan.pack == CURRENT:
+    if pack.plan.pack in {CURRENT, EXPANDED}:
         layout += "/mechanics-1/" + sha256(json.dumps(FACETS, sort_keys=True).encode()).hexdigest()
+    if pack.plan.pack == EXPANDED:
+        layout += "/player-condition-response-1"
     return sha256(f"{layout}/{pack.revision}/{encoder}".encode()).hexdigest()
 
 
@@ -47,8 +50,11 @@ def material(pack: Pack) -> Iterator[Unit]:
     for n in pack.notes.values():
         change = pack.changes.get(n.key)
         extra = " ".join((change.when, change.operator, change.prior or "")) if change else ""
-        if pack.plan.pack == CURRENT:
+        if pack.plan.pack in {CURRENT, EXPANDED}:
             extra = vocabulary(n.statement, change)
+        if n.experience:
+            x = n.experience
+            extra = " ".join(part for part in [x.mechanic, x.condition, x.response, extra] if part)
         yield Unit(
             n.key,
             n.kind,

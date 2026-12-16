@@ -1,0 +1,38 @@
+{
+  "version": "wiki-v04-source-first-1",
+  "registered_utc": "2026-12-15T15:29:17.416270+00:00",
+  "role": "One assistant, independent of rule extraction. No human labels. No generated rules inspected at registration.",
+  "frame": "One unique app per attributed English Wikipedia revision in references.jsonl, before looking at extracted rules.",
+  "excluded_pilot_apps": [
+    2868840,
+    2379780,
+    646570,
+    2784470,
+    3784030,
+    3265700,
+    2400510,
+    2427700
+  ],
+  "genres": [
+    "deckbuilder",
+    "puzzle",
+    "management",
+    "idle",
+    "arcade",
+    "tabletop"
+  ],
+  "per_genre": 7,
+  "rank": "Ascending SHA-256 hex of the UTF-8 string wiki-v04-source-first-1 followed by a newline and the decimal Steam AppID.",
+  "shortfall": "Fill any shortfall to 42 titles from remaining eligible titles in ascending rank across genres. Never substitute titles based on model output.",
+  "before_unblinding": "Read the normalized passage for each selected game. Record an independently worded observable rule, a boundary or missing detail and a supporting paragraph digest. Seal all source cards before seeing any prediction.",
+  "after_unblinding": "Check every proposed rule for each selected app against the full passage and its cited byte span. A distinct mechanic may pass. Count sampled titles without proposals separately.",
+  "checks": {
+    "binding": "The game, source revision, text and UTF-8 span all resolve.",
+    "support": "The cited span directly supports the action, rule or consequence. Neighboring text may resolve a pronoun, but cannot supply a missing premise.",
+    "scope": "The statement preserves material gates, costs, exceptions, modes, uncertainty and the strength of the source.",
+    "inference": "The statement does not assert preferences, measured frequency, success, design intent or causal effects beyond the source.",
+    "utility": "The claim identifies an observable game constraint, decision, state transition or outcome useful to a designer."
+  },
+  "verdict": "Pass only when every check passes. Hold a proposal with any failed or uncertain check and record the reason. Record noncoverage separately. The extraction owner decides any editorial action.",
+  "summary": "Report assessed proposals, proposals held, titles sampled, titles with any proposal, titles with any hold and titles without a proposal by genre. This purposive check is not an estimate of population precision or recall."
+}

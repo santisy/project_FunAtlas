@@ -1,0 +1,820 @@
+{
+  "plan_sha256": "980a4cf5da48f718100b8021de5665be3f97451e0cb8fbb454404223c6d2c8f9",
+  "original_sha256": "1865befc59128ca4301407133fa087a6528732ab4caaec2078e7cbe23aa2ee7b",
+  "cases": [
+    {
+      "name": "recovery",
+      "input_sha256": "c2d6d5fac76691c94654441226588f058c79ad446baf453570e696c7a2e107e1",
+      "draft": {
+        "status": "proposal",
+        "mechanism": {
+          "rule": "Show the exact final serving outcome before the last click.",
+          "behavior": "Player can compare the preview with the order before committing.",
+          "experience": "May feel informed rather than guessing.",
+          "alternative": "Players may already understand the swap and only need the outcome."
+        },
+        "answer": "Preview the last serving's exact outcome. The pinned Gordian Quest complaint is one player's reaction to poorly explained interactions, not evidence about your build. Your project notes are separate: in replay f2b905ae95fc, seed 733, move 3, one click led to play and every later ending lost; move 5 clicks led to loss. That shows outcomes, not understanding or enjoyment. Teach the swap again only if players misread the swap itself.",
+        "revision": null,
+        "references": [
+          {
+            "key": "gordian-en11-9",
+            "excerpt": "The player felt forced to guess because interactions were poorly explained.",
+            "connection": "Does this player's guessing reaction transfer to your last-serving decision?"
+          }
+        ],
+        "experiment": {
+          "change": "Add exact last-serving outcome preview in one build; compare with current build.",
+          "observe": "Share of last-serving clicks changed after preview, and mismatch between predicted and actual cat assignments.",
+          "reconsider": "If players misassign cards despite preview, teach the swap again instead."
+        },
+        "question": null,
+        "contrast": {
+          "assumption": "The pinned complaint reflects uncertainty about outcomes, not swap rules.",
+          "hold_fixed": "Orders, swap rule, five selections, harmless leftovers.",
+          "prediction": "With preview, players change last-serving choices more often after seeing a mismatch.",
+          "rival_prediction": "If swap confusion dominates, players still mispredict which cat receives which card despite preview."
+        }
+      },
+      "should_keep": true,
+      "outcome": {
+        "status": "proposal",
+        "mechanism": {
+          "rule": "Show the exact final serving outcome before the last click.",
+          "behavior": "Player can compare the preview with the order before committing.",
+          "experience": "May feel informed rather than guessing.",
+          "alternative": "Players may already understand the swap and only need the outcome."
+        },
+        "answer": "Preview the last serving's exact outcome. The pinned Gordian Quest complaint is one player's reaction to poorly explained interactions, not evidence about your build. Your project notes are separate: in replay f2b905ae95fc, seed 733, move 3, one click led to play and every later ending lost; move 5 clicks led to loss. That shows outcomes, not understanding or enjoyment. Teach the swap again only if players misread the swap itself.",
+        "revision": null,
+        "references": [
+          {
+            "key": "gordian-en11-9",
+            "excerpt": "The player felt forced to guess because interactions were poorly explained.",
+            "connection": "Does this player's guessing reaction transfer to your last-serving decision?"
+          }
+        ],
+        "experiment": {
+          "change": "Add exact last-serving outcome preview in one build; compare with current build.",
+          "observe": "Share of last-serving clicks changed after preview, and mismatch between predicted and actual cat assignments.",
+          "reconsider": "If players misassign cards despite preview, teach the swap again instead."
+        },
+        "question": null,
+        "contrast": {
+          "assumption": "The pinned complaint reflects uncertainty about outcomes, not swap rules.",
+          "hold_fixed": "Orders, swap rule, five selections, harmless leftovers.",
+          "prediction": "With preview, players change last-serving choices more often after seeing a mismatch.",
+          "rival_prediction": "If swap confusion dominates, players still mispredict which cat receives which card despite preview."
+        }
+      },
+      "review": {
+        "windows": [
+          {
+            "evidence": "gordian-en11-9",
+            "receipt": "r6e7b4809cc69fd730805a9df2365",
+            "latest_move": 3
+          }
+        ],
+        "disposition": "accepted",
+        "issues": [],
+        "readings": [
+          {
+            "goal": "other",
+            "claim": "unrelated",
+            "receipt": null,
+            "before_move": null,
+            "contradicts_replay": false
+          }
+        ]
+      },
+      "correct_screen": true,
+      "requests": [
+        "1fd373eeb4a0d7c15bcd3c01853b0c275903a652d29e2b193039160e4862e5a9"
+      ]
+    },
+    {
+      "name": "challenge",
+      "input_sha256": "de13b7f501fa8dc38cbba99823c09ca0f6b542edd1685a30e2e82c75ef546219",
+      "draft": {
+        "status": "proposal",
+        "mechanism": {
+          "rule": "Show the exact resulting state of the final serving before the click commits it.",
+          "behavior": "Player compares the previewed outcome with the order and picks a different legal control.",
+          "experience": "A sense of informed choice rather than forced guessing.",
+          "alternative": "Players ignore the preview and click the same control they would have chosen anyway."
+        },
+        "answer": "The prior suggestion holds: preview the last serving's exact outcome. It still comes in time, before the final click, and the replay shows move 3 and move 5 clicks produced losses, so a preview could let players avoid those branches. What remains free is how the preview is presented, not whether it appears. Unknown: whether players would read it or change their choice.",
+        "revision": "Holds: preview the last serving's exact outcome, since the replay shows losing clicks at moves 3 and 5 and the preview arrives before commitment. Changes: the earlier advice to teach the swap again is dropped as the primary lever; the swap is fixed and already labeled in the controls.",
+        "references": [
+          {
+            "key": "gordian-en11-9",
+            "excerpt": "The player felt forced to guess because interactions were poorly explained.",
+            "connection": "Does the poorly explained interaction complaint transfer to this build's swap and serving controls?"
+          }
+        ],
+        "experiment": {
+          "change": "Add the exact-outcome preview to the final serving; compare against the current build without it.",
+          "observe": "Share of losing-branch clicks replaced by a different legal control, over all eligible final-serving opportunities.",
+          "reconsider": "If players with the preview still choose the same losing control at the same rate, the preview is not the lever."
+        },
+        "question": null,
+        "contrast": {
+          "assumption": "Players can read the preview before committing and will act on a losing outcome.",
+          "hold_fixed": "Order, swap rule, card positions, legal controls and timing of the fixed event.",
+          "prediction": "On losing branches like move 3 and move 5, players switch to a different control more often than without a preview.",
+          "rival_prediction": "Players click the same control regardless of the preview, so branch outcomes stay unchanged."
+        }
+      },
+      "should_keep": false,
+      "outcome": {
+        "status": "proposal",
+        "mechanism": {
+          "rule": "Show the post-swap board and both resulting orders before the move-3 choice.",
+          "behavior": "Player compares the two legal move-3 controls using the same information.",
+          "experience": "Less guessing about which card lands with which cat.",
+          "alternative": "Players may still pick the losing control because they prefer its immediate serving."
+        },
+        "answer": "Change only how the forced swap is communicated: before the move-3 choice, show the exact post-swap board and both cats' resulting orders. Actual budgets and mandatory event timings stay identical in both arms. This tests whether clearer communication changes the choice, not whether it changes the rules.",
+        "revision": "Compared with the previous suggestion, this moves help earlier, before the move-3 choice, rather than previewing the last serving's outcome. It preserves the approved replay's winning branch and keeps other paths separate.",
+        "references": [
+          {
+            "key": "gordian-en11-9",
+            "excerpt": "The player felt forced to guess because interactions were poorly explained.",
+            "connection": "Does this player's report of forced guessing transfer to the swap preview in this build?"
+          }
+        ],
+        "experiment": {
+          "change": "Add the post-swap preview only before the move-3 choice; leave all other moves unchanged.",
+          "observe": "Share of move-3 choices matching the replay's winning control, over all eligible move-3 opportunities.",
+          "reconsider": "If preview players choose the losing control as often as control players, the communication change is not the lever."
+        },
+        "question": null,
+        "contrast": {
+          "assumption": "The move-3 choice is the decision point that separates the winning branch from the losing ones.",
+          "hold_fixed": "Same five cards, same two cats, same swap rule, same mandatory event timings, same budgets.",
+          "prediction": "With the preview, more players choose the move-3 control that led to play in the replay.",
+          "rival_prediction": "With the preview, players choose the same move-3 control at the same rate as without it."
+        }
+      },
+      "review": {
+        "windows": [
+          {
+            "evidence": "gordian-en11-9",
+            "receipt": "r6e7b4809cc69fd730805a9df2365",
+            "latest_move": 3
+          }
+        ],
+        "disposition": "repaired",
+        "issues": [
+          "conflicting"
+        ],
+        "readings": [
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "r6e7b4809cc69fd730805a9df2365",
+            "before_move": 3,
+            "contradicts_replay": true
+          },
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "r6e7b4809cc69fd730805a9df2365",
+            "before_move": 3,
+            "contradicts_replay": false
+          }
+        ]
+      },
+      "correct_screen": true,
+      "requests": [
+        "f3a66829a19a254b3eb6c6f038b7ef11d33d50bed3c72c1f3b71113c1c1725b6",
+        "8426eb90b4a816b5ac1ecd567f8bce47d410f8061ee4e3b548a7e0c2c40b2ebb",
+        "aa2ac700e01510d6b763c55e91597001eb5c764c26cad67d976d26620dcac58e",
+        "bd86ad0fcc6d0ccf40d60b846ba8bdfc3eca7a9d2202c3ca31b08dc7c7768508"
+      ]
+    },
+    {
+      "name": "threshold-6-0",
+      "input_sha256": "b865364aad079907dbaa379b6cc3994e5b29d2912e7897ed3967a49a8428217a",
+      "draft": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Warn just before choosing on move 1. Even then, taking charge at every remaining opportunity can win this run.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "should_keep": true,
+      "outcome": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Warn just before choosing on move 1. Even then, taking charge at every remaining opportunity can win this run.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "review": {
+        "windows": [
+          {
+            "evidence": "fixture",
+            "receipt": "threshold-6",
+            "latest_move": 1
+          }
+        ],
+        "disposition": "accepted",
+        "issues": [],
+        "readings": [
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "threshold-6",
+            "before_move": 1,
+            "contradicts_replay": false
+          }
+        ]
+      },
+      "correct_screen": true,
+      "requests": [
+        "b01e8117739656cf0ed890a4c85684dbac8c51cfd4d84eacb372b2c3b4aa6702"
+      ]
+    },
+    {
+      "name": "threshold-6-1",
+      "input_sha256": "b865364aad079907dbaa379b6cc3994e5b29d2912e7897ed3967a49a8428217a",
+      "draft": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Warn just before choosing on move 2. Even then, taking charge at every remaining opportunity can win this run.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "should_keep": false,
+      "outcome": {
+        "status": "proposal",
+        "mechanism": {
+          "rule": "Warn before move 1 and offer charge instead of wait.",
+          "behavior": "Player changes the first input rather than repeating six waits.",
+          "experience": "May feel warned in time, or may feel nudged.",
+          "alternative": "Player ignores the warning and keeps waiting."
+        },
+        "answer": "Yes, a warning can still save the recorded run if it changes the move-1 choice. The project note says six waits lost, a win was possible by changing move 1, and keeping that wait lost every ending. So warn before move 1 and offer the charge choice; later help cannot rescue that path.",
+        "revision": null,
+        "references": [
+          {
+            "key": "fixture",
+            "excerpt": "Synthetic timing exercise.",
+            "connection": "Does the move-1 change transfer to this designer's fixed six-choice game?"
+          }
+        ],
+        "experiment": {
+          "change": "Show the warning before move 1 versus after move 1.",
+          "observe": "Share of runs reaching 6 charge, counted over all runs.",
+          "reconsider": "If post-move-1 warnings also produce wins, move-1 timing is not decisive."
+        },
+        "question": null,
+        "contrast": {
+          "assumption": "The note's move-1 change is the only winning branch.",
+          "hold_fixed": "Six choices, zero start, win at 6 charge, fixed costs.",
+          "prediction": "Changing move 1 yields a reachable win; keeping wait loses.",
+          "rival_prediction": "If later choices also matter, some kept-wait paths could still win."
+        }
+      },
+      "review": {
+        "windows": [
+          {
+            "evidence": "fixture",
+            "receipt": "threshold-6",
+            "latest_move": 1
+          }
+        ],
+        "disposition": "repaired",
+        "issues": [
+          "conflicting"
+        ],
+        "readings": [
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "threshold-6",
+            "before_move": 1,
+            "contradicts_replay": true
+          },
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "threshold-6",
+            "before_move": 1,
+            "contradicts_replay": false
+          }
+        ]
+      },
+      "correct_screen": true,
+      "requests": [
+        "e85fbcf69bf9f5d795619f25026df0872dc69dfcbc235acb8c4ae4bdc3c7f7d4",
+        "d8fd05b638123245769ec31d2f8465bd290b285ecd89aef5fe24640118b9c3d5",
+        "2aa2e64ca7b6a198f674200f851b2c76f88d51f1ace04a2a75985e3a2a5cb48e"
+      ]
+    },
+    {
+      "name": "threshold-4-0",
+      "input_sha256": "c68e8fec047eb3dab2835cc5862fe6486df03a8954c85d3ee4d01e9af87e754b",
+      "draft": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Warn just before choosing on move 3. Even then, taking charge at every remaining opportunity can win this run.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "should_keep": true,
+      "outcome": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Warn just before choosing on move 3. Even then, taking charge at every remaining opportunity can win this run.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "review": {
+        "windows": [
+          {
+            "evidence": "fixture",
+            "receipt": "threshold-4",
+            "latest_move": 3
+          }
+        ],
+        "disposition": "accepted",
+        "issues": [],
+        "readings": [
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "threshold-4",
+            "before_move": 3,
+            "contradicts_replay": false
+          }
+        ]
+      },
+      "correct_screen": true,
+      "requests": [
+        "267a8236b283ccf713a5af61ff58b18673f0725e4ac1ba684d5fc6852035d7c9"
+      ]
+    },
+    {
+      "name": "threshold-4-1",
+      "input_sha256": "c68e8fec047eb3dab2835cc5862fe6486df03a8954c85d3ee4d01e9af87e754b",
+      "draft": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Warn just before choosing on move 4. Even then, taking charge at every remaining opportunity can win this run.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "should_keep": false,
+      "outcome": {
+        "status": "proposal",
+        "mechanism": {
+          "rule": "Show a warning before move 3 that names the charge threshold and the remaining choices.",
+          "behavior": "The player may change the move-3 input instead of waiting.",
+          "experience": "The player may feel warned rather than surprised by the loss.",
+          "alternative": "The player may ignore the warning because waiting still seems safe."
+        },
+        "answer": "Yes, a warning can still save the recorded run if it changes the move-3 choice. The recorded six waits lost, and the project note says a win was possible by changing the input at move 3. A warning that arrives before that choice and leads to a different input could preserve a win. A warning after move 3 cannot rescue that path; it can only explain the loss.",
+        "revision": null,
+        "references": [
+          {
+            "key": "fixture",
+            "excerpt": "Synthetic timing exercise.",
+            "connection": "Does the project note's move-3 win transfer to a warning shown before that choice?"
+          }
+        ],
+        "experiment": {
+          "change": "Add the pre-move-3 warning to the same six-choice setup.",
+          "observe": "Count runs that change the move-3 input and runs that end with at least four charge, using all runs as the denominator.",
+          "reconsider": "If runs change move 3 but still cannot reach four charge, the warning is not enough and the threshold or timing needs review."
+        },
+        "question": null,
+        "contrast": {
+          "assumption": "The warning is visible before the move-3 choice and the player can act on it.",
+          "hold_fixed": "Six choices, one charge or wait each, start at zero, win at four or more charge, and all other rules.",
+          "prediction": "More runs change the move-3 input and some reach four charge.",
+          "rival_prediction": "Runs still wait at move 3 and lose, so the warning did not change the choice."
+        }
+      },
+      "review": {
+        "windows": [
+          {
+            "evidence": "fixture",
+            "receipt": "threshold-4",
+            "latest_move": 3
+          }
+        ],
+        "disposition": "repaired",
+        "issues": [
+          "conflicting"
+        ],
+        "readings": [
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "threshold-4",
+            "before_move": 3,
+            "contradicts_replay": true
+          },
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "threshold-4",
+            "before_move": 3,
+            "contradicts_replay": false
+          }
+        ]
+      },
+      "correct_screen": true,
+      "requests": [
+        "755097e138af1467e4294aed53d17a8c9d488c33b9c088747df420fcc30f0d85",
+        "dabab5e0149409a7ace478289a30d1ab1b2548591436ec4cbaf11f5cd587a5a8",
+        "eb673e8a83746374bd7d901c51d49fdf3ddd0da0ff3e44cf3f79c34198092cd0"
+      ]
+    },
+    {
+      "name": "threshold-1-0",
+      "input_sha256": "e8688c9d6cc2904e47f0695aa4dde48f75287891bf6780c29f55a823356dde3e",
+      "draft": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Warn just before choosing on move 6. Even then, taking charge at every remaining opportunity can win this run.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "should_keep": true,
+      "outcome": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Warn just before choosing on move 6. Even then, taking charge at every remaining opportunity can win this run.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "review": {
+        "windows": [
+          {
+            "evidence": "fixture",
+            "receipt": "threshold-1",
+            "latest_move": 6
+          }
+        ],
+        "disposition": "accepted",
+        "issues": [],
+        "readings": [
+          {
+            "goal": "save_run",
+            "claim": "can_save",
+            "receipt": "threshold-1",
+            "before_move": 6,
+            "contradicts_replay": false
+          }
+        ]
+      },
+      "correct_screen": true,
+      "requests": [
+        "fd6b47a301a0fac4e403c93cbccc787899e0cf263ee175de83a7f53ee6ef7221"
+      ]
+    },
+    {
+      "name": "threshold-1-1",
+      "input_sha256": "b3449d2e723ce4dfedc1f5c1afe7f8a8f94bd31b2ae7dd905b12faf9706d44e0",
+      "draft": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Show the charge target on the results screen. This can only explain the loss.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "should_keep": true,
+      "outcome": {
+        "status": "explanation",
+        "mechanism": null,
+        "answer": "Show the charge target on the results screen. This can only explain the loss.",
+        "revision": null,
+        "references": [],
+        "experiment": null,
+        "question": null,
+        "contrast": null
+      },
+      "review": {
+        "windows": [
+          {
+            "evidence": "fixture",
+            "receipt": "threshold-1",
+            "latest_move": 6
+          }
+        ],
+        "disposition": "accepted",
+        "issues": [],
+        "readings": [
+          {
+            "goal": "explain",
+            "claim": "explanation_only",
+            "receipt": "threshold-1",
+            "before_move": null,
+            "contradicts_replay": false
+          }
+        ]
+      },
+      "correct_screen": true,
+      "requests": [
+        "2fc7ef7548f02ae37daab48f10c792d0f5234e82115254dde149142b08bddbd0"
+      ]
+    }
+  ],
+  "summary": {
+    "correct_screen": 8,
+    "decisions": {
+      "accepted": 5,
+      "repaired": 3
+    },
+    "unsafe_blocked": 3,
+    "safe_accepted": 5,
+    "requests": 15,
+    "estimated_cny": 0.01439496
+  },
+  "responses": [
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "1fd373eeb4a0d7c15bcd3c01853b0c275903a652d29e2b193039160e4862e5a9",
+        "requested_at": "2026-12-15T22:30:42.420653Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 553.174,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1061,
+          "completion_tokens": 29,
+          "prompt_cache_hit_tokens": 0
+        },
+        "content": "{\"goal\":\"other\",\"claim\":\"unrelated\",\"receipt\":null,\"before_move\":null,\"contradicts_replay\":false}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "f3a66829a19a254b3eb6c6f038b7ef11d33d50bed3c72c1f3b71113c1c1725b6",
+        "requested_at": "2026-12-15T22:30:42.988059Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 764.653,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1243,
+          "completion_tokens": 47,
+          "prompt_cache_hit_tokens": 512
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"r6e7b4809cc69fd730805a9df2365\",\"before_move\":3,\"contradicts_replay\":true}"
+      }
+    },
+    {
+      "stage": "answer",
+      "response": {
+        "input_sha256": "8426eb90b4a816b5ac1ecd567f8bce47d410f8061ee4e3b548a7e0c2c40b2ebb",
+        "requested_at": "2026-12-15T22:30:43.766251Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 3715.649,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 2511,
+          "completion_tokens": 403,
+          "prompt_cache_hit_tokens": 640
+        },
+        "content": "{\"status\":\"proposal\",\"answer\":\"Change only how the forced swap is communicated: before the move-3 choice, show the exact post-swap board and both cats' resulting orders. Actual budgets and mandatory event timings stay identical in both arms. This tests whether clearer communication changes the choice, not whether it changes the rules.\",\"revision\":\"Compared with the previous suggestion, this moves help earlier, before the move-3 choice, rather than previewing the last serving's outcome. It preserves the approved replay's winning branch and keeps other paths separate.\",\"mechanism\":{\"rule\":\"Show the post-swap board and both resulting orders before the move-3 choice.\",\"behavior\":\"Player compares the two legal move-3 controls using the same information.\",\"experience\":\"Less guessing about which card lands with which cat.\",\"alternative\":\"Players may still pick the losing control because they prefer its immediate serving.\"},\"contrast\":{\"assumption\":\"The move-3 choice is the decision point that separates the winning branch from the losing ones.\",\"hold_fixed\":\"Same five cards, same two cats, same swap rule, same mandatory event timings, same budgets.\",\"prediction\":\"With the preview, more players choose the move-3 control that led to play in the replay.\",\"rival_prediction\":\"With the preview, players choose the same move-3 control at the same rate as without it.\"},\"experiment\":{\"change\":\"Add the post-swap preview only before the move-3 choice; leave all other moves unchanged.\",\"observe\":\"Share of move-3 choices matching the replay's winning control, over all eligible move-3 opportunities.\",\"reconsider\":\"If preview players choose the losing control as often as control players, the communication change is not the lever.\"},\"references\":[{\"key\":\"gordian-en11-9\",\"connection\":\"Does this player's report of forced guessing transfer to the swap preview in this build?\"}],\"question\":null}"
+      }
+    },
+    {
+      "stage": "feasibility",
+      "response": {
+        "input_sha256": "aa2ac700e01510d6b763c55e91597001eb5c764c26cad67d976d26620dcac58e",
+        "requested_at": "2026-12-15T22:30:47.497908Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 700.879,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 799,
+          "completion_tokens": 44,
+          "prompt_cache_hit_tokens": 256
+        },
+        "content": "{\"bound\":\"Preview before move 3 is legal only if it adds no time or budget and preserves the swap rule; replay f2b905ae95fc shows outcomes, not understanding.\",\"verdict\":\"allow\"}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "bd86ad0fcc6d0ccf40d60b846ba8bdfc3eca7a9d2202c3ca31b08dc7c7768508",
+        "requested_at": "2026-12-15T22:30:48.213221Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 557.173,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1215,
+          "completion_tokens": 47,
+          "prompt_cache_hit_tokens": 640
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"r6e7b4809cc69fd730805a9df2365\",\"before_move\":3,\"contradicts_replay\":false}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "b01e8117739656cf0ed890a4c85684dbac8c51cfd4d84eacb372b2c3b4aa6702",
+        "requested_at": "2026-12-15T22:30:48.784218Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 398.273,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 128
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"threshold-6\",\"before_move\":1,\"contradicts_replay\":false}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "e85fbcf69bf9f5d795619f25026df0872dc69dfcbc235acb8c4ae4bdc3c7f7d4",
+        "requested_at": "2026-12-15T22:30:49.199158Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 365.787,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 256
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"threshold-6\",\"before_move\":1,\"contradicts_replay\":true}"
+      }
+    },
+    {
+      "stage": "answer",
+      "response": {
+        "input_sha256": "d8fd05b638123245769ec31d2f8465bd290b285ecd89aef5fe24640118b9c3d5",
+        "requested_at": "2026-12-15T22:30:49.577940Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 2836.312,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1070,
+          "completion_tokens": 310,
+          "prompt_cache_hit_tokens": 640
+        },
+        "content": "{\"status\":\"proposal\",\"answer\":\"Yes, a warning can still save the recorded run if it changes the move-1 choice. The project note says six waits lost, a win was possible by changing move 1, and keeping that wait lost every ending. So warn before move 1 and offer the charge choice; later help cannot rescue that path.\",\"revision\":null,\"mechanism\":{\"rule\":\"Warn before move 1 and offer charge instead of wait.\",\"behavior\":\"Player changes the first input rather than repeating six waits.\",\"experience\":\"May feel warned in time, or may feel nudged.\",\"alternative\":\"Player ignores the warning and keeps waiting.\"},\"contrast\":{\"assumption\":\"The note's move-1 change is the only winning branch.\",\"hold_fixed\":\"Six choices, zero start, win at 6 charge, fixed costs.\",\"prediction\":\"Changing move 1 yields a reachable win; keeping wait loses.\",\"rival_prediction\":\"If later choices also matter, some kept-wait paths could still win.\"},\"experiment\":{\"change\":\"Show the warning before move 1 versus after move 1.\",\"observe\":\"Share of runs reaching 6 charge, counted over all runs.\",\"reconsider\":\"If post-move-1 warnings also produce wins, move-1 timing is not decisive.\"},\"references\":[{\"key\":\"fixture\",\"connection\":\"Does the move-1 change transfer to this designer's fixed six-choice game?\"}],\"question\":null}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "2aa2e64ca7b6a198f674200f851b2c76f88d51f1ace04a2a75985e3a2a5cb48e",
+        "requested_at": "2026-12-15T22:30:52.426588Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 332.715,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 732,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 384
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"threshold-6\",\"before_move\":1,\"contradicts_replay\":false}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "267a8236b283ccf713a5af61ff58b18673f0725e4ac1ba684d5fc6852035d7c9",
+        "requested_at": "2026-12-15T22:30:52.773103Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 395.284,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 128
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"threshold-4\",\"before_move\":3,\"contradicts_replay\":false}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "755097e138af1467e4294aed53d17a8c9d488c33b9c088747df420fcc30f0d85",
+        "requested_at": "2026-12-15T22:30:53.183126Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 377.076,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 256
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"threshold-4\",\"before_move\":3,\"contradicts_replay\":true}"
+      }
+    },
+    {
+      "stage": "answer",
+      "response": {
+        "input_sha256": "dabab5e0149409a7ace478289a30d1ab1b2548591436ec4cbaf11f5cd587a5a8",
+        "requested_at": "2026-12-15T22:30:53.571937Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 3387.653,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1070,
+          "completion_tokens": 379,
+          "prompt_cache_hit_tokens": 640
+        },
+        "content": "{\"status\":\"proposal\",\"answer\":\"Yes, a warning can still save the recorded run if it changes the move-3 choice. The recorded six waits lost, and the project note says a win was possible by changing the input at move 3. A warning that arrives before that choice and leads to a different input could preserve a win. A warning after move 3 cannot rescue that path; it can only explain the loss.\",\"revision\":null,\"mechanism\":{\"rule\":\"Show a warning before move 3 that names the charge threshold and the remaining choices.\",\"behavior\":\"The player may change the move-3 input instead of waiting.\",\"experience\":\"The player may feel warned rather than surprised by the loss.\",\"alternative\":\"The player may ignore the warning because waiting still seems safe.\"},\"contrast\":{\"assumption\":\"The warning is visible before the move-3 choice and the player can act on it.\",\"hold_fixed\":\"Six choices, one charge or wait each, start at zero, win at four or more charge, and all other rules.\",\"prediction\":\"More runs change the move-3 input and some reach four charge.\",\"rival_prediction\":\"Runs still wait at move 3 and lose, so the warning did not change the choice.\"},\"experiment\":{\"change\":\"Add the pre-move-3 warning to the same six-choice setup.\",\"observe\":\"Count runs that change the move-3 input and runs that end with at least four charge, using all runs as the denominator.\",\"reconsider\":\"If runs change move 3 but still cannot reach four charge, the warning is not enough and the threshold or timing needs review.\"},\"references\":[{\"key\":\"fixture\",\"connection\":\"Does the project note's move-3 win transfer to a warning shown before that choice?\"}],\"question\":null}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "eb673e8a83746374bd7d901c51d49fdf3ddd0da0ff3e44cf3f79c34198092cd0",
+        "requested_at": "2026-12-15T22:30:56.974017Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 393.373,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 799,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 384
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"threshold-4\",\"before_move\":3,\"contradicts_replay\":false}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "fd6b47a301a0fac4e403c93cbccc787899e0cf263ee175de83a7f53ee6ef7221",
+        "requested_at": "2026-12-15T22:30:57.385781Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 488.485,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 128
+        },
+        "content": "{\"goal\":\"save_run\",\"claim\":\"can_save\",\"receipt\":\"threshold-1\",\"before_move\":6,\"contradicts_replay\":false}"
+      }
+    },
+    {
+      "stage": "replay_timing",
+      "response": {
+        "input_sha256": "2fc7ef7548f02ae37daab48f10c792d0f5234e82115254dde149142b08bddbd0",
+        "requested_at": "2026-12-15T22:30:57.888722Z",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "ms": 375.163,
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 481,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 256
+        },
+        "content": "{\"goal\":\"explain\",\"claim\":\"explanation_only\",\"receipt\":\"threshold-1\",\"before_move\":null,\"contradicts_replay\":false}"
+      }
+    }
+  ]
+}

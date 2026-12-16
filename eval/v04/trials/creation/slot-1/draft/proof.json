@@ -1,0 +1,54 @@
+{
+  "digest": "4c46b167e8e6a37888491ed5db6c4ac5015eab58736557ce0d6826b00ebb1939",
+  "routes": {
+    "733": {
+      "states": 733,
+      "terminal": 486,
+      "won": 179,
+      "lost": 307,
+      "firstIrreversible": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 81,
+        "5": 111,
+        "6": 115
+      },
+      "decisiveStates": 108,
+      "costlyFastChoices": 5,
+      "upgradePositionsWithChangedEnding": 9,
+      "winningOpenings": [
+        61,
+        61,
+        57
+      ],
+      "win": "000002",
+      "loss": "000000"
+    },
+    "1991": {
+      "states": 733,
+      "terminal": 486,
+      "won": 173,
+      "lost": 313,
+      "firstIrreversible": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 90,
+        "5": 102,
+        "6": 121
+      },
+      "decisiveStates": 106,
+      "costlyFastChoices": 7,
+      "upgradePositionsWithChangedEnding": 9,
+      "winningOpenings": [
+        56,
+        59,
+        58
+      ],
+      "win": "000012",
+      "loss": "000000"
+    }
+  },
+  "build": "80b4e29f336ca4b896260d02c1bc04abe11bdfc0b20ec7ca9c52f98ddfecffc0"
+}

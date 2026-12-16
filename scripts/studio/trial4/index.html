@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#103b42">
+<title>Sky Post · FunAtlas</title>
+<style>/* styles */</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="identity">
+      <h1>
+        <svg viewBox="0 0 84 42" aria-hidden="true">
+          <path fill="currentColor" d="M0 6h23l3 6H7zm8 10h19l2 6H15zm9 10h14l2 6h-9zM84 6H61l-3 6h19zm-8 10H57l-2 6h14zm-9 10H53l-2 6h9z"/>
+          <rect x="21" y="5" width="42" height="32" rx="5" fill="var(--paper)" stroke="currentColor" stroke-width="4"/>
+          <path d="M22 9l20 15L62 9M23 33l13-13m25 13L48 20" fill="none" stroke-linejoin="round" stroke="currentColor" stroke-width="3.5"/>
+        </svg>
+        Sky Post
+      </h1>
+      <button id="studies" class="pair-only quiet" aria-haspopup="dialog">New designs</button>
+    </div>
+    <nav class="pair-only" aria-label="Switch between games">
+      <div class="tabs">
+        <button data-slot="0" aria-pressed="true">Test A</button>
+        <button data-slot="1" aria-pressed="false">Test B</button>
+      </div>
+      <button class="vote" id="vote" aria-haspopup="dialog">Vote &amp; reveal</button>
+    </nav>
+    <div class="tools">
+      <button id="restart" aria-label="Restart" title="Restart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 5v6h6M3 11a9 9 0 1 1 2 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <button id="help" title="How to play" aria-label="How to play" aria-pressed="false">?</button>
+    </div>
+  </div>
+</header>
+<main id="board">
+  <section class="vista" aria-label="Route to the post office">
+    <div class="sky">
+      <svg class="trail" preserveAspectRatio="none" viewBox="0 0 1000 300" aria-hidden="true">
+        <path d="M48 171C225 185 269 89 432 115S582 196 742 158"/>
+        <path d="M48 171C225 185 269 89 432 115S582 196 742 158"/>
+      </svg>
+      <div id="craft"><div class="ship"></div></div>
+      <div class="postage" id="delivery"><span class="pin" aria-hidden="true"></span><span id="toGo"></span></div>
+      <div id="last" hidden></div>
+    </div>
+    <div class="meters">
+      <div id="manifest">
+        <div class="stat route">
+          <div><span>Distance</span><strong><b id="km">0</b> / 22 km</strong></div>
+          <div class="track" aria-hidden="true"><div id="distance"></div></div>
+        </div>
+        <div class="stat fuel">
+          <div><span>Fuel</span><strong id="fuel">4</strong></div>
+          <div id="tank" aria-hidden="true"></div>
+        </div>
+        <div class="stat remaining">
+          <div><span>Flights left</span><strong id="left">5</strong></div>
+          <div id="flights" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="desk">
+    <div class="instruction" id="instruction">
+      <div class="guide" aria-hidden="true" hidden><i>1</i><i>2</i><i>3</i></div>
+      <div class="prompt" role="status" aria-live="polite">
+        <h2 id="headline"></h2>
+        <p id="tip"></p>
+      </div>
+      <div class="guide" hidden>
+        <button id="back" class="guide-button" aria-label="Previous tip">‹</button>
+        <button id="next" class="primary"></button>
+      </div>
+    </div>
+    <div class="hand" id="hand" aria-label="Flight cards"></div>
+    <div class="ticket" id="result" hidden>
+      <div class="seal" id="seal" aria-hidden="true"></div>
+      <span>SKY POST · FLIGHT RECEIPT</span>
+      <h2 id="outcome"></h2>
+      <p id="reason"></p>
+      <div class="ticket-actions">
+        <button id="repeat" class="outline">Fly again</button>
+        <button id="continue" class="primary pair-only"></button>
+      </div>
+    </div>
+    <div class="footline" id="footline"></div>
+  </section>
+</main>
+<dialog id="modal"></dialog>
+<script id="data" type="application/json">null</script>
+<!-- rule preview -->
+<script>/* controller */</script>
+</body>
+</html>

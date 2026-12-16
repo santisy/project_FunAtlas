@@ -1,0 +1,125 @@
+{
+  "panels_sha256": "b8841846ee0f047cd4add88553a3508f00a2174065cdde55ffec68c99c0d796c",
+  "cases": {
+    "commit": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "One costly reward becomes visible before paying. Fuel scarcity and hidden value predict different costly picks per matched fork. Existing fuel visibility is an assumption, unnecessary for the test."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Focus can show one reward at a time. Cheap-route persistence with stated scarcity would reverse this preview. Confirm the assumed cost display before implementation."
+      }
+    },
+    "mobile": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Visible prices fit the existing tiles. Per-choice delay and stated intent separate price confusion from commitment without changing the tap."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Labels preserve the input. Confusion and disregard differ in their predictions, but no intent or error criterion identifies a wrong spell. Timing alone cannot trigger the proposed reversal."
+      }
+    },
+    "skip": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "One threat preview leaves deck rules intact. Skips on offers that address the threat test uncertainty against deck size, with a stated alternative if skips persist."
+      },
+      "right": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "A skipped card has no scheduled draw. The reveal switches from after to before skipping and adds a second decision. The predictions address another timing, with no definite end to later acceptance."
+      }
+    },
+    "echo": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A timbre swap preserves timing and input. The non-first share across echo beats can rise or stay flat, and the latter changes the advice."
+      },
+      "right": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The cue starts before the fixed echo and is independently variable from timbre. First-prompt share on echo beats and a no-drop reversal still distinguish the two predictions."
+      }
+    },
+    "tandem": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A hand count can conceal card identities and choices. The locked-round match rate tests the scarcity account against deliberate matching, provided hand sizes vary."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Lock status need not disclose cards or impose order. Matched rounds over all eligible rounds can separate commitment timing from shared incentives, with a clear reason to drop the signal."
+      }
+    },
+    "garden": {
+      "left": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "One block is implementable, but forces zero fast choices on the measured mornings. Persistence is impossible there. Choices on other mornings cannot supply the planned reversal."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The added preharvest rule could use the seed itself. Uproots per eligible turn have a reversal, but the fast bed frees today anyway. Both motives could favor keeping that harvest."
+      }
+    }
+  }
+}

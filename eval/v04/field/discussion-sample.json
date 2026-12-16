@@ -1,0 +1,2399 @@
+{
+  "plan": "300a877d9fc5920d575525e8ba5b8c49a7dcd92a50e6db2b88e2d3c694e6f0fa",
+  "sources": "2e2bbc0ee9766c6317ee10bd41381bf47cc9aa0604e46e2950fae66d27b3e886",
+  "observations": "06bc2ceb00b02cdb598dffe3c7f3e1b9f28c04ee7c0559611c131060d367dbd0",
+  "items": [
+    {
+      "app": 1333910,
+      "genre": "puzzle",
+      "key": "g1333910-d4945deed900114-ed675ae25b",
+      "build": "unverified",
+      "source": "4945deed90011416cadae1314e2b5d0bd6ab8d039d29088b2e820659422e2da4",
+      "span": "ed675ae25bf36572cf7dd7a30d9d93ad844dfe6b452651198eb4a5cccdd70006",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 1333910,
+      "genre": "puzzle",
+      "key": "g1333910-dae8ddbd5ca31bd-fa61e17785",
+      "build": "unverified",
+      "source": "ae8ddbd5ca31bd5a0faa17cac53e2d1198f4ba9fd2ed4be097010eeaaaec0bb9",
+      "span": "fa61e1778517ee33abf293718a6ea79500a417aa0c778679f0e57aeff6937aec",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 1333910,
+      "genre": "puzzle",
+      "key": "g1333910-db86d90068cca0a-0155ea996e",
+      "build": "unverified",
+      "source": "b86d90068cca0ad4b5758facd64e8b8995fca7b014c614a93a14d0f8d03bb37b",
+      "span": "0155ea996e97c1202148bcf8993c5830ff79201cb2afad40f4bfcd297d87e263",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 1333910,
+      "genre": "puzzle",
+      "key": "g1333910-ddba024ee78acb9-7fcc469436",
+      "build": "unverified",
+      "source": "dba024ee78acb91a14e35f090eedae650191a3a77165bcb3b6f163b06b3fdb95",
+      "span": "7fcc4694365a817d6764f88a8cd6d8d88683f85bf430378ad403f5ab34d288a2",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 1333910,
+      "genre": "puzzle",
+      "key": "g1333910-de087286c9aa57a-e087286c9a",
+      "build": "unverified",
+      "source": "e087286c9aa57a70ca65b29c52754945260a74484d6033976bcc5de855a64b1c",
+      "span": "e087286c9aa57a70ca65b29c52754945260a74484d6033976bcc5de855a64b1c",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 1338330,
+      "genre": "management",
+      "key": "g1338330-d0152abade335a5-0152abade3",
+      "build": "unverified",
+      "source": "0152abade335a5fb7bb7e15440058d6d8c7754f4d23ad99596b3181cc4ba0e11",
+      "span": "0152abade335a5fb7bb7e15440058d6d8c7754f4d23ad99596b3181cc4ba0e11",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 1338330,
+      "genre": "management",
+      "key": "g1338330-dd6476fba39dd78-d6476fba39",
+      "build": "unverified",
+      "source": "d6476fba39dd78252870f38a24189d4e0707117dc8e10082330528f3f47db270",
+      "span": "d6476fba39dd78252870f38a24189d4e0707117dc8e10082330528f3f47db270",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 1338330,
+      "genre": "management",
+      "key": "g1338330-ddd194a86c28296-c2bd9dbac1",
+      "build": "unverified",
+      "source": "dd194a86c28296dbaee4fa8e649ce60e759f7d4bb6f7a28b393e071150ca6c37",
+      "span": "c2bd9dbac1356ae2e7d82f2ddb72ab5ecd108780b091ea90f2a83b56ebfdeae5",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 1338330,
+      "genre": "management",
+      "key": "g1338330-dee1e2f636d3c37-1838f91f06",
+      "build": "unverified",
+      "source": "ee1e2f636d3c37e38ddd0654a265ad7a1fe23dcdc000084af00bcd030ca76f40",
+      "span": "1838f91f0629bed2064fa6be30635f146bc5d1211b77046bb4f9be30ee624320",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 1629520,
+      "genre": "puzzle",
+      "key": "g1629520-d0fc0dbaa6ce865-0fc0dbaa6c",
+      "build": "demo_or_prototype",
+      "source": "0fc0dbaa6ce8659bee5fb4504b4310b6c2526aa8f2e9aa45110dd4781a374241",
+      "span": "0fc0dbaa6ce8659bee5fb4504b4310b6c2526aa8f2e9aa45110dd4781a374241",
+      "absent": []
+    },
+    {
+      "app": 1629520,
+      "genre": "puzzle",
+      "key": "g1629520-da84ce61794c4a0-b145a99a6f",
+      "build": "demo_or_prototype",
+      "source": "a84ce61794c4a0e7fff80026e873dacb3b7b567c63f6e406f37c92ef31295c6c",
+      "span": "b145a99a6f2c5964cd61211dbbcca6774e19304595acd5ef1612eb16a1ac4c91",
+      "absent": [
+        "condition",
+        "stance"
+      ]
+    },
+    {
+      "app": 1794680,
+      "genre": "arcade",
+      "key": "g1794680-d14376762ae1b51-adf1d35272",
+      "build": "demo_or_prototype",
+      "source": "14376762ae1b515938d946f249282e3b4bdfa6f5f58834f7c616ad609520d1cf",
+      "span": "adf1d35272d3a93b62effef5fafac552c069d9d8bf77925d06069492d5125bb8",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 1794680,
+      "genre": "arcade",
+      "key": "g1794680-d4cafc61ebed387-891cac987b",
+      "build": "demo_or_prototype",
+      "source": "4cafc61ebed38720ad7162d1534e2a1afd18f8709c5754646808807cd1e5f7b0",
+      "span": "891cac987b15f2340e2b1f7f24829bceaabed516c39897ca6f464c9e43980620",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 1794680,
+      "genre": "arcade",
+      "key": "g1794680-d712498c0bf4256-a0dd879c0d",
+      "build": "demo_or_prototype",
+      "source": "712498c0bf4256a0cdca6fcf01f2fd88f9b311c587e1b327ff6770a5a4d651a1",
+      "span": "a0dd879c0d46d33962f31993e4ea19446c2fd3089bd42eed9e1c0d600ef2f0bd",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 1794680,
+      "genre": "arcade",
+      "key": "g1794680-dadb78f9d969411-831ecc70d1",
+      "build": "demo_or_prototype",
+      "source": "adb78f9d969411858b3c312270df838ffd64aab14fbab4bf450aaa80c24c5987",
+      "span": "831ecc70d1f7caaa72d6fedfbe4abe69cbcbb7749f9419fded7f4049df38778f",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 1960270,
+      "genre": "idle",
+      "key": "g1960270-d0a7b5b46b6b292-cb0e86131b",
+      "build": "unverified",
+      "source": "0a7b5b46b6b2920371337174880f110a943701b8e1736df7113149550c147c87",
+      "span": "cb0e86131b3a57dcf547de31012ccd5b02eb1ae28a93abbb01838d71ca044e1a",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 1960270,
+      "genre": "idle",
+      "key": "g1960270-d71ce8672eaad00-f271c5412d",
+      "build": "unverified",
+      "source": "71ce8672eaad00285d9d90ed0dbde397ff6212ba99349ac06d79975cc86882c5",
+      "span": "f271c5412d5684c8b51b14521b047482e72f5314e7966603739e6601d1e1f43e",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 1960270,
+      "genre": "idle",
+      "key": "g1960270-da31689cb557ae8-2cd02883fe",
+      "build": "unverified",
+      "source": "a31689cb557ae83e2e4151889f094abe8019ddab41c1175dd8ea1cb90e96537a",
+      "span": "2cd02883fe3490ea8d88a3c718a16afc0f08c66710ef62a4e53467b6f59a695e",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2449040,
+      "genre": "arcade",
+      "key": "g2449040-d20b404f4746aa3-5cdb655846",
+      "build": "demo_or_prototype",
+      "source": "20b404f4746aa3c79ffded34b6214845dff666956eb85c3162ca5cf2a769830f",
+      "span": "5cdb65584640803f67d09917456068fb8b742db15c0621e70fcd92643f51436b",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d0454556148ddcd-ffef2494ee",
+      "build": "demo_or_prototype",
+      "source": "0454556148ddcd9b2d4c02e152efc4253d715a4474a6d8a09e3fc34b30aa9991",
+      "span": "ffef2494ee9c4f6b231f3a1fe05d59cfa472c25ec5ff3810112b8b179cc8e9f6",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d1f9a6d07489089-50a5f820bf",
+      "build": "demo_or_prototype",
+      "source": "1f9a6d074890899a72879f2d9a50dc2933dc2e96c9d62fe4336f541ec08d570d",
+      "span": "50a5f820bfb5000fcbc8c12c20af634b878cd33e2ccff6f0fc04bb3ed9a6fd8e",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d31a855084a1907-e8bdc8fbe0",
+      "build": "demo_or_prototype",
+      "source": "31a855084a190700c20bf4b7f0c27f68746e0ff48aea3d94b4adb7fc0b017a81",
+      "span": "e8bdc8fbe0a07bfc735750866c542d443e23cdeb96faf9f0bebb1b6b60abfe93",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d6a3367d6fc0c45-231350c72c",
+      "build": "demo_or_prototype",
+      "source": "6a3367d6fc0c453414cffa74179ef274351f725e7ca1e82eb8e97a2232e1b0e3",
+      "span": "231350c72cce88c2dd3aeb80e1a0ac775d2fb781faef9051a96d85471192b953",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d7ad87016d5da0a-7ad87016d5",
+      "build": "demo_or_prototype",
+      "source": "7ad87016d5da0a03f347cc9c1b50a51e9a9da3da276f796745297231359a0d89",
+      "span": "7ad87016d5da0a03f347cc9c1b50a51e9a9da3da276f796745297231359a0d89",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d8c11ad97b9a69a-3af4ee70ef",
+      "build": "demo_or_prototype",
+      "source": "8c11ad97b9a69a1c1fc09924058fd6c42689cd32a772637170cb315087c23a74",
+      "span": "3af4ee70efed6f388d755694867ab6939db039b92c44b2be5632b603f9531b8f",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d91033e6e492061-337ae60266",
+      "build": "demo_or_prototype",
+      "source": "91033e6e492061685ad9570d656290822f06d9c866013ca05466dcfbfe08d44a",
+      "span": "337ae602665bbac0f3d9aa0b8031d6a856e67ed0f22f2790187006948a9d2143",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d9235cb964ae374-d0a6625952",
+      "build": "demo_or_prototype",
+      "source": "9235cb964ae374e136dbda8ad81c87e09ae267f2685ade697f046fa7494241fb",
+      "span": "d0a6625952d210151a035a8b5bdf3b4f0841b1b3de3b90a5b00412f02f387bad",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-d96ffef8704f9f1-7cddc20f59",
+      "build": "demo_or_prototype",
+      "source": "96ffef8704f9f1a40150d0fbc64acce20921e681470e0fb038dd50b7f912971b",
+      "span": "7cddc20f598f7e0f9c8eef01f05565059345aadfcd65d187cd3fec7f90ca8e5d",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-dc34629ebbf37da-6b2415cddb",
+      "build": "demo_or_prototype",
+      "source": "c34629ebbf37dac4e5c37ee68802b50e5bf154ee8a53480579ed295ec25dc964",
+      "span": "6b2415cddb08ee6844ab283db58c45311faf18b312dff511a5b4f7f33b11502b",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-dc8e7c030e1b109-5601f59c96",
+      "build": "demo_or_prototype",
+      "source": "c8e7c030e1b1095fa1e3ff4a7349ac0a555c56528c9c862b5d443a2122b28356",
+      "span": "5601f59c9650106a57397e2eaadfcdc852949634cad300180664803dbedbdf58",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-ddb3b83182c48d4-144a28354a",
+      "build": "demo_or_prototype",
+      "source": "db3b83182c48d471e2ca779821214741f376429413ac452758897b6be631efa0",
+      "span": "144a28354a4fa1fc388eb3cfd85c77bb391d3559c42268eb74bec968492d260b",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-df19827c41efa1c-6b0b607ce0",
+      "build": "demo_or_prototype",
+      "source": "f19827c41efa1cf1f989fde90d1e053f083f86f4dab7f4a81d2bda36470959c8",
+      "span": "6b0b607ce0987266413bad07a14c672a6839525af6d5cc28da1492181b9231ff",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-df6bdfc18a7119a-f6bdfc18a7",
+      "build": "demo_or_prototype",
+      "source": "f6bdfc18a7119aadd47cb3d7bfb5b865558554fb2bd8dc12a66f6bcd0e5e8c1b",
+      "span": "f6bdfc18a7119aadd47cb3d7bfb5b865558554fb2bd8dc12a66f6bcd0e5e8c1b",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2471100,
+      "genre": "idle",
+      "key": "g2471100-dfa5ca24695fff3-ee6358d2cc",
+      "build": "demo_or_prototype",
+      "source": "fa5ca24695fff388629aea917b03e9c24737e880bd811ec6c8b4c1e87e00f886",
+      "span": "ee6358d2cc004055707b4dc19419e60691fe58e0e0fa3f6552cd7fdf82e7461f",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 2666840,
+      "genre": "puzzle",
+      "key": "g2666840-d087968ee40936b-087968ee40",
+      "build": "unverified",
+      "source": "087968ee40936bd0d5049fa817e788581d5a80436bcf7f3dbcae1884de589ab8",
+      "span": "087968ee40936bd0d5049fa817e788581d5a80436bcf7f3dbcae1884de589ab8",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 2905170,
+      "genre": "idle",
+      "key": "g2905170-d284af1f751cd45-10c0bfea67",
+      "build": "unverified",
+      "source": "284af1f751cd45ced5f93daeb1a3a1b0c02eab3c56d439c2b42e5047e18a5f8c",
+      "span": "10c0bfea67b0ec973b4142cf5b70cdf1049106714bcd4889ff1aa4a1a685ef44",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3196540,
+      "genre": "idle",
+      "key": "g3196540-d9a4c5809e816cb-3380aa3528",
+      "build": "unverified",
+      "source": "9a4c5809e816cbce9451d276ca3381924f61069951157fbb52201c2febe9bc9c",
+      "span": "3380aa3528d3421ba011a66351f4dfe08624f5fcc4ac02584d22cf57c97d867d",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3269180,
+      "genre": "idle",
+      "key": "g3269180-d43255e24cf1892-2a54bc23fb",
+      "build": "demo_or_prototype",
+      "source": "43255e24cf18928510bed108576f9afbd76f996de0daa481bb97c1ce14a33b88",
+      "span": "2a54bc23fba983fca42b5a37c45d26695760c3402b858e73a15db5d307a42362",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3269180,
+      "genre": "idle",
+      "key": "g3269180-d601dbfde8a3878-601dbfde8a",
+      "build": "demo_or_prototype",
+      "source": "601dbfde8a38780aa0d3c39f85d27eca70cdf750140b781eff73a25e28b771a7",
+      "span": "601dbfde8a38780aa0d3c39f85d27eca70cdf750140b781eff73a25e28b771a7",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3269180,
+      "genre": "idle",
+      "key": "g3269180-d90d414454202bf-90d4144542",
+      "build": "demo_or_prototype",
+      "source": "90d414454202bfd191e347c193e274b45f6c6502b46e2e9a87bcfe93cee714a8",
+      "span": "90d414454202bfd191e347c193e274b45f6c6502b46e2e9a87bcfe93cee714a8",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3269180,
+      "genre": "idle",
+      "key": "g3269180-db6a7a01eba2f79-b6a7a01eba",
+      "build": "demo_or_prototype",
+      "source": "b6a7a01eba2f7969766dda8c67e14515e7ea5aa2296b67038a529f3254b45ef9",
+      "span": "b6a7a01eba2f7969766dda8c67e14515e7ea5aa2296b67038a529f3254b45ef9",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3269180,
+      "genre": "idle",
+      "key": "g3269180-dd52950bb57ab8f-d52950bb57",
+      "build": "demo_or_prototype",
+      "source": "d52950bb57ab8fc34f31001a80d28eccb8951e65ba8defbf3b60ca932c055abf",
+      "span": "d52950bb57ab8fc34f31001a80d28eccb8951e65ba8defbf3b60ca932c055abf",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3343160,
+      "genre": "idle",
+      "key": "g3343160-d48eb8f3f1513c1-ca98a6656f",
+      "build": "unverified",
+      "source": "48eb8f3f1513c113fbd7f8feb6bf1e20c92d2bf22d4d16c26b7bef8ef126efc2",
+      "span": "ca98a6656fa9e9c23828a7fe3f8de5255318cc4abcf0162d13470769b9a26d77",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3343160,
+      "genre": "idle",
+      "key": "g3343160-def5fcf43b903e6-b37c94d856",
+      "build": "unverified",
+      "source": "ef5fcf43b903e661441fc3474530dbc76c415718a0d9c2a9b4c80941bc347c42",
+      "span": "b37c94d8566195a7035d4a9f84266394062fea7e7c417c0bec85de0b8b6fc34a",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 3364150,
+      "genre": "idle",
+      "key": "g3364150-d0de8a59f80b6b1-eb44846cbd",
+      "build": "unverified",
+      "source": "0de8a59f80b6b1371532aae00a72b133939d4760376aa59b18d47d4f777bc18f",
+      "span": "eb44846cbd0fdb518da1dcbb71e01747fe2e49ff0a9eda64654982b23be3b5e2",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3364150,
+      "genre": "idle",
+      "key": "g3364150-d98ac07cb740e59-f8a41ce9ad",
+      "build": "unverified",
+      "source": "98ac07cb740e59a95526a0efb642a9a3860f5906b22fc32af6fbf3b65f75a11a",
+      "span": "f8a41ce9ad1fa912468fd18591e519df72f9a09af8f0a3c8e82c708604adccd1",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3364150,
+      "genre": "idle",
+      "key": "g3364150-de8f6e9f6cba304-c860db022d",
+      "build": "unverified",
+      "source": "e8f6e9f6cba30470351b582c629ead6b8a2f44b089dbb8f1f8a300a5456f10a1",
+      "span": "c860db022dfd7f4e8d485afc26cb531245ef68c2915c435c6581034a82a8d6f3",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3372980,
+      "genre": "idle",
+      "key": "g3372980-d3550c5570868dc-9789e0dabf",
+      "build": "demo_or_prototype",
+      "source": "3550c5570868dca5a43288f8d379213e77e152d8915e010c1f150d7fa6d490a2",
+      "span": "9789e0dabffb104db055210f49702ec037491e36efa73725c18664aa98e41481",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3372980,
+      "genre": "idle",
+      "key": "g3372980-d42f0cf91327792-4036c59401",
+      "build": "demo_or_prototype",
+      "source": "42f0cf91327792fb5d7795ae6ce997f72100ad952192de71753a1fc4cceb4800",
+      "span": "4036c594011c4b0f28712924b9a846603a802559a1cdfd0118b8f28e0a71f32a",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3372980,
+      "genre": "idle",
+      "key": "g3372980-d7e3188263a14cc-996ae38291",
+      "build": "demo_or_prototype",
+      "source": "7e3188263a14ccbc43c54302ee3ef1c2d6fda0b90fd9727c9c3efe4a21ac8716",
+      "span": "996ae3829191e8fa5d3fdd727efb5936359fc14f63d5e8550976ccc2ce8b8689",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3372980,
+      "genre": "idle",
+      "key": "g3372980-dd5c8545ecabc64-d5c8545eca",
+      "build": "demo_or_prototype",
+      "source": "d5c8545ecabc64c88904aef970e8af15454796cdd37b19663b1143848d87314e",
+      "span": "d5c8545ecabc64c88904aef970e8af15454796cdd37b19663b1143848d87314e",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3372980,
+      "genre": "idle",
+      "key": "g3372980-ddfc4e17bd217b5-9b44e9f995",
+      "build": "demo_or_prototype",
+      "source": "dfc4e17bd217b586897d46c232c82210d50c4ad59bcd9cbd016fac648fdadb48",
+      "span": "9b44e9f995a419c367db5441a093c7321a8de398e59be94ff8f08d96350dd4e7",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3427090,
+      "genre": "idle",
+      "key": "g3427090-dffc53545ca9219-ffc8fb2b77",
+      "build": "demo_or_prototype",
+      "source": "ffc53545ca921945e516d8f28b9e0e3940660de7d176c4cc0fb7ca70ea9f4fa5",
+      "span": "ffc8fb2b77267a047c3a45c785f66d4457f5c28bc5fd2b09532356fae08aec9f",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3436030,
+      "genre": "idle",
+      "key": "g3436030-dc60edfc67b88b5-3dbedc56ce",
+      "build": "demo_or_prototype",
+      "source": "c60edfc67b88b524c492ba437c080e7cfe34007536fff91452936ae11db87c3c",
+      "span": "3dbedc56cee941881220c27607f8dd969dbaa7f2ff7c07f3a2d48e51f328d130",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3436030,
+      "genre": "idle",
+      "key": "g3436030-dd4503504e31474-a16a3fa90d",
+      "build": "demo_or_prototype",
+      "source": "d4503504e31474b27a91cb930bccada2e5cb4a5a902cba0603ef62355d2a30e8",
+      "span": "a16a3fa90d0a56eb0df4fb49c2b4e5d3115a8419164c839616c1f0b3f34d2944",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3503440,
+      "genre": "idle",
+      "key": "g3503440-d722f5973e78747-554e8220c6",
+      "build": "demo_or_prototype",
+      "source": "722f5973e78747b9eb889dfdfe15a92f9f1cf2059ad391ca28c68b0ed9c444b8",
+      "span": "554e8220c64aa2d2c800beed0e6bcd61b9733830ba4cb518820ec79c0811b3ff",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3503440,
+      "genre": "idle",
+      "key": "g3503440-d8869c2a639d7d3-c2866ce07b",
+      "build": "demo_or_prototype",
+      "source": "8869c2a639d7d384626f26f59ff7ce1b3ec176679b64b1965dc841e0c7343981",
+      "span": "c2866ce07baa32d8da415de0cbf0e043980f10a399579e1ec4926f730fd42843",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3694460,
+      "genre": "idle",
+      "key": "g3694460-d78fceffadef93b-415535496f",
+      "build": "demo_or_prototype",
+      "source": "78fceffadef93bafcbe2d83a43ddcb635939c9c01dc2ee7e941572e1e70acc47",
+      "span": "415535496ff45f80438aeac2c679506939a7a27da5ff44885ba043acdef4a5bd",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 3694480,
+      "genre": "idle",
+      "key": "g3694480-d0dbbb60745bca0-b70956d4b0",
+      "build": "demo_or_prototype",
+      "source": "0dbbb60745bca0bdb54b96213aecd48d74505322f6ab9f11575ea5506b03bb5e",
+      "span": "b70956d4b0a3c9a0a85b3a2f8519f4d96c82bf5fe20cde8dbca1204b674a5a4b",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3694480,
+      "genre": "idle",
+      "key": "g3694480-db572ebafd855e3-01ea74efb4",
+      "build": "demo_or_prototype",
+      "source": "b572ebafd855e391455fff83002b57c4142aeb7a2eb0f87bf10e1ca76d355c2c",
+      "span": "01ea74efb47725dfe842afc9eecd1a379c95768e44f1b79be2a0b5537ddb6bd9",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3946110,
+      "genre": "idle",
+      "key": "g3946110-d28eafa638f04a2-28eafa638f",
+      "build": "demo_or_prototype",
+      "source": "28eafa638f04a2efcd2f258a73125864d35f15217bdfa180e0a9eabbfad01aad",
+      "span": "28eafa638f04a2efcd2f258a73125864d35f15217bdfa180e0a9eabbfad01aad",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3946110,
+      "genre": "idle",
+      "key": "g3946110-d3a5edfd14b527b-713d90a9c9",
+      "build": "demo_or_prototype",
+      "source": "3a5edfd14b527b4863952e6ea3aeafbbdbf1f9d160c68cc84f7beb673d5ef2b8",
+      "span": "713d90a9c99e5aabb2b90e36f73ae370c78a4d4a6d4d0e5b28f4008b341bda5b",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3946110,
+      "genre": "idle",
+      "key": "g3946110-d640df157521cb3-44b6f135d7",
+      "build": "demo_or_prototype",
+      "source": "640df157521cb32a7f8f1b0919486204fbd5b4b844bd5d68f1fef6bcb8b79efb",
+      "span": "44b6f135d78f6cedae3e51675af8b7b0b6365419310ca6b9023f53e8da933c5f",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3950770,
+      "genre": "idle",
+      "key": "g3950770-dc9edffd297ab43-c9edffd297",
+      "build": "demo_or_prototype",
+      "source": "c9edffd297ab43641e2b9d68efab1e1577902e9f038d9e24ffca43fabcaf7bbb",
+      "span": "c9edffd297ab43641e2b9d68efab1e1577902e9f038d9e24ffca43fabcaf7bbb",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d0dc8f2a188ea1c-0dc8f2a188",
+      "build": "unverified",
+      "source": "0dc8f2a188ea1cd99c0e6ddb89c4a0a4ccb6696ee9d3298505ff96aff22f52cb",
+      "span": "0dc8f2a188ea1cd99c0e6ddb89c4a0a4ccb6696ee9d3298505ff96aff22f52cb",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d1169ebd0f08d12-1169ebd0f0",
+      "build": "unverified",
+      "source": "1169ebd0f08d128b72cdb7d8ffb517174192780ff0840ce93e52bc4efad33b42",
+      "span": "1169ebd0f08d128b72cdb7d8ffb517174192780ff0840ce93e52bc4efad33b42",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d2895c7cc59f2bc-8413f6f46e",
+      "build": "unverified",
+      "source": "2895c7cc59f2bcd926869f7901ab3bbd629a6d4b2ab7c7f694e5257524c48e6a",
+      "span": "8413f6f46e44c7d94fb36a4305877cba930508a0a9e5e30972532e819e8f90a7",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d2d8d5421e3c287-d4df8d69c9",
+      "build": "unverified",
+      "source": "2d8d5421e3c287b5b5544f79fec68f6b78144bc2d43db0f5010efc94b8e11b4f",
+      "span": "d4df8d69c9aa71b7e6af4a0071e78e8b239d8b3eb25e48191ecf307a25226f34",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d2e620175dea5e2-2e620175de",
+      "build": "unverified",
+      "source": "2e620175dea5e2b3d0b1aea09907c7e13d40eac1199b104202ae76505563550d",
+      "span": "2e620175dea5e2b3d0b1aea09907c7e13d40eac1199b104202ae76505563550d",
+      "absent": [
+        "response"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d30001e998c8d47-30001e998c",
+      "build": "unverified",
+      "source": "30001e998c8d4738550d86a57db1eb86eebb97ab49ea755dab567396d446aec9",
+      "span": "30001e998c8d4738550d86a57db1eb86eebb97ab49ea755dab567396d446aec9",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d3ecd4d82582772-a0a1d65d82",
+      "build": "unverified",
+      "source": "3ecd4d82582772a60b280ad9aa33f759d22d62c2137d8182a31884822117b592",
+      "span": "a0a1d65d82bfad1aaa717a86813f88edca9d3b74a4800d88c95d9df9227f585f",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d3f1ab142036331-3f1ab14203",
+      "build": "unverified",
+      "source": "3f1ab1420363311c54cb2949893e74ddbdde6fdbf98120933a9553539efcd86c",
+      "span": "3f1ab1420363311c54cb2949893e74ddbdde6fdbf98120933a9553539efcd86c",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d5aec397568daff-81306ce6b5",
+      "build": "unverified",
+      "source": "5aec397568daff44f266e0af03c68812f28f06710ad12191173990ff0a8e80b4",
+      "span": "81306ce6b54cbcc63c7471278f3997fab40bcf75d02b23b0fa4b3c90c11fb7fe",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d65fe4cc97d5015-65fe4cc97d",
+      "build": "unverified",
+      "source": "65fe4cc97d5015906778b43c620ee7e0cd487f65bfa1a3a6ec18c287fe1cdc36",
+      "span": "65fe4cc97d5015906778b43c620ee7e0cd487f65bfa1a3a6ec18c287fe1cdc36",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d7dc28bf93c4914-7dc28bf93c",
+      "build": "unverified",
+      "source": "7dc28bf93c49144e848c82de7de12408e0bea2f478fd77e019725653a4c226aa",
+      "span": "7dc28bf93c49144e848c82de7de12408e0bea2f478fd77e019725653a4c226aa",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d82386f176d5ea7-f87f411efd",
+      "build": "unverified",
+      "source": "82386f176d5ea72423684c62b9ad5d820ce92db30a7be3276d0818930eb22465",
+      "span": "f87f411efd2ae874ec61f97411fa6cb59e353a3d92bffe06b2d3e85aac891371",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d884da91507a434-884da91507",
+      "build": "unverified",
+      "source": "884da91507a43459cbbf5426f45d8001df09ea9498ba8cd6c84b61c821de084b",
+      "span": "884da91507a43459cbbf5426f45d8001df09ea9498ba8cd6c84b61c821de084b",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-d963f66269aab5d-dbeb59275a",
+      "build": "unverified",
+      "source": "963f66269aab5dbfa9b542daba45a80a69f05c60554d88b894d1f1fb36094667",
+      "span": "dbeb59275ab14fda8b109405e294b3e2ba19418d6ad333c0886bc68b3a57a949",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-db7d3483fb45e01-7edaabc352",
+      "build": "unverified",
+      "source": "b7d3483fb45e014e0da9e1cbb66bd25a9b3ba44fcaf5b930c90805c0d6b0c076",
+      "span": "7edaabc3523bda2dd59ab5bcddc095e6591fa90f294878518709b101168683cc",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-dcd8fafb3b66c63-cd8fafb3b6",
+      "build": "unverified",
+      "source": "cd8fafb3b66c63464fced60d83f4f4c41f0561509a8eac15690ec414e776b97a",
+      "span": "cd8fafb3b66c63464fced60d83f4f4c41f0561509a8eac15690ec414e776b97a",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 3993510,
+      "genre": "idle",
+      "key": "g3993510-de87be960e66d6b-e87be960e6",
+      "build": "unverified",
+      "source": "e87be960e66d6b444805cf3447c247fac295e8fe171524eac5bcc4f22c5f754c",
+      "span": "e87be960e66d6b444805cf3447c247fac295e8fe171524eac5bcc4f22c5f754c",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4021110,
+      "genre": "idle",
+      "key": "g4021110-d01c6a9d23c75a0-01c6a9d23c",
+      "build": "demo_or_prototype",
+      "source": "01c6a9d23c75a089099698cc2daecc20bb9769e8ffebc27c32f5e152b5bab644",
+      "span": "01c6a9d23c75a089099698cc2daecc20bb9769e8ffebc27c32f5e152b5bab644",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4021110,
+      "genre": "idle",
+      "key": "g4021110-d56494db41fb27b-58cc9ea3fe",
+      "build": "demo_or_prototype",
+      "source": "56494db41fb27b2b4c14d1a7f2853c3018325b652511526c71e4e3d47b28dde1",
+      "span": "58cc9ea3fe4e0633ceb87486a7b8276f12081191f7528341cd3bb6a7b050d581",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4021110,
+      "genre": "idle",
+      "key": "g4021110-d8f251ad6843e89-bb41206b4f",
+      "build": "demo_or_prototype",
+      "source": "8f251ad6843e89b4d48724cbb5c68e3dc18d39c121e7e16526bde642e53ca308",
+      "span": "bb41206b4f7dbcbe2a6af5a4e1477243e5c33171f416820e65979dfecbfef399",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-d35cee40dad528c-e25a090ee4",
+      "build": "demo_or_prototype",
+      "source": "35cee40dad528c977279a57cefa2d925d2c6ed250a47b217883b846c3a5737a0",
+      "span": "e25a090ee4f1251682be5a333b2d2f2cafa462baa39cd56b5559cd10590d8a1a",
+      "absent": [
+        "condition",
+        "stance"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-d3eaf1313cbae73-416cf52cd1",
+      "build": "demo_or_prototype",
+      "source": "3eaf1313cbae7338675244c626ace3191c83a6699b6984b143cba9b96f881714",
+      "span": "416cf52cd13be725d1528b24725bffc38708df209baa0492c24b33322d5fef84",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-d5bc42ce3de1a8d-5bc42ce3de",
+      "build": "demo_or_prototype",
+      "source": "5bc42ce3de1a8ddc53b1e1e5e9a3a7bf5f23bcc9429499a37ad701b245521ff1",
+      "span": "5bc42ce3de1a8ddc53b1e1e5e9a3a7bf5f23bcc9429499a37ad701b245521ff1",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-d6990f5a69a43df-6990f5a69a",
+      "build": "demo_or_prototype",
+      "source": "6990f5a69a43df2ef5243635bff9927dd0c00dbb87dffbeb651ce9fa8b84fb4d",
+      "span": "6990f5a69a43df2ef5243635bff9927dd0c00dbb87dffbeb651ce9fa8b84fb4d",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-d70ab05e2a1fd19-57748f036a",
+      "build": "demo_or_prototype",
+      "source": "70ab05e2a1fd19eb206b672ef34e7df2212dffe8451b07ecb8a3f38235043724",
+      "span": "57748f036aa8e88106e14a263d1677ea6c772140152ad240323d5d2b9adcf8b0",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-d923bd4084b94f7-66c994a5f7",
+      "build": "demo_or_prototype",
+      "source": "923bd4084b94f7268de1e231456112ab06861fb397a620e120b41eaf478d641f",
+      "span": "66c994a5f7f3abb547e2895d0b48114f0183e8e212337bb4789e647a7f7e8a5c",
+      "absent": [
+        "condition",
+        "stance"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-d95e98a1542af4c-4179b336f5",
+      "build": "demo_or_prototype",
+      "source": "95e98a1542af4ce0c67cf5fd217ea5bf5addd5a5d4cc119771cbb525a3160b10",
+      "span": "4179b336f52abc83275581022163e3032ff7dd2866106729eaceb51a76f0dd31",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-dde751f7561d97b-2faf08c17b",
+      "build": "demo_or_prototype",
+      "source": "de751f7561d97baaab334e080945e16e4efc06af551fb6a3c1ba9fd97353a3e7",
+      "span": "2faf08c17b2f9e469173dc2a857c9e918246609621beb7eae7337dc92e0804d1",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4078200,
+      "genre": "idle",
+      "key": "g4078200-ddf536526eca2f8-df536526ec",
+      "build": "demo_or_prototype",
+      "source": "df536526eca2f8ed5860b0e21357f81983484a9f87b4b349b971455dbf4c6c9d",
+      "span": "df536526eca2f8ed5860b0e21357f81983484a9f87b4b349b971455dbf4c6c9d",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4102010,
+      "genre": "idle",
+      "key": "g4102010-deb1df2543366ef-eb1df25433",
+      "build": "demo_or_prototype",
+      "source": "eb1df2543366efc1760b89d5624207a8d0726b3f256eeb5cb9ff1eb7e1ace92b",
+      "span": "eb1df2543366efc1760b89d5624207a8d0726b3f256eeb5cb9ff1eb7e1ace92b",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4135750,
+      "genre": "idle",
+      "key": "g4135750-d786ddaeab72e7b-786ddaeab7",
+      "build": "demo_or_prototype",
+      "source": "786ddaeab72e7bc0eb2d018b5a55c2b6f05f64b8ca41a714e357d23e3db38482",
+      "span": "786ddaeab72e7bc0eb2d018b5a55c2b6f05f64b8ca41a714e357d23e3db38482",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4135750,
+      "genre": "idle",
+      "key": "g4135750-d7b976779b56a6b-7b976779b5",
+      "build": "demo_or_prototype",
+      "source": "7b976779b56a6b84f775d0a4e2bbcf122627efdd42d1617e7c650d88bd5bf70d",
+      "span": "7b976779b56a6b84f775d0a4e2bbcf122627efdd42d1617e7c650d88bd5bf70d",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4135750,
+      "genre": "idle",
+      "key": "g4135750-da71ce50e7ae96d-bb369b1892",
+      "build": "demo_or_prototype",
+      "source": "a71ce50e7ae96d245204d65c76bcc04b1bca86e83625f0c3717a10419f6003ca",
+      "span": "bb369b1892b515449904dda56e7d4e8f5f18a9584213a634f8c3d2e69a46f098",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4139720,
+      "genre": "idle",
+      "key": "g4139720-d3203edd7883703-3203edd788",
+      "build": "unverified",
+      "source": "3203edd78837034b4596c15e997cc934f0a665c0dd89203274591328c341e7d1",
+      "span": "3203edd78837034b4596c15e997cc934f0a665c0dd89203274591328c341e7d1",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4139720,
+      "genre": "idle",
+      "key": "g4139720-d4437eec5590087-6770df38f3",
+      "build": "unverified",
+      "source": "4437eec5590087923ecbea84da03a3be9acaf308f9ab798195cfafb89ef0d225",
+      "span": "6770df38f35f5230c1ac999bc9d1061a327059334c1628887e0998a72325afd1",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4139720,
+      "genre": "idle",
+      "key": "g4139720-d8eb5ce2ffcbb82-8eb5ce2ffc",
+      "build": "unverified",
+      "source": "8eb5ce2ffcbb82026dd9a1a7dc9f4534eceb3a4a42954928829ab1ec433b80ae",
+      "span": "8eb5ce2ffcbb82026dd9a1a7dc9f4534eceb3a4a42954928829ab1ec433b80ae",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4139720,
+      "genre": "idle",
+      "key": "g4139720-dabb33958b440d8-abb33958b4",
+      "build": "unverified",
+      "source": "abb33958b440d8f943192ae2f95ea5574190b8f438bd039ab0b31f20033dd64e",
+      "span": "abb33958b440d8f943192ae2f95ea5574190b8f438bd039ab0b31f20033dd64e",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4139720,
+      "genre": "idle",
+      "key": "g4139720-dc501d145010d1b-f45da86677",
+      "build": "unverified",
+      "source": "c501d145010d1b6853baabc68bad81303962ed5caa69bc95ebae8623440d9519",
+      "span": "f45da86677aa38e8f7f5c6acd51a08654f615b1965b3334959536bd37b8f69f2",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4144990,
+      "genre": "idle",
+      "key": "g4144990-d8d4b3b7365c6f6-8d4b3b7365",
+      "build": "demo_or_prototype",
+      "source": "8d4b3b7365c6f6ea06021ceea17897aabc6a6e9870d81d44680d355de032d078",
+      "span": "8d4b3b7365c6f6ea06021ceea17897aabc6a6e9870d81d44680d355de032d078",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4144990,
+      "genre": "idle",
+      "key": "g4144990-dd5864c3d9dc8e7-d5864c3d9d",
+      "build": "demo_or_prototype",
+      "source": "d5864c3d9dc8e7b9e1fcefdc9426aa1fc56117d44306aab13f79b221f3a6e103",
+      "span": "d5864c3d9dc8e7b9e1fcefdc9426aa1fc56117d44306aab13f79b221f3a6e103",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4151830,
+      "genre": "puzzle",
+      "key": "g4151830-d5f0996e458f36b-fb2c1d0b31",
+      "build": "unverified",
+      "source": "5f0996e458f36bcb7528610d084524b8f724e7fdbb15e45f5181adf7f4e75e9a",
+      "span": "fb2c1d0b31fe0ea0eaceb68e8ab0c0bd28b7b63706433d36c1a4bb0fdd23aed5",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4151830,
+      "genre": "puzzle",
+      "key": "g4151830-d632b55b35347cf-632b55b353",
+      "build": "unverified",
+      "source": "632b55b35347cfc252ee0e7d1716aaedbb7c41fd8f8ba93207071d4967344dc4",
+      "span": "632b55b35347cfc252ee0e7d1716aaedbb7c41fd8f8ba93207071d4967344dc4",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4151830,
+      "genre": "puzzle",
+      "key": "g4151830-d6e35e6b7e75745-a04a0f8343",
+      "build": "unverified",
+      "source": "6e35e6b7e75745fa4c9cd52e4d0b423bb197d574455434620d16710281047ba2",
+      "span": "a04a0f8343c3634d71ccf17252591e29ede01bd3c525785a3b29d68e2b3571a0",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4151830,
+      "genre": "puzzle",
+      "key": "g4151830-d6f65feae089554-6f65feae08",
+      "build": "unverified",
+      "source": "6f65feae08955446b1c2967055872b5f524bc3872b84ad9aef804b727f99bf34",
+      "span": "6f65feae08955446b1c2967055872b5f524bc3872b84ad9aef804b727f99bf34",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4151830,
+      "genre": "puzzle",
+      "key": "g4151830-dae50edee240e34-e49a1d905f",
+      "build": "unverified",
+      "source": "ae50edee240e3486a8cb8fb4295bafaa43769c328ecb0edab942c0aa13694ea1",
+      "span": "e49a1d905fb509fc97693591a0e2e84846f6b88be8871dc14ff6ac3cf18a50dd",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4151830,
+      "genre": "puzzle",
+      "key": "g4151830-dbd892349f1b545-6154026a05",
+      "build": "unverified",
+      "source": "bd892349f1b5453c8ffb49ee1acf48d38f0b6d2c142c8a4f97b8ffb2f1bfc00f",
+      "span": "6154026a056bdec1c4a2c78f7341e6fff0c0277d88526745d731d6f7ebc04d93",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4151830,
+      "genre": "puzzle",
+      "key": "g4151830-ddd3c89c4016d17-1c34c95cc4",
+      "build": "unverified",
+      "source": "dd3c89c4016d17653a3e84945f60896285b409a821de0d78ca730fe2a6a4c605",
+      "span": "1c34c95cc4cc1518519299ef99d6b5493285a2f4b20a14bdfa540c2c89b8059f",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4151830,
+      "genre": "puzzle",
+      "key": "g4151830-df50fe835cd8258-f50fe835cd",
+      "build": "unverified",
+      "source": "f50fe835cd8258ad248f91978fdded93371b8ef824f664921cb224f29096af24",
+      "span": "f50fe835cd8258ad248f91978fdded93371b8ef824f664921cb224f29096af24",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4161970,
+      "genre": "idle",
+      "key": "g4161970-d55fe9ab9770ca2-55fe9ab977",
+      "build": "demo_or_prototype",
+      "source": "55fe9ab9770ca2220d1b30b1e4a956652516244a61b526234cfb88146e81989c",
+      "span": "55fe9ab9770ca2220d1b30b1e4a956652516244a61b526234cfb88146e81989c",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4161970,
+      "genre": "idle",
+      "key": "g4161970-d8686114c89829d-8686114c89",
+      "build": "demo_or_prototype",
+      "source": "8686114c89829d1ff380af4845f737c73e301daf007e0f613273e322be54ea65",
+      "span": "8686114c89829d1ff380af4845f737c73e301daf007e0f613273e322be54ea65",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4161970,
+      "genre": "idle",
+      "key": "g4161970-d8e4ee496069539-8e4ee49606",
+      "build": "demo_or_prototype",
+      "source": "8e4ee496069539ff9cb7cf85503817839b7cb8799384f01b0d269d739c2cdfd4",
+      "span": "8e4ee496069539ff9cb7cf85503817839b7cb8799384f01b0d269d739c2cdfd4",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4161970,
+      "genre": "idle",
+      "key": "g4161970-de9116dd9f46450-e9116dd9f4",
+      "build": "demo_or_prototype",
+      "source": "e9116dd9f46450cab195c1bd6bc99f77576e3ae5fe3e44e76311f755ff5baa0f",
+      "span": "e9116dd9f46450cab195c1bd6bc99f77576e3ae5fe3e44e76311f755ff5baa0f",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4193300,
+      "genre": "idle",
+      "key": "g4193300-d4245f89af284fb-278014da54",
+      "build": "demo_or_prototype",
+      "source": "4245f89af284fb8d1eec993f4871973aa34ff541ede0600e3c9db37d1078b4f2",
+      "span": "278014da549b9770bc7351749be81b5c43a69dcd3968cfb90a8bcf44d3395441",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4193300,
+      "genre": "idle",
+      "key": "g4193300-d70fba00456f3b2-70fba00456",
+      "build": "demo_or_prototype",
+      "source": "70fba00456f3b2984c46d0a757a2bf97086c03c4b9143c6139ed082bdd097efe",
+      "span": "70fba00456f3b2984c46d0a757a2bf97086c03c4b9143c6139ed082bdd097efe",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4218520,
+      "genre": "idle",
+      "key": "g4218520-d93fab54259c8d7-3816ff4124",
+      "build": "unverified",
+      "source": "93fab54259c8d7897231e3aac1b55b326c273d6c9f7c5d1ae63ef95d79754443",
+      "span": "3816ff4124070c31a357a17a5f4f080b64c619026eb5aefa3ea8afb6249df587",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4218520,
+      "genre": "idle",
+      "key": "g4218520-dac08cdbe609f81-ac08cdbe60",
+      "build": "unverified",
+      "source": "ac08cdbe609f81cdfca319505ca5241d2288c23c773217ee88cf875ca5d77bdc",
+      "span": "ac08cdbe609f81cdfca319505ca5241d2288c23c773217ee88cf875ca5d77bdc",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4218520,
+      "genre": "idle",
+      "key": "g4218520-def79b58118daaf-0050bf37a5",
+      "build": "unverified",
+      "source": "ef79b58118daaf2491c7fa8b8a9d1e24441be8aadebd2857125542fd13529c53",
+      "span": "0050bf37a55cd10f5ebe4525d636356167a05057586a11aab5db4d08246b4f69",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4218520,
+      "genre": "idle",
+      "key": "g4218520-df114715c1698a8-bef823053d",
+      "build": "unverified",
+      "source": "f114715c1698a8639dfdb45c4f20d1ee05418362457b6c12efa2fc0474ff9e53",
+      "span": "bef823053d1585c7081f8eb9b3ab16faaca29b206dd69a8992ebbcd062bada4f",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4224490,
+      "genre": "idle",
+      "key": "g4224490-d3b63b1d4ce1279-7bff0abd87",
+      "build": "demo_or_prototype",
+      "source": "3b63b1d4ce127992a74993084ab84b6092d4a44c7bceafeef78bdd01a183791d",
+      "span": "7bff0abd877830f7bf08d4f18b82cb0b2a883baf1c3289d922feb153017ca9f1",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4224490,
+      "genre": "idle",
+      "key": "g4224490-d47e20305d7b86d-47e20305d7",
+      "build": "demo_or_prototype",
+      "source": "47e20305d7b86d5619aac1a30b05664207ca583aa003af18ba9306b5c1efc2ff",
+      "span": "47e20305d7b86d5619aac1a30b05664207ca583aa003af18ba9306b5c1efc2ff",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4224490,
+      "genre": "idle",
+      "key": "g4224490-d9d2465dc4421ec-9d2465dc44",
+      "build": "demo_or_prototype",
+      "source": "9d2465dc4421ec5430602fae22793ecf3ef638367af90ab3bcdcc0d1a252be7b",
+      "span": "9d2465dc4421ec5430602fae22793ecf3ef638367af90ab3bcdcc0d1a252be7b",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4238740,
+      "genre": "idle",
+      "key": "g4238740-d1aeff217e20181-f9ada40266",
+      "build": "demo_or_prototype",
+      "source": "1aeff217e20181685455ab55544b0ac6cc37d5079fa2d2f27cf1ae26c056e15f",
+      "span": "f9ada40266b36436da6f8ad9ab93499e2b24672bb46833654aabdbe5037449c9",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4241840,
+      "genre": "idle",
+      "key": "g4241840-d98352028142d89-36f7ae1574",
+      "build": "demo_or_prototype",
+      "source": "98352028142d8991325e5b6b1d2af3ff316fadca4f4b9d1469ccce1c0539ba4b",
+      "span": "36f7ae1574b5c42610b3ecd436ac2752f0958cfb960c1907dae7ffc6e9f6b155",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4241840,
+      "genre": "idle",
+      "key": "g4241840-dc5a59462c89790-1853456a04",
+      "build": "demo_or_prototype",
+      "source": "c5a59462c897909912e4295aa6e5b9410e991a198d91d950c1bb06291aecf985",
+      "span": "1853456a04f66f84f62159e74669e4dd364efdad3c7ac04fa80d5f7113b3ee4c",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4244720,
+      "genre": "idle",
+      "key": "g4244720-d13248d3e2e9784-4f098a6610",
+      "build": "demo_or_prototype",
+      "source": "13248d3e2e978434d9ec1fcd3a3786787299971f7af8e597a67c5df4f34e6dd5",
+      "span": "4f098a66106b524b0e33563284a3a768c6f2ed9541031966ebc3385195460044",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4244720,
+      "genre": "idle",
+      "key": "g4244720-d2b99e489333c77-2f0b77a9d7",
+      "build": "demo_or_prototype",
+      "source": "2b99e489333c77089a72e29a5ed4cb3ccf18225287414a0b35427e2251830704",
+      "span": "2f0b77a9d7344cfd0e3887e93409a4091044cf5753b0ff2359920969a6aada46",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4244720,
+      "genre": "idle",
+      "key": "g4244720-d6ced91972d2097-779f655ab9",
+      "build": "demo_or_prototype",
+      "source": "6ced91972d209753896fb1c03298e12edabe64151043cdd772cb17d38e55f359",
+      "span": "779f655ab954cd0d560db018bdbe4e8f3614504c3db02f190d6f240c207f7561",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4244720,
+      "genre": "idle",
+      "key": "g4244720-d85f909122c9b69-0ccc7b55cf",
+      "build": "demo_or_prototype",
+      "source": "85f909122c9b69f6357302190873789df6ca7dae859fe8445cad80866b74fa8e",
+      "span": "0ccc7b55cf034a597deaf83e7c7982f3e0032121c234fc310a23076fac14b696",
+      "absent": [
+        "condition",
+        "stance"
+      ]
+    },
+    {
+      "app": 4244720,
+      "genre": "idle",
+      "key": "g4244720-dd51ccd373a3f3a-d51ccd373a",
+      "build": "demo_or_prototype",
+      "source": "d51ccd373a3f3abb74ae4a9e01077a6ffdfb1206314375107e69b4554d914ec7",
+      "span": "d51ccd373a3f3abb74ae4a9e01077a6ffdfb1206314375107e69b4554d914ec7",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4244720,
+      "genre": "idle",
+      "key": "g4244720-de3c78bc5d5f3ec-f4a766b0a6",
+      "build": "demo_or_prototype",
+      "source": "e3c78bc5d5f3ecff339dc8d34ed62cfa27f5bb1ecfa69996dc8d645b623e7d26",
+      "span": "f4a766b0a6a1732bb71a89226de5639af05ce5264bd879b0aec4824d41baa2bf",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4261870,
+      "genre": "idle",
+      "key": "g4261870-d1bf1cc568b3233-fd0eb0973e",
+      "build": "unverified",
+      "source": "1bf1cc568b3233ff77f58b6ce67106f51ea16ecaa7c0b60d3b47d4caf0b4f070",
+      "span": "fd0eb0973e695744db2864ed6c865564737ef3b52c0bacf06220b576fc8e40f7",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4275920,
+      "genre": "idle",
+      "key": "g4275920-d2ed543e5acacda-2ed543e5ac",
+      "build": "demo_or_prototype",
+      "source": "2ed543e5acacdaa75cd07fa00a42b8335396cb6e79ad68c392a0d83415d09267",
+      "span": "2ed543e5acacdaa75cd07fa00a42b8335396cb6e79ad68c392a0d83415d09267",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4289700,
+      "genre": "idle",
+      "key": "g4289700-d184e69606f1025-184e69606f",
+      "build": "unverified",
+      "source": "184e69606f102568a70ccaa68e74978dd8bd05c6feedef0408431cea817339ba",
+      "span": "184e69606f102568a70ccaa68e74978dd8bd05c6feedef0408431cea817339ba",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4314260,
+      "genre": "idle",
+      "key": "g4314260-da544a16db40d0a-a544a16db4",
+      "build": "demo_or_prototype",
+      "source": "a544a16db40d0a7b79a9cc6992b6c1f96089a22eff6639f8493d30bb77dd2a5b",
+      "span": "a544a16db40d0a7b79a9cc6992b6c1f96089a22eff6639f8493d30bb77dd2a5b",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4314260,
+      "genre": "idle",
+      "key": "g4314260-de500a93e323917-e500a93e32",
+      "build": "demo_or_prototype",
+      "source": "e500a93e32391725f7b63d5f52c69de2f366a59427c343cb4789f5f7fb90baae",
+      "span": "e500a93e32391725f7b63d5f52c69de2f366a59427c343cb4789f5f7fb90baae",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4349140,
+      "genre": "idle",
+      "key": "g4349140-d01fa6d60d414c9-27293663f7",
+      "build": "unverified",
+      "source": "01fa6d60d414c9169ccfac0e0757a9c9f02d48e16f05e5f4abfca4b42a8afaf4",
+      "span": "27293663f78c94b4cf3d7f7106d9a9a0c711e50c032ac8c8f775e9cb5faacf8f",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4349140,
+      "genre": "idle",
+      "key": "g4349140-d05b886eea8556d-a8d946a740",
+      "build": "unverified",
+      "source": "05b886eea8556dd9692f5720bb1ad796da7129f57eb280c65dd997f60a54e6b2",
+      "span": "a8d946a740435b7d5b41af0902afaad2263f306013472f89d95388478c77cf38",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4349140,
+      "genre": "idle",
+      "key": "g4349140-d8042a30ed46663-8042a30ed4",
+      "build": "unverified",
+      "source": "8042a30ed466636b3073429063d3c1a81906c949847d5e07f6bd43ac05b2b046",
+      "span": "8042a30ed466636b3073429063d3c1a81906c949847d5e07f6bd43ac05b2b046",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4349140,
+      "genre": "idle",
+      "key": "g4349140-d820194fdfe835c-b9406669bc",
+      "build": "unverified",
+      "source": "820194fdfe835c08d0a4470ce1ab47e25ddf7dbe3f1b7049b066f9d6692bc0bc",
+      "span": "b9406669bcc144b62774f0ca58f05614262cf1cd86084a61d648cada92a9b526",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4349140,
+      "genre": "idle",
+      "key": "g4349140-d863f5fc4774836-49dbc44b9d",
+      "build": "unverified",
+      "source": "863f5fc4774836ac24f0ef1bbc494d5cea47f0922985d693cef062edeaeb4496",
+      "span": "49dbc44b9d7e44ea3e55cb0b0a94f8743130050ed9045877160cc893ff062618",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4350100,
+      "genre": "idle",
+      "key": "g4350100-d3c9526edb90b91-3c9526edb9",
+      "build": "demo_or_prototype",
+      "source": "3c9526edb90b91d838ee5d615b6bc9adbee3a4c744dd77c749948d3b0a645f7f",
+      "span": "3c9526edb90b91d838ee5d615b6bc9adbee3a4c744dd77c749948d3b0a645f7f",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4350100,
+      "genre": "idle",
+      "key": "g4350100-dbd980eb5fe4224-bd980eb5fe",
+      "build": "demo_or_prototype",
+      "source": "bd980eb5fe4224b029ebc074881df536b204c8b932e006bb0791eb8039bcf652",
+      "span": "bd980eb5fe4224b029ebc074881df536b204c8b932e006bb0791eb8039bcf652",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4356400,
+      "genre": "idle",
+      "key": "g4356400-dc44f31af9cf2a3-e6f1c03d9e",
+      "build": "demo_or_prototype",
+      "source": "c44f31af9cf2a373ae99d4fb95b0052d662abcfadf74d18a710bbad2be33924e",
+      "span": "e6f1c03d9ea32a54ab115ca33d182c78f69387608755f581587070cbd0a77a98",
+      "absent": []
+    },
+    {
+      "app": 4425980,
+      "genre": "idle",
+      "key": "g4425980-d711d2169960fff-4fc552ffc4",
+      "build": "demo_or_prototype",
+      "source": "711d2169960fff41d7cd38d38d4939d8a39cb56cf63f4ee95a1930987c8727e7",
+      "span": "4fc552ffc405a1a8376040cd36ad7888d801fcbc85ab339482ea0dca518bb181",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4457150,
+      "genre": "puzzle",
+      "key": "g4457150-d25edf263011c2e-25edf26301",
+      "build": "demo_or_prototype",
+      "source": "25edf263011c2e3973167eed61dec33dab256db49c7514cbc3f98201aa8a8c82",
+      "span": "25edf263011c2e3973167eed61dec33dab256db49c7514cbc3f98201aa8a8c82",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4457150,
+      "genre": "puzzle",
+      "key": "g4457150-dbbfb45a99bcc96-a37ea5741b",
+      "build": "demo_or_prototype",
+      "source": "bbfb45a99bcc96fc5d18281307073e2469b486744871b3ffdc67f9109ad4bf5f",
+      "span": "a37ea5741b39d7880192ceb15d20f80f979387414fce2f3cba581774aea06f8b",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4486870,
+      "genre": "idle",
+      "key": "g4486870-da4f220f02ab518-5b42f8e367",
+      "build": "unverified",
+      "source": "a4f220f02ab518c0d4e011aab33b434d605242fe509439b38e1de433504e0c7d",
+      "span": "5b42f8e367473cdc4dcafc38b0f1ae908bde2c77aa3778249cee358156947dfe",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4506000,
+      "genre": "idle",
+      "key": "g4506000-d70690b274e577b-70690b274e",
+      "build": "demo_or_prototype",
+      "source": "70690b274e577be74746ca2678531a5cc05cfc18c43962a0d2bae4bfcf88b49f",
+      "span": "70690b274e577be74746ca2678531a5cc05cfc18c43962a0d2bae4bfcf88b49f",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4526450,
+      "genre": "idle",
+      "key": "g4526450-d1a77ac02f9881c-1a77ac02f9",
+      "build": "unverified",
+      "source": "1a77ac02f9881cdb70367c3e8b4ed3264890dd24d249909aaa451ce969c042b9",
+      "span": "1a77ac02f9881cdb70367c3e8b4ed3264890dd24d249909aaa451ce969c042b9",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4526450,
+      "genre": "idle",
+      "key": "g4526450-d852371a4739509-2895c43e49",
+      "build": "unverified",
+      "source": "852371a4739509fc31999fe499ed7117d7780de02b8f97016c884f3dcf245105",
+      "span": "2895c43e49a977eac32ad75840247dbe5620b81d4da1dd3fe1218345b71964ac",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4526450,
+      "genre": "idle",
+      "key": "g4526450-ddf21d7a23f4a9b-d251afc8b0",
+      "build": "unverified",
+      "source": "df21d7a23f4a9b4948f5f693b8630bb9330e1cb066920ad63ebf8f8113fd7b57",
+      "span": "d251afc8b0c875ea71ec384c3e33513f694d53665f3d432ddec18b2c0840cdb7",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4529120,
+      "genre": "idle",
+      "key": "g4529120-d478e15f799323f-bd08e96775",
+      "build": "demo_or_prototype",
+      "source": "478e15f799323f2762bacd6bc9c8f568fa26b8b733954cf3181fd3080ec0ec54",
+      "span": "bd08e96775668751f9911b4549f12539119f19561014d4009b9166926c08c4a5",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4539530,
+      "genre": "idle",
+      "key": "g4539530-d0c66b5ff0c0545-f72caec33d",
+      "build": "unverified",
+      "source": "0c66b5ff0c05452fadf0e52ccca88c51e527456a43324ff84866944a8dab5166",
+      "span": "f72caec33dfb08bef03671b0a6c998a1bedf0fcd312325a41853e27f67f7be00",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4539530,
+      "genre": "idle",
+      "key": "g4539530-d34f1cf40565d6b-4ccf61a96f",
+      "build": "unverified",
+      "source": "34f1cf40565d6bd3ab13f3eea9797e9c95fd1e1260b8a105a77f7201dfd86de9",
+      "span": "4ccf61a96f649a162dea1279c9a2eac21a6463ec9491a226e0c26b19ca4e93e6",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4539530,
+      "genre": "idle",
+      "key": "g4539530-d82e8655a874055-5342b9b8f4",
+      "build": "unverified",
+      "source": "82e8655a8740556badb2a56a2c1b85bc21a40ba806ecd7499d9a027d13fb5932",
+      "span": "5342b9b8f4e059d43653920c82ae0a12dc8dff4f0841930e69ff2f6affe2c3ff",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4539530,
+      "genre": "idle",
+      "key": "g4539530-d960bc6bb9299a1-ce2c949c14",
+      "build": "unverified",
+      "source": "960bc6bb9299a156684f2989b041e263a5f9ed2eeda411c786953da7f0ef25a7",
+      "span": "ce2c949c146a251e2cfacfaf9e5692da39acadfde01a0ffbf2e7c6cddfa75361",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4539530,
+      "genre": "idle",
+      "key": "g4539530-dddcf62af51109b-aec56991b3",
+      "build": "unverified",
+      "source": "ddcf62af51109bc9bf34df3815d5664946373ec454c3ee0c2488df2e8f918814",
+      "span": "aec56991b3be13eca98262728b7a344ecf9903df38c6e00707a65ae25ce63f31",
+      "absent": []
+    },
+    {
+      "app": 4541930,
+      "genre": "puzzle",
+      "key": "g4541930-d6b3fe9b8a3557a-5746fad7fc",
+      "build": "unverified",
+      "source": "6b3fe9b8a3557aec0be21e435b542d5eeb780a53a6d3b95bf2e761c1efad9dca",
+      "span": "5746fad7fc352783a02c08874b4e035bc669ea92d75642b4a4bd7cde03479139",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4570940,
+      "genre": "idle",
+      "key": "g4570940-d7b48e54bef249f-7b48e54bef",
+      "build": "demo_or_prototype",
+      "source": "7b48e54bef249f0e1a59365f2e65627cb6fceb607d61e6ae2177a3bc8b40b56b",
+      "span": "7b48e54bef249f0e1a59365f2e65627cb6fceb607d61e6ae2177a3bc8b40b56b",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4599710,
+      "genre": "idle",
+      "key": "g4599710-d0141a126e7d95a-534c1c5c7d",
+      "build": "demo_or_prototype",
+      "source": "0141a126e7d95a7da928d0f5e387e9165625c9dd332b118a31fc6521aa7cf60b",
+      "span": "534c1c5c7dc8f2dc268b8f63b2eca88e55669f8720e9e0e3b7adcc133b9ee0b3",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4599710,
+      "genre": "idle",
+      "key": "g4599710-d622de9d259c43c-fbfea22f36",
+      "build": "demo_or_prototype",
+      "source": "622de9d259c43c34cd026bf567f75a617744e4b2f164ed5e121745e00ec898a6",
+      "span": "fbfea22f36bd9e39b6a840b239ffb9e21e8766f66552b74af925884940bc8e54",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4599710,
+      "genre": "idle",
+      "key": "g4599710-ddcc5db1defa68a-7683a4211b",
+      "build": "demo_or_prototype",
+      "source": "dcc5db1defa68a86638825b447f5f242769f973915de3920417610c60eb812e1",
+      "span": "7683a4211bf284b7e9f192bcd02f8d03d268dbcc91ede9ec9c52612c14964fe0",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4599710,
+      "genre": "idle",
+      "key": "g4599710-dfd3762c62df55f-7e80de4e40",
+      "build": "demo_or_prototype",
+      "source": "fd3762c62df55f4906217533389421aa41018d6bd2f675932cc3a358b123c395",
+      "span": "7e80de4e4014c4b256b9bb4f1f1d0e7861df0d3d5ca17a20f1feb7bbeea6a94b",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4664470,
+      "genre": "idle",
+      "key": "g4664470-d7bff5e8b4103e0-1944e0b2fb",
+      "build": "demo_or_prototype",
+      "source": "7bff5e8b4103e0917c26ca03959eb8c11d188bb986b3dfd103ed1dc56cb595ef",
+      "span": "1944e0b2fba119faea015c57bc2bc8c8e399b9c16556095261a6b23d5a4134d7",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4664470,
+      "genre": "idle",
+      "key": "g4664470-dad273ad0c55f66-ad273ad0c5",
+      "build": "demo_or_prototype",
+      "source": "ad273ad0c55f666accaaa36ab4a72f3005923b37f293549613ff7eac4df5386e",
+      "span": "ad273ad0c55f666accaaa36ab4a72f3005923b37f293549613ff7eac4df5386e",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4694850,
+      "genre": "idle",
+      "key": "g4694850-da5a1a776c8afc4-a5a1a776c8",
+      "build": "unverified",
+      "source": "a5a1a776c8afc4631940fc869adff22ffd10fcf1b8e42b236c324c039fdbc3cc",
+      "span": "a5a1a776c8afc4631940fc869adff22ffd10fcf1b8e42b236c324c039fdbc3cc",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4694850,
+      "genre": "idle",
+      "key": "g4694850-dc2fd9c0d6bceff-c4c7fd8aec",
+      "build": "unverified",
+      "source": "c2fd9c0d6bceffbf16f0f272ff4cdb236e839d6390ec6989c943304909c03a86",
+      "span": "c4c7fd8aec250ddffb5cc75c7f489ed56307da3adcf1574e04517ea58dfc0a6f",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4699770,
+      "genre": "idle",
+      "key": "g4699770-d28eb89dd9ed3a4-28eb89dd9e",
+      "build": "demo_or_prototype",
+      "source": "28eb89dd9ed3a4e1e4aedc55cb6360daf391c73e985f3d515fbc517af47f830b",
+      "span": "28eb89dd9ed3a4e1e4aedc55cb6360daf391c73e985f3d515fbc517af47f830b",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4767130,
+      "genre": "idle",
+      "key": "g4767130-d1c2e554aba19ac-acf0cb5410",
+      "build": "demo_or_prototype",
+      "source": "1c2e554aba19ac85bc46aae8c3e15b43d0b0531c6322e18e47aac6cfa86af72b",
+      "span": "acf0cb5410df0679b564023eaddb0e552d128759c8fba3ca5849e21f071dd7a3",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4767130,
+      "genre": "idle",
+      "key": "g4767130-d7842de46c7fb8a-7842de46c7",
+      "build": "demo_or_prototype",
+      "source": "7842de46c7fb8a517e39f8f38ce34b6b90c02bb13f121851cbb207425b06f4df",
+      "span": "7842de46c7fb8a517e39f8f38ce34b6b90c02bb13f121851cbb207425b06f4df",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4767130,
+      "genre": "idle",
+      "key": "g4767130-d8736450bec6659-87f1fad7f9",
+      "build": "demo_or_prototype",
+      "source": "8736450bec665911cbd53ea7135ff9b787b1fd76cd49fdb5122727ff447fd56d",
+      "span": "87f1fad7f963cebe364343ff2f172dd55a4846bde1595d56e8fdabf0109dcd4b",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4833220,
+      "genre": "idle",
+      "key": "g4833220-d17cd2702317828-17cd270231",
+      "build": "unverified",
+      "source": "17cd270231782806e43655196a69a678e334ba430b08c46759e160af54ff8001",
+      "span": "17cd270231782806e43655196a69a678e334ba430b08c46759e160af54ff8001",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4833220,
+      "genre": "idle",
+      "key": "g4833220-d58748fb700df50-58748fb700",
+      "build": "unverified",
+      "source": "58748fb700df50641210cba45f9b2ce411da67cc9a9a4244b5b775628034c7f6",
+      "span": "58748fb700df50641210cba45f9b2ce411da67cc9a9a4244b5b775628034c7f6",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4833220,
+      "genre": "idle",
+      "key": "g4833220-d7a0781b35d2559-9526752f1f",
+      "build": "unverified",
+      "source": "7a0781b35d2559ec3617a8575e717a53ecc592500980f522ca356cad881c9f09",
+      "span": "9526752f1f969f342b62778d4858b0540c990e992b024f553010528137647e48",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 4863540,
+      "genre": "idle",
+      "key": "g4863540-df5fb815ef2eb7c-f5fb815ef2",
+      "build": "demo_or_prototype",
+      "source": "f5fb815ef2eb7c9981bb236d511b5644475e74ffa41fa232ed5b292c41d29144",
+      "span": "f5fb815ef2eb7c9981bb236d511b5644475e74ffa41fa232ed5b292c41d29144",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4880410,
+      "genre": "idle",
+      "key": "g4880410-d4b521abeae4f83-95b497a0c1",
+      "build": "demo_or_prototype",
+      "source": "4b521abeae4f835b1d10635f423b0760ef39d19b624cc90d737ab3d1a1737478",
+      "span": "95b497a0c1e38bb09bf16e52af59f9f802e91844eea522a83623a99aa27046eb",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 4880410,
+      "genre": "idle",
+      "key": "g4880410-d516c00d1ce2928-a004ae9019",
+      "build": "demo_or_prototype",
+      "source": "516c00d1ce29285d867c69790566c385884a4a5a2e719a42523cb67293a84ba1",
+      "span": "a004ae90197aaf5db1bdcf232eebed4c13f0cbfe9f3ca751e83d958503e94495",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4880410,
+      "genre": "idle",
+      "key": "g4880410-dfe5e4a76b4a010-d37b8d256f",
+      "build": "demo_or_prototype",
+      "source": "fe5e4a76b4a0103b210f6b4f90cd7b8e9ebc8df20de72cab29c8953e6080930d",
+      "span": "d37b8d256fe4472b64e85efc9e6882030f2a64609aa9b3b224e0c3b6020eacff",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 4948940,
+      "genre": "idle",
+      "key": "g4948940-d90861346b85077-0d2d8c2e9c",
+      "build": "unverified",
+      "source": "90861346b85077775679410ab37fc6fe66450371dbb622941a5134d36ec2458c",
+      "span": "0d2d8c2e9c14c456c291761e105679e466f88bc3c67f427b259ac954e7821bcd",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 498470,
+      "genre": "arcade",
+      "key": "g498470-d7c5cc145467781-31370ae357",
+      "build": "unverified",
+      "source": "7c5cc14546778146c163f19ff8bd3018e1a2aff6f2d5d31ef99243e541976bcb",
+      "span": "31370ae3577ffc22bad2df937e8d86bd6c23dabc0570a6ba48fd02d0fcceaf20",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 498470,
+      "genre": "arcade",
+      "key": "g498470-dfd2fd3a1c2249c-26047a4b4a",
+      "build": "unverified",
+      "source": "fd2fd3a1c2249cc528d0d11f69fc5bc11f43189ee9f89ad38db9b046e2067c83",
+      "span": "26047a4b4a6a04f6792ba2708d495bdcf96cc8a35073144a896d905ddf5b736c",
+      "absent": [
+        "condition",
+        "response"
+      ]
+    },
+    {
+      "app": 5007580,
+      "genre": "idle",
+      "key": "g5007580-d0664b153a7152a-9061dd2923",
+      "build": "demo_or_prototype",
+      "source": "0664b153a7152a60036cfb52060c8bae84505706e50ed72bbce0676eb857d925",
+      "span": "9061dd292302414c83ea08312b2df50c9a31b4c1113bb0836c551080eb1848af",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 5007580,
+      "genre": "idle",
+      "key": "g5007580-d1ca120d46f2b75-9ce7ed91f6",
+      "build": "demo_or_prototype",
+      "source": "1ca120d46f2b75bf79828fff93e620febd5084a2df650b17501b0a62fb4f6515",
+      "span": "9ce7ed91f6f102182eafa610bc9a3d8145a189feb5415ea652124c7e9131d872",
+      "absent": []
+    },
+    {
+      "app": 5007580,
+      "genre": "idle",
+      "key": "g5007580-d2ca1e2d4cb1240-f9701714b1",
+      "build": "demo_or_prototype",
+      "source": "2ca1e2d4cb1240a3b7410298744a1de0d06acb5c61ca262f2b5c415be10ae592",
+      "span": "f9701714b187cfbd1fba9d48987450de2b887cfa510b56400233b4be529a9dad",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 5007580,
+      "genre": "idle",
+      "key": "g5007580-d4df1dc461932d7-4df1dc4619",
+      "build": "demo_or_prototype",
+      "source": "4df1dc461932d7ded58aae036c7d5f27c4c86b0dae698bc52931d4a54ee1bf78",
+      "span": "4df1dc461932d7ded58aae036c7d5f27c4c86b0dae698bc52931d4a54ee1bf78",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 5102610,
+      "genre": "idle",
+      "key": "g5102610-d1959d964299df6-1959d96429",
+      "build": "unverified",
+      "source": "1959d964299df62b5315a157c02c0b07e2c35b2021da07143a6650e985cd6f57",
+      "span": "1959d964299df62b5315a157c02c0b07e2c35b2021da07143a6650e985cd6f57",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 5102610,
+      "genre": "idle",
+      "key": "g5102610-d4d7c1a6c468712-7d76e68a31",
+      "build": "unverified",
+      "source": "4d7c1a6c468712abbc6ba7342f03098160c138ab1c7c34359e4fecb3e680d806",
+      "span": "7d76e68a3174b983e8df51d9b3302eee32aa71680d9624219d91aec454ee16e9",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 5102610,
+      "genre": "idle",
+      "key": "g5102610-de19dea44f23a28-9f1dac1dda",
+      "build": "unverified",
+      "source": "e19dea44f23a283a3f429eef3557b78c009187d2522b3f3d39643332c33af6d6",
+      "span": "9f1dac1ddab27c616f8bb9103587bbaf8c84d582d90e3b1a68343847f3961bd3",
+      "absent": [
+        "condition"
+      ]
+    },
+    {
+      "app": 5292590,
+      "genre": "puzzle",
+      "key": "g5292590-d94a9d411a66117-61abc72d99",
+      "build": "unverified",
+      "source": "94a9d411a66117411a09caf2812c12de2691de09b9937db1d45f567f1172bb5a",
+      "span": "61abc72d997fff003a65d89699479b0f73de90718ce9c4c19abc276c4e81bc9e",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 5292590,
+      "genre": "puzzle",
+      "key": "g5292590-d958b9fcdfdccaa-48c091248f",
+      "build": "unverified",
+      "source": "958b9fcdfdccaa55b4b914b37b7ce4eb1538cecd21b415e39429b4fa93df313f",
+      "span": "48c091248f558fab4a37089f324eb81cc84adacaf3db2af96e88d877a52e7a1d",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    },
+    {
+      "app": 5292590,
+      "genre": "puzzle",
+      "key": "g5292590-dd87e500f3210dd-d87e500f32",
+      "build": "unverified",
+      "source": "d87e500f3210ddd1bd0d591c7ebaf5e82a1ac19452c919d922c2639b6754d6ce",
+      "span": "d87e500f3210ddd1bd0d591c7ebaf5e82a1ac19452c919d922c2639b6754d6ce",
+      "absent": [
+        "condition",
+        "response",
+        "stance"
+      ]
+    }
+  ]
+}

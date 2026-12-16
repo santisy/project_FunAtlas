@@ -1,0 +1,123 @@
+{
+  "source_seal_sha256": "dd2d7e1ac38fe8a4c95db602977bb5247c3c6848bdea16a250ef33e7b7342638",
+  "rules_sha256": "2ffdd5c72040ccf681ccafc5f7f0ad8c526ae20a999e97c79c6515b7c1f77602",
+  "verdicts_sha256": "5857534cbdf15d6fe1f71579b48065087974f65e60b7a76eb60cf4f95c412386",
+  "overall": {
+    "titles": 42,
+    "with_rules": 38,
+    "without_rules": [
+      330180,
+      1076200,
+      1202900,
+      1895460
+    ],
+    "titles_with_holds": 13,
+    "rules": 87,
+    "held": 14,
+    "passed": 73,
+    "failed_checks": {
+      "support": 2,
+      "scope": 10,
+      "utility": 2
+    }
+  },
+  "genres": {
+    "deckbuilder": {
+      "titles": 7,
+      "with_rules": 6,
+      "without_rules": [
+        1076200
+      ],
+      "titles_with_holds": 1,
+      "rules": 15,
+      "held": 1,
+      "passed": 14,
+      "failed_checks": {
+        "support": 1
+      }
+    },
+    "puzzle": {
+      "titles": 7,
+      "with_rules": 5,
+      "without_rules": [
+        1202900,
+        1895460
+      ],
+      "titles_with_holds": 5,
+      "rules": 14,
+      "held": 5,
+      "passed": 9,
+      "failed_checks": {
+        "scope": 4,
+        "support": 1
+      }
+    },
+    "management": {
+      "titles": 7,
+      "with_rules": 7,
+      "without_rules": [],
+      "titles_with_holds": 3,
+      "rules": 17,
+      "held": 4,
+      "passed": 13,
+      "failed_checks": {
+        "scope": 3,
+        "utility": 1
+      }
+    },
+    "idle": {
+      "titles": 7,
+      "with_rules": 7,
+      "without_rules": [],
+      "titles_with_holds": 2,
+      "rules": 21,
+      "held": 2,
+      "passed": 19,
+      "failed_checks": {
+        "scope": 2
+      }
+    },
+    "arcade": {
+      "titles": 7,
+      "with_rules": 6,
+      "without_rules": [
+        330180
+      ],
+      "titles_with_holds": 0,
+      "rules": 8,
+      "held": 0,
+      "passed": 8,
+      "failed_checks": {}
+    },
+    "tabletop": {
+      "titles": 7,
+      "with_rules": 7,
+      "without_rules": [],
+      "titles_with_holds": 2,
+      "rules": 12,
+      "held": 2,
+      "passed": 10,
+      "failed_checks": {
+        "scope": 1,
+        "utility": 1
+      }
+    }
+  },
+  "held": [
+    "fights-w1374682370-b37e085db5",
+    "g893850-w1390418956-275eb10c8e",
+    "g2923300-w1375336268-eed670fbeb",
+    "g7600-w1350430005-5d276efde4",
+    "g7600-w1350430005-19e3608613",
+    "g641320-w1369058829-848ca89291",
+    "g770810-w1379172036-362c66af68",
+    "g62100-w1371474059-7187fe0de3",
+    "g115110-w1386816447-464655ed65",
+    "g375820-w1357446809-903a2af720",
+    "g846470-w1388659319-946a2bdcd6",
+    "g1471960-w1378680120-cbac458e33",
+    "g319050-w1381495493-601705b6a0",
+    "g505640-w1361787928-127d954992"
+  ],
+  "role": "Independent assistant check of proposals before editorial decisions. No human labels."
+}

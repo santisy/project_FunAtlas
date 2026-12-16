@@ -94,7 +94,10 @@ async def bridge(settings, *, design=False, handoff=None):
             "FUNATLAS_CACHE": str(settings.cache),
             "FUNATLAS_DB": settings.dsn,
             "FUNATLAS_SCHEMA": settings.schema,
+            "FUNATLAS_EDITION": os.environ.get("FUNATLAS_EDITION", "v03"),
         }
+        if "FUNATLAS_DAILY_CNY" in os.environ:
+            environment["FUNATLAS_DAILY_CNY"] = os.environ["FUNATLAS_DAILY_CNY"]
     else:
         command = service_command(settings)
     if design and handoff is not None:

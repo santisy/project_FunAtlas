@@ -1,0 +1,108 @@
+[
+  {
+    "comparison": "creation",
+    "tool": "find_examples",
+    "arguments": {
+      "filters": {
+        "app": 920680,
+        "channel": "players",
+        "query": "bad card drafting losing a good run",
+        "limit": 4
+      }
+    },
+    "original": "failed",
+    "replay": "inspected",
+    "request": {
+      "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+      "keys": [
+        "g920680-r83adb57388d499-ed35edaf32",
+        "g920680-r72420deb69a3bc-2cee972dfb",
+        "g920680-r2b4c50493aae50-1722849bbf",
+        "g920680-r14147b1f45507b-1ffff408ab"
+      ]
+    },
+    "sources": [
+      "review",
+      "review",
+      "review",
+      "review"
+    ],
+    "response_sha256": "bedbb6f08f69835c8252e42ca5bd50bea97ac950d3992b5ce64c2c9efd6ceffb"
+  },
+  {
+    "comparison": "creation",
+    "tool": "find_examples",
+    "arguments": {
+      "filters": {
+        "app": 920680,
+        "channel": "players",
+        "query": "bad card drafting losing a good run",
+        "limit": 4
+      }
+    },
+    "original": "failed",
+    "replay": "inspected",
+    "request": {
+      "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+      "keys": [
+        "g920680-r83adb57388d499-ed35edaf32",
+        "g920680-r72420deb69a3bc-2cee972dfb",
+        "g920680-r2b4c50493aae50-1722849bbf",
+        "g920680-r14147b1f45507b-1ffff408ab"
+      ]
+    },
+    "sources": [
+      "review",
+      "review",
+      "review",
+      "review"
+    ],
+    "response_sha256": "bedbb6f08f69835c8252e42ca5bd50bea97ac950d3992b5ce64c2c9efd6ceffb"
+  },
+  {
+    "comparison": "revision",
+    "tool": "find_examples",
+    "arguments": {
+      "filters": {
+        "query": "card synergy planning ahead meaningful choices obvious best option",
+        "channel": "players",
+        "limit": 8
+      }
+    },
+    "original": "failed",
+    "replay": "inspected",
+    "request": {
+      "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+      "keys": [
+        "g3871550-r7225cae7014d64-7225cae701",
+        "g2644610-r62b7f23d84a70d-a686b2ad0c",
+        "g1725410-r4d94e9d80837d9-df5df65991",
+        "g3408020-rf882cf810834a7-14b4cefe01",
+        "diceomancer-r7f848cba8fe0db-790b592a93",
+        "g1071140-r256751109a791b-1218b7c04a",
+        "g2050590-r45a5bdc42a95cd-45dbd88c36",
+        "g2892060-re8de522f8a14ef-246d5bbe03"
+      ]
+    },
+    "sources": [
+      "review",
+      "review",
+      "review",
+      "review",
+      "review",
+      "review",
+      "review",
+      "review"
+    ],
+    "response_sha256": "ca35faa8a4a1ead5a3f125d54a6ab21db2f08fac6b3d14da1117851e1be625bf"
+  },
+  {
+    "comparison": "revision",
+    "tool": "inspect_evidence",
+    "arguments": {
+      "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd"
+    },
+    "original": "failed",
+    "replay": "keys required"
+  }
+]

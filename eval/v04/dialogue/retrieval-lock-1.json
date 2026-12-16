@@ -1,0 +1,30 @@
+{
+  "protocol": "funatlas-retrieval-1",
+  "primary": "Number of questions whose designated note appears among the first five candidates, scoped against legacy.",
+  "secondary": "Top one and ten hits, reciprocal rank through ten, paired changes, title and source diversity.",
+  "development": {
+    "eval/v02/evidence.tsv": "6b60fd3f25142c83912c28338e2372cfadc5cfd1a3bd1dc77b302b9e6fe6f7f5",
+    "eval/v02/dialogue.tsv": "c37f52120b91ca3e7036bad53b29c751cbfd6f892d56b4bb8d493b728483dae9",
+    "eval/diner/depth/transfer.tsv": "433c8c5e664e056db41e4035435147b5e2e71dc5218be9e8a65e9ba434cfdf74"
+  },
+  "files": {
+    "scripts/studio/v4_dialogue_retrieval.py": "60d5c51cb56767278dab8b689a7725626aab2c518a6eed76eb46739e5959441c",
+    "src/funatlas/studio/design_context.py": "54b7025b4f1c1143043b0907cee8a40d14d42bdd57ad17f9273efb93b26114d1",
+    "src/funatlas/studio/design_evidence.py": "536762600ba43787a407e81387382f46581ade1264755656dcf0aa5cf53d662d",
+    "src/funatlas/studio/design_search.py": "08485e0a14634e0edb65b6d5c822bb82a9a5783c8c387e549b2d4298b389a7d0",
+    "src/funatlas/studio/retrieval.py": "f8fac26ccee78eb20012c946876dc0482f219f19728fe1b465399628c0290030",
+    "src/funatlas/studio/names.py": "4533c04a6aa9781cbda2b59f0bbeb608bc703c5a7642765f02a13c46056ff963"
+  },
+  "components": {
+    "generate": "3b8f5304a245ec5d56d0c4da7c51f2fc9133c94f2399663190e948a789f37f76",
+    "encode": "45904d36235fd915ea8e32b31a8ef3781c0d29bf3496f5c6630fda3cb7bdc5d3",
+    "Request": "83a05f10ad9f376e0a73edc0cb5ae758aaa8e50bdbcbdf7195f8c99ac8d7ea5e",
+    "Plan": "dab1e00edcccb0f4f7a6cf21d25155b2c55b0cfc68fd9f749afb900da9ac3789",
+    "ResearchPlan": "341622ef64359179e2336fea17d6a12063ad3ae0615c6010de7ec7b737434440",
+    "planner_input": "9dbb743041af45eff61877c9dbbe2540f212caeac2661db8a5783ddcbc1f65ab",
+    "plan_turn": "b3743890ddf4630d6b81d2c5b9e23559e7d489df0739699bf7a14fd2a23014a2",
+    "research": "23d5585f91b679d8d8feb9502d1ad8b657e87fefc8f28fd21a11b9edfc348b84"
+  },
+  "planner": "69a340819ee4a840f32a90d12d21c708972f3632ee9323a176cc2803795a1585",
+  "repair": "a6b60446065c39c8ec501792b6334e6e53b1ccb8e8d9e8c1563486d4a6a5abeb"
+}

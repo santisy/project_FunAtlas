@@ -8,6 +8,18 @@ from pydantic import Field, StringConstraints, model_validator
 from ..steam import AppId
 from .sources import Digest, Key, Record, Span
 
+
+class Screening(Record):
+    """Compact lookup into the public ledgers for one released field observation."""
+
+    stage: Literal["steam", "supplement", "casual", "forum", "backfill"]
+    sample: str = Field(pattern=r"^(?:patch|discussion|(?:en|zh)-(?:recent-)?(?:up|down))$")
+    appraisal_disputed: bool = Field(strict=True)
+    appraisal_unsupported: bool = Field(strict=True)
+    final_request_sha256: Digest
+    assistant_checks: tuple[Key, ...]
+
+
 Description = Annotated[
     str,
     StringConstraints(
@@ -15,7 +27,7 @@ Description = Annotated[
     ),
 ]
 Topics = Annotated[list[Key], Field(min_length=1, max_length=5)]
-Position = Literal["change", "report", "reaction", "attribution"]
+Position = Literal["change", "report", "reaction", "attribution", "rule"]
 Role = Literal["choice", "trigger", "limit", "information", "exchange", "progress"]
 Phase = Literal[
     "start", "route", "input", "draw", "play", "resolve", "reward", "shop", "resume", "complete"
@@ -38,6 +50,40 @@ Operator = Literal[
 ]
 
 
+class Experience(Record):
+    """A paraphrased, source-local perspective. Stance refers to this mechanism only."""
+
+    mechanic: Description
+    condition: Description | None = None
+    response: Description | None = None
+    stance: Literal["positive", "negative", "mixed", "neutral", "unassessed"]
+    review: Literal["verified", "model-checked", "spot-checked"]
+
+
+class ViewLink(Record):
+    """An index entry, not a verdict about either player."""
+
+    mechanic: str = Field(
+        min_length=4, max_length=78, pattern=r"^[A-Za-z0-9][A-Za-z0-9 (),/'&+.-]*$"
+    )
+    positive: Key
+    negative: Key
+
+
+Relation = Literal["same_operation", "related_obstacle"]
+
+
+class ChangeLink(Record):
+    """Two independently dated observations of a shared operation or obstacle."""
+
+    mechanic: str = Field(
+        min_length=4, max_length=78, pattern=r"^[A-Za-z0-9][A-Za-z0-9 (),/'&+.-]*$"
+    )
+    review: Key
+    change: Key
+    relation: Relation
+
+
 class Note(Record):
     key: Key
     source: Key
@@ -48,9 +94,12 @@ class Note(Record):
     statement: Description
     limit: Description
     version: str | None = Field(default=None, min_length=1, max_length=80)
+    experience: Experience | None = None
 
     @model_validator(mode="after")
     def attribution(self) -> Self:
+        if self.experience is not None and self.kind in {"change", "rule"}:
+            raise ValueError("Only a player account can supply an experience")
         if (self.kind == "change") != (self.version is not None):
             raise ValueError("Only a dated change may assert a version")
         if not self.key.startswith(self.source + "-") or len(set(self.topics)) != len(self.topics):

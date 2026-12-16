@@ -1,0 +1,23 @@
+{
+  "files": {
+    "docs/v04/depth-answers-plan.md": "a196df0a99c5624164999e2f9788dff0ec744672117c71ab94449442bf5fce92",
+    "eval/v04/depth-round/questions.tsv": "f58b4b775b72111cbfffe7476c2ddb41bcba7b2ccac7daeb2f2c5a4dc221130f",
+    "scripts/studio/field/depth_questions.py": "e9929e53fe0e21578fdfeecc7a867630aa797d38f3283a3b4809ebd3994f3db8",
+    "scripts/studio/field/depth_answers.py": "d8cb11d53a19f4dee2bb3b65d8d1f19361300df99c316e5d321cbf5c8dd13709",
+    "scripts/studio/field/depth_answers_score.py": "ad6f505da9a02a1aeae0cb71730f576a9373078316e013a3e580430d43541fe5"
+  },
+  "datasets": [
+    "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+    "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd"
+  ],
+  "editions": [
+    "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "253945655a6f6df314ff19edb42e840772e259d247a82a8ce4e3912a9a946f24"
+  ],
+  "model": "deepseek-flash",
+  "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+  "encoder": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+  "inputs": "40a126c62f8eeb5941f93db26747a1ef8cf2dcf49db07038fd29c3bebf5528df",
+  "targets": "c2db0687035afcd8f8d425884ba3bc200813d41ff1acdbe9ae83486c2d838fc7",
+  "mask": "66e2cd13279ddcb4ae9b94b2563d1c610d0d25525486cf761567ded28b3834cb"
+}

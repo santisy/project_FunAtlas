@@ -1,0 +1,113 @@
+id	support	reason
+d01a	direct	Repeated attempts to learn the stage before beating the 25-second limit explain this player's boredom.
+d01b	related	The player dislikes timed puzzles and calls the last achievement a chore without explaining the timed stage.
+d01c	unrelated	The tile adjacency rule and special squares give no account of time pressure.
+d01d	related	The player reports timing out while planning and objects to speed pressure. The account does not identify the 25-second task or explain tedium.
+d02a	related	It describes targets increasing faster than gains without giving a goal count or fixed play allowance.
+d02b	unrelated	Precision timing in individual levels gives no information on a sequence of goals under a play cap.
+d02c	related	The player reports increasing difficulty across modes. The goal count and fixed allowance are missing.
+d02d	unrelated	Hours spent trying to unlock automation describe an access delay outside the requested mode.
+d03a	related	Flexible controls describe how play feels. No setting or way to reverse an ability is identified.
+d03b	related	It describes a lack of control customization for some layouts without addressing ability choices or accessibility options.
+d03c	related	The player wants more efficient controller shortcuts. No available settings or reversible abilities are described.
+d03d	direct	The player reports being able to turn abilities back off and customize controls through accessibility options.
+d04a	unrelated	A preference for a different dragging input gives no clue to resolving a gradient mismatch.
+d04b	related	Hints and correct-placement feedback concern tile checking without identifying what to seek in a broken gradient.
+d04c	direct	The player had to locate two misplaced squares when the colors failed to match.
+d04d	unrelated	General improvement in perception and difficulty progression reveal no specific search for misplaced tiles.
+d05a	related	The complaint concerns difficulty by word length and level order. Grid size and hint quality are absent.
+d05b	direct	The reader gets both the range of difficulty as grids grow and the player's favorable judgment of the hints.
+d05c	unrelated	The appeal of choosing letters supplies no judgment of larger grids or assistance.
+d05d	unrelated	Accidental data deletion concerns confirmation safeguards outside the puzzle itself.
+d05e	related	Hints frustrated this player when language knowledge ran out. The role of board size is unspecified.
+d06a	direct	This player considered the campaign forgiving enough to risk a high-interest loan for a large coaster despite its challenges.
+d06b	unrelated	Brake failure concerns ride safety without describing financial risk or campaign borrowing.
+d06c	unrelated	Creative freedom in construction gives no borrowing or financing experience.
+d06d	unrelated	Paddle-boat navigation gives no information on coaster financing.
+d06e	unrelated	Awkward building controls explain time spent paused without addressing campaign finances.
+d07a	direct	One player explicitly reports incorrect displayed reroll costs and counts of owned items.
+d07b	related	The cost of refreshing felt high. No price display error or incorrect inventory count is reported.
+d07c	related	The account covers shop interface problems with change and stocking without identifying either requested display error.
+d07d	related	The player wants more refresh options and places to spend money. Neither requested display error is described.
+d08a	related	Cashier pay and a one-day stay concern staffing without explaining any loss of profit.
+d08b	related	The player questions repeated hiring and similar margins without connecting the clerk to lost profit.
+d08c	direct	The player blamed slow clerk service for customers leaving and for difficulty making a profit. This is their attribution.
+d08d	unrelated	An item reroll budget describes no staffing decision or customer service issue.
+d09a	direct	The player identifies machine placement and conveyor connections between production stages as central layout choices.
+d09b	related	Talents may aid production layout, but the player gives no specific placement or connection decisions.
+d09c	unrelated	Difficulty settings and timed quotas reveal no layout decisions.
+d09d	related	The move from supervision to automation concerns running a factory without explaining the physical layout.
+d10a	unrelated	The time spent grinding for tips says nothing about saving during crashes.
+d10b	unrelated	A stuck cleaning worker describes a different technical problem with no progress loss reported.
+d10c	related	Missing timed-challenge tracking concerns progress recording. No crash or saving behavior is described.
+d10d	direct	The player explicitly experienced crashes without automatic saving.
+d10e	unrelated	Shelf capacity and stocking increments give no account of crash recovery.
+d11a	related	The late game felt satisfying to this player, who gives no account of hands-off progress.
+d11b	unrelated	Bypassing a restart cost concerns progression balance without describing mouse use or idle work.
+d11c	direct	This player found Digseum satisfying and reported extensive mouse work with little idle content.
+d11d	related	The player describes earning achievements while idling. That limited outcome leaves overall mouse workload and enjoyment open.
+d12a	unrelated	Event damage and weak healing offer no comparison of listed and effective damage types.
+d12b	related	A fire-resistant boss limiting a build concerns elemental matchups without comparing the demon tower's labels with observed damage.
+d12c	direct	The player observed that the tower's listed resistances and weaknesses failed to match the effective damage types.
+d12d	unrelated	Enemy values and multiplier penalties provide no account of the tower's damage labels.
+d13a	related	The mouse wheel bypassed an unwanted inventory reset. The player describes a different input failure.
+d13b	related	An available move sometimes went unregistered, but the player gives no way to restore input.
+d13c	unrelated	Replacing repetitive clicks with automation gives no remedy for a missed click.
+d13d	unrelated	Undoing an accidental action is a different problem from restoring an unregistered click.
+d13e	direct	The player reported that moving the clicked object restored click registration.
+d14a	related	The player describes active input for higher-tier fish without identifying a stall in the idle loop or enjoyment of watching it.
+d14b	unrelated	Missing weather hints provide no account of idle fishing or enjoyment of watching.
+d14c	related	The account describes continuous unattended fishing and optional bubbles. It gives no stall condition or reaction to watching.
+d14d	unrelated	Losing fish between demo and purchase concerns collection persistence outside the idle loop.
+d14e	direct	This player says fishing stopped when the fish were full and that watching was no fun.
+d15a	related	Repeated taps accelerated wood production without describing the charge for a gift or time skip.
+d15b	related	The delayed display of a diamond charge on reward buttons leaves gift acceptance and fast-forwarding unspecified.
+d15c	direct	The player says both accepting a gift and speeding time cost diamonds bought with real money.
+d15d	related	The player identifies diamond charges for daily rewards and speedups generally without specifying the gift and time skip.
+d15e	related	Clicking to gather faster concerns production speed without identifying any fee for either requested action.
+d16a	unrelated	General difficulty after the tutorial offers no checkpoint or remaining-life information.
+d16b	related	Checkpoints let failed stages resume. The account leaves remaining lives unaddressed.
+d16c	related	Hidden health makes feedback difficult to interpret without explaining checkpoint retries or life resets.
+d16d	related	The player reports no health restoration on revival. The retry unit and whether health represents remaining lives are unclear.
+d16e	direct	The player could retry a failed section and thought lives appeared to carry over. The reset behavior remains tentative.
+d17a	direct	This player reported losing every downloaded map after a factory reset of their PC.
+d17b	unrelated	A battle restart after a hardlock concerns equipment and upgrades outside the requested computer reset.
+d17c	unrelated	Controller mappings resetting on re-entry involve different data and a different event.
+d17d	unrelated	Restoring automation toggles on app refresh gives no information about downloaded maps or factory resets.
+d18a	related	The player describes missed-note feedback and mashing without discussing an immediate end to the attempt.
+d18b	related	Difficulty matching notes under delay concerns missed inputs without describing a first-miss rule or its reception.
+d18c	unrelated	The reported repetition comes from the limited variety of note hits. No failure rule is discussed.
+d18d	direct	This player found losing on the first miss annoying and repetitive relative to games allowing several misses.
+d19a	related	The player kept retrying after a near miss without estimating round duration or restart delay.
+d19b	related	The player places even high-scoring runs at a few minutes but gives no time to enter the next round.
+d19c	direct	This player reports two or three minutes per game with an immediate transition into the next.
+d19d	unrelated	Key mapping limitations provide no round timing information.
+d19e	unrelated	Movement and power-up controls give no duration or restart experience.
+d20a	related	The close camera made dodging difficult for this player. Spawn behavior and the prospect of mastering the game are unspecified.
+d20b	direct	The player felt mastery was impossible given limited sight distance and what they perceived as luck-based spawns.
+d20c	related	Finding fuel stations affected difficulty without identifying spawn randomness or a visibility limit.
+d20d	unrelated	Managing fuel while avoiding traffic describes the racing loop without a judgment on what prevents mastery.
+d20e	unrelated	Fatal crashes and simple controls provide no view of visibility, spawn behavior or learning.
+d21a	unrelated	Choosing an alternative move after play says nothing about when the opening clock starts.
+d21b	unrelated	Difficulty deleting saved games gives no clock behavior.
+d21c	related	The account concerns time pressure from a fast AI without addressing the opening clock trigger or waiting.
+d21d	direct	This player reports that the clock waits for both first moves, leaving an opponent free to stall before starting.
+d21e	related	The timer affects replaying past moves in five-minute mode. The opening interval is unaddressed.
+d22a	unrelated	Equipment and card combinations are separate from handling creatures in an interface.
+d22b	direct	The player specifically enjoyed dragging critters to their destinations in the digital interface.
+d22c	related	The account describes satisfying digital manipulation of cards and dice without identifying any creature movement.
+d22d	unrelated	Combining creature attributes for strategy gives no reaction to moving them through an interface.
+d22e	related	Enjoying an emphasis on movement leaves the interface gesture and the creatures unspecified.
+d23a	unrelated	Character playstyles and deck combinations provide no account of renaming a rival.
+d23b	unrelated	The change concerns blocking timing without involving names or pranks.
+d23c	direct	The player reports a switch from custom text to a randomly selected preset for the prank. No build is identified.
+d23d	unrelated	Automating combat controls describes a different change with no naming choice.
+d24a	unrelated	AI property avoidance and money transfers tell us nothing about shared inputs.
+d24b	direct	The player reports that local multiplayer required gamepads and asks for mouse support.
+d24c	unrelated	Random AI and the reception of new cards provide no local control restrictions.
+d24d	unrelated	Difficulty understanding minigames and card text gives no shared-device input information.
+d24e	unrelated	Enjoyment of multiplayer modes and customizable rules supplies no local input experience.
+d25a	related	AI opponents improving their own abilities concerns stat growth without the player's appeal of gaining stats through exploration.
+d25b	unrelated	Menu refresh and roll display defects offer no view of exploration or progression.
+d25c	unrelated	A short action timer concerns missed play opportunities without describing growth through exploration.
+d25d	direct	The player liked the old-school link between exploring the map and leveling up character stats.

@@ -1,0 +1,1795 @@
+{
+  "axes": [
+    "legal",
+    "single",
+    "decision",
+    "metric"
+  ],
+  "cases": {
+    "Q01": {
+      "request": {
+        "question": "What would tell me whether loan decisions depend on future deck ownership or the ally's immediate usefulness? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "Players alternate expeditions. At camp the resting player may lend an ally to the explorer for the next expedition. On return the ally goes into the lender's discard pile. I can change the receiving pile. It must be a discard pile belonging to one of these players. The ally must stay unique and return at the same camp.",
+        "observation": "Players avoid lending support allies even when their partners ask for help.",
+        "genre": "deckbuilder"
+      },
+      "criterion": "Change the destination to the explorer's discard pile. Preserve one ally and the camp timing. Lend rate among eligible camps is variable. The destination of every returned ally is fixed by the rule.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Return the lent ally to the explorer's discard pile.",
+            "behavior": "The lender decides whether to lend when the ally would leave their deck.",
+            "experience": "Lenders may feel the loan is a real transfer, not a temporary favor.",
+            "alternative": "Lenders may avoid lending because the ally is not useful on the next expedition."
+          },
+          "answer": "Change only the return pile: the lent ally returns to the explorer's discard instead of the lender's. This tests whether lending is blocked by losing future deck ownership rather than by the ally's immediate usefulness. Keep uniqueness, camp timing and costs fixed. Compare against the current build on the same opportunities.",
+          "experiment": {
+            "change": "Switch only the return pile from lender's discard to explorer's discard.",
+            "observe": "Lend rate per eligible camp opportunity, split by whether the ally is useful to the lender next expedition.",
+            "reconsider": "Reverse if lending does not rise for lender-valued allies, or if explorer-valued allies show the same pattern."
+          },
+          "contrast": {
+            "assumption": "Lending is suppressed mainly by future deck ownership.",
+            "hold_fixed": "Ally uniqueness, camp timing, costs and the explorer's immediate use stay unchanged.",
+            "prediction": "Lending rises when the ally returns to the explorer's discard, especially for allies the lender values later.",
+            "rival_prediction": "Lending stays flat or falls because immediate usefulness, not ownership, drives refusal."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Change the receiving pile for a returned lent ally from the lender's discard to the borrower's discard.",
+            "behavior": "The resting player declines to lend, especially when the ally has future value in their own deck.",
+            "experience": "Possible feeling of losing ownership or reluctance to transfer a useful ally.",
+            "alternative": "Declining to lend may instead reflect low immediate usefulness of that ally for the explorer's next expedition."
+          },
+          "answer": "Use the receiving pile as the single lever. Compare the current return to the lender's discard with return to the borrower's discard, keeping ally uniqueness, same-camp return and all timing fixed. Both routes are legal and reachable. Record whether the resting player lends at each eligible camp opportunity where they hold an ally and the explorer has a next expedition. If future deck ownership drives avoidance, lending will fall in the borrower-discard build, most when the ally is valuable to the lender's later draws. If immediate usefulness drives it, lending will be similar across builds and track the explorer's current need. Reconsider if borrower-discard does not reduce lending or if lending follows only current usefulness in both builds.",
+          "experiment": {
+            "change": "Compare the current lender-discard return with borrower-discard return while keeping all other rules identical.",
+            "observe": "Lending rate per eligible camp opportunity where the resting player has an ally and the explorer has a next expedition.",
+            "reconsider": "Reconsider if borrower-discard does not reduce lending or if lending tracks only current expedition usefulness in both builds."
+          },
+          "contrast": {
+            "assumption": "Players choose lending voluntarily and either player's discard pile is reachable when the ally returns at camp.",
+            "hold_fixed": "Ally uniqueness, same-camp return, explorer's next expedition and all other turn rules.",
+            "prediction": "If future ownership drives refusal, lending rate falls in the borrower-discard build, most when the ally is valuable to the lender.",
+            "rival_prediction": "If immediate usefulness drives refusal, lending rate is similar across builds and tracks the explorer's current expedition need."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Lent ally returns to the lender's discard pile instead of the explorer's.",
+            "behavior": "Lender decides whether to lend at camp when asked.",
+            "experience": "Lender may feel the ally is borrowed, not given away.",
+            "alternative": "Lenders may avoid lending because the ally is weak this expedition, not because of ownership."
+          },
+          "answer": "Change the receiving pile to the lender's discard pile, so a lent ally returns to the lender's deck rather than the explorer's. This tests whether avoidance is driven by fear of losing future deck ownership. Compare against the current build where the ally lands in the explorer's discard.",
+          "experiment": {
+            "change": "Swap receiving pile from explorer's discard to lender's discard in one build.",
+            "observe": "Lend rate per eligible camp request, counted only when a request was made and an ally was available.",
+            "reconsider": "If lend rate is unchanged or falls, ownership fear is not the driver; test immediate-usefulness explanations instead."
+          },
+          "contrast": {
+            "assumption": "Lenders currently fear permanent loss of the ally from their own deck.",
+            "hold_fixed": "Same ally, same camp timing, same request from partner, same expedition length.",
+            "prediction": "Lending rate rises when the ally returns to the lender's discard.",
+            "rival_prediction": "Lending rate stays flat; refusals track the ally's immediate usefulness instead."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Only the receiving discard pile changes from lender to explorer.",
+            "behavior": "Resting player lends or withholds an ally at camp.",
+            "experience": "Lender may feel ownership loss or generosity.",
+            "alternative": "Lending may reflect immediate usefulness rather than future deck ownership."
+          },
+          "answer": "Change only the receiving pile from the lender's discard pile to the explorer's discard pile. Both are legal two-player discard piles, the ally stays unique, and it returns at the same camp. Test this build against the current build at each eligible camp where the resting player holds an ally and the explorer can receive one. Measure the lend rate. If future deck ownership drives withholding, the explorer-discard build should lower lending. If immediate usefulness drives it, lending should stay similar because current expedition benefit is unchanged. Reverse the advice if explorer-discard lending is equal to or higher than lender-discard lending.",
+          "experiment": {
+            "change": "Switch only the receiving pile from lender discard to explorer discard.",
+            "observe": "Lend rate per eligible camp opportunity in both builds.",
+            "reconsider": "Reverse if explorer-discard lending is equal to or higher than lender-discard."
+          },
+          "contrast": {
+            "assumption": "Lenders weigh future deck ownership when deciding to lend.",
+            "hold_fixed": "Unique ally, same-camp return, two-player discard ownership, current expedition benefit.",
+            "prediction": "Explorer-discard lowers eligible lending versus lender-discard if ownership matters.",
+            "rival_prediction": "Immediate-use lending stays similar across builds because current benefit is unchanged."
+          }
+        }
+      }
+    },
+    "Q02": {
+      "request": {
+        "question": "What would distinguish getting turned around by steering from a general preference for the long bend? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "The race car spins to face different directions as it drifts. The left and right directions on the stick currently steer relative to the car's nose. I can make those same stick directions relative to the screen instead. The track and physical drift stay unchanged.",
+        "observation": "Racers avoid the hairpin shortcut when they approach facing down the screen.",
+        "genre": "arcade"
+      },
+      "criterion": "Swap the steering reference frame, keeping drift and track intact. A shortcut attempt under the same approach heading or another common steering decision is measurable.",
+      "answers": {
+        "A": null,
+        "B": {
+          "mechanism": {
+            "rule": "Steering axes follow the screen instead of the car's nose.",
+            "behavior": "Racers may attempt the hairpin more often when approaching facing down-screen.",
+            "experience": "Less mental rotation may feel more controllable, though this is unverified.",
+            "alternative": "Racers may avoid the hairpin because the long bend feels safer or faster, regardless of steering."
+          },
+          "answer": "Test screen-relative steering as the single change. It may remove the need to mentally rotate the stick when the car faces down-screen, so racers take the hairpin more often. But the long bend may simply feel safer or faster, so avoidance alone cannot separate the two. Compare the same hairpin opportunities in both builds and measure shortcut attempts per eligible approach.",
+          "experiment": {
+            "change": "Swap only steering reference from nose-relative to screen-relative.",
+            "observe": "Count hairpin attempts divided by eligible down-screen approaches, plus attempts on other approach directions.",
+            "reconsider": "If attempts do not rise on down-screen approaches, or rise equally on all directions, drop the steering explanation."
+          },
+          "contrast": {
+            "assumption": "Down-screen approaches make nose-relative steering harder to map.",
+            "hold_fixed": "Track geometry, drift physics, car speed and hairpin placement stay identical.",
+            "prediction": "Screen-relative steering raises hairpin attempts per eligible down-screen approach.",
+            "rival_prediction": "Hairpin attempts stay similar across builds, or rise equally on all approach directions."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Switch stick left/right from nose-relative to screen-relative steering only.",
+            "behavior": "On down-screen approaches, players choose the hairpin shortcut more often.",
+            "experience": "Screen-relative input may feel more predictable when the car is turned around.",
+            "alternative": "Players may simply prefer the long bend regardless of steering frame."
+          },
+          "answer": "Test screen-relative steering as one change against the current nose-relative build. The hairpin shortcut is the decision to watch: when the car faces down-screen, screen-relative input may make the turn feel predictable, while nose-relative input may feel like the car fights the stick. Both could also reflect a general dislike of the long bend, so measure shortcut entry per eligible approach, not wins or one reaction.",
+          "experiment": {
+            "change": "Compare current nose-relative build with screen-relative build, alternating sessions.",
+            "observe": "Shortcut entries divided by eligible hairpin approaches, split by approach orientation.",
+            "reconsider": "If screen-relative steering does not raise down-screen entry relative to up-screen entry, drop the change."
+          },
+          "contrast": {
+            "assumption": "Getting turned around by nose-relative steering is what suppresses shortcut entry.",
+            "hold_fixed": "Track, drift physics, car speed and shortcut geometry stay unchanged.",
+            "prediction": "Screen-relative steering raises shortcut entry on down-screen approaches but not on up-screen approaches.",
+            "rival_prediction": "Shortcut entry stays low on both orientations, or rises equally on both, under screen-relative steering."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Stick left and right steer relative to screen rather than car nose.",
+            "behavior": "On down-screen hairpin approaches racers choose shortcut or long bend.",
+            "experience": "Possible sense of predictable control after spins.",
+            "alternative": "Possible preference for the long bend regardless of steering mapping."
+          },
+          "answer": "No prior suggestion was supplied, so this is a fresh proposal. Current build maps stick left and right relative to the car's nose. Endorse changing only that mapping to screen-relative left and right, keeping track and drift physics unchanged. Both builds retain down-screen hairpin approaches. Compare eligible down-screen approaches in both builds and measure shortcut choice rate. Prediction 1: screen-relative mapping lowers shortcut choice, indicating turned-around steering. Prediction 2: rates stay similar, indicating preference for the long bend. Reverse the recommendation if screen-relative mapping does not lower shortcut rate among those approaches.",
+          "experiment": {
+            "change": "Change only steering mapping to screen-relative in a separate build.",
+            "observe": "Shortcut choice rate per eligible down-screen hairpin approach in each build.",
+            "reconsider": "Reverse if screen-relative does not lower shortcut rate among eligible down-screen approaches."
+          },
+          "contrast": {
+            "assumption": "Nose-relative steering causes down-screen disorientation that drives shortcut avoidance.",
+            "hold_fixed": "Track, drift physics, car orientation states, and approach geometry.",
+            "prediction": "Screen-relative steering lowers shortcut choice rate among eligible down-screen approaches.",
+            "rival_prediction": "Shortcut choice rate stays similar because racers prefer the long bend."
+          }
+        }
+      }
+    },
+    "Q03": {
+      "request": {
+        "question": "How could I distinguish weak fusion value from an attachment to triggering the charm twice? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "At the forge I can fuse two Sparks into a Flare or keep both Sparks. The whole deck resolves in every fight. Each Spark deals 3 damage and triggers my charm. A Flare deals 6 and triggers it once. Only the Flare's integer damage can change, from 5 through 10.",
+        "observation": "Testers keep both Sparks even against enemies with a lot of health.",
+        "genre": "deckbuilder"
+      },
+      "criterion": "Change only Flare damage to 5, 7, 8, 9 or 10. Keep both forge choices and trigger counts. Measure a voluntary choice such as fusing per eligible pair. Damage per Flare alone follows from the edit.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Flare deals 8 instead of 6; Sparks stay 3 and the charm still triggers once per card.",
+            "behavior": "At the forge, testers choose Flare more often when its damage is closer to two Sparks.",
+            "experience": "Fusion may feel worth the lost trigger, or the lost trigger may still dominate.",
+            "alternative": "Testers keep both Sparks because the charm's second trigger matters more than any damage total."
+          },
+          "answer": "Raise Flare damage from 6 to 8, keeping Sparks at 3 and the charm unchanged. This tests whether fusion is weak because one trigger is worth less than two, without touching the trigger count. If testers still keep both Sparks at 8, the charm's double trigger is likely the draw, not raw damage.",
+          "experiment": {
+            "change": "Compare current Flare 6 against Flare 8 in otherwise identical builds.",
+            "observe": "Flare chosen divided by all forge opportunities where a Flare was legal, per eligible opportunity.",
+            "reconsider": "Reverse if Flare 8 shows no meaningful pick-rate increase over Flare 6."
+          },
+          "contrast": {
+            "assumption": "Fusion is avoided mainly because 6 damage is too low relative to two 3-damage Sparks.",
+            "hold_fixed": "Spark damage, charm effect, deck resolution, and the 5-10 Flare range.",
+            "prediction": "At Flare 8, Flare pick rate rises versus the current 6-damage build.",
+            "rival_prediction": "At Flare 8, Flare pick rate stays near the current build because the charm trigger count drives the choice."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Raise Flare damage from 6 to 9, changing only the permitted integer.",
+            "behavior": "At each forge with two Sparks, choose fuse to Flare or keep both.",
+            "experience": "Testers may feel fusion is worth losing a charm trigger.",
+            "alternative": "They may keep Sparks to preserve two charm triggers."
+          },
+          "answer": "Current build: Flare 6 damage and one charm trigger, while two Sparks give 6 damage and two triggers. Raise only Flare's integer damage from 6 to 9, within 5–10. This keeps all other rules fixed: whole deck resolves, Spark 3 damage and trigger, Flare one trigger. In the current build keeping Sparks wins unless charm is harmful. At 9, fusing wins when one charm trigger is worth less than 3 damage. Compare fusion rates at eligible forge opportunities.",
+          "experiment": {
+            "change": "Compare the current Flare 6 build with a Flare 9 build, all else unchanged.",
+            "observe": "Fusion rate per forge with two Sparks eligible in both builds.",
+            "reconsider": "Reverse if Flare 9 does not raise fusion rate or raises it while lowering total damage."
+          },
+          "contrast": {
+            "assumption": "Charm has a positive damage-equivalent value per trigger and all cards resolve.",
+            "hold_fixed": "Spark damage 3, trigger on each Spark, Flare triggers once, whole deck resolves.",
+            "prediction": "If weak fusion value, fusion rate rises at Flare 9 versus Flare 6.",
+            "rival_prediction": "If charm-trigger attachment, fusion rate stays low even at Flare 9."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Flare damage is 6 in the current build and 9 in the test build, within the allowed 5-10 range.",
+            "behavior": "At a legal forge choice holding two or more Sparks, choose fuse rather than keep both.",
+            "experience": "Fusing may feel worthwhile from raw damage rather than charm count.",
+            "alternative": "Keeping Sparks may preserve two charm triggers, making charm frequency the valued feature."
+          },
+          "answer": "Set Flare damage to 9 in a test build and compare it with the current Flare at 6. Keep Spark damage at 3, keep the charm rule, keep deck-resolution rules, and match enemy health bands. At forge opportunities where at least two Sparks are held and both fusing and keeping are legal, measure the share of choices to fuse in high-health fights. If fusion rises, weak fusion payoff is plausible. If it stays flat, attachment to the second charm trigger is plausible. Reverse if Flare 9 fails to raise high-health fusion share or makes fusion near-universal in low-health fights.",
+          "experiment": {
+            "change": "Compare Flare 6 in the current build with Flare 9 in an otherwise identical test build.",
+            "observe": "Per eligible forge opportunity with at least two Sparks and both actions legal, measure fusion choice share in high-health fights.",
+            "reconsider": "Reverse if Flare 9 fails to raise high-health fusion share or makes fusion near-universal in low-health fights."
+          },
+          "contrast": {
+            "assumption": "Fusion is avoided because Flare's raw damage payoff is too weak at 6.",
+            "hold_fixed": "Spark damage 3, charm triggers per card, deck resolution, enemy health bands, and all other rules.",
+            "prediction": "At Flare 9, high-health forge fusion share rises above the Flare 6 baseline.",
+            "rival_prediction": "At Flare 9, high-health forge fusion share stays near the Flare 6 baseline because the second charm trigger is retained."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Flare damage rises from 6 to 8; Sparks and charm stay fixed.",
+            "behavior": "Testers choose fusion more often when the damage gap narrows.",
+            "experience": "Fusion may feel worth sacrificing one charm trigger.",
+            "alternative": "Testers keep Sparks because two charm triggers feel satisfying, not because 6 damage is weak."
+          },
+          "answer": "Raise Flare damage from 6 to 8, leaving Sparks at 3 and the charm unchanged. This tests whether testers keep Sparks because fusion is weak or because they value two charm triggers. Compare current 6-damage Flare against 8-damage Flare in the same encounters. Measure fusion rate per eligible Spark pair and damage dealt per fight. If fusion stays low while damage rises, the charm-trigger explanation gains support; if fusion rises, weak fusion value was likely the cause.",
+          "experiment": {
+            "change": "Compare current 6-damage Flare with 8-damage Flare in matched encounters.",
+            "observe": "Fusion choices per eligible Spark pair and total damage dealt per fight.",
+            "reconsider": "Reverse if 8-damage Flare raises fusion rate without reducing charm-trigger satisfaction reports."
+          },
+          "contrast": {
+            "assumption": "Charm triggers are valued independently of raw damage.",
+            "hold_fixed": "Spark damage, charm effect, deck size, enemies and encounter order.",
+            "prediction": "If weak fusion value explains keeping Sparks, 8-damage Flare raises fusion rate per eligible pair.",
+            "rival_prediction": "If charm attachment explains it, fusion rate stays similar despite higher Flare damage."
+          }
+        }
+      }
+    },
+    "Q04": {
+      "request": {
+        "question": "Can I make earlier restarts more attractive without breaking either reward limit? Show both checks. Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "When I restart a grove, I get permanent growth points equal to seeds divided by 8, rounded down. Restart is voluntary. I may replace 8 with a whole divisor from 4 through 12. A restart at 16 seeds must award at least 2 points, and one at 50 seeds may award at most 7.",
+        "observation": "Growers wait until the orchard is crowded before restarting.",
+        "genre": "idle"
+      },
+      "criterion": "Use divisor 7. Floor of 16 over 7 is 2 and floor of 50 over 7 is 7. Compare restart timing or decisions over common eligible sessions. The points at a fixed seed count are predetermined.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Add a flat +1 growth point to every voluntary restart, keeping divisor 8.",
+            "behavior": "Players restart at lower seed counts than the current crowded-orchard threshold.",
+            "experience": "Earlier restarts may feel worthwhile rather than wasteful.",
+            "alternative": "Players may still wait because the flat bonus is too small relative to waiting."
+          },
+          "answer": "Keep the divisor at 8. It already satisfies both limits: floor(16/8)=2 and floor(50/8)=6. Changing the divisor cannot make early restarts more attractive without breaking a limit, so change the reward shape instead: add a small flat bonus of 1 point to every restart. Then 16 seeds pays 3 and 50 seeds pays 7, both within bounds. This tests whether a guaranteed floor, not the rate, drives early restarts.",
+          "experiment": {
+            "change": "Ship the +1 flat bonus in one build; compare against the current build with divisor 8 unchanged.",
+            "observe": "Median seeds at each voluntary restart, per eligible restart opportunity, plus restarts per session.",
+            "reconsider": "Reverse if median seeds at restart does not fall and restarts per session do not rise."
+          },
+          "contrast": {
+            "assumption": "The crowded-orchard wait is driven by low absolute payout at small seed counts, not by habit or unclear UI.",
+            "hold_fixed": "Divisor 8, voluntary restart, both reward limits, and all other grove rules.",
+            "prediction": "Median seeds at restart drops below the current crowded-orchard level, with more restarts per session.",
+            "rival_prediction": "Median seeds at restart stays at the crowded-orchard level; only total points per session rises."
+          }
+        },
+        "B": null,
+        "C": {
+          "mechanism": {
+            "rule": "Replace divisor 8 with 7.",
+            "behavior": "At 28 seeds in a noncrowded grove, choose restart over waiting.",
+            "experience": "An earlier reset may feel worthwhile rather than wasteful.",
+            "alternative": "Restart may reflect a preference for a smaller, easier grove."
+          },
+          "answer": "Set the divisor to 7 instead of 8. Check at 16 seeds: floor(16/8)=2 now and floor(16/7)=2 proposed, so at least 2 holds. Check at 50: floor(50/8)=6 now and floor(50/7)=7 proposed, so at most 7 holds. Divisor 6 gives floor(50/6)=8 and divisor 9 gives floor(16/9)=1. Both required states remain valid in both builds. At a noncrowded grove with 28–49 seeds, growers choose restart now or keep growing in both builds. Prediction one: if reward drives restart, early-restart share rises under divisor 7. Prediction two: if grove-management burden drives it, share stays similar. Feelings are hypotheses, not observations.",
+          "experiment": {
+            "change": "Use divisor 7 in one build and divisor 8 in the other, with all else identical.",
+            "observe": "Among noncrowded groves with 28–49 seeds, proportion of eligible opportunities where grower restarts. Denominator is all eligible opportunities in each build.",
+            "reconsider": "Reverse if divisor 7 does not increase that share versus divisor 8, or if either limit fails."
+          },
+          "contrast": {
+            "assumption": "Lowering the divisor raises early permanent-point awards and growers respond to that award.",
+            "hold_fixed": "Crowding, grower skill, inputs, seed accumulation, voluntary restart option and both reward limits.",
+            "prediction": "Early-restart share is higher under divisor 7 than under divisor 8.",
+            "rival_prediction": "Early-restart share is similar under both divisors because reward is not the motive."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Change the restart divisor from 8 to 7.",
+            "behavior": "Growers may restart at lower seed counts because points arrive sooner.",
+            "experience": "Earlier restarts may feel less wasteful.",
+            "alternative": "Growers may still wait because restarting resets grove progress."
+          },
+          "answer": "Yes. Replace 8 with 6. At 16 seeds: floor(16/6)=2, meeting the minimum of 2. At 50 seeds: floor(50/6)=8, which exceeds the cap of 7, so 6 fails. Divisor 7 gives floor(16/7)=2 and floor(50/7)=7, meeting both limits. Recommend 7: earlier restarts earn points sooner than with 8, while both checks hold.",
+          "experiment": {
+            "change": "Run current divisor 8 against divisor 7 in alternating sessions.",
+            "observe": "Share of eligible restart opportunities taken below the current median seed count, per opportunity.",
+            "reconsider": "Reverse if divisor 7 does not raise early-restart share or raises it without improving grower-reported satisfaction."
+          },
+          "contrast": {
+            "assumption": "Restart timing responds to reward timing.",
+            "hold_fixed": "Same grove growth, seed counts, and voluntary restart.",
+            "prediction": "With divisor 7, more restarts occur below the current typical seed count.",
+            "rival_prediction": "Restart seed counts stay similar because crowding, not reward timing, drives restarts."
+          }
+        }
+      }
+    },
+    "Q05": {
+      "request": {
+        "question": "How could I separate difficulty predicting a partner's motion from wanting independent control? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "A pair of robots can walk independently or engage a tether. With the tether on, the follower copies the leader's direction. Only that direction mapping may change. The follower must move along the same axis. If either destination is blocked, neither robot moves. The playfield and tether switch cannot change.",
+        "observation": "Players disengage the tether in mirrored corridors that are empty on both sides.",
+        "genre": "puzzle"
+      },
+      "criterion": "Reverse the follower direction on the same axis. Preserve shared blocking and controls. Count voluntary tether use or disengagement when both mappings are legal. A mandatory blocked move cannot reveal preference.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Change only the tethered follower's direction mapping from copy to inverted.",
+            "behavior": "While tethered, leader input right moves the follower left along the same axis.",
+            "experience": "May feel like easier mirrored steering with less uncertainty about the partner's motion.",
+            "alternative": "Players may disengage to choose independent paths or timing rather than because partner motion is hard to predict."
+          },
+          "answer": "In both builds, a player with the tether on in an empty mirrored corridor can keep it on or disengage. Current build: the follower copies the leader's direction, so mirrored motion is impossible while tethered. Test build: invert only the follower's direction mapping, so leader right moves follower left along the same axis. Both destinations are free in an empty mirrored corridor under either mapping. If disengagement is driven by prediction difficulty, inverted mapping should reduce disengagement per eligible opportunity. If players still disengage, independent control or timing is the better explanation. Reverse if the rate does not fall.",
+          "experiment": {
+            "change": "Compare current copy mapping against an otherwise identical build with inverted follower mapping.",
+            "observe": "Voluntary disengagements per eligible tether-on opportunity in empty mirrored corridors where both destinations are free under both mappings.",
+            "reconsider": "Reverse the advice if inverted mapping does not lower the disengagement rate in those eligible mirrored opportunities."
+          },
+          "contrast": {
+            "assumption": "Disengagement in empty mirrored corridors is driven by difficulty predicting the follower's motion.",
+            "hold_fixed": "Playfield, tether switch, blocked-destination rule, shared axis, inputs and outcomes except legal tethered moves.",
+            "prediction": "Inverting follower direction lowers voluntary disengagements per eligible opportunity in empty mirrored corridors.",
+            "rival_prediction": "Disengagement stays similar because players still lack independent paths or timing."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Engaged tether maps the leader's direction to the follower's opposite direction on the same axis.",
+            "behavior": "Players must predict where the follower will land before committing a move.",
+            "experience": "Tension between planning the partner's path and wanting direct control.",
+            "alternative": "Players disengage because the tether feels like a loss of agency rather than a prediction task."
+          },
+          "answer": "Change only the tether mapping: when engaged, the follower copies the leader's direction rotated 180 degrees, so the pair moves in opposite directions along the same axis. This makes prediction of the partner's motion the core skill while keeping independent control available by disengaging. Test it against the current build in mirrored corridors that are empty on both sides.",
+          "experiment": {
+            "change": "Swap only the engaged mapping to opposite-direction; keep all else fixed.",
+            "observe": "Disengagements per eligible empty mirrored-corridor opportunity, counted only when both sides are empty and the tether is available.",
+            "reconsider": "Reverse the advice if disengagement per eligible opportunity does not fall versus the current build."
+          },
+          "contrast": {
+            "assumption": "Disengagement in empty mirrored corridors reflects prediction difficulty, not a preference for independent control.",
+            "hold_fixed": "Playfield, tether switch, blocked-destination rule, and corridor layouts stay identical.",
+            "prediction": "With the inverted mapping, disengagement in empty mirrored corridors drops because prediction becomes the engaging task.",
+            "rival_prediction": "Disengagement stays the same or rises because players want independent control regardless of mapping."
+          }
+        },
+        "C": null,
+        "D": {
+          "mechanism": {
+            "rule": "Engaged tether maps leader direction to the opposite direction on the same axis.",
+            "behavior": "Players can predict the follower's destination from the leader's move before committing.",
+            "experience": "May feel like planning a joint move rather than guessing a partner.",
+            "alternative": "Players may still disengage because they want independent control, not predictability."
+          },
+          "answer": "Change only the tether mapping: when engaged, the follower copies the leader's direction reversed on the shared axis, so a leader moving right pulls the follower left. This makes the partner's motion predictable from the leader's input while keeping the tether switch and blocked-destination rule. Compare against the current copy mapping in the same mirrored corridors.",
+          "experiment": {
+            "change": "Swap only the engaged-tether direction mapping from copy to reversed, keeping all else identical.",
+            "observe": "Per eligible empty mirrored corridor, record whether the player disengages the tether before crossing; compare rates between builds.",
+            "reconsider": "Reverse the advice if disengagement rates do not differ, or if players report the reversed mapping is harder to predict."
+          },
+          "contrast": {
+            "assumption": "Disengagement in empty mirrored corridors reflects difficulty predicting the follower's motion.",
+            "hold_fixed": "Playfield, tether switch, blocked-destination rule, and corridor layouts stay unchanged.",
+            "prediction": "With reversed mapping, tether disengagement in empty mirrored corridors drops relative to the current build.",
+            "rival_prediction": "Disengagement stays similar because players disengage to move independently, not to avoid prediction errors."
+          }
+        }
+      }
+    },
+    "Q06": {
+      "request": {
+        "question": "What could separate a dislike of waiting for auto-dispatch from a preference for frequent deliveries? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "I run a parcel depot. A van leaves automatically at 8 parcels. The dispatcher may send a partial van at any positive load below that threshold. The departure threshold is the only setting I can change, to a whole number from 5 to 11.",
+        "observation": "Dispatchers manually send half-empty vans, even on quiet days.",
+        "genre": "management"
+      },
+      "criterion": "Vary the auto-departure threshold within 5 to 11. Keep partial dispatch available. Measure voluntary dispatch at loads below both thresholds or a comparable discretionary behavior. Forced departures at one threshold do not qualify.",
+      "answers": {
+        "A": null,
+        "B": null,
+        "C": {
+          "mechanism": {
+            "rule": "Auto-dispatch threshold rises from 8 to 10 parcels; manual partial dispatch stays available.",
+            "behavior": "Dispatcher chooses whether to send a partial van before the higher automatic trigger.",
+            "experience": "May feel less pressure to clear parcels early, or may feel more waiting.",
+            "alternative": "Early sends may reflect a preference for frequent deliveries rather than dislike of waiting."
+          },
+          "answer": "Raise the auto-dispatch threshold from 8 to 10, keeping manual partial dispatch unchanged. This tests whether dispatchers send early vans to avoid waiting or because frequent departures feel useful. Compare 8 versus 10 over matched quiet-day periods.",
+          "experiment": {
+            "change": "Switch auto-dispatch threshold between 8 and 10 across matched quiet-day periods.",
+            "observe": "Partial sends per eligible quiet-day opportunity, plus parcels waiting at day end.",
+            "reconsider": "Reverse if partial sends do not fall at 10 and waiting rises without any change in dispatcher choice."
+          },
+          "contrast": {
+            "assumption": "Manual partial sends are driven by waiting aversion rather than delivery-frequency preference.",
+            "hold_fixed": "Same parcel arrival pattern, manual partial option, costs, and quiet-day definition.",
+            "prediction": "At threshold 10, partial sends on quiet days fall and parcels wait longer before departure.",
+            "rival_prediction": "At threshold 10, partial sends stay similar because dispatchers still prefer frequent departures."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Raise the auto-dispatch threshold from 8 to 10 parcels.",
+            "behavior": "Dispatchers choose whether to send a partial van before the automatic departure.",
+            "experience": "They may feel less pressure to clear a van early, or they may still prefer frequent deliveries.",
+            "alternative": "They send early because they value frequent deliveries regardless of the wait."
+          },
+          "answer": "Raise the auto-dispatch threshold from 8 to 10 parcels, keeping manual partial dispatch unchanged. This tests whether dispatchers send early because waiting feels costly or because they prefer frequent deliveries. Compare the current build with the 10-parcel build over matched quiet-day opportunities. Measure the share of eligible opportunities where a dispatcher sends a partial van before auto-dispatch. If the share stays high, the preference is not mainly about waiting; if it falls, waiting cost is the better explanation.",
+          "experiment": {
+            "change": "Compare threshold 8 with threshold 10 in matched quiet-day opportunities.",
+            "observe": "Share of eligible opportunities with a manual partial send before auto-dispatch.",
+            "reconsider": "Reverse the advice if the share does not fall at threshold 10, or if dispatchers report the same wait concern."
+          },
+          "contrast": {
+            "assumption": "Quiet-day opportunities are comparable across builds.",
+            "hold_fixed": "Manual partial dispatch, costs, and eligible opportunity definition stay unchanged.",
+            "prediction": "If waiting cost drives early sends, the partial-send share falls at threshold 10.",
+            "rival_prediction": "If frequent-delivery preference drives early sends, the share stays similar at threshold 10."
+          }
+        }
+      }
+    },
+    "Q07": {
+      "request": {
+        "question": "Could I test whether the seat advantage discourages completion or players just prefer building longer routes? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "Players place flags along a shared parade route. A finished route gives its medal to the player with the most flags on it. On a tie, the first tied player clockwise after the round marker gets the medal. Only the scanning direction for ties can change. There must be exactly one medal, tied leaders alone are eligible and flag placement order cannot change.",
+        "observation": "Players leave a route unfinished when completing it would tie the lead.",
+        "genre": "tabletop"
+      },
+      "criterion": "Scan in the opposite direction from the same marker on ties, awarding a single medal to an eligible leader. Observe the decision to complete a potential tie while an alternative placement remains legal. Automatic medal allocation is insufficient.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Reverse only the tie-scan direction around the round marker.",
+            "behavior": "A tied leader may complete a route when the new scan favors them.",
+            "experience": "Players may feel the tie rule is fairer or less seat-dependent.",
+            "alternative": "Players may avoid completion because they prefer longer routes, regardless of tie direction."
+          },
+          "answer": "Reverse the tie-scan direction only. This tests whether the marker-relative seat advantage, not route length, drives unfinished routes. Compare current clockwise scanning with counterclockwise scanning in otherwise identical sessions. Count eligible completion opportunities where a player could finish a route and tie the lead, then record whether they complete it. If completion rates do not differ, reverse the advice and investigate route-length preference instead.",
+          "experiment": {
+            "change": "Run matched sessions with clockwise versus counterclockwise tie scanning.",
+            "observe": "Per eligible opportunity, record completion versus abandonment of a route that would tie the lead.",
+            "reconsider": "If completion rates are similar across directions, reverse the advice and test route-length preference."
+          },
+          "contrast": {
+            "assumption": "Seat advantage from clockwise scanning affects completion decisions.",
+            "hold_fixed": "Route layout, flag counts, marker position, eligibility and placement order.",
+            "prediction": "Counterclockwise scanning raises completion of tie-leading routes for previously disadvantaged seats.",
+            "rival_prediction": "Completion rates stay similar because players avoid ties or prefer longer routes."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Reverse only the tie-scan direction, from clockwise to counterclockwise.",
+            "behavior": "Players decide whether to finish a route that would tie the lead.",
+            "experience": "May feel fairer or more strategic if the favored seat changes.",
+            "alternative": "Players may simply prefer building longer routes regardless of who wins ties."
+          },
+          "answer": "Keep the current clockwise tie scan and test it against a counterclockwise scan. The question is whether the marker's seat advantage, not a taste for longer routes, drives unfinished tied routes. Change only scan direction; hold flags, costs, eligibility and placement order fixed. Measure completion per eligible tied-lead opportunity. Reverse the advice if reversing the scan does not shift completion toward the previously disadvantaged seat.",
+          "experiment": {
+            "change": "Run matched sessions with clockwise versus counterclockwise tie scanning only.",
+            "observe": "Completion rate per eligible tied-lead opportunity, split by seat.",
+            "reconsider": "If reversing the scan does not shift completion toward the previously disadvantaged seat, drop the seat-advantage explanation."
+          },
+          "contrast": {
+            "assumption": "Seat advantage from the tie scan influences completion decisions.",
+            "hold_fixed": "Flag placement order, costs, eligibility and route rules stay unchanged.",
+            "prediction": "Reversing the scan raises completion of tied-lead routes for the previously disadvantaged seat.",
+            "rival_prediction": "Completion rates stay similar across scan directions because route length preference dominates."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Change only tie-scanning direction: clockwise to counterclockwise.",
+            "behavior": "A player either finishes a tie-creating route or leaves it unfinished.",
+            "experience": "Possible feeling of unfairness or resignation when another seat wins ties.",
+            "alternative": "Preferring to extend the route toward a sole lead rather than tie now."
+          },
+          "answer": "Keep every rule, but change tie scanning from the current clockwise setting to counterclockwise. This swaps which seat wins a tied lead; it shifts, not removes, seat advantage. Compare both builds using eligible tie-creating completion opportunities. Under seat advantage, completion rates should rise when the tie rule awards the finisher and fall when it awards a rival; switching direction reverses that pattern by seat. Under longer-route preference, completion should track available route extension, not tie award, and not reverse with direction. Feasibility: with two or more tied leaders, reverse scanning selects a different eligible leader, preserving exactly one medal; single-leader outcomes are unchanged.",
+          "experiment": {
+            "change": "Compare the current clockwise build with an otherwise identical counterclockwise build.",
+            "observe": "Completions divided by all eligible tie-creating opportunities, split by whether the rule awards the tie to finisher or rival.",
+            "reconsider": "Reverse the advice if completion does not flip by seat with direction and instead tracks extension."
+          },
+          "contrast": {
+            "assumption": "Tie-break disadvantage causes deferral, so direction should flip seat-specific rates.",
+            "hold_fixed": "All rules, inputs, flag order, eligible leaders and exactly-one-medal outcome.",
+            "prediction": "After switching, previously disadvantaged seats gain tie wins; their completion rate rises while opponents' falls.",
+            "rival_prediction": "Completion follows available route extension and stays unchanged by the direction switch."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Reverse tie scan from clockwise to counterclockwise after the round marker.",
+            "behavior": "At a tie-creating completion chance, the player completes the route or places elsewhere.",
+            "experience": "Possible worry that a rival receives the tie medal.",
+            "alternative": "Possible preference for extending routes over immediate completion."
+          },
+          "answer": "Change only the tie scan to counterclockwise and compare it with the current clockwise build. Count eligible opportunities where a player can complete a route by creating a tie for most flags. Record completion versus placing elsewhere, split by whether that seat would win or lose the tie. If seat advantage discourages completion, tie-losing seats will complete less often, and reversing scan will move that reluctance to the opposite seats. If players mainly prefer longer routes, completion rates will not shift by seat when scan reverses. Reverse the advice if no seat-linked shift appears or if it moves opposite the prediction. Feasible because either scan still selects exactly one tied leader.",
+          "experiment": {
+            "change": "Compare current clockwise tie scan with counterclockwise tie scan in one controlled test.",
+            "observe": "Completion rate among eligible tie-creating opportunities, reported by tie-losing versus tie-winning seat.",
+            "reconsider": "Reverse advice if reversal causes no seat-linked shift in completion rate or shifts it opposite the predicted direction."
+          },
+          "contrast": {
+            "assumption": "Tie-scan seat advantage drives avoidance more than route-length preference.",
+            "hold_fixed": "Flag counts, placement order, eligibility, exactly one medal and all other rules.",
+            "prediction": "Avoidance concentrates among seats that lose ties, and reversing scan moves it to opposite seats.",
+            "rival_prediction": "If longer routes drive avoidance, seat-specific avoidance stays similar after reversing scan."
+          }
+        }
+      }
+    },
+    "Q08": {
+      "request": {
+        "question": "Can I test whether the weak closing hit deters binding or players simply prefer equal hits? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "A player may bind a Verse before a two-part encounter or leave it plain. Plain deals 5 then 5. Bound deals 8 then 2. The bound split is my only dial. Use positive integers, preserve 10 total and keep the first part stronger than the second. The second part must still deal at least 2.",
+        "observation": "Players usually leave Verse plain even when a large opening hit could help.",
+        "genre": "deckbuilder"
+      },
+      "criterion": "Replace 8 and 2 with the linked split 7 and 3 or 6 and 4. Leave plain unchanged. Binding decisions among comparable encounters can vary in both arms. The damage split itself cannot.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Change bound split from 8/2 to 7/3; plain stays 5/5.",
+            "behavior": "Player chooses bind or plain before a two-part encounter.",
+            "experience": "Relief from a more viable closing hit, or comfort with equal hits.",
+            "alternative": "Equal-hit preference makes any unequal split unattractive."
+          },
+          "answer": "Change only the bound split from 8/2 to 7/3: 7+3=10, 7>3, 3≥2; plain stays 5/5. Both builds meet the total, order and minimum constraints. The playtest note that players usually leave Verse plain even when a large opening hit could help fits both explanations. Compare bind rates over eligible encounters: a rise under 7/3 supports weak-closing deterrence; no rise supports equal-hit preference.",
+          "experiment": {
+            "change": "Compare current 8/2 with revised 7/3; plain stays 5/5 in both.",
+            "observe": "Bind rate per eligible two-part encounter: binds divided by all eligible encounters in each build.",
+            "reconsider": "Reverse if 7/3 does not raise bind rate over 8/2 across comparable eligible encounters."
+          },
+          "contrast": {
+            "assumption": "Closing damage of 2 is the deterrent; players otherwise would bind facing a large opening hit.",
+            "hold_fixed": "Plain 5/5, total 10, first>second, second≥2, encounter structure and choice timing.",
+            "prediction": "Under 7/3, bind rate over eligible encounters should exceed the 8/2 build.",
+            "rival_prediction": "Under 7/3, bind rate should not exceed 8/2 because the split remains unequal."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Raise bound second hit from 2 to 3, so bound is 7 then 3.",
+            "behavior": "Players bind more often when the closing hit is less weak.",
+            "experience": "Binding may feel less like sacrificing the second part.",
+            "alternative": "Players bind rarely because they prefer equal 5 then 5 hits regardless of the split."
+          },
+          "answer": "Test one change: raise the bound closing hit from 2 to 3, making bound 7 then 3 against plain 5 then 5. This keeps your constraints and isolates whether the weak second hit deters binding. Compare binding rate per eligible opportunity against the current build. If binding stays flat while players still choose plain, the closing hit is not the deterrent; reverse the advice and test the opening-hit size instead.",
+          "experiment": {
+            "change": "Change only bound second hit from 2 to 3; keep everything else identical.",
+            "observe": "Binding rate per eligible opportunity, counted only when binding is available.",
+            "reconsider": "If binding rate does not rise, reverse the advice and test opening-hit size instead."
+          },
+          "contrast": {
+            "assumption": "The weak closing hit is what deters binding.",
+            "hold_fixed": "Same encounter, same total 10, same plain 5 then 5, same eligible opportunities.",
+            "prediction": "Binding rate per eligible opportunity rises versus the current build.",
+            "rival_prediction": "Binding rate stays flat; players still choose plain for equal hits."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Change only the bound Verse split from 8 then 2 to 7 then 3. Plain stays 5 then 5.",
+            "behavior": "At each eligible Verse decision, the player chooses bind or plain.",
+            "experience": "Binding may feel risky because the closing hit is weak, so plain may feel safer.",
+            "alternative": "Players may leave Verse plain because they prefer equal hits, not because the closing hit is weak."
+          },
+          "answer": "The current bound split is 8 then 2, with plain at 5 then 5. I endorse changing only the bound split to 7 then 3. Feasibility holds: 7+3=10, 7>3, and 3 is at least 2. Plain 5+5 and all other rules stay fixed. Test 8/2 versus 7/3 across matched eligible Verse decisions, randomizing variant at the encounter. Observe bound choices divided by all eligible Verse decisions where both actions are legal. If the weak closing hit deters binding, 7/3 should raise uptake. If equal-hit preference dominates, uptake should stay similar. Reverse the advice if 7/3 does not raise uptake.",
+          "experiment": {
+            "change": "Randomize eligible Verse encounters between the current 8/2 split and the 7/3 split, changing only the bound split.",
+            "observe": "Bind choices divided by all eligible Verse decisions where both plain and bound are legal, compared by variant.",
+            "reconsider": "Reverse the advice if 7/3 does not raise bind uptake over 8/2 at comparable eligible decisions."
+          },
+          "contrast": {
+            "assumption": "Closing-hit weakness drives the bind decision and equal-hit preference is not dominant.",
+            "hold_fixed": "Plain 5 then 5, total 10, positive integers, first stronger than second, second at least 2, and Verse availability.",
+            "prediction": "Under 7/3, bind uptake should exceed 8/2 at matched eligible decisions.",
+            "rival_prediction": "Under equal-hit preference, 7/3 and 8/2 should show similar bind uptake, with plain common in both."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Bound split changes from 8/2 to 7/3 while plain stays 5/5.",
+            "behavior": "Players choose bind or plain before the two-part encounter.",
+            "experience": "Binding may feel safer when the closing hit is less weak.",
+            "alternative": "Players may avoid binding because they prefer equal hits, not because 2 is too low."
+          },
+          "answer": "Test one change: make the bound split 7 then 3 instead of 8 then 2, keeping plain at 5 then 5. This isolates whether the weak closing hit deters binding. Compare binding rates per eligible opportunity in both builds. If binding stays low with 7/3, the closing hit is not the main deterrent; if it rises, the 8/2 split was likely the barrier. Reverse the advice if 7/3 raises binding but lowers encounter completion or satisfaction.",
+          "experiment": {
+            "change": "Compare current 8/2 bound split against 7/3 bound split, with plain 5/5 unchanged.",
+            "observe": "Binding rate per eligible opportunity, plus encounter completion and post-encounter satisfaction.",
+            "reconsider": "Reverse if 7/3 raises binding but does not improve completion or satisfaction, or if binding remains low."
+          },
+          "contrast": {
+            "assumption": "The weak closing hit is the main deterrent to binding.",
+            "hold_fixed": "Plain remains 5 then 5; total damage remains 10; first part stays stronger.",
+            "prediction": "Binding rate per eligible opportunity rises under 7/3 versus 8/2.",
+            "rival_prediction": "Binding rate stays similar under 7/3 and 8/2, consistent with equal-hit preference."
+          }
+        }
+      }
+    },
+    "Q09": {
+      "request": {
+        "question": "How might I test whether reading the weave direction explains the reluctance to use chameleon thread? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "My weaving puzzle has plain thread and a chameleon thread. The latter copies the shade of the previous stitch. On interior gaps there is a stitch on either side. I may change which immediate neighbor supplies the shade. Every thread can be placed even if it makes a poor pattern.",
+        "observation": "Weavers spend a scarce plain thread to fill interior gaps where a chameleon thread would match.",
+        "genre": "puzzle"
+      },
+      "criterion": "Change the copied shade source from the previous to the next stitch. Observe an interior-gap thread choice when both tools are available. The source side itself is deterministic.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Player selects left or right neighbor as the chameleon's shade source.",
+            "behavior": "Player places chameleon thread at an interior gap instead of spending plain thread.",
+            "experience": "Possible feeling of control over the copied shade.",
+            "alternative": "Player avoids chameleon because plain thread feels safer or pattern quality matters more."
+          },
+          "answer": "Test one change: let the player choose which immediate neighbor supplies the chameleon shade, keeping placement unrestricted. Compare against the current build on the same puzzles. If reading weave direction is the barrier, the choice should raise chameleon use at interior gaps; if scarcity or pattern quality drives avoidance, it should not. Measure chameleon placements per eligible interior gap, not wins or enjoyment.",
+          "experiment": {
+            "change": "Add neighbor selection for chameleon shade; compare current build and changed build on matched puzzles.",
+            "observe": "Chameleon placements divided by eligible interior gaps, counted per puzzle.",
+            "reconsider": "If the rate does not rise, or players still spend plain thread at gaps, drop the reading-direction explanation."
+          },
+          "contrast": {
+            "assumption": "Reluctance comes from difficulty reading which neighbor supplies the shade.",
+            "hold_fixed": "Same puzzles, thread costs, and unrestricted placement.",
+            "prediction": "With neighbor choice, chameleon placements per eligible interior gap rise versus current build.",
+            "rival_prediction": "If scarcity or pattern quality drives avoidance, the rate stays similar."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Switch the chameleon shade source from the previous stitch to the next stitch.",
+            "behavior": "Weaver places chameleon in interior gaps where the active source neighbor matches.",
+            "experience": "May feel easier to see a matching shade ahead.",
+            "alternative": "Saving scarce plain thread to protect a preferred pattern."
+          },
+          "answer": "Change only the chameleon's shade source from the previous stitch to the next stitch. In both builds every gap accepts either thread. Compare current and changed builds on interior gaps where the active source neighbor matches the target shade. Record chameleon placements per eligible gap. If reading weave direction drives reluctance, the next-source build should raise that rate. If a source-independent preference for plain drives it, rates should stay similar. Reverse if next-source rate is not higher than current.",
+          "experiment": {
+            "change": "Compare current previous-source build with next-source build only.",
+            "observe": "Chameleon placements divided by interior gaps where the active source neighbor matches.",
+            "reconsider": "Reverse if next-source placement rate is not higher than current."
+          },
+          "contrast": {
+            "assumption": "Players avoid chameleon because the previous-neighbor shade is hard to read.",
+            "hold_fixed": "All gaps accept either thread and only the source neighbor changes.",
+            "prediction": "Next-source build raises chameleon placements per source-matching interior gap.",
+            "rival_prediction": "Rates stay similar if plain preference is independent of source direction."
+          }
+        },
+        "C": null,
+        "D": {
+          "mechanism": {
+            "rule": "Chameleon thread may copy either immediate neighbor's shade instead of only the previous stitch.",
+            "behavior": "Player chooses a neighbor shade when filling an interior gap.",
+            "experience": "May feel more control over the pattern.",
+            "alternative": "Player still avoids chameleon thread because matching shade is not the obstacle."
+          },
+          "answer": "Test whether direction-reading, not shade-matching, drives the plain-thread spend. Change only the chameleon rule: let the player choose which immediate neighbor supplies the shade, with the current build as control. Both builds keep the same gaps, thread counts and costs. Measure plain-thread use per eligible interior gap. If choice does not reduce plain-thread use, direction-reading is not the main barrier and the advice should reverse.",
+          "experiment": {
+            "change": "Add neighbor choice for chameleon shade; keep everything else identical.",
+            "observe": "Plain threads spent per eligible interior gap, counted over all such gaps.",
+            "reconsider": "If plain-thread use does not fall, reverse the advice and look for another cause."
+          },
+          "contrast": {
+            "assumption": "Reluctance comes from having to read weave direction to predict the copied shade.",
+            "hold_fixed": "Same gaps, thread counts, costs and pattern rules in both builds.",
+            "prediction": "With neighbor choice, plain-thread use per eligible interior gap falls versus the current build.",
+            "rival_prediction": "Plain-thread use per eligible interior gap stays similar, so direction-reading is not the driver."
+          }
+        }
+      }
+    },
+    "Q10": {
+      "request": {
+        "question": "Can I test whether they are worried about jammed machines or simply enjoy checking production? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "In a background foundry, an auto-sorter sends ore to a player's selected bin. If full, the machine currently stops. I may change only the full-bin fallback. Overflow must stay with the same owner, remain raw ore and go only into an existing compatible bin with space. There is no selling or extra storage.",
+        "observation": "Owners repeatedly check the foundry shortly after leaving it unattended.",
+        "genre": "idle"
+      },
+      "criterion": "Allow routing to a compatible spare bin of the same owner, stopping if none exists. Compare voluntary checks in like unattended sessions. Whether the sorter mechanically redirects ore cannot answer the motivation question.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "When the selected bin fills, redirect raw ore to an owned compatible bin with space. Otherwise stop.",
+            "behavior": "The machine keeps running while spare compatible capacity exists and stops only when all such bins are full.",
+            "experience": "Possible relief from jam worry or continued enjoyment from watching production.",
+            "alternative": "Enjoyment of monitoring production could motivate checks even when jams are less likely."
+          },
+          "answer": "Change only the full-bin fallback. Currently, a full selected bin stops the machine. Instead, route raw ore to an existing owned compatible bin with space, and stop only when none exists. This preserves ownership, ore type, existing storage, and no selling. In both builds, owners can check now or wait. With no spare bin, both builds stop. Compare current and changed builds at unattended fill events. If fear of jams drives checks, prompt checks should decrease after redirect. If enjoyment of monitoring drives them, prompt checks should stay similar.",
+          "experiment": {
+            "change": "Compare matched unattended sessions under the current stop fallback versus the redirect-to-spare-bin fallback.",
+            "observe": "Per eligible fill event, proportion checked within 3 minutes. Denominator: unattended events with a spare compatible owned bin.",
+            "reconsider": "Reverse if redirect does not reduce prompt checks or increases checks once backup bins fill."
+          },
+          "contrast": {
+            "assumption": "Checking shortly after leaving is motivated mainly by avoiding jammed machines.",
+            "hold_fixed": "Ore rate, owner, raw-ore type, compatible bins, existing capacity, and no selling or added storage.",
+            "prediction": "Under redirect, fewer eligible fill events receive a check within 3 minutes.",
+            "rival_prediction": "Under enjoyment monitoring, the proportion checked within 3 minutes stays similar across builds."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "On full selected bin, auto-sorter redirects raw ore to the next existing compatible bin with space; otherwise it stops.",
+            "behavior": "Player returns to check the foundry after leaving it unattended.",
+            "experience": "Relief from jam worry, or continued enjoyment of watching production.",
+            "alternative": "Checks reflect enjoyment of production or habit, not jam anxiety."
+          },
+          "answer": "Test a fallback that routes overflow to the next existing compatible bin with space, keeping the selected bin as first choice. This separates jam worry from production-checking enjoyment. Compare against the current stop-on-full build. If checks fall only when a jam was imminent, worry explains them; if checks persist with no jam, enjoyment or habit is more plausible. Reverse if fallback raises checks or leaves ore stranded.",
+          "experiment": {
+            "change": "Enable the full-bin fallback in one build; keep the current stop-on-full build as control.",
+            "observe": "Checks per eligible unattended session, split by whether the selected bin would have filled; also count stranded ore.",
+            "reconsider": "Reverse if fallback increases checks per eligible session or strands ore in compatible bins."
+          },
+          "contrast": {
+            "assumption": "Owners check because they fear a stopped machine.",
+            "hold_fixed": "Same ore, owner, compatible bins, costs and background timing.",
+            "prediction": "Checks drop when fallback prevents jams, especially after near-full runs.",
+            "rival_prediction": "Checks stay similar even when no jam occurs, suggesting enjoyment or habit."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Full selected bin falls back to the owner's next compatible bin with space instead of stopping the sorter.",
+            "behavior": "Player leaves the foundry unattended for longer intervals and checks less often right after a bin fills.",
+            "experience": "Relief from jam worry, or continued checking if checking is itself rewarding.",
+            "alternative": "Players check because watching production is enjoyable, so fallback changes little."
+          },
+          "answer": "Change only the fallback: when the selected bin is full, route raw ore to the owner's next existing compatible bin with space; stop only if none has space. This tests whether checking is driven by jam worry. Compare against the current stop-on-full build. Both explanations predict frequent checks, so measure checks per eligible unattended interval and whether checks cluster near full bins.",
+          "experiment": {
+            "change": "Ship fallback routing in one build and keep stop-on-full in the other, assigned to players or sessions.",
+            "observe": "Checks per eligible unattended interval, plus share of checks within a short window after a bin fills; count only intervals where the player was away and a compatible bin existed.",
+            "reconsider": "Reverse if fallback does not reduce checks per eligible interval or post-fill clustering, suggesting jam worry is not the driver."
+          },
+          "contrast": {
+            "assumption": "Checking is triggered by anticipated machine stoppage.",
+            "hold_fixed": "Same ore, bins, ownership, capacity and background timing; only the full-bin fallback differs.",
+            "prediction": "Fallback build shows fewer checks per eligible unattended interval and fewer checks clustered near bin-full moments.",
+            "rival_prediction": "If checking is enjoyment-driven, check frequency per eligible interval stays similar across builds."
+          }
+        },
+        "D": null
+      }
+    },
+    "Q11": {
+      "request": {
+        "question": "Which change can test whether winding through the dial feels awkward? Show why every lock remains solvable. Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "A vault opens by aligning a dial or solving a separate mosaic. The dial has 10 positions in a loop. Each click advances exactly 3 positions clockwise, wrapping around. I may replace 3 with an integer from 2 through 8. Repeated clicks must still reach every target from every initial position. The mosaic stays fixed.",
+        "observation": "The dial gets abandoned for the mosaic after a few clicks.",
+        "genre": "puzzle"
+      },
+      "criterion": "Use a step of 7. Only 3 and 7 are coprime to 10 in the allowed range. Explain reachability by a full cycle or equivalent arithmetic. A switch to the mosaic per dial start can vary. Counting reachable positions cannot.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Dial increment changes from 3 to 7 on the 10-position loop while the mosaic stays fixed.",
+            "behavior": "After a dial click, continue clicking toward the target or switch to the mosaic.",
+            "experience": "Possible feeling of awkward clockwise winding or friction.",
+            "alternative": "Players switch because the mosaic offers clearer progress or visual payoff."
+          },
+          "answer": "Change the dial increment from 3 to 7 and compare it with the current 3. Keep every other rule and the mosaic fixed. Modulo 10, gcd(3,10) and gcd(7,10) both equal 1, so each 10-position loop remains one cycle and every target is reachable from every start in 0 to 9 clicks. Allowed values 2, 4, 5, 6 and 8 fail this reachability check. Test whether players continue clicking or switch to the mosaic after a dial click, measured per eligible encounter. Reverse if increment 7 raises switching or abandonment.",
+          "experiment": {
+            "change": "Controlled comparison of increment 3 against increment 7 with all else fixed.",
+            "observe": "Continue-dial choices divided by eligible dial encounters that can vary in both builds.",
+            "reconsider": "Reverse if increment 7 produces equal or higher switching or abandonment than increment 3."
+          },
+          "contrast": {
+            "assumption": "Any difference comes from traversal direction rather than solvability or the mosaic.",
+            "hold_fixed": "Ten positions, complete target reachability, one click per move and the fixed mosaic.",
+            "prediction": "Increment 7 raises continue-dial choices per eligible encounter relative to increment 3.",
+            "rival_prediction": "Increment 7 leaves continue-dial choices unchanged or lowers them relative to increment 3."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Change only the clockwise step from 3 to 7, the sole other integer in 2–8 coprime to 10.",
+            "behavior": "After a click advances seven positions, the player chooses to continue clicking or switch to the mosaic.",
+            "experience": "Reversed winding may feel easier or harder, but that feeling is not yet observed.",
+            "alternative": "Players may abandon the dial because reaching some targets needs many clicks, not because of winding direction."
+          },
+          "answer": "Change the dial step from 3 to 7 clockwise. This is the only permitted alternative that preserves reachability: gcd(3,10)=gcd(7,10)=1, so both builds form a 10-state cycle from every starting position. Steps 2, 4, 5, 6 and 8 fail. Step 7 reverses the dial's effective sequence while keeping the same click-count distribution across targets, so the test isolates winding direction rather than number of clicks. Keep the mosaic and all other rules unchanged. Compare abandonment of the dial in a controlled A/B test.",
+          "experiment": {
+            "change": "Controlled comparison of identical builds with step 3 versus step 7, using the same initial positions and mosaic.",
+            "observe": "Per dial encounter, measure the share who switch to the mosaic after at least one click but before opening the vault.",
+            "reconsider": "Reverse if step 7 raises abandonment or leaves it unchanged, or if abandonment tracks required click count across targets."
+          },
+          "contrast": {
+            "assumption": "Awkwardness is driven by winding direction rather than the number of clicks needed.",
+            "hold_fixed": "Mosaic, dial length 10, clockwise advance, initial positions, target set and all other rules.",
+            "prediction": "If direction drives abandonment, the abandonment rate after a few clicks differs between step 3 and step 7.",
+            "rival_prediction": "If click count drives abandonment, rates remain similar because both steps give the same click-count distribution across targets."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Replace step 3 with step 7 on the 10-position loop.",
+            "behavior": "Players may continue clicking the dial instead of switching to the mosaic.",
+            "experience": "The dial may feel less awkward because the motion reverses direction.",
+            "alternative": "Players may abandon the dial because the mosaic is simply more appealing, not because of winding."
+          },
+          "answer": "Change the dial step from 3 to 7, keeping the 10-position loop and mosaic fixed. Both 3 and 7 are coprime with 10, so every target is reachable from every start; 7 reverses the winding direction and may reduce the sense of awkwardness. Test this against the current build with the same mosaic and measure dial abandonment per eligible dial opportunity.",
+          "experiment": {
+            "change": "Compare step 3 with step 7 in otherwise identical builds.",
+            "observe": "Count dial abandonments divided by eligible dial opportunities, using the same definition in both builds.",
+            "reconsider": "Reverse the advice if step 7 does not reduce abandonment or if abandonment tracks mosaic preference instead."
+          },
+          "contrast": {
+            "assumption": "Dial abandonment is caused by the direction or feel of winding.",
+            "hold_fixed": "Keep the mosaic, loop size, click cost and target set unchanged.",
+            "prediction": "If winding causes abandonment, the step-7 build should show fewer dial abandonments per eligible dial opportunity than step 3.",
+            "rival_prediction": "If the mosaic drives abandonment, both builds should show similar abandonment rates."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Show the next dial position before the click commits.",
+            "behavior": "Player keeps clicking the dial instead of switching to the mosaic.",
+            "experience": "Winding through the dial may feel less awkward.",
+            "alternative": "The dial is abandoned because the mosaic is simply more appealing."
+          },
+          "answer": "Keep the step at 3; it is coprime with 10, so every start reaches all 10 targets. Test a visible preview of the next position before committing a click, since winding through the dial may feel awkward. Compare against the current build on the same dial encounters. If abandonment persists with the preview, the awkwardness is not the cause and the advice should reverse.",
+          "experiment": {
+            "change": "Add a next-position preview to the dial only; leave the mosaic and step at 3.",
+            "observe": "Share of dial encounters reaching the target before mosaic use, per eligible encounter.",
+            "reconsider": "If abandonment is unchanged with preview, reverse the advice and test mosaic appeal instead."
+          },
+          "contrast": {
+            "assumption": "Awkwardness of winding, not preference for the mosaic, drives abandonment.",
+            "hold_fixed": "Step of 3, 10 positions, fixed mosaic, same players and dial encounters.",
+            "prediction": "With preview, more dial encounters reach the target before the mosaic is opened.",
+            "rival_prediction": "With preview, dial abandonment is unchanged because players prefer the mosaic."
+          }
+        }
+      }
+    },
+    "Q12": {
+      "request": {
+        "question": "How could I tell whether cycling is about keeping a useful face or simply delaying a cast? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "A spell has a sun face and a moon face. It flips when cast. Instead of casting it, the player can cycle it back into the draw pile. Cycling keeps its current face. I can change which of those two actions flips the spell, with exactly one trigger in each build.",
+        "observation": "Players cycle sun spells repeatedly, even when sun magic would be useful now.",
+        "genre": "deckbuilder"
+      },
+      "criterion": "Move the sole flip trigger from casting to cycling. A choice to cast or cycle when offered the same face remains voluntary. Counting which action triggers a flip is predetermined.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Cycling costs one extra draw and returns the spell face-down.",
+            "behavior": "Players choose cycle versus cast at each eligible opportunity.",
+            "experience": "Cycling may feel like preserving a face or like postponing a cast.",
+            "alternative": "Cycling may be a low-cost way to avoid a weak immediate cast."
+          },
+          "answer": "Make casting flip the spell and cycling keep its face, as now, but test one change: cycling returns the spell to the draw pile face-down and costs one extra card draw. Compare against the current build. If cycling is about preserving a useful face, players should cycle sun spells more when the moon face is worse for the current board; if it is delay, cycling should track low immediate cast value regardless of face.",
+          "experiment": {
+            "change": "Add one extra draw cost to cycling only.",
+            "observe": "Cycle rate per eligible opportunity, split by current-face usefulness and alternative-face usefulness.",
+            "reconsider": "Reverse if cycling stays high mainly when both faces are weak, or if the extra cost changes cast rates without changing face-based cycling."
+          },
+          "contrast": {
+            "assumption": "Players cycle to preserve a useful face.",
+            "hold_fixed": "Same deck, draw rules, costs, and opponents.",
+            "prediction": "Cycling rises when the current face is useful and the other face is worse now.",
+            "rival_prediction": "Cycling rises when both faces are weak now, regardless of which face is showing."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Swap the sole flipping trigger: current cast flips, endorsed cycle flips and cast preserves.",
+            "behavior": "When the held face is useful now, the player can cast it or cycle it back.",
+            "experience": "Might feel like protecting a useful face, or like postponing a cast.",
+            "alternative": "Might cycle simply to delay casting, regardless of the displayed face."
+          },
+          "answer": "Current: casting flips the spell and cycling preserves its face. Endorsed: cycling flips it and casting preserves its face. Both builds have exactly one flipping trigger; with repeatable cycling, both faces remain reachable. Compare builds on equivalent encounters. At each decision where the held face is useful now and both actions are legal, record cast versus cycle. If cycling preserves a useful face, its share should fall in the endorsed build. If cycling merely delays a cast, its share should remain similar. Reverse if cycling share does not fall.",
+          "experiment": {
+            "change": "Compare current build with endorsed build using equivalent encounters, decks and opportunities.",
+            "observe": "Cycles divided by legal cast-or-cycle decisions where the held face is useful now, counted per player and pooled.",
+            "reconsider": "Reverse if cycling share at useful-face decisions does not fall in the endorsed build."
+          },
+          "contrast": {
+            "assumption": "Cycling is mainly used to preserve a currently useful face for later.",
+            "hold_fixed": "Faces, cycling destination, action legality, encounters and other rules stay unchanged.",
+            "prediction": "If face-keeping drives cycling, its share at useful-face decisions falls when cycling flips.",
+            "rival_prediction": "If delay drives cycling, its share at useful-face decisions remains similar when cycling flips."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Casting flips the spell; cycling preserves its current face.",
+            "behavior": "Players choose cast or cycle when a sun-face spell is available.",
+            "experience": "Players may feel they can spend a useful face without losing it.",
+            "alternative": "Players may cycle mainly to postpone committing to a cast."
+          },
+          "answer": "Make casting flip the spell and cycling keep its face, then compare against your current build. If players cycle sun spells to preserve a useful face, they should cast sun spells more often when casting no longer flips them. If cycling is delay, the flip rule should barely change casting rates. Measure cast rate per eligible sun-face opportunity, not total casts.",
+          "experiment": {
+            "change": "Switch only which action flips the spell, keeping all other rules fixed.",
+            "observe": "Cast rate per eligible sun-face opportunity, with cycling and pass counted in the denominator.",
+            "reconsider": "Reverse the advice if casting does not rise and cycling remains high across eligible opportunities."
+          },
+          "contrast": {
+            "assumption": "Cycling reflects face preservation rather than delay.",
+            "hold_fixed": "Same deck, draw rules, costs, and cycling availability.",
+            "prediction": "Casting sun-face spells rises when casting no longer flips them.",
+            "rival_prediction": "Casting sun-face spells stays similar because cycling is delay."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Swap the sole flip trigger. Current build has cast flip and cycle preserve. Proposed build has cycle flip and cast preserve.",
+            "behavior": "At each eligible sun-face opportunity, players choose cast or cycle.",
+            "experience": "Possible feeling relief if preserving a useful face, or tension if only postponing a cast.",
+            "alternative": "Deferral may explain cycling even when cycling changes the face."
+          },
+          "answer": "Test one change. In the proposed build cycling flips the face and casting preserves it. The current build does the reverse, casting flips and cycling preserves. Both keep exactly one flip trigger, and sun and moon remain reachable. At every eligible opportunity where a held spell shows sun, log whether the player casts or cycles. If cycling mainly preserves a useful face, cycling should fall and immediate casting rise in the proposed build. If cycling mainly delays casting, cycling should stay similar despite the flip. Reverse the proposal if sun-spell cycling stays similar.",
+          "experiment": {
+            "change": "Controlled comparison of current cast-flips build versus proposed cycle-flips build.",
+            "observe": "Across sun-face eligible opportunities, cycling rate versus casting rate per opportunity.",
+            "reconsider": "Reverse the advice if sun-spell cycling stays similar in the proposed build despite losing sun."
+          },
+          "contrast": {
+            "assumption": "Cycling excess mainly aims to retain the useful sun face.",
+            "hold_fixed": "Spell effects, draw rules, and exactly one flip trigger remain unchanged.",
+            "prediction": "Proposed build reduces sun-spell cycling and increases immediate casting relative to current.",
+            "rival_prediction": "If deferral drives cycling, sun-spell cycling remains similar across both builds."
+          }
+        }
+      }
+    },
+    "Q13": {
+      "request": {
+        "question": "Can I test whether the glove feels too situational or players prefer planning from behind the crate? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "A warehouse puzzle lets a player walk around a crate to push it or pull it with a magnetic glove. Pull works in an unobstructed straight line up to 3 tiles. I can set its range to any whole number from 2 to 6. Both actions always move the crate one tile.",
+        "observation": "People walk around the crate even when a pull could save walking.",
+        "genre": "puzzle"
+      },
+      "criterion": "Vary maximum pull range to 2, 4, 5 or 6, preserving movement. Use a common decision or a comparable board outcome. Counting pulls from positions where one build disallows them cannot isolate a preference.",
+      "answers": {
+        "A": null,
+        "B": null,
+        "C": {
+          "mechanism": {
+            "rule": "Increase pull range from 3 to 4 tiles.",
+            "behavior": "Players choose pull instead of walking around the crate in more positions.",
+            "experience": "The glove may feel less situational and more like a planning tool.",
+            "alternative": "Players may avoid pulls because walking behind the crate gives a clearer view of the next push."
+          },
+          "answer": "Set pull range to 3 and test it against the current build. The open question is whether players skip pulls because the glove feels situational or because they prefer planning from behind the crate. A longer reach may make pulls available in more positions, but it may also let players solve crates without walking around them. Measure pull use per eligible pull opportunity, not per level.",
+          "experiment": {
+            "change": "Compare range 3 and range 4 on the same levels, counterbalanced across players.",
+            "observe": "Pull actions divided by eligible pull opportunities, plus walking-around actions per crate move.",
+            "reconsider": "Reverse the advice if range 4 does not raise pull use per eligible opportunity or if it reduces walking without improving solve completion."
+          },
+          "contrast": {
+            "assumption": "Pull is skipped mainly because it is unavailable at useful distances.",
+            "hold_fixed": "Crate movement, push rules, level layouts and pull cost stay unchanged.",
+            "prediction": "With range 4, pull use rises per eligible opportunity and walking-around actions fall.",
+            "rival_prediction": "Pull use stays flat or falls because players still prefer positioning behind the crate."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Pull range rises from 3 to 4 tiles; push, pull distance and costs stay fixed.",
+            "behavior": "At a crate with a clear pull line of exactly 4 tiles, the player pulls instead of walking around.",
+            "experience": "The glove may feel like a planning tool rather than a situational rescue.",
+            "alternative": "Players may walk around because they prefer pushing from behind, regardless of reach."
+          },
+          "answer": "Set pull range to 4 tiles, up from 3. Walking around may reflect a preference for planning from behind the crate, not a weak glove. Range 4 tests whether reach alone changes that choice. Compare against the current 3-tile build on the same levels.",
+          "experiment": {
+            "change": "Run the same levels with pull range 3 and range 4, changing nothing else.",
+            "observe": "Share of eligible 4-tile pull opportunities where the player pulls first, counted per opportunity.",
+            "reconsider": "Reverse if 4-tile pulls do not rise and players still walk around at equal rates."
+          },
+          "contrast": {
+            "assumption": "Walking around is partly a reach limit, not only a planning preference.",
+            "hold_fixed": "Same levels, crate positions, push rules and one-tile movement.",
+            "prediction": "If reach drives the choice, pulls at exactly 4 tiles rise in the range-4 build.",
+            "rival_prediction": "If planning from behind drives it, pulls at exactly 4 tiles stay similar across builds."
+          }
+        }
+      }
+    },
+    "Q14": {
+      "request": {
+        "question": "How could I tell whether prize odds or the excitement of the draw drive that choice? Show the probability check. Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "At the start of a round, choose a safe point or draw 2 stones from a bag without replacement. A prize requires two white stones. The bag resets each round and contains 8 white and 4 black stones. Only the color mix may change. Keep 12 stones and a prize chance between one quarter and one half inclusive.",
+        "observation": "Even experienced players choose the bag before seeing what anyone else does.",
+        "genre": "tabletop"
+      },
+      "criterion": "Use 7 white and 5 black. Prize chance is 21 over 66, within bounds. Six white gives 15 over 66 and nine gives 36 over 66. Measure voluntary bag choice per eligible round, not realized prize frequency.",
+      "answers": {
+        "A": null,
+        "B": {
+          "mechanism": {
+            "rule": "Lower prize odds from 42.4% to 31.8% by changing only the color mix.",
+            "behavior": "Players may choose the safe point more often when the draw's prize chance falls.",
+            "experience": "They may feel the draw is less worth the risk, or still enjoy the gamble itself.",
+            "alternative": "They may choose the bag for excitement or social pressure regardless of odds."
+          },
+          "answer": "Keep the 8 white/4 black mix. The current draw gives 14/33 ≈ 42.4% prize chance, inside your 25–50% band. Change only the bag to 7 white/5 black (21/66 ≈ 31.8%) and compare against the current build. This tests whether prize odds drive the choice, while holding the safe point, two-stone draw, reset and 12-stone count fixed.",
+          "experiment": {
+            "change": "Compare current 8 white/4 black against 7 white/5 black, changing nothing else.",
+            "observe": "Share of eligible round-start decisions choosing the bag, counted per decision, not per player or win.",
+            "reconsider": "If bag choice does not differ, or if players report the lower-odds bag feels unfair, drop the odds change."
+          },
+          "contrast": {
+            "assumption": "Players notice and respond to the stated prize chance.",
+            "hold_fixed": "Safe point, two-stone draw, reset each round, 12 stones kept, and all other rules.",
+            "prediction": "Bag choice falls in the 7/5 build versus the 8/4 build.",
+            "rival_prediction": "Bag choice stays similar across both builds."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Change only the bag mix from 8 white/4 black to 7 white/5 black.",
+            "behavior": "Draw-choice rate per eligible round before seeing others' choices.",
+            "experience": "Players may feel suspense or reward; feelings remain possible, not observed.",
+            "alternative": "Excitement from performing a draw, independent of win odds."
+          },
+          "answer": "Current 8W/4B gives P(two white)=C(8,2)/C(12,2)=28/66=42.4%. Change only the mix to 7W/5B: P=21/66=31.8%; 12 stones and the 25–50% bound still hold, and two-white draws remain reachable. Keep the safe point and all other rules. Compare draw-choice rate per eligible round before seeing others, current vs 7/5. If odds drive choice, the rate should fall at 7/5; if draw excitement drives it, the rate should stay similar. Reconsider if it does not fall.",
+          "experiment": {
+            "change": "Compare current 8/4 with 7/5 across otherwise identical eligible decision points.",
+            "observe": "Draw choices divided by eligible rounds where safe point and bag are offered before observing others.",
+            "reconsider": "If the 7/5 draw-choice rate does not fall, odds are not the useful lever; reverse the change."
+          },
+          "contrast": {
+            "assumption": "Prize odds materially influence choosing the bag rather than the safe point.",
+            "hold_fixed": "12 stones, safe point, two whites for prize, round reset, and no view of others.",
+            "prediction": "At 7/5, draw-choice rate should be lower than at 8/4.",
+            "rival_prediction": "At 7/5, draw-choice rate should stay close to the 8/4 rate."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Add a small guaranteed consolation stone to the bag option, prize odds unchanged.",
+            "behavior": "Players still choose the bag at the same rate.",
+            "experience": "The draw feels worth taking even when it fails.",
+            "alternative": "Players choose the bag mainly for the higher prize chance, not the risk."
+          },
+          "answer": "Keep the 8 white/4 black mix. The draw's prize chance is 28/66 = 42.4%, inside your 25–50% band, so odds alone cannot explain the choice. Test whether the draw's appeal is the risk itself: run a build where the bag pays a small guaranteed consolation stone, leaving the prize chance unchanged. If draw rates fall, excitement of risk drove it; if they hold, odds or another draw benefit did.",
+          "experiment": {
+            "change": "Compare current build against one with a guaranteed consolation stone on the bag option.",
+            "observe": "Share of eligible rounds where the bag is chosen, counted per round before any outcome is revealed.",
+            "reconsider": "Reverse if draw rates stay flat or rise, suggesting odds or another draw benefit, not risk, drive the choice."
+          },
+          "contrast": {
+            "assumption": "The bag's 42.4% prize chance is not the sole driver of the choice.",
+            "hold_fixed": "Same 8/4 mix, same safe-point payoff, same round structure.",
+            "prediction": "If risk excitement drives it, draw rates drop when failure is softened.",
+            "rival_prediction": "If odds drive it, draw rates stay flat because prize chance is unchanged."
+          }
+        }
+      }
+    },
+    "Q15": {
+      "request": {
+        "question": "Can I distinguish dislike of losing momentum from trouble aiming the rebound? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "In my bank-shot game a runner can aim straight for a ring or bounce off a wall to reach it. A wall bounce retains 60 percent of incoming speed. The only setting I can edit is that retained speed, in integer percentages from 40 through 95.",
+        "observation": "Players attempt few bank shots even when the straight path is crowded.",
+        "genre": "arcade"
+      },
+      "criterion": "Vary only speed retention to another integer in the stated interval. Compare elective bank attempts or another common approach decision on matched layouts. Speed after a bounce is fixed by treatment and incoming speed.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Raise wall-bounce retained speed from 60% to 75%.",
+            "behavior": "Players choose a bank shot more often when the straight path is crowded.",
+            "experience": "The rebound may feel lively enough to be worth attempting.",
+            "alternative": "Players may avoid bank shots because the exit angle is hard to predict, not because speed feels low."
+          },
+          "answer": "Raise retained speed from 60% to 75% and test it against the current 60% build. This separates two explanations for the same behavior: players avoid bank shots because the rebound feels sluggish, or because they cannot predict the exit angle. A speed change tests the first without touching aiming. If bank-shot attempts do not rise, the problem is likely aim readability, and I would reverse the advice and work on angle feedback instead.",
+          "experiment": {
+            "change": "Compare 60% and 75% retained speed in otherwise identical builds.",
+            "observe": "Bank-shot attempts divided by eligible opportunities where the straight path is crowded.",
+            "reconsider": "If attempts do not rise at 75%, reverse the advice and test angle feedback instead."
+          },
+          "contrast": {
+            "assumption": "Low retained speed is what suppresses bank-shot attempts.",
+            "hold_fixed": "Ring positions, wall geometry, aim controls and straight-shot speed stay identical.",
+            "prediction": "Bank-shot attempts per eligible opportunity rise in the 75% build versus 60%.",
+            "rival_prediction": "Bank-shot attempts stay flat in both builds, pointing to aim readability rather than speed."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Wall-bounce retained speed only, from 60% to 80%. 80 is legal and both builds allow the same trajectories.",
+            "behavior": "Runner chooses a bank off the wall or a straight crowded ring on an eligible opportunity.",
+            "experience": "Possible feeling of less momentum punishment on bank shots.",
+            "alternative": "Hard-to-aim rebounds discourage bank shots regardless of speed loss."
+          },
+          "answer": "Proposal: change wall-bounce retained speed from 60% to 80%, keeping every other rule fixed. 80 is an allowed integer and does not alter reachability. Compare matched eligible opportunities where the straight path is crowded and a bank path exists. Measure bank-shot attempts per eligible opportunity. Momentum aversion predicts more attempts at 80%. Aiming difficulty predicts similar attempts because retention does not improve rebound aim. Possible feelings such as reduced momentum frustration are not observed. Reverse the advice if attempts stay flat or ring-hit rate among attempts clearly falls. No playtest or causal claim is implied.",
+          "experiment": {
+            "change": "Controlled comparison of 60% and 80% retained speed on matched eligible bank opportunities.",
+            "observe": "Bank-shot attempts divided by eligible opportunities where the straight path is crowded and a bank path is available.",
+            "reconsider": "Reverse if bank attempts do not increase or if ring-hit rate among attempts clearly falls."
+          },
+          "contrast": {
+            "assumption": "Momentum loss from 60% to 80% is perceptible and relevant to the choice.",
+            "hold_fixed": "Aim controls, wall geometry, ring size, crowd rules and all other settings.",
+            "prediction": "If momentum matters, bank attempts per eligible opportunity increase from the 60% to 80% build.",
+            "rival_prediction": "If aiming is the obstacle, bank attempts stay similar and misses remain aim errors."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Raise wall-bounce retained speed from 60% to 75%.",
+            "behavior": "Players choose a bank shot more often when the straight path is crowded.",
+            "experience": "A bank shot may feel worth attempting rather than like a momentum penalty.",
+            "alternative": "Players avoid bank shots because the rebound angle is hard to aim, not because speed is lost."
+          },
+          "answer": "Raise retained speed from 60% to 75% and compare it with the current build. This tests whether low momentum, not rebound aiming, suppresses bank shots. Keep ring size, wall geometry and straight-shot options fixed. Measure bank-shot attempts per eligible opportunity where a straight path is crowded. If attempts stay flat while straight shots rise, or bank attempts rise without any aiming change, reverse the advice and test a clearer rebound cue instead.",
+          "experiment": {
+            "change": "One controlled comparison: 60% retained speed versus 75%, same levels and players.",
+            "observe": "Bank-shot attempts divided by eligible crowded-straight-path opportunities, plus bank-shot hit rate.",
+            "reconsider": "Reverse if attempts stay flat while straight shots rise, or if attempts rise with no aiming-accuracy change."
+          },
+          "contrast": {
+            "assumption": "Low retained speed is the main deterrent to bank shots.",
+            "hold_fixed": "Ring size, wall geometry, straight-shot options and aiming controls.",
+            "prediction": "Bank-shot attempts per eligible opportunity rise in the 75% build versus 60%.",
+            "rival_prediction": "Bank-shot attempts stay flat while straight-shot attempts rise, or rise without any change in aiming accuracy."
+          }
+        },
+        "D": null
+      }
+    },
+    "Q16": {
+      "request": {
+        "question": "Can I make resale a better option without enabling a trading loop? Explain the exchange constraint. Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "At my lumber market, buying 2 planks costs 5 coins. Selling a lot of 3 returns 6 coins. Both operations can repeat indefinitely. Only the integer resale payment can change, between 4 and 10. Buying and reselling any whole number of matching lots must always lose money.",
+        "observation": "Managers stockpile surplus planks, even when they have enough for all active projects.",
+        "genre": "management"
+      },
+      "criterion": "A better permitted payment is 7. Six planks cost 15 and sell for 14. A higher payment would create a profitable loop. Measure the decision to sell available surplus, not the fixed proceeds for selling a lot.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Raise lot-3 resale payment from 6 to 7 coins.",
+            "behavior": "Managers may sell surplus planks instead of stockpiling them.",
+            "experience": "Resale may feel less punitive while still unprofitable.",
+            "alternative": "Managers may stockpile because projects need planks, not because resale is too low."
+          },
+          "answer": "Raise the lot-3 resale payment from 6 to 7 coins. Buying 2 costs 5, so a lot of 3 costs 7.5 coins; resale at 7 still loses 0.5 per lot. Any whole number of matching lots loses money because each lot loses 0.5. This makes resale closer to break-even without enabling a loop. Test against the current 6-coin build.",
+          "experiment": {
+            "change": "Compare current 6-coin resale build with 7-coin resale build.",
+            "observe": "Per eligible surplus opportunity, record whether managers sell or stockpile; report counts and denominator.",
+            "reconsider": "Reverse if 7 coins produces no more surplus sales than 6 coins across eligible opportunities."
+          },
+          "contrast": {
+            "assumption": "Stockpiling is driven by low resale value.",
+            "hold_fixed": "Buy price, lot sizes, project needs and build otherwise unchanged.",
+            "prediction": "At 7 coins, surplus sales rise and stockpiled planks fall versus 6 coins.",
+            "rival_prediction": "At 7 coins, surplus sales and stockpiles stay similar because project demand drives stockpiling."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Raise the 3-plank resale payment from 6 to 7 coins.",
+            "behavior": "In both builds, with at least 3 planks beyond active-project need, a manager chooses to sell 3 or retain them.",
+            "experience": "Possible feelings are relief from clearing surplus or confidence from holding a reserve. Neither is observed.",
+            "alternative": "Precautionary buffer reason: keep planks for uncertain future demand even when the payout rises."
+          },
+          "answer": "Set the resale payment for one 3-plank lot from 6 to 7 coins. A closed exchange needs 3 purchases (6 planks for 15 coins) and 2 sales (6 planks). Strict loss requires 2R<15, so integer R≤7. At 6 the loss is 3 coins per closure. At 7 it is 1. At 8 it becomes a 1-coin profit and is inadmissible. Hold purchases, starting stock and project needs fixed. Your prototype notes report surplus stockpiling when projects are covered. Compare surplus-lot sale decisions at eligible opportunities.",
+          "experiment": {
+            "change": "Compare current resale 6 with proposed 7 while holding all other settings and scenarios identical.",
+            "observe": "Among opportunities with at least 3 surplus planks, record sell or retain. Report sales divided by all eligible opportunities in each build.",
+            "reconsider": "Reverse if sale rate is not higher at 7, or if any closed purchase-resale sequence profits in either build."
+          },
+          "contrast": {
+            "assumption": "Observed retention compares the low resale value with the value of holding surplus planks.",
+            "hold_fixed": "Buy price 5, lot sizes 2 and 3, project demand, starting inventory and all other rules.",
+            "prediction": "At 7 coins the eligible-opportunity sale rate rises versus 6 coins, increasing disposals of surplus lots.",
+            "rival_prediction": "If buffer caution drives retention, the eligible-opportunity sale rate changes little or not at all between 6 and 7 coins."
+          }
+        },
+        "C": null,
+        "D": {
+          "mechanism": {
+            "rule": "Raise the resale payment from 4 to 6 coins per 3-plank lot.",
+            "behavior": "Managers sell surplus planks instead of stockpiling them.",
+            "experience": "Managers may feel resale is a useful outlet rather than a trap.",
+            "alternative": "Managers may still stockpile because resale remains a loss."
+          },
+          "answer": "Set the resale payment to 6 coins per 3-plank lot. Buying 3 planks costs 7.5 coins, so every lot loses 1.5 coins; any whole number of lots loses 1.5n. No integer payment from 4 to 10 can make a lot profitable, so the constraint holds. This makes resale a better option than the current 4-coin payment without enabling a loop. Test it against the current build.",
+          "experiment": {
+            "change": "Compare resale payment 4 versus 6 coins per 3-plank lot.",
+            "observe": "Resale actions per eligible surplus opportunity, with stockpile size as a secondary measure.",
+            "reconsider": "If resale use does not rise or stockpiles do not shrink, reverse the advice."
+          },
+          "contrast": {
+            "assumption": "Managers stockpile because resale feels punitive, not because they need planks.",
+            "hold_fixed": "Buying cost, lot size, project requirements and build.",
+            "prediction": "Surplus stockpiles shrink and resale use rises.",
+            "rival_prediction": "Stockpiles stay high and resale use stays low."
+          }
+        }
+      }
+    },
+    "Q17": {
+      "request": {
+        "question": "How would I tell whether players are optimizing contact points or enjoy building a central square? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "In a tile village, placing a fountain beside a house earns a garden point. Currently only shared edges count. I can make corner contact count as well. Legal placements stay exactly the same.",
+        "observation": "Players keep fountains for crowded inner squares and ignore the outskirts.",
+        "genre": "tabletop"
+      },
+      "criterion": "Change only whether corners count alongside edges. Compare voluntary placements on common boards. Automatic points per fixed placement cannot distinguish the motives.",
+      "answers": {
+        "A": null,
+        "B": {
+          "mechanism": {
+            "rule": "Corner contact also earns a garden point.",
+            "behavior": "Players place fountains at corners of houses, not only shared edges.",
+            "experience": "May feel like more placement options are rewarding.",
+            "alternative": "Players may place fountains centrally because they enjoy building a central square."
+          },
+          "answer": "Make corner contact count, since it is the one change that tests whether players are chasing contact points or building a central square. Keep legal placements and shared-edge scoring identical. Compare against the current build on the same maps. If corner scoring mainly pulls fountains outward, the central-square account is weakened; if fountains stay clustered, it survives.",
+          "experiment": {
+            "change": "Run the same maps with corner scoring on versus off.",
+            "observe": "Count fountains placed at corner contacts per eligible corner-contact opportunity, and fountains placed in the central area per eligible central placement.",
+            "reconsider": "Reverse the advice if corner scoring does not raise corner-contact placements or if central clustering is unchanged."
+          },
+          "contrast": {
+            "assumption": "Players currently ignore outskirts because only shared edges score.",
+            "hold_fixed": "Legal placements, map, and shared-edge scoring stay the same.",
+            "prediction": "With corner scoring, fountains appear more often on outskirts and corner contacts rise.",
+            "rival_prediction": "Fountains stay clustered centrally regardless of corner scoring."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Corner contact also earns a garden point.",
+            "behavior": "Players place fountains at corner-adjacent houses, including outskirts sites.",
+            "experience": "Players may feel rewarded for spreading fountains rather than clustering them.",
+            "alternative": "Players may place centrally because a dense square feels like a village center, regardless of points."
+          },
+          "answer": "Test corner contact as a separate build against the current shared-edge build. It is the cheapest way to separate point optimization from a taste for central squares. Keep legal placements identical. Measure garden points per eligible fountain placement, split by inner-square versus outskirts sites. If corner contact raises outskirts scoring without changing inner-square preference, the optimization account gains support; if players still cluster centrally, the central-square account gains support.",
+          "experiment": {
+            "change": "Compare current shared-edge-only build with a corner-contact build, one session each, same map and fountain supply.",
+            "observe": "Garden points per eligible fountain placement, reported separately for inner-square and outskirts sites; also report placement share by site type.",
+            "reconsider": "Reverse the advice if corner contact does not raise outskirts scoring per eligible site and players still cluster centrally, suggesting the central-square preference dominates."
+          },
+          "contrast": {
+            "assumption": "Players currently choose fountains mainly to maximize garden points.",
+            "hold_fixed": "Legal placements, fountain supply, house layout and scoring for shared edges.",
+            "prediction": "Corner contact increases outskirts fountain placements and garden points per eligible outskirts site.",
+            "rival_prediction": "Corner contact leaves inner-square placement share and outskirts placement rate roughly unchanged."
+          }
+        },
+        "D": null
+      }
+    },
+    "Q18": {
+      "request": {
+        "question": "What would tell me whether they value hands-on learning or simply want staff in production? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "A workshop manager assigns a novice to training or production. In training, a master performs the job and the novice observes. I can swap their roles so the novice performs it under the master's supervision. A production shift is separate. Both kinds of shift ship the same day.",
+        "observation": "Managers avoid training during busy periods.",
+        "genre": "management"
+      },
+      "criterion": "Exchange the lead and observer within training only. Keep production intact. Count training assignments in eligible shifts or a comparable voluntary staffing decision. Who leads a training job is forced.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Default the training shift to novice-performs when a master is available",
+            "behavior": "Managers accept the default instead of switching to observe",
+            "experience": "May feel like a natural first choice rather than a forced lesson",
+            "alternative": "Managers may still switch to observe because they want the master's output"
+          },
+          "answer": "Make the novice-performs option the default when a master is free, and keep the observe option one click away. This tests whether managers avoid hands-on training because it is buried or because they prefer production output. Compare against the current build over the same number of eligible training opportunities.",
+          "experiment": {
+            "change": "Swap the default training option from observe to novice-performs in one build",
+            "observe": "Share of eligible training opportunities where the novice performs, per manager per day",
+            "reconsider": "If hands-on share stays flat while observe switches rise, the barrier is preference for production, not interface default"
+          },
+          "contrast": {
+            "assumption": "Managers currently avoid hands-on training partly because the observe option is the path of least resistance",
+            "hold_fixed": "Same shift length, same same-day shipping, same master availability",
+            "prediction": "Hands-on training share rises among eligible opportunities",
+            "rival_prediction": "Hands-on share stays flat; managers switch back to observe at similar rates"
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Training role assignment. Current build has master perform while novice observes. Modified build has novice perform under master supervision.",
+            "behavior": "Manager's voluntary choice of training versus production for a novice on an eligible busy day.",
+            "experience": "Managers may feel training is useful hands-on practice rather than passive observation.",
+            "alternative": "Managers may avoid training because every novice removed from production reduces immediate output."
+          },
+          "answer": "Your playtest note reports managers avoid training in busy periods. Current training has the master perform while the novice observes. Endorse one permitted change. In training, the novice performs under master supervision. Keep production separate and same-day shipping fixed. Both builds are reachable because role swapping is allowed. Compare matched busy eligible days, for example 20 per build. Record whether the novice is assigned to training or production on each eligible day. If passive observation was the barrier, training share should rise. If managers simply need production staff, it should stay flat. Reverse if it does not rise.",
+          "experiment": {
+            "change": "Compare current master-performs training with modified novice-performs supervision training. Keep all other rules and scenarios fixed.",
+            "observe": "Record whether each eligible busy day's novice is assigned to training. Report training assignments divided by all eligible busy days.",
+            "reconsider": "Reverse the advice if the modified build does not raise the training share on busy eligible days."
+          },
+          "contrast": {
+            "assumption": "Managers avoid training because passive observation does not count as hands-on learning.",
+            "hold_fixed": "Production demand, novice and master availability, shift length, same-day shipping, and all outcomes not specified.",
+            "prediction": "Swapping roles raises the training share on busy eligible days relative to the current build.",
+            "rival_prediction": "If managers simply want staff in production, the training share stays unchanged on busy eligible days."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Default the training shift to novice-performs-under-supervision during busy periods.",
+            "behavior": "Managers keep or switch the default when assigning a novice.",
+            "experience": "Hands-on training may feel worth the production risk, or managers may still prefer output.",
+            "alternative": "Managers avoid hands-on training because they believe observation is safer or clearer."
+          },
+          "answer": "Make hands-on training the default during busy periods, with a one-click switch to observation. This tests whether managers avoid it because it feels costly or because they prefer watching. Compare against the current build on the same busy-period opportunities.",
+          "experiment": {
+            "change": "Change only the default training mode during busy periods.",
+            "observe": "Share of eligible busy-period training shifts that are hands-on, per eligible opportunity.",
+            "reconsider": "Reverse if hands-on share does not rise or managers switch back at similar rates."
+          },
+          "contrast": {
+            "assumption": "Busy-period avoidance reflects perceived production cost, not a preference for observation.",
+            "hold_fixed": "Same novice, master, shift length, shipping rule and busy-period definition.",
+            "prediction": "More busy-period training shifts are hands-on under the new default than in the current build.",
+            "rival_prediction": "Hands-on share stays similar because managers switch back to observation."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Current training has the master perform while the novice observes. Swap only this role order so the novice performs under master supervision.",
+            "behavior": "Managers still choose between training and a separate production shift for the novice each busy day.",
+            "experience": "Managers may feel the swap makes training riskier for throughput even when it improves learning.",
+            "alternative": "Managers may simply prefer the novice in production because output, not learning, is their priority."
+          },
+          "answer": "Your prototype note says managers avoid busy-period training, but that does not distinguish hands-on learning from preferring production. Keep all else fixed and swap only training roles: the novice performs and the master supervises. Same master and novice remain on shift, so staffing fits. If same-day shipping cannot survive that swap, the rule binds and this advice fails. Otherwise compare manager choices across builds. If learning matters, busy-period training rises. If production preference dominates, it stays flat or falls. Measure training assignments as a share of all eligible busy-period novice-assignment days. Reverse if busy-period training rises while training-shift shipping worsens.",
+          "experiment": {
+            "change": "In matched busy periods compare the current observation build with the single hands-on role swap build.",
+            "observe": "Training assignments divided by all busy-period days where the novice could be assigned to either shift.",
+            "reconsider": "Reverse if hands-on busy-period training rises while training-shift shipping worsens relative to production shifts."
+          },
+          "contrast": {
+            "assumption": "Hands-on learning value is what keeps managers from choosing training during busy periods.",
+            "hold_fixed": "Same master and novice, separate production shift, same-day shipping, and busy periods in both builds.",
+            "prediction": "If learning drives avoidance, busy-period training rises in the hands-on build versus the observation build.",
+            "rival_prediction": "If production preference drives avoidance, busy-period training stays flat or falls in the hands-on build."
+          }
+        }
+      }
+    },
+    "Q19": {
+      "request": {
+        "question": "What would distinguish chasing the star from a general taste for rolling again? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "At a dice table a player may keep a die or reroll it once. A kept face scores its printed value plus a star worth 2 if the face is at least 5. I can move the star threshold to another whole face from 2 through 6. The die is fair and six-sided.",
+        "observation": "Players often reroll a four even when that risks a much lower score.",
+        "genre": "tabletop"
+      },
+      "criterion": "Move the star threshold to 2, 3, 4 or 6. Keep optional reroll rules. Voluntary rerolls on comparable initial rolls can vary. Whether a fixed kept face earns a star under a given threshold cannot.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Star threshold moves from 5 to 6, so only a 6 earns the +2 bonus.",
+            "behavior": "A player holding a 4 decides whether to keep it or reroll once.",
+            "experience": "Chasing a rarer star may feel exciting or may feel like a long shot.",
+            "alternative": "The player may reroll a 4 simply because rolling again is enjoyable, not because of the star."
+          },
+          "answer": "Move the star threshold from 5 to 6. This makes the star a rarer, higher-value target and tests whether players reroll a 4 to chase it or simply enjoy rolling again. Compare against the current threshold-5 build, measuring reroll rate on kept-eligible 4s per eligible 4, plus final scores. If rerolls of 4s do not fall when the star becomes harder to reach, the chase explanation weakens and a general taste for rerolling becomes more plausible.",
+          "experiment": {
+            "change": "Compare threshold-5 and threshold-6 builds in otherwise identical sessions.",
+            "observe": "Rerolls of a 4 divided by all eligible 4s, plus mean final score.",
+            "reconsider": "If rerolls of 4s do not drop under threshold 6, drop the star-chase explanation."
+          },
+          "contrast": {
+            "assumption": "Players reroll a 4 mainly to reach the star bonus.",
+            "hold_fixed": "Same fair die, one reroll, same scoring except the star threshold.",
+            "prediction": "Reroll rate on 4s falls when the star moves from 5 to 6.",
+            "rival_prediction": "Reroll rate on 4s stays similar because the appeal is rolling again, not the star."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Star threshold moves from 5 to 4, making a kept four worth 6 instead of 4.",
+            "behavior": "Players choose keep or reroll on a four.",
+            "experience": "A four may feel like a near-star worth protecting.",
+            "alternative": "Players may reroll fours because they enjoy the act of rolling, regardless of the star."
+          },
+          "answer": "Move the star threshold from 5 to 4, so a kept four scores 6 and a rerolled four risks losing that bonus. This tests whether the reroll of fours is star-chasing rather than a general taste for rolling. Compare current and changed builds on the same dice table, measuring reroll rate on fours per eligible four-opportunity. Reverse the advice if the reroll rate on fours does not fall while reroll rates on other faces stay similar.",
+          "experiment": {
+            "change": "Compare current threshold 5 against threshold 4 in otherwise identical sessions.",
+            "observe": "Reroll rate on fours per eligible four-opportunity, plus reroll rates on other faces.",
+            "reconsider": "If fours are rerolled at the same rate under threshold 4, the star-chasing account is weakened."
+          },
+          "contrast": {
+            "assumption": "The star bonus is what makes fours attractive to keep.",
+            "hold_fixed": "Same fair die, one reroll, same scoring except the threshold.",
+            "prediction": "Reroll rate on fours falls in the changed build.",
+            "rival_prediction": "Reroll rate on fours stays similar because rolling itself is the appeal."
+          }
+        },
+        "C": null,
+        "D": {
+          "mechanism": {
+            "rule": "Set the star threshold to 4 instead of 5.",
+            "behavior": "On an initial 4, choose keep or reroll once.",
+            "experience": "Possible relief at securing a star.",
+            "alternative": "General enjoyment of rolling again."
+          },
+          "answer": "Move the star threshold from 5 to 4. In the current build, keeping a first-roll 4 scores 4 while rerolling has expected value 4.167. At threshold 4, keeping scores 6 while rerolling has expected value 4.5. Compare the two builds and record the reroll rate on first-roll-4 opportunities. Star chasing predicts a lower rate when 4 already earns the star. General reroll taste predicts a similar rate. If the rate does not fall, reject the star-chasing inference and revise the advice.",
+          "experiment": {
+            "change": "Compare current threshold 5 with threshold 4 while keeping every other rule identical.",
+            "observe": "Reroll share among first-roll-4 opportunities in each build.",
+            "reconsider": "If rerolling a 4 does not fall at threshold 4, withdraw the recommendation and inference."
+          },
+          "contrast": {
+            "assumption": "Rerolling a 4 reflects chasing a star.",
+            "hold_fixed": "Fair d6, one reroll, printed values, star value, and allowed threshold range.",
+            "prediction": "At threshold 4, the reroll rate on first-roll 4s falls from the threshold-5 rate.",
+            "rival_prediction": "Under general reroll taste, the reroll rate remains similar across both builds."
+          }
+        }
+      }
+    },
+    "Q20": {
+      "request": {
+        "question": "How can I test whether the clustering follows passenger demand or the prestige of the address? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "In a ferry town the mayor may designate a building as a public stop. A stop currently serves homes on its street. I can change which street receives service. The map has paired parallel streets. Each stop must serve exactly one of the pair, cannot duplicate service and must stay on its original site. No home or building can move.",
+        "observation": "Mayors cluster public stops on the richer street even where the parallel street has longer queues.",
+        "genre": "management"
+      },
+      "criterion": "Serve the paired parallel street instead of the stop's own street. Preserve the site, exclusive coverage and map. Voluntary site designation can vary across matched blocks. Actual coverage per fixed site cannot.",
+      "answers": {
+        "A": null,
+        "B": {
+          "mechanism": {
+            "rule": "Hide or neutralize the richer-street address label on the stop designation screen while keeping site, service and queue information unchanged.",
+            "behavior": "Mayors choose the richer street less often when its label is neutralized, especially where queues are equal.",
+            "experience": "Mayors may feel they are choosing by visible demand rather than status.",
+            "alternative": "Mayors may still cluster on the richer street because its site is more convenient or its queue data is more salient."
+          },
+          "answer": "Test whether clustering tracks demand or address prestige by changing only the stop's displayed address label, not its site or service rule. Keep the current build as control. Compare how often mayors assign a stop to the richer street when queues are equal versus longer on the parallel street. This isolates prestige from demand without moving homes or buildings.",
+          "experiment": {
+            "change": "Run current build and label-neutralized build on matched maps with equal-queue and longer-queue parallel pairs.",
+            "observe": "Richer-street assignment rate per eligible stop opportunity, split by queue condition.",
+            "reconsider": "Reverse the advice if label neutralization does not reduce richer-street assignments in equal-queue pairs."
+          },
+          "contrast": {
+            "assumption": "Address prestige influences stop placement independently of queue length.",
+            "hold_fixed": "Stop sites, paired-street rule, one-stop-per-pair constraint, queue lengths and all other interface information.",
+            "prediction": "Neutralizing the label reduces richer-street assignments in equal-queue pairs but not in pairs where the parallel street has longer queues.",
+            "rival_prediction": "Neutralizing the label leaves richer-street assignment rates unchanged in both equal-queue and longer-queue pairs."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Hide the street's prestige label from the designation choice, leaving demand and queue information visible.",
+            "behavior": "Mayors choose between paired streets with the same service rules but without an address-status cue.",
+            "experience": "Mayors may feel they are choosing by service need rather than status.",
+            "alternative": "Mayors may still cluster on the richer street because they infer demand or future value from other cues."
+          },
+          "answer": "Test whether clustering follows demand or address prestige by removing the visible prestige cue from the street choice while keeping service rules unchanged. If clustering is driven by prestige, it should fall; if driven by demand, it should persist. Compare eligible stop decisions in the current build and the cue-hidden build, measuring the share of stops placed on the richer street when the parallel street has the longer queue.",
+          "experiment": {
+            "change": "Run the current build and a build that hides only the street prestige label.",
+            "observe": "Among eligible paired-street decisions where the parallel street has the longer queue, measure the share of stops placed on the richer street.",
+            "reconsider": "Reverse the advice if hiding prestige does not reduce clustering or if mayors report the cue was not used."
+          },
+          "contrast": {
+            "assumption": "The richer street's prestige cue is influencing stop placement.",
+            "hold_fixed": "Paired streets, one-stop-per-pair rule, fixed sites, and queue information remain unchanged.",
+            "prediction": "Clustering on the richer street falls when the prestige cue is hidden.",
+            "rival_prediction": "Clustering remains similar because queue or demand cues drive the choice."
+          }
+        },
+        "D": null
+      }
+    },
+    "Q21": {
+      "request": {
+        "question": "How would I test whether a familiar setup matters more than checking that production started? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "My bakery keeps producing while the app is closed. On a new branch, the oven starts with the factory recipe. Players can freely choose a recipe after opening the branch. I can replace the startup recipe with the last recipe they selected at the old branch.",
+        "observation": "Players return to a new branch almost immediately to set the old recipe again.",
+        "genre": "idle"
+      },
+      "criterion": "Vary only recipe inheritance at branch startup. Look at voluntary returns or manual edits under both defaults. Automatically starting the old recipe is not a voluntary event.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "New branch starts with the last recipe selected at the old branch instead of the factory recipe.",
+            "behavior": "Players may skip the immediate return to reselect the old recipe.",
+            "experience": "They may feel the branch already reflects their prior choice.",
+            "alternative": "They may return to confirm that production actually started, regardless of recipe."
+          },
+          "answer": "Change only the new-branch startup recipe to the last recipe selected at the old branch; keep the factory recipe as the fallback when no prior selection exists. This tests whether the immediate return is about restoring a familiar setup rather than confirming production started. Compare new branches with and without the carried recipe, measuring the same return behavior in both.",
+          "experiment": {
+            "change": "Assign new branches to carried last recipe versus factory recipe, changing only the startup recipe.",
+            "observe": "Share of eligible new branches with an immediate return to reselect the old recipe, counted per eligible branch opening.",
+            "reconsider": "Reverse the advice if carried-recipe branches show no reduction in immediate reselection returns, or if returns shift to production checks."
+          },
+          "contrast": {
+            "assumption": "The immediate return is driven by restoring a familiar recipe, not by checking production.",
+            "hold_fixed": "Factory fallback, free recipe choice after opening, offline production, and all other branch rules stay unchanged.",
+            "prediction": "Carried-recipe branches show fewer immediate returns to reselect the old recipe than factory-recipe branches.",
+            "rival_prediction": "Immediate returns stay similar because players are checking that production started, not fixing the recipe."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Start each new branch with the player's last selected recipe instead of the factory recipe.",
+            "behavior": "Players either keep the carried recipe or switch it after opening the branch.",
+            "experience": "They may feel their setup was remembered, or may feel the branch starts with an unwanted choice.",
+            "alternative": "Players may switch recipes because they want to inspect or optimize the new branch, not because they value continuity."
+          },
+          "answer": "Test carrying the last selected recipe into the new branch. The current factory default may be fine if players treat branch opening as a fresh choice; carrying it may help if they want continuity. Compare the two builds on the same branch-opening flow.",
+          "experiment": {
+            "change": "Randomly assign eligible new branches to start with the factory recipe or the last selected recipe.",
+            "observe": "Per branch-opening opportunity, record whether the recipe changes before the first production claim and the time to first change.",
+            "reconsider": "Reverse the advice if carried-recipe branches show no reduction in immediate changes or more early changes than factory-default branches."
+          },
+          "contrast": {
+            "assumption": "Players who immediately reset the old recipe are responding to a missing familiar setup.",
+            "hold_fixed": "Branch unlock timing, recipe availability, offline production rules and the ability to change recipes freely after opening.",
+            "prediction": "Carrying the last recipe reduces immediate recipe changes and increases time spent producing with the carried recipe.",
+            "rival_prediction": "Immediate recipe changes stay similar because players inspect or optimize the new branch regardless of the starting recipe."
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "New-branch default recipe changes from factory recipe to last recipe selected at the old branch.",
+            "behavior": "Player opens recipe picker or changes recipe on first return before collecting output.",
+            "experience": "Possible relief from restored familiarity or reassurance from confirming production.",
+            "alternative": "Checking that production started motivates the same early branch return and picker visit."
+          },
+          "answer": "Change only the new-branch startup recipe: default to the last recipe selected at the old branch instead of the factory recipe. Keep offline production, free recipe choice after opening, branch rules and all other inputs fixed. Both states remain reachable because any recipe can still be chosen after opening. Compare first returns to new branches in the current and changed builds. Measure the share of eligible first returns where the player opens the recipe picker before first collection or within two minutes. If familiar setup drives behavior, picker opens and recipe changes should fall in the changed build, especially when the last recipe differs from factory. If checking production drives it, picker opens should stay similar.",
+          "experiment": {
+            "change": "Controlled comparison of current build versus changed build on new branches.",
+            "observe": "Share of eligible first returns to new branches with picker open before first collection or within two minutes.",
+            "reconsider": "Reverse if the changed build shows no picker-open reduction or production-confirmation actions shift in the unpredicted direction."
+          },
+          "contrast": {
+            "assumption": "Players act on first return to restore a familiar recipe or verify production.",
+            "hold_fixed": "Offline output, free recipe choice after opening, branch rules and return timing.",
+            "prediction": "Familiar setup predicts fewer picker opens and recipe changes in the changed build, especially when the last recipe differs from factory.",
+            "rival_prediction": "Production-checking predicts similar picker-open rates across builds with no differential by last recipe."
+          }
+        },
+        "D": null
+      }
+    },
+    "Q22": {
+      "request": {
+        "question": "Could I test whether the rare fish is too unlikely or players just like predictable varieties? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "In an aquarium left running in the background, a player chooses a stable tank or a mutation tank for each clutch. The latter has a 10 percent chance of a rare fish. The only editable setting is that chance in whole percentages between 1 and 40.",
+        "observation": "Returning players still put almost all clutches in stable tanks.",
+        "genre": "idle"
+      },
+      "criterion": "Change the mutation chance to a different integer percentage in the allowed range. A tank assignment is elective. The rare-fish count alone measures outcomes of the changed lottery.",
+      "answers": {
+        "A": null,
+        "B": {
+          "mechanism": {
+            "rule": "Mutation chance rises from 10% to 20%",
+            "behavior": "Players choose mutation tanks for more eligible clutches",
+            "experience": "Players may feel rare fish are attainable rather than a lottery",
+            "alternative": "Players may avoid mutation tanks because stable varieties feel more predictable"
+          },
+          "answer": "Raise the mutation chance from 10% to 20% for one build, leaving stable tanks and all other rules unchanged. This tests whether rarity, not a preference for predictable varieties, drives the stable-tank choice. Compare mutation-tank share per eligible clutch between builds. If share does not rise, or rises without more rare fish, reverse the advice and investigate predictability instead.",
+          "experiment": {
+            "change": "One build at 20% mutation chance versus current 10%",
+            "observe": "Mutation-tank choices divided by eligible clutch opportunities, plus rare fish per mutation clutch",
+            "reconsider": "If mutation-tank share does not rise, or rises without more rare fish, reverse the advice"
+          },
+          "contrast": {
+            "assumption": "Low perceived odds suppress mutation-tank choice",
+            "hold_fixed": "Stable tanks, costs, fish varieties and background running stay unchanged",
+            "prediction": "Mutation-tank share per eligible clutch rises in the 20% build",
+            "rival_prediction": "Mutation-tank share stays flat because players prefer predictable varieties"
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Mutation-tank rare-fish chance, raised from 10% to 20%.",
+            "behavior": "Returning players may assign more clutch-choice opportunities to mutation tanks.",
+            "experience": "Rare fish may feel attainable while stable tanks still offer known varieties.",
+            "alternative": "Players may stay with stable tanks because they value predictable varieties more than rarity."
+          },
+          "answer": "Current rare-fish chance in mutation tanks is 10%. Endorse 20%, a permitted whole percentage. Stable tanks and all other rules stay fixed. Both builds allow either tank for every clutch. Feasibility: 20 is within 1–40, and expected rares per 100 mutation clutches rise from 10 to 20. Test current 10% against 20% with returning players. Measure mutation-tank choices per clutch-choice opportunity. If share does not rise, rarity is not the main barrier and I would reverse the advice toward predictability.",
+          "experiment": {
+            "change": "One controlled comparison of current 10% rare chance against a 20% build.",
+            "observe": "Returning players' mutation-tank choices divided by all clutch-choice opportunities, with raw counts.",
+            "reconsider": "If mutation-tank share does not rise at 20%, reverse the advice and investigate predictable-variety preference."
+          },
+          "contrast": {
+            "assumption": "Returning players prefer stable tanks mainly because the known 10% rare chance feels too low.",
+            "hold_fixed": "Stable-tank outcomes, breeding rules, background runtime, and the allowed 1–40 whole-percent range.",
+            "prediction": "The 20% build raises mutation-tank share among returning players versus the 10% build.",
+            "rival_prediction": "The 20% build leaves mutation-tank share near baseline among returning players."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Raise mutation-tank rare-fish chance from 10% to 20% in one build.",
+            "behavior": "Players choose mutation tanks more often per eligible clutch.",
+            "experience": "Rare fish may feel attainable rather than hopeless.",
+            "alternative": "Players avoid mutation tanks because stable tanks feel predictable, not because odds are low."
+          },
+          "answer": "Raise the mutation tank's rare-fish chance from 10% to 20% for one test build, leaving stable tanks unchanged. This tests whether low odds suppress mutation use, rather than predictability preference. Compare mutation-tank share per eligible clutch between builds. If share stays flat while rare-fish sightings rise, odds were not the barrier; reverse the advice and test a predictability cue instead.",
+          "experiment": {
+            "change": "One build with 20% mutation chance versus current 10%, same players and session length.",
+            "observe": "Mutation-tank choices divided by all eligible clutch choices, plus rare-fish sightings per mutation clutch.",
+            "reconsider": "If mutation share does not rise while rare-fish sightings do, reverse the advice and test a predictability cue instead."
+          },
+          "contrast": {
+            "assumption": "Low rare-fish odds discourage mutation-tank selection.",
+            "hold_fixed": "Stable tank odds, clutch timing, and all other settings stay identical.",
+            "prediction": "Mutation-tank share rises in the 20% build versus the 10% build.",
+            "rival_prediction": "Mutation-tank share stays flat; players prefer predictable stable tanks regardless of odds."
+          }
+        }
+      }
+    },
+    "Q23": {
+      "request": {
+        "question": "Could I test whether an edge landing deters the dash? Show how the landing still fits. Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "At a split the skater may take stepping stones or use a straight dash starting at position zero. The dash lands with the skater centered at 12. The landing platform covers positions 10 through 18 including both edges. The skater extends 2 units on each side. Dash length is my only dial and must be a whole number from 11 through 19. The entire skater must fit on landing.",
+        "observation": "Players line up for a dash, then turn away and take the stepping stones.",
+        "genre": "arcade"
+      },
+      "criterion": "Choose a different legal center from 13 through 16. Check both edges by accounting for the 2-unit extent. Route choice at the split can vary. A fully contained dash cannot cross the platform edge.",
+      "answers": {
+        "A": {
+          "mechanism": {
+            "rule": "Dash length 12 centers the skater at 12, spanning 10–14.",
+            "behavior": "Player chooses dash or stepping stones at the split.",
+            "experience": "May feel safe enough to attempt the dash.",
+            "alternative": "Players may avoid the dash because stepping stones feel more rewarding, not because of edge risk."
+          },
+          "answer": "Set dash length to 12. The skater spans 10–14, inside the 10–18 platform, so the whole body fits. Lengths 11–13 also fit; 14–19 overhang. Test 12 against your current build, since the prior suggestion is missing. The observed turn-away may reflect edge risk or simply a preference for stepping stones; one reaction cannot separate them.",
+          "experiment": {
+            "change": "Compare current build against dash length 12 only.",
+            "observe": "Dash attempts divided by eligible split opportunities, plus landing outcomes.",
+            "reconsider": "If dash attempts do not rise at length 12, edge risk is not the main deterrent."
+          },
+          "contrast": {
+            "assumption": "Edge overhang is what deters the dash.",
+            "hold_fixed": "Same split, stepping stones, and dash input timing.",
+            "prediction": "With length 12, dash attempts rise versus the current build.",
+            "rival_prediction": "Dash attempts stay flat if stepping stones are preferred for other reasons."
+          }
+        },
+        "B": {
+          "mechanism": {
+            "rule": "Dash length 12 instead of the current value",
+            "behavior": "Skater lands centered at 12, spanning 10–14, fully inside 10–18",
+            "experience": "May feel less risky than an edge landing",
+            "alternative": "Players avoid the dash because stepping stones feel faster or safer"
+          },
+          "answer": "Set dash length to 12, so the skater spans 10–14 and fits the 10–18 platform with 4 units to spare. Test 12 against the current build, changing only dash length. Edge landings are not the only reason to avoid the dash: the stepping stones may simply feel safer or faster. Measure dash attempts per eligible split, not wins.",
+          "experiment": {
+            "change": "Only dash length: 12 versus current build",
+            "observe": "Dash attempts divided by eligible split opportunities",
+            "reconsider": "If attempts do not rise, edge landing is not the main deterrent"
+          },
+          "contrast": {
+            "assumption": "Edge landings are what deter the dash",
+            "hold_fixed": "Same level, stepping stones, and dash input",
+            "prediction": "Dash attempts per eligible split rise with length 12 versus current",
+            "rival_prediction": "Dash attempts stay flat; avoidance tracks stepping-stone preference"
+          }
+        },
+        "C": {
+          "mechanism": {
+            "rule": "Change only dash length dial from 12 to 14, keeping start 0, platform 10 to 18, 2 unit skater extent and whole number range 11 to 19.",
+            "behavior": "At each eligible split, observable choice is dash or stepping stones. Measure whether player initiates dash before taking stones.",
+            "experience": "Possible reduced worry about clipping edge when interior landing, but feeling is not observed.",
+            "alternative": "Stepping stones may be preferred for familiarity or control rather than edge risk."
+          },
+          "answer": "Use dash length 14 in a test build versus current 12. At 12 center 12 places skater at [10,14] so left edge touches platform edge. At 14 center 14 places skater at [12,16], fully inside [10,18]. Both values are allowed. At each eligible split, choose dash or stepping stones. Measure dash initiations per eligible split arrival. If edge landing deters, interior should raise dash initiation. If stepping stones are preferred for another reason, rate should stay similar. Reverse if interior does not raise it.",
+          "experiment": {
+            "change": "Compare current dash length 12 with test dash length 14 in otherwise identical builds.",
+            "observe": "Dash initiations divided by eligible split arrivals where both options are available.",
+            "reconsider": "Reverse if interior build does not raise dash initiation per eligible split arrival versus current edge build."
+          },
+          "contrast": {
+            "assumption": "Edge landing deters dash uptake more than interior landing.",
+            "hold_fixed": "Stepping stones, start 0, platform 10 to 18, skater extent 2, and dial range 11 to 19.",
+            "prediction": "Interior build has higher dash initiation per eligible split arrival than current edge build.",
+            "rival_prediction": "If stepping stones are preferred for another reason, dash initiation remains similar across builds."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Dash length from current 12 to proposed 14.",
+            "behavior": "At an eligible split, choosing straight dash versus stepping stones.",
+            "experience": "Possible hesitation or safety from landing-edge clearance.",
+            "alternative": "Possible speed or efficiency advantage of dashing regardless of edge margin."
+          },
+          "answer": "Current dash length is 12: the skater spans 10-14, so the entire skater fits but its left edge exactly touches platform edge 10. Change dash length to 14: the skater spans 12-16, fitting within 10-18 with 2-unit clearance on each side. Lengths 11 and 17-19 fail to fit, while 12-16 fit. Test against the current 12 build. Measure dash-choice share among eligible splits. If edge landing deterred dashing, length 14 should raise that share. Reverse the advice if it does not rise or falls increase.",
+          "experiment": {
+            "change": "Run one comparison between current dash length 12 and dash length 14.",
+            "observe": "Dash choices divided by all eligible dash-or-stepping-stones split opportunities in each build.",
+            "reconsider": "Reverse if dash-choice share does not rise at length 14 or if landing falls increase."
+          },
+          "contrast": {
+            "assumption": "Landing on the platform edge deters players from choosing dash.",
+            "hold_fixed": "Platform 10-18 inclusive, skater width 4, start 0, allowed lengths 11-19, stepping stones and outcomes.",
+            "prediction": "Dash-choice share is higher in length 14 build than length 12.",
+            "rival_prediction": "Dash-choice share is similar in both builds if speed or efficiency drives choice."
+          }
+        }
+      }
+    },
+    "Q24": {
+      "request": {
+        "question": "How might I test whether they are saving the shield for the barrel or dodge every sign by habit? Recommend one change and a controlled test against the current build. Give two different predictions, a measure per eligible opportunity and a result that would make you reverse the advice. Use a relevant game example only if it helps.",
+        "brief": "A runner can duck under a sign or sidestep it. A shield currently absorbs the next collision with either a sign or a rolling barrel. I can restrict which obstacle consumes the shield. It must still block exactly one qualifying collision. All other contacts must have the normal unshielded effect. Obstacle order, inputs and lives stay fixed.",
+        "observation": "Players sidestep signs even while shielded and a barrel is approaching.",
+        "genre": "arcade"
+      },
+      "criterion": "Restrict consumption to one obstacle class. Preserve one-use shielding, schedule and controls. Compare voluntary avoidance when shielded before a mixed encounter. Directly counting which class spends the shield only restates the rule.",
+      "answers": {
+        "A": null,
+        "B": null,
+        "C": {
+          "mechanism": {
+            "rule": "Shield blocks only barrel collisions; signs never consume it.",
+            "behavior": "Player may sidestep signs even when shielded, or stop doing so if the dodge was only shield-saving.",
+            "experience": "Players may feel the shield is a dedicated barrel resource, or may feel sign dodging is now pointless.",
+            "alternative": "Players sidestep signs by habit regardless of shield state, so the restriction changes nothing."
+          },
+          "answer": "Restrict the shield to barrels only, so signs always have their normal unshielded effect. This tests whether sidestepping signs is deliberate shield-saving or habit. Compare against the current build where signs also consume the shield.",
+          "experiment": {
+            "change": "Barrel-only shield consumption versus current any-obstacle consumption.",
+            "observe": "Per eligible shielded sign opportunity, record whether the player sidesteps; compare rates across builds.",
+            "reconsider": "If sign sidestep rates while shielded do not fall, the habit explanation is better supported and the restriction may not be worth keeping."
+          },
+          "contrast": {
+            "assumption": "Sidestepping signs while shielded reflects saving the shield for barrels.",
+            "hold_fixed": "Obstacle order, inputs, lives, and one-collision shield capacity.",
+            "prediction": "Under barrel-only shields, sign sidesteps while shielded drop versus the current build.",
+            "rival_prediction": "Under barrel-only shields, sign sidestep rates while shielded stay similar to the current build."
+          }
+        },
+        "D": {
+          "mechanism": {
+            "rule": "Shield consumes only on barrel collisions; signs never consume it.",
+            "behavior": "Players may stop sidestepping signs when a barrel is approaching.",
+            "experience": "Players may feel the shield is a deliberate barrel resource rather than a general safety net.",
+            "alternative": "Players sidestep signs by habit regardless of shield state."
+          },
+          "answer": "Restrict the shield to barrels only, so signs always have their normal unshielded effect. This tests whether sidestepping signs reflects saving the shield for barrels or a general dodge habit. Compare against the current build with obstacle order, inputs and lives fixed.",
+          "experiment": {
+            "change": "Barrel-only shield consumption versus current any-obstacle consumption, same obstacle sequence.",
+            "observe": "Share of eligible sign opportunities (shield active, barrel approaching) where the player sidesteps, per player.",
+            "reconsider": "If sign sidesteps stay flat or rise, the habit account is better supported and the restriction should be revisited."
+          },
+          "contrast": {
+            "assumption": "Sidestepping signs while shielded is a deliberate choice to preserve the shield for barrels.",
+            "hold_fixed": "Obstacle order, inputs, lives and shield count per run.",
+            "prediction": "Under barrel-only shielding, sign sidesteps while shielded and a barrel approaches drop versus the current build.",
+            "rival_prediction": "Under barrel-only shielding, sign sidestep rates stay similar to the current build, indicating habit."
+          }
+        }
+      }
+    }
+  }
+}

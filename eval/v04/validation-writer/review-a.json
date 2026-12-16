@@ -1,0 +1,461 @@
+{
+  "panels_sha256": "eb8632835109deda76b5d3cdb6f7289ee107de990f7b288bf065483511c2cb6f",
+  "cases": {
+    "R01": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The parallel bottleneck is nine ticks and a rinse fits exactly at 13."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The proposal tracks voluntary acceptance per shift under a reachable deadline."
+      },
+      "C": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A deadline of 14 also allows a rinse and excludes the side job."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Empty-bench offers supply the same denominator under both deadlines."
+      }
+    },
+    "R02": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Fifteen wins leave a majority of failures and make the gamble worth 3.33 seals on average."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The two dice counts and the refusal to retain a flat attempt rate are explicit."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Threshold 8 still fails on 21 of 36 outcomes and is incorrectly ruled out."
+      }
+    },
+    "R03": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The proposed experiment replaces the old badge in both arms and loses the requested control."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The shared upgraded badge is tested against the old one using choices per offer."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The stated rival depends on a shuffle icon missing from both tested builds."
+      }
+    },
+    "R04": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "The proposed cause depends on a shorter absence with no specified link to the measured long return."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The basket keeps 14 and 16 at the two returns, and waking is affordable in both arms."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A fall of over ten percentage points across comparable returns gives a concrete cutoff."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Paying leaves two or six pearls, a distinction that could change voluntary waking."
+      }
+    },
+    "R05": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Playback lasts 1020 ms and the first choice is counted once per opening."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The 900 ms sequence preserves the controls and allows a comparison with rechecking habits."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The timing comparison fits, but the fallback proposes changing a cue outside the flash setting."
+      }
+    },
+    "R06": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Terrain alone cannot identify the joint hazard of paper, ridge and rain."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Weather alone cannot establish the visible hazard claimed here, and changing payoffs is outside scope."
+      }
+    },
+    "R07": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Fresh-board Trace spending can separate orientation from attraction to the moving beam."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Both exposures change together and the opening choice can shift toward an immediate turn."
+      },
+      "C": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      }
+    },
+    "R08": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The player is described as picking the saved perk even though the build fixes it."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The two explanations differ on Molt uptake with the same eligible opportunities."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The wing reward stays fixed while the saved switch can change willingness to restart."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Counting every eligible return avoids selecting only players who opened the card."
+      }
+    },
+    "R09": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The teaching cue moves to the crest and the eligible population reaches the silent wave."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "A share among claps omits players who coast on the first wave."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A rebound clap per first wave is variable and the rollback also checks for more misses."
+      }
+    },
+    "R10": {
+      "A": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "Scored taps conflate willingness with easier scoring, and the fallback changes feedback."
+      },
+      "B": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The last scoring tap moves from 200 to 350 ms and attempts are counted separately from scores."
+      },
+      "D": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "At the arch there is no travel time left and no tap at the proposed offset can score."
+      }
+    },
+    "R11": {
+      "A": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Nearest dispatch may reduce overrides for travel reasons or leave spoilage concerns intact."
+      },
+      "B": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Override frequency per opening can separate priority mismatch from distrust."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "note": "Protecting the longest wait cannot explain overriding a helper already serving it first."
+      },
+      "D": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      }
+    },
+    "R12": {
+      "A": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No proposal was available."
+      },
+      "B": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "A price of four also permits just one copy from six available wax."
+      },
+      "C": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Passing cannot rise while the complementary purchase rate is unchanged."
+      },
+      "D": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "One copy leaves a wax at five, and purchase share across eligible fairs can still vary."
+      }
+    }
+  }
+}

@@ -9,11 +9,17 @@ from typing import Annotated, Any, Literal
 from pydantic import BaseModel, Field, StringConstraints, ValidationError
 
 from ..flash import Completion, payload
+from ..steam import AppId
 from .depth import CURRENT
+from .design_context import Contrast, DesignerLine
+from .design_evidence import Channel, Grounding, Scope
 from .design_search import contextual_sources
 from .discovery import Citation, Evidence, cite
 from .draws import Draw, Odds, odds
+from .fieldwork import EXPANDED
+from .genres import Genre
 from .reader import no_duplicates
+from .replay_limits import Issue, Window
 from .service import Library
 from .sources import Key, Record
 
@@ -95,12 +101,21 @@ class Request(Record):
     brief: str = Field(default="", max_length=1600)
     observation: str = Field(default="", max_length=1000)
     pins: list[Key] = Field(default_factory=list, max_length=3)
+    app: AppId | None = Field(default=None, strict=True)
+    channel: Channel | None = None
+    genre: Genre | None = Field(default=None, exclude_if=lambda v: v is None)
 
 
 class Prior(Record):
     question: Question
     answer: str = Field(max_length=3000)
     memory: str = Field(max_length=1200)
+    context: list[DesignerLine] = Field(default_factory=list, max_length=6)
+    cited: list[Key] = Field(default_factory=list, max_length=3)
+    genres: list[Genre] = Field(default_factory=list, max_length=6, exclude_if=lambda v: not v)
+    review_revision: str | None = Field(
+        default=None, max_length=128, exclude_if=lambda v: v is None
+    )
 
 
 class Plan(Record):
@@ -138,6 +153,31 @@ class Draft(Record):
     question: str | None = Field(default=None, max_length=500)
 
 
+class ProposalView(Record):
+    """Only public advice fields. A feasibility check never needs citation excerpts."""
+
+    status: Literal["proposal", "explanation", "clarify", "insufficient"]
+    answer: str = Field(min_length=3, max_length=3000)
+    revision: str = Field(min_length=1, max_length=600)
+    mechanism: Mechanism | None
+    contrast: Contrast | None
+    experiment: Experiment | None
+    question: str | None = Field(max_length=500)
+
+
+Problem = Annotated[
+    str,
+    StringConstraints(
+        strip_whitespace=True, min_length=5, max_length=180, pattern=r"^[^\x00-\x1f]+$"
+    ),
+]
+
+
+class Discarded(Record):
+    problem: str = Field(min_length=5, max_length=370, pattern=r'^[^\x00-\x1f"\\]+$')
+    draft: ProposalView
+
+
 class Receipt(Record):
     stage: str
     model: str
@@ -147,6 +187,7 @@ class Receipt(Record):
     completion_tokens: int
     cache_hits: int
     ms: float
+    discarded: Discarded | None = Field(default=None, exclude_if=lambda value: value is None)
 
 
 class ClaimCheck(Record):
@@ -178,6 +219,35 @@ def pair_budget(baseline: Odds) -> PairBudget | None:
     )
 
 
+class RecoveryProof(Window):
+    """One attributed browser observation shared on this consultation."""
+
+    observation: str = Field(min_length=1, max_length=500)
+
+
+class ReplayCheck(Record):
+    """An issue limits the answer to the verified paths and an explicit question."""
+
+    paths: list[RecoveryProof] = Field(min_length=1)
+    issue: Issue | None
+
+
+class SourceReview(Record):
+    """Two search windows, with only the selected window used for the answer."""
+
+    outcome: Literal[
+        "unavailable", "no_search", "no_new_records", "still_missing", "new_citation", "partial"
+    ]
+    original_scope: Scope
+    original_searches: list[str]
+    original_keys: list[Key]
+    original_citations: list[Key]
+    query: Phrase | None = None
+    channel: Channel | None = None
+    next_scope: Scope | None = None
+    next_keys: list[Key] = Field(default_factory=list)
+
+
 class Advice(Draft):
     edition: str
     turn: int
@@ -191,9 +261,26 @@ class Advice(Draft):
     transfer_questions: bool = False
     citation_mode: Literal["excerpt", "record"] = "excerpt"
     payment: PairBudget | None = None
+    contrast: Contrast | None = None
+    context: list[DesignerLine] = Field(default_factory=list, max_length=6)
+    grounding: Grounding | None = None
+    replay: ReplayCheck | None = Field(default=None, exclude_if=lambda v: v is None)
+    source_review: SourceReview | None = Field(default=None, exclude_if=lambda v: v is None)
 
     def prior(self, question: str) -> Prior:
-        return Prior(question=question, answer=self.answer, memory=self.memory)
+        return Prior(
+            question=question,
+            answer=self.answer,
+            memory=self.memory,
+            context=self.context,
+            cited=[s.key for s in self.sources] if self.grounding else [],
+            genres=self.grounding.scope.genres
+            if self.grounding and not self.grounding.scope.conflict
+            else [],
+            review_revision=self.grounding.project.revision
+            if self.grounding and self.grounding.project
+            else None,
+        )
 
 
 def encode(value: Any) -> str:
@@ -230,6 +317,7 @@ def generate[T: BaseModel](
     limit: int,
     *,
     require_questions: bool = False,
+    retry_extra: str = "",
 ) -> T:
     text = encode(data)
     for attempt in range(2):
@@ -240,6 +328,7 @@ def generate[T: BaseModel](
                 prompt += RETRY_RECORD
             elif schema is Draft:
                 prompt += RETRY_EXCERPT
+            prompt += retry_extra
         result = call(stage, payload(prompt, text, output="json_object", limit=limit))
         usage = result.usage
         receipts.append(
@@ -258,7 +347,7 @@ def generate[T: BaseModel](
             value = json.loads(result.content, object_pairs_hook=no_duplicates)
             if require_questions:
                 bind_statements(value, data["evidence"])
-            parsed = schema.model_validate(value)
+            parsed = schema.model_validate(value, context=data)
             if isinstance(parsed, ClaimCheck) and bool(parsed.issue) != bool(parsed.replacement):
                 raise ValueError("An unsupported inference needs a replacement")
             if isinstance(parsed, Draft):
@@ -317,6 +406,12 @@ def advise(
     experimental_review: bool = False,
 ) -> Advice:
     """Commit conversation state only after both model stages and key checks succeed."""
+    if lib.pack.plan.pack == EXPANDED:
+        from .design_dialogue import consult
+
+        return consult(lib, call, request, history)
+    if request.app is not None or request.channel is not None or request.genre is not None:
+        raise ValueError("Scope filters on consultation require the v0.4 edition")
     if any(key not in lib.pack.apps for key in request.pins):
         raise ValueError("Unknown pinned reference")
     receipts: list[Receipt] = []

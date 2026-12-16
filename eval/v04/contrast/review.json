@@ -1,0 +1,907 @@
+{
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "editorial_sha256": "88d70dd9e78e2ea0f779f71e7187a2e6a7876ae991d53c8cd252d10a676ff5db",
+  "original_sha256": "9fc17a9124ca0d08117a523fb39fe9a1b486dd7df119c9cee5f9635b31412dd0",
+  "followup_sha256": "8defcca4285386f24720ae9972d13da0a78515aafbd34f9490dabff55a8f944c",
+  "followup_panel_sha256": "1586e19b1b53fa10025a8908cb2ddf5800c745ea0a76919c4685301d9827cfbb",
+  "reused": 42,
+  "additional": 47,
+  "counts": {
+    "reject_pass": 4,
+    "reject_hold": 50,
+    "retain_pass": 21,
+    "retain_hold": 14
+  },
+  "pairs": [
+    {
+      "positive": "g1040550-r2cc2903653a42a-68da01b124",
+      "negative": "g1040550-r7723bdd85d29bf-e6ba1d3f86",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": true,
+      "id": "x027",
+      "reason": "trade-off",
+      "rationale": "The absence of a separate guide leaves one player confused. The other finds learning through simple introductory levels effective."
+    },
+    {
+      "positive": "pirates-r27bc2b8f37cee1-7432158e1a",
+      "negative": "pirates-r9c6d508351ffe3-c1e24345c8",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x001",
+      "reason": "unclear",
+      "rationale": "The first player enjoys unlocking cards. The second objects to repeated play for unspecified content, which may involve different unlocks."
+    },
+    {
+      "positive": "g1054550-r0acc6d9b2e8e92-c6e4198c69",
+      "negative": "g1054550-r5a51b6181aba15-8ad60c1e47",
+      "editorial": "missing-appraisal",
+      "released": false,
+      "masked_pass": false,
+      "id": "d098",
+      "reason": "unclear",
+      "rationale": "The accounts describe incompatible stacking rules and only one names a mode. A common effect under the same rule is unestablished."
+    },
+    {
+      "positive": "g1054550-rc7e1361e508333-913e564521",
+      "negative": "g1054550-rd4adaee2078acc-bd51fd0653",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "x038",
+      "reason": "different-perception",
+      "rationale": "One player finds little opportunity to connect card effects. The other finds pairing them easy and enjoyable."
+    },
+    {
+      "positive": "train-r79daee2c9d2ec2-09e97ced35",
+      "negative": "train-r0734b905bff32a-c309d01b0b",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": false,
+      "id": "d025",
+      "reason": "different-feature",
+      "rationale": "Repeated upgrade choices for spells or monsters differ from the experience of summoning creatures and casting spells in combination."
+    },
+    {
+      "positive": "train-r8b19667a783a07-ffcf4bfd22",
+      "negative": "train-r0734b905bff32a-c309d01b0b",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x042",
+      "reason": "unclear",
+      "rationale": "One player describes repeating two upgrade paths. A comparison of card designs with another game does not identify those paths."
+    },
+    {
+      "positive": "g1108370-r82f66abb7fe780-15ea045761",
+      "negative": "g1108370-r83b9074d704b2d-faf7e383de",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d104",
+      "reason": "different-feature",
+      "rationale": "The strongest strategies can feel repetitive even when the full range of cards and troops provides variety."
+    },
+    {
+      "positive": "vault-r26bc49fbc280d8-b3b51bdd61",
+      "negative": "vault-ra0ae45e5aa132d-893bc4fddf",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "x028",
+      "reason": "different-feature",
+      "rationale": "Giving up draws to retain a card and discarding cards to produce energy are different exchanges."
+    },
+    {
+      "positive": "g1190160-r6567cc0ad1321a-6567cc0ad1",
+      "negative": "g1190160-rbdd848caaf40c6-623c03101c",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "x045",
+      "reason": "different-perception",
+      "rationale": "Replaying puzzles for alternate solutions feels tedious to one player while the other praises those solutions and the replay value."
+    },
+    {
+      "positive": "g1260590-r75003cbef8c0fb-fbec79fed1",
+      "negative": "g1260590-r695e1eb3afee77-80def0217a",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x012",
+      "reason": "missing-appraisal",
+      "rationale": "One player reports that precise timing can increase returns without saying whether they enjoy that timing requirement."
+    },
+    {
+      "positive": "g1295320-r66adcc2e6001a7-66adcc2e60",
+      "negative": "g1295320-r05c348fb7120c1-8c9d2caa65",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": true,
+      "id": "x014",
+      "reason": "different-perception",
+      "rationale": "One player finds the hints spoil independent solving by revealing the answer. The other expressly praises the quality of the hint system."
+    },
+    {
+      "positive": "g1337890-r69a1914beed20c-69a1914bee",
+      "negative": "g1337890-rc16494d0095406-c16494d009",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d063",
+      "reason": "different-context",
+      "rationale": "Resuming after death during play and loading a chapter save have different stated boundaries. Mid-chapter recovery is unspecified."
+    },
+    {
+      "positive": "g1373260-r53dc7fd701dffa-0cf27abe8a",
+      "negative": "g1373260-r0702482a3c2c1d-03910a3423",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": true,
+      "id": "x035",
+      "reason": "different-perception",
+      "rationale": "One player finds restricted movement across combat squares slow and awkward. The other enjoys moving on the board during turn-based combat."
+    },
+    {
+      "positive": "g1412960-rc4ead7d9a2ade3-89e792ede8",
+      "negative": "g1412960-r0946b33f78489c-073ee802c4",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "d019",
+      "reason": "different-perception",
+      "rationale": "The tutorial left one player confused for a long time while the other found its explanations clear despite many initial rules."
+    },
+    {
+      "positive": "g1557740-r6d8729fedfda61-c54d874918",
+      "negative": "g1557740-reee1c5c42b088d-acac174077",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "d047",
+      "reason": "different-perception",
+      "rationale": "One player finds the available upgrades too limited to sustain play. The other values their variety and combinations."
+    },
+    {
+      "positive": "g1628610-r7f7e841a6b9329-7f7e841a6b",
+      "negative": "g1628610-r4290047aa84300-d6ff19444d",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "d115",
+      "reason": "different-perception",
+      "rationale": "One player finds the level hints inadequate. The other values their guidance for helping them discover how movement works."
+    },
+    {
+      "positive": "alina-r962a270a1c0905-2016f572b6",
+      "negative": "alina-r228b6dca2117f5-0e05fe2295",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "x003",
+      "reason": "different-feature",
+      "rationale": "Pushing enemies around an arena and taking an evasive step while waiting for a favorable outcome are different actions."
+    },
+    {
+      "positive": "alina-rc5815ac897eebb-26481cd393",
+      "negative": "alina-r0797af1d5f67b6-3d86e27da1",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "x039",
+      "reason": "different-feature",
+      "rationale": "The cost of changing a deck differs from the appeal of the cards available to choose."
+    },
+    {
+      "positive": "g1727590-r1071db04714a1f-9df907e37b",
+      "negative": "g1727590-rd4fb42cf906eda-5b2a1f1595",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "d123",
+      "reason": "unclear",
+      "rationale": "The first names Library rewards on failure. The second refers broadly to roguelike elements without identifying the rule that wastes time."
+    },
+    {
+      "positive": "g1793250-ra250c29764dbdd-b43a19d956",
+      "negative": "g1793250-r1f64d42da1e5bc-e0304c8e42",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "x036",
+      "reason": "different-perception",
+      "rationale": "Removing a card to replenish the hand is the same requirement one player dislikes and the other finds interesting."
+    },
+    {
+      "positive": "g1887360-rafac8dbce9dede-0d007c7d58",
+      "negative": "g1887360-r9b972161eaeeba-4c14fcd143",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": false,
+      "id": "d061",
+      "reason": "unclear",
+      "rationale": "Random attack and defense events need not mean random timing cues. Only the second statement specifies when indicators appear."
+    },
+    {
+      "positive": "g1919460-r5633c71c5dca9b-26003d592e",
+      "negative": "g1919460-r24a346ad3b06b1-303d569200",
+      "editorial": "different-context",
+      "released": false,
+      "masked_pass": false,
+      "id": "d020",
+      "reason": "different-context",
+      "rationale": "Reaching a boss and reaching an unspecified numerical milestone are different tests of build viability."
+    },
+    {
+      "positive": "backpack-r19dad6e3af7114-170b6e9e68",
+      "negative": "backpack-r1449c724ef94f9-79051101c1",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "x034",
+      "reason": "different-feature",
+      "rationale": "Arranging inventory to form combinations differs from whether particular items recognize expected partners."
+    },
+    {
+      "positive": "g1996430-r23b8c52f84304b-f8b43ec522",
+      "negative": "g1996430-r5f9c3d279e4ed2-5f9c3d279e",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "d036",
+      "reason": "different-perception",
+      "rationale": "Both evaluate directing enemy actions. One dislikes doing it while the other finds the extra control strategically interesting."
+    },
+    {
+      "positive": "g1996430-r5709706927a32a-f52c5e2405",
+      "negative": "g1996430-rb63a856479eb27-de427ce737",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": false,
+      "id": "x002",
+      "reason": "missing-appraisal",
+      "rationale": "One player values directing enemy turns. The other reports when they stopped playing without explicitly judging that interaction."
+    },
+    {
+      "positive": "g2009860-r0a1f218624a948-a604aa27ae",
+      "negative": "g2009860-r56a0880e193c04-509a2d73ea",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "x044",
+      "reason": "different-perception",
+      "rationale": "Both assess tower range visibility while planning routes. One values the information shown and the other finds inspecting individual fields inadequate."
+    },
+    {
+      "positive": "g2050590-r31279ed46c9eb1-f255ef43e7",
+      "negative": "g2050590-r5f154ff874b0e0-d190938065",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d093",
+      "reason": "different-feature",
+      "rationale": "One attributes poor replay motivation to the limited card and relic pools. The other credits achievements with prompting exploration."
+    },
+    {
+      "positive": "g2056210-r0704c9734e3f38-a8c0492d3f",
+      "negative": "g2056210-r458539bc0c7e03-458539bc0c",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d124",
+      "reason": "different-feature",
+      "rationale": "Avoiding additions to a random pool through unlock design differs from an existing imbalance between two pools."
+    },
+    {
+      "positive": "g2056210-r0e6eccd7c94924-897e02fada",
+      "negative": "g2056210-rbdf79913778ce4-7e447c5fb4",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x024",
+      "reason": "unclear",
+      "rationale": "The general complaint about repetition does not identify pilot selection or the pair of randomized buffs as its target."
+    },
+    {
+      "positive": "starvaders-rb20470ab9cb4cc-6d0a80f023",
+      "negative": "starvaders-r39aaa34ea8ec6a-d5d5811bc8",
+      "editorial": "unclear",
+      "released": false,
+      "masked_pass": false,
+      "id": "d135",
+      "reason": "unclear",
+      "rationale": "One describes the absence of save loading while the other praises a randomized way to load within a run. The same rule is not established."
+    },
+    {
+      "positive": "g2113050-rb6696e82573cdb-e57b8529c7",
+      "negative": "g2113050-ra511e2e8d155ac-a511e2e8d1",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "x006",
+      "reason": "unclear",
+      "rationale": "The report of too many effects in later fights does not identify unrestricted card use as the cause of the overload."
+    },
+    {
+      "positive": "g2140850-r39ef151ef010c3-39ef151ef0",
+      "negative": "g2140850-r2bce00f4806075-09494f497f",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "d072",
+      "reason": "unclear",
+      "rationale": "The first player values continued card growth without saying it is uncapped. The second specifically objects to unlimited scaling."
+    },
+    {
+      "positive": "g2174510-r51b1b5659e25f4-51b1b5659e",
+      "negative": "g2174510-raf3886979dface-deed5841ab",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": true,
+      "id": "d097",
+      "reason": "trade-off",
+      "rationale": "One player values deciding a race through management alone. The other is disappointed that the same indirect control excludes driving."
+    },
+    {
+      "positive": "cobalt-r0f1addd6515552-8c7f51635c",
+      "negative": "cobalt-r498315adef8433-498315adef",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": false,
+      "id": "d070",
+      "reason": "missing-appraisal",
+      "rationale": "The first player identifies dodging as distinctive without expressing approval of it. Only the second judges its appeal."
+    },
+    {
+      "positive": "g2212790-r681218c19e1a71-c974371730",
+      "negative": "g2212790-r1441c1d6c8d588-12fa0b6586",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": false,
+      "id": "d082",
+      "reason": "different-feature",
+      "rationale": "One values elapsed time between narrative fragments. The other objects to the active work required to unlock them."
+    },
+    {
+      "positive": "g227580-r52ecfe77c1cd95-52ecfe77c1",
+      "negative": "g227580-r34fe94ed3f993c-d510914aac",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": true,
+      "id": "x013",
+      "reason": "different-perception",
+      "rationale": "Mouse input feels trouble-free to one player and awkward to the other when dragging and preparing moves."
+    },
+    {
+      "positive": "g2289750-rd692824111180d-57a5327fd1",
+      "negative": "g2289750-r30334212383544-b7f4d15c95",
+      "editorial": "different-context",
+      "released": false,
+      "masked_pass": false,
+      "id": "x016",
+      "reason": "different-context",
+      "rationale": "The complaint concerns stalls during early attempts. The other account describes longer runs through sustained focus on a hero."
+    },
+    {
+      "positive": "g2328730-r1c73ebdba145c7-31806e1800",
+      "negative": "g2328730-r2c764a81e253df-2c764a81e2",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "x004",
+      "reason": "different-context",
+      "rationale": "The complaint singles out contradiction testing from a particular level. The general praise for introducing rules does not address that stage."
+    },
+    {
+      "positive": "g2328730-r927b0bbe808151-fe0b73d818",
+      "negative": "g2328730-rc8d9e5fb354847-57ddf74321",
+      "editorial": "different-context",
+      "released": false,
+      "masked_pass": false,
+      "id": "d108",
+      "reason": "different-context",
+      "rationale": "Only the praise singles out handcrafted levels. The statement about trial and error does not identify which levels resisted deduction."
+    },
+    {
+      "positive": "g2348090-re40d15a63574e4-46b8372150",
+      "negative": "g2348090-r42434b2b9bbb30-746f1b6d72",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "d008",
+      "reason": "different-context",
+      "rationale": "Only one account identifies rating mode. The other does not establish where the slow increase in difficulty occurred."
+    },
+    {
+      "positive": "tavern-r2f85ba1b0f6b4f-9807b56974",
+      "negative": "tavern-r1b64209c66ae46-62f9723747",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": false,
+      "id": "x008",
+      "reason": "different-feature",
+      "rationale": "Discovering interactions among cards differs from forming a build across a large pool of cards and trinkets."
+    },
+    {
+      "positive": "g2400960-r729a8e3d88e163-457b34cf2f",
+      "negative": "g2400960-r6d46551478a9e1-996f4821a5",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": true,
+      "id": "x011",
+      "reason": "trade-off",
+      "rationale": "Combining two preset deck halves keeps decisions manageable for one player while preventing another from pairing desired cards."
+    },
+    {
+      "positive": "g2427770-r04a91a04ebcb88-a4be693be1",
+      "negative": "g2427770-r446638b04f8896-cc322ccea2",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "d083",
+      "reason": "different-perception",
+      "rationale": "One player finds moving the hand cumbersome and wants different inputs. The other enjoys manipulating that hand with the mouse."
+    },
+    {
+      "positive": "g2468100-r3a97a7ce0f7ab8-3a97a7ce0f",
+      "negative": "g2468100-rf98b505e0c3289-e6cac0df25",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d105",
+      "reason": "different-feature",
+      "rationale": "Variation in mechanics across attempts differs from the experience of executing a combination across deck paths."
+    },
+    {
+      "positive": "diceomancer-r7f848cba8fe0db-790b592a93",
+      "negative": "diceomancer-r10099f0a7e67a4-10099f0a7e",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": false,
+      "id": "d002",
+      "reason": "different-feature",
+      "rationale": "The complaint concerns reading a crowded interface. The praise concerns combining effects and increasing card values."
+    },
+    {
+      "positive": "diceomancer-ree6e5efea855a0-ee6e5efea8",
+      "negative": "diceomancer-r7f271636f13a26-6e45d46935",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "x025",
+      "reason": "unclear",
+      "rationale": "Only one statement names the supreme die. A complaint about needing one die to win does not identify its attribute-changing ability."
+    },
+    {
+      "positive": "g2536960-r7451d179e89a74-2172419e6a",
+      "negative": "g2536960-rc2ad38b8ce375a-0b56c79df6",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": false,
+      "id": "d031",
+      "reason": "different-context",
+      "rationale": "Only one account concerns rewards retained after investing a full run and losing to the final boss."
+    },
+    {
+      "positive": "g2652600-r979466e4426fa2-979466e442",
+      "negative": "g2652600-re76be19485ea5a-eff3beb08e",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d044",
+      "reason": "different-feature",
+      "rationale": "Optimizing item placement and explaining links between shared attributes are distinct design choices."
+    },
+    {
+      "positive": "g2693930-r2d3c7a1de786aa-2d3c7a1de7",
+      "negative": "g2693930-r6c536537737a98-ee4fc9b5d5",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "x030",
+      "reason": "different-perception",
+      "rationale": "Adapting to each dice roll feels strategically exciting to one player and like routine number matching to the other."
+    },
+    {
+      "positive": "g2693930-r551de665e22acc-5fbcf1c59c",
+      "negative": "g2693930-r9d1a8fa9b65651-7b0ab474a1",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "d029",
+      "reason": "different-feature",
+      "rationale": "One credits short attempts and lasting relics. The other describes a lack of progress on defeat without identifying either feature."
+    },
+    {
+      "positive": "g2719030-r433bce5a5f5c20-433bce5a5f",
+      "negative": "g2719030-r4c413354480472-8c760520ce",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "x010",
+      "reason": "different-perception",
+      "rationale": "One player finds the size of stat gains between runs reasonable. The other considers them too small relative to basic damage."
+    },
+    {
+      "positive": "g2784470-r45f7707b295e94-3aa4313828",
+      "negative": "g2784470-r1d35b32b6e52e3-1d35b32b6e",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": false,
+      "id": "d086",
+      "reason": "different-context",
+      "rationale": "General freedom to construct decks does not address how many strong options remain for a given king after extended play."
+    },
+    {
+      "positive": "g2870340-r50a98742b0512c-8f38fa49c2",
+      "negative": "g2870340-rde44ad6522e0f5-fd919b2eed",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": true,
+      "id": "d076",
+      "reason": "trade-off",
+      "rationale": "One player dislikes permanently losing creatures from a deck. The other values that same loss for making the creatures feel real."
+    },
+    {
+      "positive": "g2870430-r4390d4ced7f288-a77de84c86",
+      "negative": "g2870430-ra92654986f6330-a4546f77e1",
+      "editorial": "unclear",
+      "released": false,
+      "masked_pass": false,
+      "id": "x031",
+      "reason": "unclear",
+      "rationale": "The players disagree about managing chance in general but specify no shared random event or means of influencing it."
+    },
+    {
+      "positive": "g3056110-r42bfac7093ef44-e79e292f1a",
+      "negative": "g3056110-r7839ea5307b0f2-ce37a77616",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": false,
+      "id": "x032",
+      "reason": "unclear",
+      "rationale": "The first player names a wingsuit. The second describes steering and speed adjustments without identifying what they control."
+    },
+    {
+      "positive": "g3144340-r20135212e7b1a7-f0f477ad4d",
+      "negative": "g3144340-r441b0bc88bab11-f714888817",
+      "editorial": "unclear",
+      "released": false,
+      "masked_pass": false,
+      "id": "x037",
+      "reason": "unclear",
+      "rationale": "The two accounts use different genre descriptions without identifying a shared rule for what can change on a restart."
+    },
+    {
+      "positive": "g3219010-re05f6e59d474f5-bb8d95a850",
+      "negative": "g3219010-r0e8cb800b96311-0e8cb800b9",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x023",
+      "reason": "unclear",
+      "rationale": "The statements do not establish that board interactions between carriages use the same card combinations criticized in deck construction."
+    },
+    {
+      "positive": "g3284290-r43b637a15fd0fe-2f9df0f0d3",
+      "negative": "g3284290-ra077d2d89cc215-bdbd081201",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": true,
+      "id": "x041",
+      "reason": "trade-off",
+      "rationale": "Using space as a spending resource creates interesting enemy interactions for one player but lets bosses cut another player's usable budget by blocking spaces."
+    },
+    {
+      "positive": "g3284290-r78bdaa192ef546-bb89ecf8c6",
+      "negative": "g3284290-r953d3c894cc406-210e2dfdf1",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "d132",
+      "reason": "trade-off",
+      "rationale": "Fitting cards into grid spaces gives one player strategic options. The other finds that the same placement constraint leaves little choice beyond matching shapes."
+    },
+    {
+      "positive": "g3284290-r839bc828c858da-15893d8787",
+      "negative": "g3284290-r953d3c894cc406-210e2dfdf1",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x005",
+      "reason": "unclear",
+      "rationale": "Only the first player identifies position as an energy cost. The second describes blocked defensive card slots without establishing that cost rule."
+    },
+    {
+      "positive": "g3298430-rcc60d16fac5a8d-d3e45274fc",
+      "negative": "g3298430-r6345843d436a64-e29d89756d",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x015",
+      "reason": "different-context",
+      "rationale": "Only the second account specifies campaign starts. It does not establish whether those missions use the same guaranteed cards."
+    },
+    {
+      "positive": "g3330210-r24183182f3d450-24183182f3",
+      "negative": "g3330210-rdba88bc34fc818-dba88bc34f",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": false,
+      "id": "x046",
+      "reason": "different-feature",
+      "rationale": "Predictable ingredient paths and limited overlap differ from the range of decks another player has tried."
+    },
+    {
+      "positive": "g3333700-r18b6bb080ab7b7-bb9f8e9725",
+      "negative": "g3333700-r2db1d45e780d0c-a68bc44f25",
+      "editorial": "missing-appraisal",
+      "released": false,
+      "masked_pass": false,
+      "id": "x040",
+      "reason": "missing-appraisal",
+      "rationale": "The first player describes what combinations can accomplish without evaluating the need for a specific partner."
+    },
+    {
+      "positive": "g3333700-r518c946ffd1013-518c946ffd",
+      "negative": "g3333700-r8ed7427199d4e6-01633f4f07",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d134",
+      "reason": "different-feature",
+      "rationale": "A widening gap between score targets and deck power differs from whether card statistics persist across fights."
+    },
+    {
+      "positive": "g3410180-r67c7c3446837e2-67c7c34468",
+      "negative": "g3410180-rfa05006f796e85-b063abed1c",
+      "editorial": "different-context",
+      "released": false,
+      "masked_pass": false,
+      "id": "x020",
+      "reason": "different-context",
+      "rationale": "Changing an established build within a run differs from trying new combinations across playthroughs."
+    },
+    {
+      "positive": "g3410180-rd8fd62aa8e2b2b-75e34ee68f",
+      "negative": "g3410180-raf85afa8660eeb-af85afa866",
+      "editorial": "different-context",
+      "released": false,
+      "masked_pass": false,
+      "id": "x033",
+      "reason": "different-context",
+      "rationale": "Progress while playing with the corruption modifier differs from the incentive to continue after reaching the stated milestones."
+    },
+    {
+      "positive": "g3509230-r030f2bd6487985-b456a6f0fb",
+      "negative": "g3509230-ra4a326191b1d73-8e76260a2a",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x026",
+      "reason": "different-feature",
+      "rationale": "The first player dislikes the specific modifications for sale. The second describes variation between runs without evaluating those shop offerings."
+    },
+    {
+      "positive": "g3509230-r3bbaee2d6cb432-66d62f51dc",
+      "negative": "g3509230-r58f8bb819852db-b736cd6c5a",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x007",
+      "reason": "unclear",
+      "rationale": "The first player objects to losing three slots. The second welcomes harder boards without identifying which restrictions changed."
+    },
+    {
+      "positive": "g3573070-r9e04de985c1187-af993d76aa",
+      "negative": "g3573070-r62cca7662bb1d3-5277f4120a",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "d024",
+      "reason": "different-perception",
+      "rationale": "One sees ample variety in the four-character roster and its deck options. The other considers the roster and eight main builds insufficient."
+    },
+    {
+      "positive": "g3833300-r2d97fa70a38049-5b416f20ad",
+      "negative": "g3833300-rcbafa3d80d3914-b138447be3",
+      "editorial": "unclear",
+      "released": false,
+      "masked_pass": false,
+      "id": "d113",
+      "reason": "unclear",
+      "rationale": "Random modifiers and generation of new cards might be related but the statements do not establish a shared generation rule."
+    },
+    {
+      "positive": "g3850030-r8d97dbcc84124c-dde2031140",
+      "negative": "g3850030-r8e650a9b5e7c75-5337969a95",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "x022",
+      "reason": "different-context",
+      "rationale": "Needing first place for an achievement differs from voluntarily aiming for it while improving a personal score."
+    },
+    {
+      "positive": "g3917700-r519f8443576d39-aef8906782",
+      "negative": "g3917700-rf5ba68194822a4-e443004949",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d075",
+      "reason": "different-context",
+      "rationale": "Comparing the release to a demo differs from comparing randomly generated content across runs."
+    },
+    {
+      "positive": "g3948580-r4bf85561abb711-30ab3e94e6",
+      "negative": "g3948580-re63119312e99e2-ed08f0d29a",
+      "editorial": "missing-appraisal",
+      "released": false,
+      "masked_pass": false,
+      "id": "x018",
+      "reason": "missing-appraisal",
+      "rationale": "Both describe uncertainty in ball movement. The first gives no judgment that this uncertainty is desirable."
+    },
+    {
+      "positive": "g3948580-r7807a6671ff7a1-3351e9c14f",
+      "negative": "g3948580-r5ba19bfed79378-385a44b39e",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": false,
+      "id": "x019",
+      "reason": "different-feature",
+      "rationale": "Card bonuses can vary a board while barely changing the round outcome. The accounts evaluate those separate effects."
+    },
+    {
+      "positive": "g3948580-rfc91c1d08abcc4-b159b77402",
+      "negative": "g3948580-re6459a8af93bad-df86aa4dcd",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": false,
+      "id": "d074",
+      "reason": "missing-appraisal",
+      "rationale": "Both mention choosing between cards and upgrades. The second describes the budget constraint without judging the choice it creates."
+    },
+    {
+      "positive": "g493080-r3d696f4da9c827-1c4dd423ab",
+      "negative": "g493080-rc28a6d34d61c98-0184da05b0",
+      "editorial": "different-context",
+      "released": false,
+      "masked_pass": false,
+      "id": "d077",
+      "reason": "different-context",
+      "rationale": "The grind is tied to exhausting viable starting paths. The broader praise for learning and unlocks does not address that point in progression."
+    },
+    {
+      "positive": "g505640-rff59147bb03e5b-6a971de2df",
+      "negative": "g505640-r4ddf6fc0915b57-8af194a5ba",
+      "editorial": "different-context",
+      "released": false,
+      "masked_pass": false,
+      "id": "x047",
+      "reason": "different-context",
+      "rationale": "Time available for weighing one's own actions differs from inactivity during an opponent's turn in a live match."
+    },
+    {
+      "positive": "g511470-r889c3b2312e359-3a945ddca7",
+      "negative": "g511470-r0868b418c508dc-f9aa4fdb86",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": true,
+      "id": "d028",
+      "reason": "trade-off",
+      "rationale": "Obscuring the image and pieces feels like artificial difficulty to one player and makes identifying the picture enjoyable for the other."
+    },
+    {
+      "positive": "g770100-rb53d4ce0c62e51-ba40fdb8d9",
+      "negative": "g770100-r62ab0371de59d8-5ada5e6370",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "d010",
+      "reason": "different-perception",
+      "rationale": "The tutorial helped one player grasp the basic rules quickly while repeated attempts left the other unable to understand early play."
+    },
+    {
+      "positive": "g770100-r2b5c7a663b5e94-a5b8231902",
+      "negative": "g770100-rde25ae40ec082f-01223b034f",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "x021",
+      "reason": "different-feature",
+      "rationale": "The first player questions how distinct dungeons feel apart from their bosses. The second enjoys the bosses and learning characters."
+    },
+    {
+      "positive": "g823910-r5d5ccd30f746b3-a14eaf0f6f",
+      "negative": "g823910-r0d78994d00d3f5-c3409a5ac0",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "d040",
+      "reason": "different-feature",
+      "rationale": "The complaint concerns time needed to earn upgrades and content. The praise concerns benefits retained across runs."
+    },
+    {
+      "positive": "g823910-r0a796e5624a2dd-9c0cc1e352",
+      "negative": "g823910-r4ced2d7d852575-b079437176",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "x017",
+      "reason": "different-perception",
+      "rationale": "One player finds the dungeon structure repetitive across runs. The other values the variation in randomized dungeons."
+    },
+    {
+      "positive": "dice-reae4ea5b0907a6-9d89a3b82d",
+      "negative": "dice-rb0d83f96ee5c1f-f34f2cceec",
+      "editorial": "trade-off",
+      "released": true,
+      "masked_pass": false,
+      "id": "x009",
+      "reason": "different-feature",
+      "rationale": "Limited building options within a character differ from the distinct dice rules available across classes."
+    },
+    {
+      "positive": "g919370-r62bec30fe909a8-ab95df3d40",
+      "negative": "g919370-rd1fa9d0542e526-d1fa9d0542",
+      "editorial": "missing-appraisal",
+      "released": false,
+      "masked_pass": false,
+      "id": "d003",
+      "reason": "different-feature",
+      "rationale": "The number of available build types and the pleasure of assembling two particular combinations are separate judgments."
+    },
+    {
+      "positive": "g920680-rd71bf4a8bf2e3e-d06bbf71ab",
+      "negative": "g920680-r940d4d39872721-1ae327f3b9",
+      "editorial": "unclear",
+      "released": false,
+      "masked_pass": false,
+      "id": "x029",
+      "reason": "unclear",
+      "rationale": "The accounts name gold and treasure cards without establishing whether they are the same cards or impose the same hand penalty."
+    },
+    {
+      "positive": "g953580-rea50f48ab4134c-d416fd93a3",
+      "negative": "g953580-r1e063dc9532ba6-b22811d0d1",
+      "editorial": "misleading-label",
+      "released": false,
+      "masked_pass": false,
+      "id": "d049",
+      "reason": "unclear",
+      "rationale": "General dissatisfaction with controls does not identify steering or vehicle weight as the problem."
+    },
+    {
+      "positive": "gordian-rc4ee221d0f973e-045c506b09",
+      "negative": "gordian-rb900600978e2cb-88f438f029",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d030",
+      "reason": "different-feature",
+      "rationale": "Repeating actions after a build stabilizes differs from having many choices while developing that build."
+    },
+    {
+      "positive": "ring-r76750bb907df96-0f037d890a",
+      "negative": "ring-rfb34c5c287fe2f-eab4d9b7d8",
+      "editorial": "different-perception",
+      "released": true,
+      "masked_pass": true,
+      "id": "x043",
+      "reason": "different-perception",
+      "rationale": "Working out attack damage takes repeated calculation for one player while the other finds that the core statistics make damage clear."
+    },
+    {
+      "positive": "ring-rde85a5b438d7df-2e5e6fff6e",
+      "negative": "ring-r0c4c0b80591bdf-6facfc84de",
+      "editorial": "different-feature",
+      "released": false,
+      "masked_pass": false,
+      "id": "d092",
+      "reason": "different-feature",
+      "rationale": "Enjoyment of item interactions after learning the statistics differs from the quality of explanations during learning."
+    }
+  ]
+}

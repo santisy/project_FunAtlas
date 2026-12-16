@@ -37,6 +37,8 @@ def args(lib, f):
     return dict(
         edition=lib.edition,
         app=f.app,
+        members=None,
+        focus=sorted(lib.pack.focus),
         tag=tags.get(f.tag),
         topic=f.topic,
         phase=f.phase,

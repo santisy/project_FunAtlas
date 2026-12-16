@@ -1,0 +1,106 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"edition\": \"7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd\",\n  \"match\": \"anchored\",\n  \"apps\": [],\n  \"no_match\": [],\n  \"results\": [\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g3871550-r7225cae7014d64-7225cae701\",\n      \"app\": 3871550,\n      \"game\": \"Little Immortal Cultivator\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found that casually taking a few cards to reach an eight-level synergy felt satisfying despite the rough interface.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g2644610-r62b7f23d84a70d-a686b2ad0c\",\n      \"app\": 2644610,\n      \"game\": \"Menace from the Deep\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found the cards too similar and lacking synergy, leaving most turns as a choice between blocking or attacking.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g1725410-r4d94e9d80837d9-df5df65991\",\n      \"app\": 1725410,\n      \"game\": \"Talespinner\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player enjoyed building card synergies and found the narrative chapter choices added variety through positive or negative effects.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"diceomancer-r7f848cba8fe0db-790b592a93\",\n      \"app\": 2501600,\n      \"game\": \"DICEOMANCER\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player found card keywords could combine for strong synergy and that the supreme die made card values explode.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g1861090-rd1d4fdffa87344-256dba9674\",\n      \"app\": 1861090,\n      \"game\": \"Dire Destiny : Time Travel\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player felt there was too little synergy between attack-card and buff-card systems.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g3177890-rfe7ebc8c586a81-d7aebf65cd\",\n      \"app\": 3177890,\n      \"game\": \"Rana Card\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player saw no synergy between cards or relics and no point in combining strategies.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"starvaders-r3a05e492e00bd3-61c772894f\",\n      \"app\": 2097570,\n      \"game\": \"StarVaders\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player felt card and artifact synergies were well designed without overshadowing the player's combo choices, and praised the boss fights.\",\n      \"version\": null,\n      \"limit\": \"One review under a particular set of play conditions. It cannot establish frequency or cause.\"\n    },\n    {\n      \"genre\": \"deckbuilder\",\n      \"key\": \"g2095290-rd55048b43cfedd-d18b1f023e\",\n      \"app\": 2095290,\n      \"game\": \"Theseus Protocol\",\n      \"kind\": \"reaction\",\n      \"statement\": \"One player felt weapon-card synergy was weakened, leaving weapons useful mainly for filtering and burning cards.\",\n      \"version\": null,\n      \"limit\": \"One Early Access review. The release build may differ, and other players may disagree.\"\n    }\n  ],\n  \"guidance\": \"These match the filters. Text retrieval, when used, requires a matching term. Check source limits.\",\n  \"status\": \"matches\",\n  \"related\": [],\n  \"exact_count\": 8\n}"
+    }
+  ],
+  "structuredContent": {
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "match": "anchored",
+    "apps": [],
+    "no_match": [],
+    "results": [
+      {
+        "genre": "deckbuilder",
+        "key": "g3871550-r7225cae7014d64-7225cae701",
+        "app": 3871550,
+        "game": "Little Immortal Cultivator",
+        "kind": "reaction",
+        "statement": "One player found that casually taking a few cards to reach an eight-level synergy felt satisfying despite the rough interface.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g2644610-r62b7f23d84a70d-a686b2ad0c",
+        "app": 2644610,
+        "game": "Menace from the Deep",
+        "kind": "reaction",
+        "statement": "One player found the cards too similar and lacking synergy, leaving most turns as a choice between blocking or attacking.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g1725410-r4d94e9d80837d9-df5df65991",
+        "app": 1725410,
+        "game": "Talespinner",
+        "kind": "reaction",
+        "statement": "One player enjoyed building card synergies and found the narrative chapter choices added variety through positive or negative effects.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "diceomancer-r7f848cba8fe0db-790b592a93",
+        "app": 2501600,
+        "game": "DICEOMANCER",
+        "kind": "reaction",
+        "statement": "One player found card keywords could combine for strong synergy and that the supreme die made card values explode.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g1861090-rd1d4fdffa87344-256dba9674",
+        "app": 1861090,
+        "game": "Dire Destiny : Time Travel",
+        "kind": "reaction",
+        "statement": "One player felt there was too little synergy between attack-card and buff-card systems.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g3177890-rfe7ebc8c586a81-d7aebf65cd",
+        "app": 3177890,
+        "game": "Rana Card",
+        "kind": "reaction",
+        "statement": "One player saw no synergy between cards or relics and no point in combining strategies.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "starvaders-r3a05e492e00bd3-61c772894f",
+        "app": 2097570,
+        "game": "StarVaders",
+        "kind": "reaction",
+        "statement": "One player felt card and artifact synergies were well designed without overshadowing the player's combo choices, and praised the boss fights.",
+        "version": null,
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause."
+      },
+      {
+        "genre": "deckbuilder",
+        "key": "g2095290-rd55048b43cfedd-d18b1f023e",
+        "app": 2095290,
+        "game": "Theseus Protocol",
+        "kind": "reaction",
+        "statement": "One player felt weapon-card synergy was weakened, leaving weapons useful mainly for filtering and burning cards.",
+        "version": null,
+        "limit": "One Early Access review. The release build may differ, and other players may disagree."
+      }
+    ],
+    "guidance": "These match the filters. Text retrieval, when used, requires a matching term. Check source limits.",
+    "status": "matches",
+    "related": [],
+    "exact_count": 8
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.4.0"
+    }
+  }
+}

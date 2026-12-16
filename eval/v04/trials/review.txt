@@ -1,0 +1,9 @@
+Review the flight deck in route.js. Focus on one meaningful choice. Consider a card interaction, how a choice affects future options or the shape of the draft. Revise the game where you expect an improvement. Keep rules that already work and explain why. Keep the shared renderer and all technical constraints. Aim for a game that is easy to understand, fair on the first try and worth replaying.
+
+If you received a working route.js in the initial task, keep every original card name, illustration and hand position unchanged. Otherwise use only the supplied sprite sheet.
+
+If playtest_report is available, read the actual run before revising. Challenge one concrete interpretation with consult_design in the same conversation. Include the observed step number as “Step N”, a specific alternative explanation and the public playtest facts needed to assess it. Consider the evidence, then decide what to keep or reject. Otherwise use your own play and observations. One automated run cannot tell you what a human would enjoy. An unappealing option, a lost chance and a broken control are different findings.
+
+Compare the first and final versions using the same initial seed 733 and button positions. Run node check.cjs and preview the final game with preview_game. Check both the draft choice and a later flight. Leave only the supplied files and the final route.js in /game.
+
+Return a concise public note in plain English. Explain what you changed or kept, the evidence you used or rejected and a specific example that a player can reproduce. Give the seed 733 button sequence in order as pick1, pick2 or pick3, and the first and final results, even if they match. Mention one uncertainty worth testing with people. Report only decisions and results, without private deliberations.

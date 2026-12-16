@@ -14,6 +14,14 @@ MODEL = "deepseek-flash"
 ENDPOINT = "https://api.deepseek.com/chat/completions"
 
 
+class FlashHTTPError(RuntimeError):
+    """Expose the provider status without logging the request or response body."""
+
+    def __init__(self, status: int) -> None:
+        self.status = status
+        super().__init__(f"DeepSeek HTTP {status}")
+
+
 class Usage(BaseModel):
     prompt_tokens: int = Field(ge=0)
     completion_tokens: int = Field(ge=0)
@@ -116,7 +124,7 @@ class Flash:
         except httpx.HTTPError as err:
             raise RuntimeError(f"DeepSeek network failure ({type(err).__name__})") from None
         if not response.is_success:
-            raise RuntimeError(f"DeepSeek HTTP {response.status_code}")
+            raise FlashHTTPError(response.status_code)
         data = response.json()
         choice = data["choices"][0]
         return Completion(

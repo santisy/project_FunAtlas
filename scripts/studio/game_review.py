@@ -12,17 +12,19 @@ from threading import Lock
 from typing import Literal
 
 from mcp.server import MCPServer
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 from funatlas.config import Settings
 from funatlas.flash import Flash
 from funatlas.studio.design_mcp import LIVE, server
 from funatlas.studio.design_model import DesignModel
-from funatlas.studio.mcp import READ
+from funatlas.studio.mcp import QUEUE, READ
+from funatlas.studio.revisions import Project, enable
 from funatlas.studio.service import open_library
 
 from .game_player import grant, public_critique, run
 from .last_chance import analyze
+from .playtest_feedback import Nomination, Selection, losing_endings, nominate
 
 
 class Progress(BaseModel):
@@ -44,6 +46,7 @@ class Findings(Progress):
     branch: dict | None = None
     moves: list[dict] | None = None
     next_offset: int | None = None
+    decision: dict | None = Field(default=None, exclude_if=lambda value: value is None)
 
 
 class Recovery(BaseModel):
@@ -55,6 +58,8 @@ class Recovery(BaseModel):
     step: int | None = None
     played: str | None = None
     alternative: list[str] | None = None
+    losing_endings_after_played: int | None = Field(default=None, exclude_if=lambda v: v is None)
+    further_clicks_to_win: int | None = Field(default=None, exclude_if=lambda v: v is None)
     traceHash: str | None = None
     error: str | None = None
 
@@ -71,6 +76,7 @@ def review_server(
     assets=None,
     search_budget=500,
     factory=None,
+    profile=None,
 ) -> Iterator[MCPServer]:
     if out.exists() or not 1 <= limit <= 160 or not 0 <= seed < 2**32:
         raise ValueError("Choose a fresh report folder, valid seed and action limit")
@@ -79,6 +85,8 @@ def review_server(
     with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(max_workers=1) as pool:
         approved = Path(tmp) / "approved"
         files = grant(game, approved, assets)
+        if profile:
+            profile.approve(approved, files, seed, limit)
         mcp = server(lib, model)
         job = None
         recovery = None
@@ -110,7 +118,15 @@ def review_server(
             with lock:
                 if job is None:
                     job = pool.submit(
-                        run, approved, out, lib, model, seed=seed, limit=limit, progress=update
+                        run,
+                        approved,
+                        out,
+                        lib,
+                        model,
+                        seed=seed,
+                        limit=limit,
+                        progress=update,
+                        profile=profile,
                     )
                 return Progress(**state())
 
@@ -133,6 +149,7 @@ def review_server(
                         "traceHash": report["traceHash"],
                         "critique": public_critique(report),
                         "branch": report["branch"],
+                        "decision": report.get("decision"),
                         "moves": actions[offset : offset + 10],
                         "next_offset": offset + 10 if offset + 10 < len(actions) else None,
                     }
@@ -147,7 +164,7 @@ def review_server(
 
         @mcp.tool(annotations=READ)
         def find_recovery(build: str) -> Recovery:
-            """After an approved playtest loss, search legal continuations backwards for the last recoverable choice. Uses offline browser computation only. Pass the same approved build digest to start or poll. A budget limit is inconclusive. A found continuation was clicked through to a win. Its labels start at the reported one-based step."""
+            """After an approved loss, search legal continuations backwards for the last recoverable choice. Uses offline browser computation only. Supply the approved build digest to start or poll. A budget limit is inconclusive. A found continuation was clicked through to a win. Its labels start at the reported one-based step. Losing endings count terminal paths after the original action in this deterministic replay, never player probabilities."""
             nonlocal recovery
             if build != files["index.html"]:
                 raise ValueError("The approved game hash is required")
@@ -179,7 +196,38 @@ def review_server(
                     traceHash=report["traceHash"],
                     played=report["moves"][step - 1]["label"] if step else None,
                     alternative=[r["label"] for r in result["moves"][step - 1 :]] if step else None,
+                    losing_endings_after_played=losing_endings(result),
+                    further_clicks_to_win=len(result["moves"]) - step if step else None,
                 )
+
+        if isinstance(lib.reviews, Project):
+
+            @mcp.tool(annotations=QUEUE)
+            def submit_playtest_step(selection: Selection) -> Nomination:
+                """Nominate one replayed click for local project review. Choose a relevant public evidence key, one-based move and traceHash from playtest_report. Set include_recovery only for the matching step after find_recovery reports a replayed win. A reviewer must approve it separately."""
+                with lock:
+                    if state()["status"] != "complete":
+                        raise ValueError("Wait for a completed playtest report")
+                    alternative = None
+                    if selection.include_recovery:
+                        if not recovery or not recovery.done() or recovery.exception() is not None:
+                            raise ValueError("Complete a recovery search before including it")
+                        alternative = recovery.result()
+                        if (
+                            alternative.get("status") != "found"
+                            or alternative["step"] != selection.move
+                        ):
+                            raise ValueError("Choose the step of a verified recovery")
+                    return nominate(
+                        lib.reviews,
+                        out,
+                        job.result(),
+                        files,
+                        selection.evidence,
+                        selection.move,
+                        selection.trace,
+                        alternative,
+                    )
 
         yield mcp
 
@@ -192,6 +240,9 @@ def main():
     parser.add_argument("--seed", type=int, default=733)
     parser.add_argument("--limit", type=int, default=128)
     parser.add_argument(
+        "--sky", action="store_true", help="Check the sealed Sky Post game tree after play"
+    )
+    parser.add_argument(
         "--search-budget",
         type=int,
         default=500,
@@ -202,11 +253,18 @@ def main():
     )
     args = parser.parse_args()
     os.umask(0o077)
+    profile = None
+    if args.sky:
+        from .trial4.reviewer import FlightReview
+
+        profile = FlightReview()
+    expanded = args.sky or os.environ.get("FUNATLAS_EDITION") == "v04"
+    edition = {"expanded": True} if expanded else {"current": True}
     with (
-        open_library(Settings(), current=True) as lib,
+        open_library(Settings(), **edition) as lib,
         Flash() as api,
         review_server(
-            lib,
+            enable(lib) if expanded else lib,
             DesignModel(api),
             args.allow_game,
             args.out,
@@ -215,6 +273,7 @@ def main():
             assets=args.assets,
             search_budget=args.search_budget,
             factory=args.factory,
+            profile=profile,
         ) as mcp,
     ):
         mcp.run(transport="stdio")

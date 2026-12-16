@@ -1,5 +1,6 @@
 """Every database test uses a disposable, unique schema. No network source calls."""
 
+from contextlib import contextmanager
 from uuid import uuid4
 
 import pytest
@@ -18,8 +19,8 @@ def pack():
     return load()
 
 
-@pytest.fixture(scope="session")
-def store(pack):
+@contextmanager
+def isolated_store(pack):
     settings = Settings(schema=f"fa_studio_test_{uuid4().hex}")
     with database(settings, max_size=3) as pool:
         try:
@@ -37,13 +38,19 @@ def store(pack):
 
 
 @pytest.fixture(scope="session")
+def store(pack):
+    with isolated_store(pack) as settings:
+        yield settings
+
+
+@pytest.fixture(scope="session")
 def library(store):
     with open_library(store, feedback=True) as lib:
         yield lib
 
 
-@pytest.fixture(scope="module")
-def encoded(store, pack, library):
+@contextmanager
+def indexed(store, pack):
     with database(store) as pool, pool.connection() as conn:
         report = publish(conn, pack, Encoder(store.cache))
         try:
@@ -51,3 +58,20 @@ def encoded(store, pack, library):
                 yield lib, report
         finally:
             publish(conn, pack, None)
+
+
+@pytest.fixture(scope="module")
+def encoded(store, pack, library):
+    with indexed(store, pack) as result:
+        yield result
+
+
+@pytest.fixture
+def fresh_index(pack):
+    # The first-install test must start with no stored vectors, in any module order.
+    with (
+        isolated_store(pack) as settings,
+        open_library(settings, feedback=True) as text,
+        indexed(settings, pack) as result,
+    ):
+        yield settings, text, result

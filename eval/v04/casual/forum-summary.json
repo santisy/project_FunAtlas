@@ -1,0 +1,139 @@
+{
+  "acquisition_limit": 1490,
+  "builds": {
+    "demo_or_prototype": 777,
+    "unverified": 750
+  },
+  "candidate_projects": 440,
+  "candidate_titles": 419,
+  "catalog_sha256": "0e52eef4abe4648b0b67a85375b8e4a2c9e7064d0f57b06dde98e078d810404c",
+  "confirmed_titles": 149,
+  "cutoff": "2026-12-15T00:00:00+00:00",
+  "depth_sha256": "acaddc73bf22504cf027ef84654c0a2669e840acc047c2f8d96cacb9e94a1367",
+  "depth_titles": 17,
+  "excluded": {
+    "additional_privacy": 2
+  },
+  "excluded_ambiguous_projects": 0,
+  "first_post": "2015-12-26",
+  "groups": {
+    "arcade": {
+      "builds": {
+        "demo_or_prototype": 85,
+        "unverified": 20
+      },
+      "catalog": 1244,
+      "confirmed_titles": 11,
+      "depth_sample": 80,
+      "depth_titles": 2,
+      "inputs": 105,
+      "selected_projects": 42,
+      "selected_titles": 42,
+      "tag_pages": 80,
+      "titles": 10
+    },
+    "idle": {
+      "builds": {
+        "demo_or_prototype": 662,
+        "unverified": 511
+      },
+      "catalog": 1244,
+      "confirmed_titles": 94,
+      "depth_sample": 80,
+      "depth_titles": 11,
+      "inputs": 1173,
+      "selected_projects": 157,
+      "selected_titles": 157,
+      "tag_pages": 100,
+      "titles": 80
+    },
+    "management": {
+      "builds": {
+        "unverified": 40
+      },
+      "catalog": 1244,
+      "confirmed_titles": 12,
+      "depth_sample": 80,
+      "depth_titles": 1,
+      "inputs": 40,
+      "selected_projects": 47,
+      "selected_titles": 47,
+      "tag_pages": 100,
+      "titles": 5
+    },
+    "puzzle": {
+      "builds": {
+        "demo_or_prototype": 28,
+        "unverified": 179
+      },
+      "catalog": 1244,
+      "confirmed_titles": 29,
+      "depth_sample": 80,
+      "depth_titles": 3,
+      "inputs": 207,
+      "selected_projects": 106,
+      "selected_titles": 106,
+      "tag_pages": 100,
+      "titles": 14
+    },
+    "tabletop": {
+      "builds": {
+        "demo_or_prototype": 2
+      },
+      "catalog": 1080,
+      "confirmed_titles": 3,
+      "depth_sample": 80,
+      "depth_titles": 0,
+      "inputs": 2,
+      "selected_projects": 48,
+      "selected_titles": 48,
+      "tag_pages": 80,
+      "titles": 1
+    }
+  },
+  "identities": {
+    "continuation": 73,
+    "heading": 149,
+    "rejected_heading": 25,
+    "rejected_steam_link": 226
+  },
+  "inputs": 1527,
+  "inputs_sha256": "33c0d1568296905d4e97bb5d1e7bbf845d089bc7f28d308606b4cbfe6e30b968",
+  "last_post": "2026-12-08",
+  "pages": {
+    "confirmed_pages": 222,
+    "confirmed_projects": 149,
+    "http_404": 2,
+    "post_blocks": 8792,
+    "project_pages": 400,
+    "tag_pages": 460
+  },
+  "previous_inputs": 1213,
+  "previous_inputs_sha256": "e780a1e2277e749d9ba95991edc222021263a8c4c6a2d455d214c1657886bdca",
+  "requests": {
+    "comments": 73,
+    "projects": 400,
+    "robots": 365,
+    "tags": 462,
+    "terms": 1
+  },
+  "screening": {
+    "kept": 1552,
+    "language": 197,
+    "length": 2362,
+    "low_signal": 1727,
+    "privacy_or_noise": 588
+  },
+  "sections_sha256": "df98bf3e76de1d3545b6e1e148ccc02d3dd8f9fc3d2df8c588f526922ee2e59d",
+  "selected_projects": 400,
+  "selected_projects_sha256": "832229f9a82cd6ee119be511f48f6c9d4e7b7ae32cdf2b4883cb2ced1f425e74",
+  "shortlist": {
+    "kept": 1529,
+    "thread_cap": 23
+  },
+  "stopped": false,
+  "terms_sha256": "b68c4787fc9c6ea9afa0d008220827e293173b08345bf26e758a0c47f1090586",
+  "threads": 1419,
+  "titles": 110,
+  "total_requests": 1301
+}

@@ -14,7 +14,8 @@ from scripts.studio.release import RESULTS
 pytestmark = [pytest.mark.model, pytest.mark.db]
 
 
-def test_full_corpus_vector_index_and_repeat_build(store, encoded, library):
+def test_full_corpus_vector_index_and_repeat_build(fresh_index):
+    store, library, encoded = fresh_index
     lib, report = encoded
     assert report["new_vectors"] == report["units"] == len(lib.pack.apps) + len(lib.pack.studies)
     assert library.edition != lib.edition

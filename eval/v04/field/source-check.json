@@ -1,0 +1,486 @@
+{
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "salt": "funatlas-public-resolution-1/",
+  "rows": [
+    {
+      "key": "g3025160-rddb9b8d8697db8-d627ab128a",
+      "genre": "deckbuilder",
+      "kind": "english",
+      "app": 3025160,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:33.051972+00:00"
+    },
+    {
+      "key": "g2730680-r68808ba1f8d5b9-27e6ef5702",
+      "genre": "deckbuilder",
+      "kind": "english",
+      "app": 2730680,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:34.471286+00:00"
+    },
+    {
+      "key": "g905490-rf5aedccce5382a-b6d52784fe",
+      "genre": "deckbuilder",
+      "kind": "english",
+      "app": 905490,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:35.872197+00:00"
+    },
+    {
+      "key": "g2655590-ra615b0882e3fe6-a615b0882e",
+      "genre": "deckbuilder",
+      "kind": "schinese",
+      "app": 2655590,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:37.281748+00:00"
+    },
+    {
+      "key": "g2223420-r375c318773ac87-ad309d945a",
+      "genre": "deckbuilder",
+      "kind": "schinese",
+      "app": 2223420,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:38.729933+00:00"
+    },
+    {
+      "key": "g264690-r8675eb1abb0736-f6d6ddb682",
+      "genre": "deckbuilder",
+      "kind": "schinese",
+      "app": 264690,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:40.135150+00:00"
+    },
+    {
+      "key": "g1840710-n3a5c309bb633c1-f7f5e7b96b",
+      "genre": "deckbuilder",
+      "kind": "announcement",
+      "app": 1840710,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:41.553526+00:00"
+    },
+    {
+      "key": "g1291540-n9af4176bd6d22f-97308c6938",
+      "genre": "deckbuilder",
+      "kind": "announcement",
+      "app": 1291540,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:42.952393+00:00"
+    },
+    {
+      "key": "g3123120-w1338539577-72033cceb0",
+      "genre": "deckbuilder",
+      "kind": "wiki",
+      "app": 3123120,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:44.992041+00:00"
+    },
+    {
+      "key": "battles-w1381495372-0258f71de0",
+      "genre": "deckbuilder",
+      "kind": "wiki",
+      "app": 2427700,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:46.984919+00:00"
+    },
+    {
+      "key": "g299680-r05ec418350bc19-0d93582a17",
+      "genre": "puzzle",
+      "kind": "english",
+      "app": 299680,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:48.423014+00:00"
+    },
+    {
+      "key": "g591380-ra4e97754ca44a7-f23e042f6f",
+      "genre": "puzzle",
+      "kind": "english",
+      "app": 591380,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:49.867159+00:00"
+    },
+    {
+      "key": "g1617450-r4ae5a72ef08ffd-bb78aac352",
+      "genre": "puzzle",
+      "kind": "english",
+      "app": 1617450,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:51.389238+00:00"
+    },
+    {
+      "key": "g487370-rcc0e15176dda2d-22636dad1b",
+      "genre": "puzzle",
+      "kind": "schinese",
+      "app": 487370,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:52.832634+00:00"
+    },
+    {
+      "key": "g224760-r1527c63aa9fb0c-ca4c34ef5e",
+      "genre": "puzzle",
+      "kind": "schinese",
+      "app": 224760,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:54.252015+00:00"
+    },
+    {
+      "key": "g1946970-r485a86114b93c8-1829a2aea6",
+      "genre": "puzzle",
+      "kind": "schinese",
+      "app": 1946970,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:55.667968+00:00"
+    },
+    {
+      "key": "g1862710-n28ea9111f0ff3c-cadd89a0ed",
+      "genre": "puzzle",
+      "kind": "announcement",
+      "app": 1862710,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:57.062322+00:00"
+    },
+    {
+      "key": "g4483990-n22cbbd42ea742e-29e2d40d40",
+      "genre": "puzzle",
+      "kind": "announcement",
+      "app": 4483990,
+      "status": "verified",
+      "checked": "2026-12-15T22:00:58.483324+00:00"
+    },
+    {
+      "key": "g302180-w1364298681-67128bb137",
+      "genre": "puzzle",
+      "kind": "wiki",
+      "app": 302180,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:00.920540+00:00"
+    },
+    {
+      "key": "g92800-w1348539338-555c4c9c4a",
+      "genre": "puzzle",
+      "kind": "wiki",
+      "app": 92800,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:02.995726+00:00"
+    },
+    {
+      "key": "g1592110-r6d0eca75ef7de7-bac95bd7c1",
+      "genre": "management",
+      "kind": "english",
+      "app": 1592110,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:04.440714+00:00"
+    },
+    {
+      "key": "g5178270-r1f807d2947911b-aa91a442bc",
+      "genre": "management",
+      "kind": "english",
+      "app": 5178270,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:05.851046+00:00"
+    },
+    {
+      "key": "g3510590-r3ef5931b405c57-3ef5931b40",
+      "genre": "management",
+      "kind": "english",
+      "app": 3510590,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:07.264958+00:00"
+    },
+    {
+      "key": "g3558600-redfd614865a57e-edfd614865",
+      "genre": "management",
+      "kind": "schinese",
+      "app": 3558600,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:08.747475+00:00"
+    },
+    {
+      "key": "g2789460-r41d48ccc1dbe10-e27c54015f",
+      "genre": "management",
+      "kind": "schinese",
+      "app": 2789460,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:10.193219+00:00"
+    },
+    {
+      "key": "g564340-r886a473d7634b4-226fcc80bf",
+      "genre": "management",
+      "kind": "schinese",
+      "app": 564340,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:11.740853+00:00"
+    },
+    {
+      "key": "g2715880-n5cd380cf6ca19c-02ae6dc9f6",
+      "genre": "management",
+      "kind": "announcement",
+      "app": 2715880,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:13.229156+00:00"
+    },
+    {
+      "key": "g2819470-nb7f76501b8de93-756de794ec",
+      "genre": "management",
+      "kind": "announcement",
+      "app": 2819470,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:14.657966+00:00"
+    },
+    {
+      "key": "g535930-w1384353529-480448bbf4",
+      "genre": "management",
+      "kind": "wiki",
+      "app": 535930,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:17.485398+00:00"
+    },
+    {
+      "key": "g1847240-w1384601799-20ab69c240",
+      "genre": "management",
+      "kind": "wiki",
+      "app": 1847240,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:19.897019+00:00"
+    },
+    {
+      "key": "g4600920-rb9b7302da5dcb7-24661c0e72",
+      "genre": "idle",
+      "kind": "english",
+      "app": 4600920,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:21.332725+00:00"
+    },
+    {
+      "key": "g4089330-r94794a2d0adf86-d67608d028",
+      "genre": "idle",
+      "kind": "english",
+      "app": 4089330,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:22.736422+00:00"
+    },
+    {
+      "key": "g4392310-r79b1ef33dc0ce1-1952ab32d6",
+      "genre": "idle",
+      "kind": "english",
+      "app": 4392310,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:24.192099+00:00"
+    },
+    {
+      "key": "g3194550-r993587ca39d484-993587ca39",
+      "genre": "idle",
+      "kind": "schinese",
+      "app": 3194550,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:25.607883+00:00"
+    },
+    {
+      "key": "g4134650-r5b6381ea346e20-5b6381ea34",
+      "genre": "idle",
+      "kind": "schinese",
+      "app": 4134650,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:27.035230+00:00"
+    },
+    {
+      "key": "g5088440-r17259148ed27a2-5f92b53cf9",
+      "genre": "idle",
+      "kind": "schinese",
+      "app": 5088440,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:28.462627+00:00"
+    },
+    {
+      "key": "g685310-nd8d28e30d53bbe-477ed4c5f4",
+      "genre": "idle",
+      "kind": "announcement",
+      "app": 685310,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:29.855098+00:00"
+    },
+    {
+      "key": "g4527930-n196ac273ef8e29-79bf7eb9cc",
+      "genre": "idle",
+      "kind": "announcement",
+      "app": 4527930,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:31.353143+00:00"
+    },
+    {
+      "key": "g1399720-w1390165153-f3e34e5874",
+      "genre": "idle",
+      "kind": "wiki",
+      "app": 1399720,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:33.107726+00:00"
+    },
+    {
+      "key": "g346900-w1389569631-b9f59db3a3",
+      "genre": "idle",
+      "kind": "wiki",
+      "app": 346900,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:34.950151+00:00"
+    },
+    {
+      "key": "g4138940-r9fae72e859ed37-9fae72e859",
+      "genre": "arcade",
+      "kind": "english",
+      "app": 4138940,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:36.355570+00:00"
+    },
+    {
+      "key": "g2701700-r420105eb019ac6-9ac0675874",
+      "genre": "arcade",
+      "kind": "english",
+      "app": 2701700,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:37.785477+00:00"
+    },
+    {
+      "key": "g207420-r386f9f4c8dc19c-cb5511e7ac",
+      "genre": "arcade",
+      "kind": "english",
+      "app": 207420,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:39.244035+00:00"
+    },
+    {
+      "key": "g3077570-r0e2fa776c897cc-0e2fa776c8",
+      "genre": "arcade",
+      "kind": "schinese",
+      "app": 3077570,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:40.676066+00:00"
+    },
+    {
+      "key": "g3513070-r1d72b191b407bc-4595ff4a15",
+      "genre": "arcade",
+      "kind": "schinese",
+      "app": 3513070,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:42.116153+00:00"
+    },
+    {
+      "key": "g442120-rd56a698c167e5e-d56a698c16",
+      "genre": "arcade",
+      "kind": "schinese",
+      "app": 442120,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:43.534190+00:00"
+    },
+    {
+      "key": "g1411970-n6602a9a92d33e1-dff7ceaf43",
+      "genre": "arcade",
+      "kind": "announcement",
+      "app": 1411970,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:44.942462+00:00"
+    },
+    {
+      "key": "g433950-n4dc56b93b9e0b5-9701de0c3a",
+      "genre": "arcade",
+      "kind": "announcement",
+      "app": 433950,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:46.352377+00:00"
+    },
+    {
+      "key": "g8400-w1364934812-97fe541610",
+      "genre": "arcade",
+      "kind": "wiki",
+      "app": 8400,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:48.550902+00:00"
+    },
+    {
+      "key": "g415880-w1360298957-bbad781d6a",
+      "genre": "arcade",
+      "kind": "wiki",
+      "app": 415880,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:50.546100+00:00"
+    },
+    {
+      "key": "g2338140-r28080690952959-6fbba38d38",
+      "genre": "tabletop",
+      "kind": "english",
+      "app": 2338140,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:52.366502+00:00"
+    },
+    {
+      "key": "g748970-r978d418dc76b0b-c8040e6e9c",
+      "genre": "tabletop",
+      "kind": "english",
+      "app": 748970,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:53.794663+00:00"
+    },
+    {
+      "key": "g1131190-rd467aea1c3e03f-0d20204682",
+      "genre": "tabletop",
+      "kind": "english",
+      "app": 1131190,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:55.286891+00:00"
+    },
+    {
+      "key": "g5488950-ra8c4e13ba4de98-a8c4e13ba4",
+      "genre": "tabletop",
+      "kind": "schinese",
+      "app": 5488950,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:56.742572+00:00"
+    },
+    {
+      "key": "g4823890-ra6b91509077f79-4049214463",
+      "genre": "tabletop",
+      "kind": "schinese",
+      "app": 4823890,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:58.150926+00:00"
+    },
+    {
+      "key": "g4217740-rbae478d69fbdbd-9ef7a51e13",
+      "genre": "tabletop",
+      "kind": "schinese",
+      "app": 4217740,
+      "status": "verified",
+      "checked": "2026-12-15T22:01:59.605234+00:00"
+    },
+    {
+      "key": "g1740490-n1efbcec9783798-ee129f800a",
+      "genre": "tabletop",
+      "kind": "announcement",
+      "app": 1740490,
+      "status": "verified",
+      "checked": "2026-12-15T22:02:01.017330+00:00"
+    },
+    {
+      "key": "g2262690-nc91996d2b39df6-9662a9e677",
+      "genre": "tabletop",
+      "kind": "announcement",
+      "app": 2262690,
+      "status": "verified",
+      "checked": "2026-12-15T22:02:02.415090+00:00"
+    },
+    {
+      "key": "g505640-w1361787928-7639060b57",
+      "genre": "tabletop",
+      "kind": "wiki",
+      "app": 505640,
+      "status": "verified",
+      "checked": "2026-12-15T22:02:04.381206+00:00"
+    },
+    {
+      "key": "g598810-w1337046303-9b4bb282a9",
+      "genre": "tabletop",
+      "kind": "wiki",
+      "app": 598810,
+      "status": "verified",
+      "checked": "2026-12-15T22:02:06.192511+00:00"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"status\": \"proposal\",\n  \"mechanism\": {\n    \"rule\": \"Show projected reach for each draft option from the current hand\",\n    \"behavior\": \"Player compares predicted reach before picking Tailwind or Storm Run\",\n    \"experience\": \"Feels like a forecast, not a gamble\",\n    \"alternative\": \"Player picks by card cost alone and learns only after losing\"\n  },\n  \"answer\": \"Keep the losing Storm branches; they are the lesson. The opener already changes fuel and distance, so make the draft consequence visible before the choice: show each Tailwind/Storm Run option's projected reach from the current hand, not just its cost. That turns the draft into a forecast test rather than a hidden trap. No new UI is needed if the existing delta preview can carry the projection.\",\n  \"revision\": null,\n  \"references\": [],\n  \"experiment\": {\n    \"change\": \"Add reach projection to the draft preview for one build\",\n    \"observe\": \"Share of Storm Run picks after Sprint-first openers, with all draft attempts as denominator\",\n    \"reconsider\": \"If picks do not shift, the opener is not the lever; change the interaction instead\"\n  },\n  \"question\": null,\n  \"edition\": \"7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd\",\n  \"turn\": 1,\n  \"memory\": \"Sky Post: deterministic five-flight card game, 22 km target, 4 initial fuel, 1\u20139 km per play, fuel 0\u20139, all cards playable empty, no early wins. Fixed hands: Glide, Sprint, Lift; last three hands draft Tailwind or Storm Run. Underfunded cards give 2 km. Glide +1 on flight 4 or replay flight 2. Deltas pre-click, notes 34 chars, tip 68. No new UI, inputs or hidden info. Need two plans discoverable in a minute; opener affects draft.\",\n  \"sources\": [],\n  \"calculation\": null,\n  \"searches\": [\n    \"Sky Post is a public deterministic five-flight card game. Fly 22 km with 4 initial fuel, 1-9 km a play, fuel 0-9, every card playable empty, no early wins. Fixed art and order: two hands of Glide (sun, 3 km +1 fuel), Sprint (winged letter,  How can the opening teach when to spend fuel so a new player can predict which draft fits? Should we keep such losing draft branches and teach timing, or change the interaction? Cite a specific player account about forecasting a synergy or a choice that only looks viable, and a test to distinguish causes.\",\n    \"Sky Post opening fuel spending draft prediction\",\n    \"Sky Post Storm Run losing branch timing\",\n    \"Sky Post Glide Sprint opener draft synergy\"\n  ],\n  \"retrieved\": [\n    \"alina-r2436a97313a751-c62c25233d\",\n    \"g2400960-rfd99f25fc53aa1-096bd71a22\",\n    \"g3889600-r25438513c63e3c-6dd0e30962\",\n    \"g2452820-rb9382ad8cf5927-264466547f\",\n    \"g3862520-r31ac7e782dc1b6-8c9fb4c2a8\",\n    \"g3514630-r68fd8231bf24d8-46c3db10d1\",\n    \"g4958460-ra72276b280c65e-50bc54a361\",\n    \"g1071140-r624ddd19db6ef9-7b5d71c70f\",\n    \"spire2-r678ef499aeb9f6-b342e21780\",\n    \"g1769830-rbee04ff729d91c-2d68dfef4d\"\n  ],\n  \"receipts\": [\n    {\n      \"stage\": \"understand\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"58342b591d42e7167a119729a38a6a5bce16b78ea205fa23792fe6bd833d9700\",\n      \"prompt_tokens\": 1104,\n      \"completion_tokens\": 227,\n      \"cache_hits\": 640,\n      \"ms\": 1204.924\n    },\n    {\n      \"stage\": \"answer\",\n      \"model\": \"deepseek-flash\",\n      \"fingerprint\": \"73542ed2c8053d571c85d712aa4ac397\",\n      \"input_sha256\": \"4311cd8ed7ad03db172d5f101b975b2ebe94e6c664896ad73906c080151c2c27\",\n      \"prompt_tokens\": 2497,\n      \"completion_tokens\": 288,\n      \"cache_hits\": 640,\n      \"ms\": 1782.92\n    }\n  ],\n  \"source_correction\": null,\n  \"transfer_questions\": true,\n  \"citation_mode\": \"record\",\n  \"payment\": null,\n  \"contrast\": {\n    \"assumption\": \"Players can read a reach projection and act on it\",\n    \"hold_fixed\": \"Same cards, costs, fuel, and draft timing\",\n    \"prediction\": \"Players pick the option whose projection matches their opener more often\",\n    \"rival_prediction\": \"Picks stay tied to cost, and losses cluster on Storm Run regardless of opener\"\n  },\n  \"context\": [\n    {\n      \"turn\": 1,\n      \"field\": \"question\",\n      \"text\": \"How can the opening teach when to spend fuel so a new player can predict which draft fits?\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"question\",\n      \"text\": \"Should we keep such losing draft branches and teach timing, or change the interaction?\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"question\",\n      \"text\": \"Cite a specific player account about forecasting a synergy or a choice that only looks viable, and a test to distinguish causes.\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"observation\",\n      \"text\": \"On replay Glide then Sprint reaches 8 km, 3 fuel.\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"observation\",\n      \"text\": \"Storm Run is fully funded but all 27 continuations lose, best 21.\"\n    },\n    {\n      \"turn\": 1,\n      \"field\": \"observation\",\n      \"text\": \"Sprint then Glide has same fuel but 9 km and five Storm wins.\"\n    }\n  ],\n  \"grounding\": {\n    \"intent\": \"design\",\n    \"scope\": {\n      \"apps\": [],\n      \"channels\": [\n        \"discussion\",\n        \"review\"\n      ],\n      \"unresolved\": [],\n      \"excluded_pins\": [],\n      \"revisited\": [],\n      \"genres\": [],\n      \"balanced\": false,\n      \"conflict\": null\n    },\n    \"supplied\": {\n      \"review\": 10\n    },\n    \"by_genre\": {\n      \"deckbuilder\": 8,\n      \"arcade\": 1,\n      \"puzzle\": 1\n    },\n    \"origins\": [],\n    \"status\": \"uncited\"\n  }\n}"
+    }
+  ],
+  "structuredContent": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Show projected reach for each draft option from the current hand",
+      "behavior": "Player compares predicted reach before picking Tailwind or Storm Run",
+      "experience": "Feels like a forecast, not a gamble",
+      "alternative": "Player picks by card cost alone and learns only after losing"
+    },
+    "answer": "Keep the losing Storm branches; they are the lesson. The opener already changes fuel and distance, so make the draft consequence visible before the choice: show each Tailwind/Storm Run option's projected reach from the current hand, not just its cost. That turns the draft into a forecast test rather than a hidden trap. No new UI is needed if the existing delta preview can carry the projection.",
+    "revision": null,
+    "references": [],
+    "experiment": {
+      "change": "Add reach projection to the draft preview for one build",
+      "observe": "Share of Storm Run picks after Sprint-first openers, with all draft attempts as denominator",
+      "reconsider": "If picks do not shift, the opener is not the lever; change the interaction instead"
+    },
+    "question": null,
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "turn": 1,
+    "memory": "Sky Post: deterministic five-flight card game, 22 km target, 4 initial fuel, 1\u20139 km per play, fuel 0\u20139, all cards playable empty, no early wins. Fixed hands: Glide, Sprint, Lift; last three hands draft Tailwind or Storm Run. Underfunded cards give 2 km. Glide +1 on flight 4 or replay flight 2. Deltas pre-click, notes 34 chars, tip 68. No new UI, inputs or hidden info. Need two plans discoverable in a minute; opener affects draft.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Sky Post is a public deterministic five-flight card game. Fly 22 km with 4 initial fuel, 1-9 km a play, fuel 0-9, every card playable empty, no early wins. Fixed art and order: two hands of Glide (sun, 3 km +1 fuel), Sprint (winged letter,  How can the opening teach when to spend fuel so a new player can predict which draft fits? Should we keep such losing draft branches and teach timing, or change the interaction? Cite a specific player account about forecasting a synergy or a choice that only looks viable, and a test to distinguish causes.",
+      "Sky Post opening fuel spending draft prediction",
+      "Sky Post Storm Run losing branch timing",
+      "Sky Post Glide Sprint opener draft synergy"
+    ],
+    "retrieved": [
+      "alina-r2436a97313a751-c62c25233d",
+      "g2400960-rfd99f25fc53aa1-096bd71a22",
+      "g3889600-r25438513c63e3c-6dd0e30962",
+      "g2452820-rb9382ad8cf5927-264466547f",
+      "g3862520-r31ac7e782dc1b6-8c9fb4c2a8",
+      "g3514630-r68fd8231bf24d8-46c3db10d1",
+      "g4958460-ra72276b280c65e-50bc54a361",
+      "g1071140-r624ddd19db6ef9-7b5d71c70f",
+      "spire2-r678ef499aeb9f6-b342e21780",
+      "g1769830-rbee04ff729d91c-2d68dfef4d"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "58342b591d42e7167a119729a38a6a5bce16b78ea205fa23792fe6bd833d9700",
+        "prompt_tokens": 1104,
+        "completion_tokens": 227,
+        "cache_hits": 640,
+        "ms": 1204.924
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "4311cd8ed7ad03db172d5f101b975b2ebe94e6c664896ad73906c080151c2c27",
+        "prompt_tokens": 2497,
+        "completion_tokens": 288,
+        "cache_hits": 640,
+        "ms": 1782.92
+      }
+    ],
+    "source_correction": null,
+    "transfer_questions": true,
+    "citation_mode": "record",
+    "payment": null,
+    "contrast": {
+      "assumption": "Players can read a reach projection and act on it",
+      "hold_fixed": "Same cards, costs, fuel, and draft timing",
+      "prediction": "Players pick the option whose projection matches their opener more often",
+      "rival_prediction": "Picks stay tied to cost, and losses cluster on Storm Run regardless of opener"
+    },
+    "context": [
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "How can the opening teach when to spend fuel so a new player can predict which draft fits?"
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Should we keep such losing draft branches and teach timing, or change the interaction?"
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Cite a specific player account about forecasting a synergy or a choice that only looks viable, and a test to distinguish causes."
+      },
+      {
+        "turn": 1,
+        "field": "observation",
+        "text": "On replay Glide then Sprint reaches 8 km, 3 fuel."
+      },
+      {
+        "turn": 1,
+        "field": "observation",
+        "text": "Storm Run is fully funded but all 27 continuations lose, best 21."
+      },
+      {
+        "turn": 1,
+        "field": "observation",
+        "text": "Sprint then Glide has same fuel but 9 km and five Storm wins."
+      }
+    ],
+    "grounding": {
+      "intent": "design",
+      "scope": {
+        "apps": [],
+        "channels": [
+          "discussion",
+          "review"
+        ],
+        "unresolved": [],
+        "excluded_pins": [],
+        "revisited": [],
+        "genres": [],
+        "balanced": false,
+        "conflict": null
+      },
+      "supplied": {
+        "review": 10
+      },
+      "by_genre": {
+        "deckbuilder": 8,
+        "arcade": 1,
+        "puzzle": 1
+      },
+      "origins": [],
+      "status": "uncited"
+    }
+  },
+  "_meta": {
+    "io.modelcontextprotocol/serverInfo": {
+      "name": "FunAtlas",
+      "version": "0.4.0"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "engine": "chromium",
+  "version": "160.0.8195.19",
+  "mode": "release",
+  "sha256": "be20d7b0918557922524e29ccf087a44310c22b55d191ffd9178debfa95dfb43",
+  "pages": [
+    {
+      "width": 1440,
+      "height": 950,
+      "openMs": 1552,
+      "sources": [
+        "players",
+        "discussion",
+        "announcement",
+        "wiki",
+        "store",
+        "review"
+      ],
+      "reactionCells": 4,
+      "languageGroups": 3,
+      "samplingGroups": 5,
+      "screeningScopes": 28,
+      "depthChecks": 12,
+      "secondReadings": {
+        "agreed": 21,
+        "disputed": 14
+      },
+      "additions": {
+        "both": {
+          "titles": 133,
+          "reviews": 737,
+          "qualified": 91
+        },
+        "first": {
+          "titles": 72,
+          "reviews": 299,
+          "qualified": 37
+        },
+        "second": {
+          "titles": 93,
+          "reviews": 438,
+          "qualified": 54
+        }
+      },
+      "updateRevisions": [
+        "0b697a053e2cc77cd855226201078243597e0453f807a94a9f235a9b1e81aade",
+        "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd"
+      ],
+      "allocationChecks": 20,
+      "mechanicCells": 120,
+      "sourceYear": "2026",
+      "externalRequests": 0,
+      "overflow": false,
+      "revision": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "openMs": 1544,
+      "sources": [
+        "players",
+        "discussion",
+        "announcement",
+        "wiki",
+        "store",
+        "review"
+      ],
+      "reactionCells": 4,
+      "languageGroups": 3,
+      "samplingGroups": 5,
+      "screeningScopes": 28,
+      "depthChecks": 12,
+      "secondReadings": {
+        "agreed": 21,
+        "disputed": 14
+      },
+      "additions": {
+        "both": {
+          "titles": 133,
+          "reviews": 737,
+          "qualified": 91
+        },
+        "first": {
+          "titles": 72,
+          "reviews": 299,
+          "qualified": 37
+        },
+        "second": {
+          "titles": 93,
+          "reviews": 438,
+          "qualified": 54
+        }
+      },
+      "updateRevisions": [
+        "0b697a053e2cc77cd855226201078243597e0453f807a94a9f235a9b1e81aade",
+        "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd"
+      ],
+      "allocationChecks": 20,
+      "mechanicCells": 120,
+      "sourceYear": "2026",
+      "externalRequests": 0,
+      "overflow": false,
+      "revision": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "openMs": 1134,
+      "sources": [
+        "players",
+        "discussion",
+        "announcement",
+        "wiki",
+        "store",
+        "review"
+      ],
+      "reactionCells": 4,
+      "languageGroups": 3,
+      "samplingGroups": 5,
+      "screeningScopes": 28,
+      "depthChecks": 12,
+      "secondReadings": {
+        "agreed": 21,
+        "disputed": 14
+      },
+      "additions": {
+        "both": {
+          "titles": 133,
+          "reviews": 737,
+          "qualified": 91
+        },
+        "first": {
+          "titles": 72,
+          "reviews": 299,
+          "qualified": 37
+        },
+        "second": {
+          "titles": 93,
+          "reviews": 438,
+          "qualified": 54
+        }
+      },
+      "updateRevisions": [
+        "0b697a053e2cc77cd855226201078243597e0453f807a94a9f235a9b1e81aade",
+        "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd"
+      ],
+      "allocationChecks": 20,
+      "mechanicCells": 120,
+      "sourceYear": "2026",
+      "externalRequests": 0,
+      "overflow": false,
+      "revision": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07"
+    },
+    {
+      "width": 320,
+      "height": 698,
+      "openMs": 1141,
+      "sources": [
+        "players",
+        "discussion",
+        "announcement",
+        "wiki",
+        "store",
+        "review"
+      ],
+      "reactionCells": 4,
+      "languageGroups": 3,
+      "samplingGroups": 5,
+      "screeningScopes": 28,
+      "depthChecks": 12,
+      "secondReadings": {
+        "agreed": 21,
+        "disputed": 14
+      },
+      "additions": {
+        "both": {
+          "titles": 133,
+          "reviews": 737,
+          "qualified": 91
+        },
+        "first": {
+          "titles": 72,
+          "reviews": 299,
+          "qualified": 37
+        },
+        "second": {
+          "titles": 93,
+          "reviews": 438,
+          "qualified": 54
+        }
+      },
+      "updateRevisions": [
+        "0b697a053e2cc77cd855226201078243597e0453f807a94a9f235a9b1e81aade",
+        "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd"
+      ],
+      "allocationChecks": 20,
+      "mechanicCells": 120,
+      "sourceYear": "2026",
+      "externalRequests": 0,
+      "overflow": false,
+      "revision": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "question_file": "holdout.tsv",
+  "sha256": "2cf11d447d4eefe7d5ea63847a04f8a54886e7a9c972811ad1d3576c1dfc3702",
+  "frozen_at": "2026-12-15T14:38:06Z",
+  "retrieval_lock": "3d67010bdaec26dd61b4738fb08bb8fead8b274073e27f034221d4d8c6b59607",
+  "order": "funatlas-v04-design-questions-1/",
+  "unique_titles": 30,
+  "contexts": 16,
+  "pool": [
+    {
+      "observations_sha256": "0dee11f0e28d63c247b05e0cd7999df7435183fb88a3e5f974acb18e68e0375e",
+      "size": 2436,
+      "allocation": {
+        "en": 8,
+        "zh": 8,
+        "patch": 8
+      }
+    },
+    {
+      "observations_sha256": "9169cbc32da94df8e315ec64d7dde7f872bcf8074b7c08e15983dd310902a7ee",
+      "size": 5852,
+      "allocation": {
+        "discussion": 6
+      }
+    }
+  ]
+}

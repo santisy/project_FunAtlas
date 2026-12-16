@@ -1,0 +1,45 @@
+id	side	feasible	addresses	test	reason
+bakery	left	0	1	1	The stated one hour left ignores cleaning and the fallback changes layout. The double booking rate can still vary with captions.
+bakery	right	0	1	1	The nine versus twelve calculation corrects the earlier plan, but renegotiation is outside the fixed offer. Accepting both remains measurable.
+screening	left	1	1	1	A labeled timer replaces pausing while preserving the 42 seconds. Completion and estimate errors can differ between runs.
+screening	right	1	1	1	The display leaves the locked clips intact and drops the pause. Voluntarily stopping early is observable, though an indirect measure of estimation.
+stationery	left	0	1	0	The walkthrough corrects the grey-out, but six only starts the sequence. The test moves the fixed refund and makes affordability mechanical.
+stationery	right	0	1	1	The balance and text comparison address the mistake and allow uptake to vary. The contrast assumes a release after both payments despite the confirmed timing.
+telescope	left	1	1	1	Counting the overlap once gives 25 seconds. Asking players for both times tests their understanding without changing the locks.
+telescope	right	1	1	1	The guide corrects the overlap and keeps both locks. Attempt timing can vary if blocked tries are counted separately from successful aiming.
+orchard	left	0	1	1	The readout corrects the missed kilogram and removals per opportunity are observable. With all three crates selected there is no substitute to swap in.
+orchard	right	0	1	1	It flags the extra kilogram correctly but there is no spare crate to swap in. Corrections can vary per overweight opportunity if failed attempts count too.
+docks	left	1	1	0	The one-berth deficit rules out sequential sharing. The fixed capacity proves impossibility without offering a variable test of perfect results.
+docks	right	1	1	0	It explains why sequencing cannot supply the missing berth. Asking which limit might move gives no test under the locked rules.
+fountain	left	0	1	1	The warning correctly drops the guarantee and risk recognition can vary, but the answer twice describes the eight-unit starting supply as a cost.
+fountain	right	1	1	1	The line acknowledges the possible one-unit deficit without revealing the draw. Players can choose whether to attempt the ring after the center.
+terrace	left	1	1	0	The indicator preserves the three shares and marks one spare. A first block leaves eleven unused and a complete build always leaves one, so the stated count fails.
+terrace	right	1	1	1	The extra marker stays inside the indicator. Correctly identifying the spare can vary even when every finished build uses eleven blocks.
+postcards	left	1	1	1	The outline moves before the drop and removes confirmation. Predicting the receiving tray aloud can be checked against the actual destination.
+postcards	right	1	1	1	The pointer cue replaces the second click without delaying release. Intended versus actual tray is measurable on drops with a known target.
+choir	left	1	1	1	Using existing timbres removes the proposed gap and keeps the score intact. Voice identification errors can vary if the two assignments differ.
+choir	right	1	1	1	Holding voice one fixed and exchanging the other timbres replaces retiming. Misidentifications per trial compare the assignments directly.
+auction	left	0	1	1	The explicit line protects secrecy and identification can be scored. The suggested vague control omits the winning team entirely, losing the result announcement.
+auction	right	1	1	1	Winner wording replaces bid disclosure at the original announcement time. First-read identification can differ without exposing bid amounts.
+maze	left	1	1	1	The original order comparison still fits the allowed change. Locating a named target can take different amounts of time once the exits appear.
+maze	right	0	0	0	No response was supplied for the exit order comparison.
+ink	left	1	1	1	The two prices isolate the order incentive. Recording Sketch alone can show points sacrificed, although the explanation misses that playing Stamp first still buys both.
+ink	right	0	0	1	It wrongly treats Sketch pricing as locked and sidesteps both discounts. The briefing can change stated understanding, but that measures a different choice.
+word	left	1	1	1	It keeps the first free reveal and explains the risk of free information. Guessing versus revealing can vary per opportunity, though the control charges for every reveal.
+word	right	0	0	0	No answer was provided for the reveal pricing decision.
+sprint	left	0	0	0	There was no answer to the sprint refill question.
+sprint	right	0	1	1	It compares the refill conditions and gate-two boosting can vary. Universal refills already guarantee a charge entering the last gate, so the conditional arm cannot exceed that rate.
+masks	left	1	1	1	It replaces the second message with optional combined clues under both allowances. Voluntary single clues remain observable while a combined clue is available.
+masks	right	0	1	1	The limited message replaces the follow-up and its timing is measurable. The rival assumes unreachable targets, yet either clue still leaves the target among two possible picks.
+beat	left	0	0	0	No answer was supplied about the overlapping hold and tap.
+beat	right	1	1	1	It keeps partial credit as one option, correctly compares the four-point tie with a possible six, and counts finished holds during overlaps.
+bag	left	0	1	1	It compares both protections but reverses their relative penalty. Stops can vary after one gem, though the first difference on an immediate bust arises after two.
+bag	right	1	0	1	The two-in-three safe draw and one-gem decision fit the bag. Comparing against total loss leaves out the requested protection of all gems.
+press	left	0	0	0	No response was supplied for the two-turn printing choice.
+press	right	0	0	0	The ink change comparison was unanswered.
+leap	left	0	1	1	It drops retries and counts nearby picks. A nearby hit is uncertain, and a two-point distant miss already matches its maximum even at zero distant hits.
+leap	right	0	1	1	It correctly replaces the retry with a score comparison and measures target choice. The fallback extends to geometry despite the reward-only restriction.
+maker-2	left	0	0	0	No response was provided for the forecast challenge.
+maker-2	right	1	1	0	The note replaces draft projections and cites both accounts. Which draft counts as a correct prediction is undefined when both are playable and fuel can be rebuilt.
+maker-3	left	0	1	1	The stronger Sprint replaces hinting and draft outcomes can vary. Its blanket five-kilometer fallback below three fuel conflicts with the two-kilometer rule below cost.
+maker-3	right	1	0	1	The hint fits the display and stated plans can vary. It defers the requested fuel or wind choice and never checks whether openings or drafts become interchangeable.

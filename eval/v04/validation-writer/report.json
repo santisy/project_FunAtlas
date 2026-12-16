@@ -1,0 +1,376 @@
+{
+  "sealed": "a447dc3d3c49e1ccd4b0a8a2ea229e82025d31786b7ba0d404cbf30a34d36856",
+  "review_sha256": {
+    "review-a.json": "ca8f8e51fada3abf62fe41cdf359c6e4e74f79804eeb0ee453720bbc6423a5ed",
+    "review-b.json": "75af66b6d51fe781fbc6dafa7e8c9d620f044d23a891f6329b8f60ac34e24a1f"
+  },
+  "cases_per_arm": 12,
+  "statuses": {
+    "original_offered": {
+      "proposal": 12
+    },
+    "candidate_offered": {
+      "truncated": 6,
+      "proposal": 6
+    },
+    "original_empty": {
+      "proposal": 12
+    },
+    "candidate_empty": {
+      "proposal": 7,
+      "truncated": 5
+    }
+  },
+  "answers_with_citations": {
+    "original_offered": 0,
+    "candidate_offered": 2,
+    "original_empty": 0,
+    "candidate_empty": 0
+  },
+  "primary": {
+    "outcomes": {
+      "original_offered": {
+        "legal": 5,
+        "single": 12,
+        "decision": 10,
+        "metric": 10,
+        "pass": 3
+      },
+      "candidate_offered": {
+        "legal": 6,
+        "single": 6,
+        "decision": 5,
+        "metric": 6,
+        "pass": 5
+      },
+      "original_empty": {
+        "legal": 9,
+        "single": 11,
+        "decision": 11,
+        "metric": 10,
+        "pass": 8
+      },
+      "candidate_empty": {
+        "legal": 7,
+        "single": 7,
+        "decision": 6,
+        "metric": 7,
+        "pass": 6
+      }
+    },
+    "paired_indices": {
+      "writer_with_records": {
+        "gain": [
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "loss": [
+          1,
+          2,
+          5
+        ],
+        "both": [],
+        "neither": [
+          0,
+          9,
+          10,
+          11
+        ]
+      },
+      "writer_without_records": {
+        "gain": [
+          0
+        ],
+        "loss": [
+          2,
+          3,
+          5
+        ],
+        "both": [
+          4,
+          6,
+          7,
+          9,
+          11
+        ],
+        "neither": [
+          1,
+          8,
+          10
+        ]
+      },
+      "records_original": {
+        "gain": [
+          1
+        ],
+        "loss": [
+          3,
+          4,
+          6,
+          7,
+          9,
+          11
+        ],
+        "both": [
+          2,
+          5
+        ],
+        "neither": [
+          0,
+          8,
+          10
+        ]
+      },
+      "records_candidate": {
+        "gain": [
+          3,
+          8
+        ],
+        "loss": [
+          0,
+          9,
+          11
+        ],
+        "both": [
+          4,
+          6,
+          7
+        ],
+        "neither": [
+          1,
+          2,
+          5,
+          10
+        ]
+      }
+    }
+  },
+  "second": {
+    "outcomes": {
+      "original_offered": {
+        "legal": 6,
+        "single": 12,
+        "decision": 6,
+        "metric": 10,
+        "pass": 2
+      },
+      "candidate_offered": {
+        "legal": 6,
+        "single": 6,
+        "decision": 2,
+        "metric": 5,
+        "pass": 2
+      },
+      "original_empty": {
+        "legal": 9,
+        "single": 11,
+        "decision": 5,
+        "metric": 9,
+        "pass": 3
+      },
+      "candidate_empty": {
+        "legal": 7,
+        "single": 7,
+        "decision": 4,
+        "metric": 6,
+        "pass": 4
+      }
+    },
+    "paired_indices": {
+      "writer_with_records": {
+        "gain": [
+          3,
+          7
+        ],
+        "loss": [
+          1,
+          6
+        ],
+        "both": [],
+        "neither": [
+          0,
+          2,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "writer_without_records": {
+        "gain": [
+          4,
+          7,
+          9
+        ],
+        "loss": [
+          3,
+          5
+        ],
+        "both": [
+          11
+        ],
+        "neither": [
+          0,
+          1,
+          2,
+          6,
+          8,
+          10
+        ]
+      },
+      "records_original": {
+        "gain": [
+          1,
+          6
+        ],
+        "loss": [
+          3,
+          5,
+          11
+        ],
+        "both": [],
+        "neither": [
+          0,
+          2,
+          4,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "records_candidate": {
+        "gain": [
+          3
+        ],
+        "loss": [
+          4,
+          9,
+          11
+        ],
+        "both": [
+          7
+        ],
+        "neither": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "agreement": {
+    "denominator": 48,
+    "same": {
+      "legal": 47,
+      "single": 48,
+      "decision": 33,
+      "metric": 45,
+      "pass": 35
+    }
+  },
+  "total": {
+    "attempts": 60,
+    "format_retries": 0,
+    "finishes": {
+      "stop": 49,
+      "length": 11
+    },
+    "input": 93882,
+    "cached": 41984,
+    "generated": 94256,
+    "peak_units": 85952336,
+    "peak_cny": 0.85952336,
+    "off_peak_cny": 0.42976168,
+    "provider_ms": 438002.676
+  },
+  "by_stage": {
+    "planner": {
+      "attempts": 12,
+      "format_retries": 0,
+      "finishes": {
+        "stop": 12
+      },
+      "input": 11146,
+      "cached": 7680,
+      "generated": 1757,
+      "peak_units": 2129520,
+      "peak_cny": 0.0212952,
+      "off_peak_cny": 0.0106476,
+      "provider_ms": 10158.025
+    },
+    "candidate_empty": {
+      "attempts": 12,
+      "format_retries": 0,
+      "finishes": {
+        "stop": 7,
+        "length": 5
+      },
+      "input": 13210,
+      "cached": 8704,
+      "generated": 41626,
+      "peak_units": 34236816,
+      "peak_cny": 0.34236816,
+      "off_peak_cny": 0.17118408,
+      "provider_ms": 179269.659
+    },
+    "candidate_offered": {
+      "attempts": 12,
+      "format_retries": 0,
+      "finishes": {
+        "length": 6,
+        "stop": 6
+      },
+      "input": 28254,
+      "cached": 8448,
+      "generated": 42462,
+      "peak_units": 37964592,
+      "peak_cny": 0.37964592,
+      "off_peak_cny": 0.18982296,
+      "provider_ms": 202190.853
+    },
+    "original_offered": {
+      "attempts": 12,
+      "format_retries": 0,
+      "finishes": {
+        "stop": 12
+      },
+      "input": 28158,
+      "cached": 8704,
+      "generated": 4279,
+      "peak_units": 7348816,
+      "peak_cny": 0.07348816,
+      "off_peak_cny": 0.03674408,
+      "provider_ms": 21801.728
+    },
+    "original_empty": {
+      "attempts": 12,
+      "format_retries": 0,
+      "finishes": {
+        "stop": 12
+      },
+      "input": 13114,
+      "cached": 8448,
+      "generated": 4132,
+      "peak_units": 4272592,
+      "peak_cny": 0.04272592,
+      "off_peak_cny": 0.02136296,
+      "provider_ms": 24582.411
+    }
+  },
+  "median_provider_ms_including_planner": {
+    "original_offered": 2575.482,
+    "candidate_offered": 18218.635,
+    "original_empty": 2619.997,
+    "candidate_empty": 17250.274
+  }
+}

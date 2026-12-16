@@ -79,13 +79,17 @@ def grant(game: Path, dest: Path, shared_assets: Path | None = None) -> dict[str
 
 
 @contextmanager
-def driver(game: Path, seed: int) -> Iterator[Callable[[str | None], Board]]:
+def driver(
+    game: Path, seed: int, *, contract: Literal["buttons", "api"] | None = None
+) -> Iterator[Callable[[str | None], Board]]:
     if not 0 <= seed < 2**32:
         raise ValueError("Expected an unsigned 32-bit seed")
+    if contract not in (None, "buttons", "api"):
+        raise ValueError("Unknown offline contract check")
     with tempfile.TemporaryDirectory() as tmp:
         args = sandbox(game, Path(__file__).with_suffix(".cjs"), Path(tmp))
         with subprocess.Popen(
-            [*args, "node", "/qa/check.cjs", str(seed)],
+            [*args, "node", "/qa/check.cjs", str(seed), *([contract] if contract else [])],
             env={},
             cwd="/",
             stdin=subprocess.PIPE,
@@ -143,7 +147,7 @@ def choose(model: Call, board: Board, steps: list[dict]) -> tuple[Move, list[dic
 
 
 def play(
-    game: Path, seed: int, model: Call, emit: Callable[[dict], None], limit: int
+    game: Path, seed: int, model: Call, emit: Callable[[dict], None], limit: int, *, chooser=choose
 ) -> tuple[list[dict], Board]:
     steps: list[dict] = []
     with driver(game, seed) as click:
@@ -151,7 +155,7 @@ def play(
         while board.phase not in ("won", "lost") and len(steps) < limit:
             if not board.controls:
                 raise RuntimeError("There is no visible move before the game ends")
-            decision, receipts = choose(model, board, steps)
+            decision, receipts = chooser(model, board, steps)
             selected = board.controls[decision.pick]
             after = click(selected.id)
             step = {
@@ -299,6 +303,7 @@ def run(
     limit: int = 128,
     assets: Path | None = None,
     progress: Callable[[dict], None] | None = None,
+    profile=None,
 ) -> dict:
     """One independent playthrough followed by deterministic verification and a critique."""
     if not 1 <= limit <= 160:
@@ -317,13 +322,19 @@ def run(
                 if progress:
                     progress(row)
 
-            steps, last = play(granted, seed, model, observe, limit)
+            chooser = profile.choose if profile else choose
+            steps, last = play(granted, seed, model, observe, limit, chooser=chooser)
         final = replay(granted, seed, steps)
         if final.digest != last.digest:
             raise ValueError("Final replay disagrees")
-        fork = branch(granted, seed, steps, last)
-    brief = highlights(steps, last, fork)
-    judgment = advise(lib, model, Request(question=REPORT, brief=brief))
+        if profile:
+            # Only the post-run inspector receives the approved build and its complete trace.
+            fork, brief, decision = profile.inspect(granted, seed, steps, last)
+        else:
+            fork = branch(granted, seed, steps, last)
+            brief = highlights(steps, last, fork)
+    question = profile.question if profile else REPORT
+    judgment = advise(lib, model, Request(question=question, brief=brief))
     summary = {
         "seed": seed,
         "files": files,
@@ -355,12 +366,14 @@ def run(
         ],
         "traceHash": digest(steps),
         "model": steps[0]["receipts"][0]["model"] if steps else None,
-        "policyHash": sha(PLAYER.encode()),
+        "policyHash": sha((profile.policy if profile else PLAYER).encode()),
         "branch": fork,
-        "reviewQuestion": REPORT,
+        "reviewQuestion": question,
         "reviewInput": brief,
         "critique": judgment.model_dump(mode="json"),
     }
+    if profile:
+        summary["decision"] = decision
     (dest / "report.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n")
     return summary
 

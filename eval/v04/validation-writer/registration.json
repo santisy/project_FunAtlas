@@ -1,0 +1,23 @@
+{
+  "protocol": "funatlas-validation-writer-1",
+  "utc": "2026-12-15T23:14:42.484127+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+  "original_protocol": "87c4516d9d19501b90421f2da53f5d5645676ddc517e8668d3e3a6b6c5cd94b8",
+  "independent_sheet": "e97dceb7947972ef8bb1011cc0165abc0895019b57ea9a23ea506a9a55a23e32",
+  "peak_units": 400000000,
+  "files": {
+    "src/funatlas/studio/deliberate.py": "936d79c80146879651015ed3cd25b3dfe1a7fcb7c4c74b333ff96bdc18060c6d",
+    "docs/v04/validation-writer-plan.md": "25d774bcc1c2903258031c8c49e04017b8deb44b7f73e5bf4215e4058a11064e",
+    "scripts/studio/validation_writer/protocol.py": "66daee449c24f7d8e47f83b1d781d4038e2a0878de6aa8bac931b3fcb2f95fbb",
+    "scripts/studio/validation_writer/run.py": "5c0711bd3a2b57fd01ee8e5ec989b3d214b2af298f1071c72a65eee6120f5457",
+    "scripts/studio/validation_writer/report.py": "787f292a754e43eaecb5d1ef3939c0cabeacc0295a9b639b62b5e80963ffcff6",
+    "scripts/studio/deliberate/report.py": "b75cb2ae1ee811ee66a4a2cbcc56d3ee2e4bf2c7918a77aff7a551f174cb10e4",
+    "scripts/studio/deliberate/protocol.py": "faed71327043dddda1c1fac6e5a1c8815f8b8fae20d214cb1c1a13da755371fd"
+  },
+  "requests": "e161890bccef20d85d73cb048631270cafb6c268466fb636225747a8f1dba8c3",
+  "seed_commitment": "89a4e70a9c43b7ded31a4934aaf7ba1010fe8bf1b46dbf912bc5b959c223da7a",
+  "order_commitment": "7bfa7f6c729158d210b70d885dde81192ea294c8a3785f894f666b37206e9d13"
+}

@@ -1,0 +1,35 @@
+{
+  "engine": "chromium",
+  "version": "160.0.8195.19",
+  "sha256": "c193d136776a67f37843eb295ae0db045cf43e48aa25460320e94c94779610b5",
+  "pages": [
+    {
+      "width": 1440,
+      "sections": 8,
+      "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+      "externalRequests": 0,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "sections": 8,
+      "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+      "externalRequests": 0,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "sections": 8,
+      "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+      "externalRequests": 0,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "sections": 8,
+      "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+      "externalRequests": 0,
+      "overflow": false
+    }
+  ]
+}

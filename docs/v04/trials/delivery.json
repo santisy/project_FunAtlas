@@ -1,0 +1,363 @@
+{
+  "engine": "chromium",
+  "version": "160.0.8195.19",
+  "repetitions": 3,
+  "runs": [
+    {
+      "profile": {
+        "downMbps": 10,
+        "latencyMs": 100,
+        "width": 1366,
+        "height": 768
+      },
+      "samples": [
+        {
+          "cold": {
+            "guideMs": 1398,
+            "domMs": 461,
+            "loadMs": 1215,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 381252,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 421694,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 300682,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 99,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          },
+          "warm": {
+            "guideMs": 540,
+            "domMs": 395,
+            "loadMs": 396,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 0,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 0,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 0,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 90,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          }
+        },
+        {
+          "cold": {
+            "guideMs": 1354,
+            "domMs": 465,
+            "loadMs": 1216,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 381252,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 421694,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 300682,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 62,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          },
+          "warm": {
+            "guideMs": 561,
+            "domMs": 392,
+            "loadMs": 394,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 0,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 0,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 0,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 72,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          }
+        },
+        {
+          "cold": {
+            "guideMs": 1351,
+            "domMs": 432,
+            "loadMs": 1203,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 381252,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 421694,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 300682,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 72,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          },
+          "warm": {
+            "guideMs": 583,
+            "domMs": 410,
+            "loadMs": 412,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 0,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 0,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 0,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 91,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          }
+        }
+      ]
+    },
+    {
+      "profile": {
+        "downMbps": 3,
+        "latencyMs": 160,
+        "width": 390,
+        "height": 790
+      },
+      "samples": [
+        {
+          "cold": {
+            "guideMs": 3901,
+            "domMs": 1654,
+            "loadMs": 3744,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 381252,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 421694,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 300682,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 75,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          },
+          "warm": {
+            "guideMs": 1129,
+            "domMs": 905,
+            "loadMs": 908,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 0,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 0,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 0,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 101,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          }
+        },
+        {
+          "cold": {
+            "guideMs": 3864,
+            "domMs": 1630,
+            "loadMs": 3742,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 381252,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 421694,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 300682,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 81,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          },
+          "warm": {
+            "guideMs": 985,
+            "domMs": 854,
+            "loadMs": 857,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 0,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 0,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 0,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 74,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          }
+        },
+        {
+          "cold": {
+            "guideMs": 3898,
+            "domMs": 1666,
+            "loadMs": 3742,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 381252,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 421694,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 300682,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 70,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          },
+          "warm": {
+            "guideMs": 1028,
+            "domMs": 870,
+            "loadMs": 872,
+            "htmlBytes": 233179,
+            "decodedBytes": 1120508,
+            "rootTransferred": 233479,
+            "assets": [
+              {
+                "path": "/art/cards-5dc8ef98610f69df.webp",
+                "transferred": 0,
+                "bytes": 380952
+              },
+              {
+                "path": "/art/ship-c56bc5e4a9f3e8c3.webp",
+                "transferred": 0,
+                "bytes": 421394
+              },
+              {
+                "path": "/art/sky-723c7b1f0d754082.webp",
+                "transferred": 0,
+                "bytes": 300382
+              }
+            ],
+            "firstClickMs": 69,
+            "bodySHA256": "66c3bf750532e0a112cb0995ab0073aaa8ddc6300f908b852fa7c277a28338a7"
+          }
+        }
+      ]
+    }
+  ]
+}

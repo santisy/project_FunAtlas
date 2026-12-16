@@ -1,0 +1,1223 @@
+{
+  "trial": "calibration",
+  "utc": "2026-12-15T16:11:09.185471+00:00",
+  "plan_sha256": "5a451d5ec2b1206a3a80fae37f4401310412b1190ce7367cbbeebbc7bdc24c3b",
+  "pilot_sha256": "99e92809eb09473912141c2871618f7b667d21cf4bceda20aee0abd682cc2e3f",
+  "mask_sha256": "0f418e0f35856a591f613dbc4b65d4e936299a63d2da10c80c7d981ea0a783f0",
+  "inputs": [
+    "08d1ccb10c51478b575f056091f24b49a7c31538876a69c673702d1e4902fd3a",
+    "ec19e7dd0b76d2f5673548ddacb498a3e50860afa36ddede0ea2d5c6638bc6ba"
+  ],
+  "catalog": "bddfc3ecd1ca219a8775bb31e5e5e54cc4ec31b62e80446f303a5b76193c4f09",
+  "proposals": 14507,
+  "selected": 120,
+  "source_view_sha256": "93924418644fdabe1e6b9dfcbb2f0f274dadc35db13546f62ee348ba84e6d6cd",
+  "sha256": "f5d9b57cd63b4eaf5c484f13613014983c822a6c56aa7e3d17aae98a1b85a111",
+  "code": {
+    "precision_sample": "0e7286976f2328a006b394ebf6d3a47b8ac3610c789cf6e3e6513b0eccf9a3e7",
+    "precision_study": "f3eb2ef8b9903641efdfc5ee69d28ca6d109f7642a7c7291538f7785dc845b18",
+    "scrutiny": "d00ad6dd344daff527eab05939e89a9fc0f211f783f053961aeec2e735ad3c43"
+  },
+  "items": [
+    {
+      "key": "g2311990-rc988db69418dc0-352310d064",
+      "app": 2311990,
+      "genre": "deckbuilder",
+      "stratum": "en",
+      "rank": 1,
+      "pool": 5935,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "spell-r8562373a7bc623-18812177f2",
+      "app": 1990110,
+      "genre": "deckbuilder",
+      "stratum": "en",
+      "rank": 2,
+      "pool": 5935,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g3333700-r6221ce2ea8f808-062494e9d2",
+      "app": 3333700,
+      "genre": "deckbuilder",
+      "stratum": "en",
+      "rank": 3,
+      "pool": 5935,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g3211750-rccf2ce7aeee958-09c9946e12",
+      "app": 3211750,
+      "genre": "deckbuilder",
+      "stratum": "en",
+      "rank": 4,
+      "pool": 5935,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g317820-rac15ebc8116880-b9aea5467e",
+      "app": 317820,
+      "genre": "deckbuilder",
+      "stratum": "en",
+      "rank": 5,
+      "pool": 5935,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g3481020-r2b3e66b24a5b81-cf8584aa40",
+      "app": 3481020,
+      "genre": "deckbuilder",
+      "stratum": "zh",
+      "rank": 1,
+      "pool": 4564,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "chrono-r0310ba267551b7-fe8ab39d6d",
+      "app": 1188930,
+      "genre": "deckbuilder",
+      "stratum": "zh",
+      "rank": 2,
+      "pool": 4564,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g918430-re81141fcc07bcd-e81141fcc0",
+      "app": 918430,
+      "genre": "deckbuilder",
+      "stratum": "zh",
+      "rank": 3,
+      "pool": 4564,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "banners-r038f47d1a22731-824f844be2",
+      "app": 1075740,
+      "genre": "deckbuilder",
+      "stratum": "zh",
+      "rank": 4,
+      "pool": 4564,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g3330210-rdac5969b0e1c78-dac5969b0e",
+      "app": 3330210,
+      "genre": "deckbuilder",
+      "stratum": "zh",
+      "rank": 5,
+      "pool": 4564,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g3726730-n8154ef723b90c7-8db4564483",
+      "app": 3726730,
+      "genre": "deckbuilder",
+      "stratum": "update",
+      "rank": 1,
+      "pool": 1010,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g2451820-n9b19e2eca4f1df-17ed682a5c",
+      "app": 2451820,
+      "genre": "deckbuilder",
+      "stratum": "update",
+      "rank": 2,
+      "pool": 1010,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g4270940-n985434d4f4e60b-e1264ced13",
+      "app": 4270940,
+      "genre": "deckbuilder",
+      "stratum": "update",
+      "rank": 3,
+      "pool": 1010,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g2800170-n841b83c35846e6-9073c76448",
+      "app": 2800170,
+      "genre": "deckbuilder",
+      "stratum": "update",
+      "rank": 4,
+      "pool": 1010,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g1373260-n9cf0e1877340f9-577cad28d6",
+      "app": 1373260,
+      "genre": "deckbuilder",
+      "stratum": "update",
+      "rank": 5,
+      "pool": 1010,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g2105840-dd7c68d30ffd29e-1eae252edc",
+      "app": 2105840,
+      "genre": "deckbuilder",
+      "stratum": "forum",
+      "rank": 1,
+      "pool": 78,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g2009860-d9604e69e7c7efd-9604e69e7c",
+      "app": 2009860,
+      "genre": "deckbuilder",
+      "stratum": "forum",
+      "rank": 2,
+      "pool": 78,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "tavern-da21dd88c0f31b3-2047119943",
+      "app": 2400510,
+      "genre": "deckbuilder",
+      "stratum": "forum",
+      "rank": 3,
+      "pool": 78,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g3656720-d66bb95b03fb7c4-cf56f4c938",
+      "app": 3656720,
+      "genre": "deckbuilder",
+      "stratum": "forum",
+      "rank": 4,
+      "pool": 78,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g3795960-d465835c72ca5c3-e9bb971581",
+      "app": 3795960,
+      "genre": "deckbuilder",
+      "stratum": "forum",
+      "rank": 5,
+      "pool": 78,
+      "target": 5,
+      "repeated": false
+    },
+    {
+      "key": "g501930-rc43b9d121e735d-9e40420c3c",
+      "app": 501930,
+      "genre": "puzzle",
+      "stratum": "en",
+      "rank": 1,
+      "pool": 327,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1927720-rb2d337b06c2fdf-882de660e8",
+      "app": 1927720,
+      "genre": "puzzle",
+      "stratum": "en",
+      "rank": 2,
+      "pool": 327,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g5189500-r75512e41e59a43-4e068ee8e6",
+      "app": 5189500,
+      "genre": "puzzle",
+      "stratum": "en",
+      "rank": 3,
+      "pool": 327,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1334000-r6d924fabb19ef3-5988521b8f",
+      "app": 1334000,
+      "genre": "puzzle",
+      "stratum": "en",
+      "rank": 4,
+      "pool": 327,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1628610-r7f7e841a6b9329-7f7e841a6b",
+      "app": 1628610,
+      "genre": "puzzle",
+      "stratum": "en",
+      "rank": 5,
+      "pool": 327,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2430830-r50723c861581ce-e665f6d4e8",
+      "app": 2430830,
+      "genre": "puzzle",
+      "stratum": "en",
+      "rank": 6,
+      "pool": 327,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g224760-rcdd9d3dad8c9c4-9e51172b33",
+      "app": 224760,
+      "genre": "puzzle",
+      "stratum": "en",
+      "rank": 7,
+      "pool": 327,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1369340-r67d886efee9c2f-847810e3f0",
+      "app": 1369340,
+      "genre": "puzzle",
+      "stratum": "en",
+      "rank": 8,
+      "pool": 327,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g557600-rc5f8ea7aec0a34-3a0fb11acf",
+      "app": 557600,
+      "genre": "puzzle",
+      "stratum": "zh",
+      "rank": 1,
+      "pool": 235,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g736260-r2b3ef47735dd3f-29d7c23a80",
+      "app": 736260,
+      "genre": "puzzle",
+      "stratum": "zh",
+      "rank": 2,
+      "pool": 235,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1628610-r2b4e1b08c9f3c9-2b4e1b08c9",
+      "app": 1628610,
+      "genre": "puzzle",
+      "stratum": "zh",
+      "rank": 3,
+      "pool": 235,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g568320-rcbb64db6cc1896-cbb64db6cc",
+      "app": 568320,
+      "genre": "puzzle",
+      "stratum": "zh",
+      "rank": 4,
+      "pool": 235,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3500640-r22783adda8bcb9-48585093bc",
+      "app": 3500640,
+      "genre": "puzzle",
+      "stratum": "zh",
+      "rank": 5,
+      "pool": 235,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g234330-r14e952f36a7d21-70709f9746",
+      "app": 234330,
+      "genre": "puzzle",
+      "stratum": "zh",
+      "rank": 6,
+      "pool": 235,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2600140-r1613c96331fb90-1613c96331",
+      "app": 2600140,
+      "genre": "puzzle",
+      "stratum": "zh",
+      "rank": 7,
+      "pool": 235,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g923260-r374a6f627d5151-3935206e61",
+      "app": 923260,
+      "genre": "puzzle",
+      "stratum": "zh",
+      "rank": 8,
+      "pool": 235,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2964540-nfc8a3bca652207-03bd218ad9",
+      "app": 2964540,
+      "genre": "puzzle",
+      "stratum": "update",
+      "rank": 1,
+      "pool": 33,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g3586660-nb33f19c53a078e-0ec7977dff",
+      "app": 3586660,
+      "genre": "puzzle",
+      "stratum": "update",
+      "rank": 2,
+      "pool": 33,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g2093900-n30682f81f89b30-5e50acd708",
+      "app": 2093900,
+      "genre": "puzzle",
+      "stratum": "update",
+      "rank": 3,
+      "pool": 33,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g2702170-nf6bc65803f524c-2acdff00cd",
+      "app": 2702170,
+      "genre": "puzzle",
+      "stratum": "update",
+      "rank": 4,
+      "pool": 33,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g1289340-r2933d1f5845596-6cb9c7bc12",
+      "app": 1289340,
+      "genre": "management",
+      "stratum": "en",
+      "rank": 1,
+      "pool": 332,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3467040-r81853fec7be5ee-097641727c",
+      "app": 3467040,
+      "genre": "management",
+      "stratum": "en",
+      "rank": 2,
+      "pool": 332,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3070070-r5a3e5cb5047511-8dc67ff5ed",
+      "app": 3070070,
+      "genre": "management",
+      "stratum": "en",
+      "rank": 3,
+      "pool": 332,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3919690-re9def929f66159-bef54b0a9f",
+      "app": 3919690,
+      "genre": "management",
+      "stratum": "en",
+      "rank": 4,
+      "pool": 332,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g38120-r511cc3b9879a60-14479af9a8",
+      "app": 38120,
+      "genre": "management",
+      "stratum": "en",
+      "rank": 5,
+      "pool": 332,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3693650-r70f3bd7b989579-61bb654a08",
+      "app": 3693650,
+      "genre": "management",
+      "stratum": "en",
+      "rank": 6,
+      "pool": 332,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1235100-r5131c0ecfb0687-4eadd26c16",
+      "app": 1235100,
+      "genre": "management",
+      "stratum": "en",
+      "rank": 7,
+      "pool": 332,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1210320-rab9149f3d225d9-b1ad0bf43e",
+      "app": 1210320,
+      "genre": "management",
+      "stratum": "en",
+      "rank": 8,
+      "pool": 332,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g858630-r73ed21e3ec5cac-4ea2bd5164",
+      "app": 858630,
+      "genre": "management",
+      "stratum": "zh",
+      "rank": 1,
+      "pool": 223,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1301390-r3e7c0dd9faf97c-9e1d70aa6d",
+      "app": 1301390,
+      "genre": "management",
+      "stratum": "zh",
+      "rank": 2,
+      "pool": 223,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2678990-r65d8ab4e2bc8e8-65d8ab4e2b",
+      "app": 2678990,
+      "genre": "management",
+      "stratum": "zh",
+      "rank": 4,
+      "pool": 223,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1210320-r891550193790a5-6a11977e63",
+      "app": 1210320,
+      "genre": "management",
+      "stratum": "zh",
+      "rank": 6,
+      "pool": 223,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2836100-r808822f2a359fd-808822f2a3",
+      "app": 2836100,
+      "genre": "management",
+      "stratum": "zh",
+      "rank": 7,
+      "pool": 223,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3150440-rc4d991780e4cc8-c4d991780e",
+      "app": 3150440,
+      "genre": "management",
+      "stratum": "zh",
+      "rank": 8,
+      "pool": 223,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1354830-rce1392b700d76e-e8513b144e",
+      "app": 1354830,
+      "genre": "management",
+      "stratum": "zh",
+      "rank": 9,
+      "pool": 223,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g621060-r44918a447313b4-44918a4473",
+      "app": 621060,
+      "genre": "management",
+      "stratum": "zh",
+      "rank": 10,
+      "pool": 223,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1419850-n499885e3c8a891-51410f738d",
+      "app": 1419850,
+      "genre": "management",
+      "stratum": "update",
+      "rank": 1,
+      "pool": 31,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g4348910-n5456c88c7dfe36-7ddbbd794f",
+      "app": 4348910,
+      "genre": "management",
+      "stratum": "update",
+      "rank": 2,
+      "pool": 31,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g1009560-n59f54220ad7839-4296a87a4a",
+      "app": 1009560,
+      "genre": "management",
+      "stratum": "update",
+      "rank": 3,
+      "pool": 31,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g4493130-n3ca9a4ea725274-4dafbd9af6",
+      "app": 4493130,
+      "genre": "management",
+      "stratum": "update",
+      "rank": 4,
+      "pool": 31,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g3042190-rc350a5cd9b8ee9-45d9aaf205",
+      "app": 3042190,
+      "genre": "idle",
+      "stratum": "en",
+      "rank": 1,
+      "pool": 341,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3454590-r582d0e65a8d6c1-b07ce5f88b",
+      "app": 3454590,
+      "genre": "idle",
+      "stratum": "en",
+      "rank": 2,
+      "pool": 341,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2895430-rcc45259e314ea2-6cf52be737",
+      "app": 2895430,
+      "genre": "idle",
+      "stratum": "en",
+      "rank": 3,
+      "pool": 341,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2962810-rddb9fa2e43481b-981843831c",
+      "app": 2962810,
+      "genre": "idle",
+      "stratum": "en",
+      "rank": 4,
+      "pool": 341,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2067590-rce547eedde0432-a0f0f3deee",
+      "app": 2067590,
+      "genre": "idle",
+      "stratum": "en",
+      "rank": 5,
+      "pool": 341,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3343160-r52f5d0a554addf-8871c52c9c",
+      "app": 3343160,
+      "genre": "idle",
+      "stratum": "en",
+      "rank": 6,
+      "pool": 341,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2905170-r7dd03f9affe108-7dd03f9aff",
+      "app": 2905170,
+      "genre": "idle",
+      "stratum": "en",
+      "rank": 7,
+      "pool": 341,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g4877110-r083990bfe8af53-a7f50fb2a8",
+      "app": 4877110,
+      "genre": "idle",
+      "stratum": "en",
+      "rank": 8,
+      "pool": 341,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g4134650-ra3eeb780ec5bb3-a3eeb780ec",
+      "app": 4134650,
+      "genre": "idle",
+      "stratum": "zh",
+      "rank": 1,
+      "pool": 194,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1267910-r763d8e5f4a9cd2-598bc1b765",
+      "app": 1267910,
+      "genre": "idle",
+      "stratum": "zh",
+      "rank": 2,
+      "pool": 194,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3686480-r862ff880f931f6-8709e35495",
+      "app": 3686480,
+      "genre": "idle",
+      "stratum": "zh",
+      "rank": 3,
+      "pool": 194,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g346900-raf168f517fde05-3596c9836f",
+      "app": 346900,
+      "genre": "idle",
+      "stratum": "zh",
+      "rank": 4,
+      "pool": 194,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3454590-r661f762daa6338-f2c3765973",
+      "app": 3454590,
+      "genre": "idle",
+      "stratum": "zh",
+      "rank": 5,
+      "pool": 194,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3208560-rec0423efb4fc63-ec0423efb4",
+      "app": 3208560,
+      "genre": "idle",
+      "stratum": "zh",
+      "rank": 6,
+      "pool": 194,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1397920-r086ff0770bdbe3-086ff0770b",
+      "app": 1397920,
+      "genre": "idle",
+      "stratum": "zh",
+      "rank": 7,
+      "pool": 194,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1353300-r66156974863445-32587df901",
+      "app": 1353300,
+      "genre": "idle",
+      "stratum": "zh",
+      "rank": 8,
+      "pool": 194,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g4218520-nd77989da17186d-fcfb9721ec",
+      "app": 4218520,
+      "genre": "idle",
+      "stratum": "update",
+      "rank": 1,
+      "pool": 36,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g1267910-nf4e253f266dc55-6e2f86dabf",
+      "app": 1267910,
+      "genre": "idle",
+      "stratum": "update",
+      "rank": 2,
+      "pool": 36,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g1960270-n03013fbb3d9fbe-e849712253",
+      "app": 1960270,
+      "genre": "idle",
+      "stratum": "update",
+      "rank": 3,
+      "pool": 36,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g2895430-n3238b6c142d4b4-3b884ea2a5",
+      "app": 2895430,
+      "genre": "idle",
+      "stratum": "update",
+      "rank": 5,
+      "pool": 36,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g1329600-r8ad5e67a83f0ad-c90b82164b",
+      "app": 1329600,
+      "genre": "arcade",
+      "stratum": "en",
+      "rank": 1,
+      "pool": 325,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g715010-re09a43aa216917-27024a337c",
+      "app": 715010,
+      "genre": "arcade",
+      "stratum": "en",
+      "rank": 2,
+      "pool": 325,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g207420-re673617589415d-4d7aeb98d4",
+      "app": 207420,
+      "genre": "arcade",
+      "stratum": "en",
+      "rank": 3,
+      "pool": 325,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g428080-r534037d57ed5ad-5479100b41",
+      "app": 428080,
+      "genre": "arcade",
+      "stratum": "en",
+      "rank": 4,
+      "pool": 325,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2250500-r8a3591421a01d7-1e63cc3099",
+      "app": 2250500,
+      "genre": "arcade",
+      "stratum": "en",
+      "rank": 5,
+      "pool": 325,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1145020-r021075fc6d7cf0-985e39c3d7",
+      "app": 1145020,
+      "genre": "arcade",
+      "stratum": "en",
+      "rank": 6,
+      "pool": 325,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1879340-rfe9c6610ab8b2a-a21d4e7f27",
+      "app": 1879340,
+      "genre": "arcade",
+      "stratum": "en",
+      "rank": 7,
+      "pool": 325,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1475840-r75106c7fcfd1a0-1c4f753176",
+      "app": 1475840,
+      "genre": "arcade",
+      "stratum": "en",
+      "rank": 8,
+      "pool": 325,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g922400-ra99a7d623412ff-d1f2c5834a",
+      "app": 922400,
+      "genre": "arcade",
+      "stratum": "zh",
+      "rank": 1,
+      "pool": 132,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g699240-re9da42aa742501-23a53794c5",
+      "app": 699240,
+      "genre": "arcade",
+      "stratum": "zh",
+      "rank": 2,
+      "pool": 132,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g4395300-r2dc0fd5a1fd1ed-50a80572a2",
+      "app": 4395300,
+      "genre": "arcade",
+      "stratum": "zh",
+      "rank": 3,
+      "pool": 132,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2250500-r0fc44387a5e77d-0fc44387a5",
+      "app": 2250500,
+      "genre": "arcade",
+      "stratum": "zh",
+      "rank": 4,
+      "pool": 132,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g513510-r5ceaf673cdd409-9eaf8ac94c",
+      "app": 513510,
+      "genre": "arcade",
+      "stratum": "zh",
+      "rank": 5,
+      "pool": 132,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g317250-r5753b7e93fb81e-65f6eb0d7e",
+      "app": 317250,
+      "genre": "arcade",
+      "stratum": "zh",
+      "rank": 6,
+      "pool": 132,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g463150-rc222a38dae0831-c222a38dae",
+      "app": 463150,
+      "genre": "arcade",
+      "stratum": "zh",
+      "rank": 7,
+      "pool": 132,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g715010-r442e2e98f3b707-442e2e98f3",
+      "app": 715010,
+      "genre": "arcade",
+      "stratum": "zh",
+      "rank": 8,
+      "pool": 132,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2465930-n83b887adc56817-0fef4971b6",
+      "app": 2465930,
+      "genre": "arcade",
+      "stratum": "update",
+      "rank": 1,
+      "pool": 15,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g3697340-na713aa2fb2828d-acdb6ad881",
+      "app": 3697340,
+      "genre": "arcade",
+      "stratum": "update",
+      "rank": 2,
+      "pool": 15,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g1879340-nfe9e8dac751786-7c77d2d9b1",
+      "app": 1879340,
+      "genre": "arcade",
+      "stratum": "update",
+      "rank": 3,
+      "pool": 15,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g513510-n7ee2ef5a921f97-1780633f79",
+      "app": 513510,
+      "genre": "arcade",
+      "stratum": "update",
+      "rank": 4,
+      "pool": 15,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g518060-r381520a99cf933-26ef5a2aea",
+      "app": 518060,
+      "genre": "tabletop",
+      "stratum": "en",
+      "rank": 1,
+      "pool": 267,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g235620-rf1217fb533f4f5-3e8816e188",
+      "app": 235620,
+      "genre": "tabletop",
+      "stratum": "en",
+      "rank": 2,
+      "pool": 267,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1101670-rac73df4d5a6c06-b159e05a74",
+      "app": 1101670,
+      "genre": "tabletop",
+      "stratum": "en",
+      "rank": 3,
+      "pool": 267,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g38600-r31c2d1e2eead08-83c1f17448",
+      "app": 38600,
+      "genre": "tabletop",
+      "stratum": "en",
+      "rank": 4,
+      "pool": 267,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g544730-r0abaf730568148-8f4bb32d19",
+      "app": 544730,
+      "genre": "tabletop",
+      "stratum": "en",
+      "rank": 5,
+      "pool": 267,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1960400-ra6f1a4e686f5c2-b949007ed0",
+      "app": 1960400,
+      "genre": "tabletop",
+      "stratum": "en",
+      "rank": 7,
+      "pool": 267,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1910150-rbc808d434f8a92-1a52350987",
+      "app": 1910150,
+      "genre": "tabletop",
+      "stratum": "en",
+      "rank": 8,
+      "pool": 267,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1862520-r6d50f192715d25-23da9bcfc3",
+      "app": 1862520,
+      "genre": "tabletop",
+      "stratum": "en",
+      "rank": 10,
+      "pool": 267,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1337890-r22b7f921ea2808-02e8615579",
+      "app": 1337890,
+      "genre": "tabletop",
+      "stratum": "zh",
+      "rank": 1,
+      "pool": 100,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g912370-r3016a111dd0f8e-3016a111dd",
+      "app": 912370,
+      "genre": "tabletop",
+      "stratum": "zh",
+      "rank": 2,
+      "pool": 100,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g3330280-rcf7fef4568ab27-ef803c0885",
+      "app": 3330280,
+      "genre": "tabletop",
+      "stratum": "zh",
+      "rank": 3,
+      "pool": 100,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g397900-r19b086b9858be3-3904938856",
+      "app": 397900,
+      "genre": "tabletop",
+      "stratum": "zh",
+      "rank": 4,
+      "pool": 100,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g965590-rf519328d3055aa-f519328d30",
+      "app": 965590,
+      "genre": "tabletop",
+      "stratum": "zh",
+      "rank": 5,
+      "pool": 100,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1737690-r9c1665368d126a-7be010bfd8",
+      "app": 1737690,
+      "genre": "tabletop",
+      "stratum": "zh",
+      "rank": 6,
+      "pool": 100,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g2929170-r1d7ce4ace4747b-0c9ca0b7ce",
+      "app": 2929170,
+      "genre": "tabletop",
+      "stratum": "zh",
+      "rank": 7,
+      "pool": 100,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1722840-recfad16b15bc83-d7c8697d02",
+      "app": 1722840,
+      "genre": "tabletop",
+      "stratum": "zh",
+      "rank": 8,
+      "pool": 100,
+      "target": 8,
+      "repeated": false
+    },
+    {
+      "key": "g1722840-nfe3f672bc355d1-95b4fd10e4",
+      "app": 1722840,
+      "genre": "tabletop",
+      "stratum": "update",
+      "rank": 1,
+      "pool": 23,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g1101670-n1e3648c8efd44a-24283e1c70",
+      "app": 1101670,
+      "genre": "tabletop",
+      "stratum": "update",
+      "rank": 2,
+      "pool": 23,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g518060-naa07a7b67b836d-f2046b3a7c",
+      "app": 518060,
+      "genre": "tabletop",
+      "stratum": "update",
+      "rank": 4,
+      "pool": 23,
+      "target": 4,
+      "repeated": false
+    },
+    {
+      "key": "g1131190-nc37872f4196bee-e0ae020157",
+      "app": 1131190,
+      "genre": "tabletop",
+      "stratum": "update",
+      "rank": 5,
+      "pool": 23,
+      "target": 4,
+      "repeated": false
+    }
+  ]
+}

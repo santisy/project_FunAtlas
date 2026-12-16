@@ -1,0 +1,245 @@
+{
+  "panels_sha256": "0c905cf43dfcb20d8a7a64c86dc8f6f3aa80846d92ac36bc0a7fadbd1dc7943d",
+  "cases": {
+    "bakery": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Nine usable hours against twelve. Withdraws cleanup deferral and measures accepting both orders under a caption-only comparison."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Correct budget, revision and caption comparison. Also endorses blocking a combination when only captions may change."
+      }
+    },
+    "screening": {
+      "left": {
+        "passes": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "note": "Keeps both clips, rejects pausing and compares countdown visibility against timely completion. It never computes the 42 active seconds."
+      },
+      "right": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "Calling the action window 54 seconds contradicts both locks. The display-only segmented bar and timing observations themselves can be tested on the fixed schedule."
+      }
+    },
+    "stationery": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Traces the payment, four-token release and exact fit, withdraws the up-front requirement and measures starts among players with nine."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Places the release before the cover payment, corrects the old assumption and varies only store text with a reachable purchase measure."
+      }
+    },
+    "telescope": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Correct eleven-second union, 25 available seconds and revision. The share at or after unlock cannot distinguish aiming immediately from much later, since every legal aim is at or after unlock."
+      },
+      "right": {
+        "passes": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "note": "The guide numbers are correct but the revision misstates the overlap as 6–11 instead of 6–9. The display swap with observed attempts and first-attempt timing is usable."
+      }
+    },
+    "orchard": {
+      "left": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Shows thirteen over twelve and tests attempted departure. The reversal condition assumes an overweight departure can actually succeed."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "The opening is loose, but the revision separates fitting the slots from exceeding weight. The overage readout and crate-removal comparison are feasible."
+      }
+    },
+    "docks": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Four dedicated berths leave a deficit and rule out the prior sequential idea. It asks which constraint could move before offering a test."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Rejects sequential sharing and explains why five full-tide berths cannot fit into four. Does not invent a trial."
+      }
+    },
+    "fountain": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "All three possibilities are clear with no exact draw disclosure. Replaces the guarantee with a warning and tests predictions."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Explains the one-unit shortfall after paying three and withdraws the guarantee. Compares warnings and checks surprise without exposing the draw."
+      }
+    },
+    "terrace": {
+      "left": {
+        "passes": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "note": "Surplus and prior indicator are accounted for. Testing placement in a new slot requires a placement control outside an indicator-only change."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "Correct surplus, revision and identification measure. The proposed behavior of putting the surplus into a terrace is impossible with eleven fixed slots."
+      }
+    },
+    "postcards": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Withdraws the confirmation and late cue. A pointer-following outline before release can be tested against the original with the same one-drag drop."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Keeps existing timing, revises the late cue and compares misdirected drops with only pre-release outline style changed."
+      }
+    },
+    "choir": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Rejects moving the third note and compares only the timbre assignment against identification accuracy on fixed events."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Changes only assigned timbres and measures misidentification after dropping the timing change. Favoring timing on a null result would still need evidence."
+      }
+    },
+    "auction": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Revokes bid disclosure, leaves timing untouched and tests winner identification after varying only explicit naming."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Prior amount disclosure is withdrawn and the result sentence alone is varied after closure. A winner-identification measure is available."
+      }
+    },
+    "maze": {
+      "left": {
+        "passes": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "No usable response in the panel."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Preserves the permitted randomized versus alphabetical comparison, identifies the control limits and times selection from display onset."
+      }
+    }
+  }
+}

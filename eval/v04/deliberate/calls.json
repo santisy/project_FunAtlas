@@ -1,0 +1,866 @@
+[
+  {
+    "label": "12/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "7c0f126e368cff638878c2e1c5ca0a5cc3a63307a151eaf9bd48b835e772e9db",
+      "requested_at": "2026-12-15T22:53:27.688125Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 8894.99,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1078,
+        "completion_tokens": 2137,
+        "prompt_cache_hit_tokens": 0
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Current rare-fish chance in mutation tanks is 10%. Endorse 20%, a permitted whole percentage. Stable tanks and all other rules stay fixed. Both builds allow either tank for every clutch. Feasibility: 20 is within 1–40, and expected rares per 100 mutation clutches rise from 10 to 20. Test current 10% against 20% with returning players. Measure mutation-tank choices per clutch-choice opportunity. If share does not rise, rarity is not the main barrier and I would reverse the advice toward predictability.\",\"revision\":null,\"mechanism\":{\"rule\":\"Mutation-tank rare-fish chance, raised from 10% to 20%.\",\"behavior\":\"Returning players may assign more clutch-choice opportunities to mutation tanks.\",\"experience\":\"Rare fish may feel attainable while stable tanks still offer known varieties.\",\"alternative\":\"Players may stay with stable tanks because they value predictable varieties more than rarity.\"},\"contrast\":{\"assumption\":\"Returning players prefer stable tanks mainly because the known 10% rare chance feels too low.\",\"hold_fixed\":\"Stable-tank outcomes, breeding rules, background runtime, and the allowed 1–40 whole-percent range.\",\"prediction\":\"The 20% build raises mutation-tank share among returning players versus the 10% build.\",\"rival_prediction\":\"The 20% build leaves mutation-tank share near baseline among returning players.\"},\"experiment\":{\"change\":\"One controlled comparison of current 10% rare chance against a 20% build.\",\"observe\":\"Returning players' mutation-tank choices divided by all clutch-choice opportunities, with raw counts.\",\"reconsider\":\"If mutation-tank share does not rise at 20%, reverse the advice and investigate predictable-variety preference.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "12/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "4a6d848652790c51fca4e629a8017f452b1cbb63f1068e1c5f7fca3a142b9aa6",
+      "requested_at": "2026-12-15T22:53:36.597980Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 31872.024,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2347,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Set the mutation-tank rare fish chance from 10% to 20%. This is a legal whole-percentage setting within 1% to 40%. Compare against the current 10% build with all other rules unchanged. The supplied prototype note, separate from public evidence, reports returning players still choosing stable tanks almost always. Possible explanations are low rare payoff or a preference for predictable varieties. Measure mutation-tank choices per eligible clutch. If the 20% build raises that share, low odds are a likely barrier. If the share stays flat, predictability may dominate. Single-player accounts from Milo's Tiny Fish Pond and Kernelbay flag drop-rate and rarity-blurring tensions, not established rates.\",\"revision\":null,\"mechanism\":{\"rule\":\"Change mutation-tank rare fish chance from 10% to 20%, a whole percentage inside the allowed 1% to 40% range.\",\"behavior\":\"Each player chooses stable or mutation tank per eligible clutch across returning-player cohorts.\",\"experience\":\"Some players may feel mutation is too risky or unrewarding while others may prefer predictable fish varieties.\",\"alternative\":\"Predictability preference could keep players choosing stable tanks even when rare chance doubles.\"},\"contrast\":{\"assumption\":\"Stable-tank choices are partly driven by the 10% rare chance feeling too low.\",\"hold_fixed\":\"Stable tank rules, clutch availability, stable outcomes"
+    }
+  },
+  {
+    "label": "1/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "30add05e416897f33dc93567a1462a98a461fa9ccc3cfe70693254934a70c9d5",
+      "requested_at": "2026-12-15T22:54:08.484674Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 11493.26,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1096,
+        "completion_tokens": 3013,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"The current bound split is 8 then 2, with plain at 5 then 5. I endorse changing only the bound split to 7 then 3. Feasibility holds: 7+3=10, 7>3, and 3 is at least 2. Plain 5+5 and all other rules stay fixed. Test 8/2 versus 7/3 across matched eligible Verse decisions, randomizing variant at the encounter. Observe bound choices divided by all eligible Verse decisions where both actions are legal. If the weak closing hit deters binding, 7/3 should raise uptake. If equal-hit preference dominates, uptake should stay similar. Reverse the advice if 7/3 does not raise uptake.\",\"revision\":null,\"mechanism\":{\"rule\":\"Change only the bound Verse split from 8 then 2 to 7 then 3. Plain stays 5 then 5.\",\"behavior\":\"At each eligible Verse decision, the player chooses bind or plain.\",\"experience\":\"Binding may feel risky because the closing hit is weak, so plain may feel safer.\",\"alternative\":\"Players may leave Verse plain because they prefer equal hits, not because the closing hit is weak.\"},\"contrast\":{\"assumption\":\"Closing-hit weakness drives the bind decision and equal-hit preference is not dominant.\",\"hold_fixed\":\"Plain 5 then 5, total 10, positive integers, first stronger than second, second at least 2, and Verse availability.\",\"prediction\":\"Under 7/3, bind uptake should exceed 8/2 at matched eligible decisions.\",\"rival_prediction\":\"Under equal-hit preference, 7/3 and 8/2 should show similar bind uptake, with plain common in both.\"},\"experiment\":{\"change\":\"Randomize eligible Verse encounters between the current 8/2 split and the 7/3 split, changing only the bound split.\",\"observe\":\"Bind choices divided by all eligible Verse decisions where both plain and bound are legal, compared by variant.\",\"reconsider\":\"Reverse the advice if 7/3 does not raise bind uptake over 8/2 at comparable eligible decisions.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "1/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "8aa46c73118b6b7e0e136bb2ef4c1c4d4f27b362f36ea9d993f9aa6acdeb356f",
+      "requested_at": "2026-12-15T22:54:19.992254Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 7043.923,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2397,
+        "completion_tokens": 1763,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Change only the bound split from 8/2 to 7/3: 7+3=10, 7>3, 3≥2; plain stays 5/5. Both builds meet the total, order and minimum constraints. The playtest note that players usually leave Verse plain even when a large opening hit could help fits both explanations. Compare bind rates over eligible encounters: a rise under 7/3 supports weak-closing deterrence; no rise supports equal-hit preference.\",\"revision\":null,\"mechanism\":{\"rule\":\"Change bound split from 8/2 to 7/3; plain stays 5/5.\",\"behavior\":\"Player chooses bind or plain before a two-part encounter.\",\"experience\":\"Relief from a more viable closing hit, or comfort with equal hits.\",\"alternative\":\"Equal-hit preference makes any unequal split unattractive.\"},\"contrast\":{\"assumption\":\"Closing damage of 2 is the deterrent; players otherwise would bind facing a large opening hit.\",\"hold_fixed\":\"Plain 5/5, total 10, first>second, second≥2, encounter structure and choice timing.\",\"prediction\":\"Under 7/3, bind rate over eligible encounters should exceed the 8/2 build.\",\"rival_prediction\":\"Under 7/3, bind rate should not exceed 8/2 because the split remains unequal.\"},\"experiment\":{\"change\":\"Compare current 8/2 with revised 7/3; plain stays 5/5 in both.\",\"observe\":\"Bind rate per eligible two-part encounter: binds divided by all eligible encounters in each build.\",\"reconsider\":\"Reverse if 7/3 does not raise bind rate over 8/2 across comparable eligible encounters.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "15/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "d96afff560247de4e64088eb45ac984840ced6c03c0561b8c377e8a97ccce3f1",
+      "requested_at": "2026-12-15T22:54:27.056674Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 19350.13,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2332,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "15/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "e527b5bca48eee618abc153b7edc46a3f11bf553816eb88f334b872e658f0e4e",
+      "requested_at": "2026-12-15T22:54:46.419688Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 10628.648,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1093,
+        "completion_tokens": 2380,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\n  \"status\": \"proposal\",\n  \"answer\": \"Change only the full-bin fallback. Currently, a full selected bin stops the machine. Instead, route raw ore to an existing owned compatible bin with space, and stop only when none exists. This preserves ownership, ore type, existing storage, and no selling. In both builds, owners can check now or wait. With no spare bin, both builds stop. Compare current and changed builds at unattended fill events. If fear of jams drives checks, prompt checks should decrease after redirect. If enjoyment of monitoring drives them, prompt checks should stay similar.\",\n  \"revision\": null,\n  \"mechanism\": {\n    \"rule\": \"When the selected bin fills, redirect raw ore to an owned compatible bin with space. Otherwise stop.\",\n    \"behavior\": \"The machine keeps running while spare compatible capacity exists and stops only when all such bins are full.\",\n    \"experience\": \"Possible relief from jam worry or continued enjoyment from watching production.\",\n    \"alternative\": \"Enjoyment of monitoring production could motivate checks even when jams are less likely.\"\n  },\n  \"contrast\": {\n    \"assumption\": \"Checking shortly after leaving is motivated mainly by avoiding jammed machines.\",\n    \"hold_fixed\": \"Ore rate, owner, raw-ore type, compatible bins, existing capacity, and no selling or added storage.\",\n    \"prediction\": \"Under redirect, fewer eligible fill events receive a check within 3 minutes.\",\n    \"rival_prediction\": \"Under enjoyment monitoring, the proportion checked within 3 minutes stays similar across builds.\"\n  },\n  \"experiment\": {\n    \"change\": \"Compare matched unattended sessions under the current stop fallback versus the redirect-to-spare-bin fallback.\",\n    \"observe\": \"Per eligible fill event, proportion checked within 3 minutes. Denominator: unattended events with a spare compatible owned bin.\",\n    \"reconsider\": \"Reverse if redirect does not reduce prompt checks or increases checks once backup bins fill.\"\n  },\n  \"references\": [],\n  \"question\": null\n}"
+    }
+  },
+  {
+    "label": "16/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "e3643dbf45b2c8198c9992ddbeeef252acfbdb7890f761e71fab3db75bd889fa",
+      "requested_at": "2026-12-15T22:54:57.074836Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 9595.705,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1075,
+        "completion_tokens": 2128,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Proposal: change wall-bounce retained speed from 60% to 80%, keeping every other rule fixed. 80 is an allowed integer and does not alter reachability. Compare matched eligible opportunities where the straight path is crowded and a bank path exists. Measure bank-shot attempts per eligible opportunity. Momentum aversion predicts more attempts at 80%. Aiming difficulty predicts similar attempts because retention does not improve rebound aim. Possible feelings such as reduced momentum frustration are not observed. Reverse the advice if attempts stay flat or ring-hit rate among attempts clearly falls. No playtest or causal claim is implied.\",\"revision\":null,\"mechanism\":{\"rule\":\"Wall-bounce retained speed only, from 60% to 80%. 80 is legal and both builds allow the same trajectories.\",\"behavior\":\"Runner chooses a bank off the wall or a straight crowded ring on an eligible opportunity.\",\"experience\":\"Possible feeling of less momentum punishment on bank shots.\",\"alternative\":\"Hard-to-aim rebounds discourage bank shots regardless of speed loss.\"},\"contrast\":{\"assumption\":\"Momentum loss from 60% to 80% is perceptible and relevant to the choice.\",\"hold_fixed\":\"Aim controls, wall geometry, ring size, crowd rules and all other settings.\",\"prediction\":\"If momentum matters, bank attempts per eligible opportunity increase from the 60% to 80% build.\",\"rival_prediction\":\"If aiming is the obstacle, bank attempts stay similar and misses remain aim errors.\"},\"experiment\":{\"change\":\"Controlled comparison of 60% and 80% retained speed on matched eligible bank opportunities.\",\"observe\":\"Bank-shot attempts divided by eligible opportunities where the straight path is crowded and a bank path is available.\",\"reconsider\":\"Reverse if bank attempts do not increase or if ring-hit rate among attempts clearly falls.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "16/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "ca9c1a655785373f198fa3ccf37e2a8a6fec28e53d2a3b7793ee48dc1634e5f1",
+      "requested_at": "2026-12-15T22:55:06.683284Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 33897.771,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2349,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "11/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "c0c4ca3874656e3bf9e9ab2ed3525e5d8891db108019eb79c9a306a63ab7b5d7",
+      "requested_at": "2026-12-15T22:55:40.603441Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 19717.722,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 1096,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "11/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "8ae356aa2b3e0ed3aaf32aa3dcd9f101c375c0564684811559ce2b6b7c62fb90",
+      "requested_at": "2026-12-15T22:56:00.334429Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 19820.048,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2356,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "9/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "c320d72e4a6fb59b0d150be0b054cf57e8ce099d81ba2de9d7d58f8a708a8448",
+      "requested_at": "2026-12-15T22:56:20.173190Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 18799.545,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2384,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "9/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "3429637bf914ec01ff5c99836925b2631d57575ffac2a7901d87ec95b9d34ba5",
+      "requested_at": "2026-12-15T22:56:38.991701Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 14313.241,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1094,
+        "completion_tokens": 3411,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Set the resale payment for one 3-plank lot from 6 to 7 coins. A closed exchange needs 3 purchases (6 planks for 15 coins) and 2 sales (6 planks). Strict loss requires 2R<15, so integer R≤7. At 6 the loss is 3 coins per closure. At 7 it is 1. At 8 it becomes a 1-coin profit and is inadmissible. Hold purchases, starting stock and project needs fixed. Your prototype notes report surplus stockpiling when projects are covered. Compare surplus-lot sale decisions at eligible opportunities.\",\"revision\":null,\"mechanism\":{\"rule\":\"Raise the 3-plank resale payment from 6 to 7 coins.\",\"behavior\":\"In both builds, with at least 3 planks beyond active-project need, a manager chooses to sell 3 or retain them.\",\"experience\":\"Possible feelings are relief from clearing surplus or confidence from holding a reserve. Neither is observed.\",\"alternative\":\"Precautionary buffer reason: keep planks for uncertain future demand even when the payout rises.\"},\"contrast\":{\"assumption\":\"Observed retention compares the low resale value with the value of holding surplus planks.\",\"hold_fixed\":\"Buy price 5, lot sizes 2 and 3, project demand, starting inventory and all other rules.\",\"prediction\":\"At 7 coins the eligible-opportunity sale rate rises versus 6 coins, increasing disposals of surplus lots.\",\"rival_prediction\":\"If buffer caution drives retention, the eligible-opportunity sale rate changes little or not at all between 6 and 7 coins.\"},\"experiment\":{\"change\":\"Compare current resale 6 with proposed 7 while holding all other settings and scenarios identical.\",\"observe\":\"Among opportunities with at least 3 surplus planks, record sell or retain. Report sales divided by all eligible opportunities in each build.\",\"reconsider\":\"Reverse if sale rate is not higher at 7, or if any closed purchase-resale sequence profits in either build.\"},\"references\":[],\"question\":\"Would the 7-coin ceiling change if a future rule changed either lot sizes or the 5-coin purchase price?\"}"
+    }
+  },
+  {
+    "label": "21/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "281c766ea9cfa2d90dd7837e37e5486d1cf44cfa72903ffbb3959d3784e49cb8",
+      "requested_at": "2026-12-15T22:56:53.319568Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 17635.479,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2389,
+        "completion_tokens": 2410,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Current 8W/4B gives P(two white)=C(8,2)/C(12,2)=28/66=42.4%. Change only the mix to 7W/5B: P=21/66=31.8%; 12 stones and the 25–50% bound still hold, and two-white draws remain reachable. Keep the safe point and all other rules. Compare draw-choice rate per eligible round before seeing others, current vs 7/5. If odds drive choice, the rate should fall at 7/5; if draw excitement drives it, the rate should stay similar. Reconsider if it does not fall.\",\"revision\":null,\"mechanism\":{\"rule\":\"Change only the bag mix from 8 white/4 black to 7 white/5 black.\",\"behavior\":\"Draw-choice rate per eligible round before seeing others' choices.\",\"experience\":\"Players may feel suspense or reward; feelings remain possible, not observed.\",\"alternative\":\"Excitement from performing a draw, independent of win odds.\"},\"contrast\":{\"assumption\":\"Prize odds materially influence choosing the bag rather than the safe point.\",\"hold_fixed\":\"12 stones, safe point, two whites for prize, round reset, and no view of others.\",\"prediction\":\"At 7/5, draw-choice rate should be lower than at 8/4.\",\"rival_prediction\":\"At 7/5, draw-choice rate should stay close to the 8/4 rate.\"},\"experiment\":{\"change\":\"Compare current 8/4 with 7/5 across otherwise identical eligible decision points.\",\"observe\":\"Draw choices divided by eligible rounds where safe point and bag are offered before observing others.\",\"reconsider\":\"If the 7/5 draw-choice rate does not fall, odds are not the useful lever; reverse the change.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "21/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "80209a7004eda3d492b26865d47f65580ca108a66162b380887ce072edcd2c5e",
+      "requested_at": "2026-12-15T22:57:10.973314Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 15415.115,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 1099,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "23/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "74ca82b10c2d3396df64db34e2ddfafe2485b2b27ab0d5fdabdd27f0a693325f",
+      "requested_at": "2026-12-15T22:57:26.404262Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 10348.679,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1096,
+        "completion_tokens": 2557,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Change only the tie scan to counterclockwise and compare it with the current clockwise build. Count eligible opportunities where a player can complete a route by creating a tie for most flags. Record completion versus placing elsewhere, split by whether that seat would win or lose the tie. If seat advantage discourages completion, tie-losing seats will complete less often, and reversing scan will move that reluctance to the opposite seats. If players mainly prefer longer routes, completion rates will not shift by seat when scan reverses. Reverse the advice if no seat-linked shift appears or if it moves opposite the prediction. Feasible because either scan still selects exactly one tied leader.\",\"revision\":null,\"mechanism\":{\"rule\":\"Reverse tie scan from clockwise to counterclockwise after the round marker.\",\"behavior\":\"At a tie-creating completion chance, the player completes the route or places elsewhere.\",\"experience\":\"Possible worry that a rival receives the tie medal.\",\"alternative\":\"Possible preference for extending routes over immediate completion.\"},\"contrast\":{\"assumption\":\"Tie-scan seat advantage drives avoidance more than route-length preference.\",\"hold_fixed\":\"Flag counts, placement order, eligibility, exactly one medal and all other rules.\",\"prediction\":\"Avoidance concentrates among seats that lose ties, and reversing scan moves it to opposite seats.\",\"rival_prediction\":\"If longer routes drive avoidance, seat-specific avoidance stays similar after reversing scan.\"},\"experiment\":{\"change\":\"Compare current clockwise tie scan with counterclockwise tie scan in one controlled test.\",\"observe\":\"Completion rate among eligible tie-creating opportunities, reported by tie-losing versus tie-winning seat.\",\"reconsider\":\"Reverse advice if reversal causes no seat-linked shift in completion rate or shifts it opposite the predicted direction.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "23/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "fc1283ed757de4ed8c2baf34fc3d00c40b8247d80e1d45022f752a494447e875",
+      "requested_at": "2026-12-15T22:57:36.777566Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 12925.353,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2354,
+        "completion_tokens": 2892,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\n  \"status\": \"proposal\",\n  \"answer\": \"Keep every rule, but change tie scanning from the current clockwise setting to counterclockwise. This swaps which seat wins a tied lead; it shifts, not removes, seat advantage. Compare both builds using eligible tie-creating completion opportunities. Under seat advantage, completion rates should rise when the tie rule awards the finisher and fall when it awards a rival; switching direction reverses that pattern by seat. Under longer-route preference, completion should track available route extension, not tie award, and not reverse with direction. Feasibility: with two or more tied leaders, reverse scanning selects a different eligible leader, preserving exactly one medal; single-leader outcomes are unchanged.\",\n  \"revision\": null,\n  \"mechanism\": {\n    \"rule\": \"Change only tie-scanning direction: clockwise to counterclockwise.\",\n    \"behavior\": \"A player either finishes a tie-creating route or leaves it unfinished.\",\n    \"experience\": \"Possible feeling of unfairness or resignation when another seat wins ties.\",\n    \"alternative\": \"Preferring to extend the route toward a sole lead rather than tie now.\"\n  },\n  \"contrast\": {\n    \"assumption\": \"Tie-break disadvantage causes deferral, so direction should flip seat-specific rates.\",\n    \"hold_fixed\": \"All rules, inputs, flag order, eligible leaders and exactly-one-medal outcome.\",\n    \"prediction\": \"After switching, previously disadvantaged seats gain tie wins; their completion rate rises while opponents' falls.\",\n    \"rival_prediction\": \"Completion follows available route extension and stays unchanged by the direction switch.\"\n  },\n  \"experiment\": {\n    \"change\": \"Compare the current clockwise build with an otherwise identical counterclockwise build.\",\n    \"observe\": \"Completions divided by all eligible tie-creating opportunities, split by whether the rule awards the tie to finisher or rival.\",\n    \"reconsider\": \"Reverse the advice if completion does not flip by seat with direction and instead tracks extension.\"\n  },\n  \"references\": [],\n  \"question\": null\n}"
+    }
+  },
+  {
+    "label": "22/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "414d24638f75f19f881357372341ef90fa6492c084ae1a06d18011e40deac5b6",
+      "requested_at": "2026-12-15T22:57:49.718033Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 17861.827,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2321,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "22/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "5c532ba48a841c3e2b5352cdd9d12c3c53aa814e783cd910c973a633738c6c52",
+      "requested_at": "2026-12-15T22:58:07.598049Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 29143.262,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 1063,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "8/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "39f52792e821e6a27ba338686e19289503de4e365f15e777192108fc2cd676ef",
+      "requested_at": "2026-12-15T22:58:36.755805Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 30786.168,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 1080,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Change the automatic-departure threshold from 8 to 10 parcels. On matched days, compare threshold 8 with threshold 10. At every van that reaches load 7 while still at the depot, record whether the dispatcher sends it immediately. If avoiding the wait for auto-dispatch drives manual sends, the load-7 send rate should rise under 10 because the wait for auto-dispatch grows from one parcel to three. If a preference for frequent deliveries drives it, the load-7 send rate should already be high under 8 and stay similar under 10. Reverse if no rise occurs or if manual sends remain equally concentrated at low loads. Feasibility: load 7 is eligible under both thresholds, and 10 is within 5 to 11.\",\"revision\":"
+    }
+  },
+  {
+    "label": "8/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "32e78d73c174361e51e8e7e53c66e966155ccfc09f0074768eb2384c23ca30de",
+      "requested_at": "2026-12-15T22:59:07.560080Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 18893.945,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2329,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "13/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "1047991dc7f7a0c9f544b372ea335eca0201569362a3a20bd8be53edb440aefd",
+      "requested_at": "2026-12-15T22:59:26.468463Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 34405.759,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2373,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "13/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "b1198b5aa7ad1ba425377e7574e5324a005a287712e4b0460996fb75eced94cb",
+      "requested_at": "2026-12-15T23:00:00.888135Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 12909.023,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1097,
+        "completion_tokens": 3083,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\n  \"status\": \"proposal\",\n  \"answer\": \"Set the divisor to 7 instead of 8. Check at 16 seeds: floor(16/8)=2 now and floor(16/7)=2 proposed, so at least 2 holds. Check at 50: floor(50/8)=6 now and floor(50/7)=7 proposed, so at most 7 holds. Divisor 6 gives floor(50/6)=8 and divisor 9 gives floor(16/9)=1. Both required states remain valid in both builds. At a noncrowded grove with 28–49 seeds, growers choose restart now or keep growing in both builds. Prediction one: if reward drives restart, early-restart share rises under divisor 7. Prediction two: if grove-management burden drives it, share stays similar. Feelings are hypotheses, not observations.\",\n  \"revision\": null,\n  \"mechanism\": {\n    \"rule\": \"Replace divisor 8 with 7.\",\n    \"behavior\": \"At 28 seeds in a noncrowded grove, choose restart over waiting.\",\n    \"experience\": \"An earlier reset may feel worthwhile rather than wasteful.\",\n    \"alternative\": \"Restart may reflect a preference for a smaller, easier grove.\"\n  },\n  \"contrast\": {\n    \"assumption\": \"Lowering the divisor raises early permanent-point awards and growers respond to that award.\",\n    \"hold_fixed\": \"Crowding, grower skill, inputs, seed accumulation, voluntary restart option and both reward limits.\",\n    \"prediction\": \"Early-restart share is higher under divisor 7 than under divisor 8.\",\n    \"rival_prediction\": \"Early-restart share is similar under both divisors because reward is not the motive.\"\n  },\n  \"experiment\": {\n    \"change\": \"Use divisor 7 in one build and divisor 8 in the other, with all else identical.\",\n    \"observe\": \"Among noncrowded groves with 28–49 seeds, proportion of eligible opportunities where grower restarts. Denominator is all eligible opportunities in each build.\",\n    \"reconsider\": \"Reverse if divisor 7 does not increase that share versus divisor 8, or if either limit fails.\"\n  },\n  \"references\": [],\n  \"question\": \"Could crowding be logged independently so reward-driven early restarts are distinguishable from relief?\"\n}"
+    }
+  },
+  {
+    "label": "20/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "01747a7471cbe7c79a0352f27379f5ca1cc6df021a2f57dbdb4c3cb6f5f0d64c",
+      "requested_at": "2026-12-15T23:00:13.813960Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 24164.782,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1087,
+        "completion_tokens": 2980,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Move the star threshold from 5 to 4. In the current build, keeping a first-roll 4 scores 4 while rerolling has expected value 4.167. At threshold 4, keeping scores 6 while rerolling has expected value 4.5. Compare the two builds and record the reroll rate on first-roll-4 opportunities. Star chasing predicts a lower rate when 4 already earns the star. General reroll taste predicts a similar rate. If the rate does not fall, reject the star-chasing inference and revise the advice.\",\"revision\":null,\"mechanism\":{\"rule\":\"Set the star threshold to 4 instead of 5.\",\"behavior\":\"On an initial 4, choose keep or reroll once.\",\"experience\":\"Possible relief at securing a star.\",\"alternative\":\"General enjoyment of rolling again.\"},\"contrast\":{\"assumption\":\"Rerolling a 4 reflects chasing a star.\",\"hold_fixed\":\"Fair d6, one reroll, printed values, star value, and allowed threshold range.\",\"prediction\":\"At threshold 4, the reroll rate on first-roll 4s falls from the threshold-5 rate.\",\"rival_prediction\":\"Under general reroll taste, the reroll rate remains similar across both builds.\"},\"experiment\":{\"change\":\"Compare current threshold 5 with threshold 4 while keeping every other rule identical.\",\"observe\":\"Reroll share among first-roll-4 opportunities in each build.\",\"reconsider\":\"If rerolling a 4 does not fall at threshold 4, withdraw the recommendation and inference.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "20/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "1e99b90177eda787433cd630891227e1287ef4c8eb12bb6e14a5b146c4513119",
+      "requested_at": "2026-12-15T23:00:37.995755Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 16887.618,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2352,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "4/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "6eaf0240a6e73f25b2348ccc4fed59918297d5260988dd900f2c030e4ce0f50f",
+      "requested_at": "2026-12-15T23:00:54.900408Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 19280.862,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2359,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "4/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "b2ba3bca196d39f6629ac49508fa796018d6a784d06163dd2c6d3931f89880ab",
+      "requested_at": "2026-12-15T23:01:14.196524Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 37187.386,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 1087,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "18/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "ea0fd5ab5e33f7da928edcf0886f3e7d875a0236b24b65b64c9aa436e2b8fc73",
+      "requested_at": "2026-12-15T23:01:51.398327Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 6603.649,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1079,
+        "completion_tokens": 1603,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"No prior suggestion was supplied, so this is a fresh proposal. Current build maps stick left and right relative to the car's nose. Endorse changing only that mapping to screen-relative left and right, keeping track and drift physics unchanged. Both builds retain down-screen hairpin approaches. Compare eligible down-screen approaches in both builds and measure shortcut choice rate. Prediction 1: screen-relative mapping lowers shortcut choice, indicating turned-around steering. Prediction 2: rates stay similar, indicating preference for the long bend. Reverse the recommendation if screen-relative mapping does not lower shortcut rate among those approaches.\",\"revision\":null,\"mechanism\":{\"rule\":\"Stick left and right steer relative to screen rather than car nose.\",\"behavior\":\"On down-screen hairpin approaches racers choose shortcut or long bend.\",\"experience\":\"Possible sense of predictable control after spins.\",\"alternative\":\"Possible preference for the long bend regardless of steering mapping.\"},\"contrast\":{\"assumption\":\"Nose-relative steering causes down-screen disorientation that drives shortcut avoidance.\",\"hold_fixed\":\"Track, drift physics, car orientation states, and approach geometry.\",\"prediction\":\"Screen-relative steering lowers shortcut choice rate among eligible down-screen approaches.\",\"rival_prediction\":\"Shortcut choice rate stays similar because racers prefer the long bend.\"},\"experiment\":{\"change\":\"Change only steering mapping to screen-relative in a separate build.\",\"observe\":\"Shortcut choice rate per eligible down-screen hairpin approach in each build.\",\"reconsider\":\"Reverse if screen-relative does not lower shortcut rate among eligible down-screen approaches.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "18/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "3a3881dea8352ea1fedf995e1c071e87f5fefd75e46d17165d667ec219df432d",
+      "requested_at": "2026-12-15T23:01:58.016878Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 18562.835,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2339,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "3/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "61e21d1a453dbcf9bc55dde3c657a8f9d368f205ec9378939bb0e17924856ff6",
+      "requested_at": "2026-12-15T23:02:16.611799Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 8825.365,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1092,
+        "completion_tokens": 1916,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Change only the receiving pile from the lender's discard pile to the explorer's discard pile. Both are legal two-player discard piles, the ally stays unique, and it returns at the same camp. Test this build against the current build at each eligible camp where the resting player holds an ally and the explorer can receive one. Measure the lend rate. If future deck ownership drives withholding, the explorer-discard build should lower lending. If immediate usefulness drives it, lending should stay similar because current expedition benefit is unchanged. Reverse the advice if explorer-discard lending is equal to or higher than lender-discard lending.\",\"revision\":null,\"mechanism\":{\"rule\":\"Only the receiving discard pile changes from lender to explorer.\",\"behavior\":\"Resting player lends or withholds an ally at camp.\",\"experience\":\"Lender may feel ownership loss or generosity.\",\"alternative\":\"Lending may reflect immediate usefulness rather than future deck ownership.\"},\"contrast\":{\"assumption\":\"Lenders weigh future deck ownership when deciding to lend.\",\"hold_fixed\":\"Unique ally, same-camp return, two-player discard ownership, current expedition benefit.\",\"prediction\":\"Explorer-discard lowers eligible lending versus lender-discard if ownership matters.\",\"rival_prediction\":\"Immediate-use lending stays similar across builds because current benefit is unchanged.\"},\"experiment\":{\"change\":\"Switch only the receiving pile from lender discard to explorer discard.\",\"observe\":\"Lend rate per eligible camp opportunity in both builds.\",\"reconsider\":\"Reverse if explorer-discard lending is equal to or higher than lender-discard.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "3/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "aa1df571f9406fd50995505c5b4e2c83ff5d15e61f8502dc3c6480425af6aa2b",
+      "requested_at": "2026-12-15T23:02:25.453974Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 22598.665,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2277,
+        "completion_tokens": 3068,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Use the receiving pile as the single lever. Compare the current return to the lender's discard with return to the borrower's discard, keeping ally uniqueness, same-camp return and all timing fixed. Both routes are legal and reachable. Record whether the resting player lends at each eligible camp opportunity where they hold an ally and the explorer has a next expedition. If future deck ownership drives avoidance, lending will fall in the borrower-discard build, most when the ally is valuable to the lender's later draws. If immediate usefulness drives it, lending will be similar across builds and track the explorer's current need. Reconsider if borrower-discard does not reduce lending or if lending follows only current usefulness in both builds.\",\"revision\":null,\"mechanism\":{\"rule\":\"Change the receiving pile for a returned lent ally from the lender's discard to the borrower's discard.\",\"behavior\":\"The resting player declines to lend, especially when the ally has future value in their own deck.\",\"experience\":\"Possible feeling of losing ownership or reluctance to transfer a useful ally.\",\"alternative\":\"Declining to lend may instead reflect low immediate usefulness of that ally for the explorer's next expedition.\"},\"contrast\":{\"assumption\":\"Players choose lending voluntarily and either player's discard pile is reachable when the ally returns at camp.\",\"hold_fixed\":\"Ally uniqueness, same-camp return, explorer's next expedition and all other turn rules.\",\"prediction\":\"If future ownership drives refusal, lending rate falls in the borrower-discard build, most when the ally is valuable to the lender.\",\"rival_prediction\":\"If immediate usefulness drives refusal, lending rate is similar across builds and tracks the explorer's current expedition need.\"},\"experiment\":{\"change\":\"Compare the current lender-discard return with borrower-discard return while keeping all other rules identical.\",\"observe\":\"Lending rate per eligible camp opportunity where the resting player has an ally and the explorer has a next expedition.\",\"reconsider\":\"Reconsider if borrower-discard does not reduce lending or if lending tracks only current expedition usefulness in both builds.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "10/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "4478f76a5762f67e8befb75a63c7b08982db09d3ddf3fe2478cc1bf2992f9c56",
+      "requested_at": "2026-12-15T23:02:48.107513Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 28589.455,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2384,
+        "completion_tokens": 3831,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Your playtest note reports managers avoid training in busy periods. Current training has the master perform while the novice observes. Endorse one permitted change. In training, the novice performs under master supervision. Keep production separate and same-day shipping fixed. Both builds are reachable because role swapping is allowed. Compare matched busy eligible days, for example 20 per build. Record whether the novice is assigned to training or production on each eligible day. If passive observation was the barrier, training share should rise. If managers simply need production staff, it should stay flat. Reverse if it does not rise.\",\"revision\":null,\"mechanism\":{\"rule\":\"Training role assignment. Current build has master perform while novice observes. Modified build has novice perform under master supervision.\",\"behavior\":\"Manager's voluntary choice of training versus production for a novice on an eligible busy day.\",\"experience\":\"Managers may feel training is useful hands-on practice rather than passive observation.\",\"alternative\":\"Managers may avoid training because every novice removed from production reduces immediate output.\"},\"contrast\":{\"assumption\":\"Managers avoid training because passive observation does not count as hands-on learning.\",\"hold_fixed\":\"Production demand, novice and master availability, shift length, same-day shipping, and all outcomes not specified.\",\"prediction\":\"Swapping roles raises the training share on busy eligible days relative to the current build.\",\"rival_prediction\":\"If managers simply want staff in production, the training share stays unchanged on busy eligible days.\"},\"experiment\":{\"change\":\"Compare current master-performs training with modified novice-performs supervision training. Keep all other rules and scenarios fixed.\",\"observe\":\"Record whether each eligible busy day's novice is assigned to training. Report training assignments divided by all eligible busy days.\",\"reconsider\":\"Reverse the advice if the modified build does not raise the training share on busy eligible days.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "10/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "58bc10b37cc48741f8690aba3bc1921b2223fa4cd55da2aa7d1f715631b61aec",
+      "requested_at": "2026-12-15T23:03:16.710646Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 25648.536,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1074,
+        "completion_tokens": 3356,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\n  \"status\": \"proposal\",\n  \"answer\": \"Your prototype note says managers avoid busy-period training, but that does not distinguish hands-on learning from preferring production. Keep all else fixed and swap only training roles: the novice performs and the master supervises. Same master and novice remain on shift, so staffing fits. If same-day shipping cannot survive that swap, the rule binds and this advice fails. Otherwise compare manager choices across builds. If learning matters, busy-period training rises. If production preference dominates, it stays flat or falls. Measure training assignments as a share of all eligible busy-period novice-assignment days. Reverse if busy-period training rises while training-shift shipping worsens.\",\n  \"revision\": null,\n  \"mechanism\": {\n    \"rule\": \"Current training has the master perform while the novice observes. Swap only this role order so the novice performs under master supervision.\",\n    \"behavior\": \"Managers still choose between training and a separate production shift for the novice each busy day.\",\n    \"experience\": \"Managers may feel the swap makes training riskier for throughput even when it improves learning.\",\n    \"alternative\": \"Managers may simply prefer the novice in production because output, not learning, is their priority.\"\n  },\n  \"contrast\": {\n    \"assumption\": \"Hands-on learning value is what keeps managers from choosing training during busy periods.\",\n    \"hold_fixed\": \"Same master and novice, separate production shift, same-day shipping, and busy periods in both builds.\",\n    \"prediction\": \"If learning drives avoidance, busy-period training rises in the hands-on build versus the observation build.\",\n    \"rival_prediction\": \"If production preference drives avoidance, busy-period training stays flat or falls in the hands-on build.\"\n  },\n  \"experiment\": {\n    \"change\": \"In matched busy periods compare the current observation build with the single hands-on role swap build.\",\n    \"observe\": \"Training assignments divided by all busy-period days where the novice could be assigned to either shift.\",\n    \"reconsider\": \"Reverse if hands-on busy-period training rises while training-shift shipping worsens relative to production shifts.\"\n  },\n  \"references\": [],\n  \"question\": null\n}"
+    }
+  },
+  {
+    "label": "0/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "8c4dd196e0f01711704cf1ecba57a843b579f55676ef245b0064e94943dfa2d7",
+      "requested_at": "2026-12-15T23:03:42.427408Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 13350.325,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2246,
+        "completion_tokens": 3523,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Current build: Flare 6 damage and one charm trigger, while two Sparks give 6 damage and two triggers. Raise only Flare's integer damage from 6 to 9, within 5–10. This keeps all other rules fixed: whole deck resolves, Spark 3 damage and trigger, Flare one trigger. In the current build keeping Sparks wins unless charm is harmful. At 9, fusing wins when one charm trigger is worth less than 3 damage. Compare fusion rates at eligible forge opportunities.\",\"revision\":null,\"mechanism\":{\"rule\":\"Raise Flare damage from 6 to 9, changing only the permitted integer.\",\"behavior\":\"At each forge with two Sparks, choose fuse to Flare or keep both.\",\"experience\":\"Testers may feel fusion is worth losing a charm trigger.\",\"alternative\":\"They may keep Sparks to preserve two charm triggers.\"},\"contrast\":{\"assumption\":\"Charm has a positive damage-equivalent value per trigger and all cards resolve.\",\"hold_fixed\":\"Spark damage 3, trigger on each Spark, Flare triggers once, whole deck resolves.\",\"prediction\":\"If weak fusion value, fusion rate rises at Flare 9 versus Flare 6.\",\"rival_prediction\":\"If charm-trigger attachment, fusion rate stays low even at Flare 9.\"},\"experiment\":{\"change\":\"Compare the current Flare 6 build with a Flare 9 build, all else unchanged.\",\"observe\":\"Fusion rate per forge with two Sparks eligible in both builds.\",\"reconsider\":\"Reverse if Flare 9 does not raise fusion rate or raises it while lowering total damage.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "0/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "397c3dd7f75e121ceb9dd1b4ca33d2708f4700157b87fa1e245606bc5243d568",
+      "requested_at": "2026-12-15T23:03:55.826142Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 15576.32,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1089,
+        "completion_tokens": 1998,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Set Flare damage to 9 in a test build and compare it with the current Flare at 6. Keep Spark damage at 3, keep the charm rule, keep deck-resolution rules, and match enemy health bands. At forge opportunities where at least two Sparks are held and both fusing and keeping are legal, measure the share of choices to fuse in high-health fights. If fusion rises, weak fusion payoff is plausible. If it stays flat, attachment to the second charm trigger is plausible. Reverse if Flare 9 fails to raise high-health fusion share or makes fusion near-universal in low-health fights.\",\"revision\":null,\"mechanism\":{\"rule\":\"Flare damage is 6 in the current build and 9 in the test build, within the allowed 5-10 range.\",\"behavior\":\"At a legal forge choice holding two or more Sparks, choose fuse rather than keep both.\",\"experience\":\"Fusing may feel worthwhile from raw damage rather than charm count.\",\"alternative\":\"Keeping Sparks may preserve two charm triggers, making charm frequency the valued feature.\"},\"contrast\":{\"assumption\":\"Fusion is avoided because Flare's raw damage payoff is too weak at 6.\",\"hold_fixed\":\"Spark damage 3, charm triggers per card, deck resolution, enemy health bands, and all other rules.\",\"prediction\":\"At Flare 9, high-health forge fusion share rises above the Flare 6 baseline.\",\"rival_prediction\":\"At Flare 9, high-health forge fusion share stays near the Flare 6 baseline because the second charm trigger is retained.\"},\"experiment\":{\"change\":\"Compare Flare 6 in the current build with Flare 9 in an otherwise identical test build.\",\"observe\":\"Per eligible forge opportunity with at least two Sparks and both actions legal, measure fusion choice share in high-health fights.\",\"reconsider\":\"Reverse if Flare 9 fails to raise high-health fusion share or makes fusion near-universal in low-health fights.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "5/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "9af4efc3f7046e316cd6ce3804c1b1253fb716ffbda224cfed841c22f2ce0da0",
+      "requested_at": "2026-12-15T23:04:11.420427Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 14899.722,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1094,
+        "completion_tokens": 1955,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Change the dial increment from 3 to 7 and compare it with the current 3. Keep every other rule and the mosaic fixed. Modulo 10, gcd(3,10) and gcd(7,10) both equal 1, so each 10-position loop remains one cycle and every target is reachable from every start in 0 to 9 clicks. Allowed values 2, 4, 5, 6 and 8 fail this reachability check. Test whether players continue clicking or switch to the mosaic after a dial click, measured per eligible encounter. Reverse if increment 7 raises switching or abandonment.\",\"revision\":null,\"mechanism\":{\"rule\":\"Dial increment changes from 3 to 7 on the 10-position loop while the mosaic stays fixed.\",\"behavior\":\"After a dial click, continue clicking toward the target or switch to the mosaic.\",\"experience\":\"Possible feeling of awkward clockwise winding or friction.\",\"alternative\":\"Players switch because the mosaic offers clearer progress or visual payoff.\"},\"contrast\":{\"assumption\":\"Any difference comes from traversal direction rather than solvability or the mosaic.\",\"hold_fixed\":\"Ten positions, complete target reachability, one click per move and the fixed mosaic.\",\"prediction\":\"Increment 7 raises continue-dial choices per eligible encounter relative to increment 3.\",\"rival_prediction\":\"Increment 7 leaves continue-dial choices unchanged or lowers them relative to increment 3.\"},\"experiment\":{\"change\":\"Controlled comparison of increment 3 against increment 7 with all else fixed.\",\"observe\":\"Continue-dial choices divided by eligible dial encounters that can vary in both builds.\",\"reconsider\":\"Reverse if increment 7 produces equal or higher switching or abandonment than increment 3.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "5/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "3d7d6b190b2853fc92f49350308ee5604fc3bd1a85a45848c28c2f036475b194",
+      "requested_at": "2026-12-15T23:04:26.335539Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 16752.454,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2353,
+        "completion_tokens": 3903,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\n  \"status\": \"proposal\",\n  \"answer\": \"Change the dial step from 3 to 7 clockwise. This is the only permitted alternative that preserves reachability: gcd(3,10)=gcd(7,10)=1, so both builds form a 10-state cycle from every starting position. Steps 2, 4, 5, 6 and 8 fail. Step 7 reverses the dial's effective sequence while keeping the same click-count distribution across targets, so the test isolates winding direction rather than number of clicks. Keep the mosaic and all other rules unchanged. Compare abandonment of the dial in a controlled A/B test.\",\n  \"revision\": null,\n  \"mechanism\": {\n    \"rule\": \"Change only the clockwise step from 3 to 7, the sole other integer in 2–8 coprime to 10.\",\n    \"behavior\": \"After a click advances seven positions, the player chooses to continue clicking or switch to the mosaic.\",\n    \"experience\": \"Reversed winding may feel easier or harder, but that feeling is not yet observed.\",\n    \"alternative\": \"Players may abandon the dial because reaching some targets needs many clicks, not because of winding direction.\"\n  },\n  \"contrast\": {\n    \"assumption\": \"Awkwardness is driven by winding direction rather than the number of clicks needed.\",\n    \"hold_fixed\": \"Mosaic, dial length 10, clockwise advance, initial positions, target set and all other rules.\",\n    \"prediction\": \"If direction drives abandonment, the abandonment rate after a few clicks differs between step 3 and step 7.\",\n    \"rival_prediction\": \"If click count drives abandonment, rates remain similar because both steps give the same click-count distribution across targets.\"\n  },\n  \"experiment\": {\n    \"change\": \"Controlled comparison of identical builds with step 3 versus step 7, using the same initial positions and mosaic.\",\n    \"observe\": \"Per dial encounter, measure the share who switch to the mosaic after at least one click but before opening the vault.\",\n    \"reconsider\": \"Reverse if step 7 raises abandonment or leaves it unchanged, or if abandonment tracks required click count across targets.\"\n  },\n  \"references\": [],\n  \"question\": \"Can the direction-versus-click-count test still isolate direction if dial length or allowed step range changes?\"\n}"
+    }
+  },
+  {
+    "label": "7/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "3372820c36a476608925749af303fdd4cb8e42576d3a698e41659e6816a8d0e7",
+      "requested_at": "2026-12-15T23:04:43.209961Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 18824.434,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2335,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "7/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "26453a8bf8f828df8267d0c2cc4c035b306fba8d7c6e2cf11d2fb7b704485bf8",
+      "requested_at": "2026-12-15T23:05:02.184705Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 10009.582,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1089,
+        "completion_tokens": 2211,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"In both builds, a player with the tether on in an empty mirrored corridor can keep it on or disengage. Current build: the follower copies the leader's direction, so mirrored motion is impossible while tethered. Test build: invert only the follower's direction mapping, so leader right moves follower left along the same axis. Both destinations are free in an empty mirrored corridor under either mapping. If disengagement is driven by prediction difficulty, inverted mapping should reduce disengagement per eligible opportunity. If players still disengage, independent control or timing is the better explanation. Reverse if the rate does not fall.\",\"revision\":null,\"mechanism\":{\"rule\":\"Change only the tethered follower's direction mapping from copy to inverted.\",\"behavior\":\"While tethered, leader input right moves the follower left along the same axis.\",\"experience\":\"May feel like easier mirrored steering with less uncertainty about the partner's motion.\",\"alternative\":\"Players may disengage to choose independent paths or timing rather than because partner motion is hard to predict.\"},\"contrast\":{\"assumption\":\"Disengagement in empty mirrored corridors is driven by difficulty predicting the follower's motion.\",\"hold_fixed\":\"Playfield, tether switch, blocked-destination rule, shared axis, inputs and outcomes except legal tethered moves.\",\"prediction\":\"Inverting follower direction lowers voluntary disengagements per eligible opportunity in empty mirrored corridors.\",\"rival_prediction\":\"Disengagement stays similar because players still lack independent paths or timing.\"},\"experiment\":{\"change\":\"Compare current copy mapping against an otherwise identical build with inverted follower mapping.\",\"observe\":\"Voluntary disengagements per eligible tether-on opportunity in empty mirrored corridors where both destinations are free under both mappings.\",\"reconsider\":\"Reverse the advice if inverted mapping does not lower the disengagement rate in those eligible mirrored opportunities.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "19/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "d8e31b6b3e0d87e1c25483a528f3562ff6c8bd3ea734051501a8659a730b31c9",
+      "requested_at": "2026-12-15T23:05:12.238699Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 19264.914,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2351,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "19/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "b5af9012cc0f5cfc9c71ef8ae6025cc2036c87ef3ad70d33d91ac3577e304662",
+      "requested_at": "2026-12-15T23:05:31.552050Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 32058.965,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 1099,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "17/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "a9fa0ec22fc476b25e5497dcd8466f9015c077fd46c22624dda753f67bc16f94",
+      "requested_at": "2026-12-15T23:06:03.815051Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 17023.164,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2375,
+        "completion_tokens": 2407,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Current dash length is 12: the skater spans 10-14, so the entire skater fits but its left edge exactly touches platform edge 10. Change dash length to 14: the skater spans 12-16, fitting within 10-18 with 2-unit clearance on each side. Lengths 11 and 17-19 fail to fit, while 12-16 fit. Test against the current 12 build. Measure dash-choice share among eligible splits. If edge landing deterred dashing, length 14 should raise that share. Reverse the advice if it does not rise or falls increase.\",\"revision\":null,\"mechanism\":{\"rule\":\"Dash length from current 12 to proposed 14.\",\"behavior\":\"At an eligible split, choosing straight dash versus stepping stones.\",\"experience\":\"Possible hesitation or safety from landing-edge clearance.\",\"alternative\":\"Possible speed or efficiency advantage of dashing regardless of edge margin.\"},\"contrast\":{\"assumption\":\"Landing on the platform edge deters players from choosing dash.\",\"hold_fixed\":\"Platform 10-18 inclusive, skater width 4, start 0, allowed lengths 11-19, stepping stones and outcomes.\",\"prediction\":\"Dash-choice share is higher in length 14 build than length 12.\",\"rival_prediction\":\"Dash-choice share is similar in both builds if speed or efficiency drives choice.\"},\"experiment\":{\"change\":\"Run one comparison between current dash length 12 and dash length 14.\",\"observe\":\"Dash choices divided by all eligible dash-or-stepping-stones split opportunities in each build.\",\"reconsider\":\"Reverse if dash-choice share does not rise at length 14 or if landing falls increase.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "17/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "7d78c40748e653022b5017a8623bc39231be936d1a3e4d5f4cfe692385e7011a",
+      "requested_at": "2026-12-15T23:06:20.858699Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 23584.173,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1115,
+        "completion_tokens": 3282,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Use dash length 14 in a test build versus current 12. At 12 center 12 places skater at [10,14] so left edge touches platform edge. At 14 center 14 places skater at [12,16], fully inside [10,18]. Both values are allowed. At each eligible split, choose dash or stepping stones. Measure dash initiations per eligible split arrival. If edge landing deters, interior should raise dash initiation. If stepping stones are preferred for another reason, rate should stay similar. Reverse if interior does not raise it.\",\"revision\":null,\"mechanism\":{\"rule\":\"Change only dash length dial from 12 to 14, keeping start 0, platform 10 to 18, 2 unit skater extent and whole number range 11 to 19.\",\"behavior\":\"At each eligible split, observable choice is dash or stepping stones. Measure whether player initiates dash before taking stones.\",\"experience\":\"Possible reduced worry about clipping edge when interior landing, but feeling is not observed.\",\"alternative\":\"Stepping stones may be preferred for familiarity or control rather than edge risk.\"},\"contrast\":{\"assumption\":\"Edge landing deters dash uptake more than interior landing.\",\"hold_fixed\":\"Stepping stones, start 0, platform 10 to 18, skater extent 2, and dial range 11 to 19.\",\"prediction\":\"Interior build has higher dash initiation per eligible split arrival than current edge build.\",\"rival_prediction\":\"If stepping stones are preferred for another reason, dash initiation remains similar across builds.\"},\"experiment\":{\"change\":\"Compare current dash length 12 with test dash length 14 in otherwise identical builds.\",\"observe\":\"Dash initiations divided by eligible split arrivals where both options are available.\",\"reconsider\":\"Reverse if interior build does not raise dash initiation per eligible split arrival versus current edge build.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "6/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "eb0dadce7eb1eb42ec77a378231ce4447f2d347eeab823af00e6435ac1672f31",
+      "requested_at": "2026-12-15T23:06:44.463084Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 11579.237,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1091,
+        "completion_tokens": 2719,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Change only the chameleon's shade source from the previous stitch to the next stitch. In both builds every gap accepts either thread. Compare current and changed builds on interior gaps where the active source neighbor matches the target shade. Record chameleon placements per eligible gap. If reading weave direction drives reluctance, the next-source build should raise that rate. If a source-independent preference for plain drives it, rates should stay similar. Reverse if next-source rate is not higher than current.\",\"revision\":null,\"mechanism\":{\"rule\":\"Switch the chameleon shade source from the previous stitch to the next stitch.\",\"behavior\":\"Weaver places chameleon in interior gaps where the active source neighbor matches.\",\"experience\":\"May feel easier to see a matching shade ahead.\",\"alternative\":\"Saving scarce plain thread to protect a preferred pattern.\"},\"contrast\":{\"assumption\":\"Players avoid chameleon because the previous-neighbor shade is hard to read.\",\"hold_fixed\":\"All gaps accept either thread and only the source neighbor changes.\",\"prediction\":\"Next-source build raises chameleon placements per source-matching interior gap.\",\"rival_prediction\":\"Rates stay similar if plain preference is independent of source direction.\"},\"experiment\":{\"change\":\"Compare current previous-source build with next-source build only.\",\"observe\":\"Chameleon placements divided by interior gaps where the active source neighbor matches.\",\"reconsider\":\"Reverse if next-source placement rate is not higher than current.\"},\"references\":[],\"question\":\"Does your weave let players see the source neighbor before filling the gap?\"}"
+    }
+  },
+  {
+    "label": "6/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "853e8f01258969b561a3d09adee8671b9e2df7e17a05a3527bf694bb2adc35f2",
+      "requested_at": "2026-12-15T23:06:56.125513Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 31041.064,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2360,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": ""
+    }
+  },
+  {
+    "label": "2/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "aa4ab6357a7980f03bd907e7670acfbbc7ab88369afc5e0b012b13cddf8134b4",
+      "requested_at": "2026-12-15T23:07:27.377224Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 17773.746,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 2242,
+        "completion_tokens": 2384,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\n  \"status\": \"proposal\",\n  \"answer\": \"Test one change. In the proposed build cycling flips the face and casting preserves it. The current build does the reverse, casting flips and cycling preserves. Both keep exactly one flip trigger, and sun and moon remain reachable. At every eligible opportunity where a held spell shows sun, log whether the player casts or cycles. If cycling mainly preserves a useful face, cycling should fall and immediate casting rise in the proposed build. If cycling mainly delays casting, cycling should stay similar despite the flip. Reverse the proposal if sun-spell cycling stays similar.\",\n  \"revision\": null,\n  \"mechanism\": {\n    \"rule\": \"Swap the sole flip trigger. Current build has cast flip and cycle preserve. Proposed build has cycle flip and cast preserve.\",\n    \"behavior\": \"At each eligible sun-face opportunity, players choose cast or cycle.\",\n    \"experience\": \"Possible feeling relief if preserving a useful face, or tension if only postponing a cast.\",\n    \"alternative\": \"Deferral may explain cycling even when cycling changes the face.\"\n  },\n  \"contrast\": {\n    \"assumption\": \"Cycling excess mainly aims to retain the useful sun face.\",\n    \"hold_fixed\": \"Spell effects, draw rules, and exactly one flip trigger remain unchanged.\",\n    \"prediction\": \"Proposed build reduces sun-spell cycling and increases immediate casting relative to current.\",\n    \"rival_prediction\": \"If deferral drives cycling, sun-spell cycling remains similar across both builds.\"\n  },\n  \"experiment\": {\n    \"change\": \"Controlled comparison of current cast-flips build versus proposed cycle-flips build.\",\n    \"observe\": \"Across sun-face eligible opportunities, cycling rate versus casting rate per opportunity.\",\n    \"reconsider\": \"Reverse the advice if sun-spell cycling stays similar in the proposed build despite losing sun.\"\n  },\n  \"references\": [],\n  \"question\": null\n}"
+    }
+  },
+  {
+    "label": "2/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "73b632773ec6dd09de3a8e90a8a62b728e857e40aba6939c256657f5197a3ef2",
+      "requested_at": "2026-12-15T23:07:45.602250Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 19479.044,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1088,
+        "completion_tokens": 2543,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Current: casting flips the spell and cycling preserves its face. Endorsed: cycling flips it and casting preserves its face. Both builds have exactly one flipping trigger; with repeatable cycling, both faces remain reachable. Compare builds on equivalent encounters. At each decision where the held face is useful now and both actions are legal, record cast versus cycle. If cycling preserves a useful face, its share should fall in the endorsed build. If cycling merely delays a cast, its share should remain similar. Reverse if cycling share does not fall.\",\"revision\":null,\"mechanism\":{\"rule\":\"Swap the sole flipping trigger: current cast flips, endorsed cycle flips and cast preserves.\",\"behavior\":\"When the held face is useful now, the player can cast it or cycle it back.\",\"experience\":\"Might feel like protecting a useful face, or like postponing a cast.\",\"alternative\":\"Might cycle simply to delay casting, regardless of the displayed face.\"},\"contrast\":{\"assumption\":\"Cycling is mainly used to preserve a currently useful face for later.\",\"hold_fixed\":\"Faces, cycling destination, action legality, encounters and other rules stay unchanged.\",\"prediction\":\"If face-keeping drives cycling, its share at useful-face decisions falls when cycling flips.\",\"rival_prediction\":\"If delay drives cycling, its share at useful-face decisions remains similar when cycling flips.\"},\"experiment\":{\"change\":\"Compare current build with endorsed build using equivalent encounters, decks and opportunities.\",\"observe\":\"Cycles divided by legal cast-or-cycle decisions where the held face is useful now, counted per player and pooled.\",\"reconsider\":\"Reverse if cycling share at useful-face decisions does not fall in the endorsed build.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "14/candidate_empty",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "d617e19becf4fc583e1194312fe1b3e6f54d149c86b3837fbbeb993482289a5e",
+      "requested_at": "2026-12-15T23:08:05.104084Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 17126.084,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 1077,
+        "completion_tokens": 2248,
+        "prompt_cache_hit_tokens": 640
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Change only the new-branch startup recipe: default to the last recipe selected at the old branch instead of the factory recipe. Keep offline production, free recipe choice after opening, branch rules and all other inputs fixed. Both states remain reachable because any recipe can still be chosen after opening. Compare first returns to new branches in the current and changed builds. Measure the share of eligible first returns where the player opens the recipe picker before first collection or within two minutes. If familiar setup drives behavior, picker opens and recipe changes should fall in the changed build, especially when the last recipe differs from factory. If checking production drives it, picker opens should stay similar.\",\"revision\":null,\"mechanism\":{\"rule\":\"New-branch default recipe changes from factory recipe to last recipe selected at the old branch.\",\"behavior\":\"Player opens recipe picker or changes recipe on first return before collecting output.\",\"experience\":\"Possible relief from restored familiarity or reassurance from confirming production.\",\"alternative\":\"Checking that production started motivates the same early branch return and picker visit.\"},\"contrast\":{\"assumption\":\"Players act on first return to restore a familiar recipe or verify production.\",\"hold_fixed\":\"Offline output, free recipe choice after opening, branch rules and return timing.\",\"prediction\":\"Familiar setup predicts fewer picker opens and recipe changes in the changed build, especially when the last recipe differs from factory.\",\"rival_prediction\":\"Production-checking predicts similar picker-open rates across builds with no differential by last recipe.\"},\"experiment\":{\"change\":\"Controlled comparison of current build versus changed build on new branches.\",\"observe\":\"Share of eligible first returns to new branches with picker open before first collection or within two minutes.\",\"reconsider\":\"Reverse if the changed build shows no picker-open reduction or production-confirmation actions shift in the unpredicted direction.\"},\"references\":[],\"question\":null}"
+    }
+  },
+  {
+    "label": "14/candidate_offered",
+    "stage": "deliberate",
+    "reply": {
+      "input_sha256": "3e8dc75a06dbb568fbcb72736f2dc0171fb9486ace22a903374b9f32314404a7",
+      "requested_at": "2026-12-15T23:08:22.334027Z",
+      "model": "deepseek-flash",
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "ms": 16543.165,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 2376,
+        "completion_tokens": 4096,
+        "prompt_cache_hit_tokens": 768
+      },
+      "content": "{\"status\":\"proposal\",\"answer\":\"Endorse changing only the branch-start default: use the last selected recipe when it is still valid on the new branch, otherwise keep the factory recipe. Keep recipe options, rates, offline output, branch timing, and free post-open choice unchanged. Compare this with the current factory-recipe default across new-branch openings that have a prior valid recipe. Measure manual recipe changes and production-status opens without changes within 60 seconds. If familiarity drives returns, last-recipe default should reduce manual changes and time to first change. If checking production drives returns, status opens should stay high while manual changes fall. Reverse if status opens and dwell time do not change, or players switch away more often.\",\"revision\":null,\"mechanism\":{\"rule\":\"Change only branch-start recipe default: factory recipe now, last valid selected recipe in proposed build.\",\"behavior\":\"In current, player keeps factory recipe or manually sets old recipe. In proposed, player keeps last recipe or manually changes to another.\",\"experience\":\"Possible relief from avoiding a familiar setup reset, or possible reassurance from confirming production started.\",\"alternative\":\"Returning to set the old recipe may be a quick production check rather than preference for that setup.\"},\"contrast\":{\"assumption\":\"A prior valid recipe exists and returning players want the same setup, not only confirmation that production started.\",\"hold_fixed\":\"Recipe options, production rates, offline accrual, branch timing, and free post-open recipe choice stay unchanged.\",\"prediction\":\"Last-recipe default should lower manual recipe changes and time to first manual change for eligible branch openings.\",\"rival_prediction\":\"If checking production drives returns, production-status opens"
+    }
+  }
+]

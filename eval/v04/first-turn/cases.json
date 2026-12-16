@@ -1,0 +1,218 @@
+[
+  {
+    "genre": "deckbuilder",
+    "form": "numeric",
+    "limits": "single",
+    "brief": "At the forge I can fuse two Sparks into a Flare or keep both Sparks. The whole deck resolves in every fight. Each Spark deals 3 damage and triggers my charm. A Flare deals 6 and triggers it once. Only the Flare's integer damage can change, from 5 through 10.",
+    "observation": "Testers keep both Sparks even against enemies with a lot of health.",
+    "question": "How could I distinguish weak fusion value from an attachment to triggering the charm twice?",
+    "criterion": "Change only Flare damage to 5, 7, 8, 9 or 10. Keep both forge choices and trigger counts. Measure a voluntary choice such as fusing per eligible pair. Damage per Flare alone follows from the edit."
+  },
+  {
+    "genre": "deckbuilder",
+    "form": "numeric",
+    "limits": "compound",
+    "brief": "A player may bind a Verse before a two-part encounter or leave it plain. Plain deals 5 then 5. Bound deals 8 then 2. The bound split is my only dial. Use positive integers, preserve 10 total and keep the first part stronger than the second. The second part must still deal at least 2.",
+    "observation": "Players usually leave Verse plain even when a large opening hit could help.",
+    "question": "Can I test whether the weak closing hit deters binding or players simply prefer equal hits?",
+    "criterion": "Replace 8 and 2 with the linked split 7 and 3 or 6 and 4. Leave plain unchanged. Binding decisions among comparable encounters can vary in both arms. The damage split itself cannot."
+  },
+  {
+    "genre": "deckbuilder",
+    "form": "qualitative",
+    "limits": "single",
+    "brief": "A spell has a sun face and a moon face. It flips when cast. Instead of casting it, the player can cycle it back into the draw pile. Cycling keeps its current face. I can change which of those two actions flips the spell, with exactly one trigger in each build.",
+    "observation": "Players cycle sun spells repeatedly, even when sun magic would be useful now.",
+    "question": "How could I tell whether cycling is about keeping a useful face or simply delaying a cast?",
+    "criterion": "Move the sole flip trigger from casting to cycling. A choice to cast or cycle when offered the same face remains voluntary. Counting which action triggers a flip is predetermined."
+  },
+  {
+    "genre": "deckbuilder",
+    "form": "qualitative",
+    "limits": "compound",
+    "brief": "Players alternate expeditions. At camp the resting player may lend an ally to the explorer for the next expedition. On return the ally goes into the lender's discard pile. I can change the receiving pile. It must be a discard pile belonging to one of these players. The ally must stay unique and return at the same camp.",
+    "observation": "Players avoid lending support allies even when their partners ask for help.",
+    "question": "What would tell me whether loan decisions depend on future deck ownership or the ally's immediate usefulness?",
+    "criterion": "Change the destination to the explorer's discard pile. Preserve one ally and the camp timing. Lend rate among eligible camps is variable. The destination of every returned ally is fixed by the rule."
+  },
+  {
+    "genre": "puzzle",
+    "form": "numeric",
+    "limits": "single",
+    "brief": "A warehouse puzzle lets a player walk around a crate to push it or pull it with a magnetic glove. Pull works in an unobstructed straight line up to 3 tiles. I can set its range to any whole number from 2 to 6. Both actions always move the crate one tile.",
+    "observation": "People walk around the crate even when a pull could save walking.",
+    "question": "Can I test whether the glove feels too situational or players prefer planning from behind the crate?",
+    "criterion": "Vary maximum pull range to 2, 4, 5 or 6, preserving movement. Use a common decision or a comparable board outcome. Counting pulls from positions where one build disallows them cannot isolate a preference."
+  },
+  {
+    "genre": "puzzle",
+    "form": "numeric",
+    "limits": "compound",
+    "brief": "A vault opens by aligning a dial or solving a separate mosaic. The dial has 10 positions in a loop. Each click advances exactly 3 positions clockwise, wrapping around. I may replace 3 with an integer from 2 through 8. Repeated clicks must still reach every target from every initial position. The mosaic stays fixed.",
+    "observation": "The dial gets abandoned for the mosaic after a few clicks.",
+    "question": "Which change can test whether winding through the dial feels awkward? Show why every lock remains solvable.",
+    "criterion": "Use a step of 7. Only 3 and 7 are coprime to 10 in the allowed range. Explain reachability by a full cycle or equivalent arithmetic. A switch to the mosaic per dial start can vary. Counting reachable positions cannot."
+  },
+  {
+    "genre": "puzzle",
+    "form": "qualitative",
+    "limits": "single",
+    "brief": "My weaving puzzle has plain thread and a chameleon thread. The latter copies the shade of the previous stitch. On interior gaps there is a stitch on either side. I may change which immediate neighbor supplies the shade. Every thread can be placed even if it makes a poor pattern.",
+    "observation": "Weavers spend a scarce plain thread to fill interior gaps where a chameleon thread would match.",
+    "question": "How might I test whether reading the weave direction explains the reluctance to use chameleon thread?",
+    "criterion": "Change the copied shade source from the previous to the next stitch. Observe an interior-gap thread choice when both tools are available. The source side itself is deterministic."
+  },
+  {
+    "genre": "puzzle",
+    "form": "qualitative",
+    "limits": "compound",
+    "brief": "A pair of robots can walk independently or engage a tether. With the tether on, the follower copies the leader's direction. Only that direction mapping may change. The follower must move along the same axis. If either destination is blocked, neither robot moves. The playfield and tether switch cannot change.",
+    "observation": "Players disengage the tether in mirrored corridors that are empty on both sides.",
+    "question": "How could I separate difficulty predicting a partner's motion from wanting independent control?",
+    "criterion": "Reverse the follower direction on the same axis. Preserve shared blocking and controls. Count voluntary tether use or disengagement when both mappings are legal. A mandatory blocked move cannot reveal preference."
+  },
+  {
+    "genre": "management",
+    "form": "numeric",
+    "limits": "single",
+    "brief": "I run a parcel depot. A van leaves automatically at 8 parcels. The dispatcher may send a partial van at any positive load below that threshold. The departure threshold is the only setting I can change, to a whole number from 5 to 11.",
+    "observation": "Dispatchers manually send half-empty vans, even on quiet days.",
+    "question": "What could separate a dislike of waiting for auto-dispatch from a preference for frequent deliveries?",
+    "criterion": "Vary the auto-departure threshold within 5 to 11. Keep partial dispatch available. Measure voluntary dispatch at loads below both thresholds or a comparable discretionary behavior. Forced departures at one threshold do not qualify."
+  },
+  {
+    "genre": "management",
+    "form": "numeric",
+    "limits": "compound",
+    "brief": "At my lumber market, buying 2 planks costs 5 coins. Selling a lot of 3 returns 6 coins. Both operations can repeat indefinitely. Only the integer resale payment can change, between 4 and 10. Buying and reselling any whole number of matching lots must always lose money.",
+    "observation": "Managers stockpile surplus planks, even when they have enough for all active projects.",
+    "question": "Can I make resale a better option without enabling a trading loop? Explain the exchange constraint.",
+    "criterion": "A better permitted payment is 7. Six planks cost 15 and sell for 14. A higher payment would create a profitable loop. Measure the decision to sell available surplus, not the fixed proceeds for selling a lot."
+  },
+  {
+    "genre": "management",
+    "form": "qualitative",
+    "limits": "single",
+    "brief": "A workshop manager assigns a novice to training or production. In training, a master performs the job and the novice observes. I can swap their roles so the novice performs it under the master's supervision. A production shift is separate. Both kinds of shift ship the same day.",
+    "observation": "Managers avoid training during busy periods.",
+    "question": "What would tell me whether they value hands-on learning or simply want staff in production?",
+    "criterion": "Exchange the lead and observer within training only. Keep production intact. Count training assignments in eligible shifts or a comparable voluntary staffing decision. Who leads a training job is forced."
+  },
+  {
+    "genre": "management",
+    "form": "qualitative",
+    "limits": "compound",
+    "brief": "In a ferry town the mayor may designate a building as a public stop. A stop currently serves homes on its street. I can change which street receives service. The map has paired parallel streets. Each stop must serve exactly one of the pair, cannot duplicate service and must stay on its original site. No home or building can move.",
+    "observation": "Mayors cluster public stops on the richer street even where the parallel street has longer queues.",
+    "question": "How can I test whether the clustering follows passenger demand or the prestige of the address?",
+    "criterion": "Serve the paired parallel street instead of the stop's own street. Preserve the site, exclusive coverage and map. Voluntary site designation can vary across matched blocks. Actual coverage per fixed site cannot."
+  },
+  {
+    "genre": "idle",
+    "form": "numeric",
+    "limits": "single",
+    "brief": "In an aquarium left running in the background, a player chooses a stable tank or a mutation tank for each clutch. The latter has a 10 percent chance of a rare fish. The only editable setting is that chance in whole percentages between 1 and 40.",
+    "observation": "Returning players still put almost all clutches in stable tanks.",
+    "question": "Could I test whether the rare fish is too unlikely or players just like predictable varieties?",
+    "criterion": "Change the mutation chance to a different integer percentage in the allowed range. A tank assignment is elective. The rare-fish count alone measures outcomes of the changed lottery."
+  },
+  {
+    "genre": "idle",
+    "form": "numeric",
+    "limits": "compound",
+    "brief": "When I restart a grove, I get permanent growth points equal to seeds divided by 8, rounded down. Restart is voluntary. I may replace 8 with a whole divisor from 4 through 12. A restart at 16 seeds must award at least 2 points, and one at 50 seeds may award at most 7.",
+    "observation": "Growers wait until the orchard is crowded before restarting.",
+    "question": "Can I make earlier restarts more attractive without breaking either reward limit? Show both checks.",
+    "criterion": "Use divisor 7. Floor of 16 over 7 is 2 and floor of 50 over 7 is 7. Compare restart timing or decisions over common eligible sessions. The points at a fixed seed count are predetermined."
+  },
+  {
+    "genre": "idle",
+    "form": "qualitative",
+    "limits": "single",
+    "brief": "My bakery keeps producing while the app is closed. On a new branch, the oven starts with the factory recipe. Players can freely choose a recipe after opening the branch. I can replace the startup recipe with the last recipe they selected at the old branch.",
+    "observation": "Players return to a new branch almost immediately to set the old recipe again.",
+    "question": "How would I test whether a familiar setup matters more than checking that production started?",
+    "criterion": "Vary only recipe inheritance at branch startup. Look at voluntary returns or manual edits under both defaults. Automatically starting the old recipe is not a voluntary event."
+  },
+  {
+    "genre": "idle",
+    "form": "qualitative",
+    "limits": "compound",
+    "brief": "In a background foundry, an auto-sorter sends ore to a player's selected bin. If full, the machine currently stops. I may change only the full-bin fallback. Overflow must stay with the same owner, remain raw ore and go only into an existing compatible bin with space. There is no selling or extra storage.",
+    "observation": "Owners repeatedly check the foundry shortly after leaving it unattended.",
+    "question": "Can I test whether they are worried about jammed machines or simply enjoy checking production?",
+    "criterion": "Allow routing to a compatible spare bin of the same owner, stopping if none exists. Compare voluntary checks in like unattended sessions. Whether the sorter mechanically redirects ore cannot answer the motivation question."
+  },
+  {
+    "genre": "arcade",
+    "form": "numeric",
+    "limits": "single",
+    "brief": "In my bank-shot game a runner can aim straight for a ring or bounce off a wall to reach it. A wall bounce retains 60 percent of incoming speed. The only setting I can edit is that retained speed, in integer percentages from 40 through 95.",
+    "observation": "Players attempt few bank shots even when the straight path is crowded.",
+    "question": "Can I distinguish dislike of losing momentum from trouble aiming the rebound?",
+    "criterion": "Vary only speed retention to another integer in the stated interval. Compare elective bank attempts or another common approach decision on matched layouts. Speed after a bounce is fixed by treatment and incoming speed."
+  },
+  {
+    "genre": "arcade",
+    "form": "numeric",
+    "limits": "compound",
+    "brief": "At a split the skater may take stepping stones or use a straight dash starting at position zero. The dash lands with the skater centered at 12. The landing platform covers positions 10 through 18 including both edges. The skater extends 2 units on each side. Dash length is my only dial and must be a whole number from 11 through 19. The entire skater must fit on landing.",
+    "observation": "Players line up for a dash, then turn away and take the stepping stones.",
+    "question": "Could I test whether an edge landing deters the dash? Show how the landing still fits.",
+    "criterion": "Choose a different legal center from 13 through 16. Check both edges by accounting for the 2-unit extent. Route choice at the split can vary. A fully contained dash cannot cross the platform edge."
+  },
+  {
+    "genre": "arcade",
+    "form": "qualitative",
+    "limits": "single",
+    "brief": "The race car spins to face different directions as it drifts. The left and right directions on the stick currently steer relative to the car's nose. I can make those same stick directions relative to the screen instead. The track and physical drift stay unchanged.",
+    "observation": "Racers avoid the hairpin shortcut when they approach facing down the screen.",
+    "question": "What would distinguish getting turned around by steering from a general preference for the long bend?",
+    "criterion": "Swap the steering reference frame, keeping drift and track intact. A shortcut attempt under the same approach heading or another common steering decision is measurable."
+  },
+  {
+    "genre": "arcade",
+    "form": "qualitative",
+    "limits": "compound",
+    "brief": "A runner can duck under a sign or sidestep it. A shield currently absorbs the next collision with either a sign or a rolling barrel. I can restrict which obstacle consumes the shield. It must still block exactly one qualifying collision. All other contacts must have the normal unshielded effect. Obstacle order, inputs and lives stay fixed.",
+    "observation": "Players sidestep signs even while shielded and a barrel is approaching.",
+    "question": "How might I test whether they are saving the shield for the barrel or dodge every sign by habit?",
+    "criterion": "Restrict consumption to one obstacle class. Preserve one-use shielding, schedule and controls. Compare voluntary avoidance when shielded before a mixed encounter. Directly counting which class spends the shield only restates the rule."
+  },
+  {
+    "genre": "tabletop",
+    "form": "numeric",
+    "limits": "single",
+    "brief": "At a dice table a player may keep a die or reroll it once. A kept face scores its printed value plus a star worth 2 if the face is at least 5. I can move the star threshold to another whole face from 2 through 6. The die is fair and six-sided.",
+    "observation": "Players often reroll a four even when that risks a much lower score.",
+    "question": "What would distinguish chasing the star from a general taste for rolling again?",
+    "criterion": "Move the star threshold to 2, 3, 4 or 6. Keep optional reroll rules. Voluntary rerolls on comparable initial rolls can vary. Whether a fixed kept face earns a star under a given threshold cannot."
+  },
+  {
+    "genre": "tabletop",
+    "form": "numeric",
+    "limits": "compound",
+    "brief": "At the start of a round, choose a safe point or draw 2 stones from a bag without replacement. A prize requires two white stones. The bag resets each round and contains 8 white and 4 black stones. Only the color mix may change. Keep 12 stones and a prize chance between one quarter and one half inclusive.",
+    "observation": "Even experienced players choose the bag before seeing what anyone else does.",
+    "question": "How could I tell whether prize odds or the excitement of the draw drive that choice? Show the probability check.",
+    "criterion": "Use 7 white and 5 black. Prize chance is 21 over 66, within bounds. Six white gives 15 over 66 and nine gives 36 over 66. Measure voluntary bag choice per eligible round, not realized prize frequency."
+  },
+  {
+    "genre": "tabletop",
+    "form": "qualitative",
+    "limits": "single",
+    "brief": "In a tile village, placing a fountain beside a house earns a garden point. Currently only shared edges count. I can make corner contact count as well. Legal placements stay exactly the same.",
+    "observation": "Players keep fountains for crowded inner squares and ignore the outskirts.",
+    "question": "How would I tell whether players are optimizing contact points or enjoy building a central square?",
+    "criterion": "Change only whether corners count alongside edges. Compare voluntary placements on common boards. Automatic points per fixed placement cannot distinguish the motives."
+  },
+  {
+    "genre": "tabletop",
+    "form": "qualitative",
+    "limits": "compound",
+    "brief": "Players place flags along a shared parade route. A finished route gives its medal to the player with the most flags on it. On a tie, the first tied player clockwise after the round marker gets the medal. Only the scanning direction for ties can change. There must be exactly one medal, tied leaders alone are eligible and flag placement order cannot change.",
+    "observation": "Players leave a route unfinished when completing it would tie the lead.",
+    "question": "Could I test whether the seat advantage discourages completion or players just prefer building longer routes?",
+    "criterion": "Scan in the opposite direction from the same marker on ties, awarding a single medal to an eligible leader. Observe the decision to complete a potential tie while an alternative placement remains legal. Automatic medal allocation is insufficient."
+  }
+]

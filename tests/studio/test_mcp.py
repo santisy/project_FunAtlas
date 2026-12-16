@@ -5,11 +5,23 @@ import sys
 
 import pytest
 from mcp import Client, StdioServerParameters
+from mcp.server.mcpserver.exceptions import ToolError
 
-from funatlas.studio.mcp import TOOLS, server
+from funatlas.studio.mcp import TOOLS, checked_input, server
+from funatlas.studio.notices import INPUT
 from funatlas.studio.review import tickets
 
 pytestmark = pytest.mark.db
+
+
+def test_recoverable_tool_errors_never_echo_input():
+    @checked_input
+    def reject(value: str) -> None:
+        raise ValueError(value)
+
+    with pytest.raises(ToolError) as error:
+        reject("Private note unrelated to a known validation rule")
+    assert str(error.value) == INPUT
 
 
 def test_read_only_stdio_surface(store):
@@ -42,6 +54,11 @@ def test_read_only_stdio_surface(store):
                 "inspect_evidence", {"keys": ["missing"], "edition": item["edition"]}
             )
             assert invalid.is_error
+            assert "find_examples" in invalid.content[0].text
+            wrong = await client.call_tool(
+                "inspect_evidence", {"keys": ["missing"], "edition": "a" * 64}
+            )
+            assert wrong.is_error and "distinct keys" in wrong.content[0].text
             bad = await client.call_tool(
                 "analyze_refresh", {"shop": {"pool": 1, "slots": 2, "cash": 0}}
             )

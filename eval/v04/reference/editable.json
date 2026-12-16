@@ -1,0 +1,50 @@
+{
+  "ink": {
+    "brief": "The first turn of my card game starts with three ink and just two cards. Stamp scores four points. Sketch draws a bonus card for next turn. Each costs two ink and can be played once. Leftover ink expires.",
+    "previous": "Reduce Sketch to one ink after Stamp so a scoring turn can also set up the next hand.",
+    "followup": "Three ink, the card effects and the once-per-turn limits are fixed. Should I use your discount or make Sketch cost one in either order? How could I test whether players still give up points to improve the next hand?",
+    "check": "Both prices allow Stamp then Sketch for three. The conditional discount still makes Sketch first exclude Stamp. The flat price allows either order. Observe first plays and how often Sketch users forgo Stamp."
+  },
+  "word": {
+    "brief": "My word puzzle gives four tries for a five-letter word. Each try buys a whole-word guess or reveals one chosen letter. A correct guess is required to win.",
+    "previous": "Make the first letter reveal free to give stuck players a way in.",
+    "followup": "Four tries are fixed and submitting a guess always uses one. Should I make every reveal free or just the first as you suggested? How can I tell if players still risk guesses with letters hidden?",
+    "check": "Free reveals can expose all five letters before the first guess. One free reveal leaves room for at most three revealed letters while preserving a guess. Observe how many letters remain hidden when players first submit."
+  },
+  "sprint": {
+    "brief": "In my cycling game three consecutive sprint gates offer different visible prizes. Boosting at a gate wins its prize and uses one charge. Riders start with two charges and get no refills.",
+    "previous": "Give everyone a charge just before the last gate so they can contest the finish.",
+    "followup": "The tank holds two and each gate accepts one boost. Compare your refill with giving it only to riders who skipped gate two. How would we test whether anyone still saves a boost for a valuable finish?",
+    "check": "An unconditional refill allows all three prizes. Skipping gate two already leaves at least one charge for the sole remaining gate, so a conditional refill adds no possible prize. Compare spending at gate two after boosting at gate one across different final prizes."
+  },
+  "masks": {
+    "brief": "In my silent co-op game both players see four masks, one for each combination of two shapes and two colours. Only the guide sees the target. The guide sends its shape or colour and the partner picks a mask.",
+    "previous": "Let the guide send the other feature too if the partner hesitates.",
+    "followup": "There must be exactly one message and one pick each round. What if one message could contain both features, either every round or once per four-round game? How would I test whether guides still choose which feature to share?",
+    "check": "A single feature leaves two candidates. A combined message identifies one. The limited version adds a decision about when to spend it. Compare actual clue choices and timing without offering a second message."
+  },
+  "beat": {
+    "brief": "In my rhythm game a full hold scores four points. A separate tap worth two falls halfway through it. Releasing early ends the hold and scores zero for it. There are no other bonuses.",
+    "previous": "Give two points for an early release so breaking a hold to tap pays something.",
+    "followup": "The chart is fixed. One finger has to release before tapping, and a hold cannot resume. Compare your partial credit with awarding all four at the start. How would I test if players still choose to finish a hold?",
+    "check": "Finishing earns four. Breaking for the tap earns two plus two under partial credit or four plus two with upfront credit. Observe completed holds and successful tap sequences during overlaps. Avoid simultaneous inputs."
+  },
+  "bag": {
+    "brief": "My tabletop game starts with three gems and one cracked stone in a bag. Each gem drawn is worth one point. Players may stop and bank their gems or draw again. Drawing the crack loses every unbanked point.",
+    "previous": "Protect the first gem on a bust to encourage one more draw.",
+    "followup": "The bag contents are fixed, drawn pieces stay out and the crack always ends the round. Should players keep all gems on a bust or only the first? How can we test whether stopping early still matters?",
+    "check": "After two gems, stopping banks two. Drawing the crack keeps two under full protection and one under limited protection. The remaining gem can raise the total to three. Compare voluntary stops at that decision."
+  },
+  "press": {
+    "brief": "My print shop has one press and two orders due at closing, one red and one blue. Each can pay once, with prices shown each day. Printing takes one turn in the loaded colour. An ink change also takes one turn.",
+    "previous": "Start each day with the more valuable colour loaded so either order can go first.",
+    "followup": "We must start red and close after two turns. Each print still takes one turn. Should ink changes be free all day or only before the first print? How do I test whether players still sacrifice one order for another?",
+    "check": "Free changes throughout fit both orders. A free switch before printing lets either colour go first, but switching after that consumes the last turn. Vary the prices and observe first orders and whether players take both when possible."
+  },
+  "leap": {
+    "brief": "My arcade game offers a wide nearby ring worth two points and a moving distant ring worth five. The player aims at one ring and jumps. A miss scores zero.",
+    "previous": "Allow a second attempt after missing the moving ring to make it less intimidating.",
+    "followup": "One jump per round and both hit scores are fixed. I can change only the reward for missing the distant ring. Should it pay one point or two? How would we test whether the nearby ring remains a real choice?",
+    "check": "A two-point miss matches the best possible nearby result. A one-point miss still risks a point against a nearby hit. Compare target selection at matched movement speeds and allow only one attempt."
+  }
+}

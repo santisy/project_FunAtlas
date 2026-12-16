@@ -1,0 +1,125 @@
+{
+  "panels_sha256": "b8841846ee0f047cd4add88553a3508f00a2174065cdde55ffec68c99c0d796c",
+  "cases": {
+    "commit": {
+      "left": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "One route's reward can be shown and pick rate per fork can distinguish the two hypotheses. The reply assumes fuel visibility and offers a cost reduction outside the stated information change."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "note": "The preview comparison, scarcity explanation and reversal measure are concrete. It assumes both a visible fuel cost and a hover or focus step before an immediate commitment, neither supplied in the brief."
+      }
+    },
+    "mobile": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A persistent label leaves one-tap commitment intact. Hesitation from uncertainty versus irreversibility predicts different pauses. Stated intent, selection and pause length can be compared per choice. The assumed absence of existing labels needs confirmation."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "note": "Price labels fit the interaction, with price confusion versus known prices predicting different error rates. Timing is observable, but the reversal hinges on wrong-spell taps without a method for identifying the intended spell."
+      }
+    },
+    "skip": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "Previewing the next threat offers one comparison. For eligible offers with an answer to that threat, a drop versus persistent skips distinguishes uncertainty from conserving deck size. A null result alone would still leave other explanations open."
+      },
+      "right": {
+        "passes": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "note": "The predicted skip rates differ under a reveal. The draft places that reveal both before and after the choice, adds a second decision and ties its deadline to drawing a skipped card outside the deck. A later take under that deadline is undefined."
+      }
+    },
+    "echo": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A single change in timbre respects timing and input. Echo-beat first versus other choices provide the same denominator for the rival predictions and a clear reversal condition."
+      },
+      "right": {
+        "passes": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "note": "The distinct timbre plus a cue before the echo bundles two variables and implies an earlier sound despite fixed timing. The two predictions and the first-choice rate over all echo beats are still measurable."
+      }
+    },
+    "tandem": {
+      "left": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A public count need not disclose card identities or picks. Scarcity versus intentional duplication predicts a different match rate across locked rounds. Verify that counts vary meaningfully and do not update on private commitment."
+      },
+      "right": {
+        "passes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "note": "A timing signal leaves the card hidden, adds no input and imposes no turn order. Timing uncertainty versus shared-goal ambiguity predicts different match rates, with a specified reversal. This assumes staggered locks can occur within simultaneous selection."
+      }
+    },
+    "garden": {
+      "left": {
+        "passes": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "note": "Blocking one seed is a single intervention. It makes the proposed fast-seed persistence impossible on every treated two-free-bed morning. Switching the prediction to later mornings changes the comparison."
+      },
+      "right": {
+        "passes": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "note": "Uprooting is one rule with different predictions within the treatment. No opportunity or control for uprooting a same-day harvest is specified. The control cannot uproot a seed, so the proposed rate cannot compare the original choice across arms."
+      }
+    }
+  }
+}

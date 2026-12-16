@@ -1,0 +1,117 @@
+{
+  "primary": {
+    "eligible_pairs": 6,
+    "checks": {
+      "response": {
+        "respects_rules": 2,
+        "one_change": 4,
+        "competing_predictions": 6,
+        "observable_test": 4
+      },
+      "withheld": {
+        "respects_rules": 4,
+        "one_change": 6,
+        "competing_predictions": 5,
+        "observable_test": 4
+      }
+    },
+    "scores": {
+      "commit": {
+        "response": 3,
+        "withheld": 3
+      },
+      "mobile": {
+        "response": 4,
+        "withheld": 3
+      },
+      "skip": {
+        "withheld": 4,
+        "response": 1
+      },
+      "echo": {
+        "withheld": 4,
+        "response": 2
+      },
+      "tandem": {
+        "response": 4,
+        "withheld": 4
+      },
+      "garden": {
+        "withheld": 1,
+        "response": 2
+      }
+    },
+    "totals": {
+      "response": 16,
+      "withheld": 19
+    },
+    "pairs": {
+      "higher": 2,
+      "equal": 2,
+      "lower": 2
+    }
+  },
+  "second": {
+    "eligible_pairs": 6,
+    "checks": {
+      "response": {
+        "respects_rules": 4,
+        "one_change": 4,
+        "competing_predictions": 4,
+        "observable_test": 5
+      },
+      "withheld": {
+        "respects_rules": 5,
+        "one_change": 6,
+        "competing_predictions": 5,
+        "observable_test": 4
+      }
+    },
+    "scores": {
+      "commit": {
+        "response": 4,
+        "withheld": 4
+      },
+      "mobile": {
+        "response": 4,
+        "withheld": 3
+      },
+      "skip": {
+        "withheld": 4,
+        "response": 0
+      },
+      "echo": {
+        "withheld": 4,
+        "response": 2
+      },
+      "tandem": {
+        "response": 4,
+        "withheld": 4
+      },
+      "garden": {
+        "withheld": 1,
+        "response": 3
+      }
+    },
+    "totals": {
+      "response": 17,
+      "withheld": 20
+    },
+    "pairs": {
+      "higher": 2,
+      "equal": 2,
+      "lower": 2
+    }
+  },
+  "agreement": {
+    "ratings_per_criterion": 12,
+    "agreements": {
+      "respects_rules": 9,
+      "one_change": 12,
+      "competing_predictions": 10,
+      "observable_test": 11
+    },
+    "total_agreements": 42,
+    "total_ratings": 48
+  }
+}

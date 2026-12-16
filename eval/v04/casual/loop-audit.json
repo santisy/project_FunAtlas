@@ -1,0 +1,868 @@
+{
+  "code": {
+    "loop_check.py": "6ae2a1fe65375caf7cfb2b847c11e16e3d2271386ddd40448204a890dccede9f",
+    "loop_sources.py": "33aae45aae91fa58518fe46129c951f1043127eef48203940497f2deb3abb0a5"
+  },
+  "coverage": {
+    "changed": 3,
+    "clear": 3714,
+    "empty": 4,
+    "invalid": 21,
+    "oversize": 6,
+    "partial": 2671,
+    "unclear": 788,
+    "unmatched": 93
+  },
+  "files": {
+    "loop-receipts.jsonl": "405478bb7ce44eab357a2ba2ea14c403776e8f4e0a8a8929541cfb4698ec4fb9",
+    "loop-validation.tsv": "03e04f18aa72b1731a9ed8e46fb6b97a0860049fd9e11e887960972f2b8c4ebb",
+    "loops.jsonl": "6e019c3ca791c3c59dd62bd90ee39546d7b65c679b70e82a72ef7ed0644d6dbc"
+  },
+  "groups": {
+    "arcade": {
+      "clear": 740,
+      "invalid": 4,
+      "partial": 407,
+      "unclear": 74,
+      "unmatched": 19
+    },
+    "arcade_depth": {
+      "clear": 55,
+      "partial": 21,
+      "unclear": 3,
+      "unmatched": 1
+    },
+    "arcade_light": {
+      "clear": 685,
+      "invalid": 4,
+      "partial": 386,
+      "unclear": 71,
+      "unmatched": 18
+    },
+    "deckbuilder": {
+      "changed": 3,
+      "clear": 570,
+      "empty": 4,
+      "invalid": 2,
+      "partial": 458,
+      "unclear": 185,
+      "unmatched": 22
+    },
+    "idle": {
+      "clear": 633,
+      "invalid": 1,
+      "oversize": 1,
+      "partial": 484,
+      "unclear": 115,
+      "unmatched": 10
+    },
+    "idle_depth": {
+      "clear": 42,
+      "partial": 35,
+      "unclear": 2,
+      "unmatched": 1
+    },
+    "idle_light": {
+      "clear": 591,
+      "invalid": 1,
+      "oversize": 1,
+      "partial": 449,
+      "unclear": 113,
+      "unmatched": 9
+    },
+    "management": {
+      "clear": 760,
+      "invalid": 10,
+      "oversize": 2,
+      "partial": 393,
+      "unclear": 61,
+      "unmatched": 18
+    },
+    "management_depth": {
+      "clear": 49,
+      "invalid": 2,
+      "oversize": 1,
+      "partial": 24,
+      "unclear": 1,
+      "unmatched": 3
+    },
+    "management_light": {
+      "clear": 711,
+      "invalid": 8,
+      "oversize": 1,
+      "partial": 369,
+      "unclear": 60,
+      "unmatched": 15
+    },
+    "puzzle": {
+      "clear": 491,
+      "invalid": 3,
+      "oversize": 1,
+      "partial": 535,
+      "unclear": 204,
+      "unmatched": 10
+    },
+    "puzzle_depth": {
+      "clear": 35,
+      "partial": 41,
+      "unclear": 4
+    },
+    "puzzle_light": {
+      "clear": 456,
+      "invalid": 3,
+      "oversize": 1,
+      "partial": 494,
+      "unclear": 200,
+      "unmatched": 10
+    },
+    "tabletop": {
+      "clear": 520,
+      "invalid": 1,
+      "oversize": 2,
+      "partial": 394,
+      "unclear": 149,
+      "unmatched": 14
+    },
+    "tabletop_depth": {
+      "clear": 47,
+      "partial": 23,
+      "unclear": 9,
+      "unmatched": 1
+    },
+    "tabletop_light": {
+      "clear": 473,
+      "invalid": 1,
+      "oversize": 2,
+      "partial": 371,
+      "unclear": 140,
+      "unmatched": 13
+    }
+  },
+  "pooled_diagnostic": {
+    "accept_all": {
+      "assessable": 159,
+      "assistant_clear": 93,
+      "binary_agreement": 93,
+      "both_clear": 93,
+      "flagged_clear": 159,
+      "matrix": {
+        "clear": {
+          "clear": 93
+        },
+        "partial": {
+          "clear": 60
+        },
+        "unavailable": {
+          "clear": 1
+        },
+        "unclear": {
+          "clear": 6
+        }
+      },
+      "selected": 160
+    },
+    "model": {
+      "assessable": 159,
+      "assistant_clear": 93,
+      "binary_agreement": 120,
+      "both_clear": 70,
+      "exact": 103,
+      "flagged_clear": 86,
+      "matrix": {
+        "clear": {
+          "clear": 70,
+          "invalid": 1,
+          "partial": 20,
+          "unclear": 1,
+          "unmatched": 1
+        },
+        "partial": {
+          "clear": 16,
+          "partial": 28,
+          "unclear": 16
+        },
+        "unavailable": {
+          "changed": 1
+        },
+        "unclear": {
+          "partial": 1,
+          "unclear": 5
+        }
+      },
+      "selected": 160
+    }
+  },
+  "private_sample": "6b709f2115e0003249e02654df220de3161ae7dfada0b2a6dcc0121867079bd1",
+  "protocol": "95d633139d21e4eca5380b4f80eeecddfb11799f412d3e131e9c64e6eeb32133",
+  "usage": {
+    "distinct_requests": 7287,
+    "off_peak_cny": 3.579797
+  },
+  "validation": {
+    "arcade": {
+      "accept_all": {
+        "assessable": 20,
+        "assistant_clear": 14,
+        "binary_agreement": 14,
+        "both_clear": 14,
+        "flagged_clear": 20,
+        "matrix": {
+          "clear": {
+            "clear": 14
+          },
+          "partial": {
+            "clear": 4
+          },
+          "unclear": {
+            "clear": 2
+          }
+        },
+        "selected": 20
+      },
+      "model": {
+        "assessable": 20,
+        "assistant_clear": 14,
+        "binary_agreement": 16,
+        "both_clear": 11,
+        "exact": 14,
+        "flagged_clear": 12,
+        "matrix": {
+          "clear": {
+            "clear": 11,
+            "partial": 3
+          },
+          "partial": {
+            "clear": 1,
+            "partial": 2,
+            "unclear": 1
+          },
+          "unclear": {
+            "partial": 1,
+            "unclear": 1
+          }
+        },
+        "selected": 20
+      }
+    },
+    "arcade_depth": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 8,
+        "binary_agreement": 8,
+        "both_clear": 8,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 8
+          },
+          "partial": {
+            "clear": 1
+          },
+          "unclear": {
+            "clear": 1
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 8,
+        "binary_agreement": 9,
+        "both_clear": 7,
+        "exact": 8,
+        "flagged_clear": 7,
+        "matrix": {
+          "clear": {
+            "clear": 7,
+            "partial": 1
+          },
+          "partial": {
+            "unclear": 1
+          },
+          "unclear": {
+            "unclear": 1
+          }
+        },
+        "selected": 10
+      }
+    },
+    "arcade_light": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 6,
+        "binary_agreement": 6,
+        "both_clear": 6,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 6
+          },
+          "partial": {
+            "clear": 3
+          },
+          "unclear": {
+            "clear": 1
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 6,
+        "binary_agreement": 7,
+        "both_clear": 4,
+        "exact": 6,
+        "flagged_clear": 5,
+        "matrix": {
+          "clear": {
+            "clear": 4,
+            "partial": 2
+          },
+          "partial": {
+            "clear": 1,
+            "partial": 2
+          },
+          "unclear": {
+            "partial": 1
+          }
+        },
+        "selected": 10
+      }
+    },
+    "deckbuilder": {
+      "accept_all": {
+        "assessable": 59,
+        "assistant_clear": 21,
+        "binary_agreement": 21,
+        "both_clear": 21,
+        "flagged_clear": 59,
+        "matrix": {
+          "clear": {
+            "clear": 21
+          },
+          "partial": {
+            "clear": 37
+          },
+          "unavailable": {
+            "clear": 1
+          },
+          "unclear": {
+            "clear": 1
+          }
+        },
+        "selected": 60
+      },
+      "additional_card_tag": {
+        "assessable": 59,
+        "assistant_clear": 21,
+        "binary_agreement": 26,
+        "both_clear": 17,
+        "flagged_clear": 46,
+        "matrix": {
+          "clear": {
+            "clear": 17,
+            "unselected": 4
+          },
+          "partial": {
+            "clear": 28,
+            "unselected": 9
+          },
+          "unavailable": {
+            "clear": 1
+          },
+          "unclear": {
+            "clear": 1
+          }
+        },
+        "selected": 60
+      },
+      "model": {
+        "assessable": 59,
+        "assistant_clear": 21,
+        "binary_agreement": 45,
+        "both_clear": 17,
+        "exact": 35,
+        "flagged_clear": 27,
+        "matrix": {
+          "clear": {
+            "clear": 17,
+            "partial": 3,
+            "unmatched": 1
+          },
+          "partial": {
+            "clear": 10,
+            "partial": 17,
+            "unclear": 10
+          },
+          "unavailable": {
+            "changed": 1
+          },
+          "unclear": {
+            "unclear": 1
+          }
+        },
+        "selected": 60
+      }
+    },
+    "idle": {
+      "accept_all": {
+        "assessable": 20,
+        "assistant_clear": 14,
+        "binary_agreement": 14,
+        "both_clear": 14,
+        "flagged_clear": 20,
+        "matrix": {
+          "clear": {
+            "clear": 14
+          },
+          "partial": {
+            "clear": 5
+          },
+          "unclear": {
+            "clear": 1
+          }
+        },
+        "selected": 20
+      },
+      "model": {
+        "assessable": 20,
+        "assistant_clear": 14,
+        "binary_agreement": 14,
+        "both_clear": 10,
+        "exact": 14,
+        "flagged_clear": 12,
+        "matrix": {
+          "clear": {
+            "clear": 10,
+            "partial": 3,
+            "unclear": 1
+          },
+          "partial": {
+            "clear": 2,
+            "partial": 3
+          },
+          "unclear": {
+            "unclear": 1
+          }
+        },
+        "selected": 20
+      }
+    },
+    "idle_depth": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 7,
+        "binary_agreement": 7,
+        "both_clear": 7,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 7
+          },
+          "partial": {
+            "clear": 3
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 7,
+        "binary_agreement": 8,
+        "both_clear": 5,
+        "exact": 8,
+        "flagged_clear": 5,
+        "matrix": {
+          "clear": {
+            "clear": 5,
+            "partial": 2
+          },
+          "partial": {
+            "partial": 3
+          }
+        },
+        "selected": 10
+      }
+    },
+    "idle_light": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 7,
+        "binary_agreement": 7,
+        "both_clear": 7,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 7
+          },
+          "partial": {
+            "clear": 2
+          },
+          "unclear": {
+            "clear": 1
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 7,
+        "binary_agreement": 6,
+        "both_clear": 5,
+        "exact": 6,
+        "flagged_clear": 7,
+        "matrix": {
+          "clear": {
+            "clear": 5,
+            "partial": 1,
+            "unclear": 1
+          },
+          "partial": {
+            "clear": 2
+          },
+          "unclear": {
+            "unclear": 1
+          }
+        },
+        "selected": 10
+      }
+    },
+    "management": {
+      "accept_all": {
+        "assessable": 20,
+        "assistant_clear": 18,
+        "binary_agreement": 18,
+        "both_clear": 18,
+        "flagged_clear": 20,
+        "matrix": {
+          "clear": {
+            "clear": 18
+          },
+          "partial": {
+            "clear": 2
+          }
+        },
+        "selected": 20
+      },
+      "model": {
+        "assessable": 20,
+        "assistant_clear": 18,
+        "binary_agreement": 12,
+        "both_clear": 10,
+        "exact": 11,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 10,
+            "invalid": 1,
+            "partial": 7
+          },
+          "partial": {
+            "partial": 1,
+            "unclear": 1
+          }
+        },
+        "selected": 20
+      }
+    },
+    "management_depth": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 10,
+        "binary_agreement": 10,
+        "both_clear": 10,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 10
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 10,
+        "binary_agreement": 6,
+        "both_clear": 6,
+        "exact": 6,
+        "flagged_clear": 6,
+        "matrix": {
+          "clear": {
+            "clear": 6,
+            "invalid": 1,
+            "partial": 3
+          }
+        },
+        "selected": 10
+      }
+    },
+    "management_light": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 8,
+        "binary_agreement": 8,
+        "both_clear": 8,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 8
+          },
+          "partial": {
+            "clear": 2
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 8,
+        "binary_agreement": 6,
+        "both_clear": 4,
+        "exact": 5,
+        "flagged_clear": 4,
+        "matrix": {
+          "clear": {
+            "clear": 4,
+            "partial": 4
+          },
+          "partial": {
+            "partial": 1,
+            "unclear": 1
+          }
+        },
+        "selected": 10
+      }
+    },
+    "puzzle": {
+      "accept_all": {
+        "assessable": 20,
+        "assistant_clear": 13,
+        "binary_agreement": 13,
+        "both_clear": 13,
+        "flagged_clear": 20,
+        "matrix": {
+          "clear": {
+            "clear": 13
+          },
+          "partial": {
+            "clear": 5
+          },
+          "unclear": {
+            "clear": 2
+          }
+        },
+        "selected": 20
+      },
+      "model": {
+        "assessable": 20,
+        "assistant_clear": 13,
+        "binary_agreement": 17,
+        "both_clear": 10,
+        "exact": 14,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 10,
+            "partial": 3
+          },
+          "partial": {
+            "partial": 2,
+            "unclear": 3
+          },
+          "unclear": {
+            "unclear": 2
+          }
+        },
+        "selected": 20
+      }
+    },
+    "puzzle_depth": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 8,
+        "binary_agreement": 8,
+        "both_clear": 8,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 8
+          },
+          "partial": {
+            "clear": 2
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 8,
+        "binary_agreement": 7,
+        "both_clear": 5,
+        "exact": 7,
+        "flagged_clear": 5,
+        "matrix": {
+          "clear": {
+            "clear": 5,
+            "partial": 3
+          },
+          "partial": {
+            "partial": 2
+          }
+        },
+        "selected": 10
+      }
+    },
+    "puzzle_light": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 5,
+        "binary_agreement": 5,
+        "both_clear": 5,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 5
+          },
+          "partial": {
+            "clear": 3
+          },
+          "unclear": {
+            "clear": 2
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 5,
+        "binary_agreement": 10,
+        "both_clear": 5,
+        "exact": 7,
+        "flagged_clear": 5,
+        "matrix": {
+          "clear": {
+            "clear": 5
+          },
+          "partial": {
+            "unclear": 3
+          },
+          "unclear": {
+            "unclear": 2
+          }
+        },
+        "selected": 10
+      }
+    },
+    "tabletop": {
+      "accept_all": {
+        "assessable": 20,
+        "assistant_clear": 13,
+        "binary_agreement": 13,
+        "both_clear": 13,
+        "flagged_clear": 20,
+        "matrix": {
+          "clear": {
+            "clear": 13
+          },
+          "partial": {
+            "clear": 7
+          }
+        },
+        "selected": 20
+      },
+      "model": {
+        "assessable": 20,
+        "assistant_clear": 13,
+        "binary_agreement": 16,
+        "both_clear": 12,
+        "exact": 15,
+        "flagged_clear": 15,
+        "matrix": {
+          "clear": {
+            "clear": 12,
+            "partial": 1
+          },
+          "partial": {
+            "clear": 3,
+            "partial": 3,
+            "unclear": 1
+          }
+        },
+        "selected": 20
+      }
+    },
+    "tabletop_depth": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 7,
+        "binary_agreement": 7,
+        "both_clear": 7,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 7
+          },
+          "partial": {
+            "clear": 3
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 7,
+        "binary_agreement": 7,
+        "both_clear": 6,
+        "exact": 6,
+        "flagged_clear": 8,
+        "matrix": {
+          "clear": {
+            "clear": 6,
+            "partial": 1
+          },
+          "partial": {
+            "clear": 2,
+            "unclear": 1
+          }
+        },
+        "selected": 10
+      }
+    },
+    "tabletop_light": {
+      "accept_all": {
+        "assessable": 10,
+        "assistant_clear": 6,
+        "binary_agreement": 6,
+        "both_clear": 6,
+        "flagged_clear": 10,
+        "matrix": {
+          "clear": {
+            "clear": 6
+          },
+          "partial": {
+            "clear": 4
+          }
+        },
+        "selected": 10
+      },
+      "model": {
+        "assessable": 10,
+        "assistant_clear": 6,
+        "binary_agreement": 9,
+        "both_clear": 6,
+        "exact": 9,
+        "flagged_clear": 7,
+        "matrix": {
+          "clear": {
+            "clear": 6
+          },
+          "partial": {
+            "clear": 1,
+            "partial": 3
+          }
+        },
+        "selected": 10
+      }
+    }
+  }
+}

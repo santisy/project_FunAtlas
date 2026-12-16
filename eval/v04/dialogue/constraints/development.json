@@ -1,0 +1,214 @@
+{
+  "scope": "Development on 2026-12-15 UTC. Includes all new study calls after the original preview failure, including unsuccessful and unscored development calls. Excludes the incoming example and other projects.",
+  "model": "deepseek-flash",
+  "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+  "tariff": "2026-12-14. Estimates in CNY for the same token counts at off-peak and peak rates. No provider invoice was consulted.",
+  "tariff_per_million_offpeak_cny": {
+    "prompt_miss": 1,
+    "prompt_hit": 0.02,
+    "completion": 4
+  },
+  "conditions": "Temperature zero with thinking disabled. The four development groups reused the public tabletop brief with three prior or evidence variants plus six cases from the first comparison. Their withheld and repair counts describe protocol behavior. The paired studies separately evaluate response quality.",
+  "limitations": "Only the paired studies publish complete synthetic responses. Preview and pilot traces with private data remain outside the repository. Source hashes identify those traces without publishing them. A preflight failure and every abstention remain in scope.",
+  "total": {
+    "calls": 178,
+    "stages": {
+      "understand": 8,
+      "answer": 106,
+      "feasibility": 64
+    },
+    "prompt_tokens": 184211,
+    "cached_tokens": 87414,
+    "completion_tokens": 40996,
+    "estimated_offpeak_cny": 0.26252928,
+    "estimated_peak_cny": 0.52505856
+  },
+  "runs": [
+    {
+      "label": "reproduction",
+      "note": "A fresh run of the MCP example repeated the original preview failure in one experimental arm.",
+      "source_sha256": "45e043f40ca952ba98955a5ebec0b4cde9efa9392c8bf3ff9a5275316976513c",
+      "calls": 4,
+      "stages": {
+        "understand": 2,
+        "answer": 2
+      },
+      "prompt_tokens": 6291,
+      "cached_tokens": 2944,
+      "completion_tokens": 1078,
+      "estimated_offpeak_cny": 0.00771788,
+      "estimated_peak_cny": 0.01543576
+    },
+    {
+      "label": "first",
+      "note": "Paired writers without the additional check. Both conditions saw the same synthetic game rules and no retrieved evidence.",
+      "source_sha256": "9ae7427182c680a71f417778905cd23fc7c0c22c91e67a130c76e5cb877ea308",
+      "calls": 24,
+      "stages": {
+        "answer": 24
+      },
+      "prompt_tokens": 24156,
+      "cached_tokens": 14720,
+      "completion_tokens": 8182,
+      "estimated_offpeak_cny": 0.0424584,
+      "estimated_peak_cny": 0.0849168
+    },
+    {
+      "label": "example-v1",
+      "note": "The first revised instruction still endorsed a pause that violates the fixed deadline.",
+      "source_sha256": "34c872c9a3b2c377b0f6b5eaef7c1c0510ed3e16c6f3c1d56a2ae01687f24c42",
+      "calls": 4,
+      "stages": {
+        "understand": 2,
+        "answer": 2
+      },
+      "prompt_tokens": 6239,
+      "cached_tokens": 3840,
+      "completion_tokens": 944,
+      "estimated_offpeak_cny": 0.0062518,
+      "estimated_peak_cny": 0.0125036
+    },
+    {
+      "label": "example-v2-development",
+      "note": "The first review intervention rejected two consecutive drafts and withheld advice.",
+      "source_sha256": "892d3ee626a37c0c7e5815d797aaf305fa242d8bc1fd20cf85e7dde2c634eacf",
+      "calls": 7,
+      "stages": {
+        "understand": 2,
+        "answer": 3,
+        "feasibility": 2
+      },
+      "prompt_tokens": 10013,
+      "cached_tokens": 2688,
+      "completion_tokens": 1484,
+      "estimated_offpeak_cny": 0.01331476,
+      "estimated_peak_cny": 0.02662952
+    },
+    {
+      "label": "development-2",
+      "note": "An issue string alone triggered a repair. The model sometimes supplied a string declaring there was no issue.",
+      "source_sha256": "630b77062901c93481a7086d30ba25da2e1ee15bb0a1e894f998c6fe07066e92",
+      "cases": 9,
+      "repairs": 6,
+      "withheld": 5,
+      "calls": 30,
+      "stages": {
+        "answer": 15,
+        "feasibility": 15
+      },
+      "prompt_tokens": 30493,
+      "cached_tokens": 12288,
+      "completion_tokens": 5956,
+      "estimated_offpeak_cny": 0.04227476,
+      "estimated_peak_cny": 0.08454952
+    },
+    {
+      "label": "development-3",
+      "note": "Added an explicit verdict. A draft still contradicted itself about the time available under a fixed lock.",
+      "source_sha256": "a47caad2443f84966752a44aee9f28edd309898698e624e8febbad49bc36d9ae",
+      "cases": 9,
+      "repairs": 2,
+      "withheld": 0,
+      "calls": 22,
+      "stages": {
+        "answer": 11,
+        "feasibility": 11
+      },
+      "prompt_tokens": 22609,
+      "cached_tokens": 7936,
+      "completion_tokens": 4419,
+      "estimated_offpeak_cny": 0.03250772,
+      "estimated_peak_cny": 0.06501544
+    },
+    {
+      "label": "development-4",
+      "note": "Required a separate bound. The variant with the original prior suggestion still lost its recommendation.",
+      "source_sha256": "62ebfefc1ca04a18d1eb5165803359ed0fae9458af6137f4bb07a83621da8b93",
+      "cases": 9,
+      "repairs": 1,
+      "withheld": 1,
+      "calls": 20,
+      "stages": {
+        "answer": 10,
+        "feasibility": 10
+      },
+      "prompt_tokens": 21008,
+      "cached_tokens": 10363,
+      "completion_tokens": 4309,
+      "estimated_offpeak_cny": 0.02808826,
+      "estimated_peak_cny": 0.05617652
+    },
+    {
+      "label": "development-5",
+      "note": "Combined bound and issue for repair. Omitted direct evidence text from reviewed drafts.",
+      "source_sha256": "d193f10d747ed3aaab79fb2fe4236629028a0380fa59bb569ec881a1e33347cd",
+      "cases": 9,
+      "repairs": 2,
+      "withheld": 0,
+      "calls": 22,
+      "stages": {
+        "answer": 11,
+        "feasibility": 11
+      },
+      "prompt_tokens": 21293,
+      "cached_tokens": 12283,
+      "completion_tokens": 4511,
+      "estimated_offpeak_cny": 0.02729966,
+      "estimated_peak_cny": 0.05459932
+    },
+    {
+      "label": "checked",
+      "note": "A new set of paired scenarios compared the original writer against the final instruction with review and one possible repair.",
+      "source_sha256": "12ff30bad8291cd7dcf99b78ae9253c172054e40b336a657802fdcf3f3b8756c",
+      "calls": 40,
+      "stages": {
+        "answer": 26,
+        "feasibility": 14
+      },
+      "prompt_tokens": 35140,
+      "cached_tokens": 16384,
+      "completion_tokens": 8999,
+      "estimated_offpeak_cny": 0.05507968,
+      "estimated_peak_cny": 0.11015936
+    },
+    {
+      "label": "example-checked",
+      "note": "Final paired MCP example. The comparison preserves the limit, but a rival prediction confuses time lost with time remaining.",
+      "source_sha256": "9bf187e407f135ec649073b6664a49ffc4f95dca304875497c36fc921235cb96",
+      "calls": 5,
+      "stages": {
+        "understand": 2,
+        "answer": 2,
+        "feasibility": 1
+      },
+      "prompt_tokens": 6969,
+      "cached_tokens": 3968,
+      "completion_tokens": 1114,
+      "estimated_offpeak_cny": 0.00753636,
+      "estimated_peak_cny": 0.01507272
+    }
+  ],
+  "artifact_sha256": {
+    "cases.json": "f27f98b6b0ddb1b3e2ee25eaed63fc53e2b764ea51b51a48e185f5c294282ad8",
+    "cases-checked.json": "a3d8d36fab60dad5d7688fe2a92833221221826410ccbb8f542122ae7eb11893",
+    "failure.json": "4b7f18ae0fb7d7ae4d9177e3f7e8d238b2344775b8b3ee77b20d5e7086d3d06b",
+    "discarded.json": "92d1b1cee0a299b0ba773268715b8f27c09e4bf5c50e6dfe53be529769b32197",
+    "first/study.json": "9ae7427182c680a71f417778905cd23fc7c0c22c91e67a130c76e5cb877ea308",
+    "first/review.json": "1f1ba50f1d59f4f21a2d58ca7c608f2ae8972e44f08af0842b5a2571e1b6ed34",
+    "first/summary.json": "19a659a02f57a6543ed331f119468cf63cc33ba484a98e53c21f4b8fb90680ab",
+    "first/example.json": "352372c7b0252bb857afebce2140af13761e73172e469ed71cb745e972f748ea",
+    "checked/study.json": "12ff30bad8291cd7dcf99b78ae9253c172054e40b336a657802fdcf3f3b8756c",
+    "checked/review.json": "ffb2cf1f3eedb33bcffa22a70dc7b1d449d7e4792aca6da22d944c8e010626ab",
+    "checked/summary.json": "70d5d1d9d600e3c4bb5757ae0c25c103afabb0ed0517e3adf2eb25742cec5e27",
+    "checked/example.json": "83a646c838c30dd05277cdb234a0cf1106c6ef02010eeeae6514c605bbb172f3",
+    "first/writer.txt": "eb88048954bc85c164ae000cbccac8012ec3b78b1d4c918270aad2c81b250ef2"
+  },
+  "retrieval_registration_sha256": "4594ee8626205af81094536c16be1f9264fa14d481c3efc205661bc64761fd48",
+  "regressions": {
+    "offline": "pytest -q tests/studio/test_v4_dialogue*.py tests/studio/test_design.py --tb=short",
+    "passed": 41,
+    "skipped_db_and_embedding": 33,
+    "focused_cases": 13,
+    "scope": "No external calls. Both replay summaries matched byte for byte. Ruff checked all five changed Python files and strict mypy checked the two runtime modules."
+  }
+}

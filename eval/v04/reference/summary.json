@@ -1,0 +1,1653 @@
+{
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "runs": "7ec476d3ec17943ddf9cb5cf30a9c5859062a563c618de173952d6b7cf43a79d",
+  "development": {
+    "original": {
+      "n": 72,
+      "top1": 52,
+      "top5": 63,
+      "top10": 65,
+      "failed": 1,
+      "reached": null
+    },
+    "candidate": {
+      "n": 72,
+      "top1": 55,
+      "top5": 64,
+      "top10": 65,
+      "failed": 0,
+      "reached": 65
+    },
+    "gains": [
+      "q15",
+      "q62",
+      "q69"
+    ],
+    "losses": [
+      "q44",
+      "q49"
+    ]
+  },
+  "independent": {
+    "original": {
+      "n": 36,
+      "top1": 27,
+      "top5": 32,
+      "top10": 32,
+      "failed": 0,
+      "reached": 32
+    },
+    "candidate": {
+      "n": 36,
+      "top1": 28,
+      "top5": 30,
+      "top10": 31,
+      "failed": 0,
+      "reached": 31
+    },
+    "gains": [
+      "r08"
+    ],
+    "losses": [
+      "r03",
+      "r15",
+      "r31"
+    ]
+  },
+  "visibility": {
+    "brief": {
+      "original": {
+        "n": 12,
+        "top1": 12,
+        "top5": 12,
+        "top10": 12,
+        "failed": 0,
+        "reached": 12
+      },
+      "candidate": {
+        "n": 12,
+        "top1": 11,
+        "top5": 11,
+        "top10": 11,
+        "failed": 0,
+        "reached": 11
+      },
+      "gains": [],
+      "losses": [
+        "r31"
+      ]
+    },
+    "direct": {
+      "original": {
+        "n": 12,
+        "top1": 10,
+        "top5": 10,
+        "top10": 10,
+        "failed": 0,
+        "reached": 10
+      },
+      "candidate": {
+        "n": 12,
+        "top1": 11,
+        "top5": 11,
+        "top10": 11,
+        "failed": 0,
+        "reached": 11
+      },
+      "gains": [
+        "r08"
+      ],
+      "losses": []
+    },
+    "implicit": {
+      "original": {
+        "n": 12,
+        "top1": 5,
+        "top5": 10,
+        "top10": 10,
+        "failed": 0,
+        "reached": 10
+      },
+      "candidate": {
+        "n": 12,
+        "top1": 6,
+        "top5": 8,
+        "top10": 9,
+        "failed": 0,
+        "reached": 9
+      },
+      "gains": [],
+      "losses": [
+        "r03",
+        "r15"
+      ]
+    }
+  },
+  "fresh_median_ms": {
+    "original": 626.08,
+    "candidate": 713.3
+  },
+  "usage": {
+    "requests": 144,
+    "peak_units": 19932744,
+    "cached": 59136,
+    "input": 92145,
+    "output": 16368,
+    "peak_cny": 0.19932744
+  },
+  "eligible": false,
+  "scores": [
+    {
+      "id": "q01",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q02",
+      "style": "development",
+      "original": {
+        "rank": 2,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q03",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q04",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q05",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q06",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q07",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q08",
+      "style": "development",
+      "original": {
+        "rank": 0,
+        "reached": null,
+        "failed": true
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "q09",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q10",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q11",
+      "style": "development",
+      "original": {
+        "rank": 0,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "q12",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q13",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q14",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q15",
+      "style": "development",
+      "original": {
+        "rank": 0,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q16",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q17",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q18",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q19",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q20",
+      "style": "development",
+      "original": {
+        "rank": 2,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q21",
+      "style": "development",
+      "original": {
+        "rank": 3,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q22",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q23",
+      "style": "development",
+      "original": {
+        "rank": 3,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 3,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q24",
+      "style": "development",
+      "original": {
+        "rank": 2,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q25",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q26",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q27",
+      "style": "development",
+      "original": {
+        "rank": 2,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q28",
+      "style": "development",
+      "original": {
+        "rank": 2,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q29",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q30",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q31",
+      "style": "development",
+      "original": {
+        "rank": 2,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q32",
+      "style": "development",
+      "original": {
+        "rank": 5,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 4,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q33",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q34",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q35",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q36",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q37",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q38",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q39",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q40",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q41",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q42",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q43",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q44",
+      "style": "development",
+      "original": {
+        "rank": 2,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "q45",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q46",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q47",
+      "style": "development",
+      "original": {
+        "rank": 0,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "q48",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q49",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "q50",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q51",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q52",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q53",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q54",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q55",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q56",
+      "style": "development",
+      "original": {
+        "rank": 8,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "q57",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q58",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q59",
+      "style": "development",
+      "original": {
+        "rank": 6,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 7,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q60",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q61",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q62",
+      "style": "development",
+      "original": {
+        "rank": 0,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q63",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q64",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q65",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q66",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q67",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q68",
+      "style": "development",
+      "original": {
+        "rank": 2,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q69",
+      "style": "development",
+      "original": {
+        "rank": 0,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q70",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "q71",
+      "style": "development",
+      "original": {
+        "rank": 0,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "q72",
+      "style": "development",
+      "original": {
+        "rank": 1,
+        "reached": null,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r01",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r02",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r03",
+      "style": "implicit",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "r04",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r05",
+      "style": "implicit",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r06",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r07",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r08",
+      "style": "direct",
+      "original": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r09",
+      "style": "implicit",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r10",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r11",
+      "style": "implicit",
+      "original": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r12",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r13",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r14",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r15",
+      "style": "implicit",
+      "original": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 7,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r16",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r17",
+      "style": "implicit",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r18",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r19",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r20",
+      "style": "direct",
+      "original": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "r21",
+      "style": "implicit",
+      "original": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "r22",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r23",
+      "style": "implicit",
+      "original": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r24",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r25",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r26",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r27",
+      "style": "implicit",
+      "original": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "r28",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r29",
+      "style": "implicit",
+      "original": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r30",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r31",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 0,
+        "reached": false,
+        "failed": false
+      }
+    },
+    {
+      "id": "r32",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r33",
+      "style": "implicit",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r34",
+      "style": "brief",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r35",
+      "style": "implicit",
+      "original": {
+        "rank": 2,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    },
+    {
+      "id": "r36",
+      "style": "direct",
+      "original": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      },
+      "candidate": {
+        "rank": 1,
+        "reached": true,
+        "failed": false
+      }
+    }
+  ]
+}

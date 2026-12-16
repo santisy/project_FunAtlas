@@ -1,0 +1,341 @@
+{
+  "seed": "6478830916d58c9b43e8f4581ef46b35d3b7f8664f8db1700d7aa7b80a04d980",
+  "jobs": [
+    {
+      "index": 12,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q22",
+      "answers": {
+        "A": "candidate_offered",
+        "B": "original_empty",
+        "C": "candidate_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 1,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q08",
+      "answers": {
+        "A": "candidate_offered",
+        "B": "original_offered",
+        "C": "candidate_empty",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 15,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q10",
+      "answers": {
+        "A": "candidate_empty",
+        "B": "original_offered",
+        "C": "original_empty",
+        "D": "candidate_offered"
+      }
+    },
+    {
+      "index": 16,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q15",
+      "answers": {
+        "A": "original_offered",
+        "B": "candidate_empty",
+        "C": "original_empty",
+        "D": "candidate_offered"
+      }
+    },
+    {
+      "index": 11,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q20",
+      "answers": {
+        "A": "candidate_empty",
+        "B": "original_empty",
+        "C": "original_offered",
+        "D": "candidate_offered"
+      }
+    },
+    {
+      "index": 9,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q16",
+      "answers": {
+        "A": "original_empty",
+        "B": "candidate_empty",
+        "C": "candidate_offered",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 21,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q14",
+      "answers": {
+        "A": "candidate_empty",
+        "B": "original_offered",
+        "C": "candidate_offered",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 23,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q07",
+      "answers": {
+        "A": "original_empty",
+        "B": "original_offered",
+        "C": "candidate_offered",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 22,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q17",
+      "answers": {
+        "A": "candidate_offered",
+        "B": "original_offered",
+        "C": "original_empty",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 8,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q06",
+      "answers": {
+        "A": "candidate_empty",
+        "B": "candidate_offered",
+        "C": "original_offered",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 13,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q04",
+      "answers": {
+        "A": "original_offered",
+        "B": "candidate_offered",
+        "C": "candidate_empty",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 20,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q19",
+      "answers": {
+        "A": "original_offered",
+        "B": "original_empty",
+        "C": "candidate_offered",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 4,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q13",
+      "answers": {
+        "A": "candidate_offered",
+        "B": "candidate_empty",
+        "C": "original_offered",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 18,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q02",
+      "answers": {
+        "A": "candidate_offered",
+        "B": "original_empty",
+        "C": "original_offered",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 3,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q01",
+      "answers": {
+        "A": "original_empty",
+        "B": "candidate_offered",
+        "C": "original_offered",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 10,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q18",
+      "answers": {
+        "A": "original_offered",
+        "B": "candidate_offered",
+        "C": "original_empty",
+        "D": "candidate_empty"
+      }
+    },
+    {
+      "index": 0,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q03",
+      "answers": {
+        "A": "original_empty",
+        "B": "candidate_offered",
+        "C": "candidate_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 5,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q11",
+      "answers": {
+        "A": "candidate_empty",
+        "B": "candidate_offered",
+        "C": "original_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 7,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q05",
+      "answers": {
+        "A": "candidate_empty",
+        "B": "original_empty",
+        "C": "candidate_offered",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 19,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q24",
+      "answers": {
+        "A": "candidate_offered",
+        "B": "candidate_empty",
+        "C": "original_empty",
+        "D": "original_offered"
+      }
+    },
+    {
+      "index": 17,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q23",
+      "answers": {
+        "A": "original_offered",
+        "B": "original_empty",
+        "C": "candidate_empty",
+        "D": "candidate_offered"
+      }
+    },
+    {
+      "index": 6,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q09",
+      "answers": {
+        "A": "original_offered",
+        "B": "candidate_empty",
+        "C": "candidate_offered",
+        "D": "original_empty"
+      }
+    },
+    {
+      "index": 2,
+      "conditions": [
+        "offered",
+        "empty"
+      ],
+      "label": "Q12",
+      "answers": {
+        "A": "original_empty",
+        "B": "candidate_empty",
+        "C": "original_offered",
+        "D": "candidate_offered"
+      }
+    },
+    {
+      "index": 14,
+      "conditions": [
+        "empty",
+        "offered"
+      ],
+      "label": "Q21",
+      "answers": {
+        "A": "original_empty",
+        "B": "original_offered",
+        "C": "candidate_empty",
+        "D": "candidate_offered"
+      }
+    }
+  ]
+}

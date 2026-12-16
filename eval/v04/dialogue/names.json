@@ -1,0 +1,115 @@
+{
+  "catalog_edition": "d1aa62a72333f1ac410f05c2472e0e4b560f384da95681b00a86c1cd43036bcd",
+  "titles": 1244,
+  "common_phrases": 16,
+  "all_curated": {
+    "false_positive": 16,
+    "collisions": {
+      "Should I draw a card with a dead hand?": [
+        4631120
+      ],
+      "Does a dead hand feel inevitable?": [
+        4631120
+      ],
+      "I spent the last card. What should happen?": [
+        5497060
+      ],
+      "Should the last card cost less?": [
+        5497060
+      ],
+      "What changes in rounds two and four?": [
+        1557740
+      ],
+      "Does waiting three rounds create a choice?": [
+        1557740
+      ],
+      "Why choose a blind roll at the end?": [
+        1585910
+      ],
+      "Roll one die to set the fee.": [
+        1585910
+      ],
+      "May I roll twice if the token costs one?": [
+        1585910
+      ],
+      "Would a weaker attack give relief after a difficult fight?": [
+        3929330
+      ],
+      "Should my team dogpile the first enemy?": [
+        3839300
+      ],
+      "Do I save my sweep for a full board?": [
+        3393180
+      ],
+      "Is it worth shielding a unit from frost?": [
+        490950
+      ],
+      "A frozen unit spreads frost to its allies. Is the penalty legible?": [
+        490950
+      ],
+      "Could one card turn a dead bet into an advantage?": [
+        5051710
+      ],
+      "A kernel of corn is worth two wheat. Can double payoffs dominate?": [
+        3319720
+      ]
+    },
+    "exact_titles": {
+      "display": {
+        "matched": 1244,
+        "first_misses": []
+      },
+      "lowercase": {
+        "matched": 1244,
+        "first_misses": []
+      },
+      "quoted": {
+        "matched": 1244,
+        "first_misses": []
+      },
+      "explicit": {
+        "matched": 1244,
+        "first_misses": []
+      },
+      "bare": {
+        "matched": 1242,
+        "first_misses": [
+          1071140,
+          2129050
+        ]
+      }
+    }
+  },
+  "field_policy": {
+    "false_positive": 0,
+    "collisions": {},
+    "exact_titles": {
+      "display": {
+        "matched": 1244,
+        "first_misses": []
+      },
+      "lowercase": {
+        "matched": 1244,
+        "first_misses": []
+      },
+      "quoted": {
+        "matched": 1244,
+        "first_misses": []
+      },
+      "explicit": {
+        "matched": 1244,
+        "first_misses": []
+      },
+      "bare": {
+        "matched": 40,
+        "first_misses": [
+          264690,
+          266510,
+          317820,
+          432380,
+          449960
+        ]
+      }
+    }
+  }
+}

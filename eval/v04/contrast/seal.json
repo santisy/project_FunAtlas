@@ -1,0 +1,15 @@
+{
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "plan": "458d5576cd7769abce434f2b458fdbe8e117d05a3732c95bfda0797f9f1ba38d",
+  "encoder": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+  "ledger_sha256": "3736097213ded3b48a3e6c4c2638a1180e925cb133586f4befb2384cea89dd3c",
+  "scores_sha256": "50c72598be0404ce40d47f58363d7ef60cbda193175ec3286380cc868fbb2abf",
+  "masked_sha256": "b999dd9cd3a8d7a395dabc7021727e6a52896bd57b4c9d2344c103e160afcad9",
+  "games": 729,
+  "positive_anchors": 1459,
+  "one_candidate": 380,
+  "candidate_pairs": 8332,
+  "confirmed_anchors": 89,
+  "confirmed_games": 71,
+  "assessed_pairs": 137
+}

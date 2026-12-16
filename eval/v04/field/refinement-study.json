@@ -1,0 +1,6991 @@
+{
+  "model": "deepseek-flash",
+  "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+  "runs": {
+    "index": [
+      {
+        "input_sha256": "955170673a3ea51b7324b53d92084481e8ecd3e65142da36b6c3396d36c94d48",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1137,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "skip"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "skip"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "skip"
+          ],
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "skip"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "skip"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "9e1985f92bd87b7c626eddfb03b859d66b6c003fc9aa9429c24657a139d65ae0",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1122,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "skip"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "skip"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "skip"
+          ],
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "skip"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "skip"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6e7b17b944d286cafe57d8ad5eaf4b2bd47e5536fa6df6862c1e2e3c9df46116",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1026,
+          "completion_tokens": 62,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "skip"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "skip"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "agree"
+          ],
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "skip"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "agree"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "a70d3744bb9f6743e9b6cf1e742d9da557a488ebe5a0b21517efff0cdb960bd2",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1147,
+          "completion_tokens": 62,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "skip"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "stance"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "skip"
+          ],
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "agree"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "skip"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "733d2eb1591a8fd375c7f833d4a5e8dd70738d3e71f7db92fd5fa002cc786b15",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1063,
+          "completion_tokens": 58,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "topic"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "skip"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "skip"
+          ],
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "agree"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "skip"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "131360f0f3aabffc96f836257925b24857a02da0134ef3f2f4585d7a70dc4308",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1126,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "skip"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "skip"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "skip"
+          ],
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "skip"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "skip"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "4401e28729bfb8b9ca188aa0f3e7f82683e8eb99daffc23849f7d73c34ffab99",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 985,
+          "completion_tokens": 108,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "invalid"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "invalid"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "invalid"
+          ],
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "invalid"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "invalid"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "e2a114193d3bbe898c551274caa76dc1624f0f2842670ab018821ae73cc3d44c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 957,
+          "completion_tokens": 132,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "invalid"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "invalid"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "invalid"
+          ],
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "invalid"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "invalid"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "a5d08eaf940decbb4059a8fc37cb9d2ae827c42f0bfd2f0bd3b0ea3687142e2e",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 932,
+          "completion_tokens": 101,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "invalid"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "skip"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "invalid"
+          ],
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "skip"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "invalid"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cbbe4a5db3cf909fb0df78fbc15ce0366ea03cdfed3e5edd9aa65a225906f33b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 954,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "skip"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "skip"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "skip"
+          ],
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "skip"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "skip"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "23e3c080a64635c9b5b31574b4270393472da6caf8d9b331f202eb0d354ea10f",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 953,
+          "completion_tokens": 103,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "invalid"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "agree"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "agree"
+          ],
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "agree"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "skip"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "596353ea6f409cea9c89521bc820d537927475fd057b4409e0cccc5673d4d98b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 990,
+          "completion_tokens": 74,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "stance"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "topic"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "skip"
+          ],
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "agree"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "skip"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "skip"
+          ]
+        ]
+      }
+    ],
+    "editor": [
+      {
+        "input_sha256": "b7781cf2cb60eb3d7ffb11a7c959e4df8e4fab1a7bf0ecad5469eebc97c8074d",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1285,
+          "completion_tokens": 152,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "clean"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "clean"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "clean"
+          ],
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "clean"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "clean"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f5a303c0ee357b1959ad5d9fe1c33dd4c3ace226ae657f42770810dd3b88e634",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1258,
+          "completion_tokens": 170,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "clean"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "clean"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "clean"
+          ],
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "clean"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "clean"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cceb62fce50a848dd0a9eac92fefd32e802f6f497594f8a2598ea32b93a06875",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1168,
+          "completion_tokens": 154,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "clean"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "clean"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "clean"
+          ],
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "clean"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "clean"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "363d07074ffd789eb97a5818b8dd703c58ae4f27b6cc2c64b94bdbaa7957a57b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1323,
+          "completion_tokens": 172,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "clean"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "clean"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "clean"
+          ],
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "clean"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "clean"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6936f5c612cc754e0fceae9fb30fa3f22ce3517077f4dd7807e22f646b352b77",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1211,
+          "completion_tokens": 145,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "clean"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "clean"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "clean"
+          ],
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "clean"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "clean"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "dfe8702f52e8365bee5e15c942a9e1c419fc8f108fb82c7d84ac9f4acce20e8f",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1298,
+          "completion_tokens": 173,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "discrepancy"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "discrepancy"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "discrepancy"
+          ],
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "discrepancy"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "discrepancy"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "discrepancy"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2e8e1fa04bd4f67e2f3a7f021d860b59df142dae5aac97ed4df760095838fe1e",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 960,
+          "completion_tokens": 149,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "clean"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "clean"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "clean"
+          ],
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "clean"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "clean"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "3fe8f7c8d0f0b8c2cb5b936b940858c218b47660fbd4629e837b04560de660a8",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 930,
+          "completion_tokens": 166,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "clean"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "clean"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "clean"
+          ],
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "clean"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "clean"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "52d18e550122c52bfffdf4971f8ad9a6483054e1b7492e38924ade500e2ff473",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 883,
+          "completion_tokens": 148,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "clean"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "clean"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "clean"
+          ],
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "clean"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "clean"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "4132bc1b8a6c79948d4a7c5c7e07b1c5981f043b990262497e7712e7531b9afc",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1104,
+          "completion_tokens": 146,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "clean"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "clean"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "clean"
+          ],
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "clean"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "clean"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "9cd9a7b8332bbdf3eaf8f40156ca349eba72c91a598a4f98c9ba36130cdc1fe8",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1136,
+          "completion_tokens": 167,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "clean"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "clean"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "clean"
+          ],
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "clean"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "clean"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "df55dd3295409918f9364e21fb07a5266918c71013cf3580d3ae4ef12509c432",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1145,
+          "completion_tokens": 180,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "clean"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "stance"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "clean"
+          ],
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "clean"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "clean"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "clean"
+          ]
+        ]
+      }
+    ],
+    "index-role": [
+      {
+        "input_sha256": "d5ec179bd7cab2b87df6f4ff2b5805af34f550274dc7e3ccbe2cb6a36ebcfc78",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 929,
+          "completion_tokens": 146,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "agree"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "no-cue"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "agree"
+          ],
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "agree"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "topic"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "476bc55dafff7705cbf503d59e3dc4b36e6f4c47e441b53a983c654e92b3e25e",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 906,
+          "completion_tokens": 128,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "topic"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "agree"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "stance"
+          ],
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "no-cue"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "topic"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "c814283207187c80099b3e98810de482d4aea676dee4bf21e0a95ed7137b5f43",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 811,
+          "completion_tokens": 166,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "agree"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "topic"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "agree"
+          ],
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "stance"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "invalid"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "8249bdadc5f8d49ce19e2db2b0bf9887be4842816c3e4bb84ebbff7099b00dda",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 930,
+          "completion_tokens": 246,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "invalid"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "invalid"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "invalid"
+          ],
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "invalid"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "topic"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "c9d40642ef3f53639d8439612d27f8733f95a78dda7f12313f4591ccbab19394",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 848,
+          "completion_tokens": 191,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "invalid"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "topic"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "invalid"
+          ],
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "invalid"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "agree"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fa07bebf238636684bfe388177611c7036f58ff9e90fc4e00ce386832ae65be2",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 904,
+          "completion_tokens": 127,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "agree"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "agree"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "agree"
+          ],
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "agree"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "topic"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f47150f934c4b6350433a075615df60baa1f756b882906f64506f2a71cdb90f0",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 867,
+          "completion_tokens": 140,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "agree"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "agree"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "phase"
+          ],
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "agree"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "topic"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "35db3e587409fa514973cf87049ef2286aac2f4aa2dccaa86155de2e538923f0",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 833,
+          "completion_tokens": 196,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "no-cue"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "no-cue"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "operator"
+          ],
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "phase"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "no-cue"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "e07e8760df452ffa4ef335e34090dda3abccf376322b7475e9f5c99850e762cb",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 814,
+          "completion_tokens": 154,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "operator"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "invalid"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "topic"
+          ],
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "no-cue"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "invalid"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "phase"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2a00d737ff52eac70c49fab03cd58d91352531bcca462a0ed09d5920f25d3d16",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 733,
+          "completion_tokens": 144,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "topic"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "topic"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "topic"
+          ],
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "topic"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "stance"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "no-cue"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "ad075bb9cc538b389a14ff11186e939a12843e87bb39a8727f2070b70d8247cd",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 735,
+          "completion_tokens": 125,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "topic"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "agree"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "agree"
+          ],
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "agree"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "agree"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "stance"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "370e35fdb21a910628f8ffe367b314e58c9dd7f443024390dddd93c794615bc1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 773,
+          "completion_tokens": 165,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "no-cue"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "invalid"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "agree"
+          ],
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "invalid"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "agree"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "topic"
+          ]
+        ]
+      }
+    ],
+    "editor-hard": [
+      {
+        "input_sha256": "132a34719db062e2b4764b6cc799610d687b4e681a0f3d486a18d532cc7e83c1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1194,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "clean"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "clean"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "clean"
+          ],
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "clean"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "clean"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "ca556171507037d0f13f26127d3595aaf5d66dc68907221098f7f6ef8e434911",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1167,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "clean"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "clean"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "clean"
+          ],
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "clean"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "clean"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "c867710ac6779dff3ef82e72ef7576cc0a8dd55bd2f09786d534842bb86ef346",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1077,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "clean"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "clean"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "clean"
+          ],
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "clean"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "clean"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "01b29a48d65ff23255ca452b59733fef09f066aea18f020dee98709e55f183d3",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1232,
+          "completion_tokens": 37,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "clean"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "hypothetical"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "clean"
+          ],
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "clean"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "clean"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "a2a00fcb4aba52fc66c1b7103aeef193fb42ba9e5a0753cf8bbdf58db524f795",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1120,
+          "completion_tokens": 36,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "clean"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "vague"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "clean"
+          ],
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "clean"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "clean"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "64605aac09b29267a8f6d6d1015eb7ebecf3e994017ee72dccd9c117f780e283",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1207,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "clean"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "clean"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "clean"
+          ],
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "clean"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "clean"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f0df037bb6367a929cd5add193ccceb45baeced7d6e34bfb34634c607aae942b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 869,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "clean"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "clean"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "clean"
+          ],
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "clean"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "clean"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "b78eb25e2bb349f3542fc09585ef40cf4011a4b656933111900e13333c451fef",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 839,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "clean"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "clean"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "clean"
+          ],
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "clean"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "clean"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fe0c89e84969cd29b8b6dd1b37b57cea9c6da99ebbbb02cd175c9c5d11b7b347",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "clean"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "clean"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "clean"
+          ],
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "clean"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "clean"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "9a29db64adc5bf14baaf60c567725f6ef0235e44342f550dd28733e239c3f9be",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1013,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "clean"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "clean"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "clean"
+          ],
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "clean"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "clean"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "5e8c296f56e0e9966b5b60e29951b066d0113d30b4b36409c25b94d02e13aae0",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1045,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "clean"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "clean"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "clean"
+          ],
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "clean"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "clean"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1a40aa6d213d1505e52048d0a9c392a757dc50ddcbae69dbf7f1253b16f4a4b9",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1054,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "clean"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "clean"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "clean"
+          ],
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "clean"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "scope"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "clean"
+          ]
+        ]
+      }
+    ],
+    "index-role-low": [
+      {
+        "input_sha256": "04b791eb7747af2e371bb7abc2588e5f9da57ef5a132be4e8852f39a6549d881",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 721,
+          "completion_tokens": 2758,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "agree"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "agree"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "96d8b53f059c23cb6162a31f7b8c0d9aaaceb05eb163d68a52cc86908331d064",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 736,
+          "completion_tokens": 3748,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "topic"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "topic"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cf89a1b7f4eb3b31ee863c410e8d6c1ee2fda312c3a5fa845798583c80ff2570",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 722,
+          "completion_tokens": 990,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "topic"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "agree"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "no-cue"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "19ed06a8215c2d118d89227f2f8509c20f109d81dcde93dfe7fbaea589e973d0",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 712,
+          "completion_tokens": 4096,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "truncated"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "truncated"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "truncated"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "bb44a0295c5a969e8cf9be20b87124f750cdfca1e6e147dbfbba408e038337e6",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 656,
+          "completion_tokens": 2395,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "agree"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "topic"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1c4d509d9a58ea2e8d2a7ca5806064b4192e3f9e60007f5919acfe2a2f95c016",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 683,
+          "completion_tokens": 903,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "agree"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "agree"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6f067b31214b7495c5b4df45ac21c7f89105af887310652cf0b99f26b59abd01",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 737,
+          "completion_tokens": 3429,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "stance"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "stance"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cd88f3bb8a9c125fcfdf3c6eae907761877bc8d113a62829a8dda3c123ce673f",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 721,
+          "completion_tokens": 2023,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "topic"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "skip"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "add7f66e11ba756e9c94f8253972920b49de06b06b61427e52a84aff9785db97",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 684,
+          "completion_tokens": 1646,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "agree"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "skip"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "58f2cad873678b9b990b845ec032234f86ffa337f61715d4421a58f37a74f19c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 692,
+          "completion_tokens": 2167,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "topic"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "agree"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "0589bf696dd3dd39b7f6960eaae029d94e2e11240bc81aec8a1d427496a66e09",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 771,
+          "completion_tokens": 2411,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "agree"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "agree"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6507680607acbd0c3759282e0f06f89832b3593d75ccc7054443becb1fd20801",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 1634,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "topic"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "topic"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "644ff2ac19679f6ce1bc2cf892ddfacb467b474a2e801cd3107dfdcd0400f217",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 741,
+          "completion_tokens": 1333,
+          "prompt_cache_hit_tokens": 128
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "phase"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "agree"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "phase"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "62cc8f3194ff3dcd12b8a8a78835cd76bf2a52d8b2caa6d36643fd1064845b91",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 759,
+          "completion_tokens": 1832,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "agree"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "agree"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "5691cb7357ad15f184be594dfc80de6df297841a1f41aed14f99f032e37f1edc",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 722,
+          "completion_tokens": 1694,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "topic"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "phase"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "phase"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "22d5ae4f0baadb50e7ccdf9e3e141986f0fcfa5ab4e23fc9ada34e79c281c988",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 744,
+          "completion_tokens": 2380,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "phase"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "topic"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "5002a23dad20974732811fc998b37ffcbfc2e1ee2e29ddaad061935550b5212c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 749,
+          "completion_tokens": 1119,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "phase"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "phase"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fd6684481e892e519e72ddee1af8df7eec812b981c7152b0a9b5d4d8357d36e1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 698,
+          "completion_tokens": 1573,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "topic"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "phase"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "phase"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "3c4bac1cc4ef0b27bbe74da0f50cca5ba5956b3bf482bae3258b8a62f64ffdbc",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 626,
+          "completion_tokens": 2461,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "topic"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "topic"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "ac8ba4753fce9aaf02b80485c24bc45ac78ba50384884b7cbec35e6c65e7ef3b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 635,
+          "completion_tokens": 2333,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "topic"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "agree"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "c617f2616d0537d1d70765607a178afc92f37286d24b8435db26a13247451ea1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 645,
+          "completion_tokens": 899,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "topic"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "agree"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6f725065e16886f903f728d27a817907c8c689a4f3483b378d181a9430940fab",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 618,
+          "completion_tokens": 511,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "agree"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "agree"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "abd43bcc235911845e31c5a927693958975d5b3c2737f8fef257ce8f6bbb3a9d",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 643,
+          "completion_tokens": 1016,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "stance"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "topic"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "b592544238f65acd62186b903e571de2579d28bc218b17afda25cf81503189e2",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 658,
+          "completion_tokens": 1534,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "agree"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "agree"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "topic"
+          ]
+        ]
+      }
+    ],
+    "editor-hard-low": [
+      {
+        "input_sha256": "85f01985b26010229e4fa38afc667c25e83ab5ad4ee9cb2df6fab1e4e7c9a702",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 812,
+          "completion_tokens": 1224,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "clean"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "clean"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "bbb0c459ec608f09b7b9d77714153f6521ce6fc580a6a32f6250a21e08a3b20a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 3241,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "clean"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "invalid"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "scope"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1fba0bec14c12b49c27bc543478d61717f2b20eccf020ecc5a1ce70ed1ef732b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 794,
+          "completion_tokens": 2088,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "clean"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "clean"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "stance"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "e99e41b3db513d76e9a1675d699160ed86268261281a15e916c0cf861a92c33b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 809,
+          "completion_tokens": 1354,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "stance"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "clean"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "stance"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "90fa97ad6aa0ddf2f6993d446fb497252357b8fdeab3ea7e5ce49afa7a756f08",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 747,
+          "completion_tokens": 3598,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "clean"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "scope"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "5d7ebe5389e17882516d56faca4d701a3a1042658a577b29d2d74ffece80872b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 766,
+          "completion_tokens": 2764,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "clean"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "clean"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "vague"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "07f2d2c8ba7c9a5a40d23e88f95d110c7c90ef9cd88012a2a8f7d4ab0abf33bb",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 845,
+          "completion_tokens": 4096,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "truncated"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "truncated"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "truncated"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "aae08ce253d62fcd20878bb979bd601ea82b0b6837e23df92aa67f50605f0c07",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 823,
+          "completion_tokens": 636,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "clean"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "clean"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6d7f887066143657f11ad5548a91981a6c3a42c47ba7905a9b8003b7ec2228e4",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 764,
+          "completion_tokens": 1603,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "clean"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "vague"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "9dfd0c43d1f38ffe036471304d0a222ad58d5d529bb303a620a775a023a4ebd1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 3595,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "clean"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "clean"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "02d1df826b838247079cb5f0a113fd7ae7a3ba45afec1521537ff2f03aa3d3ef",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 882,
+          "completion_tokens": 797,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "clean"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "clean"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fae3d818d134a7ea3243bfe0c60489d2e741bb08d0f78de7d61669a90dd61601",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 761,
+          "completion_tokens": 3980,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "clean"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "clean"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "invented"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "eb72fe6cde2dc170a13826fc9daf12a3ef52730aa17ce91a6e186066d09838d6",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 650,
+          "completion_tokens": 363,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "clean"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "clean"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2a43c249dca5548f6681f0faf504d9f5b45d7fe55698fd254c6fba50ddf3f1d4",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 655,
+          "completion_tokens": 3427,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "clean"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "clean"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "invented"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1e00840bd1354f68a26ef9ea2a8b591ef55a89b5510a04d0102112b5fa931688",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 615,
+          "completion_tokens": 342,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "clean"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "clean"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "12715ee6eb1d6a05a7f4c0804b6055110f71e67add3e86fdf32a326fb00f4d97",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 660,
+          "completion_tokens": 1700,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "clean"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "clean"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "bd66783fe1a471a2e47f7481ec4d4c0969b0533c802b63500cb695c6a243366c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 635,
+          "completion_tokens": 1317,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "clean"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "clean"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "df5dfbd4ecff37dc53a984050f9c6d031d7ee81a87ff48626c5ac93d8b258328",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 593,
+          "completion_tokens": 394,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "clean"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "clean"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1f1a6945a8192c7395c08c1889eede3549d8bf55bdb6bf726d3ea35e0da3ed60",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 714,
+          "completion_tokens": 2302,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "scope"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "clean"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "d2c3e879e9d6b8e2440bb5a294aad3a3446e2f38386253713e68f001a88b7331",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 735,
+          "completion_tokens": 4096,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "truncated"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "truncated"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "truncated"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "849f4bd0fbbdcc75a4d234b5f51befae9fd115a38f989439b12e8af22d028a1c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 769,
+          "completion_tokens": 1630,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "clean"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "invalid"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "stance"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "387db357d260e7b1034babd13a811b2366db35fac5f514486b23005e7b3c0d3e",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 712,
+          "completion_tokens": 4096,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "truncated"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "truncated"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "truncated"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "73aefee2f8598a3fea78ed9d6b3f5adb74b65c95eda0cedd37abd74889ba5d31",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 730,
+          "completion_tokens": 1453,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "stance"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "clean"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "caacf3a1946c0152b40368f3cb2fe79f2dcbe35f5d063f1ab0bef265df2b3fed",
+        "finish": "length",
+        "usage": {
+          "prompt_tokens": 760,
+          "completion_tokens": 4096,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "truncated"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "truncated"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "truncated"
+          ]
+        ]
+      }
+    ],
+    "lever6": [
+      {
+        "input_sha256": "c130c632210f6dcaa752f5c1017928a1fe77a70add12eda75f8f0b70cbc9a6c3",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 979,
+          "completion_tokens": 118,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "topic"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "agree"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "agree"
+          ],
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "agree"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "topic"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cbde4bb451e86d3081ffa66fb433ed9f20180422bafee2412efbf14205cad003",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 956,
+          "completion_tokens": 107,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "topic"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "agree"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "stance"
+          ],
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "topic"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "topic"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "164a1e5a638a3312dfe2a3b43370ba5e9074d4cf521f07bd5089a161a8fc212d",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 861,
+          "completion_tokens": 124,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "agree"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "topic"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "agree"
+          ],
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "topic"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "agree"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "702c5b8749162a691f4663bc0a15889db0822267a5d2d6c2a3e7a37b8a4afe8c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 980,
+          "completion_tokens": 108,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "topic"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "stance"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "topic"
+          ],
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "topic"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "topic"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "37f3efb8451938ce966e0461385ce8c4f73990f3e5dbc4908a4a8e9b5fdcc00e",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 898,
+          "completion_tokens": 91,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "agree"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "skip"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "topic"
+          ],
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "topic"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "agree"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1a9822036c07e14381be9661022d52abf46ddefe83600b7eb5abfe8da6903471",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 954,
+          "completion_tokens": 123,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "agree"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "agree"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "topic"
+          ],
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "agree"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "topic"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f8a097e197a33f5fa401e8a5e2fce61158435ec0e7a37f19a9eae3a959c48745",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 916,
+          "completion_tokens": 129,
+          "prompt_cache_hit_tokens": 128
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "phase"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "agree"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "invalid"
+          ],
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "agree"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "operator"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "d2254fd5e437089594ee518bd130585ee62b035c42306924a214b210e24d7a14",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 882,
+          "completion_tokens": 149,
+          "prompt_cache_hit_tokens": 128
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "topic"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "phase"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "operator"
+          ],
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "topic"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "topic"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2e6b6e548a8dc2b445ffc63e4f86c6e1554568dd6f35f44eeb32c63da04e4ad0",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 863,
+          "completion_tokens": 146,
+          "prompt_cache_hit_tokens": 128
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "agree"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "phase"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "invalid"
+          ],
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "invalid"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "agree"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "phase"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "5db7fb4acc55a90aa7b7b8f16fc56c22d174e0dee2ef798b79eb16ad98230283",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 783,
+          "completion_tokens": 131,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "topic"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "topic"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "topic"
+          ],
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "topic"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "stance"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "stance"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f24f0abae66753ec119a0b5599cf9dbce49662a9a692a7394f3bd28e94900d02",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 785,
+          "completion_tokens": 133,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "topic"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "agree"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "agree"
+          ],
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "agree"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "agree"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "e65571192fa4fabd2000842ceff175208665ed4f4fd469d14bff09e17d31291a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 823,
+          "completion_tokens": 126,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "stance"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "topic"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "topic"
+          ],
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "agree"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "agree"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "topic"
+          ]
+        ]
+      }
+    ],
+    "editor6": [
+      {
+        "input_sha256": "6d747f470e3adb0396e74be00775064fbd2b4e63e7fdf9a14c6e65efb4043cd4",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1216,
+          "completion_tokens": 106,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "clean"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "clean"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "clean"
+          ],
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "clean"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "clean"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "13cf44a2fa61ef266eeebec35ee9e916468dd48a0ca48cb382876b32bafdfc17",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1189,
+          "completion_tokens": 82,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "clean"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "clean"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "clean"
+          ],
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "condition"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "clean"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1a724c3d41d702e574289e1a7f873424983a603d9b1d4c7b250187f3a5b35912",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1099,
+          "completion_tokens": 89,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "clean"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "clean"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "clean"
+          ],
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "clean"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "clean"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f969fe532e8fd82659264e5949e90785706038a67de5177cff28fcc8dcd5c025",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1254,
+          "completion_tokens": 85,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "clean"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "clean"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "clean"
+          ],
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "clean"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "clean"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "78fce07632d1b738ff51bae05f8ec6efe244f777e125d089b7641bd21a792400",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1142,
+          "completion_tokens": 146,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "stance"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "vague"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "vague"
+          ],
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "invented"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "vague"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "vague"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "bd818c0f8d1c4d6c60ab58373ae1756e2f93e6bb39851ff4f60e87d85f599389",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1229,
+          "completion_tokens": 156,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "stance"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "vague"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "invented"
+          ],
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "vague"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "vague"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "hypothetical"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "4c0882d1588fac1dd0676cc18783831c4a0edf18c8dba85e238b7624e6897557",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 891,
+          "completion_tokens": 91,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "clean"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "clean"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "clean"
+          ],
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "clean"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "clean"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "90f9023acbe9f493ba8d0852a1592d3cd1d293b693c60ac796a936a39805c305",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 861,
+          "completion_tokens": 86,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "clean"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "clean"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "clean"
+          ],
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "clean"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "clean"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "355f07f8f3cb8cf98ba699c151a1d4f0c3521fe29ae3208018775a356860d636",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 814,
+          "completion_tokens": 132,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "uncertain"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "invented"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "invented"
+          ],
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "invented"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "invented"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "invented"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "7c8700dfff5fac0cf0e75e2642c8a8f448f73c49f32f6c2ee9c600e6673ec9ef",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1035,
+          "completion_tokens": 81,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "clean"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "clean"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "clean"
+          ],
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "clean"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "clean"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "dda2444580e1bf1360600dccb48cec8bfcee7136355eb41bd8497bf0e70ba0e3",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1067,
+          "completion_tokens": 87,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "clean"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "clean"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "clean"
+          ],
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "vague"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "clean"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "600fe9affdc83d2d756840af2140bb2e58afb5d76450cd6f408a45f8589d790a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1076,
+          "completion_tokens": 97,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "clean"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "clean"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "clean"
+          ],
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "clean"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "clean"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "clean"
+          ]
+        ]
+      }
+    ],
+    "lever3": [
+      {
+        "input_sha256": "fefd93054106a046a0dde9f20ec88154213de5211f12cffc636c0b2e7dd67916",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 63,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "agree"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "agree"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "c3664d3ba793778f6ed1be322c46fa27285be525b05d0cad970a56cde4eaf5f4",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 60,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "agree"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "topic"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "78ba57215b8b1c35a7397f841cfa4cd3ac33f7337925e0bc9c9732786124a048",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 744,
+          "completion_tokens": 43,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "topic"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "agree"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "edf0072cf3fb14471fde62e5f170e8db3749713b3efe492d0c9dac819e36c5c1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 734,
+          "completion_tokens": 53,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "topic"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "topic"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6634a8714f72294e0032337d934fdb6a0296cd660b651f7eaeb0bd4d8e0dccba",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 678,
+          "completion_tokens": 61,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "agree"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "topic"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fe847acaf527c04dd161f0edfb18836204c6ef7e9fa0c142644c223d1a9108da",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 705,
+          "completion_tokens": 60,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "topic"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "agree"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6d1dc29908f57181c2486b6044543e4b6f1393f34e1843c73a4f20e85c5a84e6",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 759,
+          "completion_tokens": 56,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "agree"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "stance"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fd8bf963606096e8539e7e6f3886bf2fad8f050dc3ae7caa2b371f720998c831",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 58,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "stance"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "topic"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "d0f2ce20309c94631568e5dfed034d5387fede5c70d0497e86c6c1c11f5100c3",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 706,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "agree"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "skip"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "stance"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "750acaa2ba80605fa1c91d0be673e53b62e04389d6e8c4d3115b1e1903c6b364",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 714,
+          "completion_tokens": 59,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "agree"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "agree"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "a63e7ea6d118df169f2b3b2587bbf0a0b7b1ecc58bcc31bdf596db85b079f2f5",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 793,
+          "completion_tokens": 59,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "agree"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "agree"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "e44b1241abf0867f226dbbbff8c499c0fe0bce3b9bc556c160e72e24a376f97e",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 683,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "topic"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "topic"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "66d25b8e0646dd2e486b731b216a9887e2bf49957ba5dbb379b519129366791a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 70,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "phase"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "topic"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "31c75d5e284d0de25e172ac4387020729b6a3399bd994b007132ed4c9431c50a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 780,
+          "completion_tokens": 63,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "agree"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "phase"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "57efd12a93a3b485cdcb715ebb020801f4c503271b66ca81b16c65bc7ff97a3f",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 743,
+          "completion_tokens": 66,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "topic"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "operator"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "operator"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "deb9fbc0fc4cced4759d2ed15715d60d591c875552a79caa14164bcaa85eabc1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 765,
+          "completion_tokens": 85,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "phase"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "topic"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "phase"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "47e43763210cb67f93c5406965559686f1168a8cb058336f7869aeb67eed2cdb",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 770,
+          "completion_tokens": 63,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "agree"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "skip"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "486bfab196ee73aec03913bb1990ecd86b6a4f57dd6cd1e2eefede838f297b69",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 719,
+          "completion_tokens": 69,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "phase"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "agree"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "phase"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "36bb7ee4a826b991ce6e0c9e21774d347b639cbe96bc6b6512d370d661226963",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 648,
+          "completion_tokens": 64,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "topic"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "topic"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "topic"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "339d2c8954f8343d253121df37bfbc52512454e7c205b55fa26389c22d84dac6",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 657,
+          "completion_tokens": 41,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "topic"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "stance"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "skip"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "dc9fbf4ae1e134beac5e7ac3fcf3a424b366e2230cd3cb7ed03c7bac983f2959",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 667,
+          "completion_tokens": 71,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "topic"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "agree"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "stance"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f354492c14ac46d3dff685f3728d3df0665e362ef2fc7564498cca0c44d45002",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 640,
+          "completion_tokens": 65,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "agree"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "agree"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "9719773a075b2c4197496372dc86845abe7aafd04ba08bcd5e2c694c3753522a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 665,
+          "completion_tokens": 65,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "stance"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "agree"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "agree"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "4de5553940e9adfad170660198a9d78ad7dc7b3f27780c2852e684738b063efe",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 680,
+          "completion_tokens": 68,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "agree"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "agree"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "topic"
+          ]
+        ]
+      }
+    ],
+    "editor3": [
+      {
+        "input_sha256": "6d9ce23151ddd626679a65b306dae8e99fd243516134aaab31b98428299140a9",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 809,
+          "completion_tokens": 56,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "clean"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "clean"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "db2d863840d8b0a13bba7867afc3bc0185f2ba234db1363d20bf4e53c4db5feb",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 815,
+          "completion_tokens": 90,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "vague"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "discrepancy"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "invented"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "798cf4abf36c142bcfd036fa0308c0a631011530cde0fbcc3367356583c214dd",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 791,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "clean"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "clean"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "7ebc0526b22f3b635d93cab16e7a5001deb61d5eb1c1c02bb76dc4f0e942fac2",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 806,
+          "completion_tokens": 65,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "condition"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "vague"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "scope"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2eade2b7b6ffb4620b87ebedcec1dd1ebf65f56098be3cc787a1ee45f3b5f71a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 744,
+          "completion_tokens": 47,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "clean"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "clean"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cca067b694a9d9f2b56546e94bbe4858e04210ffa91fc19aa1f8622ef91de9b0",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 763,
+          "completion_tokens": 62,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "clean"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "invented"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "ec897fc50bc6e25d9f39f8c3a749bd9ccd6da05bd58b162ca80dfb7f78d7c55f",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 842,
+          "completion_tokens": 48,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "clean"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "clean"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "7163beaa048eba2cd224e0e29a5e8e2e0bb2635a3cb4ee93abc8fa0c9b5fc176",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 820,
+          "completion_tokens": 80,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "invented"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "discrepancy"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "vague"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "899771824e2ccd8dd16cce89c27e44741ab66daa7bc72ea9df3ce8673864981d",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 761,
+          "completion_tokens": 66,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "stance"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "clean"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "vague"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "0cb5923c61db3029b0d9d519ecf674db45dca9e1b5ef4c0dde55096426888603",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 789,
+          "completion_tokens": 41,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "clean"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "clean"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1d651d90164da103741687ef8d9b0f83ff7fc7ab08a59b2e167ec2db0e7f93eb",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 879,
+          "completion_tokens": 80,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "invented"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "vague"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "invented"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1cbe9fa908033e291f9a8f7d5b1890f40d1cf199850182b828c21cb774164cae",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 80,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "vague"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "vague"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "discrepancy"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f2564f0ae956428d165c6ce6b4a2f835abb7800113415631e05e77484eac3041",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 647,
+          "completion_tokens": 63,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "clean"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "clean"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1864613e12ed78e0c5a193d6fb9cfcc39ef7a48531bbe597a3bab1e53f3425c6",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 652,
+          "completion_tokens": 79,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "invented"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "invented"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "discrepancy"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fa67a84cee5621329c367e865ffb15547dc0bd109978728e8514fb9a7166a20f",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 612,
+          "completion_tokens": 43,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "clean"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "clean"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "866f765daafce723091afaa89c7e0556f444d47cdd9cacf575bbd119b2d27d32",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 657,
+          "completion_tokens": 51,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "clean"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "clean"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f37ecc98501e8b074f62afd7a47f39d312358b45d77252440a9419c54c4f032a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 632,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 384
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "clean"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "clean"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "070d8d6a6a4c3fc5cbd9c54b7050646d0b9b7fdcc456f990c1ec5408f66e0156",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 590,
+          "completion_tokens": 57,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "clean"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "clean"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "b9c1858f3f75c9b42725fa47f4353fe4dc14217dbae8eb6ef220c60ad8457192",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 711,
+          "completion_tokens": 40,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "clean"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "clean"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2e0099891484ae995ec11006dd47aa3b7d9a16094cfd38b44e36ef0abbe37498",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 732,
+          "completion_tokens": 100,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "invented"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "discrepancy"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "discrepancy"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f008ed4832e61670d31b630736bff5ad3bd6bd4fd82f78bde83ef3e708380701",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 766,
+          "completion_tokens": 41,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "clean"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "clean"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "0c205dd5b6d1adec45b52519e4f5f34756781bbbd7bb5b57b150677687c08a66",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 709,
+          "completion_tokens": 72,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "vague"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "clean"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "ce6c4e05a1bc2d20047705a18800148e7a300207e37832ef8ed3ca33e5c26c82",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 727,
+          "completion_tokens": 64,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "invented"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "clean"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "clean"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "d04be28a186254cdf3fd4e9dd0c605677b62c0c516f5be4bb36376f0e5169625",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 757,
+          "completion_tokens": 51,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "clean"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "clean"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "clean"
+          ]
+        ]
+      }
+    ],
+    "anchor6-first-schema": [
+      {
+        "input_sha256": "ed14f1e2c129a0e0dd0a1ed53e5d234c2d6eb21cfbab8f4ee91835418be2f6da",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1134,
+          "completion_tokens": 126,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "invalid"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "invalid"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "invalid"
+          ],
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "invalid"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "invalid"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "392e035769fbd9086760016a0deed32aa363a90379bb0179b2118c5d4392b6ed",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1095,
+          "completion_tokens": 111,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "invalid"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "invalid"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "invalid"
+          ],
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "invalid"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "invalid"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "aba2bde054170e536c917b56f45aec6f0873527517d0bdb1427e2786f3706540",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1009,
+          "completion_tokens": 158,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "invalid"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "invalid"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "invalid"
+          ],
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "invalid"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "invalid"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "7b126d6f7d0b180bc2ee28fa7c5b59fc0f4e3b4993b182f85a70201a08a02d09",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1151,
+          "completion_tokens": 87,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "invalid"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "invalid"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "invalid"
+          ],
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "invalid"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "invalid"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "b8c8636cb0eab3338f2a1aad447cbe18f86f7b91bd117bc570ab084f0fa7932d",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1033,
+          "completion_tokens": 80,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "invalid"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "invalid"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "invalid"
+          ],
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "invalid"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "invalid"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2726c1de4702cb657e472aeb68c551b470923c7d86c8ad3d5d2283a54133abf9",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1114,
+          "completion_tokens": 93,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "invalid"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "invalid"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "invalid"
+          ],
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "invalid"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "invalid"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "06ce8e91554605e3ef202fee65bb49ba18dd07253bb8c769a2bf4670fe5ff68d",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 921,
+          "completion_tokens": 102,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "unsupported"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "no-lever"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "ok"
+          ],
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "ok"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "ok"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "caae56c57ca6d03e9d57dadb60720243c430f0519688bcbb9acd26c4f187ca83",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 883,
+          "completion_tokens": 144,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "invalid"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "invalid"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "invalid"
+          ],
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "invalid"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "invalid"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fa4d692e23c21bb615bb6fdfeaff3c778007d050e4d509ec0b118620631bf9ff",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 840,
+          "completion_tokens": 127,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "invalid"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "invalid"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "invalid"
+          ],
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "invalid"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "invalid"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "a26ed163fbd894f3e76a6a70dcef2f93a90b648a34583f3b46abf62e5fe95416",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 927,
+          "completion_tokens": 186,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "invalid"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "invalid"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "invalid"
+          ],
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "invalid"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "invalid"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "3da7c72e6811adb218efb5d7817e4f808b7a4ea473232df7cb9cfe3efa2ff164",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 953,
+          "completion_tokens": 124,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "invalid"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "invalid"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "invalid"
+          ],
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "invalid"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "invalid"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "8891490ef50c6de2fd00fd4fcbc9bf35461a5c60e33a4f8cfddb54dc84319b0e",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 975,
+          "completion_tokens": 106,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "invalid"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "invalid"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "invalid"
+          ],
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "invalid"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "invalid"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "invalid"
+          ]
+        ]
+      }
+    ],
+    "anchor3-first-schema": [
+      {
+        "input_sha256": "a5071e46234e159340c8acaa75c6c31cf15d179938022348ebe499e2c4c99c7a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 795,
+          "completion_tokens": 71,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "invalid"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "invalid"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f09fca7d343a4a7d6134208202e5e0016dd01578ab6a92d8f6a5c112e588be4a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 799,
+          "completion_tokens": 48,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "invalid"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "invalid"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "b507b4d851a818f6535edf77da62a09ba0bad0f97665280811679ccb7773d4b4",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 774,
+          "completion_tokens": 36,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "invalid"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "invalid"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cd43b2f4418d09835d3b7391bc8460cafb2f7b150b380102eef4b58dc471dd0a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 781,
+          "completion_tokens": 85,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "invalid"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "invalid"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "448c09014c8ccfd9a1cb8a6bc7514319148d1924930361ce0ac40894851e048a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 725,
+          "completion_tokens": 66,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "invalid"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "invalid"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f99c01c5c2553271e505bc541ca740233dd9768a5dda3d74f25d986cf0adbc13",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 744,
+          "completion_tokens": 59,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "invalid"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "invalid"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "46dd1aa7e3ad3c48efc2f445477e16e35bf2b9f9987f296f194d2d705922d008",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 815,
+          "completion_tokens": 49,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "invalid"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "invalid"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "747c22463834fc48bee5ba2cf3232db77a6c3bd69595026585f9b10b148d79a3",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 796,
+          "completion_tokens": 44,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "invalid"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "invalid"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "0fdfcfb82db841c99567fc39c5bba838253329794d45d2acabf2a05b72b8f007",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 735,
+          "completion_tokens": 41,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "invalid"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "invalid"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "1a4e076d1fad14d9060da2f5a02c46ae1ddc04a18ecb81b8b1c54d87e263d5f1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 54,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "invalid"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "invalid"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "14758c756c8bd989b05a889acad3d89d18981d433ae81ee81609736703f538d2",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 842,
+          "completion_tokens": 49,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "invalid"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "invalid"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "3072508b879357d1b7697bcf4deb1062e4c249674e763277540a137155b7dc9b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 732,
+          "completion_tokens": 61,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "invalid"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "invalid"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "36f77e48e152ece928cdb89d1fc62716384465f266d695ebfb6bd1afdf56f534",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 687,
+          "completion_tokens": 49,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "vague"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "no-lever"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "9e4ae0680f21ef61e386257f00b743ee671da9697b03b393a927d65e231bb8a3",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 694,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "invalid"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "invalid"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "d9d39f5d03f9bdcd97310133c501a01a821eb31fca192abedab331f5a668d4a6",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 652,
+          "completion_tokens": 74,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "invalid"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "invalid"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "5c32a8f514893bbc3ef51857e4b4364a2b3f88ad84c99f7bd6a37f8e20550a09",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 691,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "invalid"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "invalid"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2c23cc075a34cc49f5777ec6baa9f3c4d16aaf7bdcdef12f8b122bbe231e942f",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 672,
+          "completion_tokens": 62,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "invalid"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "invalid"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "3580a188dc1e673ac96b3f4ba7b69d29f2882dc89a18313a45cf71b3a4164b2c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 628,
+          "completion_tokens": 53,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "invalid"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "invalid"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f3e40914e4e060ae3e62d62db480ad010ddb4bebd579c3c3d0dfbd6b37cf00f2",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 686,
+          "completion_tokens": 76,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "invalid"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "invalid"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f1036d830b30cca643405440c615efd70003cc53757a1e67c3286f9fb8688df9",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 701,
+          "completion_tokens": 86,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "invalid"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "invalid"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "794ec3d4c9c7ea3a2f54fcecc9bd32dd9a5bb5b0021c512617497ec3ab57b524",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 728,
+          "completion_tokens": 66,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "invalid"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "invalid"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "bf6d4be6bea276cd52745a4f52e9b21eebbae806d50c5576b9a5ab80ec73bc39",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 685,
+          "completion_tokens": 44,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "invalid"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "invalid"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6812406501f5d0e9b9d259c15d3a39afe6598831ae0079e4a770bb85ac08d76c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 708,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "invalid"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "invalid"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "invalid"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "d587405229d3eefcd43c12176d84e70e7779dfd19a8fce1ceb6ddee643b6ee6f",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 727,
+          "completion_tokens": 52,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "invalid"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "invalid"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "invalid"
+          ]
+        ]
+      }
+    ],
+    "anchor6": [
+      {
+        "input_sha256": "69e6b23b069214bbb781d9e9e3247605d3b1f9bc091cf63d8e33b31ac861c5ed",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1132,
+          "completion_tokens": 124,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "ok"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "ok"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "ok"
+          ],
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "no-appraisal"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "no-appraisal"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "db64069854cb3004e2612c72455247201837a110833d3df58d648fda1eca3ea9",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1093,
+          "completion_tokens": 138,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "no-appraisal"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "no-appraisal"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "no-appraisal"
+          ],
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "no-lever"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "ok"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "d581496a200710005143b6705ad1041523df10227231be270ea204d46526eb57",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 149,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "no-appraisal"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "no-appraisal"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "ok"
+          ],
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "ok"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "ok"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "52c19221753c618499235102c7b05a061ff4324e244092b1cb62a9557654e0f6",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1149,
+          "completion_tokens": 133,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "ok"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "ok"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "no-appraisal"
+          ],
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "no-appraisal"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "ok"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "63464c7cffc3d986688536b2a80ef20b14ee585d63bcfe077d65cecfb4cf3a2a",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1031,
+          "completion_tokens": 89,
+          "prompt_cache_hit_tokens": 0
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "ok"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "ok"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "ok"
+          ],
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "no-appraisal"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "no-appraisal"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "802ab6612e0a221da579637cae42663b1f29b3128753a3b112fefb203dae6cff",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 1112,
+          "completion_tokens": 98,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "no-appraisal"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "no-appraisal"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "no-appraisal"
+          ],
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "no-appraisal"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "no-appraisal"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2e7cdc1de9badd1a388833e803de718f116ea0beb9c5fe32295308945e243543",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 919,
+          "completion_tokens": 101,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "ok"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "ok"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "ok"
+          ],
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "ok"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "ok"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "ef8fa113b84790bc0848560d83ec212fadf5b96986910b8124dcc308203ba1f9",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 881,
+          "completion_tokens": 79,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "ok"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "ok"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "ok"
+          ],
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "ok"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "ok"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "657044c5ae434659d73c88039fb07eb02bc58b022fb919ca591b0be26004e25b",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 838,
+          "completion_tokens": 127,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "ok"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "ok"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "no-lever"
+          ],
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "ok"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "ok"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "no-lever"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "83cdb8683b1aab91a95598088f3347324db8c3241d5b385305bd961d446eab1c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 925,
+          "completion_tokens": 181,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "ok"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "ok"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "ok"
+          ],
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "ok"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "no-appraisal"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "e4ff2762480df4da976048a00d7275955651c198278b9c113086323d45be0dad",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 951,
+          "completion_tokens": 125,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "ok"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "ok"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "no-appraisal"
+          ],
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "no-appraisal"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "ok"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "2df0f47b8f18fa7aa376c2aecc8741f173b0ebfa1197c701662d6e16f49d3d7d",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 973,
+          "completion_tokens": 99,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "no-appraisal"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "no-appraisal"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "no-appraisal"
+          ],
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "no-appraisal"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "no-appraisal"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "no-appraisal"
+          ]
+        ]
+      }
+    ],
+    "anchor3": [
+      {
+        "input_sha256": "3af03d4aec397d28144d337123bddd29bca406406e90ed3776bc9f48bb2335fb",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 793,
+          "completion_tokens": 60,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g3410180-red42b155b8e397-dd578ef84b",
+            "ok"
+          ],
+          [
+            "g266510-r3179e523495673-5cc0fdd497",
+            "ok"
+          ],
+          [
+            "g449960-r8bc175516d4adb-539e8c8a6c",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cdf5fab6d7be760547b6ac17ca6376b4f9cb1ae33d4a6193b972c764e4508af3",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 797,
+          "completion_tokens": 51,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "wildfrost-r3547e543082833-12a3b6ca86",
+            "ok"
+          ],
+          [
+            "g2181610-rdab73cef8a6407-0c8f711ae5",
+            "no-appraisal"
+          ],
+          [
+            "g2738490-r760fec1b75ec7d-780a761acc",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "58d063666b26a275e04ad2f1148ba7499a58f88d321c04b799e957500f317e2c",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 772,
+          "completion_tokens": 36,
+          "prompt_cache_hit_tokens": 638
+        },
+        "judgments": [
+          [
+            "g3166810-r8bd1fcd87ee41f-365118eed2",
+            "no-appraisal"
+          ],
+          [
+            "g769560-re9a379e8f4c386-e9a379e8f4",
+            "no-appraisal"
+          ],
+          [
+            "g2656490-rb08404fac71436-f5f03d2a94",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "87c7019fae905f04b685fd822a42f4cf51190d90d45dab8f9bd8f1ce5a458e32",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 779,
+          "completion_tokens": 75,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "tavern-rc92760c5eb95fe-db99bede63",
+            "no-lever"
+          ],
+          [
+            "g823910-r6534f6602de157-2689571e02",
+            "ok"
+          ],
+          [
+            "g2026820-r528bbee53a64c9-f6f58fa86b",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "9cde2e9256da03e7ce75d538bde77e75c0f434935a17de8dcff677cb5884ff16",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 723,
+          "completion_tokens": 71,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g1494560-r350cb7b77ff1a3-061b95de4b",
+            "no-appraisal"
+          ],
+          [
+            "g456670-r88803c75a8ab09-31bb2dc5a3",
+            "no-appraisal"
+          ],
+          [
+            "g536040-r26addafce058c5-60c1b5cb0a",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "f262ea51791dafa4cc21b48324bb3d43da0b29af51fe6875ed9df8530f79f175",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 742,
+          "completion_tokens": 71,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g823910-r51fb9a5882eba2-8f6a5f40c4",
+            "ok"
+          ],
+          [
+            "train2-r3c98f75d122fba-d16c6a6528",
+            "ok"
+          ],
+          [
+            "dice-rf47ba3073c3208-c9c8d9c56a",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "3a3af7122a13a9687558bcc0f18fead4b16aefaa165fa24461e3b98d3e249697",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 813,
+          "completion_tokens": 68,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g3330210-r0a981a2f512edd-0a981a2f51",
+            "ok"
+          ],
+          [
+            "g1108370-rb0c962f5a3351c-b0c962f5a3",
+            "ok"
+          ],
+          [
+            "dice-r9fcf77dd339ea1-2be2b7840e",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "c0e281634071acb031545222cde038e1dadcc083f29707b15fa6ef04d50c7d6d",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 794,
+          "completion_tokens": 44,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "obelisk-redc246b43d117c-e6e8673fb7",
+            "no-appraisal"
+          ],
+          [
+            "g449960-r11985efdd75d95-9c3a01efa5",
+            "no-appraisal"
+          ],
+          [
+            "g1146230-re52b3a2b9369a9-ffd3f53c53",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "fbc2ed52af4a787235082c565ebb77422dafd77145d42680d9a73e36e8cc4af3",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 733,
+          "completion_tokens": 41,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g2118810-r63ce3c3d25159d-f162f7590c",
+            "ok"
+          ],
+          [
+            "dice-r062da9cd618e9f-062da9cd61",
+            "ok"
+          ],
+          [
+            "g456670-rc033a881e0c4ee-78457c331f",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "9e2e505c367939e325e530f6e1580213c3046e8fc8a93389b7ef3d754af4118e",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 756,
+          "completion_tokens": 54,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3100370-r6eec7abe91399f-ba25747196",
+            "no-appraisal"
+          ],
+          [
+            "spire-r1846e616ea3645-a77fd74b00",
+            "no-appraisal"
+          ],
+          [
+            "spire-ra846dea46e0693-a846dea46e",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "a9f9c38f55ee9b7bd26ea7c33b3a557e8af448ff57e70d4def75f17ba95f87c7",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 840,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 640
+        },
+        "judgments": [
+          [
+            "g2752720-rd8b3c01fd37928-aa4aa1202b",
+            "ok"
+          ],
+          [
+            "griftlands-r5ab63e2885c257-2370ccfc45",
+            "ok"
+          ],
+          [
+            "g3265700-r72f86681e51e25-6c718bcd60",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "b040c71ea674f59af93db88c2312843f436010aeea40da906aabc362ff694af8",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 730,
+          "completion_tokens": 50,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "sushi-r36a8f6451dcbb9-0a7dd14a40",
+            "ok"
+          ],
+          [
+            "g2289750-r5d0fd0be930c91-152d1bdea1",
+            "ok"
+          ],
+          [
+            "g266510-r3bb94276f80870-c05f821587",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "cd6ce54969d7fd6aa185fa816fe17c798446ecdb3aaabc4de4cdeab2b0876ec1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 685,
+          "completion_tokens": 45,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "train2-n33efc4a29e2f32-d808e50689",
+            "ok"
+          ],
+          [
+            "g1716940-n03728fdcbb6a4a-d95d551ae4",
+            "ok"
+          ],
+          [
+            "g2842800-nde745a7adc3885-77e76419d7",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "02f75397adc4279d96093d3f48f8faba86716576709c494ca42759b72e373285",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 692,
+          "completion_tokens": 52,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1958340-nd015130b1a04a7-9b716c4979",
+            "ok"
+          ],
+          [
+            "g919370-nac632ecb922409-d4ad2eb055",
+            "ok"
+          ],
+          [
+            "g1389360-n4a7215549aa3a0-4a575df8dd",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "ef2c58f2ccef69099969cbf9af4b0cded2dc111c7c590b0a87a84a67347764c4",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 650,
+          "completion_tokens": 74,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3332600-na889411e2e777f-e703ed8260",
+            "no-lever"
+          ],
+          [
+            "g463980-na83e05fc70f334-39e25bd084",
+            "ok"
+          ],
+          [
+            "g3410180-nf7953f9d1982ce-7200db4959",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "650b0ee8a6cd2593b26bf006f0e427a7ae391a3fab0402d3a49da2f7ec0627d8",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 689,
+          "completion_tokens": 44,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4075620-n44763667fb61cd-56b6c3ac0d",
+            "ok"
+          ],
+          [
+            "g1163740-n38b8f1a408b7ab-cc9f3c1585",
+            "ok"
+          ],
+          [
+            "g1709900-n3339a5d2230a16-f32bf14b01",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "21e404daa118866b83e511b8513aaf5ec9f1a29af2ceb2dc500417b23f4c6fbb",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 670,
+          "completion_tokens": 62,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3548520-n204620b96c257b-64835e03f9",
+            "ok"
+          ],
+          [
+            "g2655590-n48c2fb2b429632-f193b2f417",
+            "ok"
+          ],
+          [
+            "griftlands-n82438cd6b8a3b7-7e7164e494",
+            "no-lever"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "80af9d47c664abe086032a5c27037254c12f09f9f2cfc45290f588bc90383f20",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 626,
+          "completion_tokens": 53,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g2870340-n276a3c876381b4-0b162fc399",
+            "ok"
+          ],
+          [
+            "g3141720-n786bdac7855c61-5d916781b3",
+            "ok"
+          ],
+          [
+            "vault-nb5863d235481f8-808f567823",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "606dad5f356f44f2f5378587ec88e75f8af10aff320a28c4917e26c39f87b325",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 684,
+          "completion_tokens": 91,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3144340-d9d6c58b25df13d-ab8866c2b8",
+            "ok"
+          ],
+          [
+            "shogun-daaa0e345595c48-47ce66690e",
+            "ok"
+          ],
+          [
+            "g2638050-d155bbaa2687862-df3c305196",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "6be628e9db90e8bf614869c2abe96bfb6e8215b0a6cc5674ee93120fdd5089b0",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 699,
+          "completion_tokens": 98,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g4660470-d75afa422145368-c84c69b6d6",
+            "ok"
+          ],
+          [
+            "g2026820-df9828288250c33-f982828825",
+            "no-lever"
+          ],
+          [
+            "g2026820-d0f371734f6888e-0f371734f6",
+            "no-lever"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "0bfef03674ba1519d8da778dc2b5363ec2590ce6786159b6ef77763a0de2d003",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 726,
+          "completion_tokens": 66,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "g3656720-d6fe93a5f89205b-6fe93a5f89",
+            "ok"
+          ],
+          [
+            "g2105840-def7397f0e3da3d-d1ba2fc1c6",
+            "ok"
+          ],
+          [
+            "g3144340-dbe3023dc90bb3c-e00ffe3744",
+            "no-appraisal"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "ce713f5d12c23d354ab47a53a6b3b5ec4c3a61e4b471adb7c4e7016291dc0bf4",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 683,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g3656720-df5fefea9404672-f5fefea940",
+            "no-appraisal"
+          ],
+          [
+            "g3795960-dc2f042928d184c-c2f042928d",
+            "no-appraisal"
+          ],
+          [
+            "g2878030-d60fead8728caa6-d41d8aa7e2",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "94a025c410b9e1372f88f7ef2e5ec9eb016fb5f878e579980cca724da5a0b7ba",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 706,
+          "completion_tokens": 66,
+          "prompt_cache_hit_tokens": 512
+        },
+        "judgments": [
+          [
+            "backpack-dc8b732483edc4a-c8b732483e",
+            "no-appraisal"
+          ],
+          [
+            "g2954010-de40d8d24c45cdd-60780cfa85",
+            "ok"
+          ],
+          [
+            "g2638050-d1901d5d9c5f92a-ee0affe9dc",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "input_sha256": "51e9e31326b091c8b770560392c694dff397ea90f01e4a4314191112afe0bad1",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 725,
+          "completion_tokens": 52,
+          "prompt_cache_hit_tokens": 256
+        },
+        "judgments": [
+          [
+            "g1575810-dcc742a66f88331-46477b1759",
+            "no-appraisal"
+          ],
+          [
+            "g3144340-d55af6e6cc50676-76442e854a",
+            "ok"
+          ],
+          [
+            "g2638050-d7d655c933b631e-7afac82c8a",
+            "no-appraisal"
+          ]
+        ]
+      }
+    ]
+  },
+  "scores": {
+    "index": {
+      "batch": 6,
+      "requests": 12,
+      "items": 72,
+      "labels": {
+        "skip": 42,
+        "agree": 9,
+        "stance": 2,
+        "topic": 2,
+        "invalid": 17
+      },
+      "by_original_decision": {
+        "pass_other": 25,
+        "hold_other": 21,
+        "pass_positive": 5,
+        "hold_positive": 4,
+        "pass_unresolved": 9,
+        "hold_unresolved": 8
+      },
+      "off_peak_cny": 0.010233
+    },
+    "editor": {
+      "batch": 6,
+      "requests": 12,
+      "items": 72,
+      "labels": {
+        "clean": 65,
+        "discrepancy": 6,
+        "stance": 1
+      },
+      "by_original_decision": {
+        "pass_positive": 36,
+        "hold_positive": 29,
+        "pass_other": 3,
+        "hold_other": 4
+      },
+      "off_peak_cny": 0.01888
+    },
+    "index-role": {
+      "batch": 6,
+      "requests": 12,
+      "items": 72,
+      "labels": {
+        "agree": 22,
+        "no-cue": 8,
+        "topic": 19,
+        "stance": 4,
+        "invalid": 14,
+        "phase": 3,
+        "operator": 2
+      },
+      "by_original_decision": {
+        "pass_positive": 16,
+        "pass_other": 15,
+        "hold_other": 21,
+        "pass_unresolved": 8,
+        "hold_unresolved": 6,
+        "hold_positive": 6
+      },
+      "off_peak_cny": 0.015788
+    },
+    "editor-hard": {
+      "batch": 6,
+      "requests": 12,
+      "items": 72,
+      "labels": {
+        "clean": 69,
+        "hypothetical": 1,
+        "vague": 1,
+        "scope": 1
+      },
+      "by_original_decision": {
+        "pass_positive": 39,
+        "hold_positive": 30,
+        "hold_other": 3
+      },
+      "off_peak_cny": 0.012545
+    },
+    "index-role-low": {
+      "batch": 3,
+      "requests": 24,
+      "items": 72,
+      "labels": {
+        "agree": 29,
+        "topic": 24,
+        "no-cue": 1,
+        "truncated": 3,
+        "stance": 3,
+        "skip": 3,
+        "phase": 9
+      },
+      "by_original_decision": {
+        "pass_positive": 19,
+        "pass_other": 18,
+        "hold_other": 22,
+        "hold_unresolved": 1,
+        "pass_unresolved": 2,
+        "hold_positive": 10
+      },
+      "off_peak_cny": 0.198755
+    },
+    "editor-hard-low": {
+      "batch": 3,
+      "requests": 24,
+      "items": 72,
+      "labels": {
+        "clean": 46,
+        "invalid": 2,
+        "scope": 3,
+        "stance": 5,
+        "vague": 2,
+        "truncated": 12,
+        "invented": 2
+      },
+      "by_original_decision": {
+        "pass_positive": 27,
+        "hold_unresolved": 7,
+        "pass_other": 5,
+        "hold_positive": 19,
+        "hold_other": 7,
+        "pass_unresolved": 7
+      },
+      "off_peak_cny": 0.22909
+    },
+    "lever6": {
+      "batch": 6,
+      "requests": 12,
+      "items": 72,
+      "labels": {
+        "topic": 32,
+        "agree": 25,
+        "stance": 5,
+        "skip": 1,
+        "phase": 4,
+        "invalid": 3,
+        "operator": 2
+      },
+      "by_original_decision": {
+        "pass_other": 20,
+        "pass_positive": 18,
+        "hold_other": 24,
+        "hold_positive": 7,
+        "hold_unresolved": 2,
+        "pass_unresolved": 1
+      },
+      "off_peak_cny": 0.014362
+    },
+    "editor6": {
+      "batch": 6,
+      "requests": 12,
+      "items": 72,
+      "labels": {
+        "clean": 52,
+        "condition": 1,
+        "stance": 2,
+        "vague": 8,
+        "invented": 7,
+        "hypothetical": 1,
+        "uncertain": 1
+      },
+      "by_original_decision": {
+        "pass_positive": 30,
+        "hold_positive": 22,
+        "hold_other": 11,
+        "pass_other": 9
+      },
+      "off_peak_cny": 0.01632
+    },
+    "lever3": {
+      "batch": 3,
+      "requests": 24,
+      "items": 72,
+      "labels": {
+        "agree": 27,
+        "topic": 25,
+        "skip": 4,
+        "stance": 6,
+        "phase": 6,
+        "invalid": 2,
+        "operator": 2
+      },
+      "by_original_decision": {
+        "pass_positive": 19,
+        "hold_other": 24,
+        "pass_other": 19,
+        "hold_positive": 8,
+        "hold_unresolved": 1,
+        "pass_unresolved": 1
+      },
+      "off_peak_cny": 0.012304
+    },
+    "editor3": {
+      "batch": 3,
+      "requests": 24,
+      "items": 72,
+      "labels": {
+        "clean": 46,
+        "vague": 8,
+        "discrepancy": 6,
+        "invented": 9,
+        "condition": 1,
+        "scope": 1,
+        "stance": 1
+      },
+      "by_original_decision": {
+        "pass_positive": 23,
+        "pass_other": 16,
+        "hold_other": 10,
+        "hold_positive": 23
+      },
+      "off_peak_cny": 0.014378
+    },
+    "anchor6-first-schema": {
+      "batch": 6,
+      "requests": 12,
+      "items": 72,
+      "labels": {
+        "invalid": 66,
+        "unsupported": 1,
+        "no-lever": 1,
+        "ok": 4
+      },
+      "by_original_decision": {
+        "pass_unresolved": 36,
+        "hold_unresolved": 30,
+        "pass_other": 2,
+        "hold_positive": 3,
+        "pass_positive": 1
+      },
+      "off_peak_cny": 0.015553
+    },
+    "anchor3-first-schema": {
+      "batch": 3,
+      "requests": 24,
+      "items": 72,
+      "labels": {
+        "invalid": 69,
+        "vague": 1,
+        "no-lever": 1,
+        "ok": 1
+      },
+      "by_original_decision": {
+        "pass_unresolved": 37,
+        "hold_unresolved": 32,
+        "pass_other": 2,
+        "hold_positive": 1
+      },
+      "off_peak_cny": 0.01353
+    },
+    "anchor6": {
+      "batch": 6,
+      "requests": 12,
+      "items": 72,
+      "labels": {
+        "ok": 41,
+        "no-appraisal": 28,
+        "no-lever": 3
+      },
+      "by_original_decision": {
+        "pass_positive": 23,
+        "pass_other": 16,
+        "hold_other": 15,
+        "hold_positive": 18
+      },
+      "off_peak_cny": 0.016027
+    },
+    "anchor3": {
+      "batch": 3,
+      "requests": 24,
+      "items": 72,
+      "labels": {
+        "ok": 47,
+        "no-appraisal": 20,
+        "no-lever": 5
+      },
+      "by_original_decision": {
+        "pass_positive": 25,
+        "hold_other": 11,
+        "pass_other": 14,
+        "hold_positive": 22
+      },
+      "off_peak_cny": 0.01366
+    }
+  }
+}

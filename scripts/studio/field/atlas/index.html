@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; style-src 'sha256-__STYLE_HASH__'; script-src 'sha256-__SCRIPT_HASH__'; img-src data:">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:image/svg+xml;base64,__LOGO__">
+  <title>FunAtlas · Evidence explorer</title>
+  <style>__STYLE__</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the data</a>
+<header>
+  <div class="wrap mast">
+    <div class="brand"><img alt="" width="54" height="54" src="data:image/svg+xml;base64,__LOGO__">FunAtlas</div>
+    <nav aria-label="Explorer">
+      <button type="button" data-page="coverage" aria-current="page">Coverage</button>
+      <button type="button" data-page="library">Find a game</button>
+      <button type="button" data-page="methods">How it works</button>
+    </nav>
+    <div class="stamp">Offline edition <strong>0.4</strong></div>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+  <h1 id="loading" role="status">Opening the evidence library…</h1>
+  <noscript>Enable JavaScript to read this offline file. No internet connection is needed.</noscript>
+  <div id="preview" hidden>Development preview · Partial evidence and unpublished decisions</div>
+  <section id="coverage" hidden>
+    <div class="lead">
+      <div>
+        <p class="eyebrow">The dataset &nbsp; / &nbsp; 15 Dec 2026</p>
+        <h1>Where the evidence is</h1>
+        <p id="intro" class="subtitle"></p>
+      </div>
+      <button id="explore" class="cta">Explore the records <span>→</span></button>
+    </div>
+    <div id="numbers" class="metrics"></div>
+    <div class="overview">
+      <article class="panel">
+        <div class="head">
+          <div><p class="eyebrow">01 &nbsp; / &nbsp; Coverage</p><h2>Inside each group</h2></div>
+          <label class="compact"><span class="sr">Break down titles by</span>
+          <select id="measure">
+            <option value="player">Player accounts</option>
+            <option value="recent">Players this year</option>
+            <option value="detail">Condition and response</option>
+            <option value="dev">Developer updates</option>
+            <option value="wiki">Gameplay rules</option>
+            <option value="both">Players and updates</option>
+            <option value="deep">10+ player accounts</option>
+            <option value="several">3+ player texts</option>
+            <option value="broad">10+ reviews, 3+ topics</option>
+            <option value="loop">Clear listing loop</option>
+            <option value="empty">Catalog only</option>
+          </select></label>
+        </div>
+        <div class="legend"><span id="segment"></span><span>All listed games</span></div>
+        <div id="chart"></div>
+        <p class="fine" id="chartInfo"></p>
+      </article>
+      <article class="panel feature">
+        <div class="head"><p class="eyebrow">02 &nbsp; / &nbsp; A closer look</p>
+          <div class="turns">
+            <button id="prev" aria-label="Previous comparison">←</button>
+            <span id="position"></span>
+            <button id="next" aria-label="Next comparison">→</button>
+          </div>
+        </div>
+        <div id="case" aria-live="polite"></div>
+      </article>
+    </div>
+    <section id="supplement" class="panel extra" hidden aria-labelledby="updateTitle">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Optional updates &nbsp; / &nbsp; Five groups</p>
+          <h2 id="updateTitle">Which games should we read more about?</h2>
+        </div>
+        <button type="button" class="plain" id="openUpdate" aria-expanded="false" aria-controls="addedPanel"></button>
+      </div>
+      <p id="updateIntro" class="support"></p>
+      <div id="addedPanel" hidden>
+        <div class="batches" role="group" aria-label="Review sample">
+          <button type="button" data-batch="both" aria-pressed="true">All additions</button>
+          <button type="button" data-batch="first" aria-pressed="false">Round 1 · Compare methods</button>
+          <button type="button" data-batch="second" aria-pressed="false">Round 2 · Extend coverage</button>
+        </div>
+        <p class="fine" id="extraScope"></p>
+        <div class="extra-grid">
+          <label>Game group<select id="extraGroup"><option value="">All five groups</option></select></label>
+          <label id="policyLabel">Selection<select id="extraPolicy">
+            <option value="">Either method</option>
+            <option value="gap">Closest to target</option>
+            <option value="popularity">Most popular</option>
+            <option value="overlap">Selected by both</option>
+          </select></label>
+          <label>Search additional reviews<input id="extraQuery" type="search" placeholder="Title, ID, key or words" maxlength="140" autocomplete="off"></label>
+          <button class="plain" type="button" id="clearExtra">Clear</button>
+        </div>
+        <div id="extraOutcome"></div>
+        <p id="extraStats" class="fine"></p>
+        <p id="extraFound" role="status"></p>
+        <div id="extraGames"></div>
+        <p class="fine" id="extraHash"></p>
+      </div>
+    </section>
+    <section class="panel map" aria-labelledby="mechanicTitle">
+      <div class="head">
+        <div><p class="eyebrow">03 &nbsp; / &nbsp; Mechanics</p><h2 id="mechanicTitle">Where to look for a mechanic</h2></div>
+        <label class="compact"><span class="sr">Break down mechanics by source</span>
+          <select id="mapSource">
+            <option value="players">All player accounts</option>
+            <option value="review">Steam reviews</option>
+            <option value="discussion">Public discussions</option>
+            <option value="announcement">Developer updates</option>
+            <option value="wiki">Wikipedia rules</option>
+            <option value="store">Store listings</option>
+          </select>
+        </label>
+      </div>
+      <p class="fine" id="mapInfo">Each number counts distinct games with at least one matching record. Select a number to inspect the records. A game can appear in several rows.</p>
+      <div class="mapRow mapLabels" aria-hidden="true" id="mapLabels"></div>
+      <div id="mapRows"></div>
+      <button id="mapMore" class="text" aria-expanded="false" aria-controls="mapRows"></button>
+    </section>
+    <section class="panel lower"><div>
+      <p class="eyebrow">04 &nbsp; / &nbsp; Collection</p>
+      <h2>From a source to a design question</h2>
+      <p class="support">A review describes an experience. A patch note records a change. Their dates alone cannot show why a rule changed.</p>
+      <button class="text" id="showMethod">Read the checks →</button>
+    </div><div id="raw"></div></section>
+  </section>
+
+  <section id="library" hidden>
+    <div class="lead">
+      <div><p class="eyebrow">Library &nbsp; / &nbsp; Local text search</p>
+        <h1>Find a game</h1>
+        <p class="subtitle">Search titles, AppIDs, evidence keys or words in a note. All words must match.</p></div>
+      <button id="reset" class="plain">Clear all filters</button>
+    </div>
+    <div class="filters">
+      <label>Search<input id="query" type="search" placeholder="Try “undo” or “energy cost”" maxlength="140" autocomplete="off" spellcheck="false"></label>
+      <label>Game group<select id="group"><option value="">All groups</option></select></label>
+      <label>Coverage<select id="depth">
+        <option value="">All games</option><option value="noted">With a source note</option>
+        <option value="player">With player accounts</option><option value="dev">With updates</option>
+        <option value="both">Players and updates</option><option value="wiki">With rules</option>
+        <option value="deep">10+ player accounts</option><option value="views">All paired accounts</option>
+        <option value="agreed">Pairing supported twice</option><option value="disputed">Pairing disputed</option>
+        <option value="several">3+ player texts</option><option value="broad">10+ reviews, 3+ topics</option>
+        <option value="timeline">Review and change link</option><option value="loop">Clear listing loop</option>
+        <option value="empty">Catalog only</option>
+        <optgroup id="languageFilters" label="Review languages in the snapshot"></optgroup>
+      </select></label>
+      <label>Source<select id="source"><option value="">All sources</option>
+        <option value="players">All player accounts</option><option value="review">Steam review</option><option value="discussion">Discussion</option>
+        <option value="announcement">Developer update</option><option value="wiki">Wikipedia</option>
+        <option value="store">Store listing</option>
+        <option value="detail">Player condition and response</option>
+        <optgroup label="Steam review language">
+          <option value="lang-english">English reviews</option>
+          <option value="lang-schinese">Simplified Chinese reviews</option>
+        </optgroup>
+        <optgroup id="voteFilters" label="Steam vote and reaction"></optgroup>
+        <optgroup id="fieldFilters" label="This collection round"></optgroup>
+        <optgroup id="sampleFilters" label="Fieldwork sample"></optgroup></select></label>
+      <label>Mechanic<select id="topic"><option value="">All mechanics</option></select></label>
+      <label>Source year<select id="year"><option value="">All dates</option></select></label>
+    </div>
+    <p class="fine" id="dates" hidden></p>
+    <div class="split">
+      <section id="games" class="panel">
+        <div class="listhead"><strong id="found" role="status"></strong>
+          <select aria-label="Sort games" id="sort">
+            <option value="relevance">Best match</option>
+            <option value="quantity">Most records</option>
+            <option value="recent">Newest source</option>
+            <option value="title">A to Z</option>
+          </select></div>
+        <div id="list"></div>
+        <button id="more" class="plain">Show more games</button>
+      </section>
+      <section id="detail" class="panel" aria-label="Selected game" tabindex="-1"></section>
+    </div>
+  </section>
+
+  <section id="methods" hidden>
+    <div class="lead">
+      <div><p class="eyebrow">Methods &nbsp; / &nbsp; Read the evidence</p>
+        <h1>How a note gets in</h1>
+        <p class="subtitle">A player can love a game and still dislike its hint system. The two judgments stay separate.</p></div>
+    </div>
+    <section class="panel lower differences" aria-labelledby="votesHeading">
+      <div>
+        <p class="eyebrow">Inside Steam reviews</p>
+        <h2 id="votesHeading">What would a thumbs-up hide?</h2>
+        <p id="differences"></p>
+        <button id="timer" class="text" type="button" hidden>See a timer complaint in a recommended game →</button>
+      </div>
+      <div>
+        <table class="matrix" aria-label="Steam recommendation by reaction to a mechanic">
+          <thead><tr><th scope="col">Game</th><th scope="col">Liked rule</th><th scope="col">Disliked rule</th></tr></thead>
+          <tbody id="voteMatrix"></tbody>
+        </table>
+        <p class="fine">Select a count to explore. Only reviews with a clear positive or negative reaction to one mechanic appear here. Sampling affects the counts.</p>
+      </div>
+    </section>
+    <section class="panel lower differences" aria-labelledby="languageHeading">
+      <div>
+        <p class="eyebrow">Review languages</p>
+        <h2 id="languageHeading">What does a second language add?</h2>
+        <p>These groups count games with retained Steam reviews in this snapshot. Selecting a group opens the matching records, paraphrased in English. A missing language here may be present on Steam.</p>
+      </div>
+      <div id="languages"></div>
+    </section>
+    <section class="panel lower differences" aria-labelledby="flowHeading" id="flow" hidden>
+      <div>
+        <p class="eyebrow">Screening &nbsp; / &nbsp; Current fieldwork</p>
+        <h2 id="flowHeading">Where did the passages go?</h2>
+        <p>A review can mention several rules. We select short passages, then check what each one supports. Follow a group from sampling to the notes you can read.</p>
+        <div class="scenarios">
+          <label>Discovery group<select id="flowGroup"><option value="all">All six groups</option></select></label>
+          <label>Source<select id="flowSource"></select></label>
+        </div>
+        <p id="flowScope" aria-live="polite"></p>
+        <button class="text" id="flowOpen" type="button">Read the retained notes →</button>
+        <p class="fine" id="flowCost"></p>
+        <details>
+          <summary>How to read these counts</summary>
+          <p class="fine">Each bar shows passages remaining from the original sample. Removed counts losses since the previous row. An aligned excerpt still needs a separate meaning check. Records with eligible fields can fail duplicate, privacy or consistency checks before admission. Two further checks precede an individual review by Flash. Separate assessments can withhold more records. A surviving record can still be wrong.</p>
+          <p class="fine">The estimate includes checks on unpublished passages and links. Requests shared across groups appear only in the combined total. Older snapshots, Wikipedia and catalog studies are separate.</p>
+        </details>
+      </div>
+      <table id="flowTable" aria-label="Candidate passages by screening step">
+        <thead><tr><th scope="col">Step</th><th scope="col">Kept</th><th scope="col">Removed</th></tr></thead>
+        <tbody id="flowRows"></tbody>
+      </table>
+    </section>
+    <section class="panel lower differences" aria-labelledby="budgetHeading" id="budget" hidden>
+      <div>
+        <p class="eyebrow">Fieldwork &nbsp; / &nbsp; Flash costs</p>
+        <h2 id="budgetHeading">What did more sampling add?</h2>
+        <p id="extra"></p>
+        <p class="fine" id="bill"></p>
+        <details>
+          <summary>What is included?</summary>
+          <p class="fine" id="attribution"></p>
+          <p class="fine">Estimated from recorded tokens, cache hits and request times. Costs include rejected passages and incomplete replies. Catalog checks, older editions, Wikipedia, experiments, design conversations and playtests are separate. Actual provider charges may differ.</p>
+        </details>
+      </div>
+      <div>
+        <div class="sample-row sample-head" aria-hidden="true"><span>Sample</span><span>Notes</span><span>CNY</span></div>
+        <div id="samples"></div>
+        <p class="fine">Select a row to read its notes. Each cost covers requests assigned directly to that sample. Games and sampling depths differ.</p>
+      </div>
+    </section>
+    <section class="panel lower differences" aria-labelledby="strategyHeading" id="strategies" hidden>
+      <div>
+        <p class="eyebrow">Second pass &nbsp; / &nbsp; Deckbuilders</p>
+        <h2 id="strategyHeading">Which games would you read next?</h2>
+        <p>Try five ways to spend a limited reading budget. Each takes a whole game’s extra passages only if they fit. Switch goals to see what gets left out.</p>
+        <div class="scenarios">
+          <label>Passage limit<select id="cap">
+            <option value="1000">1,000</option>
+            <option value="5000">5,000</option>
+            <option value="10000" selected>10,000</option>
+            <option value="25000">25,000</option>
+          </select></label>
+          <label>Count gains in<select id="gain">
+            <option value="newly_qualified">Deep coverage</option>
+            <option value="newly_qualified_clear">Depth in clear matches</option>
+            <option value="first_review">First review for a game</option>
+            <option value="new_game_topics">Game and topic pairs</option>
+            <option value="retained_review_notes">Player notes</option>
+          </select></label>
+        </div>
+        <p id="goalMeaning" class="fine"></p>
+        <details>
+          <summary>How are games ranked?</summary>
+          <p class="fine">Popularity uses Steam review count. Listing match favors games with clear evidence of both loops, then popularity. First-pass yield favors more retained review documents per candidate. Coverage gap puts games closest to the depth threshold first. Shuffle averages 100 orders.</p>
+        </details>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="sample-row sample-head"><span>Order</span><span>Gain</span><span>CNY</span></div>
+        <div id="orders"></div>
+        <p class="fine" id="orderSpread"></p>
+        <p class="fine">The bars share a scale within each view. This replay uses archived outcomes and direct costs only. Changing the controls makes no paid requests.</p>
+      </div>
+    </section>
+    <div class="guide">
+      <section class="panel"><h2>Follow the data</h2><div id="steps"></div></section>
+      <section class="panel"><h2>Test the assumptions</h2><div id="checks"></div></section>
+    </div>
+    <section class="panel lower">
+      <div><p class="eyebrow">For game-making agents</p><h2>Challenge a recommendation</h2></div>
+      <div><p>Choose a record and open its source details to copy the evidence key. In a connected agent, pin it in <code>consult_design</code>. Describe the actual rule, ask where the comparison breaks, then report a build observation that could change the answer.</p>
+      <button id="try" class="text">Find a player account →</button></div>
+    </section>
+  </section>
+  <footer>
+    <p>FunAtlas · Evidence explorer<br>All search runs in this file. Source links open external sites only when selected.</p>
+    <details><summary>Data revision &amp; credits</summary>
+      <p id="revision"></p>
+      <p>The snapshot includes English paraphrases of public information. Each account has a specific source and limitations. Raw player text and personal identifiers are excluded.</p>
+      <p>Wikipedia-derived rules credit each article’s contributors and link to the original revision. FunAtlas selected, normalized and paraphrased the material under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Other sources retain their own terms.</p>
+    </details>
+  </footer>
+</main>
+<script type="application/octet-stream" id="payload">__DATA__</script>
+<script type="module">__SCRIPT__</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "question_file": "collection.tsv",
+  "sha256": "4a06adaf8f63070317741908534c65fa31601a3bc4f7946dbfe62b118da89a5d",
+  "frozen_at": "2026-12-15T22:02:31.267068+00:00",
+  "dataset": "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+  "retrieval_lock": "4594ee8626205af81094536c16be1f9264fa14d481c3efc205661bc64761fd48",
+  "selector_sha256": "e0685d2491dd369a92b1323c68ffbd7af4f1b857ac4f8e6418f9b68bd91ebed8",
+  "order": "funatlas-v04-fresh-questions-2/",
+  "unique_titles": 72,
+  "contexts": 30,
+  "groups": {
+    "deckbuilder": 12,
+    "puzzle": 12,
+    "management": 12,
+    "idle": 12,
+    "arcade": 12,
+    "tabletop": 12
+  },
+  "channels": {
+    "wiki": 10,
+    "announcement": 12,
+    "discussion": 2,
+    "review": 48
+  }
+}

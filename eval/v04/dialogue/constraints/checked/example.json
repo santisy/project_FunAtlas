@@ -1,0 +1,140 @@
+{
+  "edition": "14115e001b167b2265ca7947e9b629feb273b175caafddb4eb2117ffaa135ad7",
+  "brief": "In my tabletop game a turn lasts 30 seconds. A forced dice animation locks input for five.",
+  "turns": [
+    {
+      "question": "Should those five seconds count against the turn? What does the pinned player account tell us?",
+      "answer": "Yes, count the five seconds against the turn, but only if the lock is unavoidable. The pinned Catan Universe review is one player's frustration while their limited time drained during a roll lockout; it cannot show frequency or cause. So treat it as a lead, not proof. The cheaper test is whether the lock is skippable, not whether it is shorter.",
+      "revision": null,
+      "experiment": {
+        "change": "Compare clock-paused-during-lock against skippable-lock, one change each, same turn length.",
+        "observe": "Share of turns where the player skips, and post-turn frustration ratings, over all turns including those with no lock.",
+        "reconsider": "If pausing the clock alone removes complaints, drop the skip option and keep the pause."
+      },
+      "grounding": "cited",
+      "cited": [
+        "g544730-r0abaf730568148-8f4bb32d19"
+      ],
+      "provider_stages": [
+        "understand",
+        "answer"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "ccc5e409034c2f466964dd2b8b9bd389f64863288eeebbae7563e5f7156e7eba",
+          "prompt_tokens": 785,
+          "completion_tokens": 117,
+          "cache_hits": 640,
+          "ms": 755.435
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "976bfe4b385639aeb83457d9bec4f8f20f915f577e5ba737c7746a898b3eb9e6",
+          "prompt_tokens": 2239,
+          "completion_tokens": 405,
+          "cache_hits": 2048,
+          "ms": 2664.723
+        }
+      ],
+      "status": "proposal",
+      "mechanism": {
+        "rule": "Make the dice animation skippable by input, and stop the turn clock during the lock.",
+        "behavior": "A player facing a 30-second turn can choose to skip the animation or let it play.",
+        "experience": "Skipping may feel like control; letting it play may feel like pacing.",
+        "alternative": "Players may dislike the lock because it removes agency, not because it costs time."
+      },
+      "contrast": {
+        "assumption": "The lock's cost is the lost seconds, not the lost control.",
+        "hold_fixed": "Same 30-second turn, same five-second animation, same dice outcomes.",
+        "prediction": "If time loss drives frustration, pausing the clock during the lock reduces complaints even when the animation still plays.",
+        "rival_prediction": "If lost agency drives frustration, only a skippable animation reduces complaints; pausing the clock changes nothing."
+      }
+    },
+    {
+      "question": "The online match must keep a fixed 30-second deadline. What could I change and test instead?",
+      "answer": "Keep the 30-second deadline and the five-second lock fixed. Vary only how the lock is presented: show a visible countdown and a clear 'rolling' state, or leave the animation unlabelled. Usable time stays 25 seconds in both arms; the display cannot change the budget.",
+      "revision": "The prior suggestion's focus on skippability holds, but the lock is now fixed, so that lever is closed. The remaining free variable is perception of the same forced event, not its length or timing.",
+      "experiment": {
+        "change": "Compare labelled versus unlabelled lock across matched online matches.",
+        "observe": "Rate of turn abandons and repeated inputs per lock opportunity, with eligible denominator of locks shown.",
+        "reconsider": "If labelled and unlabelled arms show the same abandon rate, the perception lever is not the cause."
+      },
+      "grounding": "cited",
+      "cited": [
+        "g518060-r89c0d424cf602d-1402dcbd36",
+        "g1128810-raab291486ca6dd-6acaed1b5d"
+      ],
+      "provider_stages": [
+        "understand",
+        "answer",
+        "feasibility"
+      ],
+      "receipts": [
+        {
+          "stage": "understand",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "e4eb3560fb41ac4da3fb94262d815f8fe037ece557965f3b08bc408a3376f4d9",
+          "prompt_tokens": 934,
+          "completion_tokens": 128,
+          "cache_hits": 640,
+          "ms": 755.729
+        },
+        {
+          "stage": "answer",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "8da292827c85bccd4db7111a3b390d957883f9796531b36339a419af8b6072fb",
+          "prompt_tokens": 2307,
+          "completion_tokens": 436,
+          "cache_hits": 640,
+          "ms": 2733.819
+        },
+        {
+          "stage": "feasibility",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "input_sha256": "24f0562ee6afcd221876063918d46b19d58cb5c88892a9bacc9ea42359bf9720",
+          "prompt_tokens": 704,
+          "completion_tokens": 28,
+          "cache_hits": 0,
+          "ms": 481.548
+        }
+      ],
+      "status": "proposal",
+      "mechanism": {
+        "rule": "Add a visible countdown and rolling-state label during the fixed five-second lock.",
+        "behavior": "Player decides whether to wait, plan, or abandon the turn during the lock.",
+        "experience": "Possible feeling of predictability rather than unexplained delay.",
+        "alternative": "Players may abandon turns because they misread the lock as lag or a stalled game."
+      },
+      "contrast": {
+        "assumption": "The lock is unavoidable and identical in both arms.",
+        "hold_fixed": "30-second deadline, five-second lock, payment order, and event timing.",
+        "prediction": "Labelled arm shows fewer early turn abandons and fewer repeated input attempts during the lock.",
+        "rival_prediction": "If abandonment is driven by the lost 25 seconds of usable time, labelling will not reduce it."
+      }
+    }
+  ],
+  "usage": {
+    "requests": 5,
+    "prompt_tokens": 6969,
+    "cache_hits": 3968,
+    "completion_tokens": 1114,
+    "estimated_peak_cny": 0.01507272
+  },
+  "scope": "Read-only QA preview with verified MCP calls. Results apply to this development edition.",
+  "client_sha256": "9190aeb152e28fd0c262946056733d9fee43fea4f36afa27519d6a4f83ca8ec0",
+  "transcript_sha256": "9bf187e407f135ec649073b6664a49ffc4f95dca304875497c36fc921235cb96",
+  "example_sha256": "52d174411d03e6f20886d140afa60d55fd55b2eccea6c07e4a53afa0038281b6",
+  "pin": "g544730-r0abaf730568148-8f4bb32d19",
+  "review_context": {
+    "prior": [],
+    "playtest": ""
+  }
+}

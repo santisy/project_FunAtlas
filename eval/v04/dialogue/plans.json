@@ -1,0 +1,2795 @@
+{
+  "cafcac49823e8e8e750a3171ae3c254d3b1bd13ff7c8fed1f014e076e3de2df6": {
+    "plan": {
+      "memory": "Designer references Griftlands for a branching campaign; asks whether fight-ending choices affect later jobs or rewards, and what the rule description allows.",
+      "searches": [
+        "Griftlands fight outcome affects later jobs",
+        "Griftlands rewards depend on how fight ends",
+        "Griftlands branching campaign consequences"
+      ],
+      "draw": null,
+      "intent": "rules",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Griftlands"
+      ],
+      "roles": [
+        "wiki"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "cafcac49823e8e8e750a3171ae3c254d3b1bd13ff7c8fed1f014e076e3de2df6",
+        "prompt_tokens": 740,
+        "completion_tokens": 114,
+        "cache_hits": 512,
+        "ms": 667.749
+      }
+    ]
+  },
+  "88584c159f1205c0fc808b9588c82d5b71727ff8ba07d91c4ce15c29e5e755af": {
+    "plan": {
+      "memory": "User asks about Hand of Fate: what progress unlocks the open-ended challenge, and how much of the collected deck carries into it.",
+      "searches": [
+        "Hand of Fate endless mode unlock requirements",
+        "Hand of Fate endless mode deck carry over"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Hand of Fate"
+      ],
+      "roles": [
+        "wiki",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "88584c159f1205c0fc808b9588c82d5b71727ff8ba07d91c4ce15c29e5e755af",
+        "prompt_tokens": 713,
+        "completion_tokens": 101,
+        "cache_hits": 512,
+        "ms": 895.371
+      }
+    ]
+  },
+  "fed565055c0ba6eca5bc4aa92379422abc599ecbbf43551ec722af2f98eb3b31": {
+    "plan": {
+      "memory": "Adapting LONESTAR front/back slots. Unit can spend turn taking on energy. Need whether a balance update made front-row charging worth more than just energy, and the booster change.",
+      "searches": [
+        "LONESTAR balance update front row charging energy",
+        "LONESTAR booster change patch notes"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "revisit": [],
+      "titles": [
+        "LONESTAR"
+      ],
+      "roles": [
+        "announcement"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "fed565055c0ba6eca5bc4aa92379422abc599ecbbf43551ec722af2f98eb3b31",
+        "prompt_tokens": 758,
+        "completion_tokens": 123,
+        "cache_hits": 512,
+        "ms": 682.206
+      }
+    ]
+  },
+  "f15a2f488d4e1a3958c47da86ccd3464f59bfbff560ecb77e7ca12475bcc1f04": {
+    "plan": {
+      "memory": "Testing a copy effect in SUITE:The Automated Card Engine; need update on judge collecting benefits from multiple coffee cards and inheriting adjacent passives.",
+      "searches": [
+        "SUITE The Automated Card Engine update judge coffee card benefits",
+        "SUITE The Automated Card Engine patch notes adjacent passives copy"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "SUITE:The Automated Card Engine"
+      ],
+      "roles": [
+        "announcement"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "f15a2f488d4e1a3958c47da86ccd3464f59bfbff560ecb77e7ca12475bcc1f04",
+        "prompt_tokens": 730,
+        "completion_tokens": 116,
+        "cache_hits": 512,
+        "ms": 1091.594
+      }
+    ]
+  },
+  "d2a08ad95ab329c5c7edf66dc18b9ee03b905eb3d17c785c08f191d429e1f71b": {
+    "plan": {
+      "memory": "Designer references the peg board in Ball, Fall, Dungeon Crawl and is deciding how much control to give after launch. Wants to know if players enjoy precise landings from unpredictable rebound chains.",
+      "searches": [
+        "players enjoy precise landing after unpredictable rebounds",
+        "peg board rebound chain landing control player experience",
+        "random bounce chain skill satisfaction game"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Ball, Fall, Dungeon Crawl"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d2a08ad95ab329c5c7edf66dc18b9ee03b905eb3d17c785c08f191d429e1f71b",
+        "prompt_tokens": 747,
+        "completion_tokens": 132,
+        "cache_hits": 512,
+        "ms": 748.822
+      }
+    ]
+  },
+  "f04a6879b5a9e33138e840045e782048c2048497ee77264c2624e70c8b5b0b85": {
+    "plan": {
+      "memory": "User asks whether Tower Escape discussions report a mismatch between Jack's advertised movement bonus duration and actual expiry.",
+      "searches": [
+        "Tower Escape Jack movement bonus duration mismatch",
+        "Tower Escape Jack movement bonus expires early discussion"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Tower Escape"
+      ],
+      "roles": [
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "f04a6879b5a9e33138e840045e782048c2048497ee77264c2624e70c8b5b0b85",
+        "prompt_tokens": 714,
+        "completion_tokens": 95,
+        "cache_hits": 512,
+        "ms": 516.181
+      }
+    ]
+  },
+  "262517de56b5b8df0da36de4eba74b96b31a377346bc7f1d0862ac9de92d187a": {
+    "plan": {
+      "memory": "Designer deciding whether a round needs internal checkpoints; concern is progress lost to a repeated hang.",
+      "searches": [
+        "checkpoint frequency in roguelike runs",
+        "recover progress after game crash or hang",
+        "save state mid-run player expectations"
+      ],
+      "draw": null,
+      "intent": "design",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Don't Let It Starve"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "262517de56b5b8df0da36de4eba74b96b31a377346bc7f1d0862ac9de92d187a",
+        "prompt_tokens": 725,
+        "completion_tokens": 106,
+        "cache_hits": 512,
+        "ms": 709.266
+      }
+    ]
+  },
+  "afe8ffc9afe03071b55c9da3ee673c278201d36b97bfeb6c491bce0afb8d2c62": {
+    "plan": null,
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "afe8ffc9afe03071b55c9da3ee673c278201d36b97bfeb6c491bce0afb8d2c62",
+        "prompt_tokens": 737,
+        "cache_hits": 512,
+        "completion_tokens": 107,
+        "ms": 784.583
+      },
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "5bfdbaf508c7d350eb8b7ca9957f3a36c10c421ecb2a281594c12fa97714cd82",
+        "prompt_tokens": 792,
+        "cache_hits": 512,
+        "completion_tokens": 101,
+        "ms": 769.271
+      }
+    ],
+    "invalid": [
+      [
+        {
+          "path": null,
+          "type": "parse_or_validation_unavailable"
+        }
+      ],
+      [
+        {
+          "path": null,
+          "type": "parse_or_validation_unavailable"
+        }
+      ]
+    ]
+  },
+  "2d00ad4181db7d9f1e579ba49cadfac39b685ffd38860baa55e60ee76abb3c01": {
+    "plan": {
+      "memory": "Tower Tactics: Liberation: player weighs upgrading a few towers versus spreading out; enemies punish small defense, upgrades can lag economy.",
+      "searches": [
+        "Tower Tactics Liberation upgrade few towers versus spreading defense economy",
+        "Tower Tactics Liberation player strategy small defense punished upgrades"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Tower Tactics: Liberation"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "2d00ad4181db7d9f1e579ba49cadfac39b685ffd38860baa55e60ee76abb3c01",
+        "prompt_tokens": 751,
+        "completion_tokens": 114,
+        "cache_hits": 512,
+        "ms": 742.823
+      }
+    ]
+  },
+  "d9f4ec8b04be65aa970c93658a07e60cfe072d19aeb2992a519414bafc80c195": {
+    "plan": {
+      "memory": "Archon Soul: Prologue: seeking player accounts of attempts needed for dice symbols and magic system to click.",
+      "searches": [
+        "Archon Soul Prologue dice symbols learning curve attempts",
+        "Archon Soul Prologue magic system how long to understand"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Archon Soul: Prologue"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d9f4ec8b04be65aa970c93658a07e60cfe072d19aeb2992a519414bafc80c195",
+        "prompt_tokens": 715,
+        "completion_tokens": 103,
+        "cache_hits": 512,
+        "ms": 640.32
+      }
+    ]
+  },
+  "83bb5e4918407898022b26c7681f3e4ada8b3d550fc4606fc76a828569fa381e": {
+    "plan": {
+      "memory": "Designing a claw-machine deckbuilder. Concern: gear reacts to flooding, but run never provides a way to create flooding. Need player evidence of this problem.",
+      "searches": [
+        "deckbuilder gear requires flooding no way to create it",
+        "roguelike deckbuilder dead synergy no enabler",
+        "player complaint cards useless without status effect"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "deckbuilder"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "83bb5e4918407898022b26c7681f3e4ada8b3d550fc4606fc76a828569fa381e",
+        "prompt_tokens": 745,
+        "completion_tokens": 123,
+        "cache_hits": 512,
+        "ms": 1342.725
+      }
+    ]
+  },
+  "ab975975780987940ba7df9e6c1327aed64d963f8c3349003b38d9d2534f8799": {
+    "plan": {
+      "memory": "Looking at HELLCARD co-op card battler; placement can cluster enemies for one play. Need player views on why single-target attacks get pushed out of decks later in a run.",
+      "searches": [
+        "HELLCARD single target cards removed late run",
+        "HELLCARD deck building crowd damage vs single target"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "HELLCARD"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "ab975975780987940ba7df9e6c1327aed64d963f8c3349003b38d9d2534f8799",
+        "prompt_tokens": 753,
+        "completion_tokens": 121,
+        "cache_hits": 512,
+        "ms": 744.341
+      }
+    ]
+  },
+  "a9c30c9c8489806c6cfcb2ef2cc37709e3a36d39267c37acc4bbd17256189c65": {
+    "plan": {
+      "memory": "Scale up a SpaceChem-like production puzzle without one huge workbench. Need how separate work areas connect and whether every intermediate product must be specified.",
+      "searches": [
+        "SpaceChem multi-reactor puzzle connections",
+        "SpaceChem intermediate products between reactors"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "SpaceChem"
+      ],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "a9c30c9c8489806c6cfcb2ef2cc37709e3a36d39267c37acc4bbd17256189c65",
+        "prompt_tokens": 737,
+        "completion_tokens": 101,
+        "cache_hits": 512,
+        "ms": 721.412
+      }
+    ]
+  },
+  "b9159a943d9ba423893f7d7552c1cbd1c6cd7c9fef3c9e47a1c3e54ebdddf658": {
+    "plan": {
+      "memory": "Designer asks what documented property makes Poly Bridge 3's foundation option worth using under a strict building budget.",
+      "searches": [
+        "Poly Bridge 3 foundation material cost strength",
+        "Poly Bridge 3 foundation vs road budget"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Poly Bridge 3"
+      ],
+      "roles": [
+        "wiki"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "b9159a943d9ba423893f7d7552c1cbd1c6cd7c9fef3c9e47a1c3e54ebdddf658",
+        "prompt_tokens": 725,
+        "completion_tokens": 98,
+        "cache_hits": 512,
+        "ms": 873.705
+      }
+    ]
+  },
+  "5e3e115f926ae2613096e7c61b54251419ef8e714a685f2723b4ebffaa4b4819": {
+    "plan": {
+      "memory": "Track builder uses Station to Station drag gesture; pause can open while holding a building. Need developer handling of accidental placement after interrupted drag.",
+      "searches": [
+        "Station to Station pause during drag placement",
+        "Station to Station accidental placement pause menu",
+        "Station to Station building drag cancel"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Station to Station"
+      ],
+      "roles": [
+        "discussion",
+        "review"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "5e3e115f926ae2613096e7c61b54251419ef8e714a685f2723b4ebffaa4b4819",
+        "prompt_tokens": 742,
+        "completion_tokens": 110,
+        "cache_hits": 512,
+        "ms": 1000.199
+      }
+    ]
+  },
+  "6e2f90843121dbb6cf907f4e734fcb88c836f18b16155ae5df744422d0df5699": {
+    "plan": {
+      "memory": "User asks whether Rytmos added a shortcut to replay a puzzle and which input the developers assigned to it.",
+      "searches": [
+        "Rytmos replay puzzle shortcut",
+        "Rytmos puzzle restart button input"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Rytmos"
+      ],
+      "roles": [
+        "announcement",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6e2f90843121dbb6cf907f4e734fcb88c836f18b16155ae5df744422d0df5699",
+        "prompt_tokens": 716,
+        "completion_tokens": 102,
+        "cache_hits": 512,
+        "ms": 533.083
+      }
+    ]
+  },
+  "3ac9d6af0a9abbfed37f619f9395585db88882b16fb207f156e24cc818e7bcbf": {
+    "plan": {
+      "memory": "Chuzzle Deluxe is the reference for short matching sessions. Check whether reviewers also reported responsiveness or drawing problems, not just loop repetition.",
+      "searches": [
+        "Chuzzle Deluxe Steam review unresponsive controls",
+        "Chuzzle Deluxe Steam review graphics not drawing properly"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Chuzzle Deluxe"
+      ],
+      "roles": [
+        "review"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "3ac9d6af0a9abbfed37f619f9395585db88882b16fb207f156e24cc818e7bcbf",
+        "prompt_tokens": 732,
+        "completion_tokens": 109,
+        "cache_hits": 512,
+        "ms": 965.439
+      }
+    ]
+  },
+  "fab639545b30318b1994814c70588bcef0a556712053b975799023e370c59c8c": {
+    "plan": {
+      "memory": "User asks whether Arithmetic players felt number operations and different objects expanded crate-pushing stage solutions.",
+      "searches": [
+        "Arithmetic crate pushing number operations multiple solutions",
+        "Arithmetic game player impressions different objects stage routes"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Arithmetic"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "fab639545b30318b1994814c70588bcef0a556712053b975799023e370c59c8c",
+        "prompt_tokens": 715,
+        "completion_tokens": 94,
+        "cache_hits": 512,
+        "ms": 652.787
+      }
+    ]
+  },
+  "da33dbfd17fc1cf344e32f98979e7f6fe2811b00a1179e78bb4881e32a38b1b5": {
+    "plan": {
+      "memory": "Player asks what recovery options were noticed after rolling a cat into the wrong square in Roll The Cat, besides giving up.",
+      "searches": [
+        "Roll The Cat undo move recovery",
+        "Roll The Cat reset puzzle wrong square"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Roll The Cat"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "da33dbfd17fc1cf344e32f98979e7f6fe2811b00a1179e78bb4881e32a38b1b5",
+        "prompt_tokens": 715,
+        "completion_tokens": 97,
+        "cache_hits": 512,
+        "ms": 522.159
+      }
+    ]
+  },
+  "3ea7918b66c3b31bd17c4d31e73d3575edad72144b4646a7054cfb0158efad0a": {
+    "plan": {
+      "memory": "3D block puzzle: right-click is destructive. Need evidence on whether players request a key plus mouse press to prevent accidental deletions.",
+      "searches": [
+        "block puzzle right click accidental deletion confirmation",
+        "3D building game prevent accidental block removal key modifier",
+        "players request confirmation before deleting blocks"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "3ea7918b66c3b31bd17c4d31e73d3575edad72144b4646a7054cfb0158efad0a",
+        "prompt_tokens": 729,
+        "completion_tokens": 111,
+        "cache_hits": 512,
+        "ms": 741.351
+      }
+    ]
+  },
+  "baadf6ba5c0106e0586a53756fa0997fffee9b1ca901443cf8261b3a438d4215": {
+    "plan": {
+      "memory": "User asks about a reported mismatch when two pieces overlap in Daylife in Japan - Pixel Art Jigsaw Puzzle.",
+      "searches": [
+        "Daylife in Japan Pixel Art Jigsaw Puzzle overlapping pieces mismatch",
+        "jigsaw puzzle overlapping pieces wrong piece picked up"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Daylife in Japan - Pixel Art Jigsaw Puzzle"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "baadf6ba5c0106e0586a53756fa0997fffee9b1ca901443cf8261b3a438d4215",
+        "prompt_tokens": 737,
+        "completion_tokens": 112,
+        "cache_hits": 512,
+        "ms": 662.835
+      }
+    ]
+  },
+  "6d28cebe68c9e93638cfe911883a43e523b05237e3c9032b2030f29fb1ac9016": {
+    "plan": {
+      "memory": "Compare text variety with legibility in Witchkeeping; identify what makes reading feel like work.",
+      "searches": [
+        "Witchkeeping reading letters book spirits player experience",
+        "text legibility variety reading effort game design"
+      ],
+      "draw": null,
+      "intent": "design",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Witchkeeping"
+      ],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6d28cebe68c9e93638cfe911883a43e523b05237e3c9032b2030f29fb1ac9016",
+        "prompt_tokens": 723,
+        "completion_tokens": 92,
+        "cache_hits": 512,
+        "ms": 937.182
+      }
+    ]
+  },
+  "739493b5a706acf213d32161f03f0e1b6e1c8d0088b0211dc30d1f691a50f6a6": {
+    "plan": {
+      "memory": "Designer asks whether bumper jump draws complaints in first-person puzzle games, and wants an example where layout matters for precise landing.",
+      "searches": [
+        "controller bumper jump complaints first-person puzzle game",
+        "jump button mapping controller accessibility complaints",
+        "first-person puzzle level layout precise landing example"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "739493b5a706acf213d32161f03f0e1b6e1c8d0088b0211dc30d1f691a50f6a6",
+        "prompt_tokens": 725,
+        "completion_tokens": 110,
+        "cache_hits": 512,
+        "ms": 1077.124
+      }
+    ]
+  },
+  "ead68640a569bce105dd9c1913491b574dc62839be52e8e5f47dfc52347b6938": {
+    "plan": {
+      "memory": "Sig.NULL puzzle: block touches crates with different markings. Need player input that changed marks and which crates moved together.",
+      "searches": [
+        "Sig.NULL crate markings change input",
+        "Sig.NULL crates move together puzzle"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Sig.NULL"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "puzzle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "ead68640a569bce105dd9c1913491b574dc62839be52e8e5f47dfc52347b6938",
+        "prompt_tokens": 732,
+        "completion_tokens": 103,
+        "cache_hits": 512,
+        "ms": 896.914
+      }
+    ]
+  },
+  "926cea2a2475b4c781f98710c38c22587ce7175ceae63b24e275b42659820436": {
+    "plan": {
+      "memory": "Restaurant sim borrowing DAVE THE DIVER's diving loop; need normal daily trip count and a later earnable time slot.",
+      "searches": [
+        "DAVE THE DIVER how many dives per day",
+        "DAVE THE DIVER unlock extra time slot diving"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "DAVE THE DIVER"
+      ],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "926cea2a2475b4c781f98710c38c22587ce7175ceae63b24e275b42659820436",
+        "prompt_tokens": 737,
+        "completion_tokens": 106,
+        "cache_hits": 512,
+        "ms": 947.641
+      }
+    ]
+  },
+  "d9790c83e84d50fd9e9896318eff39eb81ee5439ccdfb70ffe034b5f2bc3ea9b": {
+    "plan": {
+      "memory": "User asks whether creating a team in F1 Manager 2024 displaces a real team, and what remains customizable or manageable.",
+      "searches": [
+        "F1 Manager 2024 create team replace existing team",
+        "F1 Manager 2024 custom team management options"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "F1\u00ae Manager 2024"
+      ],
+      "roles": [
+        "wiki",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d9790c83e84d50fd9e9896318eff39eb81ee5439ccdfb70ffe034b5f2bc3ea9b",
+        "prompt_tokens": 724,
+        "completion_tokens": 113,
+        "cache_hits": 512,
+        "ms": 961.082
+      }
+    ]
+  },
+  "b022f4c47a00ddde9a7570c643e027e8ed2f7053ce91fa3e28335c36cae8d977": {
+    "plan": {
+      "memory": "Kynseed is the inventory-bar reference; the designer is handling a player wanting a slot empty. The open question is whether a patch restored clearing a shortcut with the secondary mouse button.",
+      "searches": [
+        "Kynseed patch notes secondary mouse button clear shortcut",
+        "Kynseed inventory slot empty right click restore"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Kynseed"
+      ],
+      "roles": [
+        "announcement"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "b022f4c47a00ddde9a7570c643e027e8ed2f7053ce91fa3e28335c36cae8d977",
+        "prompt_tokens": 741,
+        "completion_tokens": 119,
+        "cache_hits": 512,
+        "ms": 1023.242
+      }
+    ]
+  },
+  "a107559b0fac3b6132eb3f0f181f16d8e95eb4eddbf9e5be08fff61798c40261": {
+    "plan": {
+      "memory": "User asks which control changes enable movement and interaction in Gemporium: A Cute Mining Sim without a keyboard.",
+      "searches": [
+        "Gemporium A Cute Mining Sim controller support",
+        "Gemporium A Cute Mining Sim gamepad controls",
+        "Gemporium A Cute Mining Sim accessibility input options"
+      ],
+      "draw": null,
+      "intent": "design",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Gemporium: A Cute Mining Sim"
+      ],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "a107559b0fac3b6132eb3f0f181f16d8e95eb4eddbf9e5be08fff61798c40261",
+        "prompt_tokens": 712,
+        "completion_tokens": 117,
+        "cache_hits": 512,
+        "ms": 1026.148
+      }
+    ]
+  },
+  "073a59fad828e9ba960e84e34324fcc04225aff5faed7f39e2bfc12d1076fee2": {
+    "plan": {
+      "memory": "Designer wants the cost of chasing a perfect result in It's On The Mouse; asks how much time a mistake could cost in longer stages.",
+      "searches": [
+        "It's On The Mouse mistake time cost longer stages",
+        "It's On The Mouse perfect run time penalty"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "It's On The Mouse"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "073a59fad828e9ba960e84e34324fcc04225aff5faed7f39e2bfc12d1076fee2",
+        "prompt_tokens": 728,
+        "completion_tokens": 109,
+        "cache_hits": 512,
+        "ms": 579.825
+      }
+    ]
+  },
+  "b4dd99195b20d865e18d30ae258d4860638f6473bca84f010fb2f09f387d1281": {
+    "plan": {
+      "memory": "Ask whether a player account from The Artifactory indicates a problem with using the same three-star target in single-player and co-op.",
+      "searches": [
+        "The Artifactory three-star target single-player co-op",
+        "The Artifactory player account difficulty balance"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "The Artifactory"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "b4dd99195b20d865e18d30ae258d4860638f6473bca84f010fb2f09f387d1281",
+        "prompt_tokens": 714,
+        "completion_tokens": 104,
+        "cache_hits": 512,
+        "ms": 574.467
+      }
+    ]
+  },
+  "81131d2192942a06df4dc4a43303c09bb7379aa01f894f8cecefc82a492a16b5": {
+    "plan": {
+      "memory": "Designer wants one satisfying hands-on job; asks which automated task changed pace for a player enjoying The Last Gas Station.",
+      "searches": [
+        "automation removing satisfying hands-on job",
+        "which task automation changed game pace"
+      ],
+      "draw": null,
+      "intent": "design",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "The Last Gas Station"
+      ],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "81131d2192942a06df4dc4a43303c09bb7379aa01f894f8cecefc82a492a16b5",
+        "prompt_tokens": 721,
+        "completion_tokens": 95,
+        "cache_hits": 512,
+        "ms": 659.101
+      }
+    ]
+  },
+  "13ae1e995c4f9625bd2e51a7289b34a3a1b32ade9588ab4426c4ccad3db0edcd": {
+    "plan": {
+      "memory": "Trading sim: start with barely usable airship and little cash. Need first purchase without profiting on goods.",
+      "searches": [
+        "trading sim first purchase without selling goods for profit",
+        "airship trading game earn money before first upgrade",
+        "trading game starting cash no profitable trade route"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "13ae1e995c4f9625bd2e51a7289b34a3a1b32ade9588ab4426c4ccad3db0edcd",
+        "prompt_tokens": 725,
+        "completion_tokens": 105,
+        "cache_hits": 512,
+        "ms": 721.293
+      }
+    ]
+  },
+  "790a06f17aa0f4ae307db71dd579cef9da0bf69828dccc457d5a16eb2015d930": {
+    "plan": {
+      "memory": "Shop sim with a day boundary like Perfume Atelier; players sometimes can't pick things up. Need the workaround tried after the inventory drag gesture stopped working, and whether it stayed fixed.",
+      "searches": [
+        "inventory drag gesture stopped working workaround",
+        "items can't be picked up after day boundary fix",
+        "inventory drag bug still happening after workaround"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "revisit": [],
+      "titles": [
+        "Perfume Atelier"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "management"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "790a06f17aa0f4ae307db71dd579cef9da0bf69828dccc457d5a16eb2015d930",
+        "prompt_tokens": 755,
+        "completion_tokens": 138,
+        "cache_hits": 512,
+        "ms": 729.265
+      }
+    ]
+  },
+  "6efbb8952173c1c71530f6c11307b17221bd98503fd5bc56ff2e6daa95ced55b": {
+    "plan": {
+      "memory": "User asks what someone found tedious about taking new hardware from research to market in Devices Tycoon.",
+      "searches": [
+        "Devices Tycoon hardware research to market tedious",
+        "Devices Tycoon player complaints product launch process"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Devices Tycoon"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "management"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6efbb8952173c1c71530f6c11307b17221bd98503fd5bc56ff2e6daa95ced55b",
+        "prompt_tokens": 706,
+        "completion_tokens": 104,
+        "cache_hits": 512,
+        "ms": 743.312
+      }
+    ]
+  },
+  "43998a3bf3cf137557858eb4713de72821cba080e841ccb5c00f11ee7813de64": {
+    "plan": {
+      "memory": "Nursery management game: can early levels feel rewarding while high-level achievement hunting runs out of goals? Wants one player's example.",
+      "searches": [
+        "nursery management game achievements late game goals",
+        "player experience achievement hunting runs out of goals"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "management"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "43998a3bf3cf137557858eb4713de72821cba080e841ccb5c00f11ee7813de64",
+        "prompt_tokens": 728,
+        "completion_tokens": 102,
+        "cache_hits": 512,
+        "ms": 948.2
+      }
+    ]
+  },
+  "a5488cdd701db28c76d44b46ee86df65f8efbc0fbee82632c20c485d8993cf5e": {
+    "plan": {
+      "memory": "Designing shelf expansion for a TCG Card Shop Simulator-like store. Assumption: more variety sells more. Question: do customers stick to a few products after range expansion, and which ones?",
+      "searches": [
+        "TCG Card Shop Simulator customers buy only few products after shelf expansion",
+        "store simulation customer product variety preference shelf expansion",
+        "TCG Card Shop Simulator customer buying behavior product variety"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "revisit": [],
+      "titles": [
+        "TCG Card Shop Simulator"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "management"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "a5488cdd701db28c76d44b46ee86df65f8efbc0fbee82632c20c485d8993cf5e",
+        "prompt_tokens": 753,
+        "completion_tokens": 145,
+        "cache_hits": 512,
+        "ms": 808.622
+      }
+    ]
+  },
+  "e2a3b5afca16483b50002ef3a1402b0ddf6fc058de037a531a91b2a23850570a": {
+    "plan": {
+      "memory": "Prototype follows Wild West Saga: Idle Tycoon Clicker; features unlock at intervals, each on its own timer. Question: how quickly players disengaged, and whether delay or system fit caused it.",
+      "searches": [
+        "idle game player retention unlock delay",
+        "idle tycoon systems feel disconnected churn"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Wild West Saga: Idle Tycoon Clicker"
+      ],
+      "roles": [
+        "players",
+        "review"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "idle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "e2a3b5afca16483b50002ef3a1402b0ddf6fc058de037a531a91b2a23850570a",
+        "prompt_tokens": 751,
+        "completion_tokens": 134,
+        "cache_hits": 512,
+        "ms": 744.083
+      }
+    ]
+  },
+  "f80ca0f4f82531cfccafe25b91505f8576dabc80480e26ba661f45d8619365f1": {
+    "plan": {
+      "memory": "User asks whether scenery blocks cursor targeting in a specific wave of Idle Zombies Clicker and how a player worked around it.",
+      "searches": [
+        "Idle Zombies Clicker scenery blocks cursor targets wave",
+        "Idle Zombies Clicker player workaround clicking targets"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Idle Zombies Clicker"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "idle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "f80ca0f4f82531cfccafe25b91505f8576dabc80480e26ba661f45d8619365f1",
+        "prompt_tokens": 724,
+        "completion_tokens": 116,
+        "cache_hits": 512,
+        "ms": 999.882
+      }
+    ]
+  },
+  "faa7a52cb54843f29780368ea3310ec17a51e45a481fbe03ef8c572467537810": {
+    "plan": {
+      "memory": "Boss reward picker inspired by My life as an archeologist; players forget tried artefacts. Need update facts on visual memory aid and retroactive coverage.",
+      "searches": [
+        "My life as an archeologist update visual memory aid",
+        "My life as an archeologist equipped items before update memory"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "My life as an archeologist"
+      ],
+      "roles": [
+        "announcement",
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "faa7a52cb54843f29780368ea3310ec17a51e45a481fbe03ef8c572467537810",
+        "prompt_tokens": 747,
+        "completion_tokens": 120,
+        "cache_hits": 512,
+        "ms": 1020.429
+      }
+    ]
+  },
+  "613f545de16724293d64ab25dbc213ff0f869b7c57eae964b0fef5bc15b9f5a4": {
+    "plan": {
+      "memory": "User asks whether Between Adventures IDLE ever offered bulk bag expansion and what purchase sizes the patch offered.",
+      "searches": [
+        "Between Adventures IDLE bag expansion bulk purchase",
+        "Between Adventures IDLE patch bag slots purchase sizes"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Between Adventures IDLE"
+      ],
+      "roles": [
+        "announcement"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "idle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "613f545de16724293d64ab25dbc213ff0f869b7c57eae964b0fef5bc15b9f5a4",
+        "prompt_tokens": 719,
+        "completion_tokens": 102,
+        "cache_hits": 512,
+        "ms": 870.041
+      }
+    ]
+  },
+  "5117cd01d38a89f017c0599fd0f41928252de97887e8cb52fccaa31c1158ea21": {
+    "plan": {
+      "memory": "IdleTale is the reference for the progression loop; character earns money while away. Question: which systems did players enjoy combining to speed the next advancement round?",
+      "searches": [
+        "IdleTale player favorite system combinations progression",
+        "IdleTale offline earnings upgrade synergy faster advancement"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "IdleTale"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "idle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "5117cd01d38a89f017c0599fd0f41928252de97887e8cb52fccaa31c1158ea21",
+        "prompt_tokens": 740,
+        "completion_tokens": 117,
+        "cache_hits": 512,
+        "ms": 712.026
+      }
+    ]
+  },
+  "372c4e3e8d09f62ff4f1b43cfc090071d1bd8b00c09d85405a8094d18fb3f044": {
+    "plan": {
+      "memory": "User asks whether an Idle Pixel Fantasy player described session length and remaining activities after achievements.",
+      "searches": [
+        "Idle Pixel Fantasy session length after achievements",
+        "Idle Pixel Fantasy player review endgame activities"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Idle Pixel Fantasy"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "idle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "372c4e3e8d09f62ff4f1b43cfc090071d1bd8b00c09d85405a8094d18fb3f044",
+        "prompt_tokens": 714,
+        "completion_tokens": 96,
+        "cache_hits": 512,
+        "ms": 556.122
+      }
+    ]
+  },
+  "cc4e96c3505cace8222d7dd3528e21bffe511ae69d0e869e67cd584aefe7aa4b": {
+    "plan": {
+      "memory": "Growmancer: ask whether repeated upgrade steps extend play without adding decisions.",
+      "searches": [
+        "Growmancer upgrade repetition player feedback",
+        "Growmancer upgrades tedious or meaningful choices"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Growmancer"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "cc4e96c3505cace8222d7dd3528e21bffe511ae69d0e869e67cd584aefe7aa4b",
+        "prompt_tokens": 708,
+        "completion_tokens": 94,
+        "cache_hits": 512,
+        "ms": 891.209
+      }
+    ]
+  },
+  "4787dafb572c9178e6c0d440ac0753031f4706b3aac94eb607f5727604531bb4": {
+    "plan": {
+      "memory": "Idle battler: chest win requires a second resource payment to claim contents. Designer asks whether players resent that second payment.",
+      "searches": [
+        "idle game chest second payment player frustration",
+        "loot chest extra cost resentment free to play",
+        "players complain paying to open reward chest"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "idle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "4787dafb572c9178e6c0d440ac0753031f4706b3aac94eb607f5727604531bb4",
+        "prompt_tokens": 730,
+        "completion_tokens": 111,
+        "cache_hits": 512,
+        "ms": 733.797
+      }
+    ]
+  },
+  "0748f4ccdd17bc56f456df32db973872e86f41fe1805e680db064793ec73329f": {
+    "plan": {
+      "memory": "Designer takes cues from Nomad Idle and is considering gating new equipment and improvements behind optional goals. Wants to know whether players found gating made progression choices more interesting.",
+      "searches": [
+        "Nomad Idle optional goals equipment progression",
+        "idle game gated upgrades player choice",
+        "Nomad Idle player feedback progression gating"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Nomad Idle"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "idle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "0748f4ccdd17bc56f456df32db973872e86f41fe1805e680db064793ec73329f",
+        "prompt_tokens": 739,
+        "completion_tokens": 131,
+        "cache_hits": 512,
+        "ms": 1156.325
+      }
+    ]
+  },
+  "26ee744f6bcebccf0bda5814e7a88577aab6d6e78238edbf83ed33841943ef6b": {
+    "plan": {
+      "memory": "User asks how a Frankenmine player responded to cursor-driven digging while seeking skull bonuses.",
+      "searches": [
+        "Frankenmine player reaction cursor digging skull bonuses",
+        "Frankenmine gameplay cursor digging skull bonus feedback"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Frankenmine"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "26ee744f6bcebccf0bda5814e7a88577aab6d6e78238edbf83ed33841943ef6b",
+        "prompt_tokens": 708,
+        "completion_tokens": 92,
+        "cache_hits": 512,
+        "ms": 1274.908
+      }
+    ]
+  },
+  "fbd11fd5332e03ead2baeab9eb4bc5b26ccf3c5f78a2d9801ea9a5b4f597dfc1": {
+    "plan": {
+      "memory": "Idle loot RPG: automate equipment recycling; ask what still needs babysitting. Designer is considering saved builds and stage pushing.",
+      "searches": [
+        "idle RPG equipment recycling automation player complaints",
+        "idle RPG saved builds stage pushing manual management"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "idle"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "fbd11fd5332e03ead2baeab9eb4bc5b26ccf3c5f78a2d9801ea9a5b4f597dfc1",
+        "prompt_tokens": 725,
+        "completion_tokens": 100,
+        "cache_hits": 512,
+        "ms": 697.754
+      }
+    ]
+  },
+  "9df7a78f9b027a08a683eaccfb2edb6dc992ea39e5ca322f2531de644c081156": {
+    "plan": {
+      "memory": "BackSlap: desktop pet interactions plus rhythm play. New songs should feel affordable from either activity. Need player comparison of clicking earnings versus music replays.",
+      "searches": [
+        "BackSlap clicking earnings versus music replay count",
+        "BackSlap song unlock cost rhythm replay comparison"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "9df7a78f9b027a08a683eaccfb2edb6dc992ea39e5ca322f2531de644c081156",
+        "prompt_tokens": 744,
+        "completion_tokens": 106,
+        "cache_hits": 512,
+        "ms": 1046.999
+      }
+    ]
+  },
+  "a9853a8e83ecd873856a1f0686dea2f258bcb268a236d1bfdeab5b107c03d2c6": {
+    "plan": {
+      "memory": "Designer references Dream Pinball 3D for a table with a few difficult angles; asks what payoffs a tough shot gives beyond score.",
+      "searches": [
+        "Dream Pinball 3D tough shot rewards",
+        "pinball difficult shot bonus beyond score"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Dream Pinball 3D"
+      ],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "a9853a8e83ecd873856a1f0686dea2f258bcb268a236d1bfdeab5b107c03d2c6",
+        "prompt_tokens": 733,
+        "completion_tokens": 103,
+        "cache_hits": 512,
+        "ms": 869.462
+      }
+    ]
+  },
+  "820ca1f9a02a38474db9428291a3860e5387c530241e2bba5e8724748225ce5e": {
+    "plan": {
+      "memory": "OhShape: distinguish menu button controls from active-play body alignment.",
+      "searches": [
+        "OhShape menu controls buttons",
+        "OhShape active gameplay body alignment"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "OhShape"
+      ],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "820ca1f9a02a38474db9428291a3860e5387c530241e2bba5e8724748225ce5e",
+        "prompt_tokens": 725,
+        "completion_tokens": 80,
+        "cache_hits": 512,
+        "ms": 1045.354
+      }
+    ]
+  },
+  "1325ed56b2d114b97d132ba179425a89ccbec175d661cff64d2133fa60458a25": {
+    "plan": {
+      "memory": "Team uses an unlock gallery like Light Bearers 2; a player earned a reward by accident. Question: did a patch add after-the-fact visibility into what earned it?",
+      "searches": [
+        "Light Bearers 2 patch unlock gallery reward earned",
+        "Light Bearers 2 update show unlock requirements after earning"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Light Bearers 2"
+      ],
+      "roles": [
+        "announcement"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "1325ed56b2d114b97d132ba179425a89ccbec175d661cff64d2133fa60458a25",
+        "prompt_tokens": 741,
+        "completion_tokens": 122,
+        "cache_hits": 512,
+        "ms": 1092.1
+      }
+    ]
+  },
+  "3425200799a2f61f2248193831a7cfb0a6d084ccde91dfe2c8e9f60224288ad5": {
+    "plan": {
+      "memory": "Testing Pro Jank Footy end-of-match: goal consumes final power with no players left. Need developer documentation of the result.",
+      "searches": [
+        "Pro Jank Footy goal final power no players left result",
+        "Pro Jank Footy developer documentation end of match rules"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Pro Jank Footy"
+      ],
+      "roles": [
+        "announcement",
+        "wiki"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "3425200799a2f61f2248193831a7cfb0a6d084ccde91dfe2c8e9f60224288ad5",
+        "prompt_tokens": 729,
+        "completion_tokens": 114,
+        "cache_hits": 512,
+        "ms": 687.417
+      }
+    ]
+  },
+  "c4cd724242ff99b52600dcf24472cef3ee45b7c00e758969d23749fb9981a3b0": {
+    "plan": {
+      "memory": "Tuning rhythm-game feedback; players already see missed notes. Need accounts of handling difficult passages without early/late feedback.",
+      "searches": [
+        "rhythm game players difficult passages no early late feedback",
+        "rhythm game timing feedback miss only player experience",
+        "players self-correct timing without hit direction feedback"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "The Violinist"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "arcade"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "c4cd724242ff99b52600dcf24472cef3ee45b7c00e758969d23749fb9981a3b0",
+        "prompt_tokens": 746,
+        "completion_tokens": 117,
+        "cache_hits": 512,
+        "ms": 762.834
+      }
+    ]
+  },
+  "6b40ea1c4d87545ad719b3b8e0ce53d7611d13780d650f4394ce1fa2e2f72cdd": {
+    "plan": {
+      "memory": "User asks what made resuming driving after a collision awkward for a Deliver or Die! player. No rules or sources supplied yet.",
+      "searches": [
+        "Deliver or Die collision recovery awkward",
+        "Deliver or Die player feedback after crash",
+        "Deliver or Die restart driving frustration"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Deliver or Die!"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6b40ea1c4d87545ad719b3b8e0ce53d7611d13780d650f4394ce1fa2e2f72cdd",
+        "prompt_tokens": 714,
+        "completion_tokens": 109,
+        "cache_hits": 512,
+        "ms": 1058.845
+      }
+    ]
+  },
+  "6deef164c8850c98331e024e42e253623ea758eabf0e4ee19b1c1a23d404c19e": {
+    "plan": {
+      "memory": "Designer is sketching a between-run upgrade screen and asks about Nebula's reviewer-reported spending, price evolution, and progression cap.",
+      "searches": [
+        "Nebula review between-run upgrade cost progression cap",
+        "Nebula permanent upgrades price increase stop"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Nebula"
+      ],
+      "roles": [
+        "review"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6deef164c8850c98331e024e42e253623ea758eabf0e4ee19b1c1a23d404c19e",
+        "prompt_tokens": 728,
+        "completion_tokens": 103,
+        "cache_hits": 512,
+        "ms": 605.44
+      }
+    ]
+  },
+  "6232d8b2a7054dc3dbfb067aee68844eaaa031ea9df3c8d5aea7ee6f17c68882": {
+    "plan": {
+      "memory": "Designer wants an arcade platformer example: death allows continuing, but closing the program wipes progress. Also asks whether anyone reported that difference.",
+      "searches": [
+        "arcade platformer death continue progress reset on quit",
+        "players report losing progress after closing game but not dying"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "arcade"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6232d8b2a7054dc3dbfb067aee68844eaaa031ea9df3c8d5aea7ee6f17c68882",
+        "prompt_tokens": 722,
+        "completion_tokens": 111,
+        "cache_hits": 512,
+        "ms": 1119.846
+      }
+    ]
+  },
+  "bf220b0870b34e78d1bc471048d72e06aa3a185d701e86ee0672947e010f7ac9": {
+    "plan": {
+      "memory": "Prototype: gesture input inspired by Maestro; player points at individual orchestra members. Question: any report of a cue scored as missed despite the player believing they pointed correctly?",
+      "searches": [
+        "Maestro pointing gesture cue missed report",
+        "orchestra conducting game pointing accuracy complaint"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Maestro"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "bf220b0870b34e78d1bc471048d72e06aa3a185d701e86ee0672947e010f7ac9",
+        "prompt_tokens": 744,
+        "completion_tokens": 110,
+        "cache_hits": 512,
+        "ms": 1026.627
+      }
+    ]
+  },
+  "2de91355756587d561c23c0405c04befa1976223986171a76308edcaf1470acf": {
+    "plan": {
+      "memory": "Ask what players missed from official Beat For Speed note patterns in auto-generated charts.",
+      "searches": [
+        "Beat For Speed auto-generated charts player feedback",
+        "Beat For Speed official note patterns missing generated"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Beat For Speed"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "2de91355756587d561c23c0405c04befa1976223986171a76308edcaf1470acf",
+        "prompt_tokens": 708,
+        "completion_tokens": 89,
+        "cache_hits": 512,
+        "ms": 820.766
+      }
+    ]
+  },
+  "2962a1a1c4c869c8d2329ce86e1ad7aec0c927f61fbc2a875b8acdf36f5ad2fd": {
+    "plan": {
+      "memory": "User asks whether an arcade sequel earned player praise for improved controls versus the original, and how much detail the player gave.",
+      "searches": [
+        "arcade sequel improved controls player praise",
+        "sequel controls feel better than original player review"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players",
+        "review"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "arcade"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "2962a1a1c4c869c8d2329ce86e1ad7aec0c927f61fbc2a875b8acdf36f5ad2fd",
+        "prompt_tokens": 723,
+        "completion_tokens": 101,
+        "cache_hits": 512,
+        "ms": 960.983
+      }
+    ]
+  },
+  "c32f0fbb3774fb5181ba1999fb8c6bc5a3828c72ca08449841f49a8f60ed07ac": {
+    "plan": {
+      "memory": "Designer is adjusting a falling-block rhythm game, using Betrix as a reference. Wants to know which two visual cues players struggled to track at higher speed and how much warning they felt they received.",
+      "searches": [
+        "Betrix falling block rhythm game visual cues speed",
+        "Betrix player feedback warning cues high speed"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Betrix"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "arcade"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "c32f0fbb3774fb5181ba1999fb8c6bc5a3828c72ca08449841f49a8f60ed07ac",
+        "prompt_tokens": 737,
+        "completion_tokens": 119,
+        "cache_hits": 512,
+        "ms": 714.931
+      }
+    ]
+  },
+  "4ef2b6bfb01971625b6b5d0dcc1c07fba3d647cb1d49654adbf0167a101eb2ee": {
+    "plan": {
+      "memory": "Prototype: turn editor based on 5D Chess With Multiverse Time Travel. Question: can players stage several actions before passing play, and how is the turn committed?",
+      "searches": [
+        "5D Chess With Multiverse Time Travel turn commit multiple moves",
+        "5D Chess With Multiverse Time Travel pass turn interface"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "5D Chess With Multiverse Time Travel"
+      ],
+      "roles": [
+        "wiki",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "4ef2b6bfb01971625b6b5d0dcc1c07fba3d647cb1d49654adbf0167a101eb2ee",
+        "prompt_tokens": 732,
+        "completion_tokens": 125,
+        "cache_hits": 512,
+        "ms": 758.148
+      }
+    ]
+  },
+  "5a373f7ff47da9e9a8b1cc9d3e3df2a3d54f21057684d2ed28dcd8fb22559b30": {
+    "plan": {
+      "memory": "User asks how much choice Dangerous High School Girls in Trouble! gives when picking the group leader at the start.",
+      "searches": [
+        "Dangerous High School Girls in Trouble leader selection",
+        "Dangerous High School Girls in Trouble starting characters choice"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Dangerous High School Girls in Trouble!"
+      ],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "5a373f7ff47da9e9a8b1cc9d3e3df2a3d54f21057684d2ed28dcd8fb22559b30",
+        "prompt_tokens": 712,
+        "completion_tokens": 103,
+        "cache_hits": 512,
+        "ms": 668.338
+      }
+    ]
+  },
+  "383f6df7ce5d7f1af4d07338ba86f67ee142cc9d4e54bbd8dd220ed7ddc4347b": {
+    "plan": {
+      "memory": "Solo card game Behind the Beyond: Ulti; ask whether an update auto-ended the hand after losing a contract by turn two, and which contracts were covered.",
+      "searches": [
+        "Behind the Beyond Ulti update impossible contract turn two",
+        "Behind the Beyond Ulti contract auto end hand"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "Behind the Beyond: Ulti"
+      ],
+      "roles": [
+        "announcement"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "383f6df7ce5d7f1af4d07338ba86f67ee142cc9d4e54bbd8dd220ed7ddc4347b",
+        "prompt_tokens": 748,
+        "completion_tokens": 118,
+        "cache_hits": 512,
+        "ms": 975.142
+      }
+    ]
+  },
+  "6ee809c7dd0e272c90b67f6d392b07bdb82d33e52735ad393978b450993e4e5c": {
+    "plan": {
+      "memory": "User asks how a Twin Stick Checkers update handled a pointer left on the board after switching away from the mouse.",
+      "searches": [
+        "Twin Stick Checkers update pointer mouse switch away board",
+        "Twin Stick Checkers patch notes cursor input handling"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Twin Stick Checkers"
+      ],
+      "roles": [
+        "announcement"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "6ee809c7dd0e272c90b67f6d392b07bdb82d33e52735ad393978b450993e4e5c",
+        "prompt_tokens": 712,
+        "completion_tokens": 105,
+        "cache_hits": 512,
+        "ms": 958.353
+      }
+    ]
+  },
+  "91353b53442e1069031582bfd5aed2b163f64db4c9ff91806f71995307468fad": {
+    "plan": {
+      "memory": "Mahjong King is the designer's example of a low-distraction tabletop layout. Need a player's account of what the clean interface helped them focus on.",
+      "searches": [
+        "Mahjong King clean interface player concentration",
+        "Mahjong King player review distraction focus"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [
+        "Mahjong King"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "tabletop"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "91353b53442e1069031582bfd5aed2b163f64db4c9ff91806f71995307468fad",
+        "prompt_tokens": 723,
+        "completion_tokens": 110,
+        "cache_hits": 512,
+        "ms": 594.259
+      }
+    ]
+  },
+  "d648cc0e5b166c553ba948e5440a608108620f18406ffad4286052906344d01a": {
+    "plan": {
+      "memory": "User asks how changing the winning pattern in Shape Gomoku affected players' usual response to a line of three.",
+      "searches": [
+        "Shape Gomoku winning pattern line of three response",
+        "Shape Gomoku rule change player strategy",
+        "Gomoku line of three defense winning pattern"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d648cc0e5b166c553ba948e5440a608108620f18406ffad4286052906344d01a",
+        "prompt_tokens": 710,
+        "completion_tokens": 99,
+        "cache_hits": 512,
+        "ms": 914.102
+      }
+    ]
+  },
+  "d88a5323e43f7fbc1b2fbcdb9b1218a43ca8d529b62139741552d640a04466dd": {
+    "plan": {
+      "memory": "User asks how much waiting one turn creates in Dokapon Kingdom: Connect, and whether battles share the turn and the active player is on a clock.",
+      "searches": [
+        "Dokapon Kingdom Connect turn length waiting other players",
+        "Dokapon Kingdom Connect battle turn timer active player clock"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Dokapon Kingdom: Connect"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "d88a5323e43f7fbc1b2fbcdb9b1218a43ca8d529b62139741552d640a04466dd",
+        "prompt_tokens": 727,
+        "completion_tokens": 116,
+        "cache_hits": 512,
+        "ms": 711.601
+      }
+    ]
+  },
+  "4acf845cf2434330c74a054b6b77e0adc05d3ab45a647ec6c357a61ad0f3fab7": {
+    "plan": {
+      "memory": "Co-op tabletop puzzle: one player reads instructions to another. Ask whether a player hit broken characters in a localized reference booklet, and which text was affected.",
+      "searches": [
+        "localized reference booklet broken characters",
+        "co-op puzzle booklet translation errors"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "tabletop"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "4acf845cf2434330c74a054b6b77e0adc05d3ab45a647ec6c357a61ad0f3fab7",
+        "prompt_tokens": 729,
+        "completion_tokens": 102,
+        "cache_hits": 512,
+        "ms": 659.004
+      }
+    ]
+  },
+  "1b86d1cdb5c7470f77132fd92c22f09e386439d9ab8430a9efdee577685bece2": {
+    "plan": {
+      "memory": "Designing a turn timeout for a two-player board game like BATTLESHIP. User asks what happened to a player waiting for an opponent who apparently walked away, and how long they stayed.",
+      "searches": [
+        "BATTLESHIP online opponent left turn timeout",
+        "player waited opponent disconnected how long"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "revisit": [],
+      "titles": [
+        "BATTLESHIP"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "1b86d1cdb5c7470f77132fd92c22f09e386439d9ab8430a9efdee577685bece2",
+        "prompt_tokens": 743,
+        "completion_tokens": 118,
+        "cache_hits": 512,
+        "ms": 657.376
+      }
+    ]
+  },
+  "045222bcdd74a1c067268ba7342685e799fdb796c6973b4013f866dbd0406ed9": {
+    "plan": {
+      "memory": "User asks whether a Calamity Angels: Special Delivery player reported a sudden jump in regular-encounter danger for the party's front line, and when it started.",
+      "searches": [
+        "Calamity Angels Special Delivery front line difficulty spike",
+        "Calamity Angels Special Delivery regular encounters sudden danger"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Calamity Angels: Special Delivery"
+      ],
+      "roles": [
+        "players"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "045222bcdd74a1c067268ba7342685e799fdb796c6973b4013f866dbd0406ed9",
+        "prompt_tokens": 727,
+        "completion_tokens": 117,
+        "cache_hits": 512,
+        "ms": 951.243
+      }
+    ]
+  },
+  "02c7c606470424eaf53e6099d6da1bee17de212f2683d7cf852c3dae61f800f6": {
+    "plan": {
+      "memory": "Solitaire campaign: can replaying the current deal support chasing a long streak, and when does that chance disappear? Wants a play example.",
+      "searches": [
+        "solitaire replay current deal streak exploit",
+        "solitaire campaign retry deal streak rules",
+        "solitaire streak replay same hand fairness"
+      ],
+      "draw": null,
+      "intent": "design",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [],
+      "roles": [],
+      "coverage": {
+        "relation": "fresh",
+        "genres": []
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "02c7c606470424eaf53e6099d6da1bee17de212f2683d7cf852c3dae61f800f6",
+        "prompt_tokens": 730,
+        "completion_tokens": 105,
+        "cache_hits": 512,
+        "ms": 1039.651
+      }
+    ]
+  },
+  "3e28475f33fb3c19836c50d17c3023f5726f344b1bdab36c7e902ad17bfcb567": {
+    "plan": {
+      "memory": "Designer wants to borrow special cards and deities from Richman 11 to add player control to a board game. Open question: whether players felt these additions overcame luck and made computer opponents seem more deliberate.",
+      "searches": [
+        "Richman 11 special cards deities luck player control",
+        "Richman 11 AI opponents deliberate strategy player impressions"
+      ],
+      "draw": null,
+      "intent": "source",
+      "keep": [
+        0,
+        1
+      ],
+      "revisit": [],
+      "titles": [
+        "Richman 11"
+      ],
+      "roles": [
+        "players",
+        "discussion"
+      ],
+      "coverage": {
+        "relation": "fresh",
+        "genres": [
+          "tabletop"
+        ]
+      }
+    },
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "3e28475f33fb3c19836c50d17c3023f5726f344b1bdab36c7e902ad17bfcb567",
+        "prompt_tokens": 737,
+        "completion_tokens": 127,
+        "cache_hits": 512,
+        "ms": 778.175
+      }
+    ]
+  }
+}

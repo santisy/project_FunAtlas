@@ -1,0 +1,1071 @@
+{
+  "registration": "1a27ef0a7f17b9a01d77153cfa00bb9ad4514de810c6ef7815e05e78db6ca891",
+  "turns": "07885acf7f9ab6ac53aa3ff147a16f775bcb8cdd2513fea649e6605d882432c7",
+  "panels": "02e76373f4a810fb85e32f64334aa8d475073279fdba64def4e60f18b96e48f4",
+  "usage": {
+    "base": {
+      "requests": 76,
+      "prompt_tokens": 70916,
+      "cache_hits": 24320,
+      "completion_tokens": 6774,
+      "estimated_peak_cny": 0.1483568
+    },
+    "update": {
+      "requests": 50,
+      "prompt_tokens": 61513,
+      "cache_hits": 19968,
+      "completion_tokens": 5387,
+      "estimated_peak_cny": 0.12698472
+    }
+  },
+  "judgments": "072eb133bfb3fe22eb6307167056a053670a71708ee235a07cbfaf39c727027d",
+  "all": {
+    "n": 25,
+    "base": {
+      "first": 0,
+      "first_cited": 0,
+      "selected": 0,
+      "cited": 0,
+      "explanation": 0,
+      "passed": 0,
+      "alternative": 0,
+      "inspected": 19,
+      "grounded": 19,
+      "status": {
+        "explanation": 5,
+        "clarify": 1,
+        "insufficient": 19
+      },
+      "failure": {},
+      "review": {
+        "still_missing": 7,
+        "no_new_records": 12
+      },
+      "support": {
+        "partial": 6,
+        "none": 19
+      }
+    },
+    "update": {
+      "first": 24,
+      "first_cited": 24,
+      "selected": 24,
+      "cited": 24,
+      "explanation": 24,
+      "passed": 23,
+      "alternative": 0,
+      "inspected": 25,
+      "grounded": 23,
+      "status": {
+        "explanation": 24,
+        "insufficient": 1
+      },
+      "failure": {},
+      "review": {},
+      "support": {
+        "direct": 24,
+        "none": 1
+      }
+    },
+    "gains": [
+      "d01",
+      "d03",
+      "d04",
+      "d05",
+      "d06",
+      "d07",
+      "d08",
+      "d09",
+      "d11",
+      "d12",
+      "d13",
+      "d14",
+      "d15",
+      "d16",
+      "d17",
+      "d18",
+      "d19",
+      "d20",
+      "d21",
+      "d22",
+      "d23",
+      "d24",
+      "d25"
+    ],
+    "losses": []
+  },
+  "named": {
+    "n": 15,
+    "base": {
+      "first": 0,
+      "first_cited": 0,
+      "selected": 0,
+      "cited": 0,
+      "explanation": 0,
+      "passed": 0,
+      "alternative": 0,
+      "inspected": 11,
+      "grounded": 11,
+      "status": {
+        "explanation": 3,
+        "insufficient": 12
+      },
+      "failure": {},
+      "review": {
+        "no_new_records": 12
+      },
+      "support": {
+        "partial": 5,
+        "none": 10
+      }
+    },
+    "update": {
+      "first": 15,
+      "first_cited": 15,
+      "selected": 15,
+      "cited": 15,
+      "explanation": 15,
+      "passed": 14,
+      "alternative": 0,
+      "inspected": 15,
+      "grounded": 14,
+      "status": {
+        "explanation": 15
+      },
+      "failure": {},
+      "review": {},
+      "support": {
+        "direct": 15
+      }
+    },
+    "gains": [
+      "d01",
+      "d04",
+      "d05",
+      "d06",
+      "d09",
+      "d11",
+      "d14",
+      "d15",
+      "d16",
+      "d19",
+      "d20",
+      "d21",
+      "d24",
+      "d25"
+    ],
+    "losses": []
+  },
+  "anonymous": {
+    "n": 10,
+    "base": {
+      "first": 0,
+      "first_cited": 0,
+      "selected": 0,
+      "cited": 0,
+      "explanation": 0,
+      "passed": 0,
+      "alternative": 0,
+      "inspected": 8,
+      "grounded": 8,
+      "status": {
+        "clarify": 1,
+        "insufficient": 7,
+        "explanation": 2
+      },
+      "failure": {},
+      "review": {
+        "still_missing": 7
+      },
+      "support": {
+        "none": 9,
+        "partial": 1
+      }
+    },
+    "update": {
+      "first": 9,
+      "first_cited": 9,
+      "selected": 9,
+      "cited": 9,
+      "explanation": 9,
+      "passed": 9,
+      "alternative": 0,
+      "inspected": 10,
+      "grounded": 9,
+      "status": {
+        "insufficient": 1,
+        "explanation": 9
+      },
+      "failure": {},
+      "review": {},
+      "support": {
+        "none": 1,
+        "direct": 9
+      }
+    },
+    "gains": [
+      "d03",
+      "d07",
+      "d08",
+      "d12",
+      "d13",
+      "d17",
+      "d18",
+      "d22",
+      "d23"
+    ],
+    "losses": []
+  },
+  "cases": [
+    {
+      "id": "d01",
+      "style": "named",
+      "base": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "partial",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d02",
+      "style": "anonymous",
+      "update": {
+        "status": "insufficient",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": false,
+        "passed": false,
+        "alternative": false
+      },
+      "base": {
+        "status": "clarify",
+        "failure": null,
+        "review": null,
+        "inspected": false,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": false,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d03",
+      "style": "anonymous",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "still_missing",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d04",
+      "style": "named",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": false,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": false,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d05",
+      "style": "named",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "partial",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d06",
+      "style": "named",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d07",
+      "style": "anonymous",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "still_missing",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d08",
+      "style": "anonymous",
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "still_missing",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d09",
+      "style": "named",
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d10",
+      "style": "named",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": false,
+        "passed": false,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": false,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": false,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d11",
+      "style": "named",
+      "base": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "partial",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d12",
+      "style": "anonymous",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "still_missing",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d13",
+      "style": "anonymous",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "partial",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d14",
+      "style": "named",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d15",
+      "style": "named",
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d16",
+      "style": "named",
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "partial",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d17",
+      "style": "anonymous",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "still_missing",
+        "inspected": false,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": false,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d18",
+      "style": "anonymous",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "still_missing",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d19",
+      "style": "named",
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "partial",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d20",
+      "style": "named",
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": false,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": false,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d21",
+      "style": "named",
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d22",
+      "style": "anonymous",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d23",
+      "style": "anonymous",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "still_missing",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d24",
+      "style": "named",
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      },
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": false,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": false,
+        "passed": false,
+        "alternative": false
+      }
+    },
+    {
+      "id": "d25",
+      "style": "named",
+      "base": {
+        "status": "insufficient",
+        "failure": null,
+        "review": "no_new_records",
+        "inspected": true,
+        "first": false,
+        "first_cited": false,
+        "selected": false,
+        "cited": false,
+        "explanation": false,
+        "support": "none",
+        "grounded": true,
+        "passed": false,
+        "alternative": false
+      },
+      "update": {
+        "status": "explanation",
+        "failure": null,
+        "review": null,
+        "inspected": true,
+        "first": true,
+        "first_cited": true,
+        "selected": true,
+        "cited": true,
+        "explanation": true,
+        "support": "direct",
+        "grounded": true,
+        "passed": true,
+        "alternative": false
+      }
+    }
+  ]
+}

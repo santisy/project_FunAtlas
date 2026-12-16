@@ -1,0 +1,80 @@
+[
+  {
+    "name": "FunAtlas",
+    "version": "0.4.0",
+    "protocol": "2026-07-28",
+    "transport": "stdio",
+    "tools": [
+      "analyze_refresh",
+      "bound_observation",
+      "browse_games",
+      "compare_openings",
+      "compare_player_views",
+      "consult_design",
+      "find_examples",
+      "inspect_change_context",
+      "inspect_evidence",
+      "trace_turn"
+    ],
+    "scenarios": [
+      "version",
+      "account",
+      "unknown"
+    ]
+  },
+  {
+    "name": "FunAtlas",
+    "version": "0.4.0",
+    "protocol": "2026-07-28",
+    "transport": "stdio",
+    "tools": [
+      "analyze_refresh",
+      "bound_observation",
+      "browse_games",
+      "compare_openings",
+      "compare_player_views",
+      "consult_design",
+      "find_examples",
+      "inspect_change_context",
+      "inspect_evidence",
+      "trace_turn"
+    ],
+    "scenarios": [
+      "opening"
+    ]
+  },
+  {
+    "name": "FunAtlas",
+    "version": "0.4.0",
+    "protocol": "2026-07-28",
+    "transport": "stdio",
+    "tools": [
+      "analyze_refresh",
+      "bound_observation",
+      "browse_games",
+      "compare_openings",
+      "compare_player_views",
+      "consult_design",
+      "find_examples",
+      "inspect_change_context",
+      "inspect_evidence",
+      "trace_turn"
+    ],
+    "scenarios": [
+      "fresh",
+      "commit",
+      "mobile",
+      "skip",
+      "echo",
+      "tandem",
+      "garden",
+      "listing",
+      "gap",
+      "discussion",
+      "article",
+      "metadata",
+      "scope",
+      "stances"
+    ]
+  }
+]

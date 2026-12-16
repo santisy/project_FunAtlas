@@ -18,7 +18,7 @@ from .host import digest, verify
 from .revision import verified_run
 
 
-async def exercise(game: Path, output: Path, assets: Path | None):
+async def exercise(game: Path, output: Path, assets: Path | None, *, sky=False):
     """Use a hash-bound grant. No arbitrary game path exists in the MCP tool schema."""
     settings = Settings()
     actor = [
@@ -32,6 +32,8 @@ async def exercise(game: Path, output: Path, assets: Path | None):
     ]
     if assets:
         actor.extend(["--assets", str(assets)])
+    if sky:
+        actor.extend(["--sky", "--limit", "6"])
     params = StdioServerParameters(
         command=sys.executable,
         args=actor,
@@ -42,6 +44,11 @@ async def exercise(game: Path, output: Path, assets: Path | None):
             "DEEPSEEK_API_KEY": os.environ["DEEPSEEK_API_KEY"],
             "PATH": os.environ["PATH"],
             "HOME": str(Path.home()),
+            **{
+                k: os.environ[k]
+                for k in ("FUNATLAS_EDITION", "FUNATLAS_DAILY_CNY")
+                if k in os.environ
+            },
         },
     )
     expected = sha((game / "index.html").read_bytes())
@@ -76,6 +83,11 @@ async def exercise(game: Path, output: Path, assets: Path | None):
             page = await call("playtest_report", {"offset": page["next_offset"]})
             steps.extend(page["moves"])
     saved = verified_run(output, expected)
+    if sky:
+        verify(
+            status.get("decision") and status["decision"] == saved["decision"],
+            "Decision record mismatch",
+        )
     verify(
         saved["moves"] == steps and public_critique(saved) == status["critique"],
         "MCP delivery mismatch",

@@ -5,54 +5,78 @@
   </picture>
 </h1>
 
-**A game design research and playtesting tool for AI agents.** A game maker can search versioned evidence, challenge a suggestion over MCP and ask a browser player to try a specific build. The maker keeps control of the design.
+**Game design research and playtesting for agents that build games.** FunAtlas connects three parts of a maker’s workflow. Look up an interaction in a real game. Challenge a recommendation over MCP. Give a browser player access to a build and ask for a replayable report.
 
-In one trial, the reviewer suggested a clearer preview on the **fifth and final move**. Replaying the earlier choices showed that the **third move** had already ruled out every win. The maker challenged the advice and changed when the game warns players about extra servings. [Inspect the decision and the possible endings](docs/v03/quick/report.md#check-the-third-decision).
+In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
 
-[Try the demo](#play-the-demo) · [Explore the data](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Read the study](docs/v03/quick/report.md) · [Logo files](brand/README.md)
+[Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [The teapot](brand/README.md)
 
-![Midnight Noodle Club. Two cats have different orders, and each card shows what both cats will eat.](docs/v03/quick/midnight-noodle-club.png)
+![Sky Post, a five-flight delivery game. Each card previews the next flight.](docs/v04/trials/sky-post.png)
 
 ## Play the demo
 
-**Midnight Noodle Club** takes five moves per game. Build the standalone viewer on Linux with Python 3.13, [uv](https://docs.astral.sh/uv/) and GNU Make. After dependency installation, you can play and review the saved runs offline without a database or API key.
+**Sky Post** takes six choices. Fly 22 km in five flights, picking one free card after flight two. Switch between **Test A** and **Test B** at any time. The question mark reopens the tutorial. Finish one round in each test and vote to see both prompts, the makers’ decisions and the recorded exchanges with FunAtlas. Replay your six button choices in both games to see exactly where the results diverge.
+
+To build the three standalone pages use Linux, Python 3.13, [uv](https://docs.astral.sh/uv/) and GNU Make. Once dependencies are available, these commands work without a database, model download or API key.
 
 ```sh
 git clone git@github.com:santisy/project_FunAtlas.git
 cd project_FunAtlas
 uv sync --frozen
 make offline
+make studio-explorer
+make studio-report
 ```
 
-Open **`dist/FunAtlas.html`** in a browser. Without Make, run `uv run --frozen python -m scripts.studio.diner_site --quick --out dist/FunAtlas.html`.
+| Open in your browser | What to try |
+| --- | --- |
+| [`dist/FunAtlas.html`](docs/v04/trials.md#play-and-inspect) | Play and compare two independent designs. Try the optional second comparison where both makers revise the same game. Offline votes stay in the tab. |
+| [`dist/FunAtlas-v0.4-explorer.html`](docs/v04/data.md) | Pick a mechanic, filter by genre and source, open a record and copy its evidence key. |
+| [`dist/FunAtlas-v0.4-report.html`](docs/v04/report.md) | Review the study design, measurements, failures and limits. |
 
-1. Read both lines on **one card**. They tell you what Miso and Nori will eat. Tap it during the guide to preview the next menu for free.
-2. Select **Start playing**. Fill both orders in five taps. Switch between **Test A** and **Test B** at any time. Each game keeps its own progress.
-3. Select **Vote & reveal** after visiting both games. Compare the prompts, tool calls, revisions and replays side by side. Offline votes stay in the tab unless you export them.
-
-Two isolated Codex sessions received the same [brief](eval/quick/brief.txt), [artwork](eval/diner/assets/), preview tool, budget and [revision request](eval/quick/review.txt). One had to consult FunAtlas and review an automated trial. The shared tutorial and controls came later. A preference between these games cannot isolate the effect of a single tool.
+Each comparison uses two isolated Codex sessions with matching prompts, artwork, interface, time limits and tool budgets. One maker has access to FunAtlas and an independent draft playtest. In the shared-draft comparison every card illustration and position is also fixed. A preference between two games is personal evidence. Each pair combines several interventions and represents one generation per condition. Read the [trial protocol](docs/v04/trials.md) before interpreting a vote.
 
 ## What's in the data
 
-The v0.3 snapshot covers **1,244 released Steam titles** tagged Roguelike Deckbuilder. Of these, 687 have searchable evidence and 557 have catalog metadata only.
+The v0.4 catalog contains **7,300 Steam titles** across deckbuilding, puzzles, management, idle, arcade and tabletop games. A discovery group identifies how the title entered the catalog. A [listing audit](docs/v04/catalog.md) found that only 570 of 1,244 titles tagged Roguelike Deckbuilder met both criteria for a clear loop.
 
-| Evidence | Records | What a maker can learn |
-| --- | ---: | --- |
-| Store descriptions | 717 | Find candidate mechanics across 678 games. Check them against actual play. |
-| Dated developer changes | 145 | See what changed in a specific version and which conditions applied. |
-| Individual player accounts | 88 | Identify a possible reaction or competing explanation to test. |
+The frozen study edition contains **15,487 searchable records**. Its **13,316 player accounts** cover 4,099 games. The table counts retained, attributed observations. The first three numeric columns count games. A listed title can have only metadata.
 
-The 233 reviewed notes cover 40 focus games. Some also have store leads. Each record carries its source role and limitations. A single review cannot establish why players enjoyed a game.
+| Group | Listed games | With players | With 10+ player accounts | Steam reviews | Discussion posts | Changes | Wiki rules |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Deckbuilder | 1,244 | 734 | 229 | 6,808 | 74 | 654 | 76 |
+| Puzzle | 1,244 | 844 | 6 | 1,656 | 17 | 72 | 222 |
+| Management | 1,244 | 643 | 4 | 1,236 | 4 | 59 | 90 |
+| Idle | 1,244 | 783 | 5 | 1,412 | 106 | 83 | 19 |
+| Arcade | 1,244 | 670 | 5 | 1,221 | 4 | 57 | 54 |
+| Tabletop | 1,080 | 425 | 2 | 778 | 0 | 48 | 20 |
+| **All groups** | 7,300 | 4,099 | 251 | 13,111 | 205 | 973 | 481 |
+
+The original group received a second sampling pass. Each additional group includes an 80-game depth sample. Most of those groups' other titles have fewer observations. 35 pairs link opposed reactions to the same design feature. One link connects an account to an announced change. Neither kind of link proves a causal effect.
+
+### Which games benefit from another pass?
+
+Two optional updates add **737 individually checked Steam reviews**, bringing the searchable collection to **16,224 records** including **14,053 player accounts**. The [first study](docs/v04/backfill.md) compares selection by popularity with filling gaps in coverage. The [second](docs/v04/depth-round.md) revisits previously unread passages. Together they raised the number of games with at least ten distinct Steam review texts covering three design topics from 18 to 109 in the five additional groups. Another 227 deckbuilders meet that threshold.
+
+In a [masked search assessment](docs/v04/depth-search.md), the first three results directly supported 24 of 25 questions written from the new records. We also [asked the same questions over MCP](docs/v04/depth-answers.md). A separate assistant judged 23 updated answers complete and supported by the citations, up from zero. One answer turned a report of crashes without autosave into a claim of lost progress. The evidence supports testing for that loss. The questions deliberately target gaps filled by the updates, so these scores cannot predict general accuracy. [Select the optional edition](docs/v04/updates.md#use-the-two-historical-updates) to try it with a maker.
+
+Finding a useful source is only part of the job. In a [separate test of 24 design briefs](eval/v04/first-turn/results.md), the writer respected fixed rules less often when examples were present. We publish the [failed experiments](docs/v04/report.md#do-examples-help-a-designer-follow-the-rules) alongside successful searches.
+
+The [collection walkthrough](docs/v04/collection.md) shows how we sample public text and turn it into short, attributed observations. Each observation has a source role and scope. Inspect the version, recorded date, local reaction and [review decisions](docs/v04/quality.md) before borrowing a design. A gameplay rule, a reported feeling and a change listed in patch notes support different claims.
 
 ```sh
-uv run --frozen funatlas-studio --current stats
+uv run --offline --frozen funatlas-studio --expanded stats --by-genre
+uv run --offline --frozen funatlas-studio --expanded stats --by-topic players
+uv run --offline --frozen python -m scripts.studio.field.lineage g544730-r0abaf730568148-8f4bb32d19
 ```
 
-This validates the bundled snapshot without contacting Steam. Trace it through the [sampling method](docs/v02/data.md), [extraction and review process](docs/v03/diner/data.md), [decision log](eval/diner/depth/decisions.tsv) and [edition builder](src/funatlas/studio/depth.py). The repository includes the derived records and source locators. Rechecking the original byte spans requires the private capture.
+Run `make studio-data` to export tables, schemas and audit records. From the extracted archive, `python -I audit/table_check.py` verifies the tables and links without installing FunAtlas. The [dataset guide](docs/v04/data.md) covers public source locators, coverage, failed candidates and limitations. Rechecking every original byte range requires the private captures. The [usage guide](docs/v04/costs.md) distinguishes metered calls, stored responses, cache hits and cost estimates.
 
 ## Connect a local agent
 
-Use PostgreSQL 17 with pgvector in the `public` schema. The default connection is `postgresql:///funatlas` with peer authentication. Set `FUNATLAS_DB` to override it. The installer needs permission to create a schema.
+The CLI and design MCP server both default to v0.4. Run `uv run --offline --frozen funatlas stats --by-genre` to check the selected dataset. `--v03` selects the earlier CLI snapshot and `--pilot` selects v0.2. For new design questions use `consult_design` or `chat --live`. Only the historical pilot uses fixed research plans.
+
+Use PostgreSQL 17 with pgvector in the `public` schema. The default is `postgresql:///funatlas` with peer authentication. Set `FUNATLAS_DB` to override it. The installer needs permission to create a schema.
 
 <details>
 <summary>Start a dedicated database with Docker Compose</summary>
@@ -67,42 +91,49 @@ export FUNATLAS_DB=postgresql://funatlas@127.0.0.1:55432/funatlas
 </details>
 
 ```sh
-make studio-install
-uv run --frozen funatlas-studio --current browse --depth focus --limit 3
+make studio-lexical
+make doctor
+make example
 ```
 
-The installer downloads a pinned multilingual E5 search encoder. Use `make studio-lexical` for text-only retrieval. In the [retrieval evaluation](docs/v03/diner/report.md#data-and-retrieval), adding conversation context put the target source in the top five for 11 of 12 follow-ups, up from 5 with vector search alone. These are small, project-specific tests.
+`make doctor` checks the installed index, key presence and local usage limit without contacting DeepSeek. The [example client](scripts/studio/agent_example.py) opens an MCP session and makes three local calls to find the timer example and inspect the player's account. For multilingual vector ranking, `make setup` installs a pinned E5 search encoder. New design answers use hosted DeepSeek Flash. Only enable [metered calls](docs/v04/agent.md#optional-hosted-conversation) in a trusted process with `DEEPSEEK_API_KEY`. Keep credentials out of game code.
 
-Use [`.mcp.json`](.mcp.json) with a compatible client or launch `uv run --offline --frozen funatlas-mcp` over stdio from the repository root. The `--offline` flag applies to uv. Hosted model calls still use the network.
+Launch `uv run --offline --frozen funatlas-mcp` over stdio from the project root, or use [`.mcp.json`](.mcp.json). The `--offline` flag controls dependency installation. Live consultations still send the brief, conversation context and selected evidence to the provider.
 
-| Task | Tools | Access |
+| Need | Tools | Scope |
 | --- | --- | --- |
-| Find and inspect precedents | `browse_games`, `find_examples`, `inspect_evidence` | Local evidence edition |
-| Check a rule under explicit assumptions | `compare_openings`, `trace_turn`, `analyze_refresh`, `bound_observation` | Local calculations |
-| Ask a question and challenge the answer | `consult_design` | Hosted DeepSeek Flash, metered |
-| Test one approved game | `start_playtest`, `playtest_report`, `find_recovery` | [Separate playtest server](docs/v03/diner/reproduce.md#authorize-one-private-game), metered play and offline recovery search |
+| Find a precedent | `browse_games`, `find_examples`, `inspect_evidence` | [Local evidence](docs/v04/agent.md) |
+| Compare accounts and dates | `compare_player_views`, `inspect_change_context` | Related observations from one title |
+| Check resource limits | `compare_openings`, `trace_turn`, `analyze_refresh`, `bound_observation` | Explicit assumptions and local calculations |
+| Propose a change and challenge it | `consult_design` | [Hosted dialogue](docs/v04/engine.md), with an optional follow-up in the same session |
+| Remember a correction | `submit_feedback`, `feedback_status` | [Opt-in project memory](docs/v04/feedback.md) with operator review |
+| Play and investigate a build | `start_playtest`, `playtest_report`, `find_recovery` | [Separate server](docs/v04/playtest.md) for one authorized turn-based HTML export |
 
-Try asking *“How can I show what both cats will eat before the player taps?”* Then add *“Each card is only 73 pixels wide. Which information belongs on the bowls?”* Keep both turns in one session. The [dialogue engine](src/funatlas/studio/engine.py) uses [contextual retrieval](src/funatlas/studio/design_search.py) to ground its reply. Inspect the cited record before applying the advice.
+The maker can ask for a competing explanation, challenge advice and reject a recommendation. Inspect the [source-selection study](docs/v04/source-check.md) and [correction study](docs/v04/followups.md) for examples where the assistant changed its mind or missed a constraint. A correction stays local to a project. A shared [evidence update](docs/v04/updates.md) requires a separate operator decision and can be rolled back.
 
 ## Run the private web studio
 
-After installing the database edition, run `make studio-quick` and open [127.0.0.1:8866](http://127.0.0.1:8866/). The server binds to loopback and assumes a trusted host. For remote access, use [SSH port forwarding](docs/v03/diner/reproduce.md#metered-work). Hosted votes go to a private SQLite inbox outside the checkout.
+After installing an index, run `make studio-sky` and open [127.0.0.1:8866](http://127.0.0.1:8866/). The workbench uses GNU patch to load an archived game and binds to loopback. For a remote machine, forward the port through SSH. Hosted votes retry automatically and go to a [private inbox](docs/v04/trials.md#inspect-hosted-votes-locally). Keep that inbox out of the repository.
 
-For live consultation, provide `DEEPSEEK_API_KEY` to the trusted MCP process or run `uv run --frozen python -m scripts.studio.workbench --quick --live` with the key in its environment. Design questions send project context and selected evidence to DeepSeek. An authorized playtest sends game observations. Keep secrets out of prompts and configuration files.
+For explicit hosted questions and the checked explorer, build the explorer first, then start the server with this command.
+
+```sh
+uv run --offline --frozen python -m scripts.studio.workbench --sky --live \
+  --explorer dist/FunAtlas-v0.4-explorer.html
+```
 
 ## Verify the results
 
-| Command | What it checks |
+| Command | Checks |
 | --- | --- |
-| `make test` | Formatting, lint, types, archived study checks and offline tests |
-| `make verify` | Studio tests including disposable PostgreSQL schemas and the cached encoder |
-| `make studio-browsers` then `make studio-quick-qa` | Chromium interactions, votes, retry handling and replays using a disposable inbox |
-| `make studio-quick-release` | Verify the browser records against both viewer builds and export a source archive, report and playable HTML under `.cache/studio/` |
+| `make studio-field` | Reconcile samples, decisions, receipts and released evidence offline. |
+| `make test` | Check formatting, lint, types, archived studies and unit tests. |
+| `make verify` | Add disposable PostgreSQL schemas and tests with the cached encoder. |
+| `make studio-qa-browsers` | Install Playwright and both browser builds for the [browser checks](docs/v04/trials.md#reproduce-the-checks). |
+| `make studio-release` | Verify archived QA and export source, dataset, technical report, playable HTML and explorer under `.cache/studio/`. |
 
-Browser checks use Node.js 22 and Playwright. Sandboxed game runs require Linux user namespaces and Bubblewrap. See the [reproduction guide](docs/v03/diner/reproduce.md) and [single-round checks](docs/v03/quick/report.md#reproduce-without-model-calls).
-
-The tests cover all 1,024 possible five-move sequences in each game. They also caught a [reviewer error](docs/v03/quick/slot-2/decision-check.json) that confused a losing action with a disabled one. Automated tests can verify transitions. Enjoyment remains a question for human players.
+Browser checks use Node 22. Playing an untrusted export requires a Linux sandbox with user namespaces and Bubblewrap. Reachability, replay and control behavior can be verified automatically. Evaluating enjoyment requires players.
 
 ## Project status
 
-FunAtlas v0.3 is a research prototype. The [earlier study](docs/v03/diner/report.md), [Wispwood runs](docs/v03/report.md) and [design experiments](docs/v02/design.md) document separate trials. Raw review bodies, real ballots, credentials and model weights are excluded. No project license has been selected. Third-party materials retain their respective rights.
+FunAtlas v0.4 is a research prototype. The [release guide](docs/v04/release.md) identifies the study snapshots, verification limits and decisions still open. The [earlier single-round study](docs/v03/quick/report.md), [diner experiments](docs/v03/diner/report.md), [Wispwood runs](docs/v03/report.md) and [original design experiments](docs/v02/design.md) use separate snapshots. Raw review bodies, real ballots, credentials and model weights are excluded. No project license has been selected. Wikipedia derivatives have their own [attribution and share-alike notice](docs/v04/wiki-notice.md). Other third-party materials retain their respective rights.

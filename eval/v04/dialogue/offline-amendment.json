@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-12-15T15:29:17+00:00",
+  "scope": "Expanded protocol with synthetic groups on archived evidence, two hosted stages replaced by scripted completions. No participant data, live generation or independent question inputs.",
+  "versions": {
+    "python": "3.13.5",
+    "mcp": "2.3.0",
+    "pytest": "9.2.0",
+    "psycopg": "3.3.10",
+    "pydantic": "2.14.4",
+    "onnxruntime": "1.32.0"
+  },
+  "test_command": "pytest -q --full tests/studio/test_v4_dialogue.py tests/studio/test_v4_dialogue_genres.py tests/studio/test_design.py tests/studio/test_diner.py tests/studio/test_pack.py tests/studio/test_mcp.py tests/studio/test_store.py --tb=short",
+  "result": "104 passed in 67.47s (0:01:07)",
+  "fixtures": {
+    "genre_scope": "Apply all six labels to archived evidence as artificial partitions. Restrict search with terms, filter-only requests, patch analogies and semantic reranking. Verify genre changes, incompatible pins and metadata gaps.",
+    "representation": "Place all 40 ordinary text hits into one synthetic group. Assign five lower-ranked titles to distinct groups. All six groups appeared among the first six balanced results, before and after rank fusion. This is an adversarial construction without relevance judgments.",
+    "private_review": "Send a pending playtest note over MCP. Review and approve model sharing through a separate operator. Reopen the project with a second client. Withdraw approval and check that both the generated summary and answer are absent from the next input.",
+    "attribution": "A synthetic Wikipedia reference survived MCP consultation and a separate record inspection. The article did not count as a player account.",
+    "key_substitution": "Swap the scoring target in a synthetic one-question TSV while keeping the same designer input and cached plan. All candidate rankings remained identical."
+  },
+  "static_checks": {
+    "ruff_lint_and_format_files": 18,
+    "mypy_strict_modules": 11
+  },
+  "test_files": {
+    "tests/studio/test_v4_dialogue.py": "56e96116bb480cb07b245744c7f782f26d682248c916b0fe091a9923dc64177e",
+    "tests/studio/test_v4_dialogue_genres.py": "d3ffe21912076d5f7654bb1317c566fb0025105ab6a206057c4dd59f6db8691b"
+  },
+  "byte_identical_replays": {
+    "dev-v03.json": "421935a59a5e9975cbf1c3608bec3c346ab63d3493f63f8925088e8361024420",
+    "names.json": "746dc29908fa790f15e96589f4237c8733775bee32f29ce5933b6c10aeb2e66e",
+    "retrieval-lock.json": "c4ca62f98b31b3ba727d001b7f514183e084bc2642bb60b0104dcaef1bfcc5ce"
+  },
+  "retired_registration": "3d67010bdaec26dd61b4738fb08bb8fead8b274073e27f034221d4d8c6b59607"
+}

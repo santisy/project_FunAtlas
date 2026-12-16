@@ -1,0 +1,347 @@
+{
+  "judgments_sha256": "11de6630616dca93c8deaaf1de4265891e2b2f80ebedd81f07307375406365fe",
+  "measures": {
+    "legacy": {
+      "questions": 12,
+      "with_direct": 3,
+      "only_arm_with_direct": 0,
+      "slots": 60,
+      "empty": 0,
+      "direct": 3,
+      "partial": 15,
+      "target_misses": 9,
+      "misses_with_direct": 0
+    },
+    "scoped": {
+      "questions": 12,
+      "with_direct": 6,
+      "only_arm_with_direct": 3,
+      "slots": 60,
+      "empty": 5,
+      "direct": 6,
+      "partial": 25,
+      "target_misses": 6,
+      "misses_with_direct": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "q08",
+      "legacy": {
+        "labels": [
+          "r084",
+          "r051",
+          "r037",
+          "r067",
+          "r059"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 1
+      },
+      "scoped": {
+        "labels": [],
+        "exact": false,
+        "direct": 0,
+        "partial": 0
+      }
+    },
+    {
+      "id": "q11",
+      "legacy": {
+        "labels": [
+          "r081",
+          "r031",
+          "r068",
+          "r076",
+          "r071"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 1
+      },
+      "scoped": {
+        "labels": [
+          "r076",
+          "r010",
+          "r066",
+          "r069",
+          "r081"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 0
+      }
+    },
+    {
+      "id": "q20",
+      "legacy": {
+        "labels": [
+          "r093",
+          "r019",
+          "r074",
+          "r005",
+          "r028"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 0
+      },
+      "scoped": {
+        "labels": [
+          "r093",
+          "r074",
+          "r041",
+          "r005",
+          "r050"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 0
+      }
+    },
+    {
+      "id": "q23",
+      "legacy": {
+        "labels": [
+          "r008",
+          "r049",
+          "r065",
+          "r090",
+          "r025"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 2
+      },
+      "scoped": {
+        "labels": [
+          "r087",
+          "r008",
+          "r065",
+          "r090",
+          "r027"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 3
+      }
+    },
+    {
+      "id": "q32",
+      "legacy": {
+        "labels": [
+          "r070",
+          "r073",
+          "r095",
+          "r016",
+          "r013"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 2
+      },
+      "scoped": {
+        "labels": [
+          "r070",
+          "r013",
+          "r046",
+          "r095",
+          "r044"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 3
+      }
+    },
+    {
+      "id": "q35",
+      "legacy": {
+        "labels": [
+          "r035",
+          "r060",
+          "r055",
+          "r033",
+          "r045"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 1
+      },
+      "scoped": {
+        "labels": [
+          "r045",
+          "r054",
+          "r091",
+          "r036",
+          "r024"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 2
+      }
+    },
+    {
+      "id": "q44",
+      "legacy": {
+        "labels": [
+          "r072",
+          "r094",
+          "r021",
+          "r053",
+          "r061"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 0
+      },
+      "scoped": {
+        "labels": [
+          "r072",
+          "r052",
+          "r026",
+          "r038",
+          "r015"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 1
+      }
+    },
+    {
+      "id": "q47",
+      "legacy": {
+        "labels": [
+          "r030",
+          "r018",
+          "r017",
+          "r023",
+          "r080"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 1
+      },
+      "scoped": {
+        "labels": [
+          "r064",
+          "r088",
+          "r018",
+          "r075",
+          "r062"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 3
+      }
+    },
+    {
+      "id": "q56",
+      "legacy": {
+        "labels": [
+          "r048",
+          "r047",
+          "r007",
+          "r032",
+          "r058"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 2
+      },
+      "scoped": {
+        "labels": [
+          "r007",
+          "r032",
+          "r082",
+          "r039",
+          "r001"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 4
+      }
+    },
+    {
+      "id": "q59",
+      "legacy": {
+        "labels": [
+          "r006",
+          "r040",
+          "r089",
+          "r085",
+          "r012"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 2
+      },
+      "scoped": {
+        "labels": [
+          "r006",
+          "r009",
+          "r057",
+          "r089",
+          "r056"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 3
+      }
+    },
+    {
+      "id": "q68",
+      "legacy": {
+        "labels": [
+          "r003",
+          "r034",
+          "r022",
+          "r079",
+          "r002"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 0
+      },
+      "scoped": {
+        "labels": [
+          "r043",
+          "r014",
+          "r042",
+          "r063",
+          "r092"
+        ],
+        "exact": true,
+        "direct": 1,
+        "partial": 2
+      }
+    },
+    {
+      "id": "q71",
+      "legacy": {
+        "labels": [
+          "r011",
+          "r029",
+          "r083",
+          "r078",
+          "r077"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 3
+      },
+      "scoped": {
+        "labels": [
+          "r077",
+          "r083",
+          "r086",
+          "r020",
+          "r004"
+        ],
+        "exact": false,
+        "direct": 0,
+        "partial": 4
+      }
+    }
+  ]
+}

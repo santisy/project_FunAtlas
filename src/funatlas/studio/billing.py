@@ -24,11 +24,13 @@ def reserved(body: dict[str, Any]) -> int:
 
 def charged(reply: Completion) -> int:
     u = reply.usage
-    return (
-        200 * (u.prompt_tokens - u.prompt_cache_hit_tokens)
-        + 4 * u.prompt_cache_hit_tokens
-        + 800 * u.completion_tokens
-    )
+    return peak_units(u.prompt_tokens, u.prompt_cache_hit_tokens, u.completion_tokens)
+
+
+def peak_units(prompt: int, cached: int, generated: int) -> int:
+    if not 0 <= cached <= prompt or generated < 0:
+        raise ValueError("Invalid token totals")
+    return 200 * (prompt - cached) + 4 * cached + 800 * generated
 
 
 def replayed(folder: Path) -> list[dict[str, Any]]:

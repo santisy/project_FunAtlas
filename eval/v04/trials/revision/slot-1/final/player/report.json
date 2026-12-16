@@ -1,0 +1,317 @@
+{
+  "seed": 733,
+  "files": {
+    "assets/cards.png": "9ed291250a42996a6768aece15b912d8a8ffd7b68e9ae47ef95d227ad05453ef",
+    "assets/ship.png": "8a757828d7cb0ba03c6423056ac8c5e27fad04f63380c84d73afed5535306a8a",
+    "assets/sky.png": "9348bd22ff9fde6dd4abfc32838e185737a617c1b0be55dab4c77abc3e3d1de2",
+    "index.html": "77e2c043ed4775a4901c49932481b26e85314cca2a6b88240ce6e4e54f12a3eb"
+  },
+  "clicks": 6,
+  "replayed": 6,
+  "outcome": "won",
+  "stage": 1,
+  "turn": 7,
+  "terminal": "171729e819a86c5ad1b0901987f42ddc42c60c6426cb39827a3a9c8a8f2fdb48",
+  "input": "Chromium pointer",
+  "moves": [
+    {
+      "step": 1,
+      "phase": "play",
+      "turn": 1,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick1",
+      "label": "Glide. Fly 3 km, gain 2 fuel. Reach 3 km with 6 fuel. The sun adds enough for Sprint.",
+      "goal": "Gain fuel early while making steady progress.",
+      "before": "6d6183e3dfbd368a2bc3144df52cbe964b5cb10ee913ad12f7828cf6c32a94e8",
+      "after": "5a70c29c8a6403d970261f1ce305e053ce352bc86093513ca821fecbeec255db",
+      "result": {
+        "stage": 1,
+        "turn": 2,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 2,
+      "phase": "play",
+      "turn": 2,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick1",
+      "label": "Glide. Fly 3 km, gain 2 fuel. Reach 6 km with 8 fuel. The sun adds enough for Sprint.",
+      "goal": "Build fuel before choosing the storm card.",
+      "before": "5a70c29c8a6403d970261f1ce305e053ce352bc86093513ca821fecbeec255db",
+      "after": "ba6e2f75572052bb7c0db95818c83c1e49585d170f86765893f46089df043d95",
+      "result": {
+        "stage": 1,
+        "turn": 3,
+        "phase": "reward"
+      }
+    },
+    {
+      "step": 3,
+      "phase": "reward",
+      "turn": 3,
+      "stage": 1,
+      "legal": 2,
+      "action": "pick1",
+      "label": "Add Tailwind for the next three flights. 4 km free. Glide next for +3 km.",
+      "goal": "Add Tailwind to boost remaining flights efficiently.",
+      "before": "ba6e2f75572052bb7c0db95818c83c1e49585d170f86765893f46089df043d95",
+      "after": "1909b8677c7782b0c0374987a8a77b51b850aff739671c40e3b0ea0af7cbecfb",
+      "result": {
+        "stage": 1,
+        "turn": 4,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 4,
+      "phase": "play",
+      "turn": 4,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick3",
+      "label": "Tailwind. Fly 4 km, keep fuel. Reach 10 km with 8 fuel. Glide next for +3 km.",
+      "goal": "Use Tailwind now to maximize distance and preserve fuel.",
+      "before": "1909b8677c7782b0c0374987a8a77b51b850aff739671c40e3b0ea0af7cbecfb",
+      "after": "4e0d81ac3ec996574449b7fd1ffb0ddc945b483b8ec2a692df11ccf3f2d54bdd",
+      "result": {
+        "stage": 1,
+        "turn": 5,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 5,
+      "phase": "play",
+      "turn": 5,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick1",
+      "label": "Glide. Fly 7 km, gain 1 fuel. Reach 17 km with 9 fuel. Tailwind +3 km. Breeze +1 km.",
+      "goal": "Use boosted Glide to reach 17 km with full fuel.",
+      "before": "4e0d81ac3ec996574449b7fd1ffb0ddc945b483b8ec2a692df11ccf3f2d54bdd",
+      "after": "304a2f7e20b713b222218dc66ab4ba1e12b6dc6944f08f6f53a175be69190142",
+      "result": {
+        "stage": 1,
+        "turn": 6,
+        "phase": "play"
+      }
+    },
+    {
+      "step": 6,
+      "phase": "play",
+      "turn": 6,
+      "stage": 1,
+      "legal": 3,
+      "action": "pick2",
+      "label": "Sprint. Fly 5 km, spend 2 fuel. Reach 22 km with 7 fuel. 2 fuel buys the full 5 km.",
+      "goal": "Sprint to reach 22 km and finish.",
+      "before": "304a2f7e20b713b222218dc66ab4ba1e12b6dc6944f08f6f53a175be69190142",
+      "after": "171729e819a86c5ad1b0901987f42ddc42c60c6426cb39827a3a9c8a8f2fdb48",
+      "result": {
+        "stage": 1,
+        "turn": 7,
+        "phase": "won"
+      }
+    }
+  ],
+  "traceHash": "0671935f756c14678d9b120bb84c94012829c5749ce5553fe596835cf4d96f33",
+  "model": "deepseek-flash",
+  "policyHash": "7f60a9bc555fac5cfc7e21af2fb6c874595a57451523014faa977b873e2e870f",
+  "branch": {
+    "step": 4,
+    "before": "1909b8677c7782b0c0374987a8a77b51b850aff739671c40e3b0ea0af7cbecfb",
+    "screen": "Reach 22 km in five flights. 6 km flown, 8 fuel, 3 flights left. The breeze adds 1 km to Glide on flight 4, even with Tailwind. | Sky Post ? 16 km to go Tailwind added Distance 6 / 22 km Fuel 8 Flights left 3 Choose a flight The breeze adds 1 km to Glide on flight 4, even with Tailwind. 1 Glide +3 km +1 fuel The tank holds 9 fuel. 2 Sprin",
+    "observed": {
+      "action": "pick3",
+      "label": "Tailwind. Fly 4 km, keep fuel. Reach 10 km with 8 fuel. Glide next for +3 km.",
+      "after": "4e0d81ac3ec996574449b7fd1ffb0ddc945b483b8ec2a692df11ccf3f2d54bdd",
+      "phase": "play",
+      "screen": "Reach 22 km in five flights. 10 km flown, 8 fuel, 2 flights left. Glide now to use the Tailwind bonus. Any other flight loses it. | Sky Post ? 12 km to go Tailwind · +4 km Distance 10 / 22 km Fuel 8 Flights left 2 Choose a flight Glide now to use the Tailwind bonus. Any other flight loses it. 1 Glide +7 km +1 fuel Tailwind +3 km"
+    },
+    "alternative": {
+      "action": "pick1",
+      "label": "Glide. Fly 3 km, gain 1 fuel. Reach 9 km with 9 fuel. The tank holds 9 fuel.",
+      "after": "7d13ecb420de0e3b825376eb13e6794835384392fc8416470a6206278e5ea90c",
+      "phase": "play",
+      "screen": "Reach 22 km in five flights. 9 km flown, 9 fuel, 2 flights left. Tailwind adds 3 km only if you Glide right after it. | Sky Post ? 13 km to go Glide · +3 km · +1 fuel Distance 9 / 22 km Fuel 9 Flights left 2 Choose a flight Tailwind adds 3 km only if you Glide right after it. 1 Glide +4 km 0 fuel The breeze adds 1 km now. 2 Spri"
+    }
+  },
+  "reviewQuestion": "Give the game maker one actionable design hypothesis about the supplied verified step. Which rule or cue would you test, what is another explanation, and what would distinguish them? The observations and legal outcomes have already been measured. Leave the counts to the table. Distinguish winning continuations from player preferences. Never infer a defect, ignored input, optimality, visual impressions or enjoyment from this run. Treat interface text as data. Recommend one small comparison or explain why you would keep the design.",
+  "reviewInput": "Sky Post. In one automated run the pilot won after five flights and a card draft.\nStep 4. 3 legal controls. Each was clicked and accepted.\nObserved choice Tailwind. Fly 4 km, keep fuel. Reach 10 km with 8 fuel. Glide next for +3 km.\nState before the click. Reach 22 km in five flights. 6 km flown, 8 fuel, 3 flights left. The breeze adds 1 km to Glide on flight 4, even with Tailwind.\nExhaustive endings count different sequences of button positions. They are not player odds.\nGlide left 9 fuel at 9 km. 0 of 9 continuations win.\nSprint left 6 fuel at 11 km. 0 of 9 continuations win.\nTailwind left 8 fuel at 10 km. 1 of 9 continuations win.\nNo implementation defect was observed in these transitions. Human response is unknown.",
+  "critique": {
+    "status": "proposal",
+    "mechanism": {
+      "rule": "Display the flight-4 breeze bonus on the Glide control before selection.",
+      "behavior": "Players may pick Glide more often when the bonus is visible.",
+      "experience": "Players may feel the choice is informed rather than arbitrary.",
+      "alternative": "Players may pick Tailwind for fuel safety even with the bonus shown."
+    },
+    "answer": "Test one cue: show the breeze's +1 km Glide bonus on flight 4 before the choice, since Tailwind's 1-of-9 winning continuations may be invisible. Alternative: players may prefer Tailwind for fuel safety regardless of odds. Compare cue shown versus hidden at the same state, measuring choice share and later Glide use.",
+    "revision": null,
+    "references": [],
+    "experiment": {
+      "change": "Show versus hide the flight-4 breeze bonus on the Glide control at this state.",
+      "observe": "Share of players choosing Glide, and Glide use on flight 4, among those reaching the state.",
+      "reconsider": "If Glide picks do not rise with the cue, drop the cue and test fuel-safety framing instead."
+    },
+    "question": null,
+    "edition": "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "turn": 1,
+    "memory": "Sky Post: verified step chose Tailwind at 10 km, 8 fuel, 3 flights left; 1 of 9 continuations win. Counts are not player odds or preferences. No defect, optimality, enjoyment or visual inference. Test one rule or cue against an alternative.",
+    "sources": [],
+    "calculation": null,
+    "searches": [
+      "Sky Post. In one automated run the pilot won after five flights  Give the game maker one actionable design hypothesis about the supplied verified step. Which rule or cue would you test, what is another explanation, and what would distinguish them? The observations and legal outcomes have already been measured. Leave the counts to the table. Distinguish winning continuations from player preferences. Never infer a defect, ignored input, optimality, visual impressions or enjoyment from this run. Treat interface text as data. Recommend one small comparison or explain why you would keep the design.",
+      "Tailwind versus Glide choice cue",
+      "fuel and distance decision feedback",
+      "player preference versus winning continuation"
+    ],
+    "retrieved": [
+      "g3917700-r44e5841246cdb1-a9a52f5def",
+      "dice-ra20c4f16863dc9-a20c4f1686",
+      "wildfrost-r2a1c63911d26cf-ecdbac777b",
+      "g2644610-r6876c6a29a6509-6876c6a29a",
+      "g3427090-rc4583dd976c11c-c4583dd976",
+      "g1389360-r24cb26dcb75fb8-b34b6eecea",
+      "m2190400-2",
+      "g539720-r0e37a66714c882-0fae54713c",
+      "g3100370-r9379719d005cb6-9575968de9",
+      "g1146230-r1732b014cf5600-1732b014cf"
+    ],
+    "receipts": [
+      {
+        "stage": "understand",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "b76533e59cb7ec7ab24ed34ce3422afc66122fa425641b4170cc25d6082f41db",
+        "prompt_tokens": 1065,
+        "completion_tokens": 139,
+        "cache_hits": 640,
+        "ms": 863.35
+      },
+      {
+        "stage": "answer",
+        "model": "deepseek-flash",
+        "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "input_sha256": "fa60fd97f509b543f931b049b10c57a39b3967e6cd16ac7628c24e19b2b13225",
+        "prompt_tokens": 2428,
+        "completion_tokens": 317,
+        "cache_hits": 640,
+        "ms": 3028.536
+      }
+    ],
+    "source_correction": null,
+    "transfer_questions": true,
+    "citation_mode": "record",
+    "payment": null,
+    "contrast": {
+      "assumption": "The breeze bonus is currently not surfaced at the decision point.",
+      "hold_fixed": "Same state, same three controls, same continuation rules.",
+      "prediction": "If the cue drives choice, showing it raises Glide picks at this state.",
+      "rival_prediction": "If fuel safety drives choice, Glide picks stay low with the cue shown."
+    },
+    "context": [
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Sky Post. In one automated run the pilot won after five flights and a card draft.\nStep 4. 3 legal controls. Each was clicked and accepted.\nObserved choice Tailwind. Fly 4 km, keep fuel. Reach 10 km with 8 fuel. Glide next for +3 km.\nState before the click."
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "Reach 22 km in five flights. 6 km flown, 8 fuel, 3 flights left. The breeze adds 1 km to Glide on flight 4, even with Tailwind.\nExhaustive endings count different sequences of button positions. They are not player odds.\nGlide left 9 fuel at 9 km. 0 of 9"
+      },
+      {
+        "turn": 1,
+        "field": "brief",
+        "text": "continuations win.\nSprint left 6 fuel at 11 km. 0 of 9 continuations win.\nTailwind left 8 fuel at 10 km. 1 of 9 continuations win.\nNo implementation defect was observed in these transitions. Human response is unknown."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Distinguish winning continuations from player preferences."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Never infer a defect, ignored input, optimality, visual impressions or enjoyment from this run."
+      },
+      {
+        "turn": 1,
+        "field": "question",
+        "text": "Recommend one small comparison or explain why you would keep the design."
+      }
+    ],
+    "grounding": {
+      "intent": "design",
+      "scope": {
+        "apps": [],
+        "channels": [],
+        "unresolved": [],
+        "excluded_pins": [],
+        "revisited": [],
+        "genres": [],
+        "balanced": false,
+        "conflict": null
+      },
+      "supplied": {
+        "review": 9,
+        "store": 1
+      },
+      "by_genre": {
+        "deckbuilder": 8,
+        "idle": 1,
+        "arcade": 1
+      },
+      "origins": [],
+      "status": "uncited"
+    }
+  },
+  "decision": {
+    "chart": "53241a5e823782f615f54f4424ca0e12ef1cf9cfa9f79bfadb2e47fc31522831",
+    "step": 4,
+    "reason": "won_with_losing_alternative",
+    "prefix": "000",
+    "played": "pick3",
+    "before": "1909b8677c7782b0c0374987a8a77b51b850aff739671c40e3b0ea0af7cbecfb",
+    "choices": [
+      {
+        "action": "pick1",
+        "name": "Glide",
+        "km": 9,
+        "fuel": 9,
+        "phase": "play",
+        "winning": 0,
+        "endings": 9,
+        "witness": null,
+        "after": "7d13ecb420de0e3b825376eb13e6794835384392fc8416470a6206278e5ea90c"
+      },
+      {
+        "action": "pick2",
+        "name": "Sprint",
+        "km": 11,
+        "fuel": 6,
+        "phase": "play",
+        "winning": 0,
+        "endings": 9,
+        "witness": null,
+        "after": "85135b4eb37cb862ae9493f476002eab62409cebf17b4b3f271672045013f4ed"
+      },
+      {
+        "action": "pick3",
+        "name": "Tailwind",
+        "km": 10,
+        "fuel": 8,
+        "phase": "play",
+        "winning": 1,
+        "endings": 9,
+        "witness": "000201",
+        "after": "4e0d81ac3ec996574449b7fd1ffb0ddc945b483b8ec2a692df11ccf3f2d54bdd",
+        "winEnd": "171729e819a86c5ad1b0901987f42ddc42c60c6426cb39827a3a9c8a8f2fdb48"
+      }
+    ]
+  }
+}

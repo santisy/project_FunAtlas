@@ -1,0 +1,17 @@
+# Do the additional reviews reach a maker's answer?
+
+Registered on December 16, 2026 after the [local search comparison](depth-search.md) and before collecting any consultation in this study. The 25 [questions](../../eval/v04/depth-round/questions.tsv) came from the added records. This diagnostic deliberately favors the update and reuses known examples. It estimates neither typical demand nor an effect on game quality.
+
+## Fixed procedure
+
+Use the same current FunAtlas v0.4 server in two independent stdio MCP sessions, one on the base vector edition and one on the approved [two-step update](depth-round.md). Lock the plan, scripts, question order, answer key, editions, deployment and a commitment to a random masking seed before generation. Use the default daily limit and hosted DeepSeek Flash only. Disable project reviews, agent handoff and experimental review. Use both installed indexes read-only.
+
+Follow question order. Start with the base on odd pairs and the update on even pairs. Call `consult_design` once per side with exactly the unmodified question, `channel="review"` and `new_project=true`. No external app ID, genre, title, context or key enters the request. Search, rewriting, optional follow-up and format repairs are the ordinary service behavior. Call `inspect_evidence` in the same session for each returned citation set. Save the inspection digest. Keep all failures. Never rerun a turn. Aim below CNY 0.50 at peak rates. Stop new consultations at CNY 0.45 of returned receipts or on a budget, provider or transport failure. Count any unreached slots as misses. Report incomplete accounting if a failed request returned no receipt.
+
+## Assessment
+
+A separate assistant rates both sides independently. Randomize question order and left and right with the committed seed. Show the question, the public answer text and any clarification, and only cited game names, review statements, versions and limitations. Hide status, keys, assignments, history, ranks and receipts. Replace any inline evidence identifiers with a neutral label. Missing answers remain visible as null.
+
+Use one row per side in panel order. Record `direct` when the answer supplies every requested detail at the requested scope, `partial` for a relevant incomplete answer and `none` for an unrelated response or absence. A named game must match. An anonymous question can be answered by any game satisfying the interaction and conditions. Independently mark grounding true if every concrete factual assertion follows from the cited statements with the correct speaker, scope and qualifications. A truthful statement of missing evidence can be grounded. Mark missing responses none and ungrounded. Judge only the factual response, excluding transfer questions and any design plans. Seal judgments before decoding.
+
+The primary measure counts direct, grounded answers with at least one successfully inspected citation. Count paired gains and losses with all 25 in the denominator. Report the 15 named and 10 anonymous cases separately. Distinguish answers citing the designated record from successful alternatives. Track the designated key in the first writer's evidence, first reported citations, selected evidence, selected citations and cited explanations. A review can be in the supplied evidence without being cited. The key is absent by construction in the base. Inspect failures at each step. Compare within this study only. One generation per side combines retrieval and generation variability. One masked assistant is a fallible reader.

@@ -6,10 +6,12 @@ from pydantic import Field, StringConstraints, model_validator
 
 from ..steam import AppId
 from .discovery import Citation, Kind, cite
+from .genres import Genre
 from .names import normalize
 from .pack import Pack
 from .records import Operator, Phase
-from .retrieval import STOP, fuse, rank
+from .retrieval import STOP, evidence_apps, fuse, interleave, rank, validate_genre
+from .revision_types import ReviewState, snapshot
 from .service import Library
 from .sources import Digest, Key, Record
 
@@ -111,12 +113,23 @@ def subject(pack: Pack, query: str, apps: list[int]) -> str:
     return " ".join(t for t in text.split() if t not in STOP and t not in GENERIC and len(t) > 1)
 
 
-def find(lib: Library, filters: Filter) -> Examples:
+def find(
+    lib: Library,
+    filters: Filter,
+    *,
+    genre: Genre | None = None,
+    reviews: ReviewState | None = None,
+    across_genres: bool = False,
+) -> Examples:
     p = lib.pack
+    reviews = reviews or snapshot(lib)
     apps = scope(p, filters.query, filters.app, filters.topic)
+    validate_genre(p, genre, apps)
     if filters.limit < len(apps):
         raise ValueError("Allow at least one result per named game")
     term = subject(p, filters.query, apps)
+    if across_genres and (genre or apps or not term):
+        raise ValueError("Compare genres using search terms without a game or genre filter")
     semantic = filters.match == "semantic"
     if semantic:
         if not lib.encoder:
@@ -138,20 +151,28 @@ def find(lib: Library, filters: Filter) -> Examples:
             )
             if not term:
                 if app is None and not any(
-                    (filters.topic, filters.phase, filters.operator, filters.kind)
+                    (filters.topic, filters.phase, filters.operator, filters.kind, genre)
                 ):
                     keys = []
                 else:
+                    allowed = evidence_apps(p, [genre]) if genre else None
                     rows = conn.execute(
                         """SELECT key FROM atlas_unit
                         WHERE edition=%(edition)s AND app IS NOT NULL
+                        AND key<>ALL(%(excluded)s::text[])
                         AND (%(app)s::bigint IS NULL OR app=%(app)s)
+                        AND (%(allowed)s::bigint[] IS NULL OR app=ANY(%(allowed)s))
                         AND (%(topic)s::text IS NULL OR %(topic)s=ANY(topics))
                         AND (%(phase)s::text IS NULL OR phase=%(phase)s)
                         AND (%(op)s::text IS NULL OR op=%(op)s)
                         AND (%(kind)s::text IS NULL OR kind=%(kind)s)
                         ORDER BY (kind='lead'),(kind<>'change'),key LIMIT %(limit)s""",
-                        {**base, "limit": filters.limit},
+                        {
+                            **base,
+                            "limit": filters.limit,
+                            "allowed": allowed,
+                            "excluded": reviews.excluded,
+                        },
                     ).fetchall()
                     keys = [r["key"] for r in rows]
             else:
@@ -160,6 +181,9 @@ def find(lib: Library, filters: Filter) -> Examples:
                     lib,
                     term,
                     apps=[app] if app is not None else None,
+                    genres=[genre] if genre else [],
+                    balanced=across_genres,
+                    excluded=reviews.excluded,
                     topic=filters.topic,
                     phase=filters.phase,
                     operator=filters.operator,
@@ -174,6 +198,8 @@ def find(lib: Library, filters: Filter) -> Examples:
                     if semantic
                     else [k for k in fuse(result.lexical, result.vector) if k in lex]
                 )
+                if across_genres:
+                    keys = interleave(p, keys)
             if not keys and app is not None:
                 missing.append(app)
             groups.append(keys)
