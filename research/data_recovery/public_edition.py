@@ -81,7 +81,7 @@ def files(folder, state):
     if folder.name in INDIVIDUAL:
         check(meta["individual"] is True, "Missing individual checks")
     elif primary:
-        check(meta["individual"] is False, "Incorrect stage type")
+        check(meta["individual"] is (meta["admission"] == module.STRICT), "Incorrect stage type")
     elif meta["individual"]:
         expected.add("assessments.tsv")
     else:

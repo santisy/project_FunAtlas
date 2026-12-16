@@ -23,31 +23,53 @@ from .source_validation import verify_sources
 
 FORMAT = "funatlas-review-stage-2"
 FIELDS = (*supplement.FIELDS[:6], *single_screen.STAGES)
+STRICT = "all-paired"
 
 
-def proof(wave):
-    return dict(
+def proof(wave, *, complete=False):
+    result = dict(
         output=file_hash(Path(__file__)),
         audit=file_hash(single_audit.paths(wave)[3]),
         accounting=file_hash(single_audit.cost(wave)),
         protocol=file_hash(single_screen.PLAN),
     )
+    if complete:
+        from . import strict_review
+
+        result["complete"] = file_hash(strict_review.paths(wave)[2])
+    return result
 
 
 def public(wave, manifest):
+    complete = manifest["admission"] == STRICT
     check(
         wave in single_screen.WAVES
         and manifest["format"] == FORMAT
         and manifest["stage"] == wave
-        and manifest["individual"] is False
-        and manifest["proof"] == proof(wave),
+        and manifest["individual"] is complete
+        and manifest["proof"] == proof(wave, complete=complete),
         "Unexpected single-screen manifest",
     )
-    audit, eligible, votes = single_audit.public(wave)
     counts = manifest["counts"]
-    policy = "audited" if audit["qualified"] else "sample-only"
+    if complete:
+        from . import strict_review
+
+        audit, eligible, votes = strict_review.public(wave)
+        full = audit["groups"]["combined"]["all_three"]
+        check(
+            eligible.keys() == votes.keys()
+            and full["n"] == len(eligible)
+            and counts["held"] == full["n"] - full["both_yes"]
+            and counts["passed"] + counts["repeated_claim"] == full["both_yes"],
+            "Missing or disputed individual approval",
+        )
+        return eligible, votes
+    # Replay the historical sample-only records used by the separate census procedure.
+    # A qualified batch never authorizes an ungraded release.
+    audit, eligible, votes = single_audit.public(wave)
     check(
-        manifest["admission"] == policy
+        manifest["admission"] == "sample-only"
+        and audit["qualified"] is False
         and audit["potential"] == len(eligible)
         and counts["held"] == audit["withheld"]
         and counts["passed"] + counts["repeated_claim"] == audit["paired"] + audit["unsampled"],
@@ -128,6 +150,7 @@ def convert(wave, ref, result, paired, source):
 
 def select(wave, pairs, results, seen):
     audit, eligible, votes = results
+    check(eligible.keys() == votes.keys(), "Every approval must have two grades")
     selected = []
     consumed = set()
     repeated = 0
@@ -138,27 +161,26 @@ def select(wave, pairs, results, seen):
         uid = single_audit.mask(wave, ref["item"])
         check(uid not in consumed and uid in eligible, "Unreviewed or duplicated approval")
         consumed.add(uid)
-        reading = votes.get(uid)
-        if reading is None:
-            if not audit["qualified"]:
-                continue
-        elif not (len(reading) == 2 and all(tuple(r[:3]) == (1, 1, 1) for r in reading)):
+        reading = votes[uid]
+        if not (len(reading) == 2 and all(tuple(r) == (1, 1, 1, 1, 1) for r in reading)):
             continue
         norm = clean_key(record["checked"]["statement"])
         if norm in seen:
             repeated += 1
             continue
         seen.add(norm)
-        selected.append((ref, record, reading is not None, resolve(ref)))
+        selected.append((ref, record, True, resolve(ref)))
     check(
         consumed == eligible.keys()
-        and len(selected) + repeated == audit["paired"] + audit["unsampled"],
+        and len(selected) + repeated == audit["groups"]["combined"]["all_three"]["both_yes"],
         "Wrong set of admissible claims",
     )
     return selected, repeated
 
 
 def stage(wave, *, write=False):
+    from . import strict_review
+
     parents = (
         *public_edition.PANELS,
         "reach",
@@ -166,7 +188,8 @@ def stage(wave, *, write=False):
         *single_screen.WAVES[: single_screen.WAVES.index(wave)],
     )
     state, _, _ = public_edition.load(parents)
-    pairs, results = single_audit.run(wave, write=write)
+    pairs, _ = single_audit.run(wave)
+    results = strict_review.public(wave)
     selected, repeated = select(
         wave, pairs, results, {clean_key(n.statement) for n in state.pack.notes.values()}
     )
@@ -178,9 +201,7 @@ def stage(wave, *, write=False):
         row = dict(zip(FIELDS, line, strict=True))
         key = item.note.key
         uid = single_audit.mask(wave, key)
-        public_edition.binding(
-            wave, key, row, votes.get(uid), individual=not audit["qualified"], primary=True
-        )
+        public_edition.binding(wave, key, row, votes[uid], individual=True, primary=True)
         check(row["route"] == "prioritize", "Cannot publish controls")
         public_edition.sampled_fields(decisions[uid], row, item, state.pack.genres)
         fingerprint = public_edition.observation(item, screening, row)
@@ -196,13 +217,13 @@ def stage(wave, *, write=False):
         baseline=PARENT,
         parent=state.pack.revision,
         child=child.pack.revision,
-        proof=proof(wave),
-        individual=False,
-        admission="audited" if audit["qualified"] else "sample-only",
+        proof=proof(wave, complete=True),
+        individual=True,
+        admission=STRICT,
         files={k: digest(v) for k, v in files.items()},
         counts=dict(
             passed=len(entries),
-            held=audit["withheld"],
+            held=len(decisions) - audit["groups"]["combined"]["all_three"]["both_yes"],
             repeated_claim=repeated,
             games=len({r.app for r, _, _ in entries}),
             zero_at_baseline=len({s[0]["app"] for s in selected if s[0]["depth"] == 0}),
