@@ -34,6 +34,7 @@ class Library:
     reviews: Callable[[], ReviewState] | None = None
     # Reproduction of pre-release studies is selected by their own process, never by a maker.
     registered_dialogue: bool = False
+    evidence_preview: bool = False
 
     @contextmanager
     def read(self) -> Iterator[Conn]:

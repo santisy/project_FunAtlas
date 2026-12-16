@@ -4,6 +4,7 @@ import json
 import os
 from collections.abc import AsyncIterator
 from contextlib import ExitStack, asynccontextmanager
+from dataclasses import replace
 from pathlib import Path
 from threading import Lock
 
@@ -83,6 +84,13 @@ def server(
         else "The current corpus covers Steam roguelike deckbuilders."
     )
     instructions = GUIDE.format(coverage=coverage) + (EXPANDED_GUIDE if expanded else "")
+    if lib.evidence_preview:
+        instructions += (
+            " The operator enabled the evidence preview. For an individual player account, "
+            "use a fresh question with channel players and one genre. For a proposed "
+            "experiment, supply your rules as the brief and any observed action as observation. "
+            "Numerical checks depend on an interpretation of your rules."
+        )
     status = consultation_status(model)
     if status in UNAVAILABLE:
         instructions = (
@@ -175,7 +183,9 @@ def main() -> None:
         if edition == "v04":
             from .revisions import enable
 
-            lib = enable(lib)
+            lib = replace(
+                enable(lib), evidence_preview=os.getenv("FUNATLAS_EVIDENCE_PREVIEW") == "1"
+            )
         model = None
         if os.environ.get("DEEPSEEK_API_KEY", "").strip():
             model = DesignModel(stack.enter_context(Flash()))

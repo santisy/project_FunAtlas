@@ -511,6 +511,7 @@ def reviewed_history(history: Sequence[Prior], reviews: ReviewState) -> Sequence
 
 
 def consult(lib: Library, call: Call, request: Request, history: Sequence[Prior] = ()) -> Advice:
+    from . import account_answer, controlled_design
     from .consultation import respond
     from .continuity import restore
     from .gaps import missing
@@ -552,8 +553,21 @@ def consult(lib: Library, call: Call, request: Request, history: Sequence[Prior]
     offered = offer(lib.pack, pool.candidates(lib), context, reviews)
     replay = None
     source_review = None
+    preview = lib.evidence_preview and not lib.registered_dialogue and not reviews.notes
     if lib.registered_dialogue:
         result = write_decision(call, receipts, context)
+    elif preview and account_answer.accepts(context):
+        result, offered = account_answer.answer(lib, call, receipts, context, pool, reviews)
+    elif (
+        preview
+        and turn == 1
+        and plan.intent == "design"
+        and request.brief
+        and not request.pins
+        and not pool.scope.conflict
+        and not calculation
+    ):
+        result = controlled_design.propose(call, receipts, context)
     else:
         writer = fact if plan.intent == "source" and offered else respond
         draft = writer(call, receipts, context)

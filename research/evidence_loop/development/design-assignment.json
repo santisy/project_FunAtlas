@@ -1,0 +1,126 @@
+{
+  "salt": "19877501d2aae6570115927c3ca07c868c03fc61d2598d9aa7fe09a3cb6d17b5",
+  "sha256": "fe250507ee8d0ec5915500101498c5714a98f1559bb2996c94e73f6541b7835a",
+  "cases": {
+    "d01": {
+      "A": "offered",
+      "B": "empty",
+      "C": "controlled"
+    },
+    "d02": {
+      "A": "controlled",
+      "B": "empty",
+      "C": "offered"
+    },
+    "d03": {
+      "A": "controlled",
+      "B": "offered",
+      "C": "empty"
+    },
+    "d04": {
+      "A": "empty",
+      "B": "controlled",
+      "C": "offered"
+    },
+    "d05": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "d06": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "d07": {
+      "A": "offered",
+      "B": "controlled",
+      "C": "empty"
+    },
+    "d08": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "d09": {
+      "A": "offered",
+      "B": "controlled",
+      "C": "empty"
+    },
+    "d10": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "d11": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "d12": {
+      "A": "offered",
+      "B": "controlled",
+      "C": "empty"
+    },
+    "d13": {
+      "A": "empty",
+      "B": "controlled",
+      "C": "offered"
+    },
+    "d14": {
+      "A": "controlled",
+      "B": "offered",
+      "C": "empty"
+    },
+    "d15": {
+      "A": "controlled",
+      "B": "offered",
+      "C": "empty"
+    },
+    "d16": {
+      "A": "controlled",
+      "B": "offered",
+      "C": "empty"
+    },
+    "d17": {
+      "A": "empty",
+      "B": "controlled",
+      "C": "offered"
+    },
+    "d18": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "d19": {
+      "A": "offered",
+      "B": "controlled",
+      "C": "empty"
+    },
+    "d20": {
+      "A": "offered",
+      "B": "controlled",
+      "C": "empty"
+    },
+    "d21": {
+      "A": "controlled",
+      "B": "offered",
+      "C": "empty"
+    },
+    "d22": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "d23": {
+      "A": "offered",
+      "B": "empty",
+      "C": "controlled"
+    },
+    "d24": {
+      "A": "offered",
+      "B": "empty",
+      "C": "controlled"
+    }
+  }
+}
