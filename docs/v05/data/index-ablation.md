@@ -2,7 +2,7 @@
 
 In development, removing the cutoff raised the number of candidates from 459 to 784. Both readers fully endorsed **174 of 200** sampled additions (87.0%). The 95% interval runs from 81.6% to 91.0%, including rates below the 85% target.
 
-**Confirmation pending.** The development readings cannot establish whether the prospective requirements are met.
+**Confirmation met the registered requirements.** Across 200 extra candidates, both readers endorsed the core of 180 (90.0%) and the full record for 173 (86.5%).
 
 The [registered trial](../../../research/data_recovery/index-ablation-plan.md) keeps the first Decision passage screen. Both methods use the same draft, source anchors, first Flash check, blind reread and final scope check. The control also requires a high enough second Decision score. The alternative continues drafts with a valid low score. Missing scores, failed requests and unfinished checks stay on hold.
 
@@ -13,6 +13,7 @@ The [earlier cost study](production-cost.md) motivated this test. The original o
 | Frame | Blocks | Priority passages | With cutoff | Without cutoff | Extra | Extra as % of passages |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Development | 0–10 | 5,632 | 459 | 784 | 325 | 5.8% |
+| Confirmation | 27–34 | 4,096 | 254 | 478 | 224 | 5.5% |
 
 Both counts include all control candidates. The difference measures extra machine candidates before review. No record enters an edition through this comparison.
 
@@ -60,6 +61,43 @@ The classifier first objected to reporting mode on 410 drafts. The extra sample 
 [Input counts](../../../research/data_recovery/audits/index-development-sources.json) · [Draw](../../../research/data_recovery/audits/index-development.json) · [Masked ratings](../../../research/data_recovery/audits/index-development-ratings.tsv) · [Results](../../../research/data_recovery/audits/index-development-results.json) · [Strata](../../../research/data_recovery/audits/index-development-strata.tsv) · [Stratified results](../../../research/data_recovery/audits/index-development-strata.json)
 
 <!-- SHA-256 index-development-strata.json 46de4f5d71e231a8851a5b3665b2235f3d4af8e9964dcf49d4bf764f87e87d97 -->
+
+## Confirmation
+
+Of 1,060 low-scoring drafts, 751 stopped at the blind reread and 85 at the scope check. The remaining **224** (21.1%) became extra candidates. They make up 46.9% of all candidates without the cutoff.
+
+Among the extra candidates, **27 of 200** lacked two full endorsements. Both readers withheld full endorsement on 16 and split on 11. Of the 180 with two core endorsements, 7 had a field that at least one reader rejected. The draw left 24 extra candidates outside the audit. Among held drafts, 16/40 received two full endorsements.
+
+| Group | Support | Core | Full |
+| --- | ---: | ---: | ---: |
+| **Extra** | 184/200 · 92.0% (87.4–95.0) | 180/200 · 90.0% (85.1–93.4) | 173/200 · 86.5% (81.1–90.6) |
+| **Held** | 29/40 · 72.5% (57.2–83.9) | 28/40 · 70.0% (54.6–81.9) | 16/40 · 40.0% (26.3–55.4) |
+
+The classifier first objected to reporting mode on 269 drafts. The extra sample contained 14 of them, of which 6 received two full endorsements. Such subgroup results cannot establish a new cutoff.
+
+| First low score | Drafts continued | Extra or held | Support | Core | Full |
+| --- | ---: | --- | ---: | ---: | ---: |
+| Topic | 448 | Extra | 25/27 · 92.6% (76.6–97.9) | 25/27 · 92.6% (76.6–97.9) | 24/27 · 88.9% (71.9–96.1) |
+| Topic |  | Held | 13/16 · 81.2% (57.0–93.4) | 13/16 · 81.2% (57.0–93.4) | 6/16 · 37.5% (18.5–61.4) |
+| Mode | 269 | Extra | 8/14 · 57.1% (32.6–78.6) | 8/14 · 57.1% (32.6–78.6) | 6/14 · 42.9% (21.4–67.4) |
+| Mode |  | Held | 7/11 · 63.6% (35.4–84.8) | 7/11 · 63.6% (35.4–84.8) | 2/11 · 18.2% (5.1–47.7) |
+| Scope | 124 | Extra | 47/49 · 95.9% (86.3–98.9) | 45/49 · 91.8% (80.8–96.8) | 45/49 · 91.8% (80.8–96.8) |
+| Scope |  | Held | 6/7 · 85.7% (48.7–97.4) | 5/7 · 71.4% (35.9–91.8) | 5/7 · 71.4% (35.9–91.8) |
+| Value | 219 | Extra | 104/110 · 94.5% (88.6–97.5) | 102/110 · 92.7% (86.3–96.3) | 98/110 · 89.1% (81.9–93.6) |
+| Value |  | Held | 3/6 · 50.0% (18.8–81.2) | 3/6 · 50.0% (18.8–81.2) | 3/6 · 50.0% (18.8–81.2) |
+
+| Pool | Extra or held | All in group | Support | Core | Full |
+| --- | --- | ---: | ---: | ---: | ---: |
+| First draw | Extra | 168 | 136/148 · 91.9% (86.4–95.3) | 135/148 · 91.2% (85.6–94.8) | 129/148 · 87.2% (80.8–91.6) |
+| First draw | Held | 522 | 20/25 · 80.0% (60.9–91.1) | 19/25 · 76.0% (56.6–88.5) | 10/25 · 40.0% (23.4–59.3) |
+| Extension | Extra | 14 | 12/13 · 92.3% (66.7–98.6) | 12/13 · 92.3% (66.7–98.6) | 12/13 · 92.3% (66.7–98.6) |
+| Extension | Held | 84 | 3/4 · 75.0% (30.1–95.4) | 3/4 · 75.0% (30.1–95.4) | 3/4 · 75.0% (30.1–95.4) |
+| Recovery | Extra | 42 | 36/39 · 92.3% (79.7–97.3) | 33/39 · 84.6% (70.3–92.8) | 32/39 · 82.1% (67.3–91.0) |
+| Recovery | Held | 230 | 6/11 · 54.5% (28.0–78.7) | 6/11 · 54.5% (28.0–78.7) | 3/11 · 27.3% (9.7–56.6) |
+
+[Input counts](../../../research/data_recovery/audits/index-confirmation-sources.json) · [Draw](../../../research/data_recovery/audits/index-confirmation.json) · [Masked ratings](../../../research/data_recovery/audits/index-confirmation-ratings.tsv) · [Results](../../../research/data_recovery/audits/index-confirmation-results.json) · [Strata](../../../research/data_recovery/audits/index-confirmation-strata.tsv) · [Stratified results](../../../research/data_recovery/audits/index-confirmation-strata.json)
+
+<!-- SHA-256 index-confirmation-strata.json 2933c7eae754c5abcb826bfe558f09a53c99ba96242c7dbb0943ab81c16b4d80 -->
 
 ## Limits and reproduction
 
