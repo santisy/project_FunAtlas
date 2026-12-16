@@ -1,0 +1,241 @@
+"""One durable spending limit across Google jobs, workers, restarts and failed calls."""
+
+import json
+import os
+import re
+import sqlite3
+import time
+from contextlib import closing, contextmanager
+from hashlib import sha256
+from pathlib import Path
+
+from funatlas.studio.reader import no_duplicates
+
+from .decision_cloud import MODEL, CloudError
+
+# The global Standard price is $0.10 per 1M text input tokens. Account in
+# tenths of a microdollar, exactly one unit per input token, without credits.
+UNITS = 10_000_000
+LIMIT = 100 * UNITS
+MAX_INPUT = 262_144
+LEDGER = Path.home() / ".local/share/funatlas/engine/decision-2.sqlite3"
+VERSION = "decision-2-global-standard-2026-12-16"
+SCHEMA = """
+CREATE TABLE account(
+ id INTEGER PRIMARY KEY CHECK(id=1), version TEXT NOT NULL, cap INTEGER NOT NULL,
+ used INTEGER NOT NULL CHECK(used>=0 AND used<=cap), stopped INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE calls(
+ id INTEGER PRIMARY KEY, digest TEXT NOT NULL, stage TEXT NOT NULL,
+ ts INTEGER NOT NULL, status TEXT NOT NULL, units INTEGER NOT NULL,
+ elapsed_ms INTEGER, content BLOB, checksum TEXT
+);
+CREATE INDEX lookup ON calls(digest,id DESC);
+CREATE UNIQUE INDEX once_only ON calls(digest) WHERE status IN ('ok','pending');
+"""
+
+
+class BudgetStop(RuntimeError):
+    """All new sends stop when the worst-case charge could exceed the limit."""
+
+
+def decode(raw):
+    return json.loads(raw, object_pairs_hook=no_duplicates)
+
+
+def tokens(raw: bytes) -> int:
+    obj = decode(raw)
+    usage = obj["usage"]
+    n = usage["total_input_tokens"]
+    if (
+        type(n) is not int
+        or not 0 < n <= MAX_INPUT
+        or type(usage["total_output_tokens"]) is not int
+        or usage["total_output_tokens"] != 0
+        or type(usage["total_tokens"]) is not int
+        or usage["total_tokens"] != n
+        or obj.get("model", MODEL) != MODEL
+    ):
+        raise ValueError("Inconsistent Decision usage")
+    return n
+
+
+def usd(amount):
+    return f"{amount // UNITS}.{amount % UNITS:07d}"
+
+
+def initialize(path=LEDGER):
+    """Explicit, exclusive creation so a restart can never silently reset an account."""
+    path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    check_path(path, creating=True)
+    with path.open("xb"):
+        path.chmod(0o600)
+    with closing(sqlite3.connect(path)) as db, db:
+        db.execute("PRAGMA journal_mode=WAL")
+        db.executescript(SCHEMA)
+        db.execute("INSERT INTO account VALUES(1,?,?,0,0)", (VERSION, LIMIT))
+
+
+def check_path(path, *, creating=False):
+    if path.resolve() != path.absolute() or path.is_symlink():
+        raise ValueError("Expected a private ledger")
+    for p in [path.parent] if creating else [path.parent, path]:
+        meta = p.stat()
+        if meta.st_uid != os.geteuid() or meta.st_mode & 0o077:
+            raise ValueError("Expected a private operator-owned ledger")
+    if not creating and (not path.is_file() or path.stat().st_nlink != 1):
+        raise ValueError("Expected a single regular ledger")
+
+
+def receipt(row):
+    raw = row["content"]
+    if (
+        row["status"] != "ok"
+        or sha256(raw).hexdigest() != row["checksum"]
+        or tokens(raw) != row["units"]
+    ):
+        raise ValueError("Bad Decision receipt")
+    return raw
+
+
+class Ledger:
+    def __init__(self, path=LEDGER):
+        self.path = path
+        check_path(path)
+        with self.db() as db:
+            db.execute("BEGIN")
+            account = db.execute("SELECT * FROM account WHERE id=1").fetchone()
+            if not account or (account["version"], account["cap"]) != (VERSION, LIMIT):
+                raise ValueError("Wrong Decision account or tariff")
+            total, invalid = db.execute(
+                """SELECT coalesce(sum(units),0),coalesce(sum(
+                units<=0 OR units>? OR (status!='ok' AND units!=?)
+                ),0) FROM calls""",
+                (MAX_INPUT, MAX_INPUT),
+            ).fetchone()
+            if total != account["used"] or invalid or total > LIMIT:
+                raise ValueError("Decision ledger does not reconcile")
+
+    @contextmanager
+    def db(self, write=False):
+        with (
+            closing(
+                sqlite3.connect(
+                    self.path.absolute().as_uri() + "?mode=" + ("rw" if write else "ro"),
+                    uri=True,
+                    timeout=35,
+                )
+            ) as conn,
+            conn,
+        ):
+            conn.row_factory = sqlite3.Row
+            if write:
+                conn.execute("PRAGMA synchronous=FULL")
+                conn.execute("BEGIN IMMEDIATE")
+            yield conn
+
+    def _reserve(self, key, stage, live):
+        stopped = False
+        with self.db(live) as db:
+            row = db.execute(
+                "SELECT * FROM calls WHERE digest=? ORDER BY id DESC LIMIT 1", (key,)
+            ).fetchone()
+            if row:
+                if row["status"] == "ok":
+                    return None, receipt(row)
+                if row["status"] in {"pending", "unsettled", "invalid"}:
+                    raise RuntimeError("Unresolved prior call requires reconciliation")
+            if not live:
+                raise ValueError("Missing offline Decision receipt")
+            accepted = db.execute(
+                """UPDATE account SET used=used+?
+                WHERE id=1 AND stopped=0 AND version=? AND cap=? AND used<=cap-?""",
+                (MAX_INPUT, VERSION, LIMIT, MAX_INPUT),
+            )
+            if accepted.rowcount != 1:
+                db.execute("UPDATE account SET stopped=1")
+                stopped = True
+            else:
+                record = db.execute(
+                    "INSERT INTO calls(digest,stage,ts,status,units) VALUES(?,?,?,'pending',?)",
+                    (key, stage, time.time_ns(), MAX_INPUT),
+                )
+                return record.lastrowid, None
+        if stopped:
+            raise BudgetStop("Global Decision 2 budget reached. No more calls allowed.")
+
+    def _finish(self, ident, status, amount, start, raw=None):
+        with self.db(True) as db:
+            changed = db.execute(
+                """UPDATE calls SET status=?,units=?,elapsed_ms=?,content=?,checksum=?
+                WHERE id=? AND status='pending' AND units=?""",
+                (
+                    status,
+                    amount,
+                    (time.monotonic_ns() - start) // 1_000_000,
+                    raw,
+                    sha256(raw).hexdigest() if raw else None,
+                    ident,
+                    MAX_INPUT,
+                ),
+            )
+            if changed.rowcount != 1:
+                raise RuntimeError("Duplicate settlement")
+            db.execute("UPDATE account SET used=used-? WHERE id=1", (MAX_INPUT - amount,))
+
+    def call(self, stage, body, client=None):
+        if not re.fullmatch(r"[a-z0-9-]{1,36}", stage):
+            raise ValueError("Bad Decision stage")
+        data = decode(body)
+        if data.get("model") != MODEL or not isinstance(data.get("input"), str):
+            raise ValueError("Expected the pinned text deployment")
+        key = sha256(body).hexdigest()
+        ident, cached = self._reserve(key, stage, client is not None)
+        if cached is not None:
+            return cached
+        start = time.monotonic_ns()
+        try:
+            raw = client.decide(body)
+        except CloudError as error:
+            self._finish(
+                ident, f"http-{error.code}" if error.code else "unsettled", MAX_INPUT, start
+            )
+            raise
+        except Exception:
+            self._finish(ident, "unsettled", MAX_INPUT, start)
+            raise
+        try:
+            actual = tokens(raw)
+        except (TypeError, KeyError, ValueError, AttributeError, RecursionError):
+            self._finish(ident, "invalid", MAX_INPUT, start, raw)
+            raise ValueError("Unverified Decision usage. Full reservation kept.") from None
+        self._finish(ident, "ok", actual, start, raw)
+        return raw
+
+    def summary(self):
+        with self.db() as db:
+            db.execute("BEGIN")
+            counts = {
+                r[0]: r[1] for r in db.execute("SELECT status,count(*) FROM calls GROUP BY status")
+            }
+            used, stopped = db.execute("SELECT used,stopped FROM account WHERE id=1").fetchone()
+        held = (sum(counts.values()) - counts.get("ok", 0)) * MAX_INPUT
+        return dict(
+            status=counts,
+            confirmed_input_tokens=used - held,
+            estimated_usd=usd(used - held),
+            reserved_usd=usd(held),
+            upper_usd=usd(used),
+            limit_usd=usd(LIMIT),
+            stopped=bool(stopped),
+        )
+
+
+if __name__ == "__main__":
+    import argparse
+
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--initialize", action="store_true")
+    if cli.parse_args().initialize:
+        initialize()
+    print(json.dumps(Ledger().summary()))
