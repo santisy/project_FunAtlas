@@ -62,6 +62,35 @@ different base fails the parent check. A matching update can add notes
 without discarding the checks on the bundled records. New review and
 announcement windows start from the snapshot cutoff.
 
+## Connect a maker over MCP
+
+After the lexical installation above, launch the bundled server in the
+same environment as the index. Use the process as a stdio server in the
+maker's client. It waits for an MCP handshake on standard input.
+
+```sh
+FUNATLAS_EDITION=v05 uv run --offline --frozen funatlas-mcp
+```
+
+For a client using [the repository configuration](../../.mcp.json), pass
+`FUNATLAS_EDITION=v05` to its child process. Start in the project root.
+The server version describes the design service. Check the data separately.
+
+1. Call `dataset_status` with an empty object. Compare `dataset` with the
+   SHA-256 from `funatlas --v05 stats`. Check `retrieval` for the installed
+   search mode. The counts describe the installed public index before
+   project filters. Personal corrections can change which notes appear.
+2. Call `find_examples` with `{"filters":{"channel":"review","limit":3}}`.
+   Pass the returned `inspect_evidence` object unchanged to the tool of
+   that name. Its `edition` field prevents mixing results from different indexes.
+3. Read the complete observation and its limits. Check the source and
+   the audit status below before using an observation in a design brief.
+
+These three tools need no API key. A hosted `consult_design` call needs
+the [separate model configuration](../v04/agent.md#optional-hosted-conversation).
+An offline dependency launch does not disable hosted calls when credentials
+are supplied.
+
 ## Read a record's audit history
 
 For a record returned by search, `inspect_evidence` returns its statement,
@@ -80,6 +109,20 @@ subsequent operator update. Check their own screening fields. No label
 indicates a human playtest or independent verification of the game's
 behavior. A player can be mistaken. A change may describe a historical
 version. Store descriptions remain discovery leads.
+
+### What do the highlights mean?
+
+For an individually checked pair, `inspect_evidence.highlights` maps the
+requested key to a cue, result, type, full statement and limitation. The
+two phrases occur in **one** review note. Count them once. A `system`
+result describes a reported game effect. A `feeling` captures an evaluation.
+A `behavior` requires an action the author reports taking. A missing key
+means the index has no approved pair for that note. It says nothing about
+whether a player took an action.
+
+The [interaction study](data/interaction-index.md) gives the actual counts,
+rejections, costs and blind audit results. Its denominator covers the
+examined stages only.
 
 ## Rebuild and verify
 

@@ -168,6 +168,8 @@ make example
 
 Launch `uv run --offline --frozen funatlas-mcp` over stdio from the project root, or use [`.mcp.json`](.mcp.json). The `--offline` flag controls dependency installation. Live consultations still send the brief, conversation context and selected evidence to the provider.
 
+To use the expanded data, [install the v0.5 index and connect a maker](docs/v05/snapshot.md#connect-a-maker-over-mcp). Set `FUNATLAS_EDITION=v05` for the server and call `dataset_status` to check the data revision, search mode and record counts. The default stays on v0.4 for reproducibility.
+
 | Need | Tools | Scope |
 | --- | --- | --- |
 | Find a precedent | `browse_games`, `find_examples`, `inspect_evidence` | [Local evidence](docs/v04/agent.md) |
