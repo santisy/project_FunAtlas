@@ -19,10 +19,20 @@ from .reading import KIND
 from .receipts import canonical, digest
 
 PANELS = tuple("breadth-" + p for p in breadth.PANEL)
+INDIVIDUAL = ("alternate", *("census-" + w for w in ("remainder", *single_screen.WAVES)))
+
+
+def panel_name(stage):
+    """Individual supplements keep the original panel identity and every original vote."""
+    return stage.removeprefix("census-") if stage in INDIVIDUAL else stage
 
 
 def stage_proof(name, manifest):
     """Require direct agreement on the initial panels and enforce the frozen audit for each later wave."""
+    if name in INDIVIDUAL:
+        from . import direct_stage
+
+        return direct_stage.public(name, manifest)
     if name in PANELS:
         check(manifest["individual"] is True, "The first panels require individual review")
         decisions, pairs, _, _ = breadth_report.panel(name.removeprefix("breadth-"))
@@ -46,7 +56,11 @@ def files(folder, state):
     meta = json_object(raw)
     hashes = meta["files"]
     primary = folder.name in single_screen.WAVES
-    if primary:
+    if folder.name in INDIVIDUAL:
+        from . import direct_stage
+
+        marker, module = direct_stage.FORMAT, direct_stage
+    elif primary:
         from . import single_stage
 
         marker, module = single_stage.FORMAT, single_stage
@@ -64,7 +78,9 @@ def files(folder, state):
         "Invalid or displaced review stage",
     )
     expected = {"reviews.tsv"}
-    if primary:
+    if folder.name in INDIVIDUAL:
+        check(meta["individual"] is True, "Missing individual checks")
+    elif primary:
         check(meta["individual"] is False, "Incorrect stage type")
     elif meta["individual"]:
         expected.add("assessments.tsv")
@@ -103,13 +119,17 @@ def binding(tag, key, row, pair, *, individual, primary=False):
         )
     columns = single_screen.STAGES if primary else supplement.FIELDS[6:]
     check(
-        not primary or (tag in single_screen.WAVES and "classification" not in row),
+        not primary or (tag in (*single_screen.WAVES, "alternate") and "classification" not in row),
         "Unexpected receipt type",
     )
     requests = [row[k] for k in columns]
     check(
         row["panel"] == tag
-        and row["pool"] in {"fresh", "extension", "recover", "older"}
+        and (
+            row["pool"] == "alternate"
+            if tag == "alternate"
+            else row["pool"] in {"fresh", "extension", "recover", "older"}
+        )
         and row["route"] in {"prioritize", "audit", "retain"}
         and len(set(requests)) == len(columns)
         and all(re.fullmatch("[0-9a-f]{64}", x) for x in requests),
@@ -166,7 +186,8 @@ def replay(state, name, *, claims=None):
     folder = supplement.DEST / name
     meta, versions = files(folder, state)
     decisions, votes = stage_proof(name, meta)
-    primary = name in single_screen.WAVES
+    panel = panel_name(name)
+    primary = panel in (*single_screen.WAVES, "alternate")
     if primary:
         from . import single_stage
 
@@ -191,7 +212,7 @@ def replay(state, name, *, claims=None):
         for item in delta.observations:
             note = item.note
             key = note.key
-            mask = digest(f"FunAtlas/audit/{name}/blind/{key}".encode())[:16]
+            mask = digest(f"FunAtlas/audit/{panel}/blind/{key}".encode())[:16]
             check(
                 next(sequence, None) == key and clean_key(note.statement) not in prior,
                 "Unexpected or repeated observation",
@@ -199,8 +220,8 @@ def replay(state, name, *, claims=None):
             prior.add(clean_key(note.statement))
             row = rows[key]
             direct = meta["individual"] or meta.get("admission") == "sample-only"
-            binding(name, key, row, votes.get(mask), individual=direct, primary=primary)
-            if meta["individual"]:
+            binding(panel, key, row, votes.get(mask), individual=direct, primary=primary)
+            if name in PANELS:
                 decision = decisions.get(mask)
                 check(
                     decision
@@ -211,13 +232,17 @@ def replay(state, name, *, claims=None):
             check(mask in decisions, "No eligible entry for this note")
             sampled_fields(decisions[mask], row, item, state.pack.genres)
             fingerprint = observation(item, delta.screening[key], row)
-            if not meta["individual"]:
+            if name not in PANELS:
                 check(
                     row["route"] == "prioritize" and decisions[mask]["card"] == fingerprint,
                     "Control or changed claim in release cohort",
                 )
             if primary:
                 single_stage.verify_entry(item, row, decisions[mask], fingerprint)
+            elif name in INDIVIDUAL:
+                from . import review_census
+
+                review_census.verify_entry(panel, item, row, decisions[mask], fingerprint)
             games.add(item.app)
             seen[row["mask"] != "unsampled"] += 1
         state = apply(state, delta)

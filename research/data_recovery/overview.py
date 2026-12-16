@@ -11,7 +11,16 @@ from funatlas.studio import snapshot
 from funatlas.studio.genres import LABELS
 from research.label_recovery.panel import check
 
-from . import breadth, edition, expansion, release_sample, single_audit, single_screen, supplement
+from . import (
+    breadth,
+    edition,
+    expansion,
+    public_edition,
+    release_sample,
+    single_audit,
+    single_screen,
+    supplement,
+)
 
 ROOT = Path("docs/v05")
 LABEL = {
@@ -35,6 +44,8 @@ def ranges(name):
 
 def phase(name, covered):
     """Count each draw exactly once, including the diagnostic controls."""
+    if name in public_edition.INDIVIDUAL:
+        return individual_phase(name)
     wave, sections = ranges(name)
     plan = json.loads((expansion.PUBLIC / (wave + ".json")).read_bytes())
     total = priority = 0
@@ -63,6 +74,29 @@ def phase(name, covered):
         candidate=approved,
         checked=sum(r["mask"] != "unsampled" for r in rows),
         released=len(rows),
+    )
+
+
+def individual_phase(name):
+    """An audit of the original batch never creates another extraction or model pass."""
+    from . import direct_stage
+
+    stage = json.loads((supplement.DEST / name / "manifest.json").read_bytes())
+    records, _ = direct_stage.public(name, stage)
+    total = candidate = 0
+    if name == "alternate":
+        from . import alternate_pass
+
+        proof = json.loads(alternate_pass.OUTPUT.read_bytes())["priority"]
+        total, candidate = proof["rows"], proof["outcomes"]["supported"]
+        check(len(records) <= candidate <= total, "Unexpected alternate census counts")
+    return dict(
+        name=name,
+        total=total,
+        control=0,
+        candidate=candidate,
+        checked=len(records),
+        released=len(records),
     )
 
 
@@ -249,6 +283,21 @@ def render(data):
             f"{batch['total']:,} | {batch['control']:,} | {batch['candidate']:,} | "
             f"{batch['checked']:,} | {batch['released']:,} |"
         )
+    if any(batch["name"].startswith("census-") for batch in stages):
+        lines += [
+            "",
+            "A census row shows only new individual approvals from an earlier batch that failed "
+            "its sample audit. Its extraction and model checks are counted once in the original row. "
+            "The [census](../../research/data_recovery/census-plan.md) preserves the original failure "
+            "and excludes every prior vote.",
+        ]
+    if any(batch["name"] == "alternate" for batch in stages):
+        lines += [
+            "",
+            "The alternate batch covers [distinct passages](data/alternate-windows.md) from reviews "
+            "whose first extract failed. This row counts passages routed to extraction. "
+            "The [receipt](../../research/data_recovery/costs/alternate.json) also counts initial screens.",
+        ]
     lines += [
         "",
         f"Of the new review notes, **{checked:,}** received two individual AI endorsements. "
