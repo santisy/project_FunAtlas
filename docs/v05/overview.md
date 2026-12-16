@@ -1,6 +1,6 @@
 # What the optional v0.5 edition contains
 
-**18,840 searchable records across 7,300 catalog games.** The [review edition](../../eval/v05/editions/coverage.json) and [change supplement](../../eval/v05/changes/pilot/manifest.json) add 2,502 Steam review notes and 114 historical changes to [v0.4 with both review updates](../v04/updates.md#use-the-two-historical-updates). The cutoff stays at 2026-12-15 UTC. The [install guide](snapshot.md) covers local use and verification.
+**19,672 searchable records across 7,300 catalog games.** The [review edition](../../eval/v05/editions/coverage.json) and [change supplement](../../eval/v05/changes/confirmation/manifest.json) add 2,502 Steam review notes and 946 historical changes to [v0.4 with both review updates](../v04/updates.md#use-the-two-historical-updates). The cutoff stays at 2026-12-15 UTC. The [install guide](snapshot.md) covers local use and verification.
 
 [How we judge a review](data-methods.md) · [How to verify the counts](#verify-the-numbers)
 
@@ -8,14 +8,16 @@
 
 ## From collection to searchable records
 
+![Processing and release counts for player reviews and developer announcements](publication.svg)
+
 | Source | Collected | Previous index | Added | Current index |
 | --- | ---: | ---: | ---: | ---: |
 | [Steam reviews](data/capture-depth-method.md) | 545,678 texts | 13,848 | 2,502 | **16,350** |
-| [Steam announcements](data/news-changes.md) | 100,022 items | 973 | 114 | **1,087** |
+| [Steam announcements](data/news-changes.md) | 100,022 items | 973 | 946 | **1,919** |
 | [Public discussions](../v04/community.md) | 2,740 posts | 205 | 0 | 205 |
 | [Wikipedia](../v04/wiki.md) | 266 articles | 481 | 0 | 481 |
 | [Store descriptions](../v02/data.md) | Earlier study | 717 | 0 | 717 |
-| **Total** | | **16,224** | **2,616** | **18,840** |
+| **Total** | | **16,224** | **3,448** | **19,672** |
 
 The input column counts distinct review texts within a game, individual news items, posts or articles. An article can supply several rules. Coverage and publication counts cannot be added across units. The index also has 19 early research plans, excluded from every record count above. The public package contains attributed paraphrases, digests and locators. Source bodies remain private.
 
@@ -65,8 +67,10 @@ Run from the complete checkout with dependencies installed. These commands use t
 
 ```sh
 python -m research.data_recovery.edition coverage --table /tmp/funatlas-coverage.tsv
-python -m research.data_recovery.snapshot coverage pilot
+python -m research.data_recovery.snapshot coverage confirmation
 python -m research.data_recovery.overview --check
 ```
 
-Combined dataset SHA-256 `b03a288300c5d68d18a45a8ff5152a47f1d93946cb13b1550243aca2990f1431`.
+With the web dependencies and Playwright Chromium installed, run `NODE_PATH=web/node_modules node scripts/studio/data_charts.cjs` to check all four charts for clipped labels, text overlaps and network requests.
+
+Combined dataset SHA-256 `4b7249645e2ec343d8cf5475672e6350a497440d958cf1976f2fefc8e3e7055d`.

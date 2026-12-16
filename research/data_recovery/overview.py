@@ -20,6 +20,7 @@ from . import (
     release_sample,
     single_audit,
     single_screen,
+    source_figure,
     supplement,
     title_counts,
 )
@@ -256,6 +257,8 @@ def render(data):
         "",
         "## From collection to searchable records",
         "",
+        "![Processing and release counts for player reviews and developer announcements](publication.svg)",
+        "",
         "| Source | Collected | Previous index | Added | Current index |",
         "| --- | ---: | ---: | ---: | ---: |",
         f"| [Steam reviews](data/capture-depth-method.md) | {t['captured']:,} texts | {t['previous']:,} | {t['added']:,} | **{t['reviews']:,}** |",
@@ -367,6 +370,10 @@ def render(data):
         "python -m research.data_recovery.overview --check",
         "\x60\x60\x60",
         "",
+        "With the web dependencies and Playwright Chromium installed, "
+        "run `NODE_PATH=web/node_modules node scripts/studio/data_charts.cjs` "
+        "to check all four charts for clipped labels, text overlaps and network requests.",
+        "",
         f"Combined dataset SHA-256 \x60{data['revision']}\x60.",
         "",
     ]
@@ -409,7 +416,7 @@ def readme(text, data):
         + " [See the distribution](docs/v05/overview.md#how-uneven-is-coverage) "
         "or [look up a game](docs/v05/games.csv).",
         "",
-        "[Input and output by source](docs/v05/overview.md) · "
+        "[Review and announcement pipeline](docs/v05/overview.md#from-collection-to-searchable-records) · "
         "[Evidence policy](docs/v05/data-methods.md) · "
         "[Review losses](docs/v05/data/review-loss.md) · "
         "[Screening cost and recall](docs/v05/data/production-cost.md) · "
@@ -434,6 +441,7 @@ def main():
     home = Path("README.md")
     for path, result in [
         (pipeline_figure.CHART, pipeline_figure.svg(pipeline_figure.measures())),
+        (source_figure.CHART, source_figure.svg(data)),
         (title_counts.CHART, title_counts.svg(data["games"])),
         (title_counts.GAMES, title_counts.table(data["games"])),
         (ROOT / "review-coverage.svg", svg(data)),

@@ -10,7 +10,7 @@
 In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
 
 <!-- v05-headline -->
-[**Data at a glance**](#whats-in-the-data) · 7,300 games · 838,910 distinct Steam review texts collected · 18,840 searchable records in v0.5
+[**Data at a glance**](#whats-in-the-data) · 7,300 games · 838,910 distinct Steam review texts collected · 19,672 searchable records in v0.5
 
 [![Steam processing from 929,738 rows to 838,910 distinct reviews. The first wave examined 44,594 passages and published 2,502 review notes.](docs/v05/review-pipeline.svg)](docs/v05/overview.md#how-much-did-the-new-review-process-keep)
 
@@ -47,7 +47,7 @@ Each comparison uses two isolated Codex sessions with matching prompts, artwork,
 ## What's in the data
 
 <!-- v05-data -->
-The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **16,350 Steam review notes** from 4,571 games, 1,087 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both of its updates, **489 games gained a first review note** and 1,401 gained a previously unseen review topic.
+The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **16,350 Steam review notes** from 4,571 games, 1,919 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both of its updates, **489 games gained a first review note** and 1,401 gained a previously unseen review topic.
 
 ![Steam review coverage across six groups. Of 7,300 games, 2,729 have zero notes, 1,838 have one, 2,375 have two to nine and 358 have ten or more.](docs/v05/review-coverage.svg)
 
@@ -55,7 +55,7 @@ The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **16,350 Steam revie
 
 2,165 titles had at least 100 review texts in the capture for this edition. Of these, 718 have at most one indexed review note, including 273 with none. [See the distribution](docs/v05/overview.md#how-uneven-is-coverage) or [look up a game](docs/v05/games.csv).
 
-[Input and output by source](docs/v05/overview.md) · [Evidence policy](docs/v05/data-methods.md) · [Review losses](docs/v05/data/review-loss.md) · [Screening cost and recall](docs/v05/data/production-cost.md) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
+[Review and announcement pipeline](docs/v05/overview.md#from-collection-to-searchable-records) · [Evidence policy](docs/v05/data-methods.md) · [Review losses](docs/v05/data/review-loss.md) · [Screening cost and recall](docs/v05/data/production-cost.md) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
 <!-- /v05-data -->
 
 <details>

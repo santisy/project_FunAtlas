@@ -6,7 +6,7 @@ from xml.etree import ElementTree
 
 import pytest
 
-from research.data_recovery import overview, title_counts
+from research.data_recovery import overview, source_figure, title_counts
 
 
 @pytest.fixture(scope="module")
@@ -121,3 +121,21 @@ def test_lookup_heatmap_preserves_zero_and_band_edges():
     ]
     with pytest.raises(ValueError, match="one note"):
         title_counts.matrix([dict(review_texts=1, review_notes=2)])
+
+
+def test_compare_announcements_and_reviews(data):
+    reviews, changes = source_figure.releases(data)
+    assert reviews["released"] == data["total"]["added"]
+    assert (
+        changes["released"] == changes["checked"] == data["stats"]["changes"] - data["earlier_news"]
+    )
+    svg = source_figure.svg(data)
+    assert source_figure.CHART.read_text() == svg
+    labels = list(ElementTree.fromstring(svg).itertext())
+    for path in (reviews, changes):
+        for k in ("total", "candidate", "released"):
+            assert f"{path[k]:,}" in labels
+    with pytest.raises(ValueError, match="Source totals"):
+        source_figure.releases(dict(data, searchable=data["searchable"] + 1))
+    with pytest.raises(ValueError, match="Unknown announcement"):
+        source_figure.releases(dict(data, news="unreleased"))
