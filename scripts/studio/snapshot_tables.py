@@ -66,7 +66,11 @@ def pretty(value: object) -> bytes:
 
 def build() -> dict[str, bytes]:
     """Use the pinned loaders directly, independent of local updates and search settings."""
-    data = snapshot.load()
+    return project(snapshot.load())
+
+
+def project(data: snapshot.Snapshot) -> dict[str, bytes]:
+    """Build the same table rows for both the standalone files and the offline explorer."""
     pack = data.pack
     hints = interactions.load(pack)
     keys = sorted(pack.apps)

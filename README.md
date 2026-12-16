@@ -16,13 +16,14 @@ In one trial an agent suggested explaining a loss before the final move. The rep
 
 **Sky Post** takes six choices. Fly 22 km in five flights, picking one free card after flight two. Switch between **Test A** and **Test B** at any time. The question mark reopens the tutorial. Finish one round in each test and vote to see both prompts, the makers’ decisions and the recorded exchanges with FunAtlas. Replay your six button choices in both games to see exactly where the results diverge.
 
-To build the three standalone pages use Linux, Python 3.13, [uv](https://docs.astral.sh/uv/) and GNU Make. Once dependencies are available, these commands work without a database, model download or API key.
+To build the standalone pages use Linux, Python 3.13, [uv](https://docs.astral.sh/uv/) and GNU Make. Once dependencies are available, these commands work without a database, model download or API key.
 
 ```sh
 git clone git@github.com:santisy/project_FunAtlas.git
 cd project_FunAtlas
 uv sync --frozen
 make offline
+make evidence-desk
 make studio-explorer
 make studio-report
 ```
@@ -30,12 +31,15 @@ make studio-report
 | Open in your browser | What to try |
 | --- | --- |
 | [`dist/FunAtlas.html`](docs/v04/trials.md#play-and-inspect) | Play and compare two independent designs. Try the optional second comparison where both makers revise the same game. Offline votes stay in the tab. |
+| [`dist/FunAtlas-v0.5-explorer.html`](docs/v05/desk.md) | Compare conflicting player accounts. Save up to eight records, add a design rule and hand the brief to an agent. |
 | [`dist/FunAtlas-v0.4-explorer.html`](docs/v04/data.md) | Pick a mechanic, filter by genre and source, open a record and copy its evidence key. |
 | [`dist/FunAtlas-v0.4-report.html`](docs/v04/report.md) | Review the study design, measurements, failures and limits. |
 
 Each comparison uses two isolated Codex sessions with matching prompts, artwork, interface, time limits and tool budgets. One maker has access to FunAtlas and an independent draft playtest. In the shared-draft comparison every card illustration and position is also fixed. A preference between two games is personal evidence. Each pair combines several interventions and represents one generation per condition. Read the [trial protocol](docs/v04/trials.md) before interpreting a vote.
 
 ## What's in the data
+
+Open the [offline evidence desk](docs/v05/desk.md) with `make evidence-desk`. Try **Split opinions** to see why players disagree about a mechanic, then save both perspectives to a design brief.
 
 <!-- v05-data -->
 **What do players do when they get stuck?** In *The Elision Effect*, one player looked up a guide. In *Spring Tales*, another solved a puzzle with a friend's help. A *Netoo* player stopped for the day. An agent testing a hint system could track each of those outcomes separately. [Read the four source accounts.](docs/v05/data/response-review.md)

@@ -5,6 +5,7 @@ include scripts/studio/tasks.mk
 .PHONY: help db setup mcp check test verify benchmark offline example doctor
 help:
 	@echo "make offline         Build the one-round demo without a database or model key"
+	@echo "make evidence-desk   Build the v0.5 offline explorer and agent brief editor"
 	@echo "make studio-explorer Build the offline data explorer and verify the audit"
 	@echo "make studio-data     Export checked data, schemas and evidence ledgers"
 	@echo "make studio-report   Render the technical report as a standalone HTML file"
@@ -34,3 +35,7 @@ benchmark:
 
 offline:
 	$(UV) python -m scripts.studio.trial4.site --out dist/FunAtlas.html
+
+.PHONY: evidence-desk
+evidence-desk:
+	$(UV) python -m scripts.studio.evidence_desk

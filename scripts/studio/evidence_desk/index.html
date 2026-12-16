@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'; img-src data:; style-src 'sha256-__CSS_HASH__'; script-src 'sha256-__JS_HASH__'">
+  <link rel="icon" href="data:image/svg+xml;base64,__LOGO__">
+  <title>Evidence desk · FunAtlas</title>
+  <style>__CSS__</style>
+</head>
+<body>
+  <a class="skip" href="#lookup">Skip to search</a>
+  <header>
+    <div class="wrap top">
+      <div class="logo"><img src="data:image/svg+xml;base64,__LOGO__" width="42" height="42" alt="">FunAtlas</div>
+      <span class="pill offline">Offline · v0.5</span>
+      <nav aria-label="Reference">
+        <button id="help" disabled>Help</button>
+        <button id="brief" class="primary" disabled>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6 4V4a1 1 0 0 1 1-1Z"/></svg>
+          <span>Brief</span><span id="pins">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap" id="waiting" role="status">Opening your offline library…</div>
+  <noscript><p class="wrap">This file needs JavaScript and a current browser with gzip support. It makes no background requests.</p></noscript>
+
+  <main class="wrap" hidden>
+    <section class="hero" aria-labelledby="headline">
+      <div class="intro">
+        <div id="totals"></div>
+        <h1 id="headline">Evidence for <span>game makers</span></h1>
+        <p>Compare player reactions. Give your AI a design brief.</p>
+      </div>
+      <div class="art" aria-hidden="true"><img src="data:image/png;base64,__ART__" alt=""></div>
+    </section>
+    <section class="controls" aria-label="Search records">
+      <div class="search">
+        <label class="box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input id="lookup" type="search" aria-label="Search games and notes" placeholder="Search by game, mechanic or evidence key" maxlength="160" autocomplete="off" spellcheck="false">
+        </label>
+        <div class="selectors">
+          <select id="genre" aria-label="Discovery group"><option value="">All groups</option></select>
+          <select id="source" aria-label="Source type"><option value="">All sources</option></select>
+          <select id="topic" aria-label="Design topic"><option value="">All topics</option></select>
+          <button id="reset">Reset</button>
+        </div>
+      </div>
+      <div id="modes" role="group" aria-label="Evidence collections">
+        <button data-mode="all" aria-pressed="true">All records</button>
+        <button data-mode="behavior" aria-pressed="false">Player actions</button>
+        <button data-mode="opposed" aria-pressed="false">Split opinions</button>
+        <button data-mode="system" aria-pressed="false">Game effects</button>
+        <button data-mode="feeling" aria-pressed="false">Player reactions</button>
+        <button data-mode="catalog" aria-pressed="false">Game catalog</button>
+      </div>
+    </section>
+
+    <section aria-label="Search results" id="matches">
+      <div class="result-head">
+        <div><h2 id="selection" tabindex="-1"></h2><p id="description"></p></div>
+        <p role="status" id="count"></p>
+      </div>
+      <div id="results"></div>
+      <div class="pages" hidden>
+        <button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button>
+      </div>
+    </section>
+    <footer><span id="signature"></span><button id="notice">Source credits &amp; scope</button></footer>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-top"><h2 id="detail-title"></h2><button data-close>Close</button></div>
+    <div class="body" id="full"></div>
+  </dialog>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <div class="dialog-top"><h2 id="guide-title">Working with the evidence</h2><button data-close>Close</button></div>
+    <div class="body prose">
+      <h3>Start with a decision</h3>
+      <p>Try “undo” or a game title. Search matches all the words you enter, in any order. Select a collection to narrow it. A discovery group tells you how the game entered the catalog. Tags and mechanics can cross groups.</p>
+      <p>Player actions, Game effects and Player reactions show a subset of reviews. Each highlighted pair belongs to a single account. The two parts can appear in either order in the original statement. Split opinions shows individually linked responses to the same feature. A match on either side opens the whole pair.</p>
+      <h3>Ask what the source supports</h3>
+      <p>Open a record to inspect the paraphrase, its limits and source. A dated patch can change a rule. A forum post may concern an earlier build. A store listing suggests a lead. One player cannot tell us what most people do or what causes fun. This is a curated collection, with uneven sampling across games.</p>
+      <p>Two AI readers checked each record marked “Individual check”. For “Sampled batch” the batch passed a sample audit and this record was outside the sample. Neither label implies human verification.</p>
+      <h3>Hand off a brief</h3>
+      <p>Save up to eight records. Open Brief, add your question and the rule your prototype must keep, then copy or download it. Your notes and selections live in this tab. Closing or reloading the file clears them.</p>
+      <p>Search, inspection and brief creation run locally. Source links open external sites only when you choose to visit them. Steam review links are search locators. Some may return several results or none.</p>
+      <h3>Edition</h3>
+      <p id="revision" class="mono"></p>
+      <details id="credits"><summary>Wikipedia credits and reuse</summary><pre id="wiki"></pre></details>
+    </div>
+  </dialog>
+  <dialog id="handoff" aria-labelledby="brief-title">
+    <div class="dialog-top"><h2 id="brief-title">Your design brief</h2><button data-close>Close</button></div>
+    <div class="body prose">
+      <p>Keep the prototype's rules separate from the examples. Use this brief with a game maker or a clean agent session.</p>
+      <label>Design question<textarea autocomplete="off" id="question" rows="2" maxlength="500" placeholder="When should my puzzle offer a hint?"></textarea></label>
+      <label>Rule to preserve<textarea autocomplete="off" id="constraint" rows="2" maxlength="500" placeholder="Hints are optional and can never spend a move."></textarea></label>
+      <h3 id="saved-count"></h3>
+      <div id="saved"></div>
+      <details id="preview"><summary>Preview the agent prompt</summary>
+        <textarea autocomplete="off" id="prompt" readonly rows="8" aria-label="Agent prompt"></textarea>
+      </details>
+      <div class="actions">
+        <button class="primary" id="copy">Copy agent prompt</button>
+        <button id="download">Download JSON</button>
+      </div>
+      <p role="status" id="message"></p>
+    </div>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <script id="embedded" type="application/octet-stream">__DATA__</script>
+  <script>__JS__</script>
+</body>
+</html>
