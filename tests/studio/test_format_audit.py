@@ -51,3 +51,12 @@ def test_never_assign_a_vote_to_an_unsampled_control():
     rows = public_audit.parse_table(raw, study.HEADER)
     assert public_audit.score_pair(rows["k"]) == grades["k"]
     assert rows["v"]["a_support"] == "-"
+
+
+def test_development_counts_are_conditional_and_separate_from_releases():
+    from research.data_recovery import format_report
+
+    doc = format_report.render()
+    assert "| 8,192 | 831 | 320 | 11 | 10 | 9 |" in doc
+    assert "| 512 | 61 | 61 | 53 | 44 | 37 |" in doc
+    assert "No record is released" in doc
