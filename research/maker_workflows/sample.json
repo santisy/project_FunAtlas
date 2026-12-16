@@ -1,0 +1,25 @@
+{
+  "authors": {
+    "first": {
+      "bytes": 6383,
+      "rows": 6,
+      "sha256": "9aadb8fada9b9af7984915be132f23326106b29257f3738eea9637d9cc930de4"
+    },
+    "second": {
+      "bytes": 6306,
+      "rows": 6,
+      "sha256": "77e0b55ecfde99d7d6f5884b4f83f1feaeead9ee143728b250e7045f65124699"
+    }
+  },
+  "cases": 12,
+  "format": "funatlas-maker-workflows-1",
+  "groups": [
+    "deckbuilder",
+    "puzzle",
+    "management",
+    "idle",
+    "arcade",
+    "tabletop"
+  ],
+  "protocol": "33b9d52ca05764844adbb2f13adbf49a5ad7a07b0bc86c941e48cfe9bfce23e0"
+}
