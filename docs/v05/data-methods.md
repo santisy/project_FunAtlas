@@ -85,6 +85,13 @@ We check the relation against the original passage and distinguish a
 system response, an actual player action and an expressed feeling.
 It is valid to leave a field empty.
 
+A [source audit](data/player-actions.md) exposed a gap between describing
+a mechanic and reporting what a player did. We tested a
+[dedicated writer](data/episode-trial.md) and [two revisions](data/action-comparison.md)
+on the same 384 passages. None met the admission thresholds.
+The [format experiment](data/format-recovery.md) tracks incomplete
+responses separately from unsupported claims.
+
 [Research on video game fixes](https://stairs.ics.uci.edu/papers/2021/Well_Fix_It_in_Post_What_Do_Bug_Fixes_in_Video_Game_Update_Notes_Tell_Us.pdf)
 shows why historical changes deserve separate treatment. Our [change
 records](data/news-changes.md) use the announcement date. An update can
