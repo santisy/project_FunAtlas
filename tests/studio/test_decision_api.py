@@ -147,8 +147,22 @@ def test_adc_refresh_and_explicit_retry_preserve_first_reservation(api, account,
     assert summary["confirmed_input_tokens"] == 7 and summary["upper_usd"] == "0.0000107"
 
 
-def test_rejected_retries_consume_the_same_global_cap(api, account):
+@pytest.fixture
+def clock(monkeypatch):
+    now = 1_000_000_000_000
+
+    def advance(seconds):
+        nonlocal now
+        now += round(seconds * 1_000_000_000)
+
+    fake = SimpleNamespace(time_ns=lambda: now, sleep=advance, monotonic_ns=lambda: now)
+    monkeypatch.setattr(ledger, "time", fake)
+    return fake
+
+
+def test_rejected_retries_consume_the_same_global_cap(api, account, clock):
     client, handler = api
+    before = clock.time_ns()
     handler.side_effect = [httpx.Response(429) for _ in range(3)]
     for _ in range(3):
         with pytest.raises(cloud.CloudError, match="429"):
@@ -157,6 +171,35 @@ def test_rejected_retries_consume_the_same_global_cap(api, account):
         screen.screen(ledger.Ledger(account.path), client, "retry", PASSAGE)
     assert account.summary()["reserved_usd"] == account.summary()["limit_usd"]
     assert handler.call_count == 3
+    assert clock.time_ns() - before >= 2 * ledger.COOLDOWN_NS
+
+
+def test_long_requests_share_the_clock_and_stale_slots_observe_a_global_pause(account, clock):
+    second = ledger.Ledger(account.path)
+    now = clock.time_ns()
+    ident, _, first = account._reserve("a" * 64, "first", True, 4000)
+    _, _, later = second._reserve("b" * 64, "second", True, 600)
+    assert later - first == 4000 * ledger.PER_BYTE_NS > ledger.INTERVAL_NS
+    account._finish(ident, "a" * 64, "http-429", ledger.MAX_INPUT, now)
+    second._wait(later, 600)
+    assert clock.time_ns() - now >= ledger.COOLDOWN_NS
+    assert account.summary()["status"] == {"http-429": 1, "pending": 1}
+
+
+def test_replaced_file_cannot_reset_a_running_ledger(account, api):
+    client, handler = api
+    account.path.rename(account.path.with_suffix(".saved"))
+    ledger.initialize(account.path)
+    with pytest.raises(ValueError, match="replaced"):
+        screen.screen(account, client, "first", PASSAGE)
+    handler.assert_not_called()
+
+
+def test_wrong_digest_does_not_settle_an_unrelated_reservation(account, clock):
+    ident, _, _ = account._reserve("a" * 64, "first", True, 800)
+    with pytest.raises(RuntimeError, match="Duplicate settlement"):
+        account._finish(ident, "b" * 64, "http-429", ledger.MAX_INPUT, clock.time_ns())
+    assert account.summary()["status"] == {"pending": 1}
 
 
 def test_replay_across_stages_and_restart_costs_nothing(api, account):

@@ -20,7 +20,12 @@ LIMIT = 100 * UNITS
 MAX_INPUT = 262_144
 LEDGER = Path.home() / ".local/share/funatlas/engine/decision-2.sqlite3"
 VERSION = "decision-2-global-standard-2026-12-16"
-INTERVAL_NS = 35_000_000
+INTERVAL_NS = 42_000_000
+# Schedule by serialized input size as well as request count. The proxy affects
+# throughput only. Every attempt still reserves the deployment maximum.
+PER_BYTE_NS = 58_000
+COOLDOWN_NS = 70_000_000_000
+SLOW_NS = 120_000_000_000
 PACE = """CREATE TABLE IF NOT EXISTS pacing(
  id INTEGER PRIMARY KEY CHECK(id=1), next_ns INTEGER NOT NULL, slow_until_ns INTEGER NOT NULL
 )"""
@@ -103,13 +108,13 @@ def receipt(row):
     return raw
 
 
-def next_slot(db, now):
+def next_slot(db, now, size):
     """Share a clock between live workers. Replays consume neither money nor time slots."""
     db.execute(PACE)
     db.execute("INSERT OR IGNORE INTO pacing VALUES(1,0,0)")
     previous, slow_until = db.execute("SELECT next_ns,slow_until_ns FROM pacing").fetchone()
     send_at = max(previous, now)
-    gap = INTERVAL_NS * (3 if now < slow_until else 1)
+    gap = max(INTERVAL_NS, PER_BYTE_NS * size) * (2 if now < slow_until else 1)
     db.execute("UPDATE pacing SET next_ns=? WHERE id=1", (send_at + gap,))
     return send_at
 
@@ -118,6 +123,7 @@ class Ledger:
     def __init__(self, path=LEDGER):
         self.path = path
         check_path(path)
+        self.original = path.stat()
         with self.db() as db:
             db.execute("BEGIN")
             account = db.execute("SELECT * FROM account WHERE id=1").fetchone()
@@ -139,6 +145,8 @@ class Ledger:
 
     @contextmanager
     def db(self, write=False):
+        if not os.path.samestat(self.original, self.path.stat()):
+            raise ValueError("Decision ledger replaced during work")
         with (
             closing(
                 sqlite3.connect(
@@ -155,7 +163,7 @@ class Ledger:
                 conn.execute("BEGIN IMMEDIATE")
             yield conn
 
-    def _reserve(self, key, stage, live):
+    def _reserve(self, key, stage, live, size):
         stopped = False
         with self.db(live) as db:
             row = db.execute(
@@ -181,15 +189,29 @@ class Ledger:
                     "INSERT INTO calls(digest,stage,ts,status,units) VALUES(?,?,?,'pending',?)",
                     (key, stage, time.time_ns(), MAX_INPUT),
                 )
-                return record.lastrowid, None, next_slot(db, time.time_ns())
+                return record.lastrowid, None, next_slot(db, time.time_ns(), size)
         if stopped:
             raise BudgetStop("Global Decision 2 budget reached. No more calls allowed.")
 
-    def _finish(self, ident, status, amount, start, raw=None):
+    def _wait(self, send_at, size):
+        # A rate limit in another process invalidates earlier slots, even
+        # reservations made before the server reported the first rejection.
+        while True:
+            delay = send_at - time.time_ns()
+            if delay > 0:
+                time.sleep(delay / 1_000_000_000)
+            with self.db() as db:
+                slow = db.execute("SELECT slow_until_ns FROM pacing WHERE id=1").fetchone()[0]
+            if send_at >= slow - SLOW_NS:
+                return
+            with self.db(True) as db:
+                send_at = next_slot(db, time.time_ns(), size)
+
+    def _finish(self, ident, key, status, amount, start, raw=None):
         with self.db(True) as db:
             changed = db.execute(
                 """UPDATE calls SET status=?,units=?,elapsed_ms=?,content=?,checksum=?
-                WHERE id=? AND status='pending' AND units=?""",
+                WHERE id=? AND digest=? AND status='pending' AND units=?""",
                 (
                     status,
                     amount,
@@ -197,6 +219,7 @@ class Ledger:
                     raw,
                     sha256(raw).hexdigest() if raw else None,
                     ident,
+                    key,
                     MAX_INPUT,
                 ),
             )
@@ -206,7 +229,7 @@ class Ledger:
                 now = time.time_ns()
                 db.execute(
                     "UPDATE pacing SET next_ns=max(next_ns,?),slow_until_ns=?",
-                    (now + 2_000_000_000, now + 60_000_000_000),
+                    (now + COOLDOWN_NS, now + COOLDOWN_NS + SLOW_NS),
                 )
             db.execute("UPDATE account SET used=used-? WHERE id=1", (MAX_INPUT - amount,))
 
@@ -217,29 +240,28 @@ class Ledger:
         if data.get("model") != MODEL or not isinstance(data.get("input"), str):
             raise ValueError("Expected the pinned text deployment")
         key = sha256(body).hexdigest()
-        ident, cached, send_at = self._reserve(key, stage, client is not None)
+        size = len(body)
+        ident, cached, send_at = self._reserve(key, stage, client is not None, size)
         if cached is not None:
             return cached
-        delay = send_at - time.time_ns()
-        if delay > 0:
-            time.sleep(delay / 1_000_000_000)
+        self._wait(send_at, size)
         start = time.monotonic_ns()
         try:
             raw = client.decide(body)
         except CloudError as error:
             self._finish(
-                ident, f"http-{error.code}" if error.code else "unsettled", MAX_INPUT, start
+                ident, key, f"http-{error.code}" if error.code else "unsettled", MAX_INPUT, start
             )
             raise
         except Exception:
-            self._finish(ident, "unsettled", MAX_INPUT, start)
+            self._finish(ident, key, "unsettled", MAX_INPUT, start)
             raise
         try:
             actual = tokens(raw)
         except (TypeError, KeyError, ValueError, AttributeError, RecursionError):
-            self._finish(ident, "invalid", MAX_INPUT, start, raw)
+            self._finish(ident, key, "invalid", MAX_INPUT, start, raw)
             raise ValueError("Unverified Decision usage. Full reservation kept.") from None
-        self._finish(ident, "ok", actual, start, raw)
+        self._finish(ident, key, "ok", actual, start, raw)
         return raw
 
     def summary(self):
