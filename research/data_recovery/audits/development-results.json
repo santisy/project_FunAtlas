@@ -1,0 +1,328 @@
+{
+  "audit": {
+    "held": {
+      "agreement": {
+        "all_three": {
+          "agree": 32,
+          "agreement": 0.888889,
+          "both_no": 22,
+          "both_yes": 10,
+          "kappa": 0.750865,
+          "n": 36,
+          "primary_only": 1,
+          "secondary_only": 3
+        },
+        "fields": {
+          "agree": 34,
+          "agreement": 0.944444,
+          "both_no": 19,
+          "both_yes": 15,
+          "kappa": 0.88785,
+          "n": 36,
+          "primary_only": 0,
+          "secondary_only": 2
+        },
+        "support": {
+          "agree": 31,
+          "agreement": 0.861111,
+          "both_no": 10,
+          "both_yes": 21,
+          "kappa": 0.695946,
+          "n": 36,
+          "primary_only": 1,
+          "secondary_only": 4
+        },
+        "supported_and_useful": {
+          "agree": 29,
+          "agreement": 0.805556,
+          "both_no": 15,
+          "both_yes": 14,
+          "kappa": 0.613497,
+          "n": 36,
+          "primary_only": 2,
+          "secondary_only": 5
+        },
+        "useful": {
+          "agree": 33,
+          "agreement": 0.916667,
+          "both_no": 7,
+          "both_yes": 26,
+          "kappa": 0.769231,
+          "n": 36,
+          "primary_only": 2,
+          "secondary_only": 1
+        }
+      },
+      "both_claim_neither_fields": {
+        "n": 3,
+        "no_optional_phrases": 3,
+        "one_topic": 3
+      },
+      "by_label": {
+        "noise": {
+          "both_all": 0,
+          "both_claim": 0,
+          "n": 3
+        },
+        "uncertain": {
+          "both_all": 2,
+          "both_claim": 3,
+          "n": 10
+        },
+        "useful": {
+          "both_all": 8,
+          "both_claim": 11,
+          "n": 23
+        }
+      },
+      "verdict": {
+        "actor": 9,
+        "bound": 8,
+        "extra": 8,
+        "modality": 6,
+        "truncated": 5
+      }
+    },
+    "passed": {
+      "agreement": {
+        "all_three": {
+          "agree": 136,
+          "agreement": 0.944444,
+          "both_no": 80,
+          "both_yes": 56,
+          "kappa": 0.885737,
+          "n": 144,
+          "primary_only": 3,
+          "secondary_only": 5
+        },
+        "fields": {
+          "agree": 132,
+          "agreement": 0.916667,
+          "both_no": 69,
+          "both_yes": 63,
+          "kappa": 0.833043,
+          "n": 144,
+          "primary_only": 6,
+          "secondary_only": 6
+        },
+        "support": {
+          "agree": 140,
+          "agreement": 0.972222,
+          "both_no": 12,
+          "both_yes": 128,
+          "kappa": 0.841845,
+          "n": 144,
+          "primary_only": 3,
+          "secondary_only": 1
+        },
+        "supported_and_useful": {
+          "agree": 134,
+          "agreement": 0.930556,
+          "both_no": 35,
+          "both_yes": 99,
+          "kappa": 0.827586,
+          "n": 144,
+          "primary_only": 9,
+          "secondary_only": 1
+        },
+        "useful": {
+          "agree": 137,
+          "agreement": 0.951389,
+          "both_no": 24,
+          "both_yes": 113,
+          "kappa": 0.843284,
+          "n": 144,
+          "primary_only": 7,
+          "secondary_only": 0
+        }
+      },
+      "both_claim_neither_fields": {
+        "n": 37,
+        "no_optional_phrases": 30,
+        "one_topic": 20
+      },
+      "by_label": {
+        "noise": {
+          "both_all": 1,
+          "both_claim": 1,
+          "n": 11
+        },
+        "uncertain": {
+          "both_all": 8,
+          "both_claim": 18,
+          "n": 37
+        },
+        "useful": {
+          "both_all": 47,
+          "both_claim": 80,
+          "n": 96
+        }
+      },
+      "verdict": {
+        "supported": 144
+      }
+    }
+  },
+  "passage_labels": {
+    "checked": {
+      "noise": 44,
+      "uncertain": 111,
+      "useful": 326
+    },
+    "input": {
+      "noise": 151,
+      "uncertain": 155,
+      "useful": 414
+    },
+    "passed": {
+      "noise": 30,
+      "uncertain": 73,
+      "useful": 222
+    },
+    "proposed": {
+      "noise": 81,
+      "uncertain": 130,
+      "useful": 341
+    }
+  },
+  "pooled_agreement": {
+    "all_three": {
+      "agree": 168,
+      "agreement": 0.933333,
+      "both_no": 102,
+      "both_yes": 66,
+      "kappa": 0.861183,
+      "n": 180,
+      "primary_only": 4,
+      "secondary_only": 8
+    },
+    "fields": {
+      "agree": 166,
+      "agreement": 0.922222,
+      "both_no": 88,
+      "both_yes": 78,
+      "kappa": 0.843982,
+      "n": 180,
+      "primary_only": 6,
+      "secondary_only": 8
+    },
+    "support": {
+      "agree": 171,
+      "agreement": 0.95,
+      "both_no": 22,
+      "both_yes": 149,
+      "kappa": 0.800885,
+      "n": 180,
+      "primary_only": 4,
+      "secondary_only": 5
+    },
+    "supported_and_useful": {
+      "agree": 163,
+      "agreement": 0.905556,
+      "both_no": 50,
+      "both_yes": 113,
+      "kappa": 0.784931,
+      "n": 180,
+      "primary_only": 11,
+      "secondary_only": 6
+    },
+    "useful": {
+      "agree": 170,
+      "agreement": 0.944444,
+      "both_no": 31,
+      "both_yes": 139,
+      "kappa": 0.826923,
+      "n": 180,
+      "primary_only": 9,
+      "secondary_only": 1
+    }
+  },
+  "post_hoc_passed_at_half": {
+    "all_questions": {
+      "all_three": {
+        "agree": 33,
+        "agreement": 0.916667,
+        "both_no": 11,
+        "both_yes": 22,
+        "kappa": 0.816327,
+        "n": 36,
+        "primary_only": 1,
+        "secondary_only": 2
+      },
+      "supported_and_useful": {
+        "agree": 35,
+        "agreement": 0.972222,
+        "both_no": 5,
+        "both_yes": 30,
+        "kappa": 0.892857,
+        "n": 36,
+        "primary_only": 1,
+        "secondary_only": 0
+      }
+    },
+    "play_and_support": {
+      "all_three": {
+        "agree": 116,
+        "agreement": 0.935484,
+        "both_no": 64,
+        "both_yes": 52,
+        "kappa": 0.869782,
+        "n": 124,
+        "primary_only": 3,
+        "secondary_only": 5
+      },
+      "supported_and_useful": {
+        "agree": 116,
+        "agreement": 0.935484,
+        "both_no": 24,
+        "both_yes": 92,
+        "kappa": 0.816092,
+        "n": 124,
+        "primary_only": 7,
+        "secondary_only": 1
+      }
+    }
+  },
+  "sha256": {
+    "audit": "dee78a9d5fc9d3582b1ec80dfb826a596aa75de1e9ef9972218746b08a49ecbf",
+    "claim_readers": {
+      "a": "c8bd2ea4f4b368b46c40c0f3d2389d7391264514c5c416e3f1984c96cd957c6e",
+      "b": "cc12ce523bca2ec65a4a6d6eff98ef12129c1c19c4aad94bbd868e5343c63894"
+    },
+    "fidelity": "86f09f61c2d8d6cae3fa2452f4044e196b3e4ba35a53efc7a687190e809ce2ae",
+    "passage_readers": [
+      "6dd770852c73942d5b48aa5a504e12717fb21ac5579f0a1a0fa38cad5a19cdd6",
+      "ba1fcdf6a40662e13f7f9e69a603cf9e8d1c017d4f933d229771e8ad8188bc1e",
+      "351df3e6e0739d6781df982fac1d05e4464a769548927ca60038dbe446dc3f8b"
+    ],
+    "sample": "70d5cfdf08903dabc19f3d618558df47e9ac15a87201cd80d29a204cf7df45aa"
+  },
+  "stages": {
+    "check": {
+      "fact": 27,
+      "mechanic": 3,
+      "ok": 481,
+      "scope": 4,
+      "tags": 14,
+      "vague": 23
+    },
+    "draft": {
+      "language-or-safety": 8,
+      "number": 1,
+      "proposed": 552,
+      "schema": 12,
+      "skipped": 66,
+      "verbatim": 63,
+      "witness": 18
+    },
+    "verdict": {
+      "actor": 32,
+      "bound": 33,
+      "extra": 44,
+      "modality": 20,
+      "supported": 325,
+      "truncated": 24,
+      "weak": 3
+    }
+  }
+}
