@@ -21,6 +21,7 @@ from . import (
     single_audit,
     single_screen,
     supplement,
+    title_counts,
 )
 
 ROOT = Path("docs/v05")
@@ -136,6 +137,7 @@ def overview():
         genres=genres,
         stats=stats,
         phases=phases,
+        games=title_counts.games(bundle, record, stages),
         searchable=len(pack.apps),
         earlier_news=before["announcement"],
         listings=record["listings"],
@@ -322,6 +324,17 @@ def render(data):
         "",
         "## How uneven is coverage?",
         "",
+        "[![How many games have zero, one, two to nine or ten or more review notes at each capture depth?](review-depth.svg)](games.csv)",
+        "",
+        title_counts.caption(data["games"])
+        + " The chart combines differences in sampling, screening and source content. "
+        "It cannot tell us which unexamined reviews would have qualified.",
+        "",
+        "[Look up all 7,300 games](games.csv) by title or Steam AppID. "
+        "For each game, `previous_notes` includes both v0.4 review updates. "
+        "Add `added_paired` and `added_cohort` to get `review_notes`. "
+        "The last three columns cover separate sources. A game can have an announcement, discussion or rule without an indexed review.",
+        "",
         f"{t['gaining']:,} titles gained a review note, **{t['first']:,} for the first time**. "
         f"{t['with_new_topic']:,} titles gained a previously unseen review topic. "
         f"The median is {one:g} review {'note' if one == 1 else 'notes'} per game. "
@@ -392,6 +405,10 @@ def readme(text, data):
         f"were outside the individually reviewed sample. Their batches passed a blind audit. "
         "A player account can motivate a test. It cannot establish how most players react.",
         "",
+        title_counts.caption(data["games"])
+        + " [See the distribution](docs/v05/overview.md#how-uneven-is-coverage) "
+        "or [look up a game](docs/v05/games.csv).",
+        "",
         "[Input and output by source](docs/v05/overview.md) · "
         "[Evidence policy](docs/v05/data-methods.md) · "
         "[Review losses](docs/v05/data/review-loss.md) · "
@@ -417,6 +434,8 @@ def main():
     home = Path("README.md")
     for path, result in [
         (pipeline_figure.CHART, pipeline_figure.svg(pipeline_figure.measures())),
+        (title_counts.CHART, title_counts.svg(data["games"])),
+        (title_counts.GAMES, title_counts.table(data["games"])),
         (ROOT / "review-coverage.svg", svg(data)),
         (ROOT / "overview.md", render(data)),
         (home, readme(home.read_text(), data)),

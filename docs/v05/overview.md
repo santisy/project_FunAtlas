@@ -40,6 +40,12 @@ Of the new review notes, **714** received two individual AI endorsements. **1,78
 
 ## How uneven is coverage?
 
+[![How many games have zero, one, two to nine or ten or more review notes at each capture depth?](review-depth.svg)](games.csv)
+
+2,165 titles had at least 100 review texts in the capture for this edition. Of these, 718 have at most one indexed review note, including 273 with none. The chart combines differences in sampling, screening and source content. It cannot tell us which unexamined reviews would have qualified.
+
+[Look up all 7,300 games](games.csv) by title or Steam AppID. For each game, `previous_notes` includes both v0.4 review updates. Add `added_paired` and `added_cohort` to get `review_notes`. The last three columns cover separate sources. A game can have an announcement, discussion or rule without an indexed review.
+
 1,759 titles gained a review note, **489 for the first time**. 1,401 titles gained a previously unseen review topic. The median is 1 review note per game. 2,729 games have none, 1,838 have one, 2,375 have two to nine and 358 have ten or more. A title without a note may still have captured text or evidence from another source.
 
 | Discovery group | Games | Texts | Review notes | Added | Titles with notes | First note | New topic |

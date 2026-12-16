@@ -1,11 +1,12 @@
 """Published counts must match the package and the release draws."""
 
+import csv
 from pathlib import Path
 from xml.etree import ElementTree
 
 import pytest
 
-from research.data_recovery import overview
+from research.data_recovery import overview, title_counts
 
 
 @pytest.fixture(scope="module")
@@ -63,3 +64,60 @@ def test_processing_chart_matches_the_release_and_archive(data):
     assert flow["drawn"] == sum(p["total"] for p in data["phases"] if p["name"] in chart.WAVE)
     assert flow["archive"]["cumulative_captured"] >= data["total"]["captured"]
     assert "docs/v05/review-pipeline.svg" in Path("README.md").read_text()
+
+
+def test_lookup_matches_every_source_and_both_new_review_audit_statuses(data):
+    games = data["games"]
+    assert title_counts.GAMES.read_bytes() == title_counts.table(games).encode()
+    with title_counts.GAMES.open(newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    assert len(rows) == len({r["app"] for r in rows}) == data["total"]["games"]
+    for r in rows:
+        assert int(r["previous_notes"]) + int(r["added_paired"]) + int(r["added_cohort"]) == int(
+            r["review_notes"]
+        )
+        assert not r["title"].lstrip().startswith(("=", "+", "-", "@"))
+    for field, public in (
+        ("announcements", "changes"),
+        ("discussions", "discussion_notes"),
+        ("wiki_rules", "wiki_rules"),
+        ("review_notes", "steam_reviews"),
+    ):
+        assert sum(int(row[field]) for row in rows) == data["stats"][public]
+    assert sum(int(row["added_paired"]) for row in rows) == sum(
+        p["checked"] for p in data["phases"]
+    )
+    assert title_counts.CHART.read_text() == title_counts.svg(games)
+    svg = ElementTree.fromstring(title_counts.CHART.read_bytes())
+    assert title_counts.caption(games) in svg.findtext("{http://www.w3.org/2000/svg}desc")
+    assert [sum(c) for c in zip(*title_counts.matrix(games), strict=True)] == [
+        data["total"][key] for key in ("zero", "one", "two_to_nine", "ten_plus")
+    ]
+
+
+def test_lookup_heatmap_preserves_zero_and_band_edges():
+    rows = [
+        dict(review_texts=n, review_notes=r)
+        for n, r in (
+            (0, 0),
+            (1, 1),
+            (9, 9),
+            (10, 0),
+            (49, 1),
+            (50, 2),
+            (99, 0),
+            (100, 10),
+            (499, 9),
+            (500, 11),
+        )
+    ]
+    assert title_counts.matrix(rows) == [
+        [1, 0, 0, 0],
+        [0, 1, 1, 0],
+        [1, 1, 0, 0],
+        [1, 0, 1, 0],
+        [0, 0, 1, 1],
+        [0, 0, 0, 1],
+    ]
+    with pytest.raises(ValueError, match="one note"):
+        title_counts.matrix([dict(review_texts=1, review_notes=2)])
