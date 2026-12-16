@@ -25,7 +25,7 @@ from .updates import HISTORY_START, Window, _check_row
 
 BUNDLE = FIELD.parent / "v05"
 # Pin the edition AND its projected bytes independently of the data files.
-MANIFEST_SHA256 = "3871a3d37ef392756fb7ea49c5ee6a2d03f206dd0e7f9dc6b8a8275ad13035f1"
+MANIFEST_SHA256 = "dd7e4cf42d93d004c8a320b4d31bb24d26d1c7b77139b95fae4ca5020dcacd11"
 MAX_BYTES = 128 << 20
 MAX_RECORD = 1 << 16
 Grade = Literal["earlier", "paired", "cohort"]

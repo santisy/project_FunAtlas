@@ -10,7 +10,7 @@
 In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
 
 <!-- v05-headline -->
-[**Data at a glance**](#whats-in-the-data) · 7,300 games · 545,678 Steam review texts collected · 17,397 searchable records in v0.5
+[**Data at a glance**](#whats-in-the-data) · 7,300 games · 545,678 Steam review texts collected · 18,840 searchable records in v0.5
 <!-- /v05-headline -->
 
 [Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
@@ -43,11 +43,11 @@ Each comparison uses two isolated Codex sessions with matching prompts, artwork,
 ## What's in the data
 
 <!-- v05-data -->
-The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **14,907 Steam review notes** from 4,359 games, 1,087 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both of its updates, **277 games gained a first review note** and 757 gained a previously unseen review topic.
+The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **16,350 Steam review notes** from 4,571 games, 1,087 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both of its updates, **489 games gained a first review note** and 1,401 gained a previously unseen review topic.
 
-![Steam review coverage across six groups. Of 7,300 games, 2,941 have zero notes, 1,936 have one, 2,077 have two to nine and 346 have ten or more.](docs/v05/review-coverage.svg)
+![Steam review coverage across six groups. Of 7,300 games, 2,729 have zero notes, 1,838 have one, 2,375 have two to nine and 358 have ten or more.](docs/v05/review-coverage.svg)
 
-**Why keep so few notes?** Many reviews never enter the reading sample. The system checks one passage at a time for a concrete interaction and verifies who did what, under which conditions. Of 1,059 new review notes, 490 were outside the individually reviewed sample. Their batches passed a blind audit. A player account can motivate a test. It cannot establish how most players react.
+**Why keep so few notes?** Many reviews never enter the reading sample. The system checks one passage at a time for a concrete interaction and verifies who did what, under which conditions. Of 2,502 new review notes, 1,788 were outside the individually reviewed sample. Their batches passed a blind audit. A player account can motivate a test. It cannot establish how most players react.
 
 [Input and output by source](docs/v05/overview.md) · [Evidence policy](docs/v05/data-methods.md) · [Review losses](docs/v05/data/review-loss.md) · [Screening cost and recall](docs/v05/data/production-cost.md) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
 <!-- /v05-data -->
