@@ -1,0 +1,23 @@
+{
+  "version": "272e7cc2fab526059f40e4527e7752f48c3db913",
+  "files": {
+    "briefs.tsv": "7147ccd4c74e27de623091969e7e6307604562488afafb0ba325221a7d12bd8d",
+    "protocol.md": "9e60d86c4de332ee1177d06262ec7f42cfd69aca1eb8c4aa4e1b45838a0474e4",
+    "run.py": "2597a4af3461e713c69ff51e7d8f1ae5d2712d0b5e9cd32a87675c5218ed8a90",
+    "score.py": "182811de830f68e619cb2ce59be1f1ec690f040fcfc0337d7efe641ed781d10e"
+  },
+  "datasets": [
+    "fbf84fa6324ad1b474b24f0b383bde53cedd58cc072e031c8aeabe0be99e4a07",
+    "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd"
+  ],
+  "editions": [
+    "7190f74e1ec55d91512a2aac0be118fcc06e4b4bcb27f0b33c12431467e594fd",
+    "253945655a6f6df314ff19edb42e840772e259d247a82a8ce4e3912a9a946f24"
+  ],
+  "encoder": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+  "model": "deepseek-flash",
+  "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+  "request_order": "1162e899d56dbd50c6a8b005665c15e46c4020ff9856a73057ae2f34ca457595",
+  "search_order": "c2c54f177e0603577e7f0220774472db0dd1a56683186fedc6dfefc3b2a8e093",
+  "mask": "93cb417210637f959486f856434ce05b5b97b6abb2234044abd468aa4caad50b"
+}
