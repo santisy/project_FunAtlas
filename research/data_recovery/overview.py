@@ -1,0 +1,358 @@
+"""Compute the project overview from the exact public edition shipped in the wheel."""
+
+import argparse
+import csv
+import json
+from collections import Counter
+from html import escape
+from pathlib import Path
+
+from funatlas.studio import snapshot
+from funatlas.studio.genres import LABELS
+from research.label_recovery.panel import check
+
+from . import breadth, edition, expansion, release_sample, single_audit, single_screen, supplement
+
+ROOT = Path("docs/v05")
+LABEL = {
+    "deckbuilder": "Deckbuilding",
+    "puzzle": "Puzzles",
+    "management": "Management",
+    "idle": "Idle",
+    "arcade": "Arcade",
+    "tabletop": "Tabletop",
+}
+
+
+def ranges(name):
+    if name.startswith("breadth-"):
+        return "coverage", breadth.PANEL[name[-1]]
+    wave, sections = release_sample.selection(name)
+    if name in single_screen.WAVES:
+        return wave, (*sections, ("control", 0, None))
+    return wave, sections
+
+
+def phase(name, covered):
+    """Count each draw exactly once, including the diagnostic controls."""
+    wave, sections = ranges(name)
+    plan = json.loads((expansion.PUBLIC / (wave + ".json")).read_bytes())
+    total = priority = 0
+    for kind, start, take in sections:
+        count = plan["groups"][kind]["count"]
+        first = plan["width"] * start
+        size = count - first if take is None else min(count - first, take * plan["width"])
+        check(size > 0 and covered[wave, kind] == first, "Gap or overlap in production draw")
+        covered[wave, kind] += size
+        total += size
+        if kind == "priority":
+            priority += size
+    folder = supplement.DEST / name
+    stage = json.loads((folder / "manifest.json").read_bytes())
+    if name in single_screen.WAVES:
+        approved = single_audit.public(name)[0]["potential"]
+    else:
+        approved = stage["scope"]["ok"]
+    with (folder / "reviews.tsv").open(newline="") as stream:
+        rows = list(csv.DictReader(stream, delimiter="\t", strict=True))
+    check(len(rows) == stage["counts"]["passed"] <= approved <= total, "Review totals disagree")
+    return dict(
+        name=name,
+        total=total,
+        control=total - priority,
+        candidate=approved,
+        checked=sum(r["mask"] != "unsampled" for r in rows),
+        released=len(rows),
+    )
+
+
+def overview():
+    bundle = snapshot.load()
+    doc, pack = bundle.manifest, bundle.pack
+    record, stages = edition.read(doc.reviews)
+    covered = Counter()
+    phases = [phase(n, covered) for n in stages]
+    before = record["channels"]
+    stats = pack.stats()
+    total = record["total"]
+    genres = record["by_genre"]
+    check(
+        total["reviews"] == stats["steam_reviews"] == before["review"]
+        and set(genres) == LABELS.keys()
+        and all(genres[g]["reviews"] == pack.coverage_by_genre[g]["reviews"] for g in genres)
+        and sum(p["released"] for p in phases) == total["added"]
+        and sum(p["checked"] for p in phases) == record["direct"]
+        and total["added"] == record["direct"] + record["unsampled"]
+        and record["unsampled"] == doc.grades["cohort"]
+        and total["games"] == stats["catalog"]
+        and total["zero"] + total["with_reviews"] == total["games"]
+        and sum(total[k] for k in ("zero", "one", "two_to_nine", "ten_plus")) == stats["catalog"]
+        and total["previous"] + total["added"] == total["reviews"]
+        and stats["changes"] - before["announcement"] == doc.grades["paired"] - record["direct"]
+        and len(pack.apps) == record["searchable"] + stats["changes"] - before["announcement"],
+        "Snapshot, manifest and per-game depth table differ",
+    )
+    return dict(
+        reviews=doc.reviews,
+        news=doc.news,
+        revision=doc.revision,
+        cutoff=record["cutoff"][:10],
+        total=total,
+        genres=genres,
+        stats=stats,
+        phases=phases,
+        searchable=len(pack.apps),
+        earlier_news=before["announcement"],
+        listings=record["listings"],
+    )
+
+
+def svg(data):
+    """Fixed grid, proportional bars for games only. Acquisition and release have different units."""
+    t = data["total"]
+    games = t["games"]
+    additions = t["added"]
+    colors = ("#97a3a7", "#f9b065", "#3f827d", "#10373a")
+    description = (
+        f"{t['captured']:,} distinct review texts across {games:,} listed games. "
+        f"{t['reviews']:,} notes cover {t['with_reviews']:,} games, including "
+        f"{t['first']:,} with their first review note in this release. "
+        f"{t['zero']:,} games have none. See the accompanying table for all six groups."
+    )
+    items = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" role="img" aria-labelledby="title description">',
+        '<title id="title">Steam review coverage in FunAtlas v0.5</title>',
+        f'<desc id="description">{escape(description)}</desc>',
+        '<rect width="960" height="590" rx="18" fill="#f7f7f0"/>',
+        '<path d="M18 0H942Q960 0 960 18V180H0V18Q0 0 18 0Z" fill="#10373a"/>',
+        '<g font-family="Arial, Helvetica, sans-serif" fill="#10373a">',
+    ]
+
+    def label(x, y, value, size=19, *, color="#10373a", align="start", weight=400):
+        value = escape(str(value))
+        items.append(
+            f'<text x="{x}" y="{y}" text-anchor="{align}" font-size="{size}" '
+            f'font-weight="{weight}" fill="{color}">{value}</text>'
+        )
+
+    def rect(x, y, w, h, color):
+        items.append(f'<rect x="{x:.2f}" y="{y}" width="{w:.2f}" height="{h}" fill="{color}"/>')
+
+    label(34, 40, "Steam player reviews", 25, color="#ffffff", weight=700)
+    label(925, 39, f"FunAtlas v0.5   /   {data['cutoff']} UTC", 18, color="#b9e4d9", align="end")
+    for x, value, text in [
+        (155, t["captured"], "Distinct texts collected"),
+        (472, t["reviews"], "Indexed review notes"),
+        (791, t["with_reviews"], f"Games with notes / {games:,}"),
+    ]:
+        label(x, 112, f"{value:,}", 49, color="#ffffff", align="middle", weight=700)
+        label(x, 146, text, 20, color="#b9e4d9", align="middle")
+    for x in (310, 630):
+        rect(x, 74, 1, 76, "#477574")
+    label(34, 216, "Discovery group", 18, weight=700)
+    for x, name in ((333, "Texts"), (457, "Notes"), (573, "Added"), (925, "Games with notes")):
+        label(x, 216, name, 18, align="end", weight=700)
+    for i, key in enumerate(LABEL):
+        row = data["genres"][key]
+        y = 251 + i * 36
+        if not i % 2:
+            rect(22, y - 24, 916, 34, "#e8eee9")
+        label(34, y, LABEL[key])
+        label(333, y, f"{row['captured']:,}", align="end")
+        label(457, y, f"{row['reviews']:,}", align="end", weight=700)
+        label(573, y, f"+{row['added']:,}", align="end", color="#266861")
+        rect(613, y - 14, 157, 12, "#ccd8d6")
+        rect(613, y - 14, 157 * row["with_reviews"] / row["games"], 12, colors[2])
+        label(925, y, f"{row['with_reviews']:,} / {row['games']:,}", align="end")
+    label(34, 473, "Review notes per game", 21, weight=700)
+    label(925, 473, f"+{additions:,} notes vs. v0.4 with both updates", 17, align="end")
+    left = 34
+    for i, (field, name) in enumerate(
+        zip(
+            ("zero", "one", "two_to_nine", "ten_plus"),
+            ("with none", "with one", "with 2–9", "with 10+"),
+            strict=True,
+        )
+    ):
+        width = 892 * t[field] / games
+        rect(left, 489, width, 19, colors[i])
+        left += width
+        x = 34 + i * 224
+        rect(x, 530, 14, 14, colors[i])
+        label(x + 23, 543, f"{t[field]:,} {name}", 18)
+    label(
+        34,
+        575,
+        "A review note records one player's account. Coverage does not measure how often an experience occurs.",
+        16,
+        color="#3a5657",
+    )
+    return "\n".join([*items, "</g>", "</svg>", ""])
+
+
+def render(data):
+    t, s = data["total"], data["stats"]
+    stages = data["phases"]
+    all_phases = Counter()
+    for stage in stages:
+        all_phases.update({k: v for k, v in stage.items() if k != "name"})
+    one = t["median"]
+    reviews = data["reviews"]
+    news = data["news"]
+    added_news = s["changes"] - data["earlier_news"]
+    checked = all_phases["checked"]
+    cohort = t["added"] - checked
+    number = data["searchable"]
+    lines = [
+        "# What the optional v0.5 edition contains",
+        "",
+        f"**{number:,} searchable records across {s['catalog']:,} catalog games.** "
+        f"The [review edition](../../eval/v05/editions/{reviews}.json) and "
+        f"[change supplement](../../eval/v05/changes/{news}/manifest.json) add "
+        f"{t['added']:,} Steam review notes and {added_news:,} historical changes to "
+        f"[v0.4 with both review updates](../v04/updates.md#use-the-two-historical-updates). "
+        f"The cutoff stays at {data['cutoff']} UTC. The [install guide](snapshot.md) covers local use and verification.",
+        "",
+        "![Steam review texts, indexed observations, coverage and distribution by game](review-coverage.svg)",
+        "",
+        "## From collection to searchable records",
+        "",
+        "| Source | Collected | Previous index | Added | Current index |",
+        "| --- | ---: | ---: | ---: | ---: |",
+        f"| [Steam reviews](data/capture-depth-method.md) | {t['captured']:,} texts | {t['previous']:,} | {t['added']:,} | **{t['reviews']:,}** |",
+        f"| [Steam announcements](data/news-changes.md) | 100,022 items | {data['earlier_news']:,} | {added_news:,} | **{s['changes']:,}** |",
+        f"| [Public discussions](../v04/community.md) | 2,740 posts | {s['discussion_notes']:,} | 0 | {s['discussion_notes']:,} |",
+        f"| [Wikipedia](../v04/wiki.md) | 266 articles | {s['wiki_rules']:,} | 0 | {s['wiki_rules']:,} |",
+        f"| [Store descriptions](../v02/data.md) | Earlier study | {data['listings']:,} | 0 | {data['listings']:,} |",
+        f"| **Total** | | **{number - t['added'] - added_news:,}** | **{t['added'] + added_news:,}** | **{number:,}** |",
+        "",
+        "The input column counts distinct review texts within a game, individual news items, posts or articles. "
+        "An article can supply several rules. Coverage and publication counts cannot be added across units. "
+        f"The index also has {s['studies']} early research plans, excluded from every record count above. "
+        "The public package contains attributed paraphrases, digests and locators. Source bodies remain private.",
+        "",
+        "## How much did the new review process keep?",
+        "",
+        f"The [earlier study](data/review-loss.md) used 113,151 sampled passages and two updates. "
+        f"The new production batches examined **{all_phases['total']:,} review passages**, "
+        f"including {all_phases['control']:,} diagnostic controls. "
+        f"{all_phases['candidate']:,} proposals survived the model checks. "
+        f"The release added **{t['added']:,}** after the blind audits and duplicate checks. "
+        "Some passages come from reviews sampled in the earlier study. Never add these two draw sizes to estimate unique coverage.",
+        "",
+        "| Review batch | Examined | Controls included | Passed model checks | Individually endorsed and kept | All kept |",
+        "| --- | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    for batch in stages:
+        lines.append(
+            f"| [{batch['name']}](../../eval/v05/reviews/{batch['name']}/manifest.json) | "
+            f"{batch['total']:,} | {batch['control']:,} | {batch['candidate']:,} | "
+            f"{batch['checked']:,} | {batch['released']:,} |"
+        )
+    lines += [
+        "",
+        f"Of the new review notes, **{checked:,}** received two individual AI endorsements. "
+        f"**{cohort:,}** came from batches that passed a sample audit and were outside the sample. "
+        "These judgments do not establish that an observation is universally true. "
+        "The first breadth panel included controls in its eligibility test. Later controls are diagnostic. "
+        "The [two-cutoff experiment](data/production-cost.md) and [held-out replication](data/index-ablation.md) "
+        "explain the change to the [single-screen procedure](../../research/data_recovery/screen-path-plan.md).",
+        "",
+        "## How uneven is coverage?",
+        "",
+        f"{t['gaining']:,} titles gained a review note, **{t['first']:,} for the first time**. "
+        f"{t['with_new_topic']:,} titles gained a previously unseen review topic. "
+        f"The median is {one:g} review {'note' if one == 1 else 'notes'} per game. "
+        f"{t['zero']:,} games have none, {t['one']:,} have one, {t['two_to_nine']:,} have two to nine and "
+        f"{t['ten_plus']:,} have ten or more. "
+        "A title without a note may still have captured text or evidence from another source.",
+        "",
+        "| Discovery group | Games | Texts | Review notes | Added | Titles with notes | First note | New topic |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    for key, label in LABELS.items():
+        r = data["genres"][key]
+        lines.append(
+            f"| {label} | {r['games']:,} | {r['captured']:,} | {r['reviews']:,} | "
+            f"{r['added']:,} | {r['with_reviews']:,} | {r['first']:,} | {r['with_new_topic']:,} |"
+        )
+    lines += [
+        "",
+        "Discovery groups describe how titles entered the catalog. They are not a guarantee of genre fit. "
+        "First note and new topic count distinct games. A single player report can suggest a design test. "
+        "It cannot identify the effect of a rule change on enjoyment.",
+        "",
+        "## Verify the numbers",
+        "",
+        "Run from the complete checkout with dependencies installed. These commands use the public data offline.",
+        "",
+        "\x60\x60\x60sh",
+        f"python -m research.data_recovery.edition {reviews} --table /tmp/funatlas-{reviews}.tsv",
+        f"python -m research.data_recovery.snapshot {reviews} {news}",
+        "python -m research.data_recovery.overview --check",
+        "\x60\x60\x60",
+        "",
+        f"Combined dataset SHA-256 \x60{data['revision']}\x60.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def readme(text, data):
+    t, stats = data["total"], data["stats"]
+    first = (
+        f"[**Data at a glance**](#whats-in-the-data) · {t['games']:,} games · "
+        f"{t['captured']:,} Steam review texts collected · {data['searchable']:,} searchable records in v0.5"
+    )
+    details = [
+        f"The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **{t['reviews']:,} Steam review notes** "
+        f"from {t['with_reviews']:,} games, {stats['changes']:,} dated changes, {stats['discussion_notes']:,} discussion posts, "
+        f"{stats['wiki_rules']:,} Wikipedia rule summaries and {data['listings']:,} store leads. "
+        f"Compared with v0.4 and both of its updates, **{t['first']:,} games gained a first review note** "
+        f"and {t['with_new_topic']:,} gained a previously unseen review topic.",
+        "",
+        f"![Steam review coverage across six groups. Of {t['games']:,} games, {t['zero']:,} have zero notes, "
+        f"{t['one']:,} have one, {t['two_to_nine']:,} have two to nine and {t['ten_plus']:,} have ten or more.](docs/v05/review-coverage.svg)",
+        "",
+        f"**Why keep so few notes?** Many reviews never enter the reading sample. The system checks "
+        f"one passage at a time for a concrete interaction and verifies who did what, under which conditions. "
+        f"Of {t['added']:,} new review notes, {t['added'] - sum(p['checked'] for p in data['phases']):,} "
+        f"were outside the individually reviewed sample. Their batches passed a blind audit. "
+        "A player account can motivate a test. It cannot establish how most players react.",
+        "",
+        "[Input and output by source](docs/v05/overview.md) · "
+        "[Review losses](docs/v05/data/review-loss.md) · "
+        "[Screening cost and recall](docs/v05/data/production-cost.md) · "
+        "[Verify the data](docs/v05/overview.md#verify-the-numbers)",
+    ]
+    for name, body in (("headline", first), ("data", "\n".join(details))):
+        start, end = f"<!-- v05-{name} -->", f"<!-- /v05-{name} -->"
+        check(
+            text.count(start) == text.count(end) == 1 and text.index(start) < text.index(end),
+            "Expected one README section",
+        )
+        before, after = text.split(start)
+        text = before + start + "\n" + body + "\n" + end + after.split(end)[1]
+    return text
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    data = overview()
+    home = Path("README.md")
+    for path, result in [
+        (ROOT / "review-coverage.svg", svg(data)),
+        (ROOT / "overview.md", render(data)),
+        (home, readme(home.read_text(), data)),
+    ]:
+        if args.check:
+            check(path.read_bytes() == result.encode(), "Stale project overview")
+        else:
+            path.write_bytes(result.encode())
+    print(data["revision"], data["searchable"])
+
+
+if __name__ == "__main__":
+    main()

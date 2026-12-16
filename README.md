@@ -9,7 +9,9 @@
 
 In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
 
-[**Data at a glance**](#whats-in-the-data) · 7,300 games · 545,678 distinct Steam reviews collected · 13,848 review notes in the combined edition
+<!-- v05-headline -->
+[**Data at a glance**](#whats-in-the-data) · 7,300 games · 545,678 Steam review texts collected · 17,397 searchable records in v0.5
+<!-- /v05-headline -->
 
 [Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
 
@@ -40,6 +42,19 @@ Each comparison uses two isolated Codex sessions with matching prompts, artwork,
 
 ## What's in the data
 
+<!-- v05-data -->
+The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **14,907 Steam review notes** from 4,359 games, 1,087 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both of its updates, **277 games gained a first review note** and 757 gained a previously unseen review topic.
+
+![Steam review coverage across six groups. Of 7,300 games, 2,941 have zero notes, 1,936 have one, 2,077 have two to nine and 346 have ten or more.](docs/v05/review-coverage.svg)
+
+**Why keep so few notes?** Many reviews never enter the reading sample. The system checks one passage at a time for a concrete interaction and verifies who did what, under which conditions. Of 1,059 new review notes, 490 were outside the individually reviewed sample. Their batches passed a blind audit. A player account can motivate a test. It cannot establish how most players react.
+
+[Input and output by source](docs/v05/overview.md) · [Review losses](docs/v05/data/review-loss.md) · [Screening cost and recall](docs/v05/data/production-cost.md) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
+<!-- /v05-data -->
+
+<details>
+<summary>Original collection and v0.4 study results</summary>
+
 The original study contains 15,487 records. With [both review updates](docs/v04/updates.md#use-the-two-historical-updates), v0.4 has **16,224 searchable records**. Of these, **14,053 player observations** come from Steam reviews and public discussions across **4,099 games**. One note might describe a player waiting for a dice animation while their turn clock kept running.
 
 | Source | Input | Passages sampled | New records | Earlier records | Indexed |
@@ -53,7 +68,7 @@ The original study contains 15,487 records. With [both review updates](docs/v04/
 
 Steam returned 597,497 reviews and 104,691 news items. The input column counts distinct texts within each game after initial checks. A passage can be one or two sentences from a longer review. A Wikipedia passage can supply several rules. Store descriptions provide leads for investigation. [The archive](docs/v04/data.md) contains short attributed notes and source references. Raw captures stay private.
 
-### Why are there so few reviews per game?
+### Why did the original study retain few reviews per game?
 
 ![Across 7,300 games, 545,678 Steam review texts supplied 113,151 sampled passages. The index has 13,848 Steam notes including 88 earlier notes. Of all games, 3,218 have none, 1,992 have one, 1,752 have two to nine and 338 have ten or more.](docs/v04/review-flow.svg)
 
@@ -92,9 +107,11 @@ The original group received a second sampling pass. Each additional group includ
 
 Two optional updates added **737 individually checked Steam review notes**. The [first study](docs/v04/backfill.md) compares selection by popularity with filling gaps in coverage. The [second](docs/v04/depth-round.md) revisits previously unread passages. Of the 338 games with at least ten indexed reviews, **336** also cover three or more design topics. That includes 227 deckbuilders and 109 games in the five additional groups, up from 18 in those groups.
 
+</details>
+
 ### Can a maker find the experience they asked about?
 
-We tested the same two collections over MCP. Separate AI reviewers judged the answers without knowing the edition. A complete answer needed inspected citations supporting every requested detail.
+We compared the original v0.4 collection with its two review updates over MCP. Separate AI reviewers judged the answers without knowing the edition. A complete answer needed inspected citations supporting every requested detail.
 
 | How the questions were written | Original | With 737 additions |
 | --- | ---: | ---: |
