@@ -87,3 +87,30 @@ def test_rebuild_cost_scenarios_from_the_public_table():
     assert sum(r["index"] for r in rows) == 363798
     assert check["all"]["all"]["counts"]["verified"] == 407
     assert check["all"]["priority-index"]["counts"]["candidates"] == 65
+
+
+def test_masked_grades_bind_every_flash_candidate_and_reproduce_public_report():
+    report = quality.report()
+    assert quality.OUTPUT.read_bytes() == quality.canonical(report) + b"\n"
+    assert len(quality.RATINGS.read_bytes().splitlines()) == 238
+    for group in ("all", "selected", "outside"):
+        for key, row in report[group].items():
+            votes = row["voted"]
+            assert votes["all_three"]["both_yes"] <= votes["supported_and_useful"]["both_yes"]
+            assert row["endorsed_lost"] >= 0
+            if group == "all":
+                for field in ("n", "both_yes"):
+                    assert votes["all_three"][field] == sum(
+                        report[sub][key]["voted"]["all_three"][field]
+                        for sub in ("selected", "outside")
+                    )
+    arms = report["all"]
+    assert arms["all"]["voted"]["all_three"]["both_yes"] == 154
+    assert arms["priority"]["endorsed_lost"] == 3
+    assert arms["priority-index"]["endorsed_lost"] == 101
+    for rate in ("off_peak", "peak"):
+
+        def unit(key, tariff=rate):
+            return arms[key]["cost_per_endorsement"][tariff]
+
+        assert unit("priority") < unit("all") < unit("priority-index")
