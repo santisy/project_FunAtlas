@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-16T03:57:54.668836+00:00",
+  "baseline": "2f3ea7fe2272bb185ca964f49a1bf71c94275d00",
+  "edition": "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd",
+  "provider_model": "deepseek-flash",
+  "provider_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+  "peak_cap_cny": 5,
+  "files": {
+    "protocol.md": "fddbf5d1fd7da07af67f591cab5a7f330c9eb47cc6bd612e11112f847dea4fb7",
+    "meter.py": "fd6a2662619c3ecc63294bc66e1a9cb09151a1ea596f842e24e66a5fc1171d68",
+    "maker.tsv": "7234b67a475794812e50d8027ca2ce62a6f612a5bc8218a81ab3850b86516348",
+    "rules.tsv": "0c6652d538ee6b1ede103b81b3d016382a379cf6a3ee47c0779c39ae2576815a"
+  },
+  "cases": {
+    "maker": 30,
+    "rules": 18
+  }
+}
