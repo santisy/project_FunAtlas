@@ -59,6 +59,32 @@ keeps all skip and failure reasons. These outcomes support retaining
 and inspecting context before spending on more retries. A research lead
 cannot be cited as a verified mechanism.
 
+## What was useful in those 28 passages?
+
+After the writer comparison a third isolated AI reader classified all
+160 originals without either of the first two judgments or the writing
+results. The [single-label diagnostic](../../../research/data_recovery/expansion/low-score-categories.tsv)
+distinguishes a complete interaction and observable result, a localized
+assessment or request, a feature by itself, a broad judgment, product-only
+commentary, missing context and other noise. This is an exploratory
+reading. It does not override either earlier vote.
+
+| Third reading | Both earlier readers saw value | Other passages |
+| --- | ---: | ---: |
+| Explicit interaction and result | 4 | 0 |
+| Specific judgment or request | 11 | 3 |
+| Isolated feature | 9 | 4 |
+| Broad assessment | 3 | 82 |
+| Outside the play experience | 1 | 31 |
+| Missing context | 0 | 2 |
+| Other noise | 0 | 10 |
+
+Of the 15 with an explicit link or specific judgment and two earlier
+usefulness votes, seven compact drafts failed the first topic check and
+four were skipped. A useful investigation lead and a well-supported
+statement with an accurate topic require different judgments. This
+sample cannot tell whether an additional topic would suffice.
+
 Run `python -m pytest -q tests/studio/test_low_score_trial.py` to recompute
 the published comparison offline. An operator with the original material
 can also replay `python -m research.data_recovery.low_score_trace` and

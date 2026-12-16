@@ -2,6 +2,7 @@
 
 import csv
 import json
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -52,6 +53,25 @@ def test_published_passage_vote_totals_and_all_160_control_outcomes():
     ids = [k for k, _, a, b in raw if a == b == "useful"]
     assert sum(trace["results"][k] == "skipped" for k in ids) == 25
     assert not any(trace["results"][k] == "supported" for k in ids)
+
+
+def test_independent_diagnostic_keeps_every_passage_and_both_prior_ratings():
+    root = expansion.PUBLIC
+    path = root / "low-score-categories.tsv"
+    assert file_hash(path) == "f4188a79500be706880cc80c43f70d12ceab51ad4f66f7da84ab35234ea6d508"
+    with path.open() as f:
+        categories = {r["id"]: r["category"] for r in csv.DictReader(f, delimiter="\t")}
+    with (root / "low-score.tsv").open() as f:
+        votes = {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
+    assert list(categories) == list(votes) and len(votes) == 160
+    positive = [k for k, r in votes.items() if r["a"] == r["b"] == "useful"]
+    assert Counter(categories[k] for k in positive) == Counter(
+        link=4, judgment=11, feature=9, broad=3, outside=1
+    )
+    rows = json.loads(low_score_trial.SUMMARY.read_bytes())["rows"]
+    direct = [k for k in positive if categories[k] in ("link", "judgment")]
+    outcomes = Counter(rows[k]["compact"]["outcome"] for k in direct)
+    assert (outcomes["topic"], outcomes["skipped"]) == (7, 4)
 
 
 def test_all_writer_variants_include_noise_and_held_cases():
