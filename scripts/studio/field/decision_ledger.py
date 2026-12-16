@@ -20,10 +20,12 @@ LIMIT = 100 * UNITS
 MAX_INPUT = 262_144
 LEDGER = Path.home() / ".local/share/funatlas/engine/decision-2.sqlite3"
 VERSION = "decision-2-global-standard-2026-12-16"
-INTERVAL_NS = 42_000_000
+INTERVAL_NS = 75_000_000
 # Schedule by serialized input size as well as request count. The proxy affects
 # throughput only. Every attempt still reserves the deployment maximum.
-PER_BYTE_NS = 58_000
+# In the first run, bursts reached about 245k tokens/minute while the
+# effective rate across cooldowns was about 140k. Smooth the offered load.
+PER_BYTE_NS = 107_000
 COOLDOWN_NS = 70_000_000_000
 SLOW_NS = 120_000_000_000
 PACE = """CREATE TABLE IF NOT EXISTS pacing(
