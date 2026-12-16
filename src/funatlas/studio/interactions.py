@@ -24,7 +24,12 @@ BUNDLE_SHA256: str | None = "d99b72214de5d216277c8ee24ca635c570cc61b34a6eac1f022
 MAX_BYTES = 24 << 20
 Kind = Literal["system", "behavior", "feeling"]
 Bounds = tuple[int, int]
-Stage = Annotated[str, StringConstraints(pattern=r"^(?:census-)?(?:remainder|depth|tail|earlier)$")]
+Stage = Annotated[
+    str,
+    StringConstraints(
+        pattern=r"^(?:(?:census-)?(?:remainder|depth|tail|earlier)|personal-(?:coverage|depth|tail|earlier))$"
+    ),
+]
 
 
 class Hint(Record):
@@ -53,7 +58,7 @@ class Entry(Record):
 class Bundle(Record):
     format: Literal["funatlas-interactions-1"]
     revision: Digest
-    audits: dict[Stage, Digest] = Field(min_length=1, max_length=8)
+    audits: dict[Stage, Digest] = Field(min_length=1, max_length=12)
     entries: tuple[Entry, ...] = Field(max_length=100_000)
 
 
@@ -94,11 +99,18 @@ def bind(pack: Pack, key: str, link: Link) -> Entry:
         or screen.assistant_checks != ("backfill-review",)
         or not note.experience
         or note.experience.review != "model-checked"
-        or note.experience.condition
-        or note.experience.response
         or not 0 <= note.span.start < note.span.end <= source.nbytes
     ):
-        raise ValueError("Expected a screened historical review without prior highlights")
+        raise ValueError("Expected a screened historical review")
+    exp = note.experience
+    if (exp.condition or exp.response) and (
+        note.kind != "report"
+        or link.type != "behavior"
+        or exp.stance != "unassessed"
+        or exp.condition != _phrase(note.statement, link.cue)
+        or exp.response != _phrase(note.statement, link.result)
+    ):
+        raise ValueError("Existing personal action and highlight disagree")
     try:
         row = Observation(app=app, source=source, note=note, sample=screen.sample)
         window = Window(app=app, channel="review", after=HISTORY_START, through=pack.plan.cutoff)

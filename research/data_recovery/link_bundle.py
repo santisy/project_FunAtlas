@@ -30,6 +30,10 @@ class Admission(Record):
 
 
 def public(stage, pack):
+    if stage.startswith("personal-"):
+        from . import personal_stage
+
+        return personal_stage.links(stage, pack)
     from . import link_audit
 
     return link_audit.public(stage, pack)
@@ -41,7 +45,7 @@ def projection(pack, order):
     links = {}
     receipts = set()
     for stage in order:
-        if stage not in link_stage.STAGES:
+        if stage not in link_stage.STAGES and not stage.startswith("personal-"):
             continue
         check(stage not in audits, "Repeated interaction stage")
         report, entries = public(stage, pack)

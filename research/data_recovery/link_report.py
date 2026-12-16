@@ -68,7 +68,7 @@ def charges(stages):
 def render():
     state = snapshot.load()
     pack = state.pack
-    hints = interactions.load(pack)
+    all_hints = interactions.load(pack)
     _, order = edition.read(state.manifest.reviews)
     # Projection replays link_audit.public for every eligible stage, including empty ones.
     bundle = link_bundle.projection(pack, order)
@@ -80,11 +80,36 @@ def render():
     def games(keys):
         return {pack.apps[key] for key in keys}
 
+    studied = {k: v for k, v in bundle.audits.items() if k in link_stage.STAGES}
+    personal = {
+        k
+        for stage in bundle.audits
+        if stage.startswith("personal-")
+        for k in review_grades([stage])
+    }
+    check(
+        all(
+            k in all_hints and all_hints[k].type == "behavior" and state.grades[k] == "paired"
+            for k in personal
+        ),
+        "Unlinked or ungraded personal account",
+    )
+    hints = {k: v for k, v in all_hints.items() if k not in personal}
+    intro = ""
+    if personal:
+        intro = (
+            f"The installed edition contains **{len(all_hints):,} highlighted notes**. "
+            f"Of these, {len(personal):,} across {len(games(personal)):,} games come from a "
+            "[separate reading of first-person passages](personal-actions.md). "
+            "Those writers describe an action they took. The rest of this page measures "
+            "how often we could identify two related phrases in notes already published. "
+            "The two procedures have different denominators.\n\n"
+        )
     flows, grades, results = [], [], []
     below_both = []
     population = set()
     totals = Counter()
-    for stage, pin in bundle.audits.items():
+    for stage, pin in studied.items():
         _, run, proposals, _, votes, summary = link_stage.paths(stage)
         audit = index_report.read_json(summary)
         counts = audit["counts"]
@@ -130,14 +155,18 @@ def render():
             f"{rate(len(games(selected)), len(games(members)))} |"
         )
 
+    check(
+        hints.keys() <= population and not personal.intersection(population),
+        "Overlapping highlight studies",
+    )
     comparison = ""
     if below_both:
         comparison = f" Both rates fell below those marks in {', '.join(below_both)}."
     types = Counter(hint.type for hint in hints.values())
-    costs, upper = charges(bundle.audits)
+    costs, upper = charges(studied)
     return f"""# What do the interaction highlights show?
 
-**{len(hints):,} of {len(population):,} review notes have paired highlights. They cover
+{intro}**{len(hints):,} of {len(population):,} review notes have paired highlights. They cover
 {len(games(hints)):,} of {len(games(population)):,} games in the study.** Of these links, {types["system"]:,} describe a
 reported game effect, {types["feeling"]:,} capture a feeling or evaluation and **{types["behavior"]:,} describe
 what the player actually did in response**. A rule can permit a move without

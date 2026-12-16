@@ -47,6 +47,27 @@ def ranges(name):
 
 def phase(name, covered):
     """Count each draw exactly once, including the diagnostic controls."""
+    if name.startswith("personal-"):
+        from . import personal_stage, personal_trial
+
+        wave = name.removeprefix("personal-")
+        entries, _, _ = personal_stage.public(wave)
+        inputs, study, *_ = personal_trial.paths(wave)
+        summary = json.loads(study.read_bytes())
+        count = json.loads(inputs.read_bytes())["selected"]["count"]
+        check(
+            covered[wave, "personal"] == 0 and count == summary["count"],
+            "Repeated or changed personal draw",
+        )
+        covered[wave, "personal"] = count
+        return dict(
+            name=name,
+            total=count,
+            control=0,
+            candidate=summary["outcomes"]["supported"],
+            checked=len(entries),
+            released=len(entries),
+        )
     if name in public_edition.INDIVIDUAL:
         return individual_phase(name)
     wave, sections = ranges(name)
@@ -319,6 +340,14 @@ def render(data):
             f"{batch['total']:,} | {batch['control']:,} | {batch['candidate']:,} | "
             f"{batch['checked']:,} | {batch['released']:,} |"
         )
+    if any(batch["name"].startswith("personal-") for batch in stages):
+        lines += [
+            "",
+            "The [personal action study](data/personal-actions.md) examines previously unused "
+            "first-person passages. An action requires a specific situation and something the author "
+            "actually did. Two readers must endorse the whole account and both phrases. "
+            "Each pair contributes one review note.",
+        ]
     if any(batch["name"].startswith("census-") for batch in stages):
         lines += [
             "",

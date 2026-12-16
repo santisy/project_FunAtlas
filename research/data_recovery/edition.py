@@ -54,10 +54,30 @@ def read(name):
     return info, order
 
 
+def compose(stages):
+    """Run the frozen primary stages first. Personal actions never modify their audits."""
+    i = next((i for i, s in enumerate(stages) if s.startswith("personal-")), len(stages))
+    primary, extra = stages[:i], stages[i:]
+    state, deltas, counts = public_edition.load(primary)
+    added = {o.note.key for p in deltas for o in decode_delta(p.read_bytes()).observations}
+    if extra:
+        from . import personal_stage
+
+        check(tuple(extra) == personal_stage.STAGES[: len(extra)], "Unordered personal supplements")
+        for stage in extra:
+            wave = stage.removeprefix("personal-")
+            check(("remainder" if wave == "coverage" else wave) in primary, "Missing primary draw")
+            state, keys = personal_stage.replay(state, wave)
+            counts[True] += len(keys)
+            added.update(keys)
+    check(len(added) == counts.total(), "Incorrect added key count")
+    return state, added, counts
+
+
 def load(name):
     """Load a named edition from the checkout. Never use a mutable archive or the network."""
     info, order = read(name)
-    state, _, counts = public_edition.load(order)
+    state, _, counts = compose(order)
     check(
         state.pack.revision == info["revision"]
         and not state.high_water
@@ -191,9 +211,7 @@ def summary(rows):
 
 def report(name, stages):
     check(tuple(stages[:4]) == public_edition.PANELS, "Expected all first panels")
-    state, deltas, counts = public_edition.load(stages)
-    added = {o.note.key for p in deltas for o in decode_delta(p.read_bytes()).observations}
-    check(len(added) == counts.total(), "Incorrect added key count")
+    state, added, counts = compose(stages)
     input_rows, inputs = capture("earlier" in stages)
     rows = depth(state, added, input_rows)
     buf = io.StringIO()
