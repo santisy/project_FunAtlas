@@ -158,7 +158,9 @@ def export(name, inputs, outputs):
         ordered = sorted(
             ranked[label], key=lambda k: digest(f"FunAtlas/audit/{name}/draw/{k}".encode())
         )
-        check(group == ordered[: len(group)], "Biased draw")
+        # The job traverses source order. The masked manifest traverses draw order.
+        drawn = [m["key"] for m in masks if m["group"] == label]
+        check(drawn == ordered[: len(group)] and set(group) == set(drawn), "Biased draw")
     summary = {k: by_group(v, votes) for k, v in groups.items()}
     table = ("\n".join([lines[0], *sorted(lines[1:])]) + "\n").encode()
     result = {
