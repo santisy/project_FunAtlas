@@ -1,0 +1,61 @@
+panel	slot	support	reason
+1	1	partial	Undo helps testing go smoothly, but only retries are explicitly unlimited.
+1	2	direct	The player feels free to try moves because unlimited reversals and resets keep them from getting stuck.
+1	3	direct	The reviewer says unlimited reversals encourage testing ideas by removing the risk of lasting mistakes.
+1	4	direct	The player appreciates being able to undo any number of moves because it takes the worry out of experimenting.
+1	5	direct	The reviewer values unlimited reversals for letting players explore alternatives without starting over.
+1	6	direct	The reviewer praises the freedom to reverse any number of actions for encouraging new approaches.
+1	7	direct	The reviewer feels encouraged to experiment because unlimited reversals survive resets and preserve move records.
+1	8	partial	The reviewer compares how unlimited undo and smaller areas ease testing without describing a willingness to try moves.
+1	9	partial	The player uses undo to explore possible moves, but the account only confirms reversing the latest move.
+1	10	partial	Undo and pausing make testing feel forgiving, but the number of reversals is unspecified.
+1	11	partial	Unlimited reversals are available. The reviewer enjoys the solutions and gives no reaction to experimenting.
+1	12	partial	The reviewer says undo encourages testing ideas without specifying how many moves can be reversed.
+2	1	none	The player prefers doing chores while helpers are inactive. There is no indication that the game clock stops.
+2	2	none	The player struggles with instructions in a menu without describing any management action while time is stopped.
+2	3	partial	Stopping time to plan makes the pressure manageable, but no commands are issued during the pause.
+2	4	none	The player values safe interruptions during the day without describing planning or giving orders while paused.
+2	5	partial	Unwanted shortcuts disrupt the interface during a pause, but no deliberate management command is identified.
+2	6	partial	The reviewer worries that building with the clock stopped drains funds, but never specifies issuing construction orders.
+2	7	partial	The player can revise train instructions while time is stopped but gives no opinion on doing so.
+2	8	none	The player wants a way to stop time and gives no account of commanding anything during a pause.
+2	9	partial	Stopping the clock by closing the shop eases restocking frustration, but no specific order during the pause is described.
+2	10	none	The complaint concerns difficulty taking breaks in a game without a pause control.
+2	11	none	The reviewer objects to a performance drop on pausing without describing any planning or commands.
+2	12	none	The player values the ability to step away during play without discussing management actions during a pause.
+3	1	partial	The player contrasts an active window requirement with earning money offline elsewhere, but mentions no return summary.
+3	2	none	The player enjoys multitasking and collecting creatures without reporting earnings after an absence.
+3	3	partial	On checking back the player finds enough resources for upgrades, but the game stayed open and no recap is mentioned.
+3	4	none	The reviewer likes watching the characters and enjoying the farm without discussing rewards accumulated while away.
+3	5	none	The player dislikes the lack of offline progress and describes no earnings received on returning.
+3	6	partial	A low cap on resources earned away from the farm leads the player to ignore it. Offline status and a recap are unclear.
+3	7	none	The troublesome display forecasts gains. Losing a bonus on restart gives no account of reviewing past earnings.
+3	8	none	The account explains initial gathering and research without any absence or return rewards.
+3	9	none	The reviewer objects to slow advancement without discussing resources earned during a break.
+3	10	none	The game can run minimized, but the player describes no earnings discovered on returning.
+3	11	none	The player finds it easy to resume routine checks without mentioning any gains earned while away.
+3	12	none	Mining continues during another active task in the game. There is no break or return to review earnings.
+4	1	partial	Slow restarts contribute to a negative verdict, giving a reaction to delays without an experience of immediate retries.
+4	2	direct	The reviewer says returning quickly after a fatal mistake reduces frustration and encourages trying new approaches.
+4	3	direct	The reviewer finds it hard to resist another attempt because a loss is followed by an immediate restart.
+4	4	partial	The reviewer reports fast restarts after frequent failures but gives no clear reaction to restart speed itself.
+4	5	partial	The prospect of improving draws players back after losses, but the delay before another run is unspecified.
+4	6	partial	The player wants another attempt as soon as a run ends without confirming how fast the game allows one.
+4	7	direct	The player says returning instantly after each death makes even repeated losses enjoyable.
+4	8	direct	The reviewer appreciates rapid retries because waiting after each death is especially irritating.
+4	9	partial	The player grows frustrated with repeated forced retries but gives no indication of the time between attempts.
+4	10	direct	The reviewer says quick retries after failure make each new run feel like a chance to improve.
+4	11	partial	The player dislikes using the mouse after every death and lacks a shortcut. The actual restart speed is unclear.
+4	12	partial	The player eagerly selects retry after spotting room to improve, but neither a loss nor immediate replay is confirmed.
+5	1	none	The cards are manipulated by character abilities and provide no guidance on turn steps.
+5	2	none	Playing a card can alter who acts next, but no one consults a guide to the turn sequence.
+5	3	none	The reviewer misses a rules and scoring aid without describing use of any reference to follow a turn.
+5	4	none	Flipping and matching cards are game actions with no reference aid involved.
+5	5	partial	The player finds checking several cards for abilities cumbersome and wants a consolidated aid. Turn phases are absent.
+5	6	none	The player requests an explanation of character abilities without reporting use of an aid during a turn.
+5	7	partial	The player struggles despite personal handwritten notes during tabletop play. Their use for tracking phases is unclear.
+5	8	none	The suggestion concerns remembering scoring values without describing consultation of a card for turn steps.
+5	9	none	The player wants to inspect and select playing cards while waiting, with no reference aid involved.
+5	10	partial	The reviewer welcomes an accessible guide for recalling scoring combinations, but describes no personal turn sequence card.
+5	11	none	The reviewer mentions available references without describing what they cover or how anyone uses them.
+5	12	none	The player reports a missing rules guide without describing any lookup or aid for following turn phases.

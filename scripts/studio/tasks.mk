@@ -21,8 +21,8 @@ studio-mcp:
 	@$(STUDIO_UV) funatlas-mcp
 
 studio-check:
-	$(STUDIO_UV) ruff format --check src/funatlas/studio scripts/studio tests/studio
-	$(STUDIO_UV) ruff check src/funatlas/studio scripts/studio tests/studio
+	$(STUDIO_UV) ruff format --check src/funatlas/studio scripts/studio tests/studio research/maker_questions
+	$(STUDIO_UV) ruff check src/funatlas/studio scripts/studio tests/studio research/maker_questions
 	$(STUDIO_UV) mypy src/funatlas/studio
 	$(STUDIO_UV) python -m scripts.studio.audit
 	$(STUDIO_UV) python -m scripts.studio.lab
@@ -39,7 +39,7 @@ studio-check:
 	$(STUDIO_UV) python -m scripts.studio.first_turn.run check
 	$(STUDIO_UV) python -m scripts.studio.deliberate.run check
 	$(STUDIO_UV) python -m scripts.studio.validation_writer.run check
-	$(STUDIO_UV) pytest -q scripts/studio/first_turn/test_study.py scripts/studio/deliberate/test_study.py scripts/studio/validation_writer/test_study.py
+	$(STUDIO_UV) pytest -q scripts/studio/first_turn/test_study.py scripts/studio/deliberate/test_study.py scripts/studio/validation_writer/test_study.py research/maker_questions
 	$(STUDIO_UV) python -m scripts.studio.v4_constraints --check eval/v04/dialogue/constraints/first | cmp - eval/v04/dialogue/constraints/first/summary.json
 	$(STUDIO_UV) python -m scripts.studio.v4_constraints --check eval/v04/dialogue/constraints/checked | cmp - eval/v04/dialogue/constraints/checked/summary.json
 	$(STUDIO_UV) python -m scripts.studio.field.audit

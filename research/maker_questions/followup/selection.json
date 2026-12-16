@@ -1,0 +1,64 @@
+{
+  "dataset": "7d25f74ce942f4e6da9870030c17085c130d5f59d16e780a857ba5f20f2babfd",
+  "packets": {
+    "950140": [
+      "g950140-r860158f4c505d6-f2d2a0bcd5"
+    ],
+    "357300": [
+      "g357300-rdce556f3d7694d-777a8b11b8"
+    ],
+    "4017520": [
+      "g4017520-rec8a8940b331f2-1c85cc505b",
+      "g4017520-re4a6fbde72b242-1120318e39"
+    ],
+    "618470": [
+      "g618470-rf5e36331569683-b37e89fcfc"
+    ],
+    "2692620": [
+      "g2692620-r077da33c97f32e-e7dc80358b"
+    ],
+    "925460": [
+      "g925460-r7008e6271542c4-38dd1ae2c5"
+    ],
+    "356890": [
+      "g356890-r700ccd53868162-5ce5fecda3"
+    ],
+    "463150": [
+      "g463150-r818b84d8bfb43d-61a7ba06da"
+    ],
+    "2392150": [
+      "g2392150-r84105e2e79675a-bd67dd7b36"
+    ]
+  },
+  "groups": {
+    "m01": {
+      "partial": 6,
+      "direct": 6,
+      "unread_review": 2,
+      "different_passage": 4
+    },
+    "m05": {
+      "none": 7,
+      "partial": 5
+    },
+    "m09": {
+      "partial": 3,
+      "none": 9
+    },
+    "m13": {
+      "partial": 7,
+      "direct": 5,
+      "unread_review": 2,
+      "different_passage": 2,
+      "previously_checked": 1
+    },
+    "m17": {
+      "none": 9,
+      "partial": 3
+    }
+  },
+  "files": {
+    "trace.json": "6cd875ec47a0c83b815129d9a20474cbec25520d9da868e55c21a0efd9effd97",
+    "readings.tsv": "f7e9105df0119e332faf445810abbb8a6052e7bac317211b12fdf1753cd94aa5"
+  }
+}

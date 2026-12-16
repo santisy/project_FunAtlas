@@ -177,6 +177,8 @@ def dataset(field: Path = FIELD, root: Path = PUBLIC):
 
 
 def trial_artifacts(drafts: Path, stats):
+    from research.maker_questions import coverage, prospect_score, reader
+
     from . import (
         followup_check,
         reference_limits,
@@ -203,7 +205,15 @@ def trial_artifacts(drafts: Path, stats):
     source = sources()
     pack = expanded_pack()
     reference_release.verify(pack)
-    depth_answers_score.verify()
+    editions = depth_search.editions()
+    depth_answers_score.verify(editions_pair=editions)
+    maker_study = reader.build(reader.HERE, packs=editions)
+    coverage_csv = coverage.encode_csv(list(coverage.rows(*editions)))
+    require(not BLOCK.search(maker_study), "Review the maker study for unsafe output")
+    require(
+        prospect_score.score() == json.loads(read(prospect_score.OUTPUT)),
+        "Changed passage reading",
+    )
     reference_limits.verify(pack)
     followup_check.verify(pack)
     verify_first_turn(pack, source)
@@ -221,6 +231,8 @@ def trial_artifacts(drafts: Path, stats):
     (drafts / atlas.FILE).write_bytes(explorer)
     (drafts / (VERSION + "-report.md")).write_bytes(markdown)
     (drafts / (VERSION + "-report.html")).write_bytes(article)
+    (drafts / (VERSION + "-maker-study.html")).write_text(maker_study)
+    (drafts / (VERSION + "-coverage.csv")).write_bytes(coverage_csv)
 
 
 def release(out: Path, *, data_only=False):

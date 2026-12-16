@@ -197,6 +197,48 @@ def sky_post_sources():
                 yield reply
 
 
+MAKER_STUDY = (
+    "README.md",
+    "protocol.md",
+    "briefs.tsv",
+    "run.py",
+    "score.py",
+    "seal.json",
+    "turns.jsonl",
+    "answers.tsv",
+    "sources.tsv",
+    "summary.json",
+    "coverage.py",
+    "reader.py",
+    "reader.css",
+    "trace.py",
+    "recover.py",
+    "probe.py",
+    "rewrite.py",
+    "test_study.py",
+    "test_followup.py",
+    "followup/ledger.jsonl",
+    "followup/readings.tsv",
+    "followup/retrieval.json",
+    "followup/review.tsv",
+    "followup/seal.json",
+    "followup/selection.json",
+    "followup/summary.json",
+    "followup/topics.json",
+    "followup/trace.json",
+    "followup/update.json",
+    "followup/writer.jsonl",
+    "prospect.md",
+    "prospect.py",
+    "prospect.json",
+    "test_prospect.py",
+    "prospect_score.py",
+    "prospect.tsv",
+    "prospect-score.json",
+    "prospect-offsets.json",
+)
+
+
 def selected():
     for name in [
         "Makefile",
@@ -229,6 +271,7 @@ def selected():
     yield SOURCE / "sql/010_wikipedia.sql"
     yield from (BUNDLE / file for file in PARTS)
     yield from (ROOT / "docs/v04" / name for name in V04_DOCS)
+    yield from (ROOT / "research/maker_questions" / name for name in MAKER_STUDY)
     yield from sky_post_sources()
     for directory, patterns in [
         ("src/funatlas/studio", ["*.py"]),
@@ -596,7 +639,7 @@ def sources():
             raise ValueError(f"Indirect source path {key}")
         data = read(path)
         if (
-            key.startswith(("docs/v04/", "eval/v04/"))
+            key.startswith(("docs/v04/", "eval/v04/", "research/maker_questions/"))
             and key.endswith((".json", ".jsonl"))
             and b'"pair"' in data
             and b'"choice"' in data

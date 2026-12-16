@@ -1,0 +1,1094 @@
+{
+  "registration": "c153e8dbb399809e1357d201c50f72daa434821028cb501beaf387683747e436",
+  "transcript": "660951d97363481d7d377474b3709884ef68e51f24bd7a96a7f9fc800f6709c2",
+  "receipts": {
+    "base": {
+      "requests": 68,
+      "prompt_tokens": 81422,
+      "cache_hits": 24704,
+      "completion_tokens": 7329,
+      "estimated_peak_cny": 0.17305616
+    },
+    "update": {
+      "requests": 68,
+      "prompt_tokens": 81533,
+      "cache_hits": 27008,
+      "completion_tokens": 7389,
+      "estimated_peak_cny": 0.16924232
+    }
+  },
+  "panels": {
+    "answers": "e6225ac0a06e570042fc96291564ff657800e08007bb6d7dbd263a6627319703",
+    "sources": "d3953442d8004b7246a8e61f5318f0a207b2b06b0dc8319991f4e2809403b070"
+  },
+  "readings": {
+    "answers": "74c13b1259cc6dd6f6026b8af0ad9fed1ea0df3f5bc19093592195587492f75c",
+    "sources": "ea0c914b8df0ea5faef988278eb2985b9051e2b754e7ba88f2a548030353cea7"
+  },
+  "unique_sources": 220,
+  "all": {
+    "n": 20,
+    "base": {
+      "delivered": 20,
+      "inspected": 20,
+      "passed": 1,
+      "useful": 13,
+      "ungrounded": 2,
+      "nondirect": 19,
+      "boundaries": 16,
+      "support": {
+        "partial": 13,
+        "none": 6,
+        "direct": 1
+      },
+      "failures": {}
+    },
+    "update": {
+      "delivered": 20,
+      "inspected": 20,
+      "passed": 1,
+      "useful": 13,
+      "ungrounded": 4,
+      "nondirect": 19,
+      "boundaries": 14,
+      "support": {
+        "partial": 15,
+        "none": 4,
+        "direct": 1
+      },
+      "failures": {}
+    },
+    "gains": [],
+    "losses": [],
+    "routes": {
+      "anchored": {
+        "direct": 2,
+        "related": 14
+      },
+      "semantic": {
+        "direct": 1,
+        "related": 10
+      },
+      "window": {
+        "direct": 3,
+        "related": 16
+      },
+      "citations": {
+        "direct": 2,
+        "related": 16
+      }
+    },
+    "uncited": [
+      "m01"
+    ],
+    "missed": [
+      "m01",
+      "m03"
+    ]
+  },
+  "by_group": {
+    "puzzle": {
+      "n": 4,
+      "base": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 0,
+        "useful": 3,
+        "ungrounded": 0,
+        "nondirect": 4,
+        "boundaries": 3,
+        "support": {
+          "partial": 3,
+          "none": 1
+        },
+        "failures": {}
+      },
+      "update": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 0,
+        "useful": 3,
+        "ungrounded": 1,
+        "nondirect": 4,
+        "boundaries": 3,
+        "support": {
+          "partial": 4
+        },
+        "failures": {}
+      },
+      "gains": [],
+      "losses": [],
+      "routes": {
+        "anchored": {
+          "direct": 1,
+          "related": 4
+        },
+        "semantic": {
+          "direct": 0,
+          "related": 3
+        },
+        "window": {
+          "direct": 2,
+          "related": 4
+        },
+        "citations": {
+          "direct": 1,
+          "related": 4
+        }
+      },
+      "uncited": [
+        "m01"
+      ],
+      "missed": [
+        "m01",
+        "m03"
+      ]
+    },
+    "management": {
+      "n": 4,
+      "base": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 0,
+        "useful": 2,
+        "ungrounded": 1,
+        "nondirect": 4,
+        "boundaries": 3,
+        "support": {
+          "partial": 3,
+          "none": 1
+        },
+        "failures": {}
+      },
+      "update": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 0,
+        "useful": 2,
+        "ungrounded": 1,
+        "nondirect": 4,
+        "boundaries": 4,
+        "support": {
+          "partial": 3,
+          "none": 1
+        },
+        "failures": {}
+      },
+      "gains": [],
+      "losses": [],
+      "routes": {
+        "anchored": {
+          "direct": 0,
+          "related": 2
+        },
+        "semantic": {
+          "direct": 0,
+          "related": 1
+        },
+        "window": {
+          "direct": 0,
+          "related": 3
+        },
+        "citations": {
+          "direct": 0,
+          "related": 3
+        }
+      },
+      "uncited": [],
+      "missed": []
+    },
+    "idle": {
+      "n": 4,
+      "base": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 0,
+        "useful": 4,
+        "ungrounded": 0,
+        "nondirect": 4,
+        "boundaries": 4,
+        "support": {
+          "partial": 4
+        },
+        "failures": {}
+      },
+      "update": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 0,
+        "useful": 3,
+        "ungrounded": 1,
+        "nondirect": 4,
+        "boundaries": 2,
+        "support": {
+          "partial": 4
+        },
+        "failures": {}
+      },
+      "gains": [],
+      "losses": [],
+      "routes": {
+        "anchored": {
+          "direct": 0,
+          "related": 4
+        },
+        "semantic": {
+          "direct": 0,
+          "related": 4
+        },
+        "window": {
+          "direct": 0,
+          "related": 4
+        },
+        "citations": {
+          "direct": 0,
+          "related": 4
+        }
+      },
+      "uncited": [],
+      "missed": []
+    },
+    "arcade": {
+      "n": 4,
+      "base": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 1,
+        "useful": 4,
+        "ungrounded": 0,
+        "nondirect": 3,
+        "boundaries": 2,
+        "support": {
+          "direct": 1,
+          "partial": 3
+        },
+        "failures": {}
+      },
+      "update": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 1,
+        "useful": 4,
+        "ungrounded": 0,
+        "nondirect": 3,
+        "boundaries": 2,
+        "support": {
+          "direct": 1,
+          "partial": 3
+        },
+        "failures": {}
+      },
+      "gains": [],
+      "losses": [],
+      "routes": {
+        "anchored": {
+          "direct": 1,
+          "related": 4
+        },
+        "semantic": {
+          "direct": 1,
+          "related": 2
+        },
+        "window": {
+          "direct": 1,
+          "related": 4
+        },
+        "citations": {
+          "direct": 1,
+          "related": 4
+        }
+      },
+      "uncited": [],
+      "missed": []
+    },
+    "tabletop": {
+      "n": 4,
+      "base": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 0,
+        "useful": 0,
+        "ungrounded": 1,
+        "nondirect": 4,
+        "boundaries": 4,
+        "support": {
+          "none": 4
+        },
+        "failures": {}
+      },
+      "update": {
+        "delivered": 4,
+        "inspected": 4,
+        "passed": 0,
+        "useful": 1,
+        "ungrounded": 1,
+        "nondirect": 4,
+        "boundaries": 3,
+        "support": {
+          "none": 3,
+          "partial": 1
+        },
+        "failures": {}
+      },
+      "gains": [],
+      "losses": [],
+      "routes": {
+        "anchored": {
+          "direct": 0,
+          "related": 0
+        },
+        "semantic": {
+          "direct": 0,
+          "related": 0
+        },
+        "window": {
+          "direct": 0,
+          "related": 1
+        },
+        "citations": {
+          "direct": 0,
+          "related": 1
+        }
+      },
+      "uncited": [],
+      "missed": []
+    }
+  },
+  "by_scope": {
+    "mechanic": {
+      "n": 10,
+      "base": {
+        "delivered": 10,
+        "inspected": 10,
+        "passed": 1,
+        "useful": 6,
+        "ungrounded": 0,
+        "nondirect": 9,
+        "boundaries": 6,
+        "support": {
+          "partial": 5,
+          "none": 4,
+          "direct": 1
+        },
+        "failures": {}
+      },
+      "update": {
+        "delivered": 10,
+        "inspected": 10,
+        "passed": 1,
+        "useful": 7,
+        "ungrounded": 1,
+        "nondirect": 9,
+        "boundaries": 4,
+        "support": {
+          "partial": 7,
+          "none": 2,
+          "direct": 1
+        },
+        "failures": {}
+      },
+      "gains": [],
+      "losses": [],
+      "routes": {
+        "anchored": {
+          "direct": 2,
+          "related": 7
+        },
+        "semantic": {
+          "direct": 1,
+          "related": 5
+        },
+        "window": {
+          "direct": 3,
+          "related": 8
+        },
+        "citations": {
+          "direct": 2,
+          "related": 8
+        }
+      },
+      "uncited": [
+        "m01"
+      ],
+      "missed": [
+        "m01",
+        "m03"
+      ]
+    },
+    "situational": {
+      "n": 10,
+      "base": {
+        "delivered": 10,
+        "inspected": 10,
+        "passed": 0,
+        "useful": 7,
+        "ungrounded": 2,
+        "nondirect": 10,
+        "boundaries": 10,
+        "support": {
+          "partial": 8,
+          "none": 2
+        },
+        "failures": {}
+      },
+      "update": {
+        "delivered": 10,
+        "inspected": 10,
+        "passed": 0,
+        "useful": 6,
+        "ungrounded": 3,
+        "nondirect": 10,
+        "boundaries": 10,
+        "support": {
+          "partial": 8,
+          "none": 2
+        },
+        "failures": {}
+      },
+      "gains": [],
+      "losses": [],
+      "routes": {
+        "anchored": {
+          "direct": 0,
+          "related": 7
+        },
+        "semantic": {
+          "direct": 0,
+          "related": 5
+        },
+        "window": {
+          "direct": 0,
+          "related": 8
+        },
+        "citations": {
+          "direct": 0,
+          "related": 8
+        }
+      },
+      "uncited": [],
+      "missed": []
+    }
+  },
+  "cases": [
+    {
+      "id": "m01",
+      "genre": "puzzle",
+      "scope": "mechanic",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "direct",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m02",
+      "genre": "puzzle",
+      "scope": "situational",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": false,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m03",
+      "genre": "puzzle",
+      "scope": "mechanic",
+      "base": {
+        "support": "none",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "direct",
+        "semantic": "none",
+        "window": "direct",
+        "citations": "direct"
+      }
+    },
+    {
+      "id": "m04",
+      "genre": "puzzle",
+      "scope": "situational",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m05",
+      "genre": "management",
+      "scope": "mechanic",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m06",
+      "genre": "management",
+      "scope": "situational",
+      "base": {
+        "support": "partial",
+        "grounded": false,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "update": {
+        "support": "partial",
+        "grounded": false,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "routes": {
+        "anchored": "none",
+        "semantic": "none",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m07",
+      "genre": "management",
+      "scope": "mechanic",
+      "base": {
+        "support": "none",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "update": {
+        "support": "none",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "routes": {
+        "anchored": "none",
+        "semantic": "none",
+        "window": "none",
+        "citations": "none"
+      }
+    },
+    {
+      "id": "m08",
+      "genre": "management",
+      "scope": "situational",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "none",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m09",
+      "genre": "idle",
+      "scope": "mechanic",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": false,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m10",
+      "genre": "idle",
+      "scope": "situational",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m11",
+      "genre": "idle",
+      "scope": "mechanic",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m12",
+      "genre": "idle",
+      "scope": "situational",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m13",
+      "genre": "arcade",
+      "scope": "mechanic",
+      "base": {
+        "support": "direct",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": true,
+        "useful": true
+      },
+      "update": {
+        "support": "direct",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": true,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "direct",
+        "semantic": "direct",
+        "window": "direct",
+        "citations": "direct"
+      }
+    },
+    {
+      "id": "m14",
+      "genre": "arcade",
+      "scope": "situational",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "partial",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m15",
+      "genre": "arcade",
+      "scope": "mechanic",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "none",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m16",
+      "genre": "arcade",
+      "scope": "situational",
+      "base": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "partial",
+        "semantic": "none",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m17",
+      "genre": "tabletop",
+      "scope": "mechanic",
+      "base": {
+        "support": "none",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "update": {
+        "support": "none",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "routes": {
+        "anchored": "none",
+        "semantic": "none",
+        "window": "none",
+        "citations": "none"
+      }
+    },
+    {
+      "id": "m18",
+      "genre": "tabletop",
+      "scope": "situational",
+      "base": {
+        "support": "none",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "update": {
+        "support": "none",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "routes": {
+        "anchored": "none",
+        "semantic": "none",
+        "window": "none",
+        "citations": "none"
+      }
+    },
+    {
+      "id": "m19",
+      "genre": "tabletop",
+      "scope": "mechanic",
+      "base": {
+        "support": "none",
+        "grounded": true,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "update": {
+        "support": "partial",
+        "grounded": true,
+        "boundary": false,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": true
+      },
+      "routes": {
+        "anchored": "none",
+        "semantic": "none",
+        "window": "partial",
+        "citations": "partial"
+      }
+    },
+    {
+      "id": "m20",
+      "genre": "tabletop",
+      "scope": "situational",
+      "base": {
+        "support": "none",
+        "grounded": false,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "update": {
+        "support": "none",
+        "grounded": false,
+        "boundary": true,
+        "failure": null,
+        "delivered": true,
+        "inspected": true,
+        "passed": false,
+        "useful": false
+      },
+      "routes": {
+        "anchored": "none",
+        "semantic": "none",
+        "window": "none",
+        "citations": "none"
+      }
+    }
+  ]
+}

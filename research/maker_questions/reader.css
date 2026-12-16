@@ -1,0 +1,74 @@
+* { box-sizing: border-box }
+html { font: 16px/1.52 system-ui, sans-serif; color: #122f35; background: #f7f6f0 }
+body { margin: auto; max-width: 1120px; padding: 0 28px 72px }
+header, .line, .back { display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap }
+header { padding: 25px 0; border-bottom: 1px solid #b6c7c3; font-weight: 600 }
+img { display: block; width: 166px; height: auto }
+h1, h2, h3, p { margin: 0 }
+h1, h2 { font-family: Georgia, serif; letter-spacing: -.035em; line-height: 1.04; text-wrap: balance }
+h1 { font-size: clamp(2rem, 4.8vw, 3.55rem); max-width: 920px; margin-bottom: 16px }
+h2 { font-size: clamp(1.55rem, 3vw, 2.1rem) }
+h3 { font-size: 1.04rem; line-height: 1.36 }
+a, summary { color: #00625d; font-weight: 680; text-underline-offset: 3px }
+a:focus-visible, summary:focus-visible { outline: 3px solid #ee711d; outline-offset: 4px }
+.lead { max-width: 80ch; font-size: 1.1rem; color: #33545c }
+.eyebrow, .genre { font: 740 .76rem/1.4 system-ui, sans-serif; letter-spacing: .11em; text-transform: uppercase; color: #785018 }
+.eyebrow { margin: 30px 0 11px }
+.metrics, .sides, .register, .routes { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0,1fr)) }
+.metrics { grid-template-columns: repeat(3, minmax(0,1fr)); margin: 27px 0 15px; padding: 22px 24px; background: #10373a; color: white; border-radius: 17px }
+.metrics strong { color: #ffcb80; font-size: 2.12rem; display: block; line-height: 1.2; margin-bottom: 4px }
+.metrics p { font-size: .92rem; max-width: 30ch }
+.overview { padding: 22px 0 14px }
+.register { margin: 12px 0 22px; gap: 6px 18px }
+.register a { display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 10px 11px; border-radius: 9px; font-size: .9rem; text-decoration: none; background: #fff; border: 1px solid #dfe4df; color: #153c41 }
+.register a:hover { border-color: #00766d; text-decoration: underline }
+.num { font: 700 .85rem ui-monospace,monospace; color: #607277; padding-right: 8px }
+.tag { display: inline-block; background: #edf0f1; border-radius: 5px; font-size: .79rem; padding: 3px 8px; color: #42565a; font-weight: 700; white-space: nowrap }
+.partial { background: #ffebc5; color: #7d410e }
+.direct { background: #d7f3e8; color: #065748 }
+.warning { color: #912121; background: #ffe3de }
+small, .fine, code { font-size: .865rem; color: #496368 }
+details { margin: 12px 0; border: 1px solid #d6e2dd; background: white; padding: 12px 16px; border-radius: 11px }
+summary { cursor: pointer }
+details[open] > summary { margin-bottom: 11px }
+.follow { border-left: 4px solid #d15c15; overflow-wrap: anywhere }
+.follow .sides { gap: 24px }
+.follow ul { padding-left: 22px }
+section .genre { margin-bottom: 4px }
+section h2 { margin-top: 8px }
+section { margin-top: 34px; padding-top: 26px; border-top: 2px solid #b4c6c3; overflow-wrap: anywhere; scroll-margin: 8px }
+section:target { border-top-color: #d15c15 }
+.question { font-size: 1.13rem; max-width: 86ch; margin: 17px 0 10px; font-weight: 590 }
+.criterion { max-width: 98ch; color: #405d61; margin-bottom: 20px }
+.sides { align-items: start }
+article { background: #fff; border-radius: 14px; padding: 18px; border: 1px solid #d6e2dd }
+article p, details p { margin-top: 10px }
+article details { margin: 14px 0 0; padding: 0; border: 0 }
+article .copy { white-space: pre-line; margin-bottom: 15px }
+.reading { border-left: 3px solid #daa459; padding-left: 10px; color: #445a5c; font-size: .92rem }
+.item { margin-top: 14px; padding-top: 12px; border-top: 1px solid #e7ebe6 }
+.item p { margin: 7px 0 }
+.item code { display: block; margin-top: 6px; font-size: .76rem }
+.routes { grid-template-columns: repeat(4, minmax(0,1fr)); padding: 12px 0 0; font-weight: 600; font-size: .89rem }
+.routes .tag { margin-top: 6px }
+.back { font-size: .88rem; margin-top: 18px }
+footer { margin-top: 42px }
+@media (max-width: 760px) {
+  body { padding: 0 16px 48px }
+  header { font-size: .8rem; padding: 16px 0 }
+  img { width: 137px }
+  .sides, .register { grid-template-columns: minmax(0,1fr) }
+  .routes { grid-template-columns: repeat(2, minmax(0,1fr)) }
+  .metrics { grid-template-columns: minmax(0,1fr); gap: 14px; padding: 20px 15px }
+  .metrics p { display: flex; gap: 8px; align-items: center; max-width: none }
+  .metrics strong { font-size: 1.5rem; min-width: 4.7rem; margin: 0 }
+  .register a { padding: 10px 8px }
+  .register .tag { white-space: normal; max-width: 45% }
+}
+@media print {
+  html { background: white; font-size: 11pt }
+  section { break-before: page }
+  .metrics { background: none; color: inherit; padding: 0 }
+  .metrics strong { color: inherit }
+  .back { display: none }
+}

@@ -38,6 +38,8 @@ The dataset identifier covers the selected data. An index edition also binds the
 | `FunAtlas-v0.4.html` | Offline paired game with maker journals, local replay and a tab-local vote. |
 | `FunAtlas-v0.4-explorer.html` | Offline evidence browser with source locators and review decisions. |
 | `FunAtlas-v0.4-report.html` and `FunAtlas-v0.4-report.md` | Technical report with links to the source tree. External links require access to the repository. |
+| `FunAtlas-v0.4-maker-study.html` | Twenty independent questions, both answers, citations, blind readings and a separate follow-up on two changed searches. |
+| `FunAtlas-v0.4-coverage.csv` | 7,300 titles with sampling counts, retained observations, topic depth and coverage before and after the first two additions. |
 | `FunAtlas-v0.4-data.zip` | Standalone tables and audit records, with a Python standard-library checker and the two updates. |
 | `FunAtlas-v0.4-source.zip` | Source, lockfile, tests, research protocols, selected run records and replay tools. |
 | `FunAtlas-v0.4-SHA256SUMS.txt` | Checksums of these files. Compare against an independently trusted copy. |
@@ -67,6 +69,10 @@ unzip -q FunAtlas-v0.4-source.zip
   cmp dist/FunAtlas.html ../FunAtlas-v0.4.html
   cmp dist/FunAtlas-v0.4-explorer.html ../FunAtlas-v0.4-explorer.html
   cmp dist/FunAtlas-v0.4-report.html ../FunAtlas-v0.4-report.html
+  uv run --offline --frozen python -m research.maker_questions.reader maker-study.html
+  uv run --offline --frozen python -m research.maker_questions.coverage coverage.csv
+  cmp maker-study.html ../FunAtlas-v0.4-maker-study.html
+  cmp coverage.csv ../FunAtlas-v0.4-coverage.csv
 )
 ```
 

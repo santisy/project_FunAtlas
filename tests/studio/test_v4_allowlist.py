@@ -89,6 +89,9 @@ def test_document_and_evaluation_paths_are_explicit(staging):
         "eval/v04/reference/diagnostic.jsonl",
         "eval/v04/dialogue/consult/panels.json",
         "eval/v04/validation-writer/review-b.json",
+        "research/maker_questions/turns.jsonl",
+        "research/maker_questions/followup/trace.json",
+        "research/maker_questions/prospect.json",
     }
     stray = {
         "docs/v04/Sky-Post-creation.json",
@@ -101,6 +104,10 @@ def test_document_and_evaluation_paths_are_explicit(staging):
         "eval/v04/first-turn/debug.json",
         "eval/v04/deliberate/session.json",
         "eval/v04/validation-writer/participant.json",
+        "research/maker_questions/private.tsv",
+        "research/maker_questions/panels.json",
+        "research/maker_questions/followup/panels.jsonl",
+        "research/maker_questions/puzzle.sqlite",
     }
     for name in public | stray:
         write(staging / name, {})
@@ -118,6 +125,7 @@ def test_document_and_evaluation_paths_are_explicit(staging):
         ("docs/v04/trials/summary.json", {"pair": "p", "choice": "Test A", "notes": ""}),
         ("docs/v04/latency.json", [{"pair": "p", "choice": "A", "notes": "queued"}]),
         ("eval/v04/reference/runs.jsonl", {"result": {"pair": "p", "choice": "tie", "note": "x"}}),
+        ("research/maker_questions/turns.jsonl", {"pair": "p", "choice": "A", "notes": ""}),
     ],
 )
 def test_private_records_are_refused_even_under_a_known_name(staging, monkeypatch, name, content):

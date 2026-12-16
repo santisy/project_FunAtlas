@@ -250,6 +250,7 @@ table {
 th,
 td {
   text-align: left;
+  overflow-wrap: normal;
   padding: 11px 10px;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
@@ -344,7 +345,6 @@ footer {
   td {
     padding: 8px;
     min-width: 68px;
-    overflow-wrap: normal;
   }
 }
 @page {

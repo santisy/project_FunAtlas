@@ -9,7 +9,7 @@
 
 In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
 
-[Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [The teapot](brand/README.md)
+[Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
 
 ![Sky Post, a five-flight delivery game. Each card previews the next flight.](docs/v04/trials/sky-post.png)
 
@@ -58,7 +58,18 @@ The original group received a second sampling pass. Each additional group includ
 
 Two optional updates add **737 individually checked Steam reviews**, bringing the searchable collection to **16,224 records** including **14,053 player accounts**. The [first study](docs/v04/backfill.md) compares selection by popularity with filling gaps in coverage. The [second](docs/v04/depth-round.md) revisits previously unread passages. Together they raised the number of games with at least ten distinct Steam review texts covering three design topics from 18 to 109 in the five additional groups. Another 227 deckbuilders meet that threshold.
 
-In a [masked search assessment](docs/v04/depth-search.md), the first three results directly supported 24 of 25 questions written from the new records. We also [asked the same questions over MCP](docs/v04/depth-answers.md). A separate assistant judged 23 updated answers complete and supported by the citations, up from zero. One answer turned a report of crashes without autosave into a claim of lost progress. The evidence supports testing for that loss. The questions deliberately target gaps filled by the updates, so these scores cannot predict general accuracy. [Select the optional edition](docs/v04/updates.md#use-the-two-historical-updates) to try it with a maker.
+### Can a maker find the experience they asked about?
+
+We tested the same two collections over MCP. Separate AI reviewers judged the answers without knowing the edition. A complete answer needed inspected citations supporting every requested detail.
+
+| How the questions were written | Original | With 737 additions |
+| --- | ---: | ---: |
+| [From the added reviews](docs/v04/depth-answers.md), including 15 named games | 0 of 25 | 23 of 25 |
+| [Without seeing the library](research/maker_questions/README.md), asking for specific experiences without game titles | 1 of 20 | 1 of 20 |
+
+In the second exercise each edition also provided 12 supported partial answers. A maker asked whether unlimited undo encouraged experimentation. The writer cited unlimited movement. Going back to the saved reviews uncovered an account from *Qbik* that connected **unlimited undo** to trying other ideas. In a separate four-record experiment the writer picked that account in all three repeats. The [follow-up](research/maker_questions/README.md#following-a-missed-question-back-to-steam) preserves the original score and records which passages survived review.
+
+The targeted [search check](docs/v04/depth-search.md) measures recovery of known material. The independent questions test narrow factual requests. Neither estimates general accuracy or how much players will enjoy a game. [Select the optional edition](docs/v04/updates.md#use-the-two-historical-updates) to try the two original updates.
 
 Finding a useful source is only part of the job. In a [separate test of 24 design briefs](eval/v04/first-turn/results.md), the writer respected fixed rules less often when examples were present. We publish the [failed experiments](docs/v04/report.md#do-examples-help-a-designer-follow-the-rules) alongside successful searches.
 

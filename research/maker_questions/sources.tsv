@@ -1,0 +1,221 @@
+panel	slot	support	reason
+1	1	none	Finding enemy cakes and protecting friendly ones involves no private objective or aid decision.
+1	2	none	AI teammates give money to opponents, with no suspicion of a secret goal or decision about helping.
+1	3	none	Hints help novices in solo play. No conflict between players is described.
+1	4	none	Reconnecting to a finished match concerns a technical problem.
+1	5	none	The decision concerns paying for multiplayer access.
+1	6	none	Sabotaging friends for fun is unrelated to withholding help for a private objective.
+1	7	none	Repeated solitaire goals are a grind with no teammate involved.
+1	8	none	Characters disobey orders due to personalities. No suspicion of a secret goal is reported.
+1	9	none	Guessing whether a solitaire deal is solvable involves no teammate or private goal.
+1	10	none	A chance to recover ground on a level involves no decision to assist another player.
+1	11	none	Tiles obscure the targets on the board. No personal goal competes with helping someone.
+2	1	none	Retrying a completed level or leaving for the map involves no score risk.
+2	2	none	The player dislikes reliance on dice but gives no instance of points at risk or a choice to stop.
+2	3	none	Choosing a scoring card or vegetables involves no gamble with earned points.
+2	4	none	Automated rolling saves time. The player gives no account of risking a score.
+2	5	none	A forced exit costs a match because the AI froze, with no voluntary risk.
+2	6	partial	Continuing can build score while giving opponents more chances to play. No roll threatens earned points.
+2	7	none	Automatic saves make accidental choices hard to undo, with no dice or score at stake.
+2	8	none	A compulsory movement roll can leave the player stationary. No points or reaction are mentioned.
+2	9	none	The player enjoys easier arithmetic with custom rolls and describes no score risk.
+2	10	none	Poor crew draws delay scoring. No earned points are at risk and no stop decision is reported.
+2	11	none	Finishing faster awards stars and points without a choice to gamble them.
+2	12	none	Discovering the rules by trial gives no example of risking a score.
+3	1	none	The player prefers a controller for racing without describing jumps or reversals.
+3	2	none	The gravity switch changes the jump key. No reaction to steering or jump responsiveness is given.
+3	3	none	Paddle responsiveness and ball deflections do not involve steering a jump.
+3	4	partial	The player praises responsive jumps and movement but describes no overshoot or midair reversal.
+3	5	partial	The player reports unresponsive jumps and control errors without describing a correction in the air.
+3	6	none	General controller praise gives no information about jumping or steering back.
+3	7	none	The controller sometimes reverses inputs unexpectedly. No attempted change of direction or jump is described.
+3	8	none	Piloting a paper airplane around obstacles gives no reaction to reversing direction or correcting a jump.
+3	9	partial	Unresponsive jumps at speed force stops before takeoff. No midair correction is described.
+3	10	partial	The player finds reversing direction frustrating without identifying a jump or an overshot landing.
+4	1	partial	The player dislikes the camera teleporting to the ball. The shift occurs in golf without a building interruption.
+4	2	none	Counter layout requires constant rotation, with no sudden move to another task.
+4	3	none	Checking customers disrupts management, but there is no account of a camera shift or construction.
+4	4	partial	Clicking a register moves and locks the camera in an unwelcome position. No alert interrupts construction.
+4	5	none	The player limits camera movement to manage illness without describing a jump to another location.
+4	6	none	Difficult camera angles hamper movement without a forced change of location.
+4	7	none	The player enjoys setting routes and mentions no camera interruption.
+4	8	partial	Moving the camera to a new area causes vertigo. No trigger or interrupted building task is identified.
+4	9	none	Typing opens menus and prevents naming things. There is no camera jump.
+4	10	none	Jumping across furniture describes character movement without an automatic camera change.
+5	1	none	The player solves by accidental rotations and gives no account of skipping.
+5	2	none	Unskippable transitions and puzzle solve sequences involve waiting, with no request to bypass an unsolved puzzle.
+5	3	none	A paywall limits puzzle size after completion without any decision to skip.
+5	4	none	The player dislikes achievement rewards and simple puzzles without discussing skipping.
+5	5	direct	The player describes skipping a level as clunky and finding progression unstructured afterward without completion tracking.
+5	6	none	The player accepts resets because hints and skips are unavailable. No skip or desire to skip is expressed.
+5	7	none	The player enjoys patiently fitting individual pieces and describes no skip.
+5	8	none	The player disputes the no guessing claim without describing a wish or choice to move on.
+5	9	none	The player objects to puzzle logic but mentions no option or desire to skip.
+5	10	partial	The player reports an unexpected level skip and lost hearts without indicating that they chose to skip.
+5	11	none	Enjoying solutions and wondering about secrets gives no evidence about skipping.
+6	1	direct	The player explicitly uses unlimited undo to try moves with little advance planning and correct mistakes later.
+6	2	partial	The player dislikes restarting a whole puzzle for lack of undo, describing the cost of being unable to take moves back.
+6	3	none	A three move undo limit is reported without a reaction, example of recovery or change in play.
+6	4	none	Simple puzzles and achievement rewards have no connection to undo or experimentation.
+6	5	partial	The player resents having to reset after mistakes because the last move cannot be undone.
+6	6	none	The player finds missing undo tolerable here without describing taking back moves or trying alternatives.
+6	7	partial	The player likes unlimited undo and instant resets but gives no effect on willingness to try moves.
+6	8	none	Complaints about frequent undo and unstable physics describe neither unrestricted retries nor an example of correcting a mistake.
+6	9	partial	Unlimited moves encourage route experiments and learning from mistakes. The player never says moves can be reversed.
+6	10	none	A payment requirement limits jigsaw size without affecting how moves are reversed.
+6	11	partial	Unlimited undo lets the player retry after mistakes. No change in willingness to experiment is reported.
+7	1	partial	Repeated pauses are needed to move cards and feed people. No clear reaction to issuing commands while paused is given.
+7	2	none	The player feels overwhelmed by time pressure without describing use of pause.
+7	3	partial	Frequent pauses help manage priorities and crises, with no specific command or reaction to issuing one while paused.
+7	4	partial	Accepting an order from a paused state restores full speed. The player gives no reaction to assigning tasks on pause.
+7	5	none	Customer orders drop from a queue without a pause being mentioned.
+7	6	none	Reopening customer orders while cooking concerns display persistence, with no paused play.
+7	7	none	Generous timers and weak feedback on efficiency say nothing about using pause.
+7	8	partial	The player finds time pressure reasonable because pausing permits planning. Issuing orders is unspecified.
+7	9	none	A missed customer order ends the run without a pause or command being described.
+7	10	none	Closing a menu unexpectedly resumes play, with no inspection or task management during pause.
+8	1	partial	Hints reveal otherwise obscure solutions immediately. No unsolicited hint after inactivity is described.
+8	2	partial	The player wants smaller hints because the hint button reveals everything. The button is a manual trigger.
+8	3	partial	The player uses hints on difficult levels without describing their timing or a reaction to an automatic hint.
+8	4	partial	A hint confuses the player and prolongs a level. No idle trigger or interruption of thought is reported.
+8	5	partial	The player values gradual nudges but gives no account of a hint appearing during inactivity.
+8	6	partial	Revealing hints spoil the satisfaction of solving independently, with no report of an automatic trigger.
+8	7	partial	The player turns to hints after wandering and discovers a missed interaction. No unsolicited hint appears.
+8	8	partial	The player considers hints too revealing without saying when or how the hints appeared.
+8	9	none	Subtle clues in puzzle design do not describe a distinct hint being shown or requested.
+8	10	none	The player reports a puzzle size paywall with no hint interaction.
+8	11	partial	The player credits optional hints with avoiding punishment. No automatic hint interrupts problem solving.
+8	12	none	The game solves two opening puzzles automatically. No hint during a solution attempt is mentioned.
+9	1	none	Clues span rooms but the player gives no example of discovering or reusing a rule.
+9	2	partial	The player grasps rules without a tutorial but gives no instance of recognizing a rule in a later room.
+9	3	partial	The player discovers a power accidentally before its introductory room, so there is no later recognition after that room.
+9	4	partial	A rule set becomes familiar and recurs in later puzzles. A wordless introduction and moment of realization are missing.
+9	5	none	A tutorial explains rules after errors. No discovery through a room or subsequent rule recognition is reported.
+9	6	none	The player criticizes limited patterns and difficulty in later puzzles without describing rule discovery.
+9	7	none	The account concerns a puzzle size limit and payment.
+9	8	none	Looking up a guide and restarting after a first room bug gives no example of discovering a rule.
+9	9	none	Satisfaction from solving without hints gives no account of when a mechanic became clear.
+9	10	none	The turn limit makes movement tense without any example of how that rule was learned.
+9	11	none	The players guess under time pressure from lengthy instructions without reporting a rule they understood later.
+10	1	none	Repeated pausing to assign workers disrupts play, but no worker is described as idle or unproductive.
+10	2	none	The value of staff training is unclear. No worker inactivity or low output is reported.
+10	3	none	Costs and daily expenses create strategic choices unrelated to worker activity.
+10	4	none	The player objects to worker blueprint prices without discussing worker performance.
+10	5	none	Random staff traits add variety to retries without an account of idle employees.
+10	6	none	The tool wheel malfunctions and requires restarting. No worker is discussed.
+10	7	none	Manual chores keep the player active without an example of an employee failing to work.
+10	8	none	Setting climbing routes is enjoyable and gives no example of staff productivity.
+10	9	none	The player waits for reputation to build. No inactive employee is identified.
+10	10	none	The player personally stands idle for hours without trying to diagnose a worker.
+10	11	none	Limited spending options make management feel idle to the player. Worker activity is unspecified.
+10	12	none	Employees are praised for performing several jobs. No idle worker or productivity complaint is described.
+10	13	none	Building changes affect deliveries and satisfaction, with no report of low worker productivity or inactivity.
+11	1	none	Repetitive solo matches give no concrete account of repeated attempts or restarting after a loss.
+11	2	partial	Dying can force the player to restart the entire app. There is no experience of immediate retries.
+11	3	partial	Repeated attempts at the same mistake frustrate the player, with no indication of restart speed.
+11	4	none	An instant ball rebound limits reaction time without any account of restarting.
+11	5	partial	The player finds waiting after death tedious. Only a delayed restart is described.
+11	6	partial	Mistakes immediately interrupt play and force a restart, adding difficulty. The delay before retrying is unspecified.
+11	7	partial	A full restart costs ten minutes of progress and prompts a request for continues. Restart speed is unclear.
+11	8	partial	A loss forces a restart and reloads erase progress. No reaction to immediately starting over is given.
+11	9	none	The player compares the cost of continues and perceived game length without describing their retry experience.
+11	10	direct	The player credits instant restarts after failure and responsive controls with encouraging more attempts.
+12	1	none	The complaint concerns waiting after death without a boss rematch or change in equipment.
+12	2	none	Repetitive solo matches reveal nothing about equipment or retrying a boss.
+12	3	none	Immediate retries encourage play without any account of equipment or a boss encounter.
+12	4	none	Character growth lags behind boss scaling, with no upgrade loss or rematch described.
+12	5	none	Controller remapping and input feel have no connection to checkpoint equipment.
+12	6	none	A checkpoint fails to save after quitting. No upgrade loss or boss retry is reported.
+12	7	none	Reloading resets unspecified arcade progress without identifying upgrades or a repeated boss encounter.
+12	8	none	A broken checkpoint sends the player to the beginning without describing equipment or a boss retry.
+12	9	none	The number and difficulty of boss fights give no account of facing one again.
+12	10	partial	The player farms for equipment upgrades before retrying a fight. No checkpoint, boss identity or lost upgrades are specified.
+12	11	none	A second ball respawns poorly, with no equipment change or boss rematch.
+13	1	none	The player describes steady income and purchasing errors without a loan or urgent wages.
+13	2	none	Hiring is part of the daily routine. No wage deadline or borrowing decision appears.
+13	3	partial	The player feels pressured when loan repayments consume earnings. The reason for borrowing and any payroll deadline are missing.
+13	4	none	Balancing upgrades and everyday expenses involves no borrowing or identified wage bill.
+13	5	none	Staff can be acquired with available funds. No loan or ongoing payroll is mentioned.
+13	6	partial	Being unable to borrow when cash runs out spoils play. No immediate wage bill is mentioned.
+13	7	none	Business closures lead to restarting without a loan decision or payroll deadline.
+13	8	none	Rising wages and difficulty saving are reported without an imminent bill or any attempt to borrow.
+13	9	partial	The player describes borrowing for profitable wind turbines, an investment with no connection to urgent wages.
+13	10	none	Pausing to feed workers and collect resources involves no loan or wage payment.
+13	11	none	Guidance and typing problems hamper purchases and naming without a report of borrowing.
+13	12	none	Earnings fail to cover expansion, with no loan decision or immediate staff payment.
+14	1	none	Changing card availability complicates strategy without reference material for turn steps.
+14	2	none	The player describes playing cards and attacking without using an aid to track those steps.
+14	3	none	The player dislikes waiting to play a card and mentions no aid for following turns.
+14	4	none	Simultaneous movement patterns are described without any reference aid.
+14	5	none	Converting resource cards under a turn limit involves no lookup of turn steps.
+14	6	none	Drawing and exchanging cards describes play without a guide to the order of actions.
+14	7	none	The player dislikes an end turn button without reporting use of a guide to turn phases.
+14	8	none	The requested reference table improvement concerns building affordability. No turn sequence is consulted.
+14	9	none	Enjoyment of two play modes gives no account of following a turn with a reference.
+14	10	none	Drawing and playing one card per turn describes the rules without consulting a reference.
+15	1	none	Idling yields easy achievements without any report of returning to see offline gains.
+15	2	none	Reward buttons reveal hidden costs without showing earnings from time away.
+15	3	none	Lack of novelty after a reset says nothing about offline income or return screens.
+15	4	none	The player only states that offline earnings exist and gives no account of checking them or reacting.
+15	5	none	Long idle sessions lack positive feedback, with no reported return to accumulated income.
+15	6	none	The player wants tutorial details about icons and jobs without mentioning offline gains.
+15	7	none	The player notes the absence of offline earnings without seeing or receiving any.
+15	8	partial	The player sees accumulated money on returning. No separate recap or reaction to its presentation is described.
+15	9	partial	Checking accumulated earnings feels satisfying with the window out of the way. Offline accrual and a recap are unspecified.
+15	10	none	Closing the computer yields no offline income. The player reports no recap or reaction to accrued gains.
+15	11	none	The player distinguishes background earnings from no gains after exit without reacting to a return or summary.
+15	12	none	A loop of staffing and room upgrades gives no report of checking income after time away.
+16	1	none	The player keeps playing and losing against AI with no early elimination or spectator period.
+16	2	none	Ending a round stops opponents from playing and gives no case of a player sitting out.
+16	3	none	The player avoids losing to preserve a record. No elimination while others continue is described.
+16	4	none	A solitaire replay affects a final card without other players continuing.
+16	5	none	Clearing table cards in solitaire does not involve knocking out a player.
+16	6	none	An active player cannot act before the timer runs out, with no elimination or continued play by others stated.
+16	7	none	Eliminating chess pieces is a level objective and says nothing about a player sitting out.
+16	8	none	Repeated rounds grow stale without any report of being knocked out early.
+16	9	none	A clean interface helps the player focus on the current hand without any elimination.
+16	10	none	A frozen AI forces an exit scored as a loss. The game is stuck and no others play on.
+16	11	none	Running out of tiles governs scoring without describing a player eliminated before others.
+16	12	none	Blocked cards become usable again after retrying moves. No one is described as eliminated.
+17	1	none	There are no earnings after shutdown and no cap on accumulating earnings is discussed.
+17	2	partial	The player returns after sleep to unfinished crafting and locked skills. An earnings cap is never identified.
+17	3	none	Regular offline rewards feel sufficient without any mention of a limit or a return after sleep.
+17	4	partial	An eight hour cap persists after all upgrades. No overnight encounter or reaction to hitting it is reported.
+17	5	none	Offline earnings exist but the player describes no cap or overnight experience.
+17	6	partial	The player resents frequent logins to avoid losing progress to the cap. No overnight encounter is described.
+17	7	none	The game lacks offline earnings altogether, with no timed cap discussed.
+17	8	partial	The player dislikes the effect of capped offline gains and slow increases without reporting an overnight return.
+17	9	partial	The player finds the income cap restrictive even with a ring, without reporting reaching it after sleeping.
+17	10	partial	The player values a 24 hour allowance during extended absences but never reports returning after sleep to a reached cap.
+18	1	none	Accidentally pressing a reset key gives no example of a miss ending a streak or losing a high score.
+18	2	none	A loss blocks progression and reloads erase progress without identifying a scoring streak or high score.
+18	3	none	The player describes chasing points and avoiding obstacles without losing a streak or score.
+18	4	none	Repeating a mistake frustrates the player because practice is limited. No streak or score loss is mentioned.
+18	5	none	Solo matches become repetitive with no scoring loss reported.
+18	6	partial	The player objects to a single miss reducing the combo star rating but does not describe a streak actually ending.
+18	7	none	Perfect combos yield unexpectedly few scoring stars. The player describes no broken combo or lost high score.
+18	8	none	Sudden rebounds make saves feel lucky without a report of missing and losing a streak.
+18	9	none	Achievements reset at launch, with no scoring streak ending during play.
+18	10	partial	Obstacles end a scoring combo, but the player reports no reaction to losing one.
+18	11	none	The player likes cumulative scores without describing the loss of a score or streak.
+18	12	none	Goal scoring works well in multiplayer without any example of losing a scoring streak.
+19	1	none	The player enjoys between run upgrades without discussing a reset payout or when to reset.
+19	2	partial	The player describes waiting 24 hours for a reset multiplier. No visible estimate informs that timing.
+19	3	none	The player reports inadequate power after prestige without an advance estimate or reset timing decision.
+19	4	none	A card unexpectedly resets progress without any account of choosing when to reset for a reward.
+19	5	none	Occasional background checks involve no prestige decision or payout.
+19	6	none	Reset benefits are confusing, with no account of a payout display or timing choice.
+19	7	none	The player dislikes a reset requirement for rebuilding, with no discussion of reward estimates or reset timing.
+19	8	partial	The player judges the prestige benefit insufficient to justify resetting but describes no projected payout or timing.
+19	9	partial	Timing is identified as the sole choice for a multiplier reset. The player gives no estimate or account of selecting a moment.
+19	10	partial	A hidden currency payout makes prestige unclear. The player never sees an estimate or describes a timing choice.
+20	1	none	Repeated attack clicks are unwelcome, with no income or temporary production effect stated.
+20	2	none	The player likes passive production and planning without discussing taps or activating boosts.
+20	3	partial	Clicking enemies earns ordinary gold. No tap is described as triggering a temporary production increase.
+20	4	none	A countdown triggers abilities automatically without a reported tap for production or income.
+20	5	partial	Repeated clicks to reactivate a short boost feel tedious. The player never identifies what the boost increases.
+20	6	none	Waiting for boost conditions is described without a tap that activates a boost or earns income.
+20	7	none	Upgrading heroes raises click damage. No tap for income or temporary output boost is reported.
+20	8	partial	Repeated tapping speeds wood production. No distinct timed boost or reaction to activating one is described.
+20	9	none	The player reports unresponsive taps without identifying them as earning income or activating a boost.
+20	10	none	Manual replanting and watching effects demand attention without any report of tapping to start a boost or earn income.

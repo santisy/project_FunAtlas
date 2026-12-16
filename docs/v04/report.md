@@ -4,7 +4,7 @@
 
 In one game, a reviewer suggested showing the outcome of the final move. By then all four choices led to a loss. Two moves earlier the player could still win. The difference matters to a maker trying to decide where to intervene.
 
-The makers used the study edition summarized below. Two later updates added **737 player accounts**. On 25 questions written from those additions, the updated service gave 23 complete, supported answers. On a separate set of design briefs, the writer violated rules more often when it saw examples. We have no controlled human preference estimate. See [related work](related.md) for other approaches.
+The makers used the study edition summarized below. Two later updates added **737 player accounts**. The updated service gave complete, supported answers to 23 of 25 questions written from the additions and **one of 20 questions written without seeing the collection**. The second exercise also yielded 12 supported partial answers. On separate design briefs the writer violated rules more often when it saw examples. We have no controlled human preference estimate. See [related work](related.md) for other approaches.
 
 ## The last useful decision
 
@@ -96,6 +96,23 @@ We [repeated the questions](depth-answers.md) through two fresh MCP sessions, al
 The study edition supplied six partial answers. In the updated edition, the missing *Word Play* record accounted for one failure. The other was a consequential inference. A *Gas Station Simulator* player described crashes without automatic saving. The answer said progress was lost. It could be correct, but the citation never confirmed the loss. We would test whether progress is recoverable after a crash.
 
 The 50 consultations and 44 inspections used 126 hosted completions at an estimated CNY 0.28 at peak rates. The result establishes that these particular additions reached the final answers. It cannot estimate accuracy across the collection or the quality of a design change.
+
+### What if the maker asks first?
+
+An independent AI wrote [20 questions and grading criteria](../../research/maker_questions/briefs.tsv) without seeing the library. A maker might ask how unlimited undo affected a player's willingness to experiment. Each question requested an actual player experience without naming a game. Both editions received the same question and genre, with Steam reviews and public discussions enabled. We withheld the criteria. One AI assessed the answers in shuffled pairs. Another rated the candidate records without seeing the answers.
+
+| Result on the same 20 requests | Original collection | With 737 additions |
+| --- | ---: | ---: |
+| Returned a verifiable citation | 20 | 20 |
+| Answer fully supported the requested interaction | 1 | 1 |
+| Answer provided a supported partial example | 12 | 12 |
+| Reviewer could not verify every claim from the visible citation text | 2 | 4 |
+
+The last row measures the match to a particular display. The reviewer could not see every field available to the writer. Two flags concern a catalog genre tag and a positive stance label. Both were present in the structured records. Neither filled the missing condition. The [complete results](../../research/maker_questions/README.md) include the reader disagreements, metering, limitations and reproducible calls.
+
+In the undo example, the writer cited unlimited movement. Returning to archived reviews produced four additional observations after independent checks. One player in *Qbik* specifically linked unlimited undo to trying different ideas. In [three paired repeats of the writer](../../research/maker_questions/followup/writer.jsonl), keeping the prompt and search terms fixed, the original evidence led to the movement example three times. With the added observations, the writer picked *Qbik* three times. These four observations remain outside both tested editions.
+
+An [exploratory passage search](../../research/maker_questions/prospect.md) then compared the original requests with model-expanded terms. The two routes surfaced direct matches for two and three questions respectively. Their union covered four, with a larger review budget. All six direct excerpts came from five previously sampled reviews. In every case the earlier process had selected a different, nonoverlapping passage. This is a reason to preserve access to other parts of a review when a maker asks a new question.
 
 ### Original sources
 

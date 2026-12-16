@@ -1,0 +1,41 @@
+panel	side	support	grounded	boundary	reason
+1	left	partial	1	1	Players disliked earnings limits, but no account links that reaction to reaching a cap during sleep.
+1	right	partial	1	1	Melvor Idle covers cap frustration. The separate PickCrafter sleep report never identifies a cap.
+2	left	partial	1	1	A player used a hint after walking in circles. No hint is shown appearing automatically during a pause for thought.
+2	right	partial	0	1	The reviews describe reactions to hints. The answer assumes players chose to use them although the trigger is unspecified.
+3	left	partial	1	0	The player liked experimenting with unlimited moves. The account never says moves could be undone.
+3	right	partial	1	0	Unlimited moves encouraged route experiments, but unlimited reversals are unconfirmed.
+4	left	partial	1	1	Repeated clicks to reactivate a boost felt tedious. The player never specifies an increase in production.
+4	right	partial	1	0	The player disliked manually restarting a boost every few seconds. Its effect on output is unspecified.
+5	left	partial	1	0	The player criticized a rating penalty for one miss. A lower combo rating does not establish that the streak ended.
+5	right	partial	1	0	The complaint concerns a single miss reducing combo stars. Ending a scoring streak is unconfirmed.
+6	left	direct	1	0	The Early Access player found an instant restart after failure and responsive controls encouraging for further attempts.
+6	right	direct	1	0	One player linked the immediate restart after failure and simple controls to wanting to try again.
+7	left	partial	1	1	Checking accumulated earnings felt satisfying. A visible recap of offline income is unconfirmed.
+7	right	partial	0	0	The player saw accumulated money on return. The answer adds a positive reaction without evidence and no recap is described.
+8	left	partial	1	0	Pausing during menu selection helped with customer pressure. The account leaves actual commands during the pause unclear.
+8	right	partial	1	1	The player valued planning on pause, with no indication that they assigned work while paused.
+9	left	partial	1	1	The player judged reward visibility before resetting and found a hidden reward confusing. Neither a forecast nor a timing choice appears.
+9	right	partial	1	1	The player experienced uncertainty from a hidden reset reward. There is no visible projection or decision about when to reset.
+10	left	none	1	1	The player approved of resetting mistakes in unskippable puzzles. Nobody chose to move on or wished for a skip.
+10	right	partial	1	1	One player found skipping clunky and subsequent progression unstructured. The skipped level may already have been solved.
+11	left	partial	1	1	The player felt financial pressure from loan repayments. The reason for borrowing and any immediate wage deadline are unknown.
+11	right	partial	1	1	The review describes repayments consuming earnings and creating pressure. It gives no indication of borrowing for payroll.
+12	left	none	1	1	The downtime affected players. The employee report praises completed work and gives no example of idle or unproductive staff.
+12	right	none	1	1	Both accounts concern a player waiting. Neither concerns worker productivity or the clues available to diagnose it.
+13	left	partial	1	1	The player upgraded equipment for a fight retry. There is no evidence of lost upgrades, a checkpoint or a boss rematch.
+13	right	partial	1	1	Preparing equipment for a retry is relevant, but the review never describes losing upgrades and facing the same boss again.
+14	left	none	1	1	The table concerns building affordability. The other reports cover turn controls and waiting without looking up turn steps.
+14	right	none	1	1	Wanting affordable buildings highlighted offers no example of consulting a reference to follow a turn.
+15	left	partial	0	1	The register click and ball teleport illustrate camera shifts, but the answer groups the reports as management games without support. No construction is interrupted.
+15	right	partial	0	1	A player disliked the camera change on clicking a register. No crisis interrupts construction and Bus Simulator 16 has no citation.
+16	left	none	1	1	Concealed tiles prompted a comment about luck. No personal goal, suspicion or conflict over helping a teammate appears.
+16	right	none	1	1	The hidden objects are covered tiles. The review contains no evidence of private player goals or a choice about cooperation.
+17	left	partial	1	0	The player weighs ending the round against pursuing more points while opponents can play. No roll risks points already earned.
+17	right	none	1	1	The dice complaint concerns randomness alone. No report ties a roll to points at stake or a decision to bank them.
+18	left	partial	1	1	A player criticized jump responsiveness at speed. None describes correcting an overshoot in midair.
+18	right	partial	1	1	Celerity gives a reaction to unresponsive jumping, without steering back after overshooting a landing.
+19	left	partial	1	1	One player discovered a power before its introductory room. No account places recognition during later use after a wordless lesson.
+19	right	partial	1	1	A player described learning rules and applying them later. The timing of recognition and a wordless introduction are unspecified.
+20	left	none	0	1	The source describes an active player unable to act, without identifying that player as the reviewer. No elimination or waiting through further play appears.
+20	right	none	0	1	A timer expired while the active player could do nothing. The response assumes this was the reporter and no elimination or spectating is established.
