@@ -6,6 +6,8 @@
 .envrc
 .netrc
 .pgpass
+# Local provider ledger summary. Only the redacted processing aggregate is public.
+/research/data_recovery/expenses.json
 .npmrc
 *.pem
 *.key
