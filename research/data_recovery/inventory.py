@@ -21,6 +21,11 @@ from .run import read_lines
 SOURCES = ("fresh", "recover", "extension")
 DB = PRIVATE / "inventory.sqlite"
 MANIFEST = FOLDER / "inventory.json"
+OLDER_DB = PRIVATE / "inventory-older.sqlite"
+OLDER_MANIFEST = FOLDER / "inventory-older.json"
+INSERT = """INSERT INTO inputs(pool,ordinal,offset,size,checksum,item,app,genre,language,
+                   sample,document,span,depth,rank,cohort,request)
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)"""
 SCHEMA = """
 CREATE TABLE inputs(
   id INTEGER PRIMARY KEY,
@@ -40,7 +45,7 @@ CREATE TABLE version(manifest TEXT PRIMARY KEY);
 
 
 def data_path(pool):
-    if pool not in SOURCES:
+    if pool not in (*SOURCES, "older"):
         raise ValueError("Unknown data pool")
     return PRIVATE / (pool + ".jsonl")
 
@@ -131,30 +136,73 @@ def check_plan():
     }
 
 
-def build():
+def older_plan():
+    from . import older_queue
+
+    register()
+    path = data_path("older")
+    data = json.loads(path.with_suffix(".json").read_bytes())
+    if (
+        data != json.loads(older_queue.PUBLIC.read_bytes())
+        or data["parent"] != PARENT
+        or data["format"] != "funatlas-older-queue-1"
+        or data["inventory_sha256"] != file_hash(MANIFEST)
+        or data["through"] != older_queue.TOTAL
+        or data["queue"] != file_hash(path)
+        or data["tsv_sha256"] != file_hash(older_queue.PUBLIC.with_suffix(".tsv"))
+    ):
+        raise ValueError("Incomplete or changed historical extension")
+    original = json.loads(MANIFEST.read_bytes())
+    if original["routing"] != file_hash(PUBLIC / "thresholds.json"):
+        raise ValueError("Different routing rule")
+    return {"queues": {"older": data}, "routing": original["routing"]}
+
+
+def check_collisions(db):
+    """The old and new inventories must be disjoint in both directions."""
+    for left, right in (
+        ("document", "document"),
+        ("span", "span"),
+        ("document", "span"),
+        ("span", "document"),
+        ("item", "item"),
+        ("request", "request"),
+    ):
+        sql = f"SELECT 1 FROM inputs a JOIN original.inputs b ON a.{left}=b.{right} LIMIT 1"
+        if db.execute(sql).fetchone():
+            raise ValueError("Passage or document appears in both inventories")
+
+
+def build(*, older=False):
     private_root(PRIVATE)
-    plan = check_plan()
-    exclude, labels = controls()
-    temp = DB.with_suffix(".building")
-    if DB.exists() or temp.exists() or DB.is_symlink() or temp.is_symlink():
+    target, manifest = (OLDER_DB, OLDER_MANIFEST) if older else (DB, MANIFEST)
+    plan = older_plan() if older else check_plan()
+    exclude, labels = ({}, set()) if older else controls()
+    temp = target.with_suffix(".building")
+    if target.exists() or temp.exists() or target.is_symlink() or temp.is_symlink():
         raise ValueError("Choose a new edition before rebuilding the inventory")
     with temp.open("xb"):
         temp.chmod(0o600)
-    with closing(sqlite3.connect(temp)) as db, db:
+    with closing(sqlite3.connect(temp.absolute().as_uri(), uri=True)) as db, db:
         db.execute("PRAGMA cache_size=-256000")
         db.executescript(SCHEMA)
-        for name in SOURCES:
+        for name in plan["queues"]:
             cur = db.executemany(
-                """INSERT INTO inputs(pool,ordinal,offset,size,checksum,item,app,genre,language,
-                   sample,document,span,depth,rank,cohort,request)
-                   VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                INSERT,
                 input_rows(name, data_path(name), exclude, labels),
             )
             if cur.rowcount != plan["queues"][name]["eligible"]:
                 raise ValueError("Incomplete pool")
             print(name, cur.rowcount, flush=True)
         counts = dict(db.execute("SELECT cohort,count(*) FROM inputs GROUP BY 1"))
-        if any(
+        if older:
+            with inventory() as source:
+                expected = sum(json.loads(MANIFEST.read_bytes())["cohorts"].values())
+                if source.execute("SELECT count(*) FROM inputs").fetchone()[0] != expected:
+                    raise ValueError("Incomplete original inventory")
+            db.execute("ATTACH DATABASE ? AS original", (DB.absolute().as_uri() + "?mode=ro",))
+            check_collisions(db)
+        elif any(
             counts.get(k) != v
             for k, v in (("development", 360), ("confirmation", 1080), ("relabel", 360))
         ):
@@ -166,25 +214,33 @@ def build():
         ).fetchone()[0]
         seal = canonical(plan) + b"\n"
         db.execute("INSERT INTO version VALUES(?)", (digest(seal),))
-        same_or_new(MANIFEST, seal)
+        if older and any(
+            plan[key] != plan["queues"]["older"][name]
+            for key, name in (("titles", "games"), ("zero_start", "zero_start"))
+        ):
+            raise ValueError("Historical title counts changed")
+        same_or_new(manifest, seal)
         print(counts, plan["titles"], plan["zero_start"])
-    temp.rename(DB)
+    temp.rename(target)
 
 
 @contextmanager
-def inventory(*, write=False):
-    if DB.is_symlink() or DB.resolve() != DB.absolute() or DB.stat().st_mode & 0o077:
+def inventory(*, write=False, older=False):
+    path, manifest = (OLDER_DB, OLDER_MANIFEST) if older else (DB, MANIFEST)
+    if path.is_symlink() or path.resolve() != path.absolute() or path.stat().st_mode & 0o077:
         raise ValueError("Insecure input queue")
     with (
         closing(
             sqlite3.connect(
-                DB.absolute().as_uri() + "?mode=" + ("rw" if write else "ro"), uri=True, timeout=30
+                path.absolute().as_uri() + "?mode=" + ("rw" if write else "ro"),
+                uri=True,
+                timeout=30,
             )
         ) as db,
         db,
     ):
         db.row_factory = sqlite3.Row
-        if [r[0] for r in db.execute("SELECT manifest FROM version")] != [file_hash(MANIFEST)]:
+        if [r[0] for r in db.execute("SELECT manifest FROM version")] != [file_hash(manifest)]:
             raise ValueError("Inventory seal mismatch")
         yield db
 
@@ -207,10 +263,10 @@ def resolve(row):
     return source
 
 
-def join():
+def join(*, older=False):
     # Compute from verified replies. A missing row stays pending. Errors never mean noise.
     Ledger()
-    with inventory(write=True) as db:
+    with inventory(write=True, older=older) as db:
         db.execute("ATTACH DATABASE ? AS provider", (LEDGER.absolute().as_uri() + "?mode=ro",))
         cursor = db.execute(
             """SELECT i.id AS item_id, c.* FROM provider.calls c JOIN inputs i ON i.request=c.digest
@@ -243,8 +299,8 @@ def join():
         print("Scored", counts)
 
 
-def status():
-    with inventory() as db:
+def status(*, older=False):
+    with inventory(older=older) as db:
         for row in db.execute("""
           SELECT pool,cohort,ifnull(route,'pending') AS stage,count(*) AS records,
                  count(distinct app) AS games, sum(tokens) AS tokens
@@ -255,9 +311,10 @@ def status():
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("action", choices=("build", "join", "status"))
-    command = cli.parse_args().action
-    if command == "build":
-        build()
-    if command == "join":
-        join()
-    status()
+    cli.add_argument("--older", action="store_true")
+    args = cli.parse_args()
+    if args.action == "build":
+        build(older=args.older)
+    if args.action == "join":
+        join(older=args.older)
+    status(older=args.older)

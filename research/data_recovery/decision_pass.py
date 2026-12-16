@@ -119,12 +119,37 @@ def run(source, project, workers, start=0, take=None):
     )
 
 
+def historical_queue(through):
+    from . import older_queue
+    from .inventory import MANIFEST
+
+    location = older_queue.queue_path(through)
+    info = json.loads(location.with_suffix(".json").read_bytes())
+    if (
+        info["through"] != (through if through is not None else older_queue.TOTAL)
+        or info["format"] != "funatlas-older-queue-1"
+        or info["frame_sha256"] != older_queue.pagination.FRAME_SHA256
+        or info["inventory_sha256"] != file_hash(MANIFEST)
+        or info["parent"] != PARENT
+        or info["bytes"] != location.stat().st_size
+        or info["queue"] != file_hash(location)
+    ):
+        raise ValueError("Invalid historical screen inputs")
+    return location.stem
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("source", choices=("study", "fresh", "recover", "extension", "confirm"))
+    cli.add_argument(
+        "source", choices=("study", "fresh", "recover", "extension", "confirm", "older")
+    )
+    cli.add_argument("--through", type=int, help="Process a sealed historical stream prefix.")
     cli.add_argument("--live-project")
     cli.add_argument("--workers", type=int, choices=range(1, 49), default=8)
     cli.add_argument("--start", type=int, default=0)
     cli.add_argument("--take", type=int)
     a = cli.parse_args()
-    run(a.source, a.live_project, a.workers, a.start, a.take)
+    if a.through is not None and a.source != "older":
+        cli.error("--through is only for the historical queue")
+    name = historical_queue(a.through) if a.source == "older" else a.source
+    run(name, a.live_project, a.workers, a.start, a.take)
