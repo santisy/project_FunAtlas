@@ -88,8 +88,8 @@ def test_totals_preserve_receipt_tariffs_retries_and_reservations(aggregate):
         max(int(t.attrib["y"]) for t in root.findall(".//{*}text"))
         < int(root.attrib["height"]) - 15
     )
-    for color, shares in [("#087563", [0.75, 0.25]), ("#96521d", [2 / 3, 1 / 3])]:
-        bars = root.findall(f".//{{*}}rect[@fill='{color}']")
+    for currency, shares in [("USD", [0.75, 0.25]), ("CNY", [2 / 3, 1 / 3])]:
+        bars = root.findall(f".//{{*}}rect[@data-currency='{currency}']")
         assert [float(r.attrib["width"]) / 223 for r in bars] == pytest.approx(shares)
 
 

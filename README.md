@@ -1,27 +1,18 @@
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/funatlas-wordmark-dark.svg">
-    <img src="brand/funatlas-wordmark.svg" width="384" alt="FunAtlas">
-  </picture>
-</h1>
-
-**Game design research and playtesting for agents that build games.** FunAtlas connects three parts of a maker’s workflow. Look up an interaction in a real game. Challenge a recommendation over MCP. Give a browser player access to a build and ask for a replayable report.
-
-In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
-
 <!-- v05-headline -->
-[**Data at a glance**](#whats-in-the-data) · 7,300 games · 981,295 distinct Steam review texts collected · 20,114 searchable records in v0.5
+[![FunAtlas v0.5. From player reviews to design evidence. 7,300 games, 981,295 distinct Steam reviews, 485,324 passages selected for screening and 16,365 searchable review notes.](docs/v05/archive.png)](#whats-in-the-data)
 
-[![Steam processing from 1,092,860 rows to 981,295 distinct reviews. The first wave examined 44,594 passages and published 2,502 review notes.](docs/v05/review-pipeline.svg)](docs/v05/overview.md#how-much-did-the-new-review-process-keep)
+**FunAtlas gives AI game makers a way to research, challenge and playtest design ideas.** Ask a question over MCP, inspect the player accounts behind an answer, then give FunAtlas a browser build to try. Each playtest comes with a replay.
 
-**485,324 passages eligible for screening.** [Older Steam pages](docs/v05/overview.md#where-did-the-additional-reviews-come-from) added 232,488 of them across 1,959 games. The installed edition draws from 545,678 distinct review texts. [See what made it into search.](#whats-in-the-data)
+The [v0.5 dataset](docs/v05/overview.md) contains **20,114 searchable records**. The archive counts distinct reviews within each game. The current index draws on the first 545,678 reviews. [Processing continues on the historical pages.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)
 <!-- /v05-headline -->
 
 [Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
 
-![Sky Post, a five-flight delivery game. Each card previews the next flight.](docs/v04/trials/sky-post.png)
-
 ## Play the demo
+
+In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
+
+![Sky Post, a five-flight delivery game. Each card previews the next flight.](docs/v04/trials/sky-post.png)
 
 **Sky Post** takes six choices. Fly 22 km in five flights, picking one free card after flight two. Switch between **Test A** and **Test B** at any time. The question mark reopens the tutorial. Finish one round in each test and vote to see both prompts, the makers’ decisions and the recorded exchanges with FunAtlas. Replay your six button choices in both games to see exactly where the results diverge.
 
@@ -47,19 +38,15 @@ Each comparison uses two isolated Codex sessions with matching prompts, artwork,
 ## What's in the data
 
 <!-- v05-data -->
-The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **16,365 Steam review notes** from 4,573 games, 2,346 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both of its updates, **491 games gained a first review note** and 1,407 gained a previously unseen review topic.
+**What do players do when they get stuck?** In *The Elision Effect*, one player looked up a guide. In *Spring Tales*, another solved a puzzle with a friend's help. A *Netoo* player stopped for the day. An agent testing a hint system could track each of those outcomes separately. [Read the four source accounts.](docs/v05/data/response-review.md)
 
-[![Player reviews and developer announcements from selected passages through model checks and independent review to the published index](docs/v05/publication.svg)](docs/v05/overview.md#from-collection-to-searchable-records)
+[![New in v0.5. Flash read 52,952 review passages and 4,343 announcement passages. After checks and audits, 2,517 review notes and 1,373 developer updates entered search.](docs/v05/release.png)](docs/v05/overview.md#from-collection-to-searchable-records)
 
-![Steam review coverage across six groups. Of 7,300 games, 2,727 have zero notes, 1,834 have one, 2,381 have two to nine and 358 have ten or more.](docs/v05/review-coverage.svg)
+Gemini Decision 2 prioritizes review passages. DeepSeek Flash drafts and checks individual claims. Independent AI readers audit selected batches and individual records. Of 2,517 new review notes, 729 were individually endorsed and 1,788 came from batches that passed a sample audit.
 
-**What did the player do?** A [separate analysis](docs/v05/data/personal-actions.md) linked a game situation to the author's own decision in **15 of 8,358** selected first-person passages. Each accepted account counts as one review note. See [four different responses to getting stuck](docs/v05/data/response-review.md).
+The [installed snapshot](docs/v05/snapshot.md) includes **16,365 Steam review notes** from 4,573 games, 2,346 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both updates, **491 games gained a first review note**.
 
-**Why keep so few notes?** Many reviews never enter the reading sample. The system checks one passage at a time for a concrete interaction and verifies who did what, under which conditions. Of 2,517 new review notes, 1,788 were outside the individually reviewed sample. Their batches passed a blind audit. A player account can motivate a test. It cannot establish how most players react.
-
-2,165 titles had at least 100 review texts in the capture for this edition. Of these, 714 have at most one indexed review note, including 273 with none. [See the distribution](docs/v05/overview.md#how-uneven-is-coverage) or [look up a game](docs/v05/games.csv).
-
-[Review and announcement pipeline](docs/v05/overview.md#from-collection-to-searchable-records) · [What players did](docs/v05/data/interaction-index.md) · [Evidence policy](docs/v05/data-methods.md) · [Review losses](docs/v05/data/review-loss.md) · [Screening cost and recall](docs/v05/data/production-cost.md) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
+[Browse by game](docs/v05/games.csv) · [Export the dataset](docs/v05/tables.md) · [Review pipeline](docs/v05/review-pipeline.svg) · [Audit breakdown](docs/v05/publication.svg) · [Six game groups](docs/v05/overview.md#where-did-the-additional-reviews-come-from) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
 <!-- /v05-data -->
 
 <details>
@@ -80,7 +67,7 @@ Steam returned 597,497 reviews and 104,691 news items. The input column counts d
 
 ### Why did the original study retain few reviews per game?
 
-![Across 7,300 games, 545,678 Steam review texts supplied 113,151 sampled passages. The index has 13,848 Steam notes including 88 earlier notes. Of all games, 3,218 have none, 1,992 have one, 1,752 have two to nine and 338 have ten or more.](docs/v04/review-flow.svg)
+[View the original v0.4 review flow](docs/v04/review-flow.svg).
 
 **The median game has one indexed Steam review note.** For 5,656 games we limited the first pass to six excerpts per title. Of these games, 4,328 already had at least ten reviews in the capture. The sampling cap alone put ten retained notes out of reach. Further checks screen for a specific interaction, source support and accurate labels.
 

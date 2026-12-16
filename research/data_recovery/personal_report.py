@@ -95,8 +95,8 @@ def vote_row(label, group, s):
 
 
 def svg(cost, groups):
-    ink, grey, mint = "#10373a", "#446465", "#a9ead7"
-    colors = ("#087563", "#e6a33d", "#b7c8c9")
+    ink, grey, periwinkle = "#191740", "#525778", "#c5c9ff"
+    colors = ("#4e4bd3", "#ff9c40", "#c7cbdf")
     approved, held = groups["pass"], groups["held"]
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="446" viewBox="0 0 960 446" role="img" aria-labelledby="title desc">',
@@ -107,8 +107,8 @@ def svg(cost, groups):
         f"Both found {approved['core']:,} supported and useful. "
         f"Of {held['graded']:,} graded controls, both endorsed {held['both']:,}, one endorsed {held['split']:,} "
         f"and neither endorsed {held['neither']:,}. All controls stayed out.</desc>",
-        '<rect width="960" height="446" rx="20" fill="#f7f7f0"/>',
-        '<path d="M20 0H940Q960 0 960 20V163H0V20Q0 0 20 0Z" fill="#10373a"/>',
+        '<rect width="960" height="446" rx="20" fill="#f7f7ff"/>',
+        '<path d="M20 0H940Q960 0 960 20V163H0V20Q0 0 20 0Z" fill="#191740"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
     ]
 
@@ -118,7 +118,7 @@ def svg(cost, groups):
         )
 
     text(32, 44, "First-person gameplay accounts", 29, 700, "#ffffff")
-    text(928, 42, "FUNATLAS   /   v0.5", 16, 700, mint, "end")
+    text(928, 42, "FUNATLAS   /   v0.5", 16, 700, periwinkle, "end")
     for i, (count, label) in enumerate(
         (
             (cost["drafts"], "Passages"),
@@ -131,7 +131,7 @@ def svg(cost, groups):
         x = 32 + 184 * i
         if i:
             parts.append(
-                f'<path d="M{x - 44} 103h20m-7 -7 7 7-7 7" stroke="{mint}" stroke-width="2.5" fill="none"/>'
+                f'<path d="M{x - 44} 103h20m-7 -7 7 7-7 7" stroke="{periwinkle}" stroke-width="2.5" fill="none"/>'
             )
         text(
             x,
@@ -139,9 +139,9 @@ def svg(cost, groups):
             f"{count:,}",
             29 if count >= 100_000 else 35,
             700,
-            "#ffdb88" if i == 4 else "#ffffff",
+            "#ffce74" if i == 4 else "#ffffff",
         )
-        text(x, 140, label, 16, 600, mint)
+        text(x, 140, label, 16, 600, periwinkle)
 
     text(32, 207, "How many AI readers fully endorsed each account?", 24, 700)
     text(32, 248, "GRADED PROPOSALS", 15, 700, grey)
@@ -173,7 +173,7 @@ def svg(cost, groups):
             text(x, y + 23, f"{value / n:.1%}" if n else "—", 16, 400, grey, "end")
         if not n:
             text(263, y + 10, "No grades", 17, 400, grey)
-    parts.append('<path d="M32 396H928" stroke="#c7d6d0" stroke-width="2"/>')
+    parts.append('<path d="M32 396H928" stroke="#d4d7f4" stroke-width="2"/>')
     text(
         32,
         427,

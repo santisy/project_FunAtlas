@@ -1,6 +1,8 @@
 """Published counts must match the package and the release draws."""
 
 import csv
+import json
+import struct
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -36,6 +38,24 @@ def test_public_overview_is_current_and_reproducible(data):
     assert sum(row["released"] for row in data["phases"]) == data["total"]["added"]
     assert data["searchable"] == data["stats"]["anchors"] + data["listings"]
     assert data["total"]["with_reviews"] != data["total"]["reviews"]
+
+
+def test_readme_posters_have_a_common_dataset_and_distinct_units(data):
+    home = Path("README.md").read_text()
+    values = json.loads((overview.ROOT / "poster-data.json").read_bytes())
+    assert values == overview.poster_data(data)
+    assert values["archive"] >= values["queue"] >= values["players"]["total"]
+    assert values["reviews"] == values["players"]["indexed"]
+    assert values["before"] + values["added"] == values["searchable"] == data["searchable"]
+    assert values["added"] == values["players"]["released"] + values["updates"]["released"]
+    for name, height in (("archive", 945), ("release", 753)):
+        path = overview.ROOT / f"{name}.png"
+        assert f"]({path})" in home
+        raw = path.read_bytes()
+        assert raw[:8] == b"\x89PNG\r\n\x1a\n"
+        assert struct.unpack(">II", raw[16:24]) == (1800, height)
+    for key in ("games", "archive", "queue", "reviews", "searchable"):
+        assert f"{values[key]:,}" in home
 
 
 def test_a_missing_or_misordered_section_does_not_drop_documentation(data):

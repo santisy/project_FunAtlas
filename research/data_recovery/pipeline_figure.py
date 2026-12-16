@@ -123,16 +123,16 @@ def svg(d):
     t = d["archive"]
     raw, unique = t["cumulative_received"], t["cumulative_captured"]
     old, extra = t["previous_captured"], t["added"]
-    ink = "#10373a"
-    grey = "#446465"
-    mint = "#a9ead7"
+    ink = "#191740"
+    grey = "#525778"
+    periwinkle = "#c5c9ff"
     white = "#ffffff"
     items = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="866" viewBox="0 0 960 866" role="img" aria-labelledby="title desc">',
         '<title id="title">From Steam reviews to design evidence</title>',
         f'<desc id="desc">{raw:,} rows yielded {unique:,} distinct reviews within games. The two queues contain {d["combined"]:,} passages. The first wave examined {d["drawn"]:,} passages from the original pages and added {d["released"]:,} notes.</desc>',
-        '<rect width="960" height="866" rx="20" fill="#f7f7f0"/>',
-        '<path d="M20 0H940Q960 0 960 20V234H0V20Q0 0 20 0Z" fill="#10373a"/>',
+        '<rect width="960" height="866" rx="20" fill="#f7f7ff"/>',
+        '<path d="M20 0H940Q960 0 960 20V234H0V20Q0 0 20 0Z" fill="#191740"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
     ]
 
@@ -145,30 +145,30 @@ def svg(d):
         items.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{color}"/>')
 
     text(32, 42, "From Steam reviews to design evidence", 29, white, 700)
-    text(925, 40, "FUNATLAS   /   v0.5", 16, mint, 700, "end")
+    text(925, 40, "FUNATLAS   /   v0.5", 16, periwinkle, 700, "end")
     text(32, 104, f"{raw:,}", 38 if raw >= 1_000_000 else 46, white, 700)
-    text(32, 134, "Review rows received", 19, mint)
+    text(32, 134, "Review rows received", 19, periwinkle)
     items.append(
-        '<path d="M267 98h55m-10 -10 10 10-10 10" stroke="#a9ead7" stroke-width="3" fill="none"/>'
+        '<path d="M267 98h55m-10 -10 10 10-10 10" stroke="#c5c9ff" stroke-width="3" fill="none"/>'
     )
-    text(354, 104, f"{unique:,}", 38 if unique >= 1_000_000 else 46, "#ffdb88", 700)
-    text(354, 134, "Distinct texts within games", 19, mint)
+    text(354, 104, f"{unique:,}", 38 if unique >= 1_000_000 else 46, "#ffce74", 700)
+    text(354, 134, "Distinct texts within games", 19, periwinkle)
     text(926, 88, f"{t['cumulative_overlap']:,} overlaps removed", 19, white, 600, "end")
-    text(926, 118, f"{t['cumulative_invalid']:,} invalid rows removed", 18, mint, 400, "end")
+    text(926, 118, f"{t['cumulative_invalid']:,} invalid rows removed", 18, periwinkle, 400, "end")
     width = round(896 * old / unique)
-    rect(32, 161, width - 2, 14, mint)
-    rect(32 + width + 2, 161, 894 - width, 14, "#ffdb88")
+    rect(32, 161, width - 2, 14, periwinkle)
+    rect(32 + width + 2, 161, 894 - width, 14, "#ffce74")
     text(32, 207, f"{old:,} in the original capture", 19, white, 600)
-    text(925, 207, f"+{extra:,} historical reviews collected", 19, "#ffdb88", 600, "end")
-    rect(0, 234, 960, 78, "#d5efe2", 0)
+    text(925, 207, f"+{extra:,} historical reviews collected", 19, "#ffce74", 600, "end")
+    rect(0, 234, 960, 78, "#e4e6ff", 0)
     text(32, 267, f"{d['queued']:,} original", 22, ink, 700)
     text(339, 267, f"{t['eligible']:,} historical", 22, ink, 700)
     text(667, 267, f"{d['combined']:,} queued", 22, ink, 700)
     text(32, 294, "Includes the first wave", 17, grey)
     text(339, 294, f"From {t['eligible_games']:,} games", 17, grey)
     text(667, 294, "One passage per review", 17, grey)
-    text(282, 279, "+", 30, "#187364", 700)
-    text(608, 279, "=", 30, "#187364", 700)
+    text(282, 279, "+", 30, "#5245cf", 700)
+    text(608, 279, "=", 30, "#5245cf", 700)
     items.append('<g transform="translate(0 78)">')
     text(32, 278, "First wave · original queue", 25, ink, 700)
     text(925, 277, "Each count is a subset of the preceding row", 18, grey, 400, "end")
@@ -212,11 +212,11 @@ def svg(d):
     for i, (name, n, detail) in enumerate(stages):
         y = 351 + 51 * i
         if i == 6:
-            rect(16, y - 32, 928, 48, "#d5efe2", 10)
+            rect(16, y - 32, 928, 48, "#e4e6ff", 10)
         text(32, y, name, 18, ink, 700 if i == 6 else 500)
         text(305, y, f"{n:,}", 22, ink, 700, "end")
-        rect(331, y - 15, 167, 14, "#dde5dd")
-        rect(331, y - 15, round(n * 167 / d["frame"]), 14, "#086557" if i == 6 else "#20947e")
+        rect(331, y - 15, 167, 14, "#dfe1f5")
+        rect(331, y - 15, round(n * 167 / d["frame"]), 14, "#392db0" if i == 6 else "#6556ea")
         text(530, y, detail, 18, ink if i == 6 else grey)
     text(32, 724, f"{d['direct']:,} individually reviewed by two AIs", 20, ink, 700)
     text(

@@ -3,12 +3,14 @@ const assert = require("node:assert/strict");
 const { pathToFileURL } = require("node:url");
 const path = require("node:path");
 const { chromium } = require("playwright");
+const posters = require("./posters.cjs");
 
 const charts = ["review-pipeline", "review-coverage", "review-depth", "publication", "data/personal-actions"];
 
 async function check() {
   const browser = await chromium.launch({ args: ["--disable-gpu", "--disable-webgl"] });
   try {
+    await posters(browser, process.argv.includes("--write"));
     const page = await browser.newPage({ viewport: { width: 960, height: 880 } });
     const attempts = [];
     await page.route(/^https?:/, route => {

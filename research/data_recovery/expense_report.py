@@ -260,7 +260,7 @@ def breakdown(provider, *, google):
 
 def svg(decision, flash):
     d, f = decision[0], flash[0]
-    ink, grey, mint = "#10373a", "#446465", "#a9ead7"
+    ink, grey, periwinkle = "#191740", "#525778", "#c5c9ff"
     height = 422 + 36 * (len(decision[1]) + len(flash[1]))
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{height}" viewBox="0 0 960 {height}" role="img" aria-labelledby="title desc">',
@@ -269,8 +269,8 @@ def svg(decision, flash):
         f"and DeepSeek Flash {f['estimate']:.8f} CNY. Flash reported {f['cached']:,} cached "
         f"input tokens and {count(f['unfinished'], 'unfinished reply', 'unfinished replies')}. "
         f"Separate reservations total {d['reserve']:.7f} USD and {f['reserve']:.8f} CNY.</desc>",
-        f'<rect width="960" height="{height}" rx="20" fill="#f7f7f0"/>',
-        '<path d="M20 0H940Q960 0 960 20V91H0V20Q0 0 20 0Z" fill="#10373a"/>',
+        f'<rect width="960" height="{height}" rx="20" fill="#f7f7ff"/>',
+        '<path d="M20 0H940Q960 0 960 20V91H0V20Q0 0 20 0Z" fill="#191740"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
     ]
 
@@ -280,19 +280,19 @@ def svg(decision, flash):
         )
 
     text(32, 40, "Data processing costs by workflow", 29, 700, "#ffffff")
-    text(928, 39, "FUNATLAS   /   v0.5", 16, 700, mint, "end")
+    text(928, 39, "FUNATLAS   /   v0.5", 16, 700, periwinkle, "end")
     text(
         32,
         70,
         "Each bar shows a share of one provider’s estimated charges. Reserves are separate.",
         18,
         400,
-        mint,
+        periwinkle,
     )
     y = 130
     for label, currency, places, color, (total, ranked, *_) in (
-        ("Gemini Decision 2", "USD", 7, "#087563", decision),
-        ("DeepSeek Flash", "CNY", 8, "#96521d", flash),
+        ("Gemini Decision 2", "USD", 7, "#4e4bd3", decision),
+        ("DeepSeek Flash", "CNY", 8, "#b65016", flash),
     ):
         text(32, y, label, 24, 700)
         text(928, y, f"{total['estimate']:.{places}f} {currency}", 24, 700, color, "end")
@@ -305,19 +305,20 @@ def svg(decision, flash):
             text(32, y, name, 18, 600)
             text(365, y, f"{c['calls']:,}", align="end")
             parts.append(
-                f'<rect x="390" y="{y - 14}" width="223" height="15" rx="3" fill="#d8e4df"/>'
+                f'<rect x="390" y="{y - 14}" width="223" height="15" rx="3" fill="#e2e4fa"/>'
             )
             if c["estimate"]:
                 width = 223 * c["estimate"] / total["estimate"]
                 parts.append(
-                    f'<rect x="390" y="{y - 14}" width="{width:.4f}" height="15" fill="{color}"/>'
+                    f'<rect data-currency="{currency}" x="390" y="{y - 14}" width="{width:.4f}" '
+                    f'height="15" fill="{color}"/>'
                 )
             text(705, y, share(c["estimate"], total["estimate"]), 18, 700, color, "end")
             text(928, y, f"{c['estimate']:.{places}f}", align="end")
         y += 34
         text(32, y, count(total["held"], "unresolved call"), 17, 600, grey)
         text(928, y, f"{total['reserve']:.{places}f} {currency} reserved", 17, 600, grey, "end")
-        parts.append(f'<path d="M32 {y + 17}H928" stroke="#b7c8c9" stroke-width="2"/>')
+        parts.append(f'<path d="M32 {y + 17}H928" stroke="#c7cbdf" stroke-width="2"/>')
         y += 52
     text(
         32,

@@ -96,6 +96,6 @@ python -m research.data_recovery.link_report --check
 python -m research.data_recovery.overview --check
 ```
 
-With the web dependencies and Playwright Chromium installed, run `NODE_PATH=web/node_modules node scripts/studio/data_charts.cjs` to check charts for clipped labels, text overlaps and network requests.
+With the web dependencies and Playwright Chromium installed, run `NODE_PATH=web/node_modules node scripts/studio/data_charts.cjs` to verify both README images offline and check the charts for clipped labels and overlaps. Run the same command with `--write` after regenerating the data to refresh the PNGs. The [illustrations](../../brand/README.md) contain no data labels.
 
 Combined dataset SHA-256 `c7bce2f3e8ba63bc248030ba3be2e6eb83c536d7f21bf43941cec70f3ced5254`.

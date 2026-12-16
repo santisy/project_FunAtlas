@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>FunAtlas dataset figures</title>
+<style>
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  src: url("../../web/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2");
+}
+* { box-sizing: border-box; margin: 0; }
+body { width: 1200px; font-family: Inter, sans-serif; text-rendering: geometricPrecision; }
+figure { position: relative; isolation: isolate; overflow: hidden; border-radius: 32px; width: 1200px; }
+#archive {
+  height: 630px;
+  background:
+    radial-gradient(ellipse 50% 62% at 50% 62%, #3c249c6e, transparent),
+    radial-gradient(ellipse 55% 80% at 110% 40%, #5923838c, transparent),
+    radial-gradient(ellipse 65% 100% at 0% 110%, #2d45c879, transparent),
+    linear-gradient(120deg, #111531, #191443 54%, #110f2e);
+  color: white;
+}
+.sky {
+  position: absolute; inset: 0; z-index: -1;
+  background-image: radial-gradient(circle, #bbb5ff4a 1.1px, transparent 1.4px);
+  background-size: 24px 24px;
+  mask-image: linear-gradient(155deg, #000, transparent 28%, transparent 65%, #000);
+}
+header { display: flex; align-items: center; justify-content: space-between; margin: 34px 53px 0; }
+header img { width: 188px; }
+header span { color:#d2ceff; font-size: 21px; font-weight: 560; letter-spacing: -.4px; }
+header b { color: white; }
+header i { display:inline-block; margin: 0 12px; vertical-align: 4px; background:#8883cb; width: 5px; height: 5px; border-radius:50%; }
+h1 { font-weight: 790; text-align: center; font-size: 56px; line-height: 1.14; letter-spacing: -2.9px; margin-top: 34px; }
+h1 em { font-style: normal; background: linear-gradient(115deg,#ffe595,#ffad47); background-clip:text; color:transparent; }
+.milestones { display: grid; grid-template-columns: repeat(3,1fr); margin: 35px 30px 0; }
+.milestones section { display:flex; flex-direction: column; align-items: center; }
+.art { width: 232px; height: 232px; background: url("../../brand/data-illustrations.png") no-repeat; background-size: 300% 100%; }
+.lens { background-position: center; }
+.notes { background-position: right; }
+.milestones strong { margin-top: 21px; font-size: 64px; line-height: 1; letter-spacing: -3px; font-weight: 800; }
+.milestones span { margin-top: 9px; font-size: 25px; line-height: 1.2; letter-spacing: -.6px; font-weight: 600; color: #d9dcff; }
+.route { position:absolute; top:0; left:0; z-index: -1; }
+#release { margin-top: 36px; height: 502px; color:#16163f; background:#f3f4ff; }
+h2 {font-size: 44px; font-weight:790; line-height:1.1; letter-spacing:-1.8px; }
+#release header { margin: 42px 52px 0; }
+#release header b { font-size:22px; letter-spacing:-.6px; color:#4f48cb; }
+.row {
+  display: grid; grid-template-columns: 31% 23% 23% 23%; align-items:center;
+  margin: 0 52px; padding: 25px 0; border-top: 2px solid #d9daf3;
+}
+.caption { padding: 40px 0 16px; border:0; color:#565781; font-size:21px; font-weight:610; }
+.row > :not(:first-child) {text-align:center;}
+.row h3 { font-size: 26px; letter-spacing:-.75px; font-weight: 670; display:flex; align-items:center; gap:18px; }
+.badge { width:52px; height:52px; border-radius:16px; display:grid; place-items:center; }
+.badge.blue { background:#dbe2ff; color:#354ee0; }
+.badge.orange { background:#ffe3cc; color:#bb480d; }
+.row strong { font-size:43px; font-weight:760; letter-spacing:-1.6px; line-height:1; position:relative; }
+.row strong:not(:last-child)::after {
+  content:""; position:absolute; width:33px; height:24px; left:calc(100% - 16px); top:calc(50% - 12px);
+  background:#9d9ec7; clip-path:polygon(0 44%,79% 44%,53% 10%,61% 0,100% 50%,61% 100%,53% 90%,79% 56%,0 56%);
+}
+.row strong:last-child { color:#5140d7; }
+footer { font-size:25px; font-weight:520; letter-spacing:-.55px; background:#1c184d; display:flex; justify-content:center; align-items:baseline; gap:12px; padding:31px 0; color:#d8dbff; position:absolute; inset:auto 0 0; }
+footer b { font-size:33px; font-weight:720; letter-spacing:-1.2px; color:#fff; }
+footer b:last-of-type { color:#ffcf76; }
+footer i {color:#8e8abd; font-weight:500; font-style:normal; margin: 0 7px;}
+</style>
+<figure id="archive">
+  <div class="sky"></div>
+  <header>
+    <img src="../../brand/funatlas-wordmark-dark.svg" alt="FunAtlas">
+    <span><b data-value="games"></b> games<i></i><b data-value="groups"></b> genres<i></i>v0.5</span>
+  </header>
+  <h1>From player reviews to <em>design evidence</em></h1>
+  <svg class="route" width="1200" height="630" viewBox="0 0 1200 630" aria-hidden="true">
+    <defs>
+      <path id="sparkle" d="M0 -10 C1 -3 3 -1 9 0 C3 1 1 3 0 10 C-1 3 -3 1 -9 0 C-3 -1 -1 -3 0 -10Z"/>
+    </defs>
+    <g fill="#8f9eff">
+      <use href="#sparkle" x="68" y="185"/><use href="#sparkle" x="1124" y="190"/>
+      <use href="#sparkle" x="89" y="416"/><use href="#sparkle" x="1117" y="460"/>
+    </g>
+    <g fill="#ffca64"><use href="#sparkle" x="423" y="240"/><use href="#sparkle" x="759" y="407"/></g>
+    <g fill="none" stroke="#928def" stroke-linecap="round" stroke-width="4" stroke-dasharray="1 12">
+      <path d="M350 310 Q409 268 470 314"/><path d="M730 315 Q788 357 850 313"/>
+    </g>
+  </svg>
+  <div class="milestones">
+    <section><div class="art"></div><strong data-value="archive"></strong><span>Steam reviews collected</span></section>
+    <section><div class="art lens"></div><strong data-value="queue"></strong><span>Passages for screening</span></section>
+    <section><div class="art notes"></div><strong data-value="reviews"></strong><span>Searchable review notes</span></section>
+  </div>
+</figure>
+<figure id="release">
+  <header><h2>How much made it into search?</h2><b>New in v0.5</b></header>
+  <div class="row caption"><span>Source</span><span>Passages read</span><span>Passed AI checks</span><span>Published</span></div>
+  <div class="row">
+    <h3><span class="badge blue"><svg width="31" height="31" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M7 5H25Q29 5 29 9V20Q29 24 25 24H14L7 29V24Q3 24 3 20V9Q3 5 7 5Z"/><path d="M10 12H22M10 17H17"/></svg></span>Player reviews</h3>
+    <strong data-value="players.total"></strong><strong data-value="players.candidate"></strong><strong data-value="players.released"></strong>
+  </div>
+  <div class="row">
+    <h3><span class="badge orange"><svg width="31" height="31" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12L26 4V25L4 18Z M8 20L11 28H16L13 21 M19 7V22M4 12V18"/></svg></span>Developer updates</h3>
+    <strong data-value="updates.total"></strong><strong data-value="updates.candidate"></strong><strong data-value="updates.released"></strong>
+  </div>
+  <footer><b data-value="before"></b> earlier <i>+</i> <b data-value="added"></b> new <i>=</i> <b data-value="searchable"></b> searchable records</footer>
+</figure>
+</html>

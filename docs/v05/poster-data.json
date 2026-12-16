@@ -1,0 +1,28 @@
+{
+  "revision": "c7bce2f3e8ba63bc248030ba3be2e6eb83c536d7f21bf43941cec70f3ced5254",
+  "games": 7300,
+  "groups": 6,
+  "archive": 981295,
+  "queue": 485324,
+  "reviews": 16365,
+  "players": {
+    "total": 52952,
+    "control": 1334,
+    "candidate": 2787,
+    "checked": 729,
+    "released": 2517,
+    "previous": 13848,
+    "indexed": 16365
+  },
+  "updates": {
+    "total": 4343,
+    "candidate": 1749,
+    "released": 1373,
+    "checked": 1373,
+    "previous": 973,
+    "indexed": 2346
+  },
+  "before": 16224,
+  "added": 3890,
+  "searchable": 20114
+}

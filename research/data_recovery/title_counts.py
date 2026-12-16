@@ -115,22 +115,22 @@ def svg(rows):
         '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="566" viewBox="0 0 960 566" role="img" aria-labelledby="title desc">',
         '<title id="title">How many reviews make it into the index?</title>',
         f'<desc id="desc">{escape(caption(rows))} Each cell counts games, with shading by row percentage. The linked CSV contains all games.</desc>',
-        '<rect width="960" height="566" rx="18" fill="#f7f7f0"/>',
+        '<rect width="960" height="566" rx="18" fill="#f7f7ff"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
     ]
 
-    def label(x, y, text, size=18, color="#10373a", weight=400, align="start"):
+    def label(x, y, text, size=18, color="#191740", weight=400, align="start"):
         out.append(
             f'<text x="{x}" y="{y}" text-anchor="{align}" font-size="{size}" fill="{color}" font-weight="{weight}">{escape(text)}</text>'
         )
 
     label(32, 44, "How many reviews make it into the index?", 28, weight=700)
-    label(925, 42, f"{len(rows):,} games", 19, "#346364", 700, "end")
+    label(925, 42, f"{len(rows):,} games", 19, "#4c4e70", 700, "end")
     label(
         32, 81, "Each cell counts games. Darker cells mark a larger share of games in that row.", 19
     )
     label(32, 145, "Texts per game", weight=700)
-    label(527, 118, "Indexed Steam review notes per game", 17, "#346364", 600, "middle")
+    label(527, 118, "Indexed Steam review notes per game", 17, "#4c4e70", 600, "middle")
     for i, name in enumerate(COLUMNS):
         label(296 + 154 * i, 145, name, weight=700, align="middle")
     label(925, 145, "Games", weight=700, align="end")
@@ -143,12 +143,12 @@ def svg(rows):
         for j, value in enumerate(row):
             share = value / games_in_row if games_in_row else 0
             shade = bisect_right((0.05, 0.25, 0.50, 0.75), share)
-            color = ("#eef0eb", "#d5efe2", "#91d8c1", "#287364", "#10373a")[shade]
+            color = ("#ebedfa", "#e4e6ff", "#aaa8f6", "#5044cc", "#191740")[shade]
             x = 296 + 154 * j
             out.append(
                 f'<rect x="{x - 74}" y="{y - 31}" width="148" height="47" rx="7" fill="{color}"/>'
             )
-            label(x, y, f"{value:,}", 21, "#ffffff" if shade >= 3 else "#10373a", 700, "middle")
+            label(x, y, f"{value:,}", 21, "#ffffff" if shade >= 3 else "#191740", 700, "middle")
             totals[j] += value
     label(32, 508, "All games", 20, weight=700)
     for j, value in sorted(totals.items()):
@@ -159,6 +159,6 @@ def svg(rows):
         546,
         "Texts count distinct review bodies within a game. Only the capture used by this edition is included.",
         17,
-        "#346364",
+        "#4c4e70",
     )
     return "\n".join([*out, "</g>", "</svg>", ""])

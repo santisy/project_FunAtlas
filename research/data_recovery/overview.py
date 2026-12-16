@@ -171,7 +171,7 @@ def svg(data):
     t = data["total"]
     games = t["games"]
     additions = t["added"]
-    colors = ("#97a3a7", "#f9b065", "#3f827d", "#10373a")
+    colors = ("#acb5d2", "#ffae63", "#6858de", "#191740")
     description = (
         f"{t['captured']:,} distinct review texts across {games:,} listed games. "
         f"{t['reviews']:,} notes cover {t['with_reviews']:,} games, including "
@@ -182,12 +182,12 @@ def svg(data):
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" role="img" aria-labelledby="title description">',
         '<title id="title">Steam review coverage in FunAtlas v0.5</title>',
         f'<desc id="description">{escape(description)}</desc>',
-        '<rect width="960" height="590" rx="18" fill="#f7f7f0"/>',
-        '<path d="M18 0H942Q960 0 960 18V180H0V18Q0 0 18 0Z" fill="#10373a"/>',
-        '<g font-family="Arial, Helvetica, sans-serif" fill="#10373a">',
+        '<rect width="960" height="590" rx="18" fill="#f7f7ff"/>',
+        '<path d="M18 0H942Q960 0 960 18V180H0V18Q0 0 18 0Z" fill="#191740"/>',
+        '<g font-family="Arial, Helvetica, sans-serif" fill="#191740">',
     ]
 
-    def label(x, y, value, size=19, *, color="#10373a", align="start", weight=400):
+    def label(x, y, value, size=19, *, color="#191740", align="start", weight=400):
         value = escape(str(value))
         items.append(
             f'<text x="{x}" y="{y}" text-anchor="{align}" font-size="{size}" '
@@ -198,16 +198,16 @@ def svg(data):
         items.append(f'<rect x="{x:.2f}" y="{y}" width="{w:.2f}" height="{h}" fill="{color}"/>')
 
     label(34, 40, "Steam player reviews", 25, color="#ffffff", weight=700)
-    label(925, 39, f"FunAtlas v0.5   /   {data['cutoff']} UTC", 18, color="#b9e4d9", align="end")
+    label(925, 39, f"FunAtlas v0.5   /   {data['cutoff']} UTC", 18, color="#d8dcff", align="end")
     for x, value, text in [
         (155, t["captured"], "Distinct texts collected"),
         (472, t["reviews"], "Indexed review notes"),
         (791, t["with_reviews"], f"Games with notes / {games:,}"),
     ]:
         label(x, 112, f"{value:,}", 49, color="#ffffff", align="middle", weight=700)
-        label(x, 146, text, 20, color="#b9e4d9", align="middle")
+        label(x, 146, text, 20, color="#d8dcff", align="middle")
     for x in (310, 630):
-        rect(x, 74, 1, 76, "#477574")
+        rect(x, 74, 1, 76, "#575187")
     label(34, 216, "Discovery group", 18, weight=700)
     for x, name in ((333, "Texts"), (457, "Notes"), (573, "Added"), (925, "Games with notes")):
         label(x, 216, name, 18, align="end", weight=700)
@@ -215,12 +215,12 @@ def svg(data):
         row = data["genres"][key]
         y = 251 + i * 36
         if not i % 2:
-            rect(22, y - 24, 916, 34, "#e8eee9")
+            rect(22, y - 24, 916, 34, "#eceefe")
         label(34, y, LABEL[key])
         label(333, y, f"{row['captured']:,}", align="end")
         label(457, y, f"{row['reviews']:,}", align="end", weight=700)
-        label(573, y, f"+{row['added']:,}", align="end", color="#266861")
-        rect(613, y - 14, 157, 12, "#ccd8d6")
+        label(573, y, f"+{row['added']:,}", align="end", color="#4d45af")
+        rect(613, y - 14, 157, 12, "#dde0f6")
         rect(613, y - 14, 157 * row["with_reviews"] / row["games"], 12, colors[2])
         label(925, y, f"{row['with_reviews']:,} / {row['games']:,}", align="end")
     label(34, 473, "Review notes per game", 21, weight=700)
@@ -244,7 +244,7 @@ def svg(data):
         575,
         "A review note records one player's account. Coverage does not measure how often an experience occurs.",
         16,
-        color="#3a5657",
+        color="#525575",
     )
     return "\n".join([*items, "</g>", "</svg>", ""])
 
@@ -474,7 +474,7 @@ def render(data):
         "",
         "With the web dependencies and Playwright Chromium installed, "
         "run `NODE_PATH=web/node_modules node scripts/studio/data_charts.cjs` "
-        "to check charts for clipped labels, text overlaps and network requests.",
+        "to verify both README images offline and check the charts for clipped labels and overlaps. Run the same command with `--write` after regenerating the data to refresh the PNGs. The [illustrations](../../brand/README.md) contain no data labels.",
         "",
         f"Combined dataset SHA-256 \x60{data['revision']}\x60.",
         "",
@@ -482,64 +482,72 @@ def render(data):
     return "\n".join(lines)
 
 
+def poster_data(data):
+    flow = pipeline_figure.measures()
+    players, updates = source_figure.releases(data)
+    added = players["released"] + updates["released"]
+    return {
+        "revision": data["revision"],
+        "games": data["total"]["games"],
+        "groups": len(data["genres"]),
+        "archive": flow["archive"]["cumulative_captured"],
+        "queue": flow["combined"],
+        "reviews": data["total"]["reviews"],
+        "players": dict(players),
+        "updates": dict(updates),
+        "before": data["searchable"] - added,
+        "added": added,
+        "searchable": data["searchable"],
+    }
+
+
 def readme(text, data):
     t, stats = data["total"], data["stats"]
     flow = pipeline_figure.measures()
-    capture = flow["archive"]
-    actions = [p for p in data["phases"] if p["name"].startswith("personal-")]
-    action_text = ""
-    if actions:
-        action_text = (
-            f"**What did the player do?** A [separate analysis](docs/v05/data/personal-actions.md) "
-            f"linked a game situation to the author's own decision in "
-            f"**{sum(p['released'] for p in actions):,} of {sum(p['total'] for p in actions):,}** "
-            "selected first-person passages. Each accepted account counts as one review note. "
-            "See [four different responses to getting stuck](docs/v05/data/response-review.md).\n\n"
-        )
+    archive = flow["archive"]["cumulative_captured"]
+    players, changes = source_figure.releases(data)
     first = (
-        f"[**Data at a glance**](#whats-in-the-data) · {t['games']:,} games · "
-        f"{capture['cumulative_captured']:,} distinct Steam review texts collected · {data['searchable']:,} searchable records in v0.5"
+        f"[![FunAtlas v0.5. From player reviews to design evidence. {t['games']:,} games, "
+        f"{archive:,} distinct Steam reviews, {flow['combined']:,} passages selected for screening "
+        f"and {t['reviews']:,} searchable review notes.](docs/v05/archive.png)](#whats-in-the-data)"
         "\n\n"
-        f"[![Steam processing from {capture['cumulative_received']:,} rows to {capture['cumulative_captured']:,} distinct reviews. "
-        f"The first wave examined {flow['drawn']:,} passages and published {flow['released']:,} review notes.]"
-        "(docs/v05/review-pipeline.svg)](docs/v05/overview.md#how-much-did-the-new-review-process-keep)"
+        "**FunAtlas gives AI game makers a way to research, challenge and playtest design ideas.** "
+        "Ask a question over MCP, inspect the player accounts behind an answer, then give "
+        "FunAtlas a browser build to try. Each playtest comes with a replay."
         "\n\n"
-        f"**{flow['combined']:,} passages eligible for screening.** "
-        f"[Older Steam pages](docs/v05/overview.md#where-did-the-additional-reviews-come-from) "
-        f"added {capture['eligible']:,} of them across {capture['eligible_games']:,} games. "
-        f"The installed edition draws from {t['captured']:,} distinct review texts. "
-        "[See what made it into search.](#whats-in-the-data)"
+        f"The [v0.5 dataset](docs/v05/overview.md) contains **{data['searchable']:,} searchable records**. "
+        "The archive counts distinct reviews within each game. "
+        + (
+            f"The current index draws on the first {t['captured']:,} reviews. "
+            "[Processing continues on the historical pages.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)"
+            if t["captured"] < archive
+            else "[See how the review sample was selected.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)"
+        )
     )
     details = [
-        f"The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **{t['reviews']:,} Steam review notes** "
+        "**What do players do when they get stuck?** In *The Elision Effect*, one player "
+        "looked up a guide. In *Spring Tales*, another solved a puzzle with a friend's help. A *Netoo* "
+        "player stopped for the day. An agent testing a hint system could track each of "
+        "those outcomes separately. [Read the four source accounts.](docs/v05/data/response-review.md)",
+        "",
+        f"[![New in v0.5. Flash read {players['total']:,} review passages and {changes['total']:,} "
+        f"announcement passages. After checks and audits, {players['released']:,} review notes and "
+        f"{changes['released']:,} developer updates entered search.]"
+        "(docs/v05/release.png)](docs/v05/overview.md#from-collection-to-searchable-records)",
+        "",
+        "Gemini Decision 2 prioritizes review passages. DeepSeek Flash drafts and checks "
+        "individual claims. Independent AI readers audit selected batches and individual records. "
+        f"Of {t['added']:,} new review notes, {players['checked']:,} were individually endorsed "
+        f"and {t['added'] - players['checked']:,} came from batches that passed a sample audit.",
+        "",
+        f"The [installed snapshot](docs/v05/snapshot.md) includes **{t['reviews']:,} Steam review notes** "
         f"from {t['with_reviews']:,} games, {stats['changes']:,} dated changes, {stats['discussion_notes']:,} discussion posts, "
         f"{stats['wiki_rules']:,} Wikipedia rule summaries and {data['listings']:,} store leads. "
-        f"Compared with v0.4 and both of its updates, **{t['first']:,} games gained a first review note** "
-        f"and {t['with_new_topic']:,} gained a previously unseen review topic.",
+        f"Compared with v0.4 and both updates, **{t['first']:,} games gained a first review note**.",
         "",
-        "[![Player reviews and developer announcements from selected passages through model checks "
-        "and independent review to the published index](docs/v05/publication.svg)]"
-        "(docs/v05/overview.md#from-collection-to-searchable-records)",
-        "",
-        f"![Steam review coverage across six groups. Of {t['games']:,} games, {t['zero']:,} have zero notes, "
-        f"{t['one']:,} have one, {t['two_to_nine']:,} have two to nine and {t['ten_plus']:,} have ten or more.](docs/v05/review-coverage.svg)",
-        "",
-        action_text
-        + f"**Why keep so few notes?** Many reviews never enter the reading sample. The system checks "
-        f"one passage at a time for a concrete interaction and verifies who did what, under which conditions. "
-        f"Of {t['added']:,} new review notes, {t['added'] - sum(p['checked'] for p in data['phases']):,} "
-        f"were outside the individually reviewed sample. Their batches passed a blind audit. "
-        "A player account can motivate a test. It cannot establish how most players react.",
-        "",
-        title_counts.caption(data["games"])
-        + " [See the distribution](docs/v05/overview.md#how-uneven-is-coverage) "
-        "or [look up a game](docs/v05/games.csv).",
-        "",
-        "[Review and announcement pipeline](docs/v05/overview.md#from-collection-to-searchable-records) · "
-        "[What players did](docs/v05/data/interaction-index.md) · "
-        "[Evidence policy](docs/v05/data-methods.md) · "
-        "[Review losses](docs/v05/data/review-loss.md) · "
-        "[Screening cost and recall](docs/v05/data/production-cost.md) · "
+        "[Browse by game](docs/v05/games.csv) · [Export the dataset](docs/v05/tables.md) · "
+        "[Review pipeline](docs/v05/review-pipeline.svg) · [Audit breakdown](docs/v05/publication.svg) · "
+        "[Six game groups](docs/v05/overview.md#where-did-the-additional-reviews-come-from) · "
         "[Verify the data](docs/v05/overview.md#verify-the-numbers)",
     ]
     for name, body in (("headline", first), ("data", "\n".join(details))):
@@ -560,6 +568,7 @@ def main():
     data = overview()
     home = Path("README.md")
     for path, result in [
+        (ROOT / "poster-data.json", json.dumps(poster_data(data), indent=2) + "\n"),
         (pipeline_figure.CHART, pipeline_figure.svg(pipeline_figure.measures())),
         (source_figure.CHART, source_figure.svg(data)),
         (title_counts.CHART, title_counts.svg(data["games"])),

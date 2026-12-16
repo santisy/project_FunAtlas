@@ -95,12 +95,12 @@ def svg(data):
         '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="594" viewBox="0 0 960 594" role="img" aria-labelledby="title desc">',
         '<title id="title">From selected Steam passages to published evidence</title>',
         f'<desc id="desc">Of {total:,} searchable records, {added:,} are new in v0.5. The two paths added {players["released"]:,} review notes and {developers["released"]:,} developer changes. Colors distinguish individual AI endorsements from sample-audited releases.</desc>',
-        '<rect width="960" height="594" rx="20" fill="#f7f7f0"/>',
-        '<path d="M20 0H940Q960 0 960 20V121H0V20Q0 0 20 0Z" fill="#10373a"/>',
+        '<rect width="960" height="594" rx="20" fill="#f7f7ff"/>',
+        '<path d="M20 0H940Q960 0 960 20V121H0V20Q0 0 20 0Z" fill="#191740"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
     ]
 
-    def text(x, y, value, size=18, weight=400, color="#10373a", align="start"):
+    def text(x, y, value, size=18, weight=400, color="#191740", align="start"):
         out.append(
             f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{align}">{escape(value)}</text>'
         )
@@ -110,14 +110,14 @@ def svg(data):
             out.append(f'<rect x="{x}" y="{y}" width="{w}" height="14" rx="2" fill="{color}"/>')
 
     text(32, 48, "How much evidence reached the index?", 28, 700, "#ffffff")
-    text(925, 46, "FUNATLAS   /   v0.5", 16, 700, "#b9e4d9", "end")
+    text(925, 46, "FUNATLAS   /   v0.5", 16, 700, "#d8dcff", "end")
     text(
         32,
         91,
         f"{total - added:,} earlier   +   {added:,} added   =   {total:,} searchable records",
         22,
         600,
-        "#ffdb88",
+        "#ffce74",
     )
     for i, (group, name) in enumerate(
         ((players, "Player reviews"), (developers, "Developer announcements"))
@@ -135,12 +135,12 @@ def svg(data):
             y = 211 + 42 * j
             text(x, y, label, 18, 600 if j == 2 else 400)
             text(right, y, f"{group[key]:,}", 22, 700, align="end")
-        bar(x, 317, 425, "#ecad61")
-        bar(x, 317, round(425 * group["checked"] / group["released"]), "#187364")
+        bar(x, 317, 425, "#ffa356")
+        bar(x, 317, round(425 * group["checked"] / group["released"]), "#5245cf")
         for j, (n, color, legend) in enumerate(
             (
-                (group["checked"], "#187364", "individually endorsed"),
-                (group["released"] - group["checked"], "#ecad61", "from sample-audited batches"),
+                (group["checked"], "#5245cf", "individually endorsed"),
+                (group["released"] - group["checked"], "#ffa356", "from sample-audited batches"),
             )
         ):
             y = 365 + j * 32
@@ -151,10 +151,10 @@ def svg(data):
             443,
             f"{group['previous']:,} earlier + {group['released']:,} added",
             18,
-            color="#446465",
+            color="#525778",
         )
         text(x, 486, f"{group['indexed']:,} indexed", 32, 700)
-    out.append('<path d="M477 145V492M32 514H928" stroke="#c7d6d0" stroke-width="2"/>')
+    out.append('<path d="M477 145V492M32 514H928" stroke="#d4d7f4" stroke-width="2"/>')
     text(
         32,
         546,
