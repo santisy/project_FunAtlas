@@ -102,7 +102,8 @@ def svg(cost, groups):
         '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="446" viewBox="0 0 960 446" role="img" aria-labelledby="title desc">',
         '<title id="title">First-person gameplay accounts in Steam reviews</title>',
         f'<desc id="desc">Flash read {cost["drafts"]:,} passages and checked {cost["checks"]:,} drafts. '
-        f"Of {approved['graded']:,} model approvals, both AI readers fully endorsed {approved['both']:,}, "
+        f"Of {approved['graded']:,} model approvals, both AI readers found {approved['core']:,} supported and useful. "
+        f"Both readers fully endorsed {approved['both']:,}, "
         f"one endorsed {approved['split']:,} and neither endorsed {approved['neither']:,}. "
         f"Of {held['graded']:,} graded controls, both endorsed {held['both']:,}, one endorsed {held['split']:,} "
         f"and neither endorsed {held['neither']:,}. All controls stayed out.</desc>",
@@ -120,26 +121,27 @@ def svg(cost, groups):
     text(928, 42, "FUNATLAS   /   v0.5", 16, 700, mint, "end")
     for i, (count, label) in enumerate(
         (
-            (cost["drafts"], "Passages selected"),
+            (cost["drafts"], "Passages"),
             (cost["checks"], "Drafts checked"),
             (approved["graded"], "Model approvals"),
-            (approved["both"], "Both endorsed"),
+            (approved["core"], "Useful & sourced"),
+            (approved["both"], "All fields pass"),
         )
     ):
-        x = 32 + 238 * i
+        x = 32 + 184 * i
         if i:
             parts.append(
-                f'<path d="M{x - 57} 103h26m-9 -9 9 9-9 9" stroke="{mint}" stroke-width="2.5" fill="none"/>'
+                f'<path d="M{x - 44} 103h20m-7 -7 7 7-7 7" stroke="{mint}" stroke-width="2.5" fill="none"/>'
             )
         text(
             x,
             110,
             f"{count:,}",
-            35 if count >= 100_000 else 40,
+            29 if count >= 100_000 else 35,
             700,
-            "#ffdb88" if i == 3 else "#ffffff",
+            "#ffdb88" if i == 4 else "#ffffff",
         )
-        text(x, 140, label, 18, 600, mint)
+        text(x, 140, label, 16, 600, mint)
 
     text(32, 207, "How many AI readers fully endorsed each account?", 24, 700)
     text(32, 248, "GRADED PROPOSALS", 15, 700, grey)
@@ -175,7 +177,7 @@ def svg(cost, groups):
     text(
         32,
         427,
-        "Both readers must confirm the action and its context. All controls remain excluded.",
+        "Both readers must agree on support, usefulness and all fields. Controls stay out.",
         18,
     )
     return "\n".join([*parts, "</g>", "</svg>", ""])
@@ -251,7 +253,7 @@ effect alone fails that test.
 
 ![Model checks and paired AI endorsements of first-person gameplay accounts](personal-actions.svg)
 
-The [earlier study of existing notes](interaction-index.md) found 491 game
+The [first batch of existing notes](interaction-index.md) yielded 491 game
 effects and 54 evaluations. None of those 545 links captured an action the
 player took. This study asked directly about actions in a separate set
 of previously unassigned review passages.
