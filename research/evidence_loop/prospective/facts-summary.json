@@ -1,0 +1,218 @@
+{
+  "primary": {
+    "denominator": 30,
+    "counts": {
+      "standard": {
+        "direct": 4,
+        "partial": 18,
+        "none": 8,
+        "grounded": 26,
+        "unsupported": 4,
+        "failed": 0,
+        "cited": 28,
+        "boundary": 22,
+        "supported_partial": 16,
+        "bounded_partial": 12,
+        "passed": 4,
+        "wilson_95": [
+          0.053097,
+          0.296813
+        ]
+      },
+      "fixed": {
+        "direct": 3,
+        "partial": 17,
+        "none": 10,
+        "grounded": 29,
+        "unsupported": 1,
+        "failed": 0,
+        "cited": 21,
+        "boundary": 26,
+        "supported_partial": 17,
+        "bounded_partial": 16,
+        "passed": 3,
+        "wilson_95": [
+          0.0346,
+          0.256211
+        ]
+      },
+      "expanded": {
+        "direct": 3,
+        "partial": 20,
+        "none": 7,
+        "grounded": 29,
+        "unsupported": 1,
+        "failed": 0,
+        "cited": 24,
+        "boundary": 26,
+        "supported_partial": 20,
+        "bounded_partial": 19,
+        "passed": 3,
+        "wilson_95": [
+          0.0346,
+          0.256211
+        ]
+      }
+    },
+    "paired": {
+      "fixed_vs_standard": {
+        "gains": [
+          "h16"
+        ],
+        "losses": [
+          "h03",
+          "h07"
+        ],
+        "both": 2,
+        "neither": 25,
+        "net": -1,
+        "difference_pp": -3.33,
+        "p_exact_two_sided": 1
+      },
+      "expanded_vs_standard": {
+        "gains": [
+          "h26"
+        ],
+        "losses": [
+          "h03",
+          "h07"
+        ],
+        "both": 2,
+        "neither": 25,
+        "net": -1,
+        "difference_pp": -3.33,
+        "p_exact_two_sided": 1
+      },
+      "expanded_vs_fixed": {
+        "gains": [
+          "h26"
+        ],
+        "losses": [
+          "h16"
+        ],
+        "both": 2,
+        "neither": 26,
+        "net": 0,
+        "difference_pp": 0.0,
+        "p_exact_two_sided": 1
+      }
+    }
+  },
+  "ratings_a": "bfaf45b96c6b9787bcac2bb6e1d5f8bd980918f20241205892cc34d9255ec0f1",
+  "secondary": {
+    "denominator": 30,
+    "counts": {
+      "standard": {
+        "direct": 4,
+        "partial": 18,
+        "none": 8,
+        "grounded": 26,
+        "unsupported": 4,
+        "failed": 0,
+        "cited": 28,
+        "boundary": 21,
+        "supported_partial": 16,
+        "bounded_partial": 11,
+        "passed": 4,
+        "wilson_95": [
+          0.053097,
+          0.296813
+        ]
+      },
+      "fixed": {
+        "direct": 3,
+        "partial": 18,
+        "none": 9,
+        "grounded": 29,
+        "unsupported": 1,
+        "failed": 0,
+        "cited": 21,
+        "boundary": 26,
+        "supported_partial": 17,
+        "bounded_partial": 16,
+        "passed": 3,
+        "wilson_95": [
+          0.0346,
+          0.256211
+        ]
+      },
+      "expanded": {
+        "direct": 3,
+        "partial": 21,
+        "none": 6,
+        "grounded": 29,
+        "unsupported": 1,
+        "failed": 0,
+        "cited": 24,
+        "boundary": 26,
+        "supported_partial": 20,
+        "bounded_partial": 19,
+        "passed": 3,
+        "wilson_95": [
+          0.0346,
+          0.256211
+        ]
+      }
+    },
+    "paired": {
+      "fixed_vs_standard": {
+        "gains": [
+          "h16"
+        ],
+        "losses": [
+          "h03",
+          "h07"
+        ],
+        "both": 2,
+        "neither": 25,
+        "net": -1,
+        "difference_pp": -3.33,
+        "p_exact_two_sided": 1
+      },
+      "expanded_vs_standard": {
+        "gains": [
+          "h26"
+        ],
+        "losses": [
+          "h03",
+          "h07"
+        ],
+        "both": 2,
+        "neither": 25,
+        "net": -1,
+        "difference_pp": -3.33,
+        "p_exact_two_sided": 1
+      },
+      "expanded_vs_fixed": {
+        "gains": [
+          "h26"
+        ],
+        "losses": [
+          "h16"
+        ],
+        "both": 2,
+        "neither": 26,
+        "net": 0,
+        "difference_pp": 0.0,
+        "p_exact_two_sided": 1
+      }
+    }
+  },
+  "ratings_b": "2fdb883f5ec18197ebf5dddc27e1244644abbad5ef40896f6fba6c97be8957a9",
+  "agreement": {
+    "total": 90,
+    "equal": {
+      "direct": 90,
+      "partial": 88,
+      "none": 88,
+      "grounded": 90,
+      "unsupported": 90,
+      "failed": 90,
+      "cited": 90,
+      "boundary": 89,
+      "supported_partial": 90,
+      "bounded_partial": 89,
+      "passed": 90
+    }
+  }
+}

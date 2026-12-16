@@ -1,0 +1,92 @@
+{
+  "primary": {
+    "denominator": 20,
+    "counts": {
+      "standard": {
+        "direct": 1,
+        "partial": 14,
+        "none": 5,
+        "grounded": 17,
+        "unsupported": 3,
+        "failed": 0,
+        "cited": 19,
+        "boundary": 14,
+        "supported_partial": 12,
+        "bounded_partial": 9,
+        "passed": 1,
+        "wilson_95": [
+          0.008881,
+          0.236131
+        ]
+      },
+      "fixed": {
+        "direct": 1,
+        "partial": 12,
+        "none": 7,
+        "grounded": 20,
+        "unsupported": 0,
+        "failed": 0,
+        "cited": 14,
+        "boundary": 18,
+        "supported_partial": 12,
+        "bounded_partial": 11,
+        "passed": 1,
+        "wilson_95": [
+          0.008881,
+          0.236131
+        ]
+      },
+      "expanded": {
+        "direct": 2,
+        "partial": 14,
+        "none": 4,
+        "grounded": 20,
+        "unsupported": 0,
+        "failed": 0,
+        "cited": 17,
+        "boundary": 17,
+        "supported_partial": 14,
+        "bounded_partial": 13,
+        "passed": 2,
+        "wilson_95": [
+          0.027866,
+          0.301034
+        ]
+      }
+    },
+    "paired": {
+      "fixed_vs_standard": {
+        "gains": [],
+        "losses": [],
+        "both": 1,
+        "neither": 19,
+        "net": 0,
+        "difference_pp": 0.0,
+        "p_exact_two_sided": 1
+      },
+      "expanded_vs_standard": {
+        "gains": [
+          "m01"
+        ],
+        "losses": [],
+        "both": 1,
+        "neither": 18,
+        "net": 1,
+        "difference_pp": 5.0,
+        "p_exact_two_sided": 1
+      },
+      "expanded_vs_fixed": {
+        "gains": [
+          "m01"
+        ],
+        "losses": [],
+        "both": 1,
+        "neither": 18,
+        "net": 1,
+        "difference_pp": 5.0,
+        "p_exact_two_sided": 1
+      }
+    }
+  },
+  "ratings_a": "8b8393dd10bae94fa48ae48226929b708630b6cee438cd9e244d242fb0ae6b3a"
+}

@@ -1,0 +1,104 @@
+{
+  "primary": {
+    "denominator": 24,
+    "counts": {
+      "offered": {
+        "legal": 10,
+        "single": 17,
+        "decision": 21,
+        "metric": 23,
+        "passed": 9,
+        "wilson_95": [
+          0.211594,
+          0.5729
+        ]
+      },
+      "empty": {
+        "legal": 16,
+        "single": 19,
+        "decision": 19,
+        "metric": 22,
+        "passed": 13,
+        "wilson_95": [
+          0.350749,
+          0.721087
+        ]
+      },
+      "controlled": {
+        "legal": 24,
+        "single": 24,
+        "decision": 20,
+        "metric": 24,
+        "passed": 20,
+        "wilson_95": [
+          0.641469,
+          0.933213
+        ]
+      }
+    },
+    "paired": {
+      "empty_vs_offered": {
+        "gains": [
+          "d06",
+          "d10",
+          "d13",
+          "d14",
+          "d15"
+        ],
+        "losses": [
+          "d22"
+        ],
+        "both": 8,
+        "neither": 10,
+        "net": 4,
+        "difference_pp": 16.67,
+        "p_exact_two_sided": 0.21875
+      },
+      "controlled_vs_offered": {
+        "gains": [
+          "d01",
+          "d03",
+          "d04",
+          "d05",
+          "d06",
+          "d07",
+          "d10",
+          "d11",
+          "d13",
+          "d14",
+          "d15",
+          "d17"
+        ],
+        "losses": [
+          "d20"
+        ],
+        "both": 8,
+        "neither": 3,
+        "net": 11,
+        "difference_pp": 45.83,
+        "p_exact_two_sided": 0.00341797
+      },
+      "controlled_vs_empty": {
+        "gains": [
+          "d01",
+          "d03",
+          "d04",
+          "d05",
+          "d07",
+          "d11",
+          "d17",
+          "d22"
+        ],
+        "losses": [
+          "d20"
+        ],
+        "both": 12,
+        "neither": 3,
+        "net": 7,
+        "difference_pp": 29.17,
+        "p_exact_two_sided": 0.0390625
+      }
+    }
+  },
+  "ratings_a": "6dc128e4ff9c0be743de4c617c80e17ca09509f1833a5248c376c6365bda257f"
+}

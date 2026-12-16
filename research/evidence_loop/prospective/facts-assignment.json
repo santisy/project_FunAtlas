@@ -1,0 +1,156 @@
+{
+  "salt": "1a13a3c1c3231aee33e8a7a90c72bb284f374743ae0ffbb3f370c85f696d6712",
+  "sha256": "e79e2afd7f736746cf90875f958c0407dbacfa0dfc7d23766f03f45253e07258",
+  "cases": {
+    "h01": {
+      "A": "fixed",
+      "B": "standard",
+      "C": "expanded"
+    },
+    "h02": {
+      "A": "expanded",
+      "B": "fixed",
+      "C": "standard"
+    },
+    "h03": {
+      "A": "fixed",
+      "B": "expanded",
+      "C": "standard"
+    },
+    "h04": {
+      "A": "standard",
+      "B": "fixed",
+      "C": "expanded"
+    },
+    "h05": {
+      "A": "fixed",
+      "B": "standard",
+      "C": "expanded"
+    },
+    "h06": {
+      "A": "fixed",
+      "B": "expanded",
+      "C": "standard"
+    },
+    "h07": {
+      "A": "fixed",
+      "B": "standard",
+      "C": "expanded"
+    },
+    "h08": {
+      "A": "expanded",
+      "B": "fixed",
+      "C": "standard"
+    },
+    "h09": {
+      "A": "standard",
+      "B": "expanded",
+      "C": "fixed"
+    },
+    "h10": {
+      "A": "fixed",
+      "B": "standard",
+      "C": "expanded"
+    },
+    "h11": {
+      "A": "standard",
+      "B": "expanded",
+      "C": "fixed"
+    },
+    "h12": {
+      "A": "fixed",
+      "B": "expanded",
+      "C": "standard"
+    },
+    "h13": {
+      "A": "standard",
+      "B": "fixed",
+      "C": "expanded"
+    },
+    "h14": {
+      "A": "standard",
+      "B": "fixed",
+      "C": "expanded"
+    },
+    "h15": {
+      "A": "fixed",
+      "B": "standard",
+      "C": "expanded"
+    },
+    "h16": {
+      "A": "standard",
+      "B": "expanded",
+      "C": "fixed"
+    },
+    "h17": {
+      "A": "expanded",
+      "B": "fixed",
+      "C": "standard"
+    },
+    "h18": {
+      "A": "expanded",
+      "B": "standard",
+      "C": "fixed"
+    },
+    "h19": {
+      "A": "standard",
+      "B": "expanded",
+      "C": "fixed"
+    },
+    "h20": {
+      "A": "fixed",
+      "B": "standard",
+      "C": "expanded"
+    },
+    "h21": {
+      "A": "expanded",
+      "B": "standard",
+      "C": "fixed"
+    },
+    "h22": {
+      "A": "expanded",
+      "B": "standard",
+      "C": "fixed"
+    },
+    "h23": {
+      "A": "expanded",
+      "B": "fixed",
+      "C": "standard"
+    },
+    "h24": {
+      "A": "fixed",
+      "B": "expanded",
+      "C": "standard"
+    },
+    "h25": {
+      "A": "standard",
+      "B": "expanded",
+      "C": "fixed"
+    },
+    "h26": {
+      "A": "expanded",
+      "B": "fixed",
+      "C": "standard"
+    },
+    "h27": {
+      "A": "expanded",
+      "B": "standard",
+      "C": "fixed"
+    },
+    "h28": {
+      "A": "expanded",
+      "B": "fixed",
+      "C": "standard"
+    },
+    "h29": {
+      "A": "expanded",
+      "B": "fixed",
+      "C": "standard"
+    },
+    "h30": {
+      "A": "fixed",
+      "B": "expanded",
+      "C": "standard"
+    }
+  }
+}

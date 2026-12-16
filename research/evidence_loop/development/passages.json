@@ -1,0 +1,201 @@
+{
+  "ratings": "b33805c5250bcafcd71b685f67045644084f9439c6c324d815e0530d14865d2f",
+  "private": {
+    "packet-0.jsonl": "12da6940f8fe0d27d74390fbe1cb0ed6874f314bcf499a2075c65a40bd5965ef",
+    "ratings-0.tsv": "c1bc2c8cd068fefc15687be7805f0578b39b5d804efe9c77335c2a448e2d5ba7",
+    "packet-1.jsonl": "861dd9bc04fcc664c09d5cd6614659aa532e0d1497bacc8f2a4b5268de57f54f",
+    "ratings-1.tsv": "2adeab9dcdae89931883af9f29ffaeb247476e4d1202626d91081015886bdaae",
+    "map.json": "28e605d8fd4e4c0f222c5da9f7554dd61c13e19e6c5b15cf8f0bd98476d60692"
+  },
+  "stages": {
+    "window": {
+      "passages": 720,
+      "questions": 20,
+      "fit": {
+        "partial": 422,
+        "direct": 15,
+        "none": 283
+      },
+      "direct": [
+        "m01",
+        "m11",
+        "m13",
+        "m15"
+      ],
+      "useful": [
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05",
+        "m06",
+        "m07",
+        "m08",
+        "m09",
+        "m10",
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m17",
+        "m18",
+        "m19",
+        "m20"
+      ]
+    },
+    "selected": {
+      "passages": 67,
+      "questions": 19,
+      "fit": {
+        "direct": 8,
+        "partial": 58,
+        "none": 1
+      },
+      "direct": [
+        "m01",
+        "m11",
+        "m13",
+        "m15"
+      ],
+      "useful": [
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05",
+        "m06",
+        "m07",
+        "m08",
+        "m09",
+        "m10",
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m18",
+        "m19",
+        "m20"
+      ]
+    },
+    "proposed": {
+      "passages": 50,
+      "questions": 19,
+      "fit": {
+        "direct": 7,
+        "partial": 42,
+        "none": 1
+      },
+      "direct": [
+        "m01",
+        "m11",
+        "m13",
+        "m15"
+      ],
+      "useful": [
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05",
+        "m06",
+        "m07",
+        "m08",
+        "m09",
+        "m10",
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m18",
+        "m19",
+        "m20"
+      ]
+    },
+    "accepted": {
+      "passages": 31,
+      "questions": 17,
+      "fit": {
+        "direct": 5,
+        "partial": 25,
+        "none": 1
+      },
+      "direct": [
+        "m01",
+        "m13"
+      ],
+      "useful": [
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05",
+        "m06",
+        "m08",
+        "m09",
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m18",
+        "m20"
+      ]
+    },
+    "offered": {
+      "passages": 25,
+      "questions": 16,
+      "fit": {
+        "direct": 4,
+        "partial": 20,
+        "none": 1
+      },
+      "direct": [
+        "m01",
+        "m13"
+      ],
+      "useful": [
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05",
+        "m06",
+        "m08",
+        "m09",
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m18"
+      ]
+    },
+    "cited": {
+      "passages": 6,
+      "questions": 6,
+      "fit": {
+        "direct": 1,
+        "partial": 5
+      },
+      "direct": [
+        "m01"
+      ],
+      "useful": [
+        "m01",
+        "m02",
+        "m08",
+        "m15",
+        "m16",
+        "m18"
+      ]
+    }
+  }
+}

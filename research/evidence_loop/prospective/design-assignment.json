@@ -1,0 +1,96 @@
+{
+  "salt": "0b56e51152fce7b3f1bce115cfef37f9e40269525a96f8f8cef7db9174b1de89",
+  "sha256": "099e31f1f5a17b83068aab025a88d065a8f2d41d814aab49a82a828395b6da70",
+  "cases": {
+    "j01": {
+      "A": "offered",
+      "B": "empty",
+      "C": "controlled"
+    },
+    "j02": {
+      "A": "offered",
+      "B": "empty",
+      "C": "controlled"
+    },
+    "j03": {
+      "A": "empty",
+      "B": "controlled",
+      "C": "offered"
+    },
+    "j04": {
+      "A": "offered",
+      "B": "controlled",
+      "C": "empty"
+    },
+    "j05": {
+      "A": "controlled",
+      "B": "empty",
+      "C": "offered"
+    },
+    "j06": {
+      "A": "offered",
+      "B": "controlled",
+      "C": "empty"
+    },
+    "j07": {
+      "A": "offered",
+      "B": "empty",
+      "C": "controlled"
+    },
+    "j08": {
+      "A": "controlled",
+      "B": "offered",
+      "C": "empty"
+    },
+    "j09": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "j10": {
+      "A": "controlled",
+      "B": "empty",
+      "C": "offered"
+    },
+    "j11": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "j12": {
+      "A": "offered",
+      "B": "empty",
+      "C": "controlled"
+    },
+    "j13": {
+      "A": "controlled",
+      "B": "empty",
+      "C": "offered"
+    },
+    "j14": {
+      "A": "controlled",
+      "B": "offered",
+      "C": "empty"
+    },
+    "j15": {
+      "A": "controlled",
+      "B": "empty",
+      "C": "offered"
+    },
+    "j16": {
+      "A": "controlled",
+      "B": "offered",
+      "C": "empty"
+    },
+    "j17": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    },
+    "j18": {
+      "A": "empty",
+      "B": "offered",
+      "C": "controlled"
+    }
+  }
+}

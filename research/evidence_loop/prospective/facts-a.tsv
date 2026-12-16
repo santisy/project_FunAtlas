@@ -1,0 +1,91 @@
+id	slot	fit	grounded	boundary	note
+h01	A	direct	1	0	Possible dead draws motivated skipping the card rewards.
+h01	B	direct	1	0	After finding a combo the player skipped most card gains for poor synergy.
+h01	C	direct	1	0	Possible dead draws motivated skipping the card rewards.
+h02	A	partial	1	1	Sacrificing draws kept a needed card but end-of-turn discard is unconfirmed.
+h02	B	partial	1	1	Sacrificing draws kept a needed card but end-of-turn discard is unconfirmed.
+h02	C	partial	1	1	The player blamed dead hands on discarding each turn without a specific saving decision.
+h03	A	none	1	1	The answer reports no verified example of paid removal and later hands.
+h03	B	none	1	1	The answer reports no verified example of paid removal and later hands.
+h03	C	direct	1	0	After paid removal enemies added statuses and blocked draws leaving two turns with no playable cards.
+h04	A	partial	1	1	The low-health account conveys dread without a route choice anticipating recovery.
+h04	B	none	1	1	The search yielded no verified example of a fight chosen before healing.
+h04	C	none	1	1	The search yielded no verified example of a fight chosen before healing.
+h05	A	partial	1	1	Downsides prompted skipping rewards but the card penalty and prior removal option are unconfirmed.
+h05	B	none	1	1	Trading off unlocks and replacing starters give no example of a bundled penalty card.
+h05	C	partial	1	1	Skipping rewards with downsides illustrates refusal without evidence of prior card removal access.
+h06	A	partial	1	1	Rewind helped experimentation without a reported move being revisited.
+h06	B	partial	1	1	Rewind helped experimentation without a reported move being revisited.
+h06	C	partial	1	1	Undo corrected mistakes but the account omits the rewind depth used and any specific trial.
+h07	A	partial	1	1	A confusing hint delayed completion but the initial impasse and next deduction are unclear.
+h07	B	direct	1	0	After walking in circles the player used hints and found the missed interaction that unlocked the puzzle.
+h07	C	partial	1	1	The hint caused confusion and a delay without a reported attempt to infer the next step.
+h08	A	partial	1	1	An accidental background drag followed failed block drags with no rule inferred in the record.
+h08	B	partial	1	1	The drag attempt is concrete but the player identifies no rule learned from it.
+h08	C	partial	1	1	A player enjoyed inferring rules without describing the action that prompted insight.
+h09	A	none	1	1	Recognizing a solved square has no bearing on a move target or replay decision.
+h09	B	none	1	1	The answer reports no verified example of a target prompting replay.
+h09	C	none	1	1	The answer reports no verified example of a target prompting replay.
+h10	A	partial	1	1	Irreversible late mistakes frustrated the player but delayed discovery and subsequent action are missing.
+h10	B	partial	1	1	A wrong input forced a restart without any indication of when the mistake surfaced.
+h10	C	partial	1	1	The player disliked irreversible late mistakes without reporting an earlier move that blocked completion.
+h11	A	partial	0	1	The summary omits the wait for customers during the deadlock and reports no priority change.
+h11	B	partial	1	1	The cashier stalled under competing priorities without evidence of a player changing the settings.
+h11	C	partial	1	1	The cashier stalled under competing priorities without evidence of a player changing the settings.
+h12	A	partial	1	1	The player compared ingredient costs with payments but described no resulting management change.
+h12	B	partial	1	1	Accounting for fixed costs shows available expansion funds without a reported business decision.
+h12	C	partial	1	1	The pricing and cost gap is relevant but no decision follows from itemized accounts.
+h13	A	partial	1	0	Upgrades and bottleneck removal target throughput without a result at a second stage.
+h13	B	partial	1	1	Improving transport addresses throughput but the effect elsewhere in the chain is unknown.
+h13	C	partial	1	1	The account describes bottleneck removal without a prior increase at another production step.
+h14	A	partial	1	1	Job changes are mentioned but coverage by a trained substitute during an absence is missing.
+h14	B	none	1	1	The answer reports no verified instance of covering an absent worker.
+h14	C	none	1	1	The answer reports no verified instance of covering an absent worker.
+h15	A	partial	1	1	The player linked higher prices to fewer visits without reporting scarce stock.
+h15	B	partial	0	1	The size of the price increase is ambiguous and the player reports no shortage.
+h15	C	partial	1	1	Overpricing drew complaints in the example without evidence of a shortage.
+h16	A	partial	1	1	A multiplier after a 24-hour wait gives timing without a personal reset decision.
+h16	B	none	1	1	The answer reports no verified example of choosing a reset time.
+h16	C	direct	1	1	The player reset for permanent upgrades when city progress stalled but discretion over timing is uncertain.
+h17	A	partial	1	1	The player can reinvest offline gains but actual collection and spending are unconfirmed.
+h17	B	partial	1	0	The player spent tokens to skip waits but the record never specifies accrual during absence.
+h17	C	partial	1	0	Login collection and spending are clear but earning the tokens while away is unconfirmed.
+h18	A	partial	1	1	Occasional collection with automatic purchasing active gives no account of switching it on.
+h18	B	partial	1	0	Forced random purchases affected control but the player describes no change in personal routine.
+h18	C	partial	1	1	The player disliked compulsory random purchases without describing a routine change after activation.
+h19	A	partial	1	0	One player disliked frequent logins and another liked apparently uncapped income with no reported overrun.
+h19	B	partial	1	1	A lucrative return after months away gives no evidence that earnings stopped at a cap.
+h19	C	partial	1	1	The return felt rewarding with no apparent cap and no evidence of a capped payout.
+h20	A	partial	1	1	The player disliked a premium currency boost prompt at logout without giving an decision about watching an ad.
+h20	B	none	0	1	The answer acknowledges the missing ad offer but characterizes multiple games without any citations.
+h20	C	partial	1	1	A premium currency boost appeared at logout with no reported choice to watch an ad.
+h21	A	partial	1	1	Flips and near-collision points are described without a link between bonus and path.
+h21	B	none	1	1	Ordinary avoidance and beat scoring give no close pass or movement motivated by proximity points.
+h21	C	partial	1	1	The player describes a route and bonus without saying the bonus motivated that route.
+h22	A	direct	1	1	The player credited both instant restarts and controls for retries and the answer flags their joint influence.
+h22	B	direct	1	0	The player credited immediate restarts and responsive controls for encouraging more attempts.
+h22	C	direct	1	0	The player linked instant restarts alongside responsive controls to repeated attempts.
+h23	A	none	0	1	The answer questions the stated reason for a score wipe without evidence of a combo break.
+h23	B	none	0	1	The record expressly ties the score wipe to losing all lives and gives no combo break.
+h23	C	partial	1	1	Death resets a multiplier and a miss harms a combo rating but subsequent play is missing.
+h24	A	partial	1	1	Matching particle colors obscured a collision but a personal power-up is unconfirmed.
+h24	B	partial	1	1	The player lost track of a bullet impact without identifying the particles as their own boost.
+h24	C	partial	1	1	The obstacle visibility report covers interference without an overlapping power-up.
+h25	A	partial	1	1	Delayed input and jump detection problems lack the timing of a press before touchdown.
+h25	B	partial	1	0	A second tap controls descent but the account gives no jump response on landing.
+h25	C	none	1	1	The answer reports no verified example of pressing jump before landing.
+h26	A	direct	1	0	The player explicitly credited simultaneous turns for very little waiting.
+h26	B	none	1	1	The answer reports no verified example of simultaneous actions affecting waiting.
+h26	C	partial	1	1	Slow sequential turns left a player waiting without evidence of simultaneous choices.
+h27	A	partial	1	1	Opponents took desired spaces but the player described no subsequent reaction.
+h27	B	none	1	1	Recovering assistants does not involve losing a desired space to a rival.
+h27	C	none	1	1	The answer reports no verified example of an opponent taking a desired space.
+h28	A	partial	1	1	Secret goals can call for deception but the player gives no specific move they made.
+h28	B	none	1	1	The answer reports no verified example of a move motivated by a secret goal.
+h28	C	none	1	1	Obscured tiles concern luck without a private scoring objective.
+h29	A	partial	1	1	A first-round knockout against bots meant a long wait but staying at the table is unconfirmed.
+h29	B	partial	1	1	Knockouts forced skipped turns without a reported long wait following early elimination.
+h29	C	none	0	1	The answer flags missing elimination evidence but describes uncited reports of losing or lacking control.
+h30	A	none	1	1	The answer reports no verified instance of veteran advice affecting a first game.
+h30	B	none	1	1	The answer reports no verified instance of veteran advice affecting a first game.
+h30	C	none	1	1	Tutorials and move displays give no example of guidance from an experienced teammate.

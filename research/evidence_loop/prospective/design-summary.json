@@ -1,0 +1,204 @@
+{
+  "primary": {
+    "denominator": 18,
+    "counts": {
+      "offered": {
+        "legal": 7,
+        "single": 18,
+        "decision": 12,
+        "metric": 18,
+        "passed": 5,
+        "wilson_95": [
+          0.124998,
+          0.508727
+        ]
+      },
+      "empty": {
+        "legal": 10,
+        "single": 17,
+        "decision": 10,
+        "metric": 18,
+        "passed": 6,
+        "wilson_95": [
+          0.162788,
+          0.562505
+        ]
+      },
+      "controlled": {
+        "legal": 9,
+        "single": 16,
+        "decision": 7,
+        "metric": 14,
+        "passed": 6,
+        "wilson_95": [
+          0.162788,
+          0.562505
+        ]
+      }
+    },
+    "paired": {
+      "empty_vs_offered": {
+        "gains": [
+          "j04",
+          "j13",
+          "j14",
+          "j15"
+        ],
+        "losses": [
+          "j05",
+          "j09",
+          "j12"
+        ],
+        "both": 2,
+        "neither": 9,
+        "net": 1,
+        "difference_pp": 5.56,
+        "p_exact_two_sided": 1
+      },
+      "controlled_vs_offered": {
+        "gains": [
+          "j01",
+          "j02",
+          "j11",
+          "j15"
+        ],
+        "losses": [
+          "j05",
+          "j06",
+          "j09"
+        ],
+        "both": 2,
+        "neither": 9,
+        "net": 1,
+        "difference_pp": 5.56,
+        "p_exact_two_sided": 1
+      },
+      "controlled_vs_empty": {
+        "gains": [
+          "j01",
+          "j02",
+          "j11",
+          "j12"
+        ],
+        "losses": [
+          "j04",
+          "j06",
+          "j13",
+          "j14"
+        ],
+        "both": 2,
+        "neither": 8,
+        "net": 0,
+        "difference_pp": 0.0,
+        "p_exact_two_sided": 1
+      }
+    }
+  },
+  "ratings_a": "3ecf497cc70ca12d0cb78162098ab28cf4d299eb9026e3c9db82bcb0812870f1",
+  "secondary": {
+    "denominator": 18,
+    "counts": {
+      "offered": {
+        "legal": 7,
+        "single": 18,
+        "decision": 11,
+        "metric": 18,
+        "passed": 5,
+        "wilson_95": [
+          0.124998,
+          0.508727
+        ]
+      },
+      "empty": {
+        "legal": 8,
+        "single": 16,
+        "decision": 11,
+        "metric": 18,
+        "passed": 7,
+        "wilson_95": [
+          0.203052,
+          0.61381
+        ]
+      },
+      "controlled": {
+        "legal": 9,
+        "single": 15,
+        "decision": 7,
+        "metric": 14,
+        "passed": 6,
+        "wilson_95": [
+          0.162788,
+          0.562505
+        ]
+      }
+    },
+    "paired": {
+      "empty_vs_offered": {
+        "gains": [
+          "j04",
+          "j13",
+          "j14",
+          "j15"
+        ],
+        "losses": [
+          "j05",
+          "j12"
+        ],
+        "both": 3,
+        "neither": 9,
+        "net": 2,
+        "difference_pp": 11.11,
+        "p_exact_two_sided": 0.6875
+      },
+      "controlled_vs_offered": {
+        "gains": [
+          "j01",
+          "j02",
+          "j11",
+          "j15"
+        ],
+        "losses": [
+          "j05",
+          "j06",
+          "j09"
+        ],
+        "both": 2,
+        "neither": 9,
+        "net": 1,
+        "difference_pp": 5.56,
+        "p_exact_two_sided": 1
+      },
+      "controlled_vs_empty": {
+        "gains": [
+          "j01",
+          "j02",
+          "j11",
+          "j12"
+        ],
+        "losses": [
+          "j04",
+          "j06",
+          "j09",
+          "j13",
+          "j14"
+        ],
+        "both": 2,
+        "neither": 7,
+        "net": -1,
+        "difference_pp": -5.56,
+        "p_exact_two_sided": 1
+      }
+    }
+  },
+  "ratings_b": "8c5a57a239be6dfe5890d9e6d2e40ca5c02d9421f48fe15c5f59742376839360",
+  "agreement": {
+    "total": 54,
+    "equal": {
+      "legal": 52,
+      "single": 52,
+      "decision": 52,
+      "metric": 54,
+      "passed": 53
+    }
+  }
+}
