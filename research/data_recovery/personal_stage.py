@@ -21,6 +21,7 @@ from . import (
     personal_audit,
     personal_trial,
     public_audit,
+    response_review,
     supplement,
 )
 from .cards import Card
@@ -203,7 +204,8 @@ def projection(wave, entries, lines, approvals):
         baseline=PARENT,
         stage=stage_name(wave),
         workflow=file_hash(Path(__file__)),
-        audit=file_hash(personal_trial.paths(wave)[-1]),
+        initial=file_hash(personal_trial.paths(wave)[-1]),
+        audit=file_hash(response_review.paths(wave)[-1]),
         index=digest(link_audit.encode(issued)),
         published=len(issued),
         games=len({r.observation.app for r in entries}),
@@ -215,7 +217,7 @@ def projection(wave, entries, lines, approvals):
 def public(wave):
     """Recheck paired grades and every phrase without access to any private source bodies."""
     folder = supplement.DEST / stage_name(wave)
-    _, approvals = personal_audit.verified(wave)
+    _, approvals = response_review.public(wave)
     meta = index_report.read_json(folder / "manifest.json")
     rows = public_audit.table(folder / "reviews.tsv", meta["files"]["reviews.tsv"], HEAD, "key")
     data = folder / "observations.jsonl"
@@ -271,8 +273,13 @@ def links(stage, pack):
 
 
 def publish(wave, *, write=False, workers=8):
-    selected = personal_audit.run(wave, workers=workers)
-    _, approvals = personal_audit.verified(wave)
+    _, _, table, draw, *_ = personal_trial.paths(wave)
+    check(table.is_file() and draw.is_file(), "Freeze blind packets before publication")
+    initial = personal_audit.run(wave, workers=workers)
+    response_review.run(wave, write=write)
+    _, approvals = response_review.public(wave)
+    check(approvals.keys() <= initial.keys(), "Cannot promote a failed action")
+    selected = {k: initial[k] for k in approvals}
     sources = {uid: inventory.resolve(ref) for uid, (ref, _) in selected.items()}
     verify_sources(list(sources.values()))
     entries = []

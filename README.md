@@ -10,7 +10,7 @@
 In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
 
 <!-- v05-headline -->
-[**Data at a glance**](#whats-in-the-data) · 7,300 games · 838,910 distinct Steam review texts collected · 20,099 searchable records in v0.5
+[**Data at a glance**](#whats-in-the-data) · 7,300 games · 838,910 distinct Steam review texts collected · 20,114 searchable records in v0.5
 
 [![Steam processing from 929,738 rows to 838,910 distinct reviews. The first wave examined 44,594 passages and published 2,502 review notes.](docs/v05/review-pipeline.svg)](docs/v05/overview.md#how-much-did-the-new-review-process-keep)
 
@@ -47,15 +47,17 @@ Each comparison uses two isolated Codex sessions with matching prompts, artwork,
 ## What's in the data
 
 <!-- v05-data -->
-The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **16,350 Steam review notes** from 4,571 games, 2,346 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both of its updates, **489 games gained a first review note** and 1,401 gained a previously unseen review topic.
+The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **16,365 Steam review notes** from 4,573 games, 2,346 dated changes, 205 discussion posts, 481 Wikipedia rule summaries and 717 store leads. Compared with v0.4 and both of its updates, **491 games gained a first review note** and 1,407 gained a previously unseen review topic.
 
 [![Player reviews and developer announcements from selected passages through model checks and independent review to the published index](docs/v05/publication.svg)](docs/v05/overview.md#from-collection-to-searchable-records)
 
-![Steam review coverage across six groups. Of 7,300 games, 2,729 have zero notes, 1,838 have one, 2,375 have two to nine and 358 have ten or more.](docs/v05/review-coverage.svg)
+![Steam review coverage across six groups. Of 7,300 games, 2,727 have zero notes, 1,834 have one, 2,381 have two to nine and 358 have ten or more.](docs/v05/review-coverage.svg)
 
-**Why keep so few notes?** Many reviews never enter the reading sample. The system checks one passage at a time for a concrete interaction and verifies who did what, under which conditions. Of 2,502 new review notes, 1,788 were outside the individually reviewed sample. Their batches passed a blind audit. A player account can motivate a test. It cannot establish how most players react.
+**What did the player do?** A [separate analysis](docs/v05/data/personal-actions.md) linked a game situation to the author's own decision in **15 of 8,358** selected first-person passages. Each accepted account counts as one review note. See [four different responses to getting stuck](docs/v05/data/response-review.md).
 
-2,165 titles had at least 100 review texts in the capture for this edition. Of these, 718 have at most one indexed review note, including 273 with none. [See the distribution](docs/v05/overview.md#how-uneven-is-coverage) or [look up a game](docs/v05/games.csv).
+**Why keep so few notes?** Many reviews never enter the reading sample. The system checks one passage at a time for a concrete interaction and verifies who did what, under which conditions. Of 2,517 new review notes, 1,788 were outside the individually reviewed sample. Their batches passed a blind audit. A player account can motivate a test. It cannot establish how most players react.
+
+2,165 titles had at least 100 review texts in the capture for this edition. Of these, 714 have at most one indexed review note, including 273 with none. [See the distribution](docs/v05/overview.md#how-uneven-is-coverage) or [look up a game](docs/v05/games.csv).
 
 [Review and announcement pipeline](docs/v05/overview.md#from-collection-to-searchable-records) · [What players did](docs/v05/data/interaction-index.md) · [Evidence policy](docs/v05/data-methods.md) · [Review losses](docs/v05/data/review-loss.md) · [Screening cost and recall](docs/v05/data/production-cost.md) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
 <!-- /v05-data -->

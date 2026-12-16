@@ -1,5 +1,7 @@
 # What do the interaction highlights show?
 
+The installed edition contains **560 highlighted notes**. Of these, 15 across 15 games come from a [separate reading of first-person passages](personal-actions.md). Those writers describe an action they took. The rest of this page measures how often we could identify two related phrases in notes already published. The two procedures have different denominators.
+
 **545 of 1,443 review notes have paired highlights. They cover
 478 of 1,065 games in the study.** Of these links, 491 describe a
 reported game effect, 54 capture a feeling or evaluation and **0 describe
@@ -70,7 +72,7 @@ collection, writing the original notes and the separate AI audits.
 
 ## Reproduce this release
 
-The pinned [review edition](../../../eval/v05/editions/coverage.json)
+The pinned [review edition](../../../eval/v05/editions/coverage-responses.json)
 and `recheck` news edition share the
 [packaged snapshot](../../../src/funatlas/data/v05/manifest.json).
 Run `python -m research.data_recovery.link_report --check` from the checkout
@@ -79,4 +81,4 @@ the [pinned index](../../../src/funatlas/data/v05_links/links.json) offline.
 Use `--write` to regenerate this page. Public files omit the raw passages,
 reader explanations and individual billing records.
 
-Index SHA-256 `d99b72214de5d216277c8ee24ca635c570cc61b34a6eac1f0227f25727682f0a`.
+Index SHA-256 `597155345c28b3226d0e4402fee80b467f3b4121c6a1a85adb4137e7298d05b8`.

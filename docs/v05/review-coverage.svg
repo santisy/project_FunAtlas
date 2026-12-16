@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" role="img" aria-labelledby="title description">
 <title id="title">Steam review coverage in FunAtlas v0.5</title>
-<desc id="description">545,678 distinct review texts across 7,300 listed games. 16,350 notes cover 4,571 games, including 489 with their first review note in this release. 2,729 games have none. See the accompanying table for all six groups.</desc>
+<desc id="description">545,678 distinct review texts across 7,300 listed games. 16,365 notes cover 4,573 games, including 491 with their first review note in this release. 2,727 games have none. See the accompanying table for all six groups.</desc>
 <rect width="960" height="590" rx="18" fill="#f7f7f0"/>
 <path d="M18 0H942Q960 0 960 18V180H0V18Q0 0 18 0Z" fill="#10373a"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#10373a">
@@ -8,9 +8,9 @@
 <text x="925" y="39" text-anchor="end" font-size="18" font-weight="400" fill="#b9e4d9">FunAtlas v0.5   /   2026-12-15 UTC</text>
 <text x="155" y="112" text-anchor="middle" font-size="49" font-weight="700" fill="#ffffff">545,678</text>
 <text x="155" y="146" text-anchor="middle" font-size="20" font-weight="400" fill="#b9e4d9">Distinct texts collected</text>
-<text x="472" y="112" text-anchor="middle" font-size="49" font-weight="700" fill="#ffffff">16,350</text>
+<text x="472" y="112" text-anchor="middle" font-size="49" font-weight="700" fill="#ffffff">16,365</text>
 <text x="472" y="146" text-anchor="middle" font-size="20" font-weight="400" fill="#b9e4d9">Indexed review notes</text>
-<text x="791" y="112" text-anchor="middle" font-size="49" font-weight="700" fill="#ffffff">4,571</text>
+<text x="791" y="112" text-anchor="middle" font-size="49" font-weight="700" fill="#ffffff">4,573</text>
 <text x="791" y="146" text-anchor="middle" font-size="20" font-weight="400" fill="#b9e4d9">Games with notes / 7,300</text>
 <rect x="310.00" y="74" width="1.00" height="76" fill="#477574"/>
 <rect x="630.00" y="74" width="1.00" height="76" fill="#477574"/>
@@ -29,31 +29,31 @@
 <text x="925" y="251" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">735 / 1,244</text>
 <text x="34" y="287" text-anchor="start" font-size="19" font-weight="400" fill="#10373a">Puzzles</text>
 <text x="333" y="287" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">127,878</text>
-<text x="457" y="287" text-anchor="end" font-size="19" font-weight="700" fill="#10373a">2,372</text>
-<text x="573" y="287" text-anchor="end" font-size="19" font-weight="400" fill="#266861">+619</text>
+<text x="457" y="287" text-anchor="end" font-size="19" font-weight="700" fill="#10373a">2,379</text>
+<text x="573" y="287" text-anchor="end" font-size="19" font-weight="400" fill="#266861">+626</text>
 <rect x="613.00" y="273" width="157.00" height="12" fill="#ccd8d6"/>
-<rect x="613.00" y="273" width="124.06" height="12" fill="#3f827d"/>
-<text x="925" y="287" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">983 / 1,244</text>
+<rect x="613.00" y="273" width="124.31" height="12" fill="#3f827d"/>
+<text x="925" y="287" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">985 / 1,244</text>
 <rect x="22.00" y="299" width="916.00" height="34" fill="#e8eee9"/>
 <text x="34" y="323" text-anchor="start" font-size="19" font-weight="400" fill="#10373a">Management</text>
 <text x="333" y="323" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">96,838</text>
-<text x="457" y="323" text-anchor="end" font-size="19" font-weight="700" fill="#10373a">1,927</text>
-<text x="573" y="323" text-anchor="end" font-size="19" font-weight="400" fill="#266861">+494</text>
+<text x="457" y="323" text-anchor="end" font-size="19" font-weight="700" fill="#10373a">1,931</text>
+<text x="573" y="323" text-anchor="end" font-size="19" font-weight="400" fill="#266861">+498</text>
 <rect x="613.00" y="309" width="157.00" height="12" fill="#ccd8d6"/>
 <rect x="613.00" y="309" width="95.29" height="12" fill="#3f827d"/>
 <text x="925" y="323" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">755 / 1,244</text>
 <text x="34" y="359" text-anchor="start" font-size="19" font-weight="400" fill="#10373a">Idle</text>
 <text x="333" y="359" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">106,375</text>
-<text x="457" y="359" text-anchor="end" font-size="19" font-weight="700" fill="#10373a">2,218</text>
-<text x="573" y="359" text-anchor="end" font-size="19" font-weight="400" fill="#266861">+657</text>
+<text x="457" y="359" text-anchor="end" font-size="19" font-weight="700" fill="#10373a">2,220</text>
+<text x="573" y="359" text-anchor="end" font-size="19" font-weight="400" fill="#266861">+659</text>
 <rect x="613.00" y="345" width="157.00" height="12" fill="#ccd8d6"/>
 <rect x="613.00" y="345" width="115.73" height="12" fill="#3f827d"/>
 <text x="925" y="359" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">917 / 1,244</text>
 <rect x="22.00" y="371" width="916.00" height="34" fill="#e8eee9"/>
 <text x="34" y="395" text-anchor="start" font-size="19" font-weight="400" fill="#10373a">Arcade</text>
 <text x="333" y="395" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">68,614</text>
-<text x="457" y="395" text-anchor="end" font-size="19" font-weight="700" fill="#10373a">1,670</text>
-<text x="573" y="395" text-anchor="end" font-size="19" font-weight="400" fill="#266861">+262</text>
+<text x="457" y="395" text-anchor="end" font-size="19" font-weight="700" fill="#10373a">1,672</text>
+<text x="573" y="395" text-anchor="end" font-size="19" font-weight="400" fill="#266861">+264</text>
 <rect x="613.00" y="381" width="157.00" height="12" fill="#ccd8d6"/>
 <rect x="613.00" y="381" width="92.00" height="12" fill="#3f827d"/>
 <text x="925" y="395" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">729 / 1,244</text>
@@ -65,16 +65,16 @@
 <rect x="613.00" y="417" width="65.71" height="12" fill="#3f827d"/>
 <text x="925" y="431" text-anchor="end" font-size="19" font-weight="400" fill="#10373a">452 / 1,080</text>
 <text x="34" y="473" text-anchor="start" font-size="21" font-weight="700" fill="#10373a">Review notes per game</text>
-<text x="925" y="473" text-anchor="end" font-size="17" font-weight="400" fill="#10373a">+2,502 notes vs. v0.4 with both updates</text>
-<rect x="34.00" y="489" width="333.46" height="19" fill="#97a3a7"/>
+<text x="925" y="473" text-anchor="end" font-size="17" font-weight="400" fill="#10373a">+2,517 notes vs. v0.4 with both updates</text>
+<rect x="34.00" y="489" width="333.22" height="19" fill="#97a3a7"/>
 <rect x="34.00" y="530" width="14.00" height="14" fill="#97a3a7"/>
-<text x="57" y="543" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">2,729 with none</text>
-<rect x="367.46" y="489" width="224.59" height="19" fill="#f9b065"/>
+<text x="57" y="543" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">2,727 with none</text>
+<rect x="367.22" y="489" width="224.10" height="19" fill="#f9b065"/>
 <rect x="258.00" y="530" width="14.00" height="14" fill="#f9b065"/>
-<text x="281" y="543" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">1,838 with one</text>
-<rect x="592.05" y="489" width="290.21" height="19" fill="#3f827d"/>
+<text x="281" y="543" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">1,834 with one</text>
+<rect x="591.32" y="489" width="290.94" height="19" fill="#3f827d"/>
 <rect x="482.00" y="530" width="14.00" height="14" fill="#3f827d"/>
-<text x="505" y="543" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">2,375 with 2–9</text>
+<text x="505" y="543" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">2,381 with 2–9</text>
 <rect x="882.26" y="489" width="43.74" height="19" fill="#10373a"/>
 <rect x="706.00" y="530" width="14.00" height="14" fill="#10373a"/>
 <text x="729" y="543" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">358 with 10+</text>

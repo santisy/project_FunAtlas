@@ -102,9 +102,9 @@ def svg(cost, groups):
         '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="446" viewBox="0 0 960 446" role="img" aria-labelledby="title desc">',
         '<title id="title">First-person gameplay accounts in Steam reviews</title>',
         f'<desc id="desc">Flash read {cost["drafts"]:,} passages and checked {cost["checks"]:,} drafts. '
-        f"Of {approved['graded']:,} model approvals, both AI readers found {approved['core']:,} supported and useful. "
-        f"Both readers fully endorsed {approved['both']:,}, "
+        f"Of {approved['graded']:,} model approvals, both AI readers fully endorsed {approved['both']:,}, "
         f"one endorsed {approved['split']:,} and neither endorsed {approved['neither']:,}. "
+        f"Both found {approved['core']:,} supported and useful. "
         f"Of {held['graded']:,} graded controls, both endorsed {held['both']:,}, one endorsed {held['split']:,} "
         f"and neither endorsed {held['neither']:,}. All controls stayed out.</desc>",
         '<rect width="960" height="446" rx="20" fill="#f7f7f0"/>',
@@ -177,7 +177,7 @@ def svg(cost, groups):
     text(
         32,
         427,
-        "Both readers must agree on support, usefulness and all fields. Controls stay out.",
+        "These are candidates. A separate check distinguishes decisions from milestones.",
         18,
     )
     return "\n".join([*parts, "</g>", "</svg>", ""])
@@ -247,9 +247,10 @@ def render(waves):
 
 **Two AI readers fully endorsed {yes["both"]:,} of {yes["graded"]:,} model approvals**
 from {selected:,} first-person review passages ({yes["both"] / selected:.2%} of passages).
-Each account connects a specific game situation to an action the writer
-reported taking. A possible move, a recommendation or an automatic game
-effect alone fails that test.
+Both readers found {yes["core"]:,} supported and useful. Of those, {yes["core"] - yes["both"]:,}
+still lacked agreement on the fields. Even an accurate account of progress
+can leave the player's decision unclear. These are **candidates** for a
+[separate check of gameplay responses](response-review.md).
 
 ![Model checks and paired AI endorsements of first-person gameplay accounts](personal-actions.svg)
 

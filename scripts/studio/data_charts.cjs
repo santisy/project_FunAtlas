@@ -4,7 +4,7 @@ const { pathToFileURL } = require("node:url");
 const path = require("node:path");
 const { chromium } = require("playwright");
 
-const charts = ["review-pipeline", "review-coverage", "review-depth", "publication"];
+const charts = ["review-pipeline", "review-coverage", "review-depth", "publication", "data/personal-actions"];
 
 async function check() {
   const browser = await chromium.launch({ args: ["--disable-gpu", "--disable-webgl"] });

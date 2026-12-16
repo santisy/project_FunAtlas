@@ -151,6 +151,23 @@ def test_clean_stdio_snapshot_search_and_inspection(
             assert inspection["highlights"][key] == hints[key].model_dump(mode="json")
             assert set(inspection["highlights"]) <= set(request["keys"])
 
+            # Reproduce the public puzzle walkthrough without access to raw reviews.
+            for app, example, phrase in (
+                (2621420, "g2621420-r5c3cf07b72c67e-1aa687443c", "guide"),
+                (3194840, "g3194840-r2c12f7b5b1e352-1b25765bf9", "friend"),
+            ):
+                page = await call(
+                    client, "find_examples", filters={"app": app, "channel": "review", "limit": 8}
+                )
+                assert example in page["inspect_evidence"]["keys"]
+                item = await call(
+                    client, "inspect_evidence", edition=status["edition"], keys=[example]
+                )
+                link = item["highlights"][example]
+                assert item["snapshot_checks"][example] == "paired"
+                assert link["type"] == "behavior" and phrase in link["result"]
+                assert link["cue"] in link["statement"] and link["result"] in link["statement"]
+
     asyncio.run(check())
 
 

@@ -2,9 +2,10 @@
 
 **Two AI readers fully endorsed 80 of 219 model approvals**
 from 8,358 first-person review passages (0.96% of passages).
-Each account connects a specific game situation to an action the writer
-reported taking. A possible move, a recommendation or an automatic game
-effect alone fails that test.
+Both readers found 151 supported and useful. Of those, 71
+still lacked agreement on the fields. Even an accurate account of progress
+can leave the player's decision unclear. These are **candidates** for a
+[separate check of gameplay responses](response-review.md).
 
 ![Model checks and paired AI endorsements of first-person gameplay accounts](personal-actions.svg)
 

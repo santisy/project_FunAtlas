@@ -124,6 +124,13 @@ The [interaction study](data/interaction-index.md) gives the actual counts,
 rejections, costs and blind audit results. Its denominator covers the
 examined stages only.
 
+Try the [puzzle examples](data/response-review.md) to see an external guide,
+help from a friend, a break and a decision to stop playing. For these
+individual accounts, two additional readers checked whether the player
+responded to a specific game situation. They excluded milestone reports
+and software failures. The examples were selected to illustrate different
+behaviors. They cannot tell a maker which behavior is most common.
+
 ## Rebuild and verify
 
 The [overview](overview.md#verify-the-numbers) gives the exact command

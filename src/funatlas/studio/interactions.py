@@ -20,7 +20,7 @@ from .updates import HISTORY_START, Window, _check_row
 BUNDLE = PACKAGE / "data/v05_links"
 FILENAME = "links.json"
 # Set only after reviewing a complete projection in a separate staging folder.
-BUNDLE_SHA256: str | None = "d99b72214de5d216277c8ee24ca635c570cc61b34a6eac1f0227f25727682f0a"
+BUNDLE_SHA256: str | None = "597155345c28b3226d0e4402fee80b467f3b4121c6a1a85adb4137e7298d05b8"
 MAX_BYTES = 24 << 20
 Kind = Literal["system", "behavior", "feeling"]
 Bounds = tuple[int, int]

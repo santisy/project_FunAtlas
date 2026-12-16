@@ -144,7 +144,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 301990,School Bus Fun,management,59,0,0,0,0,0,0,0,0,0
 302180,Voyage: Journey to the Moon,puzzle,107,2,0,1,3,2,1,0,0,6
 303800,The Witcher Adventure Game,tabletop,171,0,0,0,0,0,0,0,0,0
-303840,Point Perfect,arcade,121,2,0,0,2,2,0,0,0,0
+303840,Point Perfect,arcade,121,2,1,0,3,3,1,0,0,0
 304580,CITYCONOMY: Service for your City,management,106,0,0,0,0,0,0,0,0,0
 304730,Train Fever,management,199,0,1,0,1,1,1,0,0,1
 305760,Redirection,puzzle,102,0,0,1,1,1,1,0,0,0
@@ -1414,7 +1414,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 1295860,Rip Them Off,management,6,3,0,0,3,2,0,0,0,0
 1296880,Sausage Hunter,puzzle,58,0,1,0,1,1,1,0,0,0
 1297200,Fantasy Lands,tabletop,13,0,0,0,0,0,0,0,0,0
-1297210,Tandis,puzzle,147,2,1,0,3,3,1,0,0,0
+1297210,Tandis,puzzle,147,2,2,0,4,4,2,0,0,0
 1298310,Rhythm Race,arcade,12,0,0,0,0,0,0,0,0,0
 1298480,Kardboard Kings: Card Shop Simulator,management,164,1,0,0,1,1,0,0,0,0
 1298820,Ad Agency Tycoon,management,22,0,1,0,1,1,1,0,0,0
@@ -1749,7 +1749,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 1506810,Poop,idle,122,0,0,0,0,0,0,0,0,0
 1507180,Math Hero - Minimalist Puzzle,puzzle,16,1,0,0,1,1,0,0,0,0
 1507640,Mage Hunters,tabletop,11,1,0,0,1,1,0,0,0,0
-1507780,Space Warlord Organ Trading Simulator,arcade,109,1,0,0,1,1,0,0,0,0
+1507780,Space Warlord Organ Trading Simulator,arcade,109,1,1,0,2,2,1,0,0,0
 1508270,Doctor Who: The Lonely Assassins,puzzle,199,0,1,0,1,1,1,0,0,0
 1508430,Kemono Mahjong,tabletop,111,2,0,0,2,2,0,2,0,0
 1509960,PICO PARK,puzzle,574,6,0,0,6,5,0,0,0,1
@@ -1902,7 +1902,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 1593950,Don't Touch this Button!,puzzle,102,2,0,0,2,2,0,0,0,0
 1595020,Otteretto,puzzle,28,0,0,0,0,0,0,1,0,0
 1596370,Beat Souls,arcade,46,0,0,0,0,0,0,0,0,0
-1596730,Dynopunk,management,200,1,0,0,1,1,0,0,0,0
+1596730,Dynopunk,management,200,1,1,0,2,1,0,0,0,0
 1596750,Buddy and Lucky Solitaire,tabletop,104,0,0,0,0,0,0,1,0,0
 1596950,Frog Fighters,arcade,100,0,0,0,0,0,0,0,0,0
 1597270,Crime Reaper,puzzle,39,2,0,0,2,2,0,0,0,0
@@ -2753,7 +2753,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 2166480,Supermarket Duck Dash,management,8,0,0,0,0,0,0,0,0,0
 2166920,Captain Contraption's Chocolate Factory,puzzle,27,0,0,0,0,0,0,2,0,0
 2167760,Shong,tabletop,8,0,0,0,0,0,0,0,0,0
-2167960,Buy a Croquette!,puzzle,171,2,0,0,2,2,0,0,0,0
+2167960,Buy a Croquette!,puzzle,171,2,1,0,3,2,0,0,0,0
 2168080,Abyss Manager Idle,idle,169,0,0,0,0,0,0,0,0,0
 2168240,Kizuna AI - Touch the Beat!,arcade,43,2,0,0,2,2,0,0,0,0
 2170100,Volley Pals,arcade,24,1,0,0,1,1,0,0,0,0
@@ -3427,7 +3427,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 2619650,Cauldron,idle,186,2,0,0,2,2,0,3,0,0
 2620220,Idle Mall Tycoon,idle,19,1,1,0,2,2,1,0,0,0
 2620530,Perfect Teams,deckbuilder,6,1,0,0,1,1,0,0,0,0
-2621420,The Elision Effect,puzzle,102,1,0,0,1,1,0,0,0,0
+2621420,The Elision Effect,puzzle,102,1,1,0,2,1,0,0,0,0
 2621850,SurviBall,arcade,12,1,0,0,1,1,0,0,0,0
 2622100,Footy Bash,arcade,16,2,0,0,2,2,0,1,0,0
 2622750,Nonograms,puzzle,63,1,0,1,2,2,1,0,0,0
@@ -3747,7 +3747,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 2848800,Pup Champs,puzzle,84,0,0,1,1,1,1,0,0,0
 2849680,Utopia Must Fall,arcade,126,1,0,1,2,2,1,0,0,0
 2849870,Snip It!,arcade,22,0,0,0,0,0,0,0,0,0
-2850380,Device Doctor Simulator 2024,management,58,1,0,0,1,1,0,0,0,0
+2850380,Device Doctor Simulator 2024,management,58,1,1,0,2,2,1,0,0,0
 2851020,Hannah’s Day,puzzle,49,1,0,0,1,1,0,0,0,0
 2851620,From Eva with Green,arcade,20,1,0,0,1,1,0,0,0,0
 2852980,Necroking,deckbuilder,291,18,0,1,19,7,0,1,0,0
@@ -4134,7 +4134,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 3092090,Incremental Dice,idle,50,1,0,1,2,2,1,0,0,0
 3092260,Sit-Back Attack,idle,79,1,1,0,2,2,1,0,0,0
 3093990,Fire Isle,deckbuilder,4,1,0,0,1,1,0,0,0,0
-3094150,Take Notes,puzzle,65,2,0,1,3,1,0,0,0,0
+3094150,Take Notes,puzzle,65,2,1,1,4,1,0,0,0,0
 3094550,Pan Beats,arcade,7,0,0,0,0,0,0,0,0,0
 3096460,"Flame, Forest & Flood",tabletop,19,1,0,0,1,1,0,0,0,0
 3097300,Creature Kitchen,management,198,0,0,0,0,0,0,1,0,0
@@ -4233,7 +4233,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 3147240,SuperNovem,deckbuilder,2,1,0,0,1,1,0,0,0,0
 3147430,Journey to Incrementalia,idle,108,2,0,0,2,2,0,2,0,0
 3148080,Summon The DUDES!,puzzle,23,0,0,0,0,0,0,0,0,0
-3148160,Dragon Song Tavern: Cozy & Adventurous,management,198,2,0,1,3,2,1,0,0,0
+3148160,Dragon Song Tavern: Cozy & Adventurous,management,198,2,1,1,4,3,2,0,0,0
 3149820,My Aquarium,idle,8,0,0,0,0,0,0,0,0,0
 3150440,Laundry Store Simulator,management,325,11,0,1,12,6,0,0,0,0
 3151250,The Losers Team,puzzle,102,0,0,0,0,0,0,1,0,0
@@ -4301,7 +4301,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 3192950,The Pane Puzzle,puzzle,21,1,0,0,1,1,0,0,0,0
 3194550,Bao Bao's™ Cozy Laundromat,idle,120,3,0,0,3,3,0,0,0,0
 3194800,ALFRED IS A BAD GUY,tabletop,12,0,0,0,0,0,0,0,0,0
-3194840,Spring Tales,puzzle,31,1,0,0,1,1,0,0,0,0
+3194840,Spring Tales,puzzle,31,1,1,0,2,2,1,0,0,0
 3194890,Birdfull,idle,65,0,0,2,2,2,2,0,0,0
 3195710,Geometry Shooter Pro,arcade,9,0,0,0,0,0,0,0,0,0
 3195920,Wasteland Kitchen,management,17,0,0,0,0,0,0,0,0,0
@@ -5027,7 +5027,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 3675770,Bean Meets Paw,management,66,1,0,1,2,2,1,0,0,0
 3677420,Tile Tales Builder,tabletop,2,0,0,0,0,0,0,0,0,0
 3678850,The Pearl Shop,management,38,0,0,0,0,0,0,0,0,0
-3678950,Idle Awakening: Mages Path,idle,108,0,0,1,1,1,1,2,0,0
+3678950,Idle Awakening: Mages Path,idle,108,0,1,1,2,2,2,2,0,0
 3678960,Cibus Odyssey,tabletop,1,0,0,0,0,0,0,0,0,0
 3679070,Unsealed Pact,deckbuilder,4,0,0,0,0,0,0,0,0,0
 3679500,Rise to King Ortler,tabletop,1,0,0,0,0,0,0,0,0,0
@@ -5043,7 +5043,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 3686480,Kernelbay,idle,50,4,0,0,4,2,0,1,0,0
 3686980,Yatzi 2,tabletop,6,0,0,0,0,0,0,0,0,0
 3687170,PonPonTown,idle,31,1,0,0,1,1,0,0,0,0
-3687600,Seeking The Guardian,puzzle,25,0,0,0,0,0,0,0,0,0
+3687600,Seeking The Guardian,puzzle,25,0,1,0,1,1,1,0,0,0
 3688130,Moldwasher,arcade,186,1,0,2,3,1,0,0,0,0
 3688790,Stocks,idle,28,0,0,0,0,0,0,0,0,0
 3688970,Woolly,idle,83,0,0,1,1,1,1,0,0,0
@@ -5200,7 +5200,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 3794610,Goblin Vyke: The Thief Tycoon,management,198,2,0,0,2,2,0,0,0,0
 3795370,Pintern,deckbuilder,0,0,0,0,0,0,0,0,0,0
 3795670,Mine Safety,arcade,21,1,0,0,1,1,0,0,0,0
-3795760,Burger Bots Inc.,management,102,0,1,1,2,2,2,0,0,0
+3795760,Burger Bots Inc.,management,102,0,2,1,3,3,3,0,0,0
 3795920,Ani Idle,idle,58,1,0,1,2,2,1,0,0,0
 3795960,Solitaire Battle,deckbuilder,24,0,0,0,0,0,0,0,2,0
 3796230,A Pinball Game That Makes You Mad,arcade,35,2,0,2,4,2,0,0,0,0
@@ -5546,7 +5546,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 4014830,ToyBoxers!,arcade,15,1,0,0,1,1,0,0,0,0
 4015080,Beat Shapes,idle,59,1,0,0,1,1,0,0,0,0
 4016940,Dystopia Girls : Countdown,deckbuilder,1,0,0,0,0,0,0,0,0,0
-4017520,Netoo,puzzle,63,0,0,0,0,0,0,0,0,0
+4017520,Netoo,puzzle,63,0,1,0,1,1,1,0,0,0
 4017820,The Angel's Devil Tail - One More Question 2,puzzle,102,1,0,0,1,1,0,0,0,0
 4018170,Village Merchant,management,30,0,0,0,0,0,0,0,0,0
 4018280,Star Dice,deckbuilder,6,0,0,0,0,0,0,0,0,0
@@ -6864,7 +6864,7 @@ app,title,genre,review_texts,previous_notes,added_paired,added_cohort,review_not
 5048870,Scopa Sweep,deckbuilder,18,2,0,0,2,2,0,1,0,0
 5050670,Rude Supermarket Simulator,management,1,0,0,0,0,0,0,0,0,0
 5050870,Dragon Decimator,idle,22,1,0,0,1,1,0,0,0,0
-5051080,We Steal From Old People: The Game,idle,98,1,0,1,2,2,1,0,0,0
+5051080,We Steal From Old People: The Game,idle,98,1,1,1,3,3,2,0,0,0
 5051710,Dead Bet,deckbuilder,7,0,0,0,0,0,0,0,0,0
 5053940,Amusement Factory,management,1,0,0,0,0,0,0,0,0,0
 5057800,When Chests Rain Tons of Loot,idle,154,2,1,0,3,2,0,0,0,0

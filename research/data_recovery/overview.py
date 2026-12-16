@@ -340,13 +340,18 @@ def render(data):
             f"{batch['total']:,} | {batch['control']:,} | {batch['candidate']:,} | "
             f"{batch['checked']:,} | {batch['released']:,} |"
         )
-    if any(batch["name"].startswith("personal-") for batch in stages):
+    actions = [batch for batch in stages if batch["name"].startswith("personal-")]
+    if actions:
         lines += [
             "",
             "The [personal action study](data/personal-actions.md) examines previously unused "
             "first-person passages. An action requires a specific situation and something the author "
             "actually did. Two readers must endorse the whole account and both phrases. "
-            "Each pair contributes one review note.",
+            "Two further readers check whether it describes a [response to gameplay](data/response-review.md). "
+            "Only the final subset counts toward the review index. Each pair contributes one note.",
+            "",
+            "[![First-person review passages through extraction and two independent AI checks]"
+            "(data/personal-actions.svg)](data/personal-actions.md)",
         ]
     if any(batch["name"].startswith("census-") for batch in stages):
         lines += [
@@ -421,7 +426,7 @@ def render(data):
         "",
         "With the web dependencies and Playwright Chromium installed, "
         "run `NODE_PATH=web/node_modules node scripts/studio/data_charts.cjs` "
-        "to check all four charts for clipped labels, text overlaps and network requests.",
+        "to check charts for clipped labels, text overlaps and network requests.",
         "",
         f"Combined dataset SHA-256 \x60{data['revision']}\x60.",
         "",
@@ -433,6 +438,16 @@ def readme(text, data):
     t, stats = data["total"], data["stats"]
     flow = pipeline_figure.measures()
     capture = flow["archive"]
+    actions = [p for p in data["phases"] if p["name"].startswith("personal-")]
+    action_text = ""
+    if actions:
+        action_text = (
+            f"**What did the player do?** A [separate analysis](docs/v05/data/personal-actions.md) "
+            f"linked a game situation to the author's own decision in "
+            f"**{sum(p['released'] for p in actions):,} of {sum(p['total'] for p in actions):,}** "
+            "selected first-person passages. Each accepted account counts as one review note. "
+            "See [four different responses to getting stuck](docs/v05/data/response-review.md).\n\n"
+        )
     first = (
         f"[**Data at a glance**](#whats-in-the-data) · {t['games']:,} games · "
         f"{capture['cumulative_captured']:,} distinct Steam review texts collected · {data['searchable']:,} searchable records in v0.5"
@@ -459,7 +474,8 @@ def readme(text, data):
         f"![Steam review coverage across six groups. Of {t['games']:,} games, {t['zero']:,} have zero notes, "
         f"{t['one']:,} have one, {t['two_to_nine']:,} have two to nine and {t['ten_plus']:,} have ten or more.](docs/v05/review-coverage.svg)",
         "",
-        f"**Why keep so few notes?** Many reviews never enter the reading sample. The system checks "
+        action_text
+        + f"**Why keep so few notes?** Many reviews never enter the reading sample. The system checks "
         f"one passage at a time for a concrete interaction and verifies who did what, under which conditions. "
         f"Of {t['added']:,} new review notes, {t['added'] - sum(p['checked'] for p in data['phases']):,} "
         f"were outside the individually reviewed sample. Their batches passed a blind audit. "

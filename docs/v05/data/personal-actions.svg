@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="446" viewBox="0 0 960 446" role="img" aria-labelledby="title desc">
 <title id="title">First-person gameplay accounts in Steam reviews</title>
-<desc id="desc">Flash read 8,358 passages and checked 574 drafts. Of 219 model approvals, both AI readers found 151 supported and useful. Both readers fully endorsed 80, one endorsed 23 and neither endorsed 116. Of 54 graded controls, both endorsed 2, one endorsed 2 and neither endorsed 50. All controls stayed out.</desc>
+<desc id="desc">Flash read 8,358 passages and checked 574 drafts. Of 219 model approvals, both AI readers fully endorsed 80, one endorsed 23 and neither endorsed 116. Both found 151 supported and useful. Of 54 graded controls, both endorsed 2, one endorsed 2 and neither endorsed 50. All controls stayed out.</desc>
 <rect width="960" height="446" rx="20" fill="#f7f7f0"/>
 <path d="M20 0H940Q960 0 960 20V163H0V20Q0 0 20 0Z" fill="#10373a"/>
 <g font-family="Arial, Helvetica, sans-serif">
@@ -52,6 +52,6 @@
 <text x="928" y="354" text-anchor="end" font-size="21" font-weight="700" fill="#10373a">50</text>
 <text x="928" y="377" text-anchor="end" font-size="16" font-weight="400" fill="#446465">92.6%</text>
 <path d="M32 396H928" stroke="#c7d6d0" stroke-width="2"/>
-<text x="32" y="427" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">Both readers must agree on support, usefulness and all fields. Controls stay out.</text>
+<text x="32" y="427" text-anchor="start" font-size="18" font-weight="400" fill="#10373a">These are candidates. A separate check distinguishes decisions from milestones.</text>
 </g>
 </svg>
