@@ -124,8 +124,8 @@ def pilot(live):
     def run(row):
         key = row["id"]
         data = read(RUN / "rules" / key / "context.json")
-        folder = LOCAL / "pilot" / key
-        result = writer(data, folder, "controlled", "table-dev", live)
+        folder = LOCAL / "revision" / key
+        result = writer(data, folder, "controlled", "table-revise", live)
         same(folder / "result.json", result, live)
         print(key, result["status"])
 

@@ -70,7 +70,7 @@ class Table(Record):
     first: Label
     second: Label
     rows: list[Row] = Field(max_length=3)
-    checks: list[Formula] = Field(max_length=6)
+    checks: list[Formula] = Field(max_length=14)
 
     def compute(self) -> dict[str, Any]:
         if self.first.casefold() == self.second.casefold():
