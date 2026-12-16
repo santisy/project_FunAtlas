@@ -21,6 +21,10 @@ The input column counts distinct review texts within a game, individual news ite
 
 ## How much did the new review process keep?
 
+![Steam collection and the first v0.5 processing wave](review-pipeline.svg)
+
+The [capture checkpoint](data/capture-progress.json) records collection separately from release. The first wave drew from the original 545,678 distinct reviews. Of 78,688 candidates, 9,402 were reserved for earlier studies and 24,692 stayed outside this draw. Flash received 44,594 passages. It abstained on 9,893 and returned 8,714 unusable drafts. The remaining 25,987 entered source checks. The first checks and second Decision score left 5,537 for another reading. Of 3,723 reaching the scope check, 2,568 passed. The final blind audits withheld 66, leaving 2,502 new observations. [Why we changed the second classifier](data/index-ablation.md) · [Where player actions were lost](data/player-actions.md)
+
 The [earlier study](data/review-loss.md) used 113,151 sampled passages and two updates. The new production batches examined **44,594 review passages**, including 1,334 diagnostic controls. 2,568 proposals survived the model checks. The release added **2,502** after the blind audits and duplicate checks. Some passages come from reviews sampled in the earlier study. Never add these two draw sizes to estimate unique coverage.
 
 | Review batch | Examined | Controls included | Passed model checks | Individually endorsed and kept | All kept |

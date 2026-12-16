@@ -15,6 +15,7 @@ from . import (
     breadth,
     edition,
     expansion,
+    pipeline_figure,
     public_edition,
     release_sample,
     single_audit,
@@ -269,6 +270,16 @@ def render(data):
         "",
         "## How much did the new review process keep?",
         "",
+        "![Steam collection and the first v0.5 processing wave](review-pipeline.svg)",
+        "",
+        "The [capture checkpoint](data/capture-progress.json) records collection separately from release. "
+        "The first wave drew from the original 545,678 distinct reviews. "
+        "Of 78,688 candidates, 9,402 were reserved for earlier studies and 24,692 stayed outside this draw. "
+        "Flash received 44,594 passages. It abstained on 9,893 and returned 8,714 unusable drafts. "
+        "The remaining 25,987 entered source checks. The first checks and second Decision score left 5,537 for another reading. "
+        "Of 3,723 reaching the scope check, 2,568 passed. The final blind audits withheld 66, leaving 2,502 new observations. "
+        "[Why we changed the second classifier](data/index-ablation.md) · [Where player actions were lost](data/player-actions.md)",
+        "",
         f"The [earlier study](data/review-loss.md) used 113,151 sampled passages and two updates. "
         f"The new production batches examined **{all_phases['total']:,} review passages**, "
         f"including {all_phases['control']:,} diagnostic controls. "
@@ -351,9 +362,19 @@ def render(data):
 
 def readme(text, data):
     t, stats = data["total"], data["stats"]
+    flow = pipeline_figure.measures()
+    capture = flow["archive"]
     first = (
         f"[**Data at a glance**](#whats-in-the-data) · {t['games']:,} games · "
-        f"{t['captured']:,} Steam review texts collected · {data['searchable']:,} searchable records in v0.5"
+        f"{capture['cumulative_captured']:,} distinct Steam review texts collected · {data['searchable']:,} searchable records in v0.5"
+        "\n\n"
+        f"[![Steam processing from {capture['cumulative_received']:,} rows to {capture['cumulative_captured']:,} distinct reviews. "
+        f"The first wave examined {flow['drawn']:,} passages and published {flow['released']:,} review notes.]"
+        "(docs/v05/review-pipeline.svg)](docs/v05/overview.md#how-much-did-the-new-review-process-keep)"
+        "\n\n"
+        f"**Collection checkpoint.** The [reconciled count](docs/v05/data/capture-progress.json) includes "
+        f"{capture['streams']:,} of 2,650 historical game and language pairs. The installed edition draws on "
+        f"{t['captured']:,} distinct reviews. [See the audit and the six game groups.](#whats-in-the-data)"
     )
     details = [
         f"The [optional v0.5 snapshot](docs/v05/snapshot.md) contains **{t['reviews']:,} Steam review notes** "
@@ -395,6 +416,7 @@ def main():
     data = overview()
     home = Path("README.md")
     for path, result in [
+        (pipeline_figure.CHART, pipeline_figure.svg(pipeline_figure.measures())),
         (ROOT / "review-coverage.svg", svg(data)),
         (ROOT / "overview.md", render(data)),
         (home, readme(home.read_text(), data)),

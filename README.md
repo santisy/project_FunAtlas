@@ -10,7 +10,11 @@
 In one trial an agent suggested explaining a loss before the final move. The replay showed that **all 16 paths after move three already lost**. Changing the third move left a way to win. That distinction changes what the maker should test. A late preview can teach the rule. Saving this run requires intervening earlier. [See the replay and the follow-up question](docs/v04/timing.md).
 
 <!-- v05-headline -->
-[**Data at a glance**](#whats-in-the-data) · 7,300 games · 545,678 Steam review texts collected · 18,840 searchable records in v0.5
+[**Data at a glance**](#whats-in-the-data) · 7,300 games · 838,910 distinct Steam review texts collected · 18,840 searchable records in v0.5
+
+[![Steam processing from 929,738 rows to 838,910 distinct reviews. The first wave examined 44,594 passages and published 2,502 review notes.](docs/v05/review-pipeline.svg)](docs/v05/overview.md#how-much-did-the-new-review-process-keep)
+
+**Collection checkpoint.** The [reconciled count](docs/v05/data/capture-progress.json) includes 2,000 of 2,650 historical game and language pairs. The installed edition draws on 545,678 distinct reviews. [See the audit and the six game groups.](#whats-in-the-data)
 <!-- /v05-headline -->
 
 [Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
