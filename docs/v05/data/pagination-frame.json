@@ -1,0 +1,723 @@
+{
+  "by_capture": {
+    "0": {
+      "all_games": {
+        "captured_docs": 0,
+        "retained_docs": 0,
+        "supply": 0,
+        "usable_docs": 0
+      },
+      "both_languages": 0,
+      "eligible_games": {
+        "captured_docs": 0,
+        "retained_docs": 0,
+        "supply": 0,
+        "usable_docs": 0
+      },
+      "english": 0,
+      "full_games": 0,
+      "full_streams": 0,
+      "games": 236,
+      "one_page_row_ceiling": 0,
+      "schinese": 0
+    },
+    "1-9": {
+      "all_games": {
+        "captured_docs": 6828,
+        "retained_docs": 458,
+        "supply": 1546,
+        "usable_docs": 4570
+      },
+      "both_languages": 0,
+      "eligible_games": {
+        "captured_docs": 0,
+        "retained_docs": 0,
+        "supply": 0,
+        "usable_docs": 0
+      },
+      "english": 0,
+      "full_games": 0,
+      "full_streams": 0,
+      "games": 1602,
+      "one_page_row_ceiling": 0,
+      "schinese": 0
+    },
+    "10-99": {
+      "all_games": {
+        "captured_docs": 122618,
+        "retained_docs": 3756,
+        "supply": 55325,
+        "usable_docs": 77779
+      },
+      "both_languages": 0,
+      "eligible_games": {
+        "captured_docs": 2806,
+        "retained_docs": 19,
+        "supply": 1204,
+        "usable_docs": 1332
+      },
+      "english": 29,
+      "full_games": 29,
+      "full_streams": 29,
+      "games": 3297,
+      "one_page_row_ceiling": 2900,
+      "schinese": 0
+    },
+    "100-199": {
+      "all_games": {
+        "captured_docs": 232092,
+        "retained_docs": 2884,
+        "supply": 117605,
+        "usable_docs": 133943
+      },
+      "both_languages": 275,
+      "eligible_games": {
+        "captured_docs": 213675,
+        "retained_docs": 2499,
+        "supply": 108821,
+        "usable_docs": 122754
+      },
+      "english": 1387,
+      "full_games": 1508,
+      "full_streams": 1783,
+      "games": 1658,
+      "one_page_row_ceiling": 178300,
+      "schinese": 396
+    },
+    "200+": {
+      "all_games": {
+        "captured_docs": 184140,
+        "retained_docs": 6750,
+        "supply": 69878,
+        "usable_docs": 117799
+      },
+      "both_languages": 333,
+      "eligible_games": {
+        "captured_docs": 183667,
+        "retained_docs": 6718,
+        "supply": 69766,
+        "usable_docs": 117482
+      },
+      "english": 481,
+      "full_games": 505,
+      "full_streams": 838,
+      "games": 507,
+      "one_page_row_ceiling": 83800,
+      "schinese": 357
+    }
+  },
+  "by_genre": {
+    "arcade": {
+      "all_games": {
+        "captured_docs": 68614,
+        "retained_docs": 1408,
+        "supply": 30642,
+        "usable_docs": 38470
+      },
+      "both_languages": 59,
+      "eligible_games": {
+        "captured_docs": 44470,
+        "retained_docs": 688,
+        "supply": 20231,
+        "usable_docs": 24113
+      },
+      "english": 245,
+      "full_games": 256,
+      "full_streams": 315,
+      "games": 1244,
+      "one_page_row_ceiling": 31500,
+      "schinese": 70
+    },
+    "deckbuilder": {
+      "all_games": {
+        "captured_docs": 108040,
+        "retained_docs": 6808,
+        "supply": 19949,
+        "usable_docs": 71539
+      },
+      "both_languages": 123,
+      "eligible_games": {
+        "captured_docs": 86563,
+        "retained_docs": 5444,
+        "supply": 15985,
+        "usable_docs": 56879
+      },
+      "english": 249,
+      "full_games": 284,
+      "full_streams": 407,
+      "games": 1244,
+      "one_page_row_ceiling": 40700,
+      "schinese": 158
+    },
+    "idle": {
+      "all_games": {
+        "captured_docs": 106375,
+        "retained_docs": 1561,
+        "supply": 54482,
+        "usable_docs": 63101
+      },
+      "both_languages": 107,
+      "eligible_games": {
+        "captured_docs": 76055,
+        "retained_docs": 840,
+        "supply": 39362,
+        "usable_docs": 43992
+      },
+      "english": 401,
+      "full_games": 445,
+      "full_streams": 552,
+      "games": 1244,
+      "one_page_row_ceiling": 55200,
+      "schinese": 151
+    },
+    "management": {
+      "all_games": {
+        "captured_docs": 96838,
+        "retained_docs": 1433,
+        "supply": 52598,
+        "usable_docs": 60563
+      },
+      "both_languages": 132,
+      "eligible_games": {
+        "captured_docs": 76964,
+        "retained_docs": 878,
+        "supply": 42340,
+        "usable_docs": 47394
+      },
+      "english": 390,
+      "full_games": 416,
+      "full_streams": 548,
+      "games": 1244,
+      "one_page_row_ceiling": 54800,
+      "schinese": 158
+    },
+    "puzzle": {
+      "all_games": {
+        "captured_docs": 127878,
+        "retained_docs": 1753,
+        "supply": 68745,
+        "usable_docs": 76811
+      },
+      "both_languages": 171,
+      "eligible_games": {
+        "captured_docs": 93531,
+        "retained_docs": 1006,
+        "supply": 50674,
+        "usable_docs": 55276
+      },
+      "english": 504,
+      "full_games": 529,
+      "full_streams": 700,
+      "games": 1244,
+      "one_page_row_ceiling": 70000,
+      "schinese": 196
+    },
+    "tabletop": {
+      "all_games": {
+        "captured_docs": 37933,
+        "retained_docs": 885,
+        "supply": 17938,
+        "usable_docs": 23607
+      },
+      "both_languages": 16,
+      "eligible_games": {
+        "captured_docs": 22565,
+        "retained_docs": 380,
+        "supply": 11199,
+        "usable_docs": 13914
+      },
+      "english": 108,
+      "full_games": 112,
+      "full_streams": 128,
+      "games": 1080,
+      "one_page_row_ceiling": 12800,
+      "schinese": 20
+    }
+  },
+  "by_parent_depth": {
+    "0": {
+      "all_games": {
+        "captured_docs": 119904,
+        "retained_docs": 0,
+        "supply": 59489,
+        "usable_docs": 70044
+      },
+      "both_languages": 105,
+      "eligible_games": {
+        "captured_docs": 68865,
+        "retained_docs": 0,
+        "supply": 35649,
+        "usable_docs": 38013
+      },
+      "english": 456,
+      "full_games": 490,
+      "full_streams": 595,
+      "games": 3218,
+      "one_page_row_ceiling": 59500,
+      "schinese": 139
+    },
+    "1": {
+      "all_games": {
+        "captured_docs": 119904,
+        "retained_docs": 1992,
+        "supply": 61641,
+        "usable_docs": 71443
+      },
+      "both_languages": 109,
+      "eligible_games": {
+        "captured_docs": 74683,
+        "retained_docs": 526,
+        "supply": 39995,
+        "usable_docs": 42607
+      },
+      "english": 486,
+      "full_games": 526,
+      "full_streams": 635,
+      "games": 1992,
+      "one_page_row_ceiling": 63500,
+      "schinese": 149
+    },
+    "10+": {
+      "all_games": {
+        "captured_docs": 117838,
+        "retained_docs": 6476,
+        "supply": 32538,
+        "usable_docs": 76645
+      },
+      "both_languages": 182,
+      "eligible_games": {
+        "captured_docs": 115543,
+        "retained_docs": 6244,
+        "supply": 32083,
+        "usable_docs": 75073
+      },
+      "english": 296,
+      "full_games": 319,
+      "full_streams": 501,
+      "games": 338,
+      "one_page_row_ceiling": 50100,
+      "schinese": 205
+    },
+    "2": {
+      "all_games": {
+        "captured_docs": 79030,
+        "retained_docs": 1940,
+        "supply": 41259,
+        "usable_docs": 47429
+      },
+      "both_languages": 88,
+      "eligible_games": {
+        "captured_docs": 54362,
+        "retained_docs": 676,
+        "supply": 29739,
+        "usable_docs": 31878
+      },
+      "english": 317,
+      "full_games": 338,
+      "full_streams": 426,
+      "games": 970,
+      "one_page_row_ceiling": 42600,
+      "schinese": 109
+    },
+    "3-4": {
+      "all_games": {
+        "captured_docs": 51521,
+        "retained_docs": 1644,
+        "supply": 25508,
+        "usable_docs": 31414
+      },
+      "both_languages": 62,
+      "eligible_games": {
+        "captured_docs": 37104,
+        "retained_docs": 653,
+        "supply": 19933,
+        "usable_docs": 22099
+      },
+      "english": 186,
+      "full_games": 200,
+      "full_streams": 262,
+      "games": 505,
+      "one_page_row_ceiling": 26200,
+      "schinese": 76
+    },
+    "5-9": {
+      "all_games": {
+        "captured_docs": 57481,
+        "retained_docs": 1796,
+        "supply": 23919,
+        "usable_docs": 37116
+      },
+      "both_languages": 62,
+      "eligible_games": {
+        "captured_docs": 49591,
+        "retained_docs": 1137,
+        "supply": 22392,
+        "usable_docs": 31898
+      },
+      "english": 156,
+      "full_games": 169,
+      "full_streams": 231,
+      "games": 277,
+      "one_page_row_ceiling": 23100,
+      "schinese": 75
+    }
+  },
+  "by_plan": {
+    "depth": {
+      "all_games": {
+        "captured_docs": 110308,
+        "retained_docs": 2474,
+        "supply": 53178,
+        "usable_docs": 69677
+      },
+      "both_languages": 156,
+      "eligible_games": {
+        "captured_docs": 104568,
+        "retained_docs": 2146,
+        "supply": 52192,
+        "usable_docs": 66287
+      },
+      "english": 279,
+      "full_games": 286,
+      "full_streams": 442,
+      "games": 400,
+      "one_page_row_ceiling": 44200,
+      "schinese": 163
+    },
+    "light": {
+      "all_games": {
+        "captured_docs": 327330,
+        "retained_docs": 4566,
+        "supply": 171227,
+        "usable_docs": 192875
+      },
+      "both_languages": 329,
+      "eligible_games": {
+        "captured_docs": 209017,
+        "retained_docs": 1646,
+        "supply": 111614,
+        "usable_docs": 118402
+      },
+      "english": 1369,
+      "full_games": 1472,
+      "full_streams": 1801,
+      "games": 5656,
+      "one_page_row_ceiling": 180100,
+      "schinese": 432
+    },
+    "original": {
+      "all_games": {
+        "captured_docs": 108040,
+        "retained_docs": 6808,
+        "supply": 19949,
+        "usable_docs": 71539
+      },
+      "both_languages": 123,
+      "eligible_games": {
+        "captured_docs": 86563,
+        "retained_docs": 5444,
+        "supply": 15985,
+        "usable_docs": 56879
+      },
+      "english": 249,
+      "full_games": 284,
+      "full_streams": 407,
+      "games": 1244,
+      "one_page_row_ceiling": 40700,
+      "schinese": 158
+    }
+  },
+  "by_supply": {
+    "0": {
+      "all_games": {
+        "captured_docs": 4173,
+        "retained_docs": 345,
+        "supply": 0,
+        "usable_docs": 2469
+      },
+      "both_languages": 0,
+      "eligible_games": {
+        "captured_docs": 0,
+        "retained_docs": 0,
+        "supply": 0,
+        "usable_docs": 0
+      },
+      "english": 0,
+      "full_games": 0,
+      "full_streams": 0,
+      "games": 1073,
+      "one_page_row_ceiling": 0,
+      "schinese": 0
+    },
+    "1-9": {
+      "all_games": {
+        "captured_docs": 30114,
+        "retained_docs": 1620,
+        "supply": 8383,
+        "usable_docs": 19115
+      },
+      "both_languages": 0,
+      "eligible_games": {
+        "captured_docs": 94,
+        "retained_docs": 1,
+        "supply": 5,
+        "usable_docs": 9
+      },
+      "english": 1,
+      "full_games": 1,
+      "full_streams": 1,
+      "games": 2178,
+      "one_page_row_ceiling": 100,
+      "schinese": 0
+    },
+    "10-49": {
+      "all_games": {
+        "captured_docs": 131860,
+        "retained_docs": 4276,
+        "supply": 51796,
+        "usable_docs": 80099
+      },
+      "both_languages": 15,
+      "eligible_games": {
+        "captured_docs": 46852,
+        "retained_docs": 1926,
+        "supply": 11581,
+        "usable_docs": 26587
+      },
+      "english": 273,
+      "full_games": 312,
+      "full_streams": 327,
+      "games": 2067,
+      "one_page_row_ceiling": 32700,
+      "schinese": 54
+    },
+    "100+": {
+      "all_games": {
+        "captured_docs": 156559,
+        "retained_docs": 2643,
+        "supply": 82302,
+        "usable_docs": 98973
+      },
+      "both_languages": 357,
+      "eligible_games": {
+        "captured_docs": 154856,
+        "retained_docs": 2638,
+        "supply": 81164,
+        "usable_docs": 97793
+      },
+      "english": 485,
+      "full_games": 513,
+      "full_streams": 870,
+      "games": 523,
+      "one_page_row_ceiling": 87000,
+      "schinese": 385
+    },
+    "50-99": {
+      "all_games": {
+        "captured_docs": 222972,
+        "retained_docs": 4964,
+        "supply": 101873,
+        "usable_docs": 133435
+      },
+      "both_languages": 236,
+      "eligible_games": {
+        "captured_docs": 198346,
+        "retained_docs": 4671,
+        "supply": 87041,
+        "usable_docs": 117179
+      },
+      "english": 1138,
+      "full_games": 1216,
+      "full_streams": 1452,
+      "games": 1459,
+      "one_page_row_ceiling": 145200,
+      "schinese": 314
+    }
+  },
+  "capture": {
+    "full_distinct": 261594,
+    "full_kept": 264369,
+    "full_with_oldest_ties": 1,
+    "full_with_rejections": 541,
+    "full_with_votes": 849,
+    "received": 597497,
+    "recent_distinct": 447345,
+    "recent_pages": 14600,
+    "recent_received": 451605,
+    "review_pages": 16922,
+    "sampled_docs": 113151,
+    "unchanged_docs": 471970,
+    "vote_docs_in_full_streams": 97805
+  },
+  "cutoff": "2026-12-15T00:00:00+00:00",
+  "format": "funatlas-pagination-frame-1",
+  "further_rows": {
+    "1": {
+      "maximum": 265000,
+      "minimum": 0
+    },
+    "3": {
+      "maximum": 795000,
+      "minimum": 0
+    },
+    "5": {
+      "maximum": 1325000,
+      "minimum": 0
+    }
+  },
+  "inputs": {
+    "index_manifest_sha256": "bffed4ed28be519df273127e35158a5297e1635c80b2e73c7e6867639526de5a",
+    "passage_depth_sha256": "6e9cfa0a5b388dcf0bd16110df4ec2bcc2704be3e1ed42bb50719d8de25dd5d1",
+    "sampling_sha256": "cff6aed8931fff8c5c4e1df7740a20ffe8433af2ab25b4bd1b1711bbf562a17f"
+  },
+  "page_size": 100,
+  "prefixes": {
+    "100": {
+      "games": 100,
+      "genres": {
+        "arcade": 20,
+        "deckbuilder": 1,
+        "idle": 20,
+        "management": 20,
+        "puzzle": 20,
+        "tabletop": 19
+      },
+      "languages": {
+        "english": 91,
+        "schinese": 9
+      },
+      "one": 1,
+      "one_page_row_ceiling": 10000,
+      "zero": 99
+    },
+    "1000": {
+      "games": 1000,
+      "genres": {
+        "arcade": 140,
+        "deckbuilder": 1,
+        "idle": 278,
+        "management": 244,
+        "puzzle": 285,
+        "tabletop": 52
+      },
+      "languages": {
+        "english": 782,
+        "schinese": 218
+      },
+      "one": 510,
+      "one_page_row_ceiling": 100000,
+      "zero": 490
+    },
+    "1016": {
+      "games": 1016,
+      "genres": {
+        "arcade": 140,
+        "deckbuilder": 1,
+        "idle": 278,
+        "management": 244,
+        "puzzle": 301,
+        "tabletop": 52
+      },
+      "languages": {
+        "english": 788,
+        "schinese": 228
+      },
+      "one": 526,
+      "one_page_row_ceiling": 101600,
+      "zero": 490
+    },
+    "2042": {
+      "games": 2042,
+      "genres": {
+        "arcade": 256,
+        "deckbuilder": 284,
+        "idle": 445,
+        "management": 416,
+        "puzzle": 529,
+        "tabletop": 112
+      },
+      "languages": {
+        "english": 1449,
+        "schinese": 593
+      },
+      "one": 526,
+      "one_page_row_ceiling": 204200,
+      "zero": 490
+    },
+    "2650": {
+      "games": 2042,
+      "genres": {
+        "arcade": 315,
+        "deckbuilder": 407,
+        "idle": 552,
+        "management": 548,
+        "puzzle": 700,
+        "tabletop": 128
+      },
+      "languages": {
+        "english": 1897,
+        "schinese": 753
+      },
+      "one": 526,
+      "one_page_row_ceiling": 265000,
+      "zero": 490
+    },
+    "500": {
+      "games": 500,
+      "genres": {
+        "arcade": 70,
+        "deckbuilder": 1,
+        "idle": 132,
+        "management": 131,
+        "puzzle": 138,
+        "tabletop": 28
+      },
+      "languages": {
+        "english": 382,
+        "schinese": 118
+      },
+      "one": 10,
+      "one_page_row_ceiling": 50000,
+      "zero": 490
+    },
+    "6": {
+      "games": 6,
+      "genres": {
+        "arcade": 1,
+        "deckbuilder": 1,
+        "idle": 1,
+        "management": 1,
+        "puzzle": 1,
+        "tabletop": 1
+      },
+      "languages": {
+        "english": 6
+      },
+      "one": 1,
+      "one_page_row_ceiling": 600,
+      "zero": 5
+    }
+  },
+  "total": {
+    "all_games": {
+      "captured_docs": 545678,
+      "retained_docs": 13848,
+      "supply": 244354,
+      "usable_docs": 334091
+    },
+    "both_languages": 608,
+    "eligible_games": {
+      "captured_docs": 400148,
+      "retained_docs": 9236,
+      "supply": 179791,
+      "usable_docs": 241568
+    },
+    "english": 1897,
+    "full_games": 2042,
+    "full_streams": 2650,
+    "games": 7300,
+    "one_page_row_ceiling": 265000,
+    "schinese": 753
+  },
+  "tsv_sha256": "38834664b5d0d1e70c909a5e9c74ef033afe0533c2ba1cae2b37d3fab7a105a4"
+}
