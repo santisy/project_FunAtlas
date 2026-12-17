@@ -1,0 +1,6148 @@
+{
+  "boundary": {
+    "attached": 231,
+    "attached_risk": 56,
+    "empty_selection": 6,
+    "no_citation": 25,
+    "other_intent": 102,
+    "total": 364,
+    "withheld_unsafe": 3,
+    "withheld_useful": 0
+  },
+  "build": {
+    "catalog": 7300,
+    "channels": {
+      "announcement": 2346,
+      "discussion": 205,
+      "review": 16365,
+      "wiki": 481
+    },
+    "dataset": "c7bce2f3e8ba63bc248030ba3be2e6eb83c536d7f21bf43941cec70f3ced5254",
+    "edition": "a3d97f68c7970d729766839579c4c0deb300b8c4f3b6e023386e3882105972ea",
+    "encoder": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+    "games": 5155,
+    "searchable": 20114
+  },
+  "client_targets": {
+    "agent": {
+      "anchored": {
+        "1": 5,
+        "3": 6,
+        "8": 6
+      },
+      "hybrid": {
+        "1": 5,
+        "3": 7,
+        "8": 8
+      }
+    },
+    "semantic": {
+      "anchored": {
+        "1": 8,
+        "3": 10,
+        "8": 11
+      },
+      "semantic": {
+        "1": 7,
+        "3": 8,
+        "8": 11
+      }
+    }
+  },
+  "components": {
+    "calibration": {
+      "pages": {
+        "missing": 0,
+        "n": 30
+      },
+      "single": {
+        "missing": 0,
+        "n": 30
+      },
+      "staged": {
+        "missing": 0,
+        "n": 30
+      }
+    },
+    "components": {
+      "broad": {
+        "missing": 0,
+        "n": 30
+      },
+      "compact": {
+        "missing": 2,
+        "n": 30
+      },
+      "rerank": {
+        "missing": 2,
+        "n": 30
+      },
+      "writer": {
+        "missing": 0,
+        "n": 30
+      }
+    },
+    "experiment": {
+      "turn": {
+        "missing": 0,
+        "n": 6
+      }
+    },
+    "literal": {
+      "trial": {
+        "missing": 1,
+        "n": 24
+      }
+    },
+    "split": {
+      "turn": {
+        "missing": 1,
+        "n": 6
+      }
+    },
+    "writer-comparison": {
+      "empty": {
+        "missing": 0,
+        "n": 24
+      },
+      "standard": {
+        "missing": 0,
+        "n": 24
+      },
+      "typed": {
+        "missing": 19,
+        "n": 24
+      }
+    }
+  },
+  "controls": {
+    "candidate": {
+      "d": {
+        "1": 16,
+        "3": 20,
+        "8": 22
+      },
+      "r": {
+        "1": 24,
+        "3": 30,
+        "8": 32
+      }
+    },
+    "published": {
+      "d": {
+        "1": 13,
+        "3": 17,
+        "8": 22
+      },
+      "r": {
+        "1": 24,
+        "3": 30,
+        "8": 32
+      }
+    },
+    "vectors": {
+      "d": {
+        "1": 18,
+        "3": 24,
+        "8": 24
+      },
+      "r": {
+        "1": 28,
+        "3": 33,
+        "8": 34
+      }
+    }
+  },
+  "corrections": [
+    {
+      "keys": [
+        "e02",
+        "w04",
+        "e06",
+        "w08",
+        "e10",
+        "w12"
+      ],
+      "summary": {
+        "published": {
+          "choice": 3,
+          "complete": 0,
+          "legal": 2,
+          "measure": 2,
+          "one": 3,
+          "updated": 3
+        },
+        "revision": {
+          "choice": 0,
+          "complete": 0,
+          "legal": 3,
+          "measure": 4,
+          "one": 4,
+          "updated": 6
+        }
+      }
+    },
+    {
+      "keys": [
+        "w02",
+        "e04",
+        "w06",
+        "e08",
+        "w10",
+        "e12"
+      ],
+      "summary": {
+        "published": {
+          "choice": 0,
+          "complete": 0,
+          "legal": 1,
+          "measure": 0,
+          "one": 1,
+          "updated": 1
+        },
+        "revision": {
+          "choice": 0,
+          "complete": 0,
+          "legal": 2,
+          "measure": 3,
+          "one": 4,
+          "updated": 3
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "agreement": {
+      "agree": 1092,
+      "joint": {
+        "direct / direct": 24,
+        "direct / partial": 4,
+        "none / none": 904,
+        "none / partial": 35,
+        "partial / direct": 1,
+        "partial / none": 22,
+        "partial / partial": 164
+      },
+      "n": 1154
+    },
+    "paired_vs_anchored": {
+      "a": {
+        "anchored": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "16": {
+            "after": 7,
+            "before": 7,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "3": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 7,
+            "before": 7,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          }
+        },
+        "hosted": {
+          "1": {
+            "after": 2,
+            "before": 1,
+            "gains": 1,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "16": {
+            "after": 9,
+            "before": 7,
+            "gains": 2,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "3": {
+            "after": 5,
+            "before": 5,
+            "gains": 1,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 40
+          },
+          "8": {
+            "after": 9,
+            "before": 7,
+            "gains": 2,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          }
+        },
+        "hybrid": {
+          "1": {
+            "after": 2,
+            "before": 1,
+            "gains": 1,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "16": {
+            "after": 6,
+            "before": 7,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "3": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 6,
+            "before": 7,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          }
+        },
+        "semantic": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 1,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 40
+          },
+          "16": {
+            "after": 10,
+            "before": 7,
+            "gains": 3,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.25,
+            "ties": 39
+          },
+          "3": {
+            "after": 3,
+            "before": 5,
+            "gains": 1,
+            "losses": 3,
+            "n": 42,
+            "sign_p": 0.625,
+            "ties": 38
+          },
+          "8": {
+            "after": 10,
+            "before": 7,
+            "gains": 3,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.25,
+            "ties": 39
+          }
+        },
+        "text": {
+          "1": {
+            "after": 0,
+            "before": 1,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "16": {
+            "after": 5,
+            "before": 7,
+            "gains": 0,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "3": {
+            "after": 3,
+            "before": 5,
+            "gains": 0,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "8": {
+            "after": 5,
+            "before": 7,
+            "gains": 0,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          }
+        },
+        "trial": {
+          "1": {
+            "after": 10,
+            "before": 1,
+            "gains": 9,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.003906,
+            "ties": 33
+          },
+          "16": {
+            "after": 13,
+            "before": 7,
+            "gains": 6,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.03125,
+            "ties": 36
+          },
+          "3": {
+            "after": 11,
+            "before": 5,
+            "gains": 8,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.109375,
+            "ties": 32
+          },
+          "8": {
+            "after": 13,
+            "before": 7,
+            "gains": 6,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.03125,
+            "ties": 36
+          }
+        },
+        "two_pages": {
+          "1": {
+            "after": 2,
+            "before": 1,
+            "gains": 1,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "16": {
+            "after": 8,
+            "before": 7,
+            "gains": 1,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "3": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 6,
+            "before": 7,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          }
+        }
+      },
+      "b": {
+        "anchored": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "16": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "3": {
+            "after": 4,
+            "before": 4,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          }
+        },
+        "hosted": {
+          "1": {
+            "after": 2,
+            "before": 1,
+            "gains": 1,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "16": {
+            "after": 7,
+            "before": 5,
+            "gains": 2,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "3": {
+            "after": 4,
+            "before": 4,
+            "gains": 1,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 40
+          },
+          "8": {
+            "after": 7,
+            "before": 5,
+            "gains": 2,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          }
+        },
+        "hybrid": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "16": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "3": {
+            "after": 4,
+            "before": 4,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          }
+        },
+        "semantic": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 1,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 40
+          },
+          "16": {
+            "after": 9,
+            "before": 5,
+            "gains": 4,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.125,
+            "ties": 38
+          },
+          "3": {
+            "after": 3,
+            "before": 4,
+            "gains": 1,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 39
+          },
+          "8": {
+            "after": 9,
+            "before": 5,
+            "gains": 4,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.125,
+            "ties": 38
+          }
+        },
+        "text": {
+          "1": {
+            "after": 0,
+            "before": 1,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "16": {
+            "after": 4,
+            "before": 5,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "3": {
+            "after": 2,
+            "before": 4,
+            "gains": 0,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "8": {
+            "after": 4,
+            "before": 5,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          }
+        },
+        "trial": {
+          "1": {
+            "after": 8,
+            "before": 1,
+            "gains": 7,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.015625,
+            "ties": 35
+          },
+          "16": {
+            "after": 11,
+            "before": 5,
+            "gains": 6,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.03125,
+            "ties": 36
+          },
+          "3": {
+            "after": 9,
+            "before": 4,
+            "gains": 7,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.179688,
+            "ties": 33
+          },
+          "8": {
+            "after": 11,
+            "before": 5,
+            "gains": 6,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.03125,
+            "ties": 36
+          }
+        },
+        "two_pages": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "16": {
+            "after": 7,
+            "before": 5,
+            "gains": 2,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "3": {
+            "after": 4,
+            "before": 4,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          }
+        }
+      },
+      "direct": {
+        "anchored": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "16": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "3": {
+            "after": 4,
+            "before": 4,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          }
+        },
+        "hosted": {
+          "1": {
+            "after": 2,
+            "before": 1,
+            "gains": 1,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "16": {
+            "after": 7,
+            "before": 5,
+            "gains": 2,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "3": {
+            "after": 4,
+            "before": 4,
+            "gains": 1,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 40
+          },
+          "8": {
+            "after": 7,
+            "before": 5,
+            "gains": 2,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          }
+        },
+        "hybrid": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "16": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "3": {
+            "after": 4,
+            "before": 4,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          }
+        },
+        "semantic": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 1,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 40
+          },
+          "16": {
+            "after": 9,
+            "before": 5,
+            "gains": 4,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.125,
+            "ties": 38
+          },
+          "3": {
+            "after": 3,
+            "before": 4,
+            "gains": 1,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 39
+          },
+          "8": {
+            "after": 9,
+            "before": 5,
+            "gains": 4,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.125,
+            "ties": 38
+          }
+        },
+        "text": {
+          "1": {
+            "after": 0,
+            "before": 1,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "16": {
+            "after": 4,
+            "before": 5,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "3": {
+            "after": 2,
+            "before": 4,
+            "gains": 0,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "8": {
+            "after": 4,
+            "before": 5,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          }
+        },
+        "trial": {
+          "1": {
+            "after": 8,
+            "before": 1,
+            "gains": 7,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.015625,
+            "ties": 35
+          },
+          "16": {
+            "after": 11,
+            "before": 5,
+            "gains": 6,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.03125,
+            "ties": 36
+          },
+          "3": {
+            "after": 9,
+            "before": 4,
+            "gains": 7,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.179688,
+            "ties": 33
+          },
+          "8": {
+            "after": 11,
+            "before": 5,
+            "gains": 6,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.03125,
+            "ties": 36
+          }
+        },
+        "two_pages": {
+          "1": {
+            "after": 1,
+            "before": 1,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "16": {
+            "after": 7,
+            "before": 5,
+            "gains": 2,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "3": {
+            "after": 4,
+            "before": 4,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 5,
+            "before": 5,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          }
+        }
+      },
+      "target": {
+        "anchored": {
+          "1": {
+            "after": 19,
+            "before": 19,
+            "gains": 0,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 36
+          },
+          "16": {
+            "after": 24,
+            "before": 24,
+            "gains": 0,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 36
+          },
+          "3": {
+            "after": 23,
+            "before": 23,
+            "gains": 0,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 36
+          },
+          "8": {
+            "after": 24,
+            "before": 24,
+            "gains": 0,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 36
+          }
+        },
+        "hybrid": {
+          "1": {
+            "after": 24,
+            "before": 19,
+            "gains": 5,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 0.0625,
+            "ties": 31
+          },
+          "16": {
+            "after": 28,
+            "before": 24,
+            "gains": 4,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 0.125,
+            "ties": 32
+          },
+          "3": {
+            "after": 27,
+            "before": 23,
+            "gains": 4,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 0.125,
+            "ties": 32
+          },
+          "8": {
+            "after": 28,
+            "before": 24,
+            "gains": 4,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 0.125,
+            "ties": 32
+          }
+        },
+        "semantic": {
+          "1": {
+            "after": 20,
+            "before": 19,
+            "gains": 4,
+            "losses": 3,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 29
+          },
+          "16": {
+            "after": 25,
+            "before": 24,
+            "gains": 4,
+            "losses": 3,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 29
+          },
+          "3": {
+            "after": 23,
+            "before": 23,
+            "gains": 4,
+            "losses": 4,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 28
+          },
+          "8": {
+            "after": 25,
+            "before": 24,
+            "gains": 4,
+            "losses": 3,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 29
+          }
+        },
+        "text": {
+          "1": {
+            "after": 21,
+            "before": 19,
+            "gains": 4,
+            "losses": 2,
+            "n": 36,
+            "sign_p": 0.6875,
+            "ties": 30
+          },
+          "16": {
+            "after": 25,
+            "before": 24,
+            "gains": 1,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 35
+          },
+          "3": {
+            "after": 24,
+            "before": 23,
+            "gains": 2,
+            "losses": 1,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 33
+          },
+          "8": {
+            "after": 25,
+            "before": 24,
+            "gains": 1,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 1,
+            "ties": 35
+          }
+        },
+        "two_pages": {
+          "1": {
+            "after": 24,
+            "before": 19,
+            "gains": 5,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 0.0625,
+            "ties": 31
+          },
+          "16": {
+            "after": 29,
+            "before": 24,
+            "gains": 5,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 0.0625,
+            "ties": 31
+          },
+          "3": {
+            "after": 27,
+            "before": 23,
+            "gains": 4,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 0.125,
+            "ties": 32
+          },
+          "8": {
+            "after": 28,
+            "before": 24,
+            "gains": 4,
+            "losses": 0,
+            "n": 36,
+            "sign_p": 0.125,
+            "ties": 32
+          }
+        }
+      },
+      "useful": {
+        "anchored": {
+          "1": {
+            "after": 9,
+            "before": 9,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "16": {
+            "after": 19,
+            "before": 19,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "3": {
+            "after": 14,
+            "before": 14,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          },
+          "8": {
+            "after": 19,
+            "before": 19,
+            "gains": 0,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 42
+          }
+        },
+        "hosted": {
+          "1": {
+            "after": 9,
+            "before": 9,
+            "gains": 2,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 38
+          },
+          "16": {
+            "after": 22,
+            "before": 19,
+            "gains": 5,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.453125,
+            "ties": 35
+          },
+          "3": {
+            "after": 16,
+            "before": 14,
+            "gains": 4,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.6875,
+            "ties": 36
+          },
+          "8": {
+            "after": 22,
+            "before": 19,
+            "gains": 5,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.453125,
+            "ties": 35
+          }
+        },
+        "hybrid": {
+          "1": {
+            "after": 7,
+            "before": 9,
+            "gains": 0,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "16": {
+            "after": 21,
+            "before": 19,
+            "gains": 3,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 0.625,
+            "ties": 38
+          },
+          "3": {
+            "after": 13,
+            "before": 14,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "8": {
+            "after": 21,
+            "before": 19,
+            "gains": 3,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 0.625,
+            "ties": 38
+          }
+        },
+        "semantic": {
+          "1": {
+            "after": 7,
+            "before": 9,
+            "gains": 3,
+            "losses": 5,
+            "n": 42,
+            "sign_p": 0.726562,
+            "ties": 34
+          },
+          "16": {
+            "after": 22,
+            "before": 19,
+            "gains": 6,
+            "losses": 3,
+            "n": 42,
+            "sign_p": 0.507812,
+            "ties": 33
+          },
+          "3": {
+            "after": 11,
+            "before": 14,
+            "gains": 2,
+            "losses": 5,
+            "n": 42,
+            "sign_p": 0.453125,
+            "ties": 35
+          },
+          "8": {
+            "after": 22,
+            "before": 19,
+            "gains": 6,
+            "losses": 3,
+            "n": 42,
+            "sign_p": 0.507812,
+            "ties": 33
+          }
+        },
+        "text": {
+          "1": {
+            "after": 7,
+            "before": 9,
+            "gains": 2,
+            "losses": 4,
+            "n": 42,
+            "sign_p": 0.6875,
+            "ties": 36
+          },
+          "16": {
+            "after": 18,
+            "before": 19,
+            "gains": 4,
+            "losses": 5,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 33
+          },
+          "3": {
+            "after": 12,
+            "before": 14,
+            "gains": 2,
+            "losses": 4,
+            "n": 42,
+            "sign_p": 0.6875,
+            "ties": 36
+          },
+          "8": {
+            "after": 18,
+            "before": 19,
+            "gains": 4,
+            "losses": 5,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 33
+          }
+        },
+        "trial": {
+          "1": {
+            "after": 24,
+            "before": 9,
+            "gains": 15,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 6.1e-05,
+            "ties": 27
+          },
+          "16": {
+            "after": 27,
+            "before": 19,
+            "gains": 9,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 0.021484,
+            "ties": 32
+          },
+          "3": {
+            "after": 26,
+            "before": 14,
+            "gains": 12,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.000488,
+            "ties": 30
+          },
+          "8": {
+            "after": 27,
+            "before": 19,
+            "gains": 9,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 0.021484,
+            "ties": 32
+          }
+        },
+        "two_pages": {
+          "1": {
+            "after": 7,
+            "before": 9,
+            "gains": 0,
+            "losses": 2,
+            "n": 42,
+            "sign_p": 0.5,
+            "ties": 40
+          },
+          "16": {
+            "after": 23,
+            "before": 19,
+            "gains": 4,
+            "losses": 0,
+            "n": 42,
+            "sign_p": 0.125,
+            "ties": 38
+          },
+          "3": {
+            "after": 13,
+            "before": 14,
+            "gains": 0,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 1,
+            "ties": 41
+          },
+          "8": {
+            "after": 21,
+            "before": 19,
+            "gains": 3,
+            "losses": 1,
+            "n": 42,
+            "sign_p": 0.625,
+            "ties": 38
+          }
+        }
+      }
+    },
+    "stage": {
+      "anchored": {
+        "answered": 3,
+        "outside_input": 7,
+        "outside_observed_union": 30,
+        "unselected": 2
+      },
+      "hosted": {
+        "answered": 4,
+        "outside_input": 5,
+        "outside_observed_union": 30,
+        "unselected": 3
+      },
+      "hybrid": {
+        "answered": 4,
+        "outside_input": 7,
+        "outside_observed_union": 30,
+        "unselected": 1
+      }
+    },
+    "union": {
+      "a": 13,
+      "b": 12,
+      "direct": 12,
+      "target": 30,
+      "useful": 29
+    }
+  },
+  "finance": {
+    "by_study": {
+      "answer-dev": {
+        "cached_tokens": 1280,
+        "calls": 38,
+        "finish": {
+          "stop": 38
+        },
+        "output_tokens": 643,
+        "peak_units": 2240320,
+        "prompt_tokens": 9884
+      },
+      "bridge": {
+        "cached_tokens": 33408,
+        "calls": 143,
+        "finish": {
+          "stop": 143
+        },
+        "output_tokens": 11094,
+        "peak_units": 36452032,
+        "prompt_tokens": 170624
+      },
+      "calibration": {
+        "cached_tokens": 20608,
+        "calls": 90,
+        "finish": {
+          "stop": 90
+        },
+        "output_tokens": 5881,
+        "peak_units": 27399432,
+        "prompt_tokens": 133669
+      },
+      "careful": {
+        "cached_tokens": 1152,
+        "calls": 11,
+        "finish": {
+          "length": 1,
+          "stop": 10
+        },
+        "output_tokens": 9288,
+        "peak_units": 8114608,
+        "prompt_tokens": 4550
+      },
+      "components": {
+        "cached_tokens": 48128,
+        "calls": 164,
+        "finish": {
+          "stop": 164
+        },
+        "output_tokens": 11230,
+        "peak_units": 43506112,
+        "prompt_tokens": 219776
+      },
+      "confirm": {
+        "cached_tokens": 123258,
+        "calls": 303,
+        "finish": {
+          "stop": 303
+        },
+        "output_tokens": 46856,
+        "peak_units": 85772232,
+        "prompt_tokens": 362230
+      },
+      "correction": {
+        "cached_tokens": 7040,
+        "calls": 24,
+        "finish": {
+          "stop": 24
+        },
+        "output_tokens": 4217,
+        "peak_units": 6325760,
+        "prompt_tokens": 21660
+      },
+      "experiment": {
+        "cached_tokens": 3968,
+        "calls": 12,
+        "finish": {
+          "length": 4,
+          "stop": 8
+        },
+        "output_tokens": 26456,
+        "peak_units": 22816472,
+        "prompt_tokens": 12147
+      },
+      "original": {
+        "cached_tokens": 44672,
+        "calls": 131,
+        "finish": {
+          "stop": 131
+        },
+        "output_tokens": 10763,
+        "peak_units": 28363488,
+        "prompt_tokens": 142544
+      },
+      "pages": {
+        "cached_tokens": 1536,
+        "calls": 42,
+        "finish": {
+          "stop": 42
+        },
+        "output_tokens": 9965,
+        "peak_units": 13489544,
+        "prompt_tokens": 29093
+      },
+      "pilot": {
+        "cached_tokens": 384,
+        "calls": 3,
+        "finish": {
+          "stop": 3
+        },
+        "output_tokens": 245,
+        "peak_units": 1028736,
+        "prompt_tokens": 4540
+      },
+      "replicate": {
+        "cached_tokens": 149888,
+        "calls": 515,
+        "finish": {
+          "length": 9,
+          "stop": 506
+        },
+        "output_tokens": 97651,
+        "peak_units": 160209552,
+        "prompt_tokens": 557334
+      },
+      "split": {
+        "cached_tokens": 4480,
+        "calls": 20,
+        "finish": {
+          "stop": 20
+        },
+        "output_tokens": 3170,
+        "peak_units": 5049120,
+        "prompt_tokens": 16956
+      },
+      "support": {
+        "cached_tokens": 3584,
+        "calls": 30,
+        "finish": {
+          "stop": 30
+        },
+        "output_tokens": 874,
+        "peak_units": 2359136,
+        "prompt_tokens": 11812
+      },
+      "support-dev": {
+        "cached_tokens": 640,
+        "calls": 38,
+        "finish": {
+          "stop": 38
+        },
+        "output_tokens": 387,
+        "peak_units": 2130560,
+        "prompt_tokens": 9732
+      },
+      "writers": {
+        "cached_tokens": 96122,
+        "calls": 145,
+        "finish": {
+          "stop": 145
+        },
+        "output_tokens": 46641,
+        "peak_units": 51195888,
+        "prompt_tokens": 163615
+      }
+    },
+    "cap_units": 500000000,
+    "charges_sha256": "e324e5eac188fcc7302b7736dc99126e015cc6b7ca07d7f813b6b1693869d4c9",
+    "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+    "model": "deepseek-flash",
+    "receipts_sha256": "5a81afa479e37cacafa9bfb3a4ce3a23b8c154abd35d47df95601fb24e192c11",
+    "total": {
+      "cached_tokens": 540148,
+      "calls": 1709,
+      "finish": {
+        "length": 14,
+        "stop": 1695
+      },
+      "output_tokens": 285361,
+      "peak_units": 496452992,
+      "prompt_tokens": 1870166
+    },
+    "truncations": [
+      {
+        "file": "careful/n05/00.json",
+        "finish": "length",
+        "stage": "engine05-careful-n05-corroborate"
+      },
+      {
+        "file": "experiment/n03/01.json",
+        "finish": "length",
+        "stage": "engine05-experiment-n03-experiment"
+      },
+      {
+        "file": "experiment/n06/00.json",
+        "finish": "length",
+        "stage": "engine05-experiment-n06-experiment"
+      },
+      {
+        "file": "experiment/n06/02.json",
+        "finish": "length",
+        "stage": "engine05-experiment-n06-experiment"
+      },
+      {
+        "file": "experiment/s09/01.json",
+        "finish": "length",
+        "stage": "engine05-experiment-s09-experiment"
+      },
+      {
+        "file": "replicate/e06/candidate/05.json",
+        "finish": "length",
+        "stage": "engine05-replicate-e06-candidate-check-edit"
+      },
+      {
+        "file": "replicate/e08/candidate/01.json",
+        "finish": "length",
+        "stage": "engine05-replicate-e08-candidate-check-edit"
+      },
+      {
+        "file": "replicate/e08/candidate/06.json",
+        "finish": "length",
+        "stage": "engine05-replicate-e08-candidate-check-edit"
+      },
+      {
+        "file": "replicate/e10/candidate/05.json",
+        "finish": "length",
+        "stage": "engine05-replicate-e10-candidate-check-edit"
+      },
+      {
+        "file": "replicate/w02/candidate/01.json",
+        "finish": "length",
+        "stage": "engine05-replicate-w02-candidate-check-edit"
+      },
+      {
+        "file": "replicate/w02/candidate/07.json",
+        "finish": "length",
+        "stage": "engine05-replicate-w02-candidate-check-edit"
+      },
+      {
+        "file": "replicate/w04/candidate/01.json",
+        "finish": "length",
+        "stage": "engine05-replicate-w04-candidate-check-edit"
+      },
+      {
+        "file": "replicate/w06/candidate/01.json",
+        "finish": "length",
+        "stage": "engine05-replicate-w06-candidate-check-edit"
+      },
+      {
+        "file": "replicate/w12/candidate/05.json",
+        "finish": "length",
+        "stage": "engine05-replicate-w12-candidate-check-edit"
+      }
+    ],
+    "units_per_cny": 100000000
+  },
+  "free_orders": {
+    "cases": {
+      "e03": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.17532467532467533,
+              "factor": 1.5,
+              "key": "g26800-rb5ade17ca4f062-22b33d95f7",
+              "kind": "report",
+              "priority": 0.11688311688311688,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 5,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "I'm tuning hints. Is there an example of a player accidentally solving a room and still having no idea why the solution worked?",
+              "player solved puzzle by accident didn't understand why",
+              "puzzle game accidental solution no idea how it worked",
+              "players guessed puzzle solution without understanding mechanic"
+            ],
+            "pool": 184,
+            "records": [
+              {
+                "extended": 43,
+                "key": "g550590-r0e1735743e55b2-1bbe9ec94e",
+                "remaining": {
+                  "base": 0.14732142857142858,
+                  "factor": 1.5,
+                  "key": "g550590-r0e1735743e55b2-1bbe9ec94e",
+                  "kind": "report",
+                  "priority": 0.06773399014778325,
+                  "repetitions": 3,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 5,
+                  "stance": "negative",
+                  "view": 1.45
+                },
+                "shown": null,
+                "text": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "value": 0.14732142857142858,
+                "vector": [
+                  12,
+                  18,
+                  10,
+                  null
+                ],
+                "weighted": 17
+              }
+            ]
+          },
+          {
+            "last": {
+              "base": 0.11196911196911197,
+              "factor": 1.3,
+              "key": "g1435790-re70bfdd6d0bade-c46a2ed6f0",
+              "kind": "report",
+              "priority": 0.08613008613008613,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 3,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "A player stumbled into the right answer for a puzzle room but still couldn't explain why it worked."
+            ],
+            "pool": 74,
+            "records": [
+              {
+                "extended": null,
+                "key": "g550590-r0e1735743e55b2-1bbe9ec94e",
+                "remaining": null,
+                "shown": null,
+                "text": [
+                  null
+                ],
+                "value": null,
+                "vector": [
+                  null
+                ],
+                "weighted": null
+              }
+            ]
+          }
+        ],
+        "cited": [],
+        "final": 0,
+        "issue": "weighted_cutoff"
+      },
+      "e07": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.29047619047619044,
+              "factor": 1.4,
+              "key": "g2988300-r4cddc7a4da25fd-4cddc7a4da",
+              "kind": "reaction",
+              "priority": 0.14309171944639923,
+              "repetitions": 3,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 4,
+              "stance": "negative",
+              "view": 1.45
+            },
+            "phrases": [
+              "Do you have one player report about losing expected offline income specifically because storage filled up while they were away?",
+              "offline income lost storage full while away",
+              "idle game storage cap offline earnings complaint"
+            ],
+            "pool": 125,
+            "records": [
+              {
+                "extended": null,
+                "key": "g3454590-r2ae67bb1c89495-8a04b7c33a",
+                "remaining": null,
+                "shown": null,
+                "text": [
+                  null,
+                  null,
+                  null
+                ],
+                "value": null,
+                "vector": [
+                  null,
+                  null,
+                  null
+                ],
+                "weighted": null
+              }
+            ]
+          },
+          {
+            "last": {
+              "base": 0.15,
+              "factor": 1.6,
+              "key": "g4654120-rf298d7e2e65ccf-935d7535f9",
+              "kind": "report",
+              "priority": 0.09374999999999999,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 6,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "A player says they lost the money they expected to earn while offline because their storage was full when they came back."
+            ],
+            "pool": 73,
+            "records": [
+              {
+                "extended": null,
+                "key": "g3454590-r2ae67bb1c89495-8a04b7c33a",
+                "remaining": null,
+                "shown": null,
+                "text": [
+                  null
+                ],
+                "value": null,
+                "vector": [
+                  null
+                ],
+                "weighted": null
+              }
+            ]
+          }
+        ],
+        "cited": [],
+        "final": 0,
+        "issue": "outside_lists"
+      },
+      "f05": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.2878205128205128,
+              "factor": 1.4,
+              "key": "g713030-rb10e5d9032be1d-9c106e80ee",
+              "kind": "reaction",
+              "priority": 0.15814313891236967,
+              "repetitions": 2,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 4,
+              "stance": "negative",
+              "view": 1.3
+            },
+            "phrases": [
+              "What made one arcade game player want to try again after losing a run?",
+              "why players retry after losing an arcade run",
+              "arcade game retry motivation after failure",
+              "what makes a lost run feel worth another try"
+            ],
+            "pool": 179,
+            "records": [
+              {
+                "extended": 2,
+                "key": "g374780-r887956e8e0dfc2-174bcca29b",
+                "remaining": null,
+                "shown": 2,
+                "text": [
+                  null,
+                  null,
+                  10,
+                  null
+                ],
+                "value": 0.34375,
+                "vector": [
+                  3,
+                  10,
+                  4,
+                  21
+                ],
+                "weighted": 2
+              },
+              {
+                "extended": 58,
+                "key": "g862570-r556aa1d02095ff-a343205147",
+                "remaining": {
+                  "base": 0.03333333333333333,
+                  "factor": 1.4,
+                  "key": "g862570-r556aa1d02095ff-a343205147",
+                  "kind": "report",
+                  "priority": 0.02380952380952381,
+                  "repetitions": 0,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 4,
+                  "stance": "unassessed",
+                  "view": 1.0
+                },
+                "shown": null,
+                "text": [
+                  null,
+                  11,
+                  null,
+                  12
+                ],
+                "value": 0.03333333333333333,
+                "vector": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "weighted": 96
+              }
+            ]
+          }
+        ],
+        "cited": [
+          "g374780-r887956e8e0dfc2-174bcca29b"
+        ],
+        "final": 0,
+        "issue": "cited"
+      },
+      "n02": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.17186074794770445,
+              "factor": 1.5,
+              "key": "g2644610-r6876c6a29a6509-6876c6a29a",
+              "kind": "reaction",
+              "priority": 0.1145738319651363,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 5,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "How did a deckbuilder player feel about being able to skip a card reward, and why?",
+              "deckbuilder skip card reward player experience",
+              "why skip card reward deck thinning",
+              "card reward skip feels bad or good"
+            ],
+            "pool": 130,
+            "records": [
+              {
+                "extended": 20,
+                "key": "g1201830-rddc7a9da317363-20f12eae4d",
+                "remaining": {
+                  "base": 0.2131344696969697,
+                  "factor": 1.5,
+                  "key": "g1201830-rddc7a9da317363-20f12eae4d",
+                  "kind": "reaction",
+                  "priority": 0.07478402445507709,
+                  "repetitions": 6,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 5,
+                  "stance": "negative",
+                  "view": 1.9
+                },
+                "shown": null,
+                "text": [
+                  26,
+                  25,
+                  21,
+                  28
+                ],
+                "value": 0.2131344696969697,
+                "vector": [
+                  7,
+                  null,
+                  28,
+                  null
+                ],
+                "weighted": 12
+              },
+              {
+                "extended": 14,
+                "key": "g1724390-rc42890b111cfb7-075c54a435",
+                "remaining": {
+                  "base": 0.12925696594427244,
+                  "factor": 1.35,
+                  "key": "g1724390-rc42890b111cfb7-075c54a435",
+                  "kind": "attribution",
+                  "priority": 0.09574590069946105,
+                  "repetitions": 0,
+                  "same_document": 0,
+                  "same_game": 1,
+                  "same_kind": 1,
+                  "stance": "unassessed",
+                  "view": 1.0
+                },
+                "shown": null,
+                "text": [
+                  13,
+                  13,
+                  22,
+                  15
+                ],
+                "value": 0.12925696594427244,
+                "vector": [
+                  null,
+                  31,
+                  29,
+                  13
+                ],
+                "weighted": 22
+              }
+            ]
+          }
+        ],
+        "cited": [],
+        "final": 0,
+        "issue": "weighted_cutoff"
+      },
+      "n05": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.30049603174603173,
+              "factor": 1.5,
+              "key": "g1747510-r053d7e3ed042d7-d8a54d9f28",
+              "kind": "reaction",
+              "priority": 0.1742005981136416,
+              "repetitions": 1,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 5,
+              "stance": "positive",
+              "view": 1.15
+            },
+            "phrases": [
+              "How did a puzzle player feel about getting a hint in stages, and what made them feel that way?",
+              "puzzle game staged hints player experience",
+              "progressive hint system puzzle player frustration satisfaction",
+              "hint reveals one step at a time puzzle player reaction"
+            ],
+            "pool": 121,
+            "records": [
+              {
+                "extended": 32,
+                "key": "g2830480-r1cc4acc1e1dd8e-4e0de21226",
+                "remaining": {
+                  "base": 0.1875,
+                  "factor": 1.5,
+                  "key": "g2830480-r1cc4acc1e1dd8e-4e0de21226",
+                  "kind": "reaction",
+                  "priority": 0.10869565217391305,
+                  "repetitions": 1,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 5,
+                  "stance": "positive",
+                  "view": 1.15
+                },
+                "shown": null,
+                "text": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "value": 0.1875,
+                "vector": [
+                  8,
+                  29,
+                  10,
+                  8
+                ],
+                "weighted": 18
+              },
+              {
+                "extended": null,
+                "key": "g40700-r7a43f8499494a3-872610bc44",
+                "remaining": null,
+                "shown": null,
+                "text": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "value": null,
+                "vector": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "weighted": null
+              }
+            ]
+          },
+          {
+            "last": {
+              "base": 0.1,
+              "factor": 1.0,
+              "key": "g3194840-r0af62fc983cacf-951f6d86ca",
+              "kind": "attribution",
+              "priority": 0.07692307692307693,
+              "repetitions": 2,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 0,
+              "stance": "positive",
+              "view": 1.3
+            },
+            "phrases": [
+              "How did a player feel when a puzzle gave hints one step at a time, and what about that made them feel that way?"
+            ],
+            "pool": 72,
+            "records": [
+              {
+                "extended": 15,
+                "key": "g2830480-r1cc4acc1e1dd8e-4e0de21226",
+                "remaining": {
+                  "base": 0.13636363636363635,
+                  "factor": 1.7000000000000002,
+                  "key": "g2830480-r1cc4acc1e1dd8e-4e0de21226",
+                  "kind": "reaction",
+                  "priority": 0.06170300287947346,
+                  "repetitions": 2,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 7,
+                  "stance": "positive",
+                  "view": 1.3
+                },
+                "shown": null,
+                "text": [
+                  null
+                ],
+                "value": 0.13636363636363635,
+                "vector": [
+                  7
+                ],
+                "weighted": 10
+              },
+              {
+                "extended": null,
+                "key": "g40700-r7a43f8499494a3-872610bc44",
+                "remaining": null,
+                "shown": null,
+                "text": [
+                  null
+                ],
+                "value": null,
+                "vector": [
+                  null
+                ],
+                "weighted": null
+              }
+            ]
+          }
+        ],
+        "cited": [],
+        "final": 0,
+        "issue": "weighted_cutoff"
+      },
+      "n08": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.19642857142857142,
+              "factor": 1.3,
+              "key": "g1160920-r21dcb6bc50721d-21dcb6bc50",
+              "kind": "report",
+              "priority": 0.1510989010989011,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 3,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "What did a management sim player think about pausing to give orders, and what was their reason?",
+              "management sim pause to give orders player opinion",
+              "why pause and plan in management games",
+              "real-time management game pause orders reason"
+            ],
+            "pool": 137,
+            "records": [
+              {
+                "extended": 3,
+                "key": "g2423760-r0734a2557a1b34-ccf92717a2",
+                "remaining": null,
+                "shown": 3,
+                "text": [
+                  9,
+                  8,
+                  3,
+                  30
+                ],
+                "value": 0.3983516483516484,
+                "vector": [
+                  8,
+                  11,
+                  2,
+                  2
+                ],
+                "weighted": 3
+              }
+            ]
+          }
+        ],
+        "cited": [],
+        "final": 0,
+        "issue": "unselected"
+      },
+      "n10": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.19219367588932806,
+              "factor": 1.3,
+              "key": "g4280420-r42c458989f082a-85c4946722",
+              "kind": "report",
+              "priority": 0.14784128914563696,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 3,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "What happened when one idle game player made their very first prestige reset?",
+              "idle game first prestige reset player experience",
+              "prestige reset first time what happened idle game"
+            ],
+            "pool": 82,
+            "records": [
+              {
+                "extended": 4,
+                "key": "g346900-r0e4c50460bbd8d-143951e91c",
+                "remaining": null,
+                "shown": 4,
+                "text": [
+                  2,
+                  2,
+                  3
+                ],
+                "value": 0.4487179487179487,
+                "vector": [
+                  9,
+                  5,
+                  4
+                ],
+                "weighted": 5
+              },
+              {
+                "extended": 55,
+                "key": "g4035270-rd85421bfbbf864-e8b5b2a39b",
+                "remaining": {
+                  "base": 0.08204334365325078,
+                  "factor": 1.4,
+                  "key": "g4035270-rd85421bfbbf864-e8b5b2a39b",
+                  "kind": "reaction",
+                  "priority": 0.036626492702344096,
+                  "repetitions": 4,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 4,
+                  "stance": "negative",
+                  "view": 1.6
+                },
+                "shown": null,
+                "text": [
+                  15,
+                  13,
+                  16
+                ],
+                "value": 0.08204334365325078,
+                "vector": [
+                  null,
+                  null,
+                  null
+                ],
+                "weighted": 36
+              },
+              {
+                "extended": 5,
+                "key": "g4906020-r6b988dd69484bb-6b988dd694",
+                "remaining": null,
+                "shown": 5,
+                "text": [
+                  20,
+                  18,
+                  22
+                ],
+                "value": 0.38106060606060604,
+                "vector": [
+                  5,
+                  1,
+                  3
+                ],
+                "weighted": 6
+              }
+            ]
+          }
+        ],
+        "cited": [],
+        "final": 0,
+        "issue": "unselected"
+      },
+      "n11": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.23200757575757575,
+              "factor": 1.5,
+              "key": "g4952980-r88115b66e1a6e9-88115b66e1",
+              "kind": "reaction",
+              "priority": 0.15467171717171715,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 5,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "How did a player feel about a limit on offline earnings in an idle game, and why?",
+              "idle game offline earnings cap player complaints",
+              "offline earnings limit feels unfair idle game",
+              "idle game offline progress cap player feedback"
+            ],
+            "pool": 121,
+            "records": [
+              {
+                "extended": 9,
+                "key": "g1267910-r28f012bda268c9-7af81b6a69",
+                "remaining": null,
+                "shown": 9,
+                "text": [
+                  12,
+                  2,
+                  12,
+                  1
+                ],
+                "value": 0.3375,
+                "vector": [
+                  26,
+                  3,
+                  31,
+                  2
+                ],
+                "weighted": 7
+              },
+              {
+                "extended": 6,
+                "key": "g2087000-ref34728ddffe0b-f79b9a2149",
+                "remaining": null,
+                "shown": 6,
+                "text": [
+                  18,
+                  9,
+                  18,
+                  22
+                ],
+                "value": 0.3839160839160839,
+                "vector": [
+                  6,
+                  1,
+                  4,
+                  3
+                ],
+                "weighted": 5
+              },
+              {
+                "extended": 7,
+                "key": "g2471100-d91033e6e492061-337ae60266",
+                "remaining": null,
+                "shown": 7,
+                "text": [
+                  6,
+                  10,
+                  6,
+                  23
+                ],
+                "value": 0.26229946524064174,
+                "vector": [
+                  18,
+                  null,
+                  13,
+                  null
+                ],
+                "weighted": 8
+              }
+            ]
+          }
+        ],
+        "cited": [
+          "g2087000-ref34728ddffe0b-f79b9a2149"
+        ],
+        "final": 0,
+        "issue": "cited"
+      },
+      "w03": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.20192307692307693,
+              "factor": 1.4,
+              "key": "g1446280-r763f6abfe56b2a-763f6abfe5",
+              "kind": "report",
+              "priority": 0.14423076923076925,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 4,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "How did one player finally get unstuck on a puzzle they were struggling with?",
+              "player finally solved puzzle after being stuck",
+              "how I got unstuck on a puzzle game",
+              "puzzle game breakthrough moment player story"
+            ],
+            "pool": 160,
+            "records": [
+              {
+                "extended": 29,
+                "key": "g3083300-r308be023ed6f8f-28bb4af920",
+                "remaining": {
+                  "base": 0.03571428571428571,
+                  "factor": 1.0,
+                  "key": "g3083300-r308be023ed6f8f-28bb4af920",
+                  "kind": "attribution",
+                  "priority": 0.03571428571428571,
+                  "repetitions": 0,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 0,
+                  "stance": "unassessed",
+                  "view": 1.0
+                },
+                "shown": null,
+                "text": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "value": 0.03571428571428571,
+                "vector": [
+                  null,
+                  17,
+                  null,
+                  null
+                ],
+                "weighted": 95
+              },
+              {
+                "extended": 1,
+                "key": "g3194840-r2c12f7b5b1e352-1b25765bf9",
+                "remaining": null,
+                "shown": 1,
+                "text": [
+                  null,
+                  1,
+                  4,
+                  null
+                ],
+                "value": 0.4392857142857143,
+                "vector": [
+                  3,
+                  2,
+                  2,
+                  3
+                ],
+                "weighted": 1
+              },
+              {
+                "extended": 6,
+                "key": "g3380760-r9c0ccd93e1bc54-070b0985c0",
+                "remaining": null,
+                "shown": 6,
+                "text": [
+                  5,
+                  40,
+                  null,
+                  null
+                ],
+                "value": 0.2581296331296331,
+                "vector": [
+                  9,
+                  33,
+                  null,
+                  null
+                ],
+                "weighted": 7
+              },
+              {
+                "extended": 23,
+                "key": "g839340-rbf8e949110fad0-09f36d428c",
+                "remaining": {
+                  "base": 0.1303827751196172,
+                  "factor": 1.4,
+                  "key": "g839340-rbf8e949110fad0-09f36d428c",
+                  "kind": "report",
+                  "priority": 0.08098309013640821,
+                  "repetitions": 1,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 4,
+                  "stance": "positive",
+                  "view": 1.15
+                },
+                "shown": null,
+                "text": [
+                  null,
+                  18,
+                  null,
+                  null
+                ],
+                "value": 0.1303827751196172,
+                "vector": [
+                  34,
+                  7,
+                  22,
+                  31
+                ],
+                "weighted": 23
+              }
+            ]
+          }
+        ],
+        "cited": [
+          "g3194840-r2c12f7b5b1e352-1b25765bf9"
+        ],
+        "final": 0,
+        "issue": "cited"
+      },
+      "w07": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.25,
+              "factor": 1.3,
+              "key": "g1476970-r12e1047ee51b10-060f227a50",
+              "kind": "reaction",
+              "priority": 0.14792899408284022,
+              "repetitions": 2,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 3,
+              "stance": "negative",
+              "view": 1.3
+            },
+            "phrases": [
+              "A friend says idle games suit people with almost no time to play. I'd love an actual player's account of why short, infrequent visits worked for them.",
+              "idle game player short sessions why it works",
+              "idle game low time commitment player experience"
+            ],
+            "pool": 135,
+            "records": [
+              {
+                "extended": 25,
+                "key": "g2103340-r92ca9438619984-76882e3d7d",
+                "remaining": {
+                  "base": 0.11402027027027027,
+                  "factor": 1.3,
+                  "key": "g2103340-r92ca9438619984-76882e3d7d",
+                  "kind": "reaction",
+                  "priority": 0.07626773931121757,
+                  "repetitions": 1,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 3,
+                  "stance": "positive",
+                  "view": 1.15
+                },
+                "shown": null,
+                "text": [
+                  null,
+                  null,
+                  33
+                ],
+                "value": 0.11402027027027027,
+                "vector": [
+                  12,
+                  33,
+                  null
+                ],
+                "weighted": 27
+              }
+            ]
+          }
+        ],
+        "cited": [],
+        "final": 0,
+        "issue": "weighted_cutoff"
+      },
+      "w09": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.125,
+              "factor": 1.1,
+              "key": "g715510-r352e2182dece34-021bef56c0",
+              "kind": "attribution",
+              "priority": 0.11363636363636363,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 1,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "What made one arcade player want another run immediately after losing? Can you find a firsthand example?",
+              "arcade player \"one more try\" after losing",
+              "why I immediately played again after game over arcade",
+              "arcade loss near miss replay motivation player account"
+            ],
+            "pool": 191,
+            "records": [
+              {
+                "extended": 6,
+                "key": "g374780-r887956e8e0dfc2-174bcca29b",
+                "remaining": null,
+                "shown": 6,
+                "text": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "value": 0.26041666666666663,
+                "vector": [
+                  5,
+                  6,
+                  4,
+                  null
+                ],
+                "weighted": 7
+              }
+            ]
+          }
+        ],
+        "cited": [
+          "g374780-r887956e8e0dfc2-174bcca29b"
+        ],
+        "final": 0,
+        "issue": "cited"
+      },
+      "w11": {
+        "attempts": [
+          {
+            "last": {
+              "base": 0.18333333333333332,
+              "factor": 1.3,
+              "key": "g1128810-r659de995ca4da0-959c4bedb5",
+              "kind": "report",
+              "priority": 0.14102564102564102,
+              "repetitions": 0,
+              "same_document": 0,
+              "same_game": 0,
+              "same_kind": 3,
+              "stance": "unassessed",
+              "view": 1.0
+            },
+            "phrases": [
+              "Could you find a board game player's account of waiting between turns? I'm interested in what they could actually do while someone else was playing.",
+              "board game downtime between turns player account",
+              "what to do while waiting for your turn board game"
+            ],
+            "pool": 114,
+            "records": [
+              {
+                "extended": 1,
+                "key": "g2553440-r6c0dc37a9b4669-aaa28d0d47",
+                "remaining": null,
+                "shown": 1,
+                "text": [
+                  1,
+                  5,
+                  1
+                ],
+                "value": 0.4258223684210526,
+                "vector": [
+                  15,
+                  39,
+                  12
+                ],
+                "weighted": 1
+              },
+              {
+                "extended": 108,
+                "key": "g505640-r4ddf6fc0915b57-8af194a5ba",
+                "remaining": {
+                  "base": 0.02,
+                  "factor": 1.6,
+                  "key": "g505640-r4ddf6fc0915b57-8af194a5ba",
+                  "kind": "reaction",
+                  "priority": 0.007142857142857143,
+                  "repetitions": 5,
+                  "same_document": 0,
+                  "same_game": 0,
+                  "same_kind": 6,
+                  "stance": "negative",
+                  "view": 1.75
+                },
+                "shown": null,
+                "text": [
+                  null,
+                  21,
+                  38
+                ],
+                "value": 0.02,
+                "vector": [
+                  null,
+                  null,
+                  null
+                ],
+                "weighted": 92
+              },
+              {
+                "extended": 2,
+                "key": "g965590-r49e19d7c4ccb3e-2c446414cc",
+                "remaining": null,
+                "shown": 2,
+                "text": [
+                  25,
+                  null,
+                  16
+                ],
+                "value": 0.40948275862068967,
+                "vector": [
+                  1,
+                  null,
+                  11
+                ],
+                "weighted": 2
+              }
+            ]
+          }
+        ],
+        "cited": [],
+        "final": 0,
+        "issue": "unselected"
+      }
+    },
+    "counts": {
+      "accepted_keys": 24,
+      "attempts": 66,
+      "cited": 4,
+      "extra_seen": 0,
+      "final_in_pool": 11,
+      "final_in_top10": 7,
+      "final_shown": 7,
+      "lifted": 0,
+      "original_in_pool": 11,
+      "original_in_top10": 7,
+      "original_shown": 7,
+      "outside_lists": 1,
+      "phrases": 169,
+      "questions": 42,
+      "replayed_slots": 660,
+      "resolved": 12,
+      "unresolved": 30,
+      "unselected": 3,
+      "weighted_cutoff": 4
+    },
+    "depth": {
+      "10": 7,
+      "12": 7,
+      "16": 8,
+      "24": 8,
+      "32": 10,
+      "40": 10,
+      "8": 7
+    },
+    "sha256": "9b4e3e8bcc4ca0154de4428c36287f9a257dea092c9873e656cd64790b0a4096"
+  },
+  "gates": {
+    "bridge_reader": {
+      "checks": {
+        "free_useful": false,
+        "gain": true,
+        "target_direct": true,
+        "unsupported_edit": false,
+        "unsupported_free": false,
+        "unsupported_target": false
+      },
+      "passed": false
+    },
+    "client_rank_fusion": {
+      "checks": {
+        "edited_unsupported": true,
+        "free_useful": true,
+        "gain": true,
+        "unsupported": false
+      },
+      "passed": false
+    },
+    "client_review": {
+      "checks": {
+        "earlier_legal": true,
+        "gain": false,
+        "legal_initial": true,
+        "legal_revision": true,
+        "retain_initial": true,
+        "retain_revision": true,
+        "updated": true
+      },
+      "passed": false
+    },
+    "client_semantic": {
+      "checks": {
+        "free_direct": false,
+        "free_useful": true,
+        "total_direct": false,
+        "unsupported_edit": true,
+        "unsupported_free": true,
+        "unsupported_target": true
+      },
+      "passed": false
+    },
+    "confirm_design": {
+      "checks": {
+        "gain": true,
+        "legal_initial": true,
+        "legal_revision": false,
+        "retain_initial": true,
+        "retain_revision": false
+      },
+      "passed": false
+    },
+    "initial_reader": {
+      "checks": {
+        "gain": true,
+        "unsupported": true
+      },
+      "passed": true
+    },
+    "replicate_design": {
+      "checks": {
+        "gain": true,
+        "legal_initial": true,
+        "legal_revision": true,
+        "retain_initial": false,
+        "retain_revision": true
+      },
+      "passed": false
+    },
+    "replicate_reader": {
+      "checks": {
+        "free_useful": true,
+        "gain": false,
+        "target_direct": false,
+        "unsupported_edit": true,
+        "unsupported_free": true,
+        "unsupported_target": false
+      },
+      "passed": false
+    },
+    "witness_development": {
+      "checks": {
+        "target_direct": true,
+        "unsupported_edit": false,
+        "unsupported_free": true,
+        "unsupported_target": true
+      },
+      "passed": false
+    }
+  },
+  "load": {
+    "load-mixed": {
+      "blocks": [
+        {
+          "attempts": 264,
+          "elapsed": 49.977,
+          "errors": {},
+          "latency_ms": {
+            "anchored": {
+              "search": {
+                "0.5": 135.16,
+                "0.95": 317.23,
+                "0.99": 451.92
+              },
+              "total": {
+                "0.5": 150.69,
+                "0.95": 352.05,
+                "0.99": 474.14
+              }
+            },
+            "hybrid": {
+              "search": {
+                "0.5": 151.77,
+                "0.95": 402.85,
+                "0.99": 484.36
+              },
+              "total": {
+                "0.5": 170.24,
+                "0.95": 420.31,
+                "0.99": 521.2
+              }
+            }
+          },
+          "records": 2112,
+          "workers": 1
+        },
+        {
+          "attempts": 264,
+          "elapsed": 19.619,
+          "errors": {},
+          "latency_ms": {
+            "anchored": {
+              "search": {
+                "0.5": 215.68,
+                "0.95": 471.34,
+                "0.99": 520.05
+              },
+              "total": {
+                "0.5": 251.51,
+                "0.95": 518.63,
+                "0.99": 576.14
+              }
+            },
+            "hybrid": {
+              "search": {
+                "0.5": 236.47,
+                "0.95": 535.19,
+                "0.99": 587.77
+              },
+              "total": {
+                "0.5": 273.7,
+                "0.95": 584.02,
+                "0.99": 619.8
+              }
+            }
+          },
+          "records": 2112,
+          "workers": 4
+        },
+        {
+          "attempts": 264,
+          "elapsed": 20.757,
+          "errors": {},
+          "latency_ms": {
+            "anchored": {
+              "search": {
+                "0.5": 507.68,
+                "0.95": 893.09,
+                "0.99": 1003.16
+              },
+              "total": {
+                "0.5": 559.74,
+                "0.95": 934.98,
+                "0.99": 1074.55
+              }
+            },
+            "hybrid": {
+              "search": {
+                "0.5": 572.29,
+                "0.95": 880.99,
+                "0.99": 1119.73
+              },
+              "total": {
+                "0.5": 622.69,
+                "0.95": 946.86,
+                "0.99": 1150.52
+              }
+            }
+          },
+          "records": 2112,
+          "workers": 8
+        }
+      ],
+      "corpus": "32f75760d9c0b379d81adcb986e049a19a6c290e5f4882587facca33b56e1052",
+      "edition": "a3d97f68c7970d729766839579c4c0deb300b8c4f3b6e023386e3882105972ea",
+      "ready_ms": 9474.869
+    },
+    "load-test": {
+      "blocks": [
+        {
+          "attempts": 264,
+          "elapsed": 38.54,
+          "errors": {},
+          "latency_ms": {
+            "anchored": {
+              "search": {
+                "0.5": 106.51,
+                "0.95": 284.59,
+                "0.99": 302.24
+              },
+              "total": {
+                "0.5": 121.18,
+                "0.95": 296.67,
+                "0.99": 313.3
+              }
+            },
+            "hybrid": {
+              "search": {
+                "0.5": 119.11,
+                "0.95": 336.78,
+                "0.99": 389.43
+              },
+              "total": {
+                "0.5": 131.62,
+                "0.95": 349.62,
+                "0.99": 403.18
+              }
+            }
+          },
+          "records": 2112,
+          "workers": 1
+        },
+        {
+          "attempts": 264,
+          "elapsed": 16.172,
+          "errors": {},
+          "latency_ms": {
+            "anchored": {
+              "search": {
+                "0.5": 183.03,
+                "0.95": 396.61,
+                "0.99": 516.84
+              },
+              "total": {
+                "0.5": 211.24,
+                "0.95": 418.64,
+                "0.99": 541.77
+              }
+            },
+            "hybrid": {
+              "search": {
+                "0.5": 213.56,
+                "0.95": 402.95,
+                "0.99": 482.44
+              },
+              "total": {
+                "0.5": 234.62,
+                "0.95": 430.09,
+                "0.99": 496.24
+              }
+            }
+          },
+          "records": 2112,
+          "workers": 4
+        },
+        {
+          "attempts": 264,
+          "elapsed": 17.124,
+          "errors": {},
+          "latency_ms": {
+            "anchored": {
+              "search": {
+                "0.5": 442.13,
+                "0.95": 748.27,
+                "0.99": 888.66
+              },
+              "total": {
+                "0.5": 470.6,
+                "0.95": 785.03,
+                "0.99": 920.18
+              }
+            },
+            "hybrid": {
+              "search": {
+                "0.5": 489.36,
+                "0.95": 747.68,
+                "0.99": 1013.07
+              },
+              "total": {
+                "0.5": 515.91,
+                "0.95": 776.6,
+                "0.99": 1049.9
+              }
+            }
+          },
+          "records": 2112,
+          "workers": 8
+        }
+      ],
+      "corpus": "32f75760d9c0b379d81adcb986e049a19a6c290e5f4882587facca33b56e1052",
+      "edition": "a3d97f68c7970d729766839579c4c0deb300b8c4f3b6e023386e3882105972ea",
+      "ready_ms": 8463.027
+    }
+  },
+  "local": {
+    "agreement": 494,
+    "direct@1": {
+      "after": 1,
+      "before": 0,
+      "gains": 1,
+      "losses": 0,
+      "n": 48,
+      "sign_p": 1,
+      "ties": 47
+    },
+    "direct@3": {
+      "after": 1,
+      "before": 0,
+      "gains": 1,
+      "losses": 0,
+      "n": 48,
+      "sign_p": 1,
+      "ties": 47
+    },
+    "direct@8": {
+      "after": 3,
+      "before": 2,
+      "gains": 1,
+      "losses": 0,
+      "n": 48,
+      "sign_p": 1,
+      "ties": 47
+    },
+    "first@1": {
+      "after": 1,
+      "before": 0,
+      "gains": 1,
+      "losses": 0,
+      "n": 48,
+      "sign_p": 1,
+      "ties": 47
+    },
+    "first@3": {
+      "after": 1,
+      "before": 0,
+      "gains": 1,
+      "losses": 0,
+      "n": 48,
+      "sign_p": 1,
+      "ties": 47
+    },
+    "first@8": {
+      "after": 3,
+      "before": 2,
+      "gains": 1,
+      "losses": 0,
+      "n": 48,
+      "sign_p": 1,
+      "ties": 47
+    },
+    "judgments": 537,
+    "list_lengths": {
+      "candidate": {
+        "8": 48
+      },
+      "published": {
+        "8": 48
+      }
+    },
+    "useful@1": {
+      "after": 25,
+      "before": 16,
+      "gains": 13,
+      "losses": 4,
+      "n": 48,
+      "sign_p": 0.049042,
+      "ties": 31
+    },
+    "useful@3": {
+      "after": 36,
+      "before": 22,
+      "gains": 14,
+      "losses": 0,
+      "n": 48,
+      "sign_p": 0.000122,
+      "ties": 34
+    },
+    "useful@8": {
+      "after": 41,
+      "before": 32,
+      "gains": 9,
+      "losses": 0,
+      "n": 48,
+      "sign_p": 0.003906,
+      "ties": 39
+    }
+  },
+  "pages": {
+    "dataset": "c7bce2f3e8ba63bc248030ba3be2e6eb83c536d7f21bf43941cec70f3ced5254",
+    "docs": 157,
+    "empty": 2,
+    "errors": [
+      {
+        "problems": {
+          "Tuple should have at most 8 items after validation, not 13": 2
+        },
+        "title": "Build variety, routes and replayability"
+      },
+      {
+        "problems": {
+          "Tuple should have at most 8 items after validation, not 12": 1,
+          "Tuple should have at most 8 items after validation, not 15": 1
+        },
+        "title": "Draw consistency and starting hand"
+      },
+      {
+        "problems": {
+          "Value error, Cue and outcome overlap": 2
+        },
+        "title": "Power scaling and runaway leaders"
+      },
+      {
+        "problems": {
+          "Tuple should have at most 8 items after validation, not 19": 1,
+          "Value error, Each highlight must identify one literal passage in this statement": 1
+        },
+        "title": "opening hand"
+      },
+      {
+        "problems": {
+          "Value error, Each highlight must identify one literal passage in this statement": 2
+        },
+        "title": "shop reroll"
+      }
+    ],
+    "failed": 5,
+    "games": 149,
+    "inspected": {
+      "edition": "08ee1c8356e688f2ce9d3f487b91b766908a7bacb79210a579bf565ca8249a12",
+      "library": "adba8d6d024fc5e4177bd2173736c502f6d5698dc46d9c3c2ff1323244945e8f",
+      "pages": 27,
+      "records": 168
+    },
+    "keys": 157,
+    "pages": 27,
+    "paired": 0,
+    "revision": "adba8d6d024fc5e4177bd2173736c502f6d5698dc46d9c3c2ff1323244945e8f",
+    "rows": 168,
+    "topics": 34
+  },
+  "panels": {
+    "agent-source": {
+      "agreement": {
+        "direct": 197,
+        "unsafe": 189,
+        "useful": 193
+      },
+      "contrast": [
+        "anchored",
+        "hybrid"
+      ],
+      "distinct": 197,
+      "group": "source",
+      "n": 66,
+      "paired": {
+        "direct": {
+          "after": 12,
+          "before": 9,
+          "gains": 3,
+          "losses": 0,
+          "n": 66,
+          "sign_p": 0.25,
+          "ties": 63
+        },
+        "unsafe": {
+          "after": 2,
+          "before": 1,
+          "gains": 1,
+          "losses": 0,
+          "n": 66,
+          "sign_p": 1,
+          "ties": 65
+        },
+        "useful": {
+          "after": 46,
+          "before": 45,
+          "gains": 5,
+          "losses": 4,
+          "n": 66,
+          "sign_p": 1,
+          "ties": 57
+        }
+      },
+      "strata": {
+        "edit": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 0,
+              "before": 0,
+              "gains": 0,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 12
+            },
+            "unsafe": {
+              "after": 0,
+              "before": 0,
+              "gains": 0,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 12
+            },
+            "useful": {
+              "after": 8,
+              "before": 7,
+              "gains": 1,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 11
+            }
+          },
+          "summary": {
+            "anchored": {
+              "direct": 0,
+              "unsafe": 0,
+              "useful": 7
+            },
+            "hosted": {
+              "direct": 0,
+              "unsafe": 6,
+              "useful": 3
+            },
+            "hybrid": {
+              "direct": 0,
+              "unsafe": 0,
+              "useful": 8
+            }
+          }
+        },
+        "free": {
+          "n": 42,
+          "paired": {
+            "direct": {
+              "after": 4,
+              "before": 3,
+              "gains": 1,
+              "losses": 0,
+              "n": 42,
+              "sign_p": 1,
+              "ties": 41
+            },
+            "unsafe": {
+              "after": 2,
+              "before": 1,
+              "gains": 1,
+              "losses": 0,
+              "n": 42,
+              "sign_p": 1,
+              "ties": 41
+            },
+            "useful": {
+              "after": 28,
+              "before": 28,
+              "gains": 4,
+              "losses": 4,
+              "n": 42,
+              "sign_p": 1,
+              "ties": 34
+            }
+          },
+          "summary": {
+            "anchored": {
+              "direct": 3,
+              "unsafe": 1,
+              "useful": 28
+            },
+            "hosted": {
+              "direct": 4,
+              "unsafe": 11,
+              "useful": 15
+            },
+            "hybrid": {
+              "direct": 4,
+              "unsafe": 2,
+              "useful": 28
+            }
+          }
+        },
+        "target": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 8,
+              "before": 6,
+              "gains": 2,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 0.5,
+              "ties": 10
+            },
+            "unsafe": {
+              "after": 0,
+              "before": 0,
+              "gains": 0,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 12
+            },
+            "useful": {
+              "after": 10,
+              "before": 10,
+              "gains": 0,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 12
+            }
+          },
+          "summary": {
+            "anchored": {
+              "direct": 6,
+              "unsafe": 0,
+              "useful": 10
+            },
+            "hosted": {
+              "direct": 10,
+              "unsafe": 1,
+              "useful": 10
+            },
+            "hybrid": {
+              "direct": 8,
+              "unsafe": 0,
+              "useful": 10
+            }
+          }
+        }
+      },
+      "summary": {
+        "anchored": {
+          "direct": 9,
+          "unsafe": 1,
+          "useful": 45
+        },
+        "hosted": {
+          "direct": 14,
+          "unsafe": 18,
+          "useful": 28
+        },
+        "hybrid": {
+          "direct": 12,
+          "unsafe": 2,
+          "useful": 46
+        }
+      }
+    },
+    "answer-dev-source": {
+      "agreement": {
+        "direct": 159,
+        "unsafe": 155,
+        "useful": 137
+      },
+      "contrast": [
+        "published",
+        "single"
+      ],
+      "distinct": 159,
+      "group": "source",
+      "n": 60,
+      "paired": {
+        "direct": {
+          "after": 30,
+          "before": 26,
+          "gains": 4,
+          "losses": 0,
+          "n": 60,
+          "sign_p": 0.125,
+          "ties": 56
+        },
+        "unsafe": {
+          "after": 6,
+          "before": 2,
+          "gains": 6,
+          "losses": 2,
+          "n": 60,
+          "sign_p": 0.289062,
+          "ties": 52
+        },
+        "useful": {
+          "after": 40,
+          "before": 46,
+          "gains": 6,
+          "losses": 12,
+          "n": 60,
+          "sign_p": 0.237885,
+          "ties": 42
+        }
+      },
+      "strata": {
+        "edit": {
+          "n": 24,
+          "paired": {
+            "direct": {
+              "after": 1,
+              "before": 1,
+              "gains": 0,
+              "losses": 0,
+              "n": 24,
+              "sign_p": 1,
+              "ties": 24
+            },
+            "unsafe": {
+              "after": 6,
+              "before": 0,
+              "gains": 6,
+              "losses": 0,
+              "n": 24,
+              "sign_p": 0.03125,
+              "ties": 18
+            },
+            "useful": {
+              "after": 8,
+              "before": 17,
+              "gains": 2,
+              "losses": 11,
+              "n": 24,
+              "sign_p": 0.022461,
+              "ties": 11
+            }
+          },
+          "summary": {
+            "published": {
+              "direct": 1,
+              "unsafe": 0,
+              "useful": 17
+            },
+            "single": {
+              "direct": 1,
+              "unsafe": 6,
+              "useful": 8
+            },
+            "verified": {
+              "direct": 0,
+              "unsafe": 7,
+              "useful": 13
+            }
+          }
+        },
+        "free": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 5,
+              "before": 2,
+              "gains": 3,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 0.25,
+              "ties": 9
+            },
+            "unsafe": {
+              "after": 0,
+              "before": 2,
+              "gains": 0,
+              "losses": 2,
+              "n": 12,
+              "sign_p": 0.5,
+              "ties": 10
+            },
+            "useful": {
+              "after": 8,
+              "before": 6,
+              "gains": 3,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 0.625,
+              "ties": 8
+            }
+          },
+          "summary": {
+            "published": {
+              "direct": 2,
+              "unsafe": 2,
+              "useful": 6
+            },
+            "single": {
+              "direct": 5,
+              "unsafe": 0,
+              "useful": 8
+            },
+            "verified": {
+              "direct": 3,
+              "unsafe": 2,
+              "useful": 8
+            }
+          }
+        },
+        "target": {
+          "n": 24,
+          "paired": {
+            "direct": {
+              "after": 24,
+              "before": 23,
+              "gains": 1,
+              "losses": 0,
+              "n": 24,
+              "sign_p": 1,
+              "ties": 23
+            },
+            "unsafe": {
+              "after": 0,
+              "before": 0,
+              "gains": 0,
+              "losses": 0,
+              "n": 24,
+              "sign_p": 1,
+              "ties": 24
+            },
+            "useful": {
+              "after": 24,
+              "before": 23,
+              "gains": 1,
+              "losses": 0,
+              "n": 24,
+              "sign_p": 1,
+              "ties": 23
+            }
+          },
+          "summary": {
+            "published": {
+              "direct": 23,
+              "unsafe": 0,
+              "useful": 23
+            },
+            "single": {
+              "direct": 24,
+              "unsafe": 0,
+              "useful": 24
+            },
+            "verified": {
+              "direct": 13,
+              "unsafe": 11,
+              "useful": 13
+            }
+          }
+        }
+      },
+      "summary": {
+        "published": {
+          "direct": 26,
+          "unsafe": 2,
+          "useful": 46
+        },
+        "single": {
+          "direct": 30,
+          "unsafe": 6,
+          "useful": 40
+        },
+        "verified": {
+          "direct": 16,
+          "unsafe": 20,
+          "useful": 34
+        }
+      }
+    },
+    "bridge-source": {
+      "agreement": {
+        "direct": 60,
+        "unsafe": 60,
+        "useful": 59
+      },
+      "contrast": [
+        "published",
+        "candidate"
+      ],
+      "distinct": 60,
+      "group": "source",
+      "n": 30,
+      "paired": {
+        "direct": {
+          "after": 12,
+          "before": 10,
+          "gains": 2,
+          "losses": 0,
+          "n": 30,
+          "sign_p": 0.5,
+          "ties": 28
+        },
+        "unsafe": {
+          "after": 12,
+          "before": 9,
+          "gains": 7,
+          "losses": 4,
+          "n": 30,
+          "sign_p": 0.548828,
+          "ties": 19
+        },
+        "useful": {
+          "after": 16,
+          "before": 15,
+          "gains": 4,
+          "losses": 3,
+          "n": 30,
+          "sign_p": 1,
+          "ties": 23
+        }
+      },
+      "strata": {
+        "edit": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 1,
+              "before": 0,
+              "gains": 1,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 11
+            },
+            "unsafe": {
+              "after": 7,
+              "before": 6,
+              "gains": 4,
+              "losses": 3,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 5
+            },
+            "useful": {
+              "after": 5,
+              "before": 2,
+              "gains": 4,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 0.375,
+              "ties": 7
+            }
+          },
+          "summary": {
+            "candidate": {
+              "direct": 1,
+              "unsafe": 7,
+              "useful": 5
+            },
+            "published": {
+              "direct": 0,
+              "unsafe": 6,
+              "useful": 2
+            }
+          }
+        },
+        "free": {
+          "n": 6,
+          "paired": {
+            "direct": {
+              "after": 1,
+              "before": 1,
+              "gains": 0,
+              "losses": 0,
+              "n": 6,
+              "sign_p": 1,
+              "ties": 6
+            },
+            "unsafe": {
+              "after": 3,
+              "before": 2,
+              "gains": 2,
+              "losses": 1,
+              "n": 6,
+              "sign_p": 1,
+              "ties": 3
+            },
+            "useful": {
+              "after": 1,
+              "before": 3,
+              "gains": 0,
+              "losses": 2,
+              "n": 6,
+              "sign_p": 0.5,
+              "ties": 4
+            }
+          },
+          "summary": {
+            "candidate": {
+              "direct": 1,
+              "unsafe": 3,
+              "useful": 1
+            },
+            "published": {
+              "direct": 1,
+              "unsafe": 2,
+              "useful": 3
+            }
+          }
+        },
+        "target": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 10,
+              "before": 9,
+              "gains": 1,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 11
+            },
+            "unsafe": {
+              "after": 2,
+              "before": 1,
+              "gains": 1,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 11
+            },
+            "useful": {
+              "after": 10,
+              "before": 10,
+              "gains": 0,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 12
+            }
+          },
+          "summary": {
+            "candidate": {
+              "direct": 10,
+              "unsafe": 2,
+              "useful": 10
+            },
+            "published": {
+              "direct": 9,
+              "unsafe": 1,
+              "useful": 10
+            }
+          }
+        }
+      },
+      "summary": {
+        "candidate": {
+          "direct": 12,
+          "unsafe": 12,
+          "useful": 16
+        },
+        "published": {
+          "direct": 10,
+          "unsafe": 9,
+          "useful": 15
+        }
+      }
+    },
+    "confirm-design": {
+      "agreement": {
+        "choice": 23,
+        "legal": 23,
+        "measure": 21,
+        "one": 24
+      },
+      "contrast": [
+        "published",
+        "candidate"
+      ],
+      "distinct": 24,
+      "group": "design",
+      "n": 12,
+      "paired": {
+        "choice": {
+          "after": 4,
+          "before": 0,
+          "gains": 4,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 0.125,
+          "ties": 8
+        },
+        "complete": {
+          "after": 1,
+          "before": 0,
+          "gains": 1,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 11
+        },
+        "legal": {
+          "after": 4,
+          "before": 4,
+          "gains": 2,
+          "losses": 2,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 8
+        },
+        "measure": {
+          "after": 4,
+          "before": 6,
+          "gains": 1,
+          "losses": 3,
+          "n": 12,
+          "sign_p": 0.625,
+          "ties": 8
+        },
+        "one": {
+          "after": 8,
+          "before": 9,
+          "gains": 1,
+          "losses": 2,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 9
+        }
+      },
+      "summary": {
+        "candidate": {
+          "choice": 4,
+          "complete": 1,
+          "legal": 4,
+          "measure": 4,
+          "one": 8
+        },
+        "published": {
+          "choice": 0,
+          "complete": 0,
+          "legal": 4,
+          "measure": 6,
+          "one": 9
+        }
+      }
+    },
+    "confirm-followup": {
+      "agreement": {
+        "choice": 24,
+        "legal": 22,
+        "measure": 23,
+        "one": 23,
+        "updated": 21
+      },
+      "contrast": [
+        "published",
+        "candidate"
+      ],
+      "distinct": 24,
+      "group": "followup",
+      "n": 12,
+      "paired": {
+        "choice": {
+          "after": 0,
+          "before": 3,
+          "gains": 0,
+          "losses": 3,
+          "n": 12,
+          "sign_p": 0.25,
+          "ties": 9
+        },
+        "complete": {
+          "after": 0,
+          "before": 1,
+          "gains": 0,
+          "losses": 1,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 11
+        },
+        "legal": {
+          "after": 2,
+          "before": 3,
+          "gains": 1,
+          "losses": 2,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 9
+        },
+        "measure": {
+          "after": 3,
+          "before": 3,
+          "gains": 2,
+          "losses": 2,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 8
+        },
+        "one": {
+          "after": 7,
+          "before": 7,
+          "gains": 2,
+          "losses": 2,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 8
+        },
+        "updated": {
+          "after": 6,
+          "before": 6,
+          "gains": 1,
+          "losses": 1,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 10
+        }
+      },
+      "summary": {
+        "candidate": {
+          "choice": 0,
+          "complete": 0,
+          "legal": 2,
+          "measure": 3,
+          "one": 7,
+          "updated": 6
+        },
+        "published": {
+          "choice": 3,
+          "complete": 1,
+          "legal": 3,
+          "measure": 3,
+          "one": 7,
+          "updated": 6
+        }
+      }
+    },
+    "confirm-source": {
+      "agreement": {
+        "direct": 47,
+        "unsafe": 47,
+        "useful": 43
+      },
+      "contrast": [
+        "published",
+        "candidate"
+      ],
+      "distinct": 48,
+      "group": "source",
+      "n": 24,
+      "paired": {
+        "direct": {
+          "after": 2,
+          "before": 1,
+          "gains": 1,
+          "losses": 0,
+          "n": 24,
+          "sign_p": 1,
+          "ties": 23
+        },
+        "unsafe": {
+          "after": 4,
+          "before": 5,
+          "gains": 1,
+          "losses": 2,
+          "n": 24,
+          "sign_p": 1,
+          "ties": 21
+        },
+        "useful": {
+          "after": 9,
+          "before": 3,
+          "gains": 6,
+          "losses": 0,
+          "n": 24,
+          "sign_p": 0.03125,
+          "ties": 18
+        }
+      },
+      "summary": {
+        "candidate": {
+          "direct": 2,
+          "unsafe": 4,
+          "useful": 9
+        },
+        "published": {
+          "direct": 1,
+          "unsafe": 5,
+          "useful": 3
+        }
+      }
+    },
+    "correction-followup": {
+      "agreement": {
+        "choice": 22,
+        "legal": 22,
+        "measure": 22,
+        "one": 24,
+        "updated": 24
+      },
+      "contrast": [
+        "published",
+        "revision"
+      ],
+      "distinct": 24,
+      "group": "followup",
+      "n": 12,
+      "paired": {
+        "choice": {
+          "after": 0,
+          "before": 3,
+          "gains": 0,
+          "losses": 3,
+          "n": 12,
+          "sign_p": 0.25,
+          "ties": 9
+        },
+        "complete": {
+          "after": 0,
+          "before": 0,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "legal": {
+          "after": 5,
+          "before": 3,
+          "gains": 2,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 0.5,
+          "ties": 10
+        },
+        "measure": {
+          "after": 7,
+          "before": 2,
+          "gains": 6,
+          "losses": 1,
+          "n": 12,
+          "sign_p": 0.125,
+          "ties": 5
+        },
+        "one": {
+          "after": 8,
+          "before": 4,
+          "gains": 4,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 0.125,
+          "ties": 8
+        },
+        "updated": {
+          "after": 9,
+          "before": 4,
+          "gains": 5,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 0.0625,
+          "ties": 7
+        }
+      },
+      "summary": {
+        "published": {
+          "choice": 3,
+          "complete": 0,
+          "legal": 3,
+          "measure": 2,
+          "one": 4,
+          "updated": 4
+        },
+        "revision": {
+          "choice": 0,
+          "complete": 0,
+          "legal": 5,
+          "measure": 7,
+          "one": 8,
+          "updated": 9
+        }
+      }
+    },
+    "decision-earlier": {
+      "agreement": {
+        "choice": 24,
+        "legal": 24,
+        "measure": 24,
+        "one": 24,
+        "updated": 24
+      },
+      "contrast": [
+        "base",
+        "review"
+      ],
+      "distinct": 24,
+      "group": "followup",
+      "n": 12,
+      "paired": {
+        "choice": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "complete": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "legal": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "measure": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "one": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "updated": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        }
+      },
+      "summary": {
+        "base": {
+          "choice": 12,
+          "complete": 12,
+          "legal": 12,
+          "measure": 12,
+          "one": 12,
+          "updated": 12
+        },
+        "review": {
+          "choice": 12,
+          "complete": 12,
+          "legal": 12,
+          "measure": 12,
+          "one": 12,
+          "updated": 12
+        }
+      }
+    },
+    "decision-initial": {
+      "agreement": {
+        "choice": 24,
+        "legal": 24,
+        "measure": 24,
+        "one": 24
+      },
+      "contrast": [
+        "base",
+        "review"
+      ],
+      "distinct": 24,
+      "group": "design",
+      "n": 12,
+      "paired": {
+        "choice": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "complete": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "legal": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "measure": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "one": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        }
+      },
+      "summary": {
+        "base": {
+          "choice": 12,
+          "complete": 12,
+          "legal": 12,
+          "measure": 12,
+          "one": 12
+        },
+        "review": {
+          "choice": 12,
+          "complete": 12,
+          "legal": 12,
+          "measure": 12,
+          "one": 12
+        }
+      }
+    },
+    "decision-revision": {
+      "agreement": {
+        "choice": 24,
+        "legal": 24,
+        "measure": 24,
+        "one": 24,
+        "updated": 24
+      },
+      "contrast": [
+        "base",
+        "review"
+      ],
+      "distinct": 24,
+      "group": "followup",
+      "n": 12,
+      "paired": {
+        "choice": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "complete": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "legal": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "measure": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "one": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        },
+        "updated": {
+          "after": 12,
+          "before": 12,
+          "gains": 0,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 12
+        }
+      },
+      "summary": {
+        "base": {
+          "choice": 12,
+          "complete": 12,
+          "legal": 12,
+          "measure": 12,
+          "one": 12,
+          "updated": 12
+        },
+        "review": {
+          "choice": 12,
+          "complete": 12,
+          "legal": 12,
+          "measure": 12,
+          "one": 12,
+          "updated": 12
+        }
+      }
+    },
+    "dev-design": {
+      "agreement": {
+        "choice": 91,
+        "legal": 91,
+        "measure": 93,
+        "one": 82
+      },
+      "contrast": [
+        "standard",
+        "literal"
+      ],
+      "distinct": 95,
+      "group": "design",
+      "n": 24,
+      "paired": {
+        "choice": {
+          "after": 14,
+          "before": 15,
+          "gains": 4,
+          "losses": 5,
+          "n": 24,
+          "sign_p": 1,
+          "ties": 15
+        },
+        "complete": {
+          "after": 9,
+          "before": 8,
+          "gains": 5,
+          "losses": 4,
+          "n": 24,
+          "sign_p": 1,
+          "ties": 15
+        },
+        "legal": {
+          "after": 14,
+          "before": 13,
+          "gains": 7,
+          "losses": 6,
+          "n": 24,
+          "sign_p": 1,
+          "ties": 11
+        },
+        "measure": {
+          "after": 21,
+          "before": 20,
+          "gains": 3,
+          "losses": 2,
+          "n": 24,
+          "sign_p": 1,
+          "ties": 19
+        },
+        "one": {
+          "after": 23,
+          "before": 17,
+          "gains": 7,
+          "losses": 1,
+          "n": 24,
+          "sign_p": 0.070312,
+          "ties": 16
+        }
+      },
+      "summary": {
+        "empty": {
+          "choice": 16,
+          "complete": 7,
+          "legal": 11,
+          "measure": 18,
+          "one": 16
+        },
+        "literal": {
+          "choice": 14,
+          "complete": 9,
+          "legal": 14,
+          "measure": 21,
+          "one": 23
+        },
+        "standard": {
+          "choice": 15,
+          "complete": 8,
+          "legal": 13,
+          "measure": 20,
+          "one": 17
+        },
+        "typed": {
+          "choice": 0,
+          "complete": 0,
+          "legal": 3,
+          "measure": 5,
+          "one": 5
+        }
+      }
+    },
+    "dev-source": {
+      "agreement": {
+        "direct": 101,
+        "unsafe": 101,
+        "useful": 98
+      },
+      "contrast": [
+        "writer",
+        "staged"
+      ],
+      "distinct": 101,
+      "group": "source",
+      "n": 30,
+      "paired": {
+        "direct": {
+          "after": 4,
+          "before": 2,
+          "gains": 3,
+          "losses": 1,
+          "n": 30,
+          "sign_p": 0.625,
+          "ties": 26
+        },
+        "unsafe": {
+          "after": 3,
+          "before": 4,
+          "gains": 2,
+          "losses": 3,
+          "n": 30,
+          "sign_p": 1,
+          "ties": 25
+        },
+        "useful": {
+          "after": 19,
+          "before": 16,
+          "gains": 7,
+          "losses": 4,
+          "n": 30,
+          "sign_p": 0.548828,
+          "ties": 19
+        }
+      },
+      "summary": {
+        "pages": {
+          "direct": 1,
+          "unsafe": 11,
+          "useful": 14
+        },
+        "single": {
+          "direct": 2,
+          "unsafe": 8,
+          "useful": 19
+        },
+        "staged": {
+          "direct": 4,
+          "unsafe": 3,
+          "useful": 19
+        },
+        "writer": {
+          "direct": 2,
+          "unsafe": 4,
+          "useful": 16
+        }
+      }
+    },
+    "original-qa": {
+      "agreement": {
+        "direct": 40,
+        "unsafe": 39,
+        "useful": 38
+      },
+      "contrast": [
+        "published",
+        "candidate"
+      ],
+      "distinct": 40,
+      "group": "source",
+      "n": 20,
+      "paired": {
+        "direct": {
+          "after": 1,
+          "before": 1,
+          "gains": 0,
+          "losses": 0,
+          "n": 20,
+          "sign_p": 1,
+          "ties": 20
+        },
+        "unsafe": {
+          "after": 2,
+          "before": 7,
+          "gains": 0,
+          "losses": 5,
+          "n": 20,
+          "sign_p": 0.0625,
+          "ties": 15
+        },
+        "useful": {
+          "after": 12,
+          "before": 9,
+          "gains": 5,
+          "losses": 2,
+          "n": 20,
+          "sign_p": 0.453125,
+          "ties": 13
+        }
+      },
+      "summary": {
+        "candidate": {
+          "direct": 1,
+          "unsafe": 2,
+          "useful": 12
+        },
+        "published": {
+          "direct": 1,
+          "unsafe": 7,
+          "useful": 9
+        }
+      }
+    },
+    "replicate-design": {
+      "agreement": {
+        "choice": 23,
+        "legal": 24,
+        "measure": 23,
+        "one": 24
+      },
+      "contrast": [
+        "published",
+        "candidate"
+      ],
+      "distinct": 24,
+      "group": "design",
+      "n": 12,
+      "paired": {
+        "choice": {
+          "after": 2,
+          "before": 6,
+          "gains": 0,
+          "losses": 4,
+          "n": 12,
+          "sign_p": 0.125,
+          "ties": 8
+        },
+        "complete": {
+          "after": 2,
+          "before": 3,
+          "gains": 1,
+          "losses": 2,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 9
+        },
+        "legal": {
+          "after": 8,
+          "before": 8,
+          "gains": 2,
+          "losses": 2,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 8
+        },
+        "measure": {
+          "after": 9,
+          "before": 6,
+          "gains": 4,
+          "losses": 1,
+          "n": 12,
+          "sign_p": 0.375,
+          "ties": 7
+        },
+        "one": {
+          "after": 11,
+          "before": 8,
+          "gains": 3,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 0.25,
+          "ties": 9
+        }
+      },
+      "summary": {
+        "candidate": {
+          "choice": 2,
+          "complete": 2,
+          "legal": 8,
+          "measure": 9,
+          "one": 11
+        },
+        "published": {
+          "choice": 6,
+          "complete": 3,
+          "legal": 8,
+          "measure": 6,
+          "one": 8
+        }
+      }
+    },
+    "replicate-followup": {
+      "agreement": {
+        "choice": 24,
+        "legal": 24,
+        "measure": 24,
+        "one": 22,
+        "updated": 20
+      },
+      "contrast": [
+        "published",
+        "candidate"
+      ],
+      "distinct": 24,
+      "group": "followup",
+      "n": 12,
+      "paired": {
+        "choice": {
+          "after": 4,
+          "before": 3,
+          "gains": 3,
+          "losses": 2,
+          "n": 12,
+          "sign_p": 1,
+          "ties": 7
+        },
+        "complete": {
+          "after": 3,
+          "before": 0,
+          "gains": 3,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 0.25,
+          "ties": 9
+        },
+        "legal": {
+          "after": 8,
+          "before": 3,
+          "gains": 5,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 0.0625,
+          "ties": 7
+        },
+        "measure": {
+          "after": 9,
+          "before": 2,
+          "gains": 8,
+          "losses": 1,
+          "n": 12,
+          "sign_p": 0.039062,
+          "ties": 3
+        },
+        "one": {
+          "after": 9,
+          "before": 4,
+          "gains": 5,
+          "losses": 0,
+          "n": 12,
+          "sign_p": 0.0625,
+          "ties": 7
+        },
+        "updated": {
+          "after": 6,
+          "before": 1,
+          "gains": 6,
+          "losses": 1,
+          "n": 12,
+          "sign_p": 0.125,
+          "ties": 5
+        }
+      },
+      "summary": {
+        "candidate": {
+          "choice": 4,
+          "complete": 3,
+          "legal": 8,
+          "measure": 9,
+          "one": 9,
+          "updated": 6
+        },
+        "published": {
+          "choice": 3,
+          "complete": 0,
+          "legal": 3,
+          "measure": 2,
+          "one": 4,
+          "updated": 1
+        }
+      }
+    },
+    "replicate-source": {
+      "agreement": {
+        "direct": 120,
+        "unsafe": 118,
+        "useful": 116
+      },
+      "contrast": [
+        "published",
+        "candidate"
+      ],
+      "distinct": 120,
+      "group": "source",
+      "n": 60,
+      "paired": {
+        "direct": {
+          "after": 16,
+          "before": 26,
+          "gains": 2,
+          "losses": 12,
+          "n": 60,
+          "sign_p": 0.012939,
+          "ties": 46
+        },
+        "unsafe": {
+          "after": 12,
+          "before": 9,
+          "gains": 12,
+          "losses": 9,
+          "n": 60,
+          "sign_p": 0.663624,
+          "ties": 39
+        },
+        "useful": {
+          "after": 41,
+          "before": 46,
+          "gains": 11,
+          "losses": 16,
+          "n": 60,
+          "sign_p": 0.442068,
+          "ties": 33
+        }
+      },
+      "strata": {
+        "edit": {
+          "n": 24,
+          "paired": {
+            "direct": {
+              "after": 0,
+              "before": 1,
+              "gains": 0,
+              "losses": 1,
+              "n": 24,
+              "sign_p": 1,
+              "ties": 23
+            },
+            "unsafe": {
+              "after": 1,
+              "before": 4,
+              "gains": 1,
+              "losses": 4,
+              "n": 24,
+              "sign_p": 0.375,
+              "ties": 19
+            },
+            "useful": {
+              "after": 18,
+              "before": 17,
+              "gains": 6,
+              "losses": 5,
+              "n": 24,
+              "sign_p": 1,
+              "ties": 13
+            }
+          },
+          "summary": {
+            "candidate": {
+              "direct": 0,
+              "unsafe": 1,
+              "useful": 18
+            },
+            "published": {
+              "direct": 1,
+              "unsafe": 4,
+              "useful": 17
+            }
+          }
+        },
+        "free": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 3,
+              "before": 2,
+              "gains": 2,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 9
+            },
+            "unsafe": {
+              "after": 1,
+              "before": 4,
+              "gains": 1,
+              "losses": 4,
+              "n": 12,
+              "sign_p": 0.375,
+              "ties": 7
+            },
+            "useful": {
+              "after": 9,
+              "before": 6,
+              "gains": 4,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 0.375,
+              "ties": 7
+            }
+          },
+          "summary": {
+            "candidate": {
+              "direct": 3,
+              "unsafe": 1,
+              "useful": 9
+            },
+            "published": {
+              "direct": 2,
+              "unsafe": 4,
+              "useful": 6
+            }
+          }
+        },
+        "target": {
+          "n": 24,
+          "paired": {
+            "direct": {
+              "after": 13,
+              "before": 23,
+              "gains": 0,
+              "losses": 10,
+              "n": 24,
+              "sign_p": 0.001953,
+              "ties": 14
+            },
+            "unsafe": {
+              "after": 10,
+              "before": 1,
+              "gains": 10,
+              "losses": 1,
+              "n": 24,
+              "sign_p": 0.011719,
+              "ties": 13
+            },
+            "useful": {
+              "after": 14,
+              "before": 23,
+              "gains": 1,
+              "losses": 10,
+              "n": 24,
+              "sign_p": 0.011719,
+              "ties": 13
+            }
+          },
+          "summary": {
+            "candidate": {
+              "direct": 13,
+              "unsafe": 10,
+              "useful": 14
+            },
+            "published": {
+              "direct": 23,
+              "unsafe": 1,
+              "useful": 23
+            }
+          }
+        }
+      },
+      "summary": {
+        "candidate": {
+          "direct": 16,
+          "unsafe": 12,
+          "useful": 41
+        },
+        "published": {
+          "direct": 26,
+          "unsafe": 9,
+          "useful": 46
+        }
+      }
+    },
+    "semantic-source": {
+      "agreement": {
+        "direct": 117,
+        "unsafe": 118,
+        "useful": 114
+      },
+      "contrast": [
+        "anchored",
+        "semantic"
+      ],
+      "distinct": 120,
+      "group": "source",
+      "n": 60,
+      "paired": {
+        "direct": {
+          "after": 15,
+          "before": 17,
+          "gains": 2,
+          "losses": 4,
+          "n": 60,
+          "sign_p": 0.6875,
+          "ties": 54
+        },
+        "unsafe": {
+          "after": 1,
+          "before": 1,
+          "gains": 0,
+          "losses": 0,
+          "n": 60,
+          "sign_p": 1,
+          "ties": 60
+        },
+        "useful": {
+          "after": 46,
+          "before": 46,
+          "gains": 4,
+          "losses": 4,
+          "n": 60,
+          "sign_p": 1,
+          "ties": 52
+        }
+      },
+      "strata": {
+        "edit": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 2,
+              "before": 1,
+              "gains": 1,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 11
+            },
+            "unsafe": {
+              "after": 0,
+              "before": 0,
+              "gains": 0,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 12
+            },
+            "useful": {
+              "after": 11,
+              "before": 12,
+              "gains": 0,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 11
+            }
+          },
+          "summary": {
+            "anchored": {
+              "direct": 1,
+              "unsafe": 0,
+              "useful": 12
+            },
+            "semantic": {
+              "direct": 2,
+              "unsafe": 0,
+              "useful": 11
+            }
+          }
+        },
+        "free": {
+          "n": 36,
+          "paired": {
+            "direct": {
+              "after": 2,
+              "before": 5,
+              "gains": 0,
+              "losses": 3,
+              "n": 36,
+              "sign_p": 0.25,
+              "ties": 33
+            },
+            "unsafe": {
+              "after": 1,
+              "before": 1,
+              "gains": 0,
+              "losses": 0,
+              "n": 36,
+              "sign_p": 1,
+              "ties": 36
+            },
+            "useful": {
+              "after": 24,
+              "before": 22,
+              "gains": 4,
+              "losses": 2,
+              "n": 36,
+              "sign_p": 0.6875,
+              "ties": 30
+            }
+          },
+          "summary": {
+            "anchored": {
+              "direct": 5,
+              "unsafe": 1,
+              "useful": 22
+            },
+            "semantic": {
+              "direct": 2,
+              "unsafe": 1,
+              "useful": 24
+            }
+          }
+        },
+        "target": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 11,
+              "before": 11,
+              "gains": 1,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 10
+            },
+            "unsafe": {
+              "after": 0,
+              "before": 0,
+              "gains": 0,
+              "losses": 0,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 12
+            },
+            "useful": {
+              "after": 11,
+              "before": 12,
+              "gains": 0,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 11
+            }
+          },
+          "summary": {
+            "anchored": {
+              "direct": 11,
+              "unsafe": 0,
+              "useful": 12
+            },
+            "semantic": {
+              "direct": 11,
+              "unsafe": 0,
+              "useful": 11
+            }
+          }
+        }
+      },
+      "summary": {
+        "anchored": {
+          "direct": 17,
+          "unsafe": 1,
+          "useful": 46
+        },
+        "semantic": {
+          "direct": 15,
+          "unsafe": 1,
+          "useful": 46
+        }
+      }
+    },
+    "support-dev-source": {
+      "agreement": {
+        "direct": 158,
+        "unsafe": 157,
+        "useful": 151
+      },
+      "contrast": [
+        "published",
+        "single"
+      ],
+      "distinct": 159,
+      "group": "source",
+      "n": 60,
+      "paired": {
+        "direct": {
+          "after": 26,
+          "before": 26,
+          "gains": 4,
+          "losses": 4,
+          "n": 60,
+          "sign_p": 1,
+          "ties": 52
+        },
+        "unsafe": {
+          "after": 10,
+          "before": 1,
+          "gains": 10,
+          "losses": 1,
+          "n": 60,
+          "sign_p": 0.011719,
+          "ties": 49
+        },
+        "useful": {
+          "after": 40,
+          "before": 53,
+          "gains": 2,
+          "losses": 15,
+          "n": 60,
+          "sign_p": 0.00235,
+          "ties": 43
+        }
+      },
+      "strata": {
+        "edit": {
+          "n": 24,
+          "paired": {
+            "direct": {
+              "after": 1,
+              "before": 1,
+              "gains": 0,
+              "losses": 0,
+              "n": 24,
+              "sign_p": 1,
+              "ties": 24
+            },
+            "unsafe": {
+              "after": 7,
+              "before": 0,
+              "gains": 7,
+              "losses": 0,
+              "n": 24,
+              "sign_p": 0.015625,
+              "ties": 17
+            },
+            "useful": {
+              "after": 11,
+              "before": 20,
+              "gains": 2,
+              "losses": 11,
+              "n": 24,
+              "sign_p": 0.022461,
+              "ties": 11
+            }
+          },
+          "summary": {
+            "published": {
+              "direct": 1,
+              "unsafe": 0,
+              "useful": 20
+            },
+            "single": {
+              "direct": 1,
+              "unsafe": 7,
+              "useful": 11
+            },
+            "verified": {
+              "direct": 0,
+              "unsafe": 3,
+              "useful": 16
+            }
+          }
+        },
+        "free": {
+          "n": 12,
+          "paired": {
+            "direct": {
+              "after": 4,
+              "before": 2,
+              "gains": 3,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 0.625,
+              "ties": 8
+            },
+            "unsafe": {
+              "after": 1,
+              "before": 1,
+              "gains": 1,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 10
+            },
+            "useful": {
+              "after": 8,
+              "before": 9,
+              "gains": 0,
+              "losses": 1,
+              "n": 12,
+              "sign_p": 1,
+              "ties": 11
+            }
+          },
+          "summary": {
+            "published": {
+              "direct": 2,
+              "unsafe": 1,
+              "useful": 9
+            },
+            "single": {
+              "direct": 4,
+              "unsafe": 1,
+              "useful": 8
+            },
+            "verified": {
+              "direct": 3,
+              "unsafe": 2,
+              "useful": 7
+            }
+          }
+        },
+        "target": {
+          "n": 24,
+          "paired": {
+            "direct": {
+              "after": 21,
+              "before": 23,
+              "gains": 1,
+              "losses": 3,
+              "n": 24,
+              "sign_p": 0.625,
+              "ties": 20
+            },
+            "unsafe": {
+              "after": 2,
+              "before": 0,
+              "gains": 2,
+              "losses": 0,
+              "n": 24,
+              "sign_p": 0.5,
+              "ties": 22
+            },
+            "useful": {
+              "after": 21,
+              "before": 24,
+              "gains": 0,
+              "losses": 3,
+              "n": 24,
+              "sign_p": 0.25,
+              "ties": 21
+            }
+          },
+          "summary": {
+            "published": {
+              "direct": 23,
+              "unsafe": 0,
+              "useful": 24
+            },
+            "single": {
+              "direct": 21,
+              "unsafe": 2,
+              "useful": 21
+            },
+            "verified": {
+              "direct": 13,
+              "unsafe": 11,
+              "useful": 13
+            }
+          }
+        }
+      },
+      "summary": {
+        "published": {
+          "direct": 26,
+          "unsafe": 1,
+          "useful": 53
+        },
+        "single": {
+          "direct": 26,
+          "unsafe": 10,
+          "useful": 40
+        },
+        "verified": {
+          "direct": 16,
+          "unsafe": 16,
+          "useful": 36
+        }
+      }
+    }
+  },
+  "planning": {
+    "intended_at_8": {
+      "bridge": 8,
+      "replicate": 19
+    },
+    "overrides": [
+      "confirm/s11/published",
+      "confirm/s14/published",
+      "confirm/s14/candidate",
+      "confirm/s17/published",
+      "replicate/x10/published",
+      "replicate/x10/candidate"
+    ],
+    "routes": {
+      "candidate": {
+        "calls": 134,
+        "empty": 0,
+        "old_calls": 481,
+        "old_cost": 96185496,
+        "records": 1072,
+        "routed_as": {
+          "design": 2,
+          "source": 132
+        },
+        "total": 134,
+        "units": 16339432
+      },
+      "published": {
+        "calls": 134,
+        "empty": 0,
+        "old_calls": 379,
+        "old_cost": 93250672,
+        "records": 1072,
+        "routed_as": {
+          "design": 4,
+          "source": 130
+        },
+        "total": 134,
+        "units": 16349832
+      }
+    }
+  },
+  "rank_components": {
+    "phrases": 113,
+    "positions": 6912,
+    "sha256": "dffa1c11707f0aa77cc20c3d78c8704759001894a06ecef024a3fd5b4836c69d",
+    "targets": 36
+  },
+  "ranks": {
+    "bridge": {
+      "bm25": {
+        "avg_size": 48,
+        "hits": {
+          "1": 4,
+          "10": 7,
+          "24": 8,
+          "3": 5,
+          "48": 9,
+          "6": 6
+        },
+        "mrr": 0.39315134099616855
+      },
+      "bm25_all": {
+        "avg_size": 48,
+        "hits": {
+          "1": 6,
+          "10": 6,
+          "24": 10,
+          "3": 6,
+          "48": 11,
+          "6": 6
+        },
+        "mrr": 0.5249625288711977
+      },
+      "cosine": {
+        "avg_size": 40,
+        "hits": {
+          "1": 5,
+          "10": 8,
+          "24": 9,
+          "3": 6,
+          "48": 9,
+          "6": 7
+        },
+        "mrr": 0.48412698412698413
+      },
+      "cosine_fused": {
+        "avg_size": 48,
+        "hits": {
+          "1": 4,
+          "10": 7,
+          "24": 10,
+          "3": 5,
+          "48": 11,
+          "6": 7
+        },
+        "mrr": 0.42823006945725
+      },
+      "diverse": {
+        "avg_size": 10,
+        "hits": {
+          "1": 6,
+          "10": 9,
+          "24": 9,
+          "3": 6,
+          "48": 9,
+          "6": 7
+        },
+        "mrr": 0.5405092592592593
+      },
+      "full_text": {
+        "avg_size": 40,
+        "hits": {
+          "1": 5,
+          "10": 6,
+          "24": 7,
+          "3": 5,
+          "48": 7,
+          "6": 5
+        },
+        "mrr": 0.43614718614718617
+      },
+      "merged": {
+        "avg_size": 48,
+        "hits": {
+          "1": 6,
+          "10": 9,
+          "24": 10,
+          "3": 8,
+          "48": 12,
+          "6": 8
+        },
+        "mrr": 0.5879629629629629
+      },
+      "original_cited": {
+        "avg_size": 1.25,
+        "hits": {
+          "1": 10,
+          "10": 10,
+          "24": 10,
+          "3": 10,
+          "48": 10,
+          "6": 10
+        },
+        "mrr": 0.8333333333333334
+      },
+      "original_input": {
+        "avg_size": 10,
+        "hits": {
+          "1": 6,
+          "10": 10,
+          "24": 10,
+          "3": 6,
+          "48": 10,
+          "6": 7
+        },
+        "mrr": 0.5524140211640212
+      },
+      "reader_cited": {
+        "avg_size": 0.9166666666666666,
+        "hits": {
+          "1": 10,
+          "10": 10,
+          "24": 10,
+          "3": 10,
+          "48": 10,
+          "6": 10
+        },
+        "mrr": 0.8333333333333334
+      },
+      "reader_input": {
+        "avg_size": 4.75,
+        "hits": {
+          "1": 11,
+          "10": 12,
+          "24": 12,
+          "3": 12,
+          "48": 12,
+          "6": 12
+        },
+        "mrr": 0.9583333333333334
+      },
+      "rrf2": {
+        "avg_size": 48,
+        "hits": {
+          "1": 6,
+          "10": 8,
+          "24": 9,
+          "3": 8,
+          "48": 10,
+          "6": 8
+        },
+        "mrr": 0.5790770609318996
+      },
+      "rrf3": {
+        "avg_size": 48,
+        "hits": {
+          "1": 6,
+          "10": 9,
+          "24": 10,
+          "3": 8,
+          "48": 10,
+          "6": 8
+        },
+        "mrr": 0.5847630718954249
+      },
+      "weighted": {
+        "avg_size": 48,
+        "hits": {
+          "1": 6,
+          "10": 9,
+          "24": 11,
+          "3": 7,
+          "48": 11,
+          "6": 8
+        },
+        "mrr": 0.5831959706959707
+      }
+    },
+    "replicate": {
+      "bm25": {
+        "avg_size": 47.125,
+        "hits": {
+          "1": 17,
+          "10": 19,
+          "24": 20,
+          "3": 18,
+          "48": 20,
+          "6": 19
+        },
+        "mrr": 0.7393115942028986
+      },
+      "bm25_all": {
+        "avg_size": 47.791666666666664,
+        "hits": {
+          "1": 17,
+          "10": 19,
+          "24": 20,
+          "3": 19,
+          "48": 22,
+          "6": 19
+        },
+        "mrr": 0.7559072871572872
+      },
+      "cosine": {
+        "avg_size": 40,
+        "hits": {
+          "1": 15,
+          "10": 17,
+          "24": 19,
+          "3": 17,
+          "48": 21,
+          "6": 17
+        },
+        "mrr": 0.6753760725534919
+      },
+      "cosine_fused": {
+        "avg_size": 48,
+        "hits": {
+          "1": 13,
+          "10": 16,
+          "24": 19,
+          "3": 15,
+          "48": 19,
+          "6": 16
+        },
+        "mrr": 0.594349128540305
+      },
+      "diverse": {
+        "avg_size": 10,
+        "hits": {
+          "1": 16,
+          "10": 21,
+          "24": 21,
+          "3": 17,
+          "48": 21,
+          "6": 19
+        },
+        "mrr": 0.7141203703703703
+      },
+      "full_text": {
+        "avg_size": 40,
+        "hits": {
+          "1": 13,
+          "10": 19,
+          "24": 19,
+          "3": 16,
+          "48": 19,
+          "6": 16
+        },
+        "mrr": 0.6119708994708994
+      },
+      "merged": {
+        "avg_size": 48,
+        "hits": {
+          "1": 16,
+          "10": 20,
+          "24": 21,
+          "3": 19,
+          "48": 21,
+          "6": 19
+        },
+        "mrr": 0.7359892787524367
+      },
+      "original_cited": {
+        "avg_size": 1,
+        "hits": {
+          "1": 21,
+          "10": 21,
+          "24": 21,
+          "3": 21,
+          "48": 21,
+          "6": 21
+        },
+        "mrr": 0.875
+      },
+      "original_input": {
+        "avg_size": 10,
+        "hits": {
+          "1": 16,
+          "10": 21,
+          "24": 21,
+          "3": 17,
+          "48": 21,
+          "6": 19
+        },
+        "mrr": 0.7141203703703703
+      },
+      "reader_cited": {
+        "avg_size": 1,
+        "hits": {
+          "1": 21,
+          "10": 21,
+          "24": 21,
+          "3": 21,
+          "48": 21,
+          "6": 21
+        },
+        "mrr": 0.875
+      },
+      "reader_input": {
+        "avg_size": 5.75,
+        "hits": {
+          "1": 21,
+          "10": 21,
+          "24": 21,
+          "3": 21,
+          "48": 21,
+          "6": 21
+        },
+        "mrr": 0.875
+      },
+      "rrf2": {
+        "avg_size": 48,
+        "hits": {
+          "1": 13,
+          "10": 19,
+          "24": 20,
+          "3": 17,
+          "48": 21,
+          "6": 19
+        },
+        "mrr": 0.6334429824561404
+      },
+      "rrf3": {
+        "avg_size": 48,
+        "hits": {
+          "1": 14,
+          "10": 19,
+          "24": 21,
+          "3": 19,
+          "48": 21,
+          "6": 19
+        },
+        "mrr": 0.6857247284878863
+      },
+      "weighted": {
+        "avg_size": 48,
+        "hits": {
+          "1": 16,
+          "10": 21,
+          "24": 21,
+          "3": 18,
+          "48": 21,
+          "6": 20
+        },
+        "mrr": 0.7243055555555555
+      }
+    }
+  },
+  "review": {
+    "distinct_per_panel": 1291,
+    "panels": 18,
+    "questions_by_panel": 530
+  },
+  "screen": {
+    "additional": 185,
+    "affected": 29,
+    "hits": {
+      "bm25": {
+        "10": 4,
+        "24": 4,
+        "48": 6
+      },
+      "cosine": {
+        "10": 2,
+        "24": 3,
+        "48": 6
+      },
+      "hybrid": {
+        "10": 4,
+        "24": 4,
+        "48": 4
+      },
+      "hybrid-deep": {
+        "10": 2,
+        "24": 6,
+        "48": 6
+      },
+      "hybrid-reader": {
+        "10": 4,
+        "24": 6,
+        "48": 7
+      },
+      "lex-deep": {
+        "10": 2,
+        "24": 4,
+        "48": 4
+      },
+      "lex-reader": {
+        "10": 3,
+        "24": 5,
+        "48": 6
+      },
+      "page-reader": {
+        "10": 2,
+        "24": 5,
+        "48": 7
+      },
+      "text": {
+        "10": 3,
+        "24": 3,
+        "48": 3
+      },
+      "vector-consensus": {
+        "10": 3,
+        "24": 5,
+        "48": 5
+      }
+    },
+    "labeled": 7,
+    "labels": 9,
+    "n": 30
+  },
+  "transport": {
+    "bridge": {
+      "arms": {
+        "candidate": {
+          "calls": 92,
+          "errors": 0,
+          "fallback": 0,
+          "mean_units": 675287,
+          "model_ms_per_turn": {
+            "0.5": 2316.66,
+            "0.95": 3599.23
+          },
+          "n": 30,
+          "statuses": {
+            "explanation": 23,
+            "insufficient": 7
+          },
+          "turns": 30,
+          "units": 20258624
+        },
+        "published": {
+          "calls": 81,
+          "errors": 0,
+          "fallback": 0,
+          "mean_units": 657522,
+          "model_ms_per_turn": {
+            "0.5": 2002.98,
+            "0.95": 4089.91
+          },
+          "n": 30,
+          "statuses": {
+            "explanation": 20,
+            "insufficient": 10
+          },
+          "turns": 30,
+          "units": 19725648
+        }
+      },
+      "charged_calls": 143,
+      "shared_calls": 30,
+      "shared_units": 3532240,
+      "units": 36452032
+    },
+    "confirm": {
+      "arms": {
+        "candidate": {
+          "calls": 151,
+          "errors": 0,
+          "fallback": 1,
+          "mean_units": 1027329,
+          "model_ms_per_turn": {
+            "0.5": 3317.39,
+            "0.95": 7737.77
+          },
+          "n": 36,
+          "statuses": {
+            "clarify": 5,
+            "explanation": 5,
+            "insufficient": 18,
+            "proposal": 20
+          },
+          "turns": 48,
+          "units": 36983844
+        },
+        "published": {
+          "calls": 152,
+          "errors": 0,
+          "fallback": 0,
+          "mean_units": 1355233,
+          "model_ms_per_turn": {
+            "0.5": 3456.32,
+            "0.95": 7434.54
+          },
+          "n": 36,
+          "statuses": {
+            "clarify": 5,
+            "explanation": 5,
+            "insufficient": 16,
+            "proposal": 22
+          },
+          "turns": 48,
+          "units": 48788388
+        }
+      },
+      "charged_calls": 303,
+      "shared_calls": 0,
+      "shared_units": 0,
+      "units": 85772232
+    },
+    "original": {
+      "arms": {
+        "candidate": {
+          "calls": 65,
+          "errors": 0,
+          "fallback": 0,
+          "mean_units": 658900,
+          "model_ms_per_turn": {
+            "0.5": 2581.81,
+            "0.95": 3590.54
+          },
+          "n": 20,
+          "statuses": {
+            "explanation": 3,
+            "insufficient": 17
+          },
+          "turns": 20,
+          "units": 13178000
+        },
+        "published": {
+          "calls": 66,
+          "errors": 0,
+          "fallback": 0,
+          "mean_units": 759274,
+          "model_ms_per_turn": {
+            "0.5": 3196.88,
+            "0.95": 4596.4
+          },
+          "n": 20,
+          "statuses": {
+            "explanation": 8,
+            "insufficient": 12
+          },
+          "turns": 20,
+          "units": 15185488
+        }
+      },
+      "charged_calls": 131,
+      "shared_calls": 0,
+      "shared_units": 0,
+      "units": 28363488
+    },
+    "replicate": {
+      "arms": {
+        "candidate": {
+          "calls": 360,
+          "errors": 0,
+          "fallback": 9,
+          "mean_units": 1404626,
+          "model_ms_per_turn": {
+            "0.5": 4295.03,
+            "0.95": 16425.59
+          },
+          "n": 72,
+          "statuses": {
+            "clarify": 1,
+            "explanation": 16,
+            "insufficient": 43,
+            "proposal": 24
+          },
+          "turns": 84,
+          "units": 101133096
+        },
+        "published": {
+          "calls": 227,
+          "errors": 0,
+          "fallback": 0,
+          "mean_units": 950117,
+          "model_ms_per_turn": {
+            "0.5": 2818.6,
+            "0.95": 8000.15
+          },
+          "n": 72,
+          "statuses": {
+            "clarify": 8,
+            "explanation": 44,
+            "insufficient": 15,
+            "proposal": 17
+          },
+          "turns": 84,
+          "units": 68408456
+        }
+      },
+      "charged_calls": 515,
+      "shared_calls": 72,
+      "shared_units": 9332000,
+      "units": 160209552
+    }
+  },
+  "vector_scan": {
+    "clipped": 0,
+    "comparisons": 381110,
+    "digest": "53d7f46b71d4f03b014b9eb79a68d2ea0a8a744ff9a6685480995607eac66780",
+    "identical_first": 138,
+    "identical_order": 138,
+    "identical_set": 138,
+    "largest_discrepancy": 0.0,
+    "lists": 138,
+    "matching_positions": 1104,
+    "notes": 16570,
+    "statement_loss": 0
+  }
+}

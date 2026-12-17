@@ -6,7 +6,7 @@
 The [v0.5 dataset](docs/v05/overview.md) contains **20,114 searchable records**. The archive counts distinct reviews within each game. The current index draws on the first 545,678 reviews. [See which historical reviews the index includes.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)
 <!-- /v05-headline -->
 
-[Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
+[Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Engine evaluation](docs/v05/engine-selection.md) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
 
 ## Play the demo
 
@@ -164,6 +164,8 @@ make example
 Launch `uv run --offline --frozen funatlas-mcp` over stdio from the project root, or use [`.mcp.json`](.mcp.json). The `--offline` flag controls dependency installation. Live consultations still send the brief, conversation context and selected evidence to the provider.
 
 To use the expanded data, [install the v0.5 index and connect a maker](docs/v05/snapshot.md#connect-a-maker-over-mcp). Set `FUNATLAS_EDITION=v05` for the server and call `dataset_status` to check the data revision, search mode and record counts. The default stays on v0.4 for reproducibility.
+
+For v0.5 player research, start with `find_examples` using `channel=players` and inspect one account before acting on it. If the timing or cost differs, keep that difference in your brief. Use `research_player_experience` to see where each record ranked or request another page. Both searches work locally. With Flash configured, `prepare_evidence` pays for query planning and returns local candidates without generating a recommendation. [See the comparison and failure cases.](docs/v05/engine-selection.md)
 
 | Need | Tools | Scope |
 | --- | --- | --- |

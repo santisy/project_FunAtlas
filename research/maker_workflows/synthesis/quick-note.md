@@ -1,0 +1,7 @@
+# Single-call replay check
+
+The first twelve answered through the actual service. Their original script had SHA-256 a2956fe1dbe0b9f8dd1a7a465078672d53535a27ba8a1301ba1c1c3705b67356. The pilot retrieved eleven of twelve with no invalid replies. Before the next call, the check that two unbounded internal lists were identical stopped the earlier-control batch. This happened before any new paid dispatch.
+
+The offline [diagnostic](quick_check.py) replayed both query shapes under the same CPU and encoder configuration. A single query and a matrix of three queries produced different dot products in float32. The largest absolute change in the three affected queries was below 0.00000054. MT05 changed two positions starting at 74. N20 changed two starting at 28. S07 changed two starting at 84. These are positions in the combined local candidate list, not importance scores. No top eight changed.
+
+The [check amendment](quick-audit.patch) binds every actual candidate to the local panel operation it purports to use and checks the first eight against the multi-query computation. The retrieval code, underlying ranks, budgets, provider input, failure treatment and thresholds remain unchanged. Each larger run therefore sees its own authentic candidate order, including the two switched positions on N20. An order effect on that query cannot be excluded. No synthetic ties were introduced. The initial exception, diagnostic and both method hashes remain in the laboratory record.

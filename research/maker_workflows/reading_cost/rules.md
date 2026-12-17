@@ -1,0 +1,17 @@
+# Can the reader stop after 24 reports?
+
+This diagnostic was written after the 444 supplementary inputs and candidate slates existed but before a supplementary reader had opened a packet. It reuses the recorded choices and answers under those treatments. It never changes which passages a study participant sees. Its purpose is to reject wasteful policies or nominate one for an independent online cost trial.
+
+## Motivation
+
+[HALT, Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.343/) treats stopping as a coverage question. [Know Before You Fetch, June 2026 preprint](https://arxiv.org/abs/2606.29959) motivates a comparison against both a fixed depth and random mixtures at the same mean budget. [BELIEFRAG, September 2026 preprint](https://arxiv.org/abs/2609.39139) suggests tracking what remains unsupported. Here readiness is a single explicit judgment by the first reader under a shared rubric. It is a weak, fallible self-assessment. Neither overlapping ranks nor self-assessed confidence verifies a factual assertion.
+
+## Four alternatives
+
+For each retrieval method C and M use its 24-report reader's frozen answer. Stop when eight selected documents were valid and that reader marked full readiness. In a stricter alternative also require the best one or two selections, based on the number of planned needs, to appear in the other method's short list. The second list requires extra retrieval work, with no extra model reading. Do not inspect the other method's chosen answers. If the condition fails, discard the first selection and use the independent 96-report reader for the same retrieval method. A selection failure remains in the denominator. Bind all four route decisions after reader submissions and before grading or looking at answers or any target score. This is a replay approximation of a conditional read. There was no live branch or conversation between readers.
+
+## Comparison
+
+A quick decision costs 24 reports. Re-reading costs 120 including the 24 already read. Report the actual total number of statement words too. These figures omit tool schemas, reasons, response tokens, model startup, wall time and the reader's question. Do not convert them to money. For mean reading cost c, a simple competitor can read 96 directly on a random fraction min(1, (c − 24) / 72) and 24 on the rest. Compute its expected number of successes from the fixed outcomes plus the number for always using 24. Take the stronger of those simple alternatives. Report losses relative to always using 96 separately. The latter may cost more than the router. No answer-dependent routing is allowed.
+
+Keep two denominators. For 144 positive controls use recovery of both designated reports. For 300 open evidence requests use jointly judged complete answers, with useful answers and flagged claims as safeguards. To screen a route in, on both populations require a reduction of at least a quarter in number of passages and number of statement words relative to always reading 96, a positive difference from the stronger simple competitor, an author bootstrap lower 95% bound above −0.03 relative to always reading 96, and no leave-one-author-out point estimate below or equal to −0.03. Require no loss of useful answers and no extra flags. Retain all four results and both denominators. The six control authors, shared questions, same model family and multiple comparisons limit inference. There is no claim of formal non-inferiority or a new default from these descriptive screens.

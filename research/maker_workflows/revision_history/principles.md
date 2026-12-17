@@ -1,0 +1,16 @@
+# Which game decisions survive a correction?
+
+In a game editor the same allowance can mean three different things. A rule can grant an extra move. A local playtester can report that they never noticed it. A designer can predict that a pulse will draw attention to it. A review of a different game cannot change any of these into a fact about players here. Changes to a rule or a test can undermine a proposal without invalidating an unrelated proposal for another mechanic.
+
+## Research basis
+
+* [DC-Bench, December 2026 preprint](https://arxiv.org/abs/2612.01503) tests whether a change to earlier information changes a decision given the same current task. Keep a separate count of ordinary requests and of paired histories where both outcomes must be correct.
+* [When Facts Change, Which Decisions Break?, November 2026 preprint](https://arxiv.org/abs/2611.19859) compares dependency tracking with recomputation and retrieval. An omitted edge can let a stale suggestion through. Exercise missing and extra edges, propagation through another suggestion, and conservative invalidation. An explicitly declared scope is a strong assumption.
+* [MemGov, AACL 2026](https://aclanthology.org/2026.aacl-long.246/) and [WK-Drift, Findings of AACL 2026](https://aclanthology.org/2026.findings-aacl.140/) motivate checking source validity separately from retrieval and testing repairs when procedures change.
+* [When Context Changes, September 2026 preprint](https://arxiv.org/abs/2609.38866) studies use of an earlier value despite the presence of the correction. [Remember, Verify, or Ask?, NORA 2026](https://aclanthology.org/2026.nora-1.2/) examines the decision at reuse time. Keep blocked suggestions out of the active handoff and show why they need review.
+* [WikiTrace, November 2026 preprint](https://arxiv.org/abs/2611.14320) links a lesson to the experience behind it. [Falsification-Gated Self-Evolution, November 2026 preprint](https://arxiv.org/abs/2611.14326) studies whether a successful experience justifies a persistent update. Reopen a released statement by edition and key. Preserve private feedback as a report. Require an explicit review before reuse and keep it out of the public corpus.
+* [Attributing Agent Failures to Their History Needs an Executed Counterfactual, November 2026 preprint](https://arxiv.org/abs/2611.05650) motivates replay from the same state with the same task. A difference on two unrelated traces cannot isolate the effect of memory.
+
+## Boundaries
+
+These are design influences. None validates this implementation. The notebook is optional and belongs to a single MCP session. Its input is structured, supplied by a maker or the maker's agent. No hidden entity resolution, automatic promotion of user notes to public evidence or implicit edits to another project's rules. A source binding establishes what was reported. A declaration that an edit depends on a source does not prove the source supports the proposed edit. A current hypothesis remains a hypothesis. Test instrumentation must be independently checked. The tool cannot establish what a person saw or enjoyed, recover an omitted dependency by magic, or prevent an agent from ignoring a correction in its own transcript.

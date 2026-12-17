@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-__INTEGRITY__'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>FunAtlas · Evidence review</title>
+<style>
+:root{--ink:#101e39;--muted:#4b607b;--violet:#493acc;--blue:#214ccc;--orange:#fc7423;--edge:#d6dfed;--white:#fff;--paper:#f3f6fb;--tint:#eeefff;--warn:#fff0db;--dark:#14234a}
+*{box-sizing:border-box}
+body{background:var(--paper);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);margin:0;font-variant-numeric:tabular-nums}
+header{background:white;border-bottom:1px solid var(--edge)}
+.wrap{width:min(1160px,94%);margin:0 auto}
+.head,.brand,.row,nav,.eyeline,.labels,.question-row{display:flex;gap:12px;align-items:center}
+.head{min-height:72px;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.brand{font-size:22px;font-weight:800;letter-spacing:-1px;gap:7px}.brand img{width:51px;height:51px;display:block}
+.brand span{font-size:13px;letter-spacing:0;color:var(--muted);font-weight:550;border-left:1px solid var(--edge);margin-left:8px;padding-left:15px}
+nav{gap:5px;flex-wrap:wrap}
+button,select{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:white;border:1px solid var(--edge);border-radius:9px;cursor:pointer;max-width:100%;padding:9px 13px}
+button:hover,select:hover{border-color:var(--violet);background:#f4f4ff}
+button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #8b78ff;outline-offset:3px}
+nav button{border:1px solid transparent;color:var(--muted)}nav button[aria-pressed=true]{background:var(--tint);color:var(--violet)}a{color:var(--blue)}
+main{padding:25px 0 40px}
+section[hidden],[hidden]{display:none!important}
+.card,.hero{background:white;border:1px solid var(--edge);border-radius:16px;padding:24px;margin-bottom:18px}
+.hero{background:var(--dark);color:white;display:grid;grid-template-columns:1fr 1.04fr;gap:34px;align-items:center;padding:28px 31px}
+.tag,.label,.eyeline,.labels span{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:1.3px;color:var(--muted)}
+.eyeline{color:#cdd7fa;gap:10px;flex-wrap:wrap}.tag,.pill{display:inline-flex;line-height:1.35;align-items:center;padding:5px 9px;border-radius:6px;background:var(--warn);color:#873806;flex-shrink:0}
+h1,h2,h3,h4,p{margin:0}h1{font-size:clamp(29px,3.1vw,39px);line-height:1.1;letter-spacing:-1.35px;margin:13px 0}
+h2{font-size:23px;line-height:1.2;letter-spacing:-.65px}h3{font-size:19px;line-height:1.25;letter-spacing:-.4px}h4{font-size:16px}
+p{margin:6px 0 0;color:var(--muted)}.hero p{color:#d8e2ff;font-size:14px;max-width:58ch}
+.chart{display:grid;gap:7px;grid-template-columns:minmax(118px,.9fr) 1.7fr}
+.scale{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#d1dcfb}
+.line{display:grid;grid-template-columns:repeat(30,1fr);gap:3px;align-items:stretch}
+.line i{display:block;border-radius:2px;background:#35456d;height:19px}.line i.hit{background:#bfb6ff}.line i.exception{background:#ffae69}
+.value{font-size:13px;font-weight:500;display:flex;justify-content:space-between;gap:6px}
+.value strong{font-size:14px;color:#fbfcff}
+.chart .rowlabel{grid-column:1/-1;color:#cedbf8;font-size:11px;letter-spacing:1px;font-weight:680;text-transform:uppercase;margin-top:4px}
+.chart p{grid-column:1/-1;font-size:12px}
+.row,.question-row{justify-content:space-between;flex-wrap:wrap}
+small,.quiet,.note,details p,.label-note{font-size:13px;color:var(--muted);line-height:1.48}.label-note{margin-top:12px}
+.legend{display:flex;gap:13px;align-items:center;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;vertical-align:0;margin-right:5px}
+.hot,.legend .hot{background:#e6e5ff;color:#3222ac;border-color:#cbc7ff}
+.lost,.legend .lost{background:#ffe3c5;color:#952800;border-color:#ffc185}
+.soft,.legend .soft{background:#eef2f8;color:#415573;border-color:#e3e9f1}
+.grid{display:grid;grid-template-columns:repeat(6, minmax(0,1fr));gap:9px;margin:16px 0}
+.group{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
+.group b{grid-column:1/-1;font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px}
+.group button,.numbers button{font-size:13px;padding:6px 0;min-height:35px;border-radius:6px}
+.grid [aria-pressed=true],.numbers [aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark);box-shadow:inset 0 -3px var(--orange)}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+.pill{font-size:12px;font-weight:650;background:#f1f4f9;color:#415675}
+.pill.good{background:#e9e7ff;color:#3428ae}.pill.amber{background:var(--warn);color:#963c05}
+.topic{font-size:20px;line-height:1.32;max-width:80ch;font-weight:630;letter-spacing:-.3px;margin-top:8px}
+.panel{background:#f7f9fd;border:1px solid #e3eaf4;border-radius:11px;padding:17px 19px}
+.between{padding:18px 0 0;align-items:stretch}
+.dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pick{padding:16px 17px;border:1px solid var(--edge);border-radius:12px;min-width:0}
+.pick h3{margin-top:8px}
+.pick .cap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pick .statement{color:var(--ink);font-size:16px;line-height:1.5;margin:11px 0}
+.keys,code{font-family:ui-monospace,Consolas,monospace;font-size:11.4px;overflow-wrap:anywhere;word-break:break-word}
+.note{padding:12px 15px;border-left:3px solid #6961e6;background:#f1f2ff;margin-top:14px;color:#37436b;border-radius:0 8px 8px 0}
+.note.warn{border-color:var(--orange);background:#fff5e7;color:#703812}
+small{display:block}
+details{margin-top:14px}.inset{margin-top:17px}
+summary{cursor:pointer;color:var(--blue);font-size:14px;font-weight:600}
+.history{margin-top:9px;border-top:1px solid var(--edge);padding-top:10px}
+.history p{color:var(--ink);font-size:14px;margin:5px 0}
+.tablebox{overflow-x:auto}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:14px;margin:12px 0 4px}
+th,td{border-bottom:1px solid #e4e9f1;padding:10px 9px}
+th{font-weight:600;font-size:12.5px;color:var(--muted);background:#f5f7fc}
+td:not(:first-child),th:not(:first-child){text-align:right}
+th:first-child{border-radius:7px 0 0 0}th:last-child{border-radius:0 7px 0 0}
+footer{border-top:1px solid var(--edge);padding:17px 0 35px;color:var(--muted);font-size:12px}
+.numbers{display:grid;grid-template-columns:repeat(18,1fr);gap:5px;margin:14px 0}
+.Ink{color:var(--ink)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.flow div{padding:15px;border-radius:10px;color:#3f5382;background:#f1f4fb}.flow div:last-child{background:#ebe9ff;color:#3826b6}
+.flow strong{display:block;font-size:28px;letter-spacing:-.8px}
+.flow span{font-size:13px;line-height:1.2}
+.aux{margin-top:16px}
+.btns{display:flex;gap:6px}
+.btns button{padding:5px 12px;font-size:17px}
+#drafts .pick{margin-top:12px}
+#drafts h4{margin-top:11px}
+#drafts p{color:#2a405d}
+@media(max-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.numbers{grid-template-columns:repeat(9,1fr)}.hero{gap:20px;padding:23px}.chart{grid-template-columns:124px auto}.line{gap:2px}}
+@media(max-width:760px){.head{padding:8px 0}.hero,.dual{grid-template-columns:1fr}.head,.row{align-items:flex-start}.hero,.card{padding:17px}.hero{gap:9px}.head{flex-direction:column}.brand img{height:42px;width:42px}nav button{font-size:13px;padding:7px 9px}main{padding:14px 0 20px}nav{gap:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topic{font-size:17px}.flow{grid-template-columns:1fr 1fr}.flow strong{font-size:24px}.group button{min-height:37px}.numbers{gap:3px}.flow div{padding:12px}th,td{padding:9px 6px}h2{font-size:21px}.panel,.pick{padding:14px}.legend{gap:8px}.tag,.label,.eyeline{font-size:10px;letter-spacing:1px}.brand span{font-size:12px}.chart{grid-template-columns:114px auto}.value{font-size:12px}.card{margin-bottom:13px}}
+@media(max-width:400px){.wrap{width:95%}nav button{padding:7px 6px;font-size:12px}.card{padding:13px}.hero{padding:15px}.grid{gap:6px}.value{gap:4px}.numbers{grid-template-columns:repeat(6,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><div class="brand"><img alt="" src="data:image/svg+xml;base64,__LOGO__">FunAtlas <span>Evidence review</span></div>
+<nav aria-label="Report"><button data-panel="data" aria-pressed="true">Player evidence</button><button data-panel="process" aria-pressed="false">Processing</button><button data-panel="design" aria-pressed="false">Design advice</button></nav></div></header>
+<main class="wrap">
+<section id="data">
+<div class="hero">
+<div><div class="eyeline"><span class="tag">Collection on hold</span>16 December 2026</div>
+<h1>Did more reviews help makers find evidence?</h1>
+<p>The update added 2,517 reviews. Of 30 lists shown to makers, 26 had no confirmed direct account. Makers missed one available match and selected three. The test cannot tell us how many matches exist outside these lists.</p></div>
+<div class="chart" id="chart" aria-label="Matched results by question"></div>
+</div>
+<div class="card">
+<div class="row"><h2>Inspect the 30 questions</h2><div class="legend"><span><i class="hot"></i>Direct in both</span><span><i class="lost"></i>Lost in v0.5</span><span><i class="soft"></i>Neither</span></div></div>
+<p class="quiet">Colors compare lists of up to 24 records. Two readers must agree on the same account. Try 06 for a missed choice or 07 for a record that dropped out of view.</p>
+<div class="grid" id="grid"></div>
+<div id="question" class="panel" aria-live="polite"></div>
+<div class="row inset"><h3>What the maker picked</h3><span class="quiet">One independent choice per version</span></div>
+<div id="picks" class="dual between"></div>
+<div id="revisit"></div>
+<details id="list-details"><summary>Compare full lists and individual ratings</summary>
+<div class="row aux"><label>Lists <select id="mode"><option value="checked">Up to 24 records</option><option value="standard">Initial 10 records</option></select></label>
+<label>Right column <select id="other"><option value="v05">Released v0.5</option><option value="other">31 notes from other questions</option><option value="same">51 notes from these questions</option></select></label></div>
+<p class="quiet">Each item is a previously reviewed paraphrase. A second reading was required for every first-reader direct match. Some other records have one reading.</p>
+<div id="lists" class="dual between"></div></details>
+</div>
+<div class="card"><h2>Why did 26 lists have no confirmed match?</h2>
+<p>We located all 15 question and record pairs previously rated direct by both readers. The archive covers only a fraction of the library.</p>
+<div class="tablebox"><table><thead><tr><th>What the archive shows</th><th>Questions</th><th>Examples</th></tr></thead>
+<tbody id="missing"></tbody></table></div>
+<p class="quiet">The first category includes four direct accounts for three questions. H07 alone has two. A missing judgment gives no evidence that a game lacks the requested behavior.</p>
+<h3 style="margin-top:22px">Did a different ranking recover those accounts?</h3>
+<div class="tablebox"><table><thead><tr><th>Order for a first request</th><th>Known matches¹</th><th>Positions</th><th>Unrated</th><th>Characters</th></tr></thead><tbody id="cold"></tbody></table></div>
+<p class="quiet">¹ Questions out of 30 with a previously confirmed direct example. Each method has the same per-question list cap and 11,500-character ceiling. The alternative scores interaction, situation and response terms separately. The combined list alternates the two rankings, starting with the current order. New, ungraded pairs receive no credit. These figures are lower bounds. No new maker saw the alternatives.</p></div>
+<div class="card"><h2>What changed when the source pool changed?</h2>
+<p>Every row uses the same 30 requests, saved DeepSeek search plans and lexical retrieval. Counts are questions with at least one direct record before the answer is written.</p>
+<div class="tablebox"><table><thead><tr><th>Records added to the parent</th><th>Initial 10</th><th>Up to 24</th><th>New hits / losses¹</th></tr></thead><tbody id="editions"></tbody></table></div>
+<p class="quiet">¹ Relative to the parent for lists of up to 24. Both research supplements are separate branches. One source appears in both with different wording. The 51-note branch used the questions themselves during discovery.</p>
+<div class="note">The makers selected a direct account on 4 of 30 earlier lists and 3 of 30 released lists. Two additional selections per edition lacked confirmation from both readers. Each maker saw 15 lists per edition. The release comparison stopped before DeepSeek could write any new answer.</div>
+</div>
+<div class="card"><h2>What can this test establish?</h2>
+<p>The questions are synthetic, five per genre. They were originally written without the catalogue, then used in earlier studies. Some source draws excluded material used in those earlier studies. The sample cannot measure how often real makers will get useful help.</p>
+<p>All reviewers and makers were AI assistants. Blind contexts shared a model family. A single report may document an event for one player. It cannot establish population frequency, causation or how much people will enjoy a change.</p>
+<details><summary>More about the two different comparisons</summary>
+<p>The released-edition test used a temporary PostgreSQL database with no network listener. The old and new editions have the same 7,300 games. Only the player channel was eligible. Lists were generated from identical recorded DeepSeek plans without an embedding model. A matched set of 819 unique question–record pairs underlies the two public lists. Of those, 548 had historical ratings, 10 had recent standalone search ratings and 261 received two new readings.</p>
+<p>The earlier archived study used a different search configuration. Its targeted branch had a direct account available on 8 questions. The archived DeepSeek writer cited one on 4 and fully answered 3. A new isolated maker reading those same archived lists picked a direct account on 8. This exposed comparison measures selection only. Its figures do not estimate performance on the public v0.5 release.</p></details></div>
+</section>
+<section id="process" hidden>
+<div class="card"><div class="label">Existing first-person review study · 2 ranges</div><h1>What did a player actually do?</h1>
+<p>A precise description of a feature can omit the action a player chose. The last check asks for a response to a particular gameplay situation.</p>
+<div class="flow"><div><strong>21,070</strong><span>First-person passages</span></div><div><strong>459</strong><span>Model approvals</span></div><div><strong>171</strong><span>Both readers endorsed all fields</span></div><div><strong>27</strong><span>Gameplay responses after two more readings</span></div></div>
+<p>Of 459 approvals, 75 did not obtain both support votes. A further 78 lacked agreement about design value, and 135 had a supported, useful statement but disputed fields. A field dispute is a reason to revisit the extraction. It cannot approve the note.</p>
+<div class="tablebox"><table><thead><tr><th>First-person group</th><th>Passages</th><th>Model approvals</th><th>All fields</th><th>Responses</th></tr></thead><tbody id="strata"></tbody></table></div>
+<p class="note warn">Keeping only statements with explicit connective words would drop 11 of the 27 responses. Of those 27 verified examples, 15 are in the shipped snapshot. The remaining 12 are held.</p></div>
+<div class="card"><h2>Where did the 171 accounts end up?</h2><div id="split" class="tablebox"></div><p>Reaching a score, restarting a frozen game and choosing a new tactic because of a resource constraint answer different questions. Only the last is a response to gameplay under this rubric.</p></div>
+<div class="card"><h2>What did the early screen save?</h2><p>The identical 1,080-passage comparison included the cost of rejected items. Both independent readers had to endorse the entire record.</p>
+<div class="tablebox"><table><thead><tr><th>Method</th><th>Sent to writer</th><th>Full endorsements</th><th>Estimated CNY¹</th></tr></thead><tbody><tr><td>Flash without screening</td><td>1,080</td><td>64</td><td>2.606</td></tr><tr><td>Initial Decision screen</td><td>605</td><td>63</td><td>2.491</td></tr><tr><td>Initial and second Decision cutoffs</td><td>605</td><td>33</td><td>1.858</td></tr></tbody></table></div>
+<p class="quiet">¹ Historical off-peak prices and an illustrative CNY 7 per USD. Each row is a replay of one alternative. Do not sum the rows. Reader and storage costs are excluded.</p>
+<p class="note">The first screen saved 4.4% per batch and 2.9% per full endorsement off peak. At peak prices the respective estimates were 7.2% and 5.7%. The second cutoff dropped 30 of the 63 endorsements. The initial screen measures scheduling value. It cannot prove an answer is correct.</p></div>
+<div class="card"><h2>Two different ways evidence gets lost</h2>
+<p>In an earlier set of 20 questions, 720 candidate passages contained direct material for 4 questions. Four remained after screening, 2 after admission, and 1 was cited from these additions. The two rejected proposals failed for specific reasons. One added unsupported offline behavior. Another changed a frequency qualifier and a scoring condition.</p>
+<p>In the later study, only 3 of 15 jointly direct question–record pairs had both condition and response fields. Ten lacked both, despite evidence in the text. Requiring a complete pair of fields at search time would hide useful material.</p></div>
+</section>
+<section id="design" hidden>
+<div class="card"><div class="label">18 synthetic game briefs · Unchanged DeepSeek proposals</div>
+<h1>Can a maker spot rule violations?</h1>
+<p>Two isolated makers chose among up to three archived drafts per task. They independently recommended running the same nine unchanged. Both original reviewers passed all nine. Nine withheld tasks still count as failures.</p>
+<div class="tablebox"><table><thead><tr><th>Approach</th><th>Legal</th><th>All four tests</th><th>Withheld by maker</th></tr></thead><tbody id="legal"></tbody></table></div>
+<p class="note">Three accepted proposals came from the no-example condition, one from the ordinary evidence condition and five from the rule-first strategy. Comparing three drafts with one gives the maker more computation. This result cannot isolate the benefit of the database.</p>
+</div>
+<div class="card"><h2>Inspect each decision</h2><p class="quiet">Violet indicates an accepted proposal. A withheld draft remains visible. Ratings come from the original primary reader.</p>
+<div id="numbers" class="numbers"></div><div id="brief" class="panel"></div><div id="drafts"></div></div>
+</section>
+</main>
+<footer class="wrap">FunAtlas · Offline evaluation · 16 December 2026 · Only published game paraphrases and synthetic tasks · This file has no network access or submission controls.</footer>
+<script type="application/json" id="dataset">__DATA__</script>
+<script>__SCRIPT__</script>
+</body></html>

@@ -1,0 +1,6 @@
+#!/bin/sh
+# An allowlisted, local-only relay. Research workers get one opaque ticket.
+set -eu
+exec /usr/bin/env -i PATH=/usr/bin:/bin HOME=/nonexistent LC_ALL=C.UTF-8 \
+    HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OPENBLAS_NUM_THREADS=1 \
+    OMP_NUM_THREADS=1 .venv/bin/python -IB research/maker_workflows/maker_lab/relay.py "$@"

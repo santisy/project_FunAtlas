@@ -1,0 +1,91 @@
+--- a/src/funatlas/studio/names.py
++++ b/src/funatlas/studio/names.py
+@@ -24,11 +24,6 @@
+ }
+ TITLE_PREFIX = {"called", "titled", "playing", "vs", "versus"}
+ TITLE_SUFFIX = {"patch", "reviews", "review", "players", "update"}
+-# An unquoted "playing against a timer" names a condition. Some short
+-# prepositions also occur as titles in the long tail of the catalog.
+-PLAY_PREPOSITIONS = frozenset(
+-    ["against", "after", "as", "at", "before", "between", "by", "during", "for", "from", "in", "into", "near", "on", "over", "through", "to", "under", "until", "versus", "via", "with", "without"]
+-)
+ QUOTES = [('"', '"'), ("'", "'"), ("“", "”"), ("‘", "’")]
+ 
+ 
+@@ -56,12 +51,6 @@
+                 return True
+         if len(self.name) < 3:
+             return False
+-        if previous == "playing" and following and self.name in PLAY_PREPOSITIONS:
+-            # Keep deliberately cased titles. Quotes and curated aliases
+-            # have already been handled above.
+-            return self.display != self.display.lower() and bool(
+-                re.search(r"(?<!\w)" + re.escape(self.display) + r"(?!\w)", query)
+-            )
+         if self.field:
+             if previous in TITLE_PREFIX or (previous == "in" and not following):
+                 return True
+--- a/src/funatlas/studio/pack.py
++++ b/src/funatlas/studio/pack.py
+@@ -86,10 +86,11 @@
+ 
+     sampled: frozenset[int] = frozenset()
+     screening: dict[str, Screening] = field(default_factory=dict)
++    title_resolver: type[Names] = field(default=Names, repr=False, kw_only=True)
+ 
+     @cached_property
+     def names(self) -> Names:
+-        return Names(self.catalog, self.games, broad=bool(self.genres))
++        return self.title_resolver(self.catalog, self.games, broad=bool(self.genres))
+ 
+     @cached_property
+     def focus(self) -> set[int]:
+--- a/src/funatlas/studio/release.py
++++ b/src/funatlas/studio/release.py
+@@ -13,6 +13,7 @@
+ from ..encoder_assets import MODEL_REV
+ from . import discovery, interactions, service, snapshot, updates
+ from .pack import Pack
++from .snapshot_titles import SnapshotNames
+ from .sources import Key
+ from .statement_search import Statements
+ 
+@@ -99,7 +100,8 @@
+     base = snapshot.load()
+     highlights = interactions.load(base.pack)
+     selected = active(base)
+-    pack = selected.pack
++    # Pin the resolver at serving time. Packaged observations keep their original projection.
++    pack = replace(selected.pack, title_resolver=SnapshotNames)
+     with database(isolated(settings), max_size=3, read_only=True) as pool:
+         with pool.connection() as conn:
+             edition, model = service.pin(conn, pack)
+--- a/src/funatlas/studio/player_desk.py
++++ b/src/funatlas/studio/player_desk.py
+@@ -13,7 +13,16 @@
+ 
+ from ..config import Settings
+ from ..flash import Flash
+-from . import design_mcp, evidence_reader, gateway, player_panel, release, statement_index
++from . import (
++    choice_mcp,
++    design_challenge,
++    design_mcp,
++    evidence_reader,
++    gateway,
++    player_panel,
++    release,
++    statement_index,
++)
+ from .design_model import DesignModel
+ from .engine import Call, Prior
+ from .evidence_brief import Brief, Calls, Local, brief, local
+@@ -81,6 +90,8 @@
+     service = gateway.server(lib, None)
+     service.remove_tool("consult_design")
+     player_panel.register(service, finder)
++    design_challenge.register(service, finder)
++    choice_mcp.register(service)
+ 
+     @service.tool(annotations=READ)
+     def gather_player_evidence(ctx: Context[list[Prior]], question: Local) -> Brief:

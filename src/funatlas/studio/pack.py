@@ -86,10 +86,11 @@ class Pack:
 
     sampled: frozenset[int] = frozenset()
     screening: dict[str, Screening] = field(default_factory=dict)
+    title_resolver: type[Names] = field(default=Names, repr=False, kw_only=True)
 
     @cached_property
     def names(self) -> Names:
-        return Names(self.catalog, self.games, broad=bool(self.genres))
+        return self.title_resolver(self.catalog, self.games, broad=bool(self.genres))
 
     @cached_property
     def focus(self) -> set[int]:

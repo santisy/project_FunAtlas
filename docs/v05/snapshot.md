@@ -91,6 +91,74 @@ the [separate model configuration](../v04/agent.md#optional-hosted-conversation)
 An offline dependency launch does not disable hosted calls when credentials
 are supplied.
 
+### Inspect a player experience
+
+Start with a question narrow enough to check against a single account.
+For example, pass this input to `find_examples` on the regular v0.5 server.
+
+```json
+{
+  "filters": {
+    "query": "Did a player issue orders while paused, or only use the pause to plan?",
+    "channel": "players",
+    "genre": "management",
+    "limit": 8
+  }
+}
+```
+
+Pass the response's `inspect_evidence` object to `inspect_evidence` if present.
+Check whether the player issued an order. Being able to think during a pause
+alone leaves the order question open. A partial match can still tell the
+maker which behavior to measure in a playtest.
+
+Use the same input with `research_player_experience` to inspect the component
+ranks. To continue, pass its non-null `next_page` object as `filters` on the
+next call. A changed query or project review state requires a fresh page.
+For a second look on a vector installation, set `match` to `semantic` inside
+the `find_examples` filters. A score cannot verify a player's motive.
+
+### Use a hosted planner without an answer writer
+
+With Flash configured, call `prepare_evidence` using this input. It is a
+metered tool. Prefer the local tools for routine lookups.
+
+```json
+{
+  "request": {
+    "question": "What did one player do when a production line stalled?",
+    "channel": "players",
+    "genre": "management"
+  },
+  "use_session": false
+}
+```
+
+The planner can propose other search phrases. The server uses the source
+route even when `planner_intent` says design. It returns unendorsed records,
+exact keys, scope and usage receipts. No new conversation turn is saved.
+Set `use_session` to `true` only to share prior context and earlier citations
+from this private session with the planner. Use the following CLI form for
+a single, metered lookup.
+
+```sh
+uv run --offline --frozen funatlas --v05 chat --live --evidence-only \
+  --genre management --channel players \
+  "What did one player do when a production line stalled?"
+```
+
+On a normal hosted source turn, `consult_design.citation_check` distinguishes
+an attached statement from a search without a citation. An attached record
+still needs a comparison against the question. A missing citation suppresses
+generated factual prose. If the client supports MCP prompts, select
+`read_player_evidence` to guide local reading or `review_design_decision`
+to review one change using the maker's own rules. Choosing a prompt sends
+no request from this server to Flash. Client inference may cost money.
+
+The [engine evaluation](engine-selection.md) explains the limits, failures,
+optional research profiles and evidence behind these choices. Earlier
+registered and preview services retain their own interfaces.
+
 ## Read a record's audit history
 
 For a record returned by search, `inspect_evidence` returns its statement,

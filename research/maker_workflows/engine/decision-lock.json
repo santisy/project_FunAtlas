@@ -1,0 +1,16 @@
+{
+  "plan": "95fad42f1e34ae56e7df924df023346f69444ee6df1171f7a256ecabb5c93e8b",
+  "prompt": "6915f5d487b5e48781a3012afb2d694cc7f857c85aeea4448a72cf28d086c863",
+  "authors": {
+    "red": "f1100936513e4e2de25f2d709e237dc9ce554e315b94e100389e76bed2c67d26",
+    "blue": "1beb08c010a3c977ca4db572c5424d48ffdb31b6629deda429692a06f0a861d9"
+  },
+  "replication": {
+    "tasks": "481c8d21e75db8c22655696f27d128c511ef5648fb07ed4f076d88a5757e5693",
+    "results": "49189ce78f7a372d93e65fcc4bbbeee9db2cd30bbddbd92cd5add3a6809ec330"
+  },
+  "drivers": {
+    "panels": "6ca143ae04ed576197061f084db162e81e74a1b4d9374192bd208aff3a8bcdd0",
+    "decision_client": "6d2c6e4cf81800a6388995fbf0a23b92984362faea36f80084fba751317e28c7"
+  }
+}

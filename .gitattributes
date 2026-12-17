@@ -11,3 +11,7 @@ eval/v04/field/decisions.tsv -text whitespace=-blank-at-eol
 # A final tab in a masked grade denotes an intentionally empty note column.
 research/label_recovery/ratings.tsv -text whitespace=-blank-at-eol
 research/label_recovery/reader-b.tsv -text whitespace=-blank-at-eol
+# Unified diffs use one space for a blank context line. Preserve the study patches.
+research/maker_workflows/engine/*.patch -text whitespace=-blank-at-eol,-blank-at-eof
+research/maker_workflows/synthesis/*.patch -text whitespace=-blank-at-eol
+*.pdf binary

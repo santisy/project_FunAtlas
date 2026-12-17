@@ -1,0 +1,29 @@
+diff --git a/src/funatlas/studio/names.py b/src/funatlas/studio/names.py
+index 1cb26cd..d0bb197 100644
+--- a/src/funatlas/studio/names.py
++++ b/src/funatlas/studio/names.py
+@@ -24,6 +24,11 @@ INTRODUCTIONS = {
+ }
+ TITLE_PREFIX = {"called", "titled", "playing", "vs", "versus"}
+ TITLE_SUFFIX = {"patch", "reviews", "review", "players", "update"}
++# An unquoted "playing against a timer" names a condition. Some short
++# prepositions also occur as titles in the long tail of the catalog.
++PLAY_PREPOSITIONS = frozenset(
++    ["against", "after", "as", "at", "before", "between", "by", "during", "for", "from", "in", "into", "near", "on", "over", "through", "to", "under", "until", "versus", "via", "with", "without"]
++)
+ QUOTES = [('"', '"'), ("'", "'"), ("“", "”"), ("‘", "’")]
+ 
+ 
+@@ -51,6 +56,12 @@ class Alias:
+                 return True
+         if len(self.name) < 3:
+             return False
++        if previous == "playing" and following and self.name in PLAY_PREPOSITIONS:
++            # Keep deliberately cased titles. Quotes and curated aliases
++            # have already been handled above.
++            return self.display != self.display.lower() and bool(
++                re.search(r"(?<!\w)" + re.escape(self.display) + r"(?!\w)", query)
++            )
+         if self.field:
+             if previous in TITLE_PREFIX or (previous == "in" and not following):
+                 return True

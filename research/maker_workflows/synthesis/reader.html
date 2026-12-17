@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@SECURITY@@'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>FunAtlas • What the evidence changes</title>
+<link rel="icon" href="@@ICON@@">
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to results</a>
+<header>
+<div class="top wrap">
+<button class="brand" data-tab="home" aria-label="FunAtlas overview"><img alt="FunAtlas" src="@@LOGO@@"></button>
+<nav aria-label="Study sections" id="nav">
+<button data-tab="home">Overview</button><button data-tab="search">Lookup</button><button data-tab="open">Open questions</button><button data-tab="design">Designs</button><button data-tab="method">Methods</button>
+</nav>
+<span class="version">V0.5 &nbsp; / &nbsp; Research</span>
+</div>
+</header>
+<main class="wrap" id="content" tabindex="-1">
+<section id="home">
+<div class="hero">
+<div><p class="eyebrow">Engine study &nbsp; / &nbsp; 17 December 2026</p>
+<h1>What changes when an agent can <em>read player reports?</em></h1>
+<p class="intro">We tested how well an AI game maker could find a reported experience, explain what it meant and use it to change a design. All searches used existing material.</p>
+</div><img src="@@POT@@" alt="" class="pot">
+</div>
+<div class="maincard">
+<div class="gridhead">
+<div><p class="kicker">01 &nbsp; / &nbsp; Known answers</p><h2>Can we find the right account?</h2></div>
+<div id="rankControls" class="seg" role="group" aria-label="Rank cutoff">
+<button data-cut="1" aria-pressed="true">First</button><button data-cut="3" aria-pressed="false">Top 3</button><button data-cut="8" aria-pressed="false">Top 8</button>
+</div></div>
+<div id="rankPanel" class="ranks" aria-live="polite"></div>
+<div class="mapbottom"><div class="legend" id="legend"></div><span>Open any square to inspect the question.</span></div>
+<p class="small">Each of the 96 questions was written from one eligible account. The searcher saw the question and genre. This comparison measures whether the intended source appeared. The single-call route was tested after earlier results were known.</p>
+</div>
+<div class="half">
+<article class="card"><p class="kicker">02 &nbsp; / &nbsp; Open questions</p><h2>Does the answer hold up?</h2>
+<p>Three authors wrote 72 questions without seeing the library. We compared responses from game-making agents using eight sources each.</p>
+<div class="numrow"><b>43 <span>→</span> 53</b><span>Useful or complete</span></div>
+<div class="numrow"><b>5 <span>→</span> 8</b><span>Complete</span></div>
+<p class="small">All three extra complete answers concerned one player. The new search still missed essential facts in most questions.</p>
+<button class="textlink" data-case="open/o05">Trace a puzzle hint <span>↗</span></button></article>
+<article class="card"><p class="kicker orange">03 &nbsp; / &nbsp; Design decisions</p><h2>Is the change worth making?</h2>
+<p>36 original briefs. Each maker had the same rules, word budget and request. Two readers saw the edit and test with citations hidden.</p>
+<div class="numrow"><b>32 <span>→</span> 33</b><span>Advice passed<br>No tool to 32 reports</span></div>
+<div class="numrow"><b>28 <span>→</span> 30</b><span>Advice with evidence<br>Old 8 to new 32</span></div>
+<p class="small">We found no reliable gain. A second reading of late edits leaves that conclusion unchanged.</p>
+<button class="textlink" data-case="design/i19">Compare two proposals <span>↗</span></button></article>
+</div>
+<div id="laterHome"></div>
+<div class="shade">
+<p class="kicker">Engineering decision</p>
+<h2>Let the maker inspect the sources.</h2>
+<p>Use the local panel to compare accounts. For a specific event, one optional Flash call can move a close match to the top. Keep the writer experimental. A report can establish what one person said, while the maker still has to check the prototype’s rules and test the idea.</p>
+<div class="quicklinks"><button data-case="search/s12">See a rescued result</button><button data-case="search/n17">See a regression</button><button data-tab="method">Read the protocol</button></div>
+</div>
+</section>
+<section id="explorer" hidden>
+<div class="pagehead"><div><p class="eyebrow" id="caseKind"></p><h1 id="caseTitle"></h1></div><div id="position"></div></div>
+<div id="mode" class="mode"></div>
+<div class="selectors">
+<label>Show<select id="slice"></select></label>
+<label class="flex">Question<select id="case"></select></label>
+<div class="steps"><button id="prev" aria-label="Previous question">←</button><button id="next" aria-label="Next question">→</button></div>
+</div>
+<div id="caseBody" aria-live="polite"></div>
+</section>
+<section id="method" hidden>
+<div class="pagehead"><div><p class="eyebrow">Protocol &nbsp; / &nbsp; Findings</p><h1>How we tested the engine</h1></div></div>
+<div id="protocol"></div>
+</section>
+</main>
+<footer class="wrap"><span>FunAtlas &nbsp; / &nbsp; v0.5 &nbsp; / &nbsp; 17 Dec 2026</span><span>Offline study &nbsp; · &nbsp; No analytics or network requests</span></footer>
+<section id="printout" aria-label="Print report"></section>
+<noscript>Open this file with JavaScript enabled or use the accompanying PDF.</noscript>
+<script type="application/json" id="data">@@EVIDENCE@@</script>
+<script>@@CODE@@</script>
+</body></html>

@@ -4,14 +4,16 @@ from typing import Self
 
 from pydantic import Field, model_validator
 
-from .design_evidence import Channel, channels_for
+from .design_evidence import Channel, Scope, channels_for
 from .discovery import cite
 from .examples import scope, subject
 from .lookup import Lookup, SearchResult, lookup
+from .release import SnapshotLibrary
 from .retrieval import evidence_apps, fuse, interleave, rank, validate_genre
 from .revision_types import snapshot
 from .service import Library
 from .sources import Digest, Key, Record
+from .statement_search import PLAYERS, weave
 
 
 class InspectionRequest(Record):
@@ -103,6 +105,22 @@ def search(lib: Library, filters: EvidenceQuery) -> SearchResult:
                     if semantic
                     else [k for k in fuse(found.lexical, found.vector) if k in lexical]
                 )
+                if (
+                    isinstance(lib, SnapshotLibrary)
+                    and not lib.registered_dialogue
+                    and not semantic
+                    and not lib.encoder
+                    and not apps
+                    and not filters.across_genres
+                    and set(channels) <= PLAYERS
+                ):
+                    broad = Scope(
+                        apps=[], channels=channels, genres=genres, excluded_pins=[], unresolved=[]
+                    )
+                    statements = lib.statements.search(
+                        [term], broad, state, topic=filters.topic, kind=filters.kind
+                    )
+                    keys = weave(statements, keys)
                 if filters.across_genres:
                     keys = interleave(pack, keys)
             else:

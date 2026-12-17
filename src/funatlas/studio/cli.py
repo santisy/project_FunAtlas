@@ -18,7 +18,7 @@ from . import billing, release, review
 from .consult import Question, consult
 from .design_model import DesignModel
 from .discovery import Browse, BrowseChannel, PlayerDetail, browse, inspect, topic_coverage
-from .engine import Prior, Request, advise
+from .engine import Advice, Prior, Request, advise
 from .genres import LABELS
 from .indexing import publish
 from .pack import load
@@ -191,6 +191,11 @@ def parser() -> argparse.ArgumentParser:
     chat.add_argument("--app", type=int)
     chat.add_argument("--genre", choices=tuple(LABELS))
     chat.add_argument("--channel", choices=get_args(BrowseChannel))
+    chat.add_argument(
+        "--evidence-only",
+        action="store_true",
+        help="v0.5 only. Pay for query planning and read local candidates without a writer.",
+    )
     chat.add_argument("--observation", default="", help="Observation to share on the first turn")
     chat.add_argument(
         "--pin",
@@ -268,6 +273,8 @@ def main() -> None:
             show(diff(load(a.previous), load(a.candidate)))
             return
         version = vars(a).pop("version") or configured_version()
+        if a.cmd == "chat" and a.evidence_only and (version != "v05" or len(a.questions) != 1):
+            cmd.error("Use --v05 chat --live --evidence-only with one question.")
         current, expanded = version == "v03", version in {"v04", "v05"}
         if a.cmd == "ask" and version != "v02":
             cmd.error("Use chat --live for design advice or --pilot ask for a fixed v0.2 plan.")
@@ -359,25 +366,34 @@ def main() -> None:
                 )
             elif a.cmd == "chat":
                 history: list[Prior] = []
+                advice: Advice
                 with Flash() as api:
                     model = DesignModel(api)
                     for i, question in enumerate(a.questions):
-                        advice = advise(
-                            lib,
-                            model,
-                            Request(
-                                question=question,
-                                brief=a.brief,
-                                app=a.app,
-                                genre=a.genre,
-                                channel=a.channel,
-                                pins=a.pin if not i else [],
-                                observation=a.observation if not i else "",
-                            ),
-                            history,
+                        request = Request(
+                            question=question,
+                            brief=a.brief,
+                            app=a.app,
+                            genre=a.genre,
+                            channel=a.channel,
+                            pins=a.pin if not i else [],
+                            observation=a.observation if not i else "",
                         )
+                        if isinstance(lib, release.SnapshotLibrary):
+                            if a.evidence_only:
+                                from .planned_evidence import prepare
+
+                                show(prepare(lib, model, request))
+                                return
+                            from . import advisor
+                            from .continuity import remember
+
+                            advice = advisor.consult(lib, model, request, history)
+                            history.append(remember(request, advice))
+                        else:
+                            advice = advise(lib, model, request, history)
+                            history.append(advice.prior(question))
                         show(advice)
-                        history.append(advice.prior(question))
             elif a.cmd == "ask":
                 ask(lib, a)
             elif a.cmd == "inspect":

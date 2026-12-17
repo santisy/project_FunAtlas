@@ -4,6 +4,7 @@ import os
 from collections.abc import Iterator
 from contextlib import contextmanager
 from dataclasses import dataclass, field, replace
+from functools import cached_property
 from pathlib import Path
 
 from ..config import Settings
@@ -12,13 +13,19 @@ from ..embedding import Encoder
 from ..encoder_assets import MODEL_REV
 from . import discovery, interactions, service, snapshot, updates
 from .pack import Pack
+from .snapshot_titles import SnapshotNames
 from .sources import Key
+from .statement_search import Statements
 
 
 @dataclass(frozen=True, kw_only=True)
 class SnapshotLibrary(service.Library):
     grades: dict[str, snapshot.Grade]
     highlights: dict[str, interactions.Hint] = field(default_factory=dict)
+
+    @cached_property
+    def statements(self) -> Statements:
+        return Statements(self.pack)
 
 
 class Inspection(discovery.Inspection):
@@ -93,7 +100,8 @@ def open_snapshot(settings: Settings) -> Iterator[SnapshotLibrary]:
     base = snapshot.load()
     highlights = interactions.load(base.pack)
     selected = active(base)
-    pack = selected.pack
+    # Pin the resolver at serving time. Packaged observations keep their original projection.
+    pack = replace(selected.pack, title_resolver=SnapshotNames)
     with database(isolated(settings), max_size=3, read_only=True) as pool:
         with pool.connection() as conn:
             edition, model = service.pin(conn, pack)

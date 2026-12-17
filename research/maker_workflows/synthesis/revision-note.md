@@ -1,0 +1,7 @@
+# Which proposal did a reader assess?
+
+The proposal importer captured 144 structurally complete responses at 05:50:58 UTC. The last writer finished editing its file at 05:51:08. Seven records changed. The citation numbers stayed identical. The inspection and masked packets completed at 05:51:25 using the already imported set. A later rerun of the importer stopped at its immutability check. This is an operator coordination mistake. Early import is now an explicit check in the protocol for subsequent work.
+
+Keep both the original import (SHA-256 4560d4f57b9c42c370952b4da515e005499cb775ebc2915e5865302d01ece6e3) and final last packet (e3d83582ab342ff7bc99f477b2bd3311aecd8585a116a6bbb29e98fc02519ad7). Reproduce the exact views that were graded with the sealed display function. Compare those byte-for-byte to all eight masked folders before counting the original grades. No change to membership, rules, citations or initial scores.
+
+Use a separate sensitivity analysis. Take **all seven** changes. Two new masked readers for advice and two separate readers for evidence assess the revised records under the original contracts. Mix in unchanged answers to the same questions to conceal which treatment changed. Only the seven changed submissions may replace grades in the sensitivity calculation. Keep all other ratings fixed. Show both outcomes and any change in the decision, alongside the mechanical best and worst bounds across all seven edits. The alternative exchanges some readers as well as prose. No additional API dispatch.

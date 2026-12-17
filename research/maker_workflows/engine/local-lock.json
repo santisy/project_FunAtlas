@@ -1,0 +1,16 @@
+{
+  "authors": {
+    "A": "445a7be5051e4314c4e77aa2eeea44d8be8c8b03fed3ba0166b8ef47c07bb3ea",
+    "B": "4775aa736db5d1c1fff8f5aff41f4abb4c0325a225fcbaef0005b844a29e0bd8"
+  },
+  "plan": "219805d029f7275c9ec3c566523d0c73b814d0959dde87b00431e72ac34f8371",
+  "code": {
+    "statement_search": "69224f208a742ec94d2cc133278bbcc44cb960d2c7028d27f227bf00e0dd87d3",
+    "channel_search": "f2ce0ad5bce9af380453d0b3dab92389f49f1bcf0f7ddefeeaa363ebbc9f8b21",
+    "retrieval": "a138c5a0efa291de3cb7cebc34fbb062e490c09cd0743b68ee44fab3f9e3ab26",
+    "examples": "174c721f7d2a9d71410d9dbd114280922a4cada380f97dcd934d9fa0e715394f",
+    "lookup": "75f19f303c9b53a8648c672d35e5c97ca8a961879b242d814aad41cb7edd6bd5",
+    "mcp": "8d48bfebb13c12e35420f9b9cff5af32c5688d0174e48c2d2ceb5e8d26bf8401",
+    "design_mcp": "8c4e2d0da77581ca36b33ecac5cb6c8e5bb408e1341de0bc297d668b5aa2885d"
+  }
+}

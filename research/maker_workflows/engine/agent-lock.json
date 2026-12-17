@@ -1,0 +1,21 @@
+{
+  "plan": "b7123c5b101bc2c5e1b6ce1c9aea77397a7a628f7a83a7b1f548cf1f9afbb675",
+  "edition": "a3d97f68c7970d729766839579c4c0deb300b8c4f3b6e023386e3882105972ea",
+  "questions": "f39f50473dbf24111617b61b8505b9726e2609aac0b1073f13d7658901250e03",
+  "drivers": {
+    "agent_cases": "e8f239e8169a83e4baaae0da1dbe15378b101a09dd5a8935a04e7ce1a321b14e",
+    "panels": "6ca143ae04ed576197061f084db162e81e74a1b4d9374192bd208aff3a8bcdd0",
+    "agent_panel": "e731fb3b36a2ef58df4eaea87d191fb325a0d89bef23d1ed96bf8a4054d20b77"
+  },
+  "code": {
+    "player_research": "7d38a401cb942a0b315efa8ae216c0080921ad44c1288968a5389972103e9f08",
+    "mcp": "8d48bfebb13c12e35420f9b9cff5af32c5688d0174e48c2d2ceb5e8d26bf8401",
+    "channel_search": "f2ce0ad5bce9af380453d0b3dab92389f49f1bcf0f7ddefeeaa363ebbc9f8b21",
+    "retrieval": "a138c5a0efa291de3cb7cebc34fbb062e490c09cd0743b68ee44fab3f9e3ab26",
+    "examples": "174c721f7d2a9d71410d9dbd114280922a4cada380f97dcd934d9fa0e715394f",
+    "lookup": "75f19f303c9b53a8648c672d35e5c97ca8a961879b242d814aad41cb7edd6bd5",
+    "release": "f26caf6a606b68622a3cebe87acddd30d222fd1a7953c0a2247771c01b3885e3",
+    "statement_search": "69224f208a742ec94d2cc133278bbcc44cb960d2c7028d27f227bf00e0dd87d3",
+    "discovery": "0dcc18e6c954d7d605ea38ba65f58c8c4f051e87de2dbc6cbf46f08a651f4da5"
+  }
+}

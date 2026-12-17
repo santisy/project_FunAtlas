@@ -1,0 +1,42 @@
+--- a/research/maker_workflows/synthesis/quick.py
++++ b/research/maker_workflows/synthesis/quick.py
+@@ -7,7 +7,13 @@
+ import numpy as np
+ from mcp import Client
+ 
+-from funatlas.studio import evidence_intent, player_desk, research_plan, statement_index
++from funatlas.studio import (
++    evidence_intent,
++    player_desk,
++    player_panel,
++    research_plan,
++    statement_index,
++)
+ from funatlas.studio.billing import charged
+ from funatlas.studio.evidence_search import Finder
+ from funatlas.studio.revision_types import snapshot
+@@ -45,7 +51,7 @@
+         HERE / "shortlist-plan.md",
+         Path("src/funatlas/studio/player_desk.py"),
+     ]
+-    immutable(FOLDER / "method.json", {str(p): digest(p) for p in paths})
++    immutable(FOLDER / "method-panel.json", {str(p): digest(p) for p in paths})
+     if name == "start":
+         return
+     pilot = read(FOLDER / "start/summary.json")
+@@ -70,10 +76,11 @@
+         query = make_question(t)
+         data = finder.find(query, state)
+         offered, body = player_desk.offer(finder, query, data)
+-        require(
+-            len(offered) <= 32 and data.contextual == full[q]["result"].contextual,
+-            "Different local candidates",
+-        )
++        # The free panel and the single-call path use the unbatched operator.
++        # A multi-probe matrix product can change near-tied results.
++        panel = player_panel.view(finder, player_panel.Request(**query.model_dump()))
++        require(0 < len(offered) <= 32 and offered == panel.keys[: len(offered)], "Panel mismatch")
++        require(data.contextual[:8] == full[q]["result"].contextual[:8], "Top eight changed")
+         require("B" not in windows or offered[:8] == windows["B"][q], "Changed local baseline")
+         payloads[q] = body
+         panels[q] = offered

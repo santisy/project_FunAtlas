@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; object-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>FunAtlas • Which evidence reaches the maker?</title>
+<style>%%STYLES%%</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the findings</a>
+<header class="nav"><div class="wrap navin">
+<a href="#main" class="brand">%%MARK%%<span>FunAtlas</span></a>
+<nav aria-label="Report"><a href="#search">Search</a><a href="#reader">Answers</a><a href="#design">Design</a><a href="#cost">Operation</a><a href="#explorer" class="hot">Open cases <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main class="wrap" id="main">
+<article id="overview" class="sheet">
+<div class="mast"><span>FunAtlas &nbsp; / &nbsp; Engine review</span><span>v0.5 &nbsp; · &nbsp; 16 Dec 2026</span></div>
+<div class="headline">
+<div><div class="eyebrow">Decision record &nbsp;·&nbsp; Local evidence first</div>
+<h1>Which evidence <br>reaches the maker<span>?</span></h1>
+<p class="lead">A game maker asked what appeared in the <b>second shop</b>. The player described the <b>next shop</b>. Both hosted answers used the related account without explaining that gap.</p></div>
+<aside class="verdict"><div class="eyebrow">Engineering decision</div><h2>Keep the scoped index.</h2><p>Keep PostgreSQL, exact vector search and keyword constraints. Add statement search for text-only users. Give the maker the records to check.</p><div class="status">Data expansion on hold</div></aside>
+</div>
+<section class="box">
+<div class="head"><div><div class="eyebrow">01 &nbsp; / &nbsp; The path to an answer</div><h2>Where did the other 38 go?</h2></div><div class="big">4<span> / 42</span><small>Direct hosted answers</small></div></div>
+<p>The authors asked about player experiences without seeing the library. We then reviewed all 1,154 distinct question–game–statement combinations in the compared lists.</p>
+<div class="stack" role="img" aria-label="30 outside the observed pool, 5 outside the model input, 3 unselected, 4 direct"><i style="flex:30">30</i><i style="flex:5">5</i><i style="flex:3">3</i><i style="flex:4">4</i></div>
+<div class="keygrid">
+<div><b><em class="c0"></em>30 unresolved</b><p>No direct record in the observed pool. The rest of the archive is unknown.</p></div>
+<div><b><em class="c1"></em>5 outside input</b><p>Four missed the top ten. One never entered the candidate lists.</p></div>
+<div><b><em class="c2"></em>3 unselected</b><p>The writer saw a direct account but chose different evidence.</p></div>
+<div><b><em class="c3"></em>4 direct</b><p>Two readers agreed on the complete answer and its support.</p></div>
+</div>
+</section>
+<div class="inventory"><div><b>7,300</b><span>Catalog entries</span></div><div><b>5,155</b><span>Games with evidence</span></div><div><b>20,114</b><span>Searchable records</span></div><div><b>16,365</b><span>Steam review notes</span></div></div>
+<div class="twocol takeaway"><div><h3>Start with the original question</h3><p>Call <code>find_examples</code> with the player channel. Inspect the actor, conditions and result in a single record. If one detail is missing, name it.</p></div><div><h3>Keep the limits in view</h3><p>These are English paraphrases and synthetic maker questions. The study measures evidence use and proposal content. It did not test human enjoyment.</p></div></div>
+<div class="actions"><button data-open="bridge-source/x02">Inspect the shop answer ↗</button><button data-open="agent-source/n08" data-right="hosted">Read a missed account ↗</button><button data-open="agent-source/n05" data-right="hosted">Trace two searches ↗</button><a href="#record" class="button">Why rank 22? ↓</a></div>
+<footer><span>FunAtlas &nbsp; / &nbsp; Decision</span><span>01 &nbsp; / &nbsp; 06</span></footer>
+</article>
+<article id="search" class="sheet">
+<div class="mast"><span>FunAtlas &nbsp; / &nbsp; Search</span><span>02 &nbsp; · &nbsp; Discovery</span></div>
+<div class="eyebrow">02 &nbsp; / &nbsp; Retrieval</div><h2 class="title">A lead is easier to find <br>than a complete account.</h2>
+<p class="lead">On a text-only installation, alternating a statement-only BM25 index with PostgreSQL text search brought useful evidence closer to the top. Fully supported answers remain scarce.</p>
+<div class="box"><div class="head"><h3>Questions with a qualifying record</h3><div class="legend"><span><em class="c0"></em>Earlier</span><span><em class="c3"></em>New</span></div></div>
+<div class="chart" role="group" aria-label="Text search outcomes, counts out of 48">
+<div class="pair"><b>Useful at 1</b><div><i style="--n:16"></i><i style="--n:25"></i></div><strong>16 → 25</strong></div>
+<div class="pair"><b>Useful in 3</b><div><i style="--n:22"></i><i style="--n:36"></i></div><strong>22 → 36</strong></div>
+<div class="pair"><b>Useful in 8</b><div><i style="--n:32"></i><i style="--n:41"></i></div><strong>32 → 41</strong></div>
+<div class="pair"><b>Direct in 8</b><div><i style="--n:2"></i><i style="--n:3"></i></div><strong>2 → 3</strong></div>
+</div>
+<p class="note">48 questions · 537 distinct records rated twice · 494 exact agreements. Useful at eight gained nine and lost zero (paired p = .00391). Direct at eight, the primary measure, gained one and lost zero (p = 1.00).</p></div>
+<h3>Does a better position help the agent answer?</h3>
+<p>Each maker saw up to eight records and had 60 words to answer. The first study used familiar prompts and the second used newly authored questions. A separate exhaustive NumPy scan agreed with pgvector on all 1,104 semantic positions for 138 queries.</p>
+<div class="table"><table><thead><tr><th>Client retrieval</th><th>Questions</th><th>Direct</th><th>Useful</th><th>Flagged</th></tr></thead><tbody>
+<tr><td>Anchored</td><td>66</td><td>9</td><td>45</td><td>1</td></tr><tr><td>Three-list fusion</td><td>66</td><td>12</td><td>46</td><td class="warn">2</td></tr>
+<tr class="divide"><td>Anchored</td><td>60</td><td>17</td><td>46</td><td>1</td></tr><tr><td>Semantic only</td><td>60</td><td>15</td><td>46</td><td>1</td></tr>
+</tbody></table></div>
+<p class="note">Useful includes direct answers plus supported observations with a clearly stated gap. Either reader could flag an unsupported claim. Hits on questions written against known sources cannot establish performance on open questions.</p>
+<div class="callout"><b>Why keep the default?</b> Semantic search found a direct record on 9 of the 42 earlier open questions, compared with 5 for anchored search. On 36 <b>fresh</b> open questions, semantic clients gave only 2 direct answers versus 5 for anchored clients (0 gains, 3 losses, p = .25). Fusion gained three direct answers on its full test but added an unsupported answer.</div>
+<div class="actions"><button data-open="semantic-source/o01">Compare the two clients ↗</button><button data-open="agent-source/t01">See search ranks ↗</button><a class="button" href="#records">Inspect the source votes ↗</a></div>
+<footer><span>FunAtlas &nbsp; / &nbsp; Retrieval</span><span>02 &nbsp; / &nbsp; 06</span></footer>
+</article>
+<article id="reader" class="sheet">
+<div class="mast"><span>FunAtlas &nbsp; / &nbsp; Answers</span><span>03 &nbsp; · &nbsp; Hosted comparisons</span></div>
+<div class="eyebrow">03 &nbsp; / &nbsp; Model behavior</div><h2 class="title">A verifier can reject <br>the very fact we need.</h2>
+<p class="lead">A puzzle player found the controls annoying in the level selector and during play. The stricter verifier attached a caveat questioning whether the record covered both situations.</p>
+<div class="box"><div class="head"><h3>Original consultation → candidate</h3><span class="pill">Each row uses its own set</span></div>
+<div class="table"><table><thead><tr><th>Study</th><th>Direct</th><th>Useful</th><th>Flagged</th></tr></thead><tbody>
+<tr><td>Earlier public set <small>20 questions</small></td><td>1 → 1</td><td>9 → 12</td><td>7 → 2</td></tr>
+<tr><td>Staged reader <small>24 new questions</small></td><td>1 → 2</td><td>3 → 9</td><td>5 → 4</td></tr>
+<tr><td>Stricter verifier <small>60 new questions</small></td><td class="warn">26 → 16</td><td>46 → 41</td><td class="warn">9 → 12</td></tr>
+<tr><td>Short passage writer <small>30 new questions</small></td><td>10 → 12</td><td>15 → 16</td><td class="warn">9 → 12</td></tr>
+</tbody></table></div>
+<p class="note">The first candidate passed its small screen. The next two changed the method and shared the first planner receipt per pair. The verifier lost 12 direct answers and gained 2. The passage writer saw all 12 target accounts but cited only 10.</p></div>
+<div class="twocol">
+<div><h3>What a citation check guarantees</h3><p>The server checks the key, scope, version and exact statement. A source answer without a citation gets a bounded reply. Of 231 cited outputs, readers still flagged 56. A cited interpretation can be wrong.</p></div>
+<div><h3>When the judges disagree</h3><p>The same 60 original responses scored 26 direct answers on three panels. Flags varied from 9 to 1 to 2. We keep the original decisions and compare methods within each panel.</p></div>
+</div>
+<div class="callout"><b>Where LLM Wiki helped.</b> A source-linked shelf made 27 mechanics browsable. It added different records on 29 of 30 development questions. At the first ten positions it reduced known hits from 4 to 2. With room for 48, both systems found all seven known examples. The shelf remains optional.</div>
+<div class="actions"><button data-open="replicate-source/t06">Read the rejected fact ↗</button><a href="#shelf" class="button">Browse the mechanism pages ↗</a></div>
+<footer><span>FunAtlas &nbsp; / &nbsp; Grounding</span><span>03 &nbsp; / &nbsp; 06</span></footer>
+</article>
+<article id="design" class="sheet">
+<div class="mast"><span>FunAtlas &nbsp; / &nbsp; Design</span><span>04 &nbsp; · &nbsp; Decision quality</span></div>
+<div class="eyebrow">04 &nbsp; / &nbsp; Prototype rules</div><h2 class="title">Could a playtest tell the <br>two explanations apart?</h2>
+<p class="lead">At a shrine, you can spend your seal to remove a starter card or keep it to redraw a shop offer. Few players spend it. They understand the cut lasts all run. Do they like their starter, or is the redraw too valuable?</p>
+<div class="box"><h3>One change, two predictions</h3><p>The new writer proposed a weaker redraw. It predicted <strong>more cuts under both stories</strong>. Even if the edit worked, a higher cut rate alone would leave the maker with the same question.</p>
+<div class="twocol"><div><div class="eyebrow">An illustrative test</div><p>Randomly show first-time visitors a redraw of two offers or three. Keep the label fixed and preview each rule accurately.</p></div>
+<div><div class="eyebrow">What to count</div><p>Compare cuts per eligible first visit. A weaker redraw predicts more cuts if value matters, little change if attachment dominates. Revert if the gain misses a preset threshold.</p></div></div>
+<p class="note">Editorial example. The follow-up locked the label and confirmed that players understood the cut. No playtest was run.</p></div>
+<h3>Hosted proposals under review</h3>
+<div class="table"><table><thead><tr><th>Paired prompts</th><th>Legal</th><th>Complete</th></tr></thead>
+<tbody><tr><td>Round 1 · 12 proposals</td><td>4 → 4</td><td>0 → 1</td></tr><tr><td>12 follow-ups</td><td>3 → 2</td><td class="warn">1 → 0</td></tr>
+<tr class="divide"><td>Round 2 · 12 proposals</td><td>8 → 8</td><td class="warn">3 → 2</td></tr><tr><td>12 follow-ups</td><td>3 → 8</td><td>0 → 3</td></tr><tr><td>12 with identical history</td><td>3 → 5</td><td>0 → 0</td></tr></tbody></table></div>
+<p class="note">Original → candidate. A complete answer follows the rules, changes one thing, makes distinguishable predictions about a legal choice and defines a measure that could reverse the decision. Revisions must use the observation.</p>
+<div class="callout"><b>Does the maker benefit from a review prompt?</b> A separate client test compared a common instruction with and without the MCP review. Both got 12/12 on each of three sets. That ceiling leaves the value of the added prompt unresolved.</div>
+<div class="actions"><button data-open="replicate-followup/e02">Read the shrine revision ↗</button><button data-open="decision-initial/ib1">Read the two client proposals ↗</button></div>
+<footer><span>FunAtlas &nbsp; / &nbsp; Advice</span><span>04 &nbsp; / &nbsp; 06</span></footer>
+</article>
+<article id="cost" class="sheet">
+<div class="mast"><span>FunAtlas &nbsp; / &nbsp; Operation</span><span>05 &nbsp; · &nbsp; Reproducibility</span></div>
+<div class="eyebrow">05 &nbsp; / &nbsp; Deployment</div><h2 class="title">What the maker calls <br>and what it costs.</h2>
+<p class="lead">Start with local evidence. A maker can ask Flash for a search plan or for a written recommendation. Each step has a different cost and responsibility.</p>
+<div class="steps">
+<div><b>1</b><div><h3>Search and inspect locally</h3><p><code>find_examples</code> → <code>inspect_evidence</code>. Use <code>research_player_experience</code> for rank details and an additional page. These tools make no hosted call.</p></div></div>
+<div><b>2</b><div><h3>Ask only for a search plan</h3><p><code>prepare_evidence</code> sends the request for planning and returns local records. In replay, 134 plans cost an estimated ¥0.16 against ¥0.93 for 379 full-route calls. Across both arms of the replay, 2,144 records matched inspection. The client must read them.</p></div></div>
+<div><b>3</b><div><h3>Discuss a proposal</h3><p><code>consult_design</code> can call a hosted writer. Check resource counts, costs and restrictions against your actual prototype before trying the suggestion.</p></div></div>
+</div>
+<div class="box"><div class="head"><h3>Search and inspection latency</h3><span class="pill">p95 in milliseconds</span></div>
+<div class="table"><table><thead><tr><th>Parallel</th><th>Anchored</th><th>Fusion</th><th>Busy · anchored</th><th>Busy · fusion</th></tr></thead>
+<tbody><tr><td>1</td><td>297</td><td>350</td><td>352</td><td>420</td></tr><tr><td>4</td><td>419</td><td>430</td><td>519</td><td>584</td></tr><tr><td>8</td><td>785</td><td>777</td><td>935</td><td>947</td></tr></tbody></table></div>
+<p class="note">1,584 searches and 1,584 inspections · 12,672 records checked · zero failed or changed replies. Four vCPUs, one local MCP process per run, cached weights. Times exclude hosted generation and the browser.</p></div>
+<div class="twocol"><div><h3>¥4.96453 estimated</h3><p>1,709 DeepSeek Flash receipts including 14 length limits, across all study calls. Peak-rate CNY estimate. Prior data processing, client models and hosting are excluded.</p></div><div><h3>2,413 tests passed</h3><p>Non-live studio tests on a clean base plus engine changes, with a disposable database. In-progress data drafts and older untracked tests are outside that result.</p></div></div>
+<footer><span>FunAtlas &nbsp; / &nbsp; Reliability</span><span>05 &nbsp; / &nbsp; 06</span></footer>
+</article>
+<article id="record" class="sheet">
+<div class="mast"><span>FunAtlas &nbsp; / &nbsp; A worked example</span><span>06 &nbsp; · &nbsp; T05</span></div>
+<div class="eyebrow">06 &nbsp; / &nbsp; One player account</div><h2 class="title">First in one list. <br>Twenty-second in another.</h2>
+<p class="lead">“How did one player feel about the game after an hour, and what did the menu have to do with it?”</p>
+<blockquote>One player felt the game became repetitive after an hour because it offered only basic burger content.<cite>VR The Diner Duo &nbsp; · &nbsp; Published English paraphrase</cite></blockquote>
+<div class="box"><h3>Where the record appeared</h3>
+<div class="positions"><div><b>1</b><span>Original query <br>by cosine</span></div><div><b>22</b><span>Combined vector <br>lists</span></div><div><b>4</b><span>Original writer <br>input</span></div><div><b>1</b><span>Passage writer <br>input</span></div></div>
+<p>The record ranked first on the original query and missed both rewrites’ top 40. It earned 1 ÷ 61, or 0.01639. Twenty records scored higher. One other tied and sorted first by its key. That put this account at 22. The leader appeared at 19, 9 and 1, scoring 0.04354.</p>
+<p class="note">These are alternative orders of the same record. The two writers used different selection procedures. A position is meaningful only with its list, scope and budget.</p></div>
+<div class="twocol"><div><h3>Original writer</h3><p>It cited the player, then added “The supplied review does not connect the menu to that reaction.” Both readers flagged the denial.</p></div><div><h3>Passage writer</h3><p>It described the same problem, attached no citation and questioned the menu connection. The new citation rule withholds this second answer. The original still passes that rule.</p></div></div>
+<div class="callout"><b>What to check next.</b> Read the complete account before applying a claim. For unresolved questions, check already held material for details lost in extraction, filtering or search. Verify any improvement on new requests before expanding the corpus.</div>
+<p class="note">Across 18 panels, 530 question appearances produced 1,291 distinct responses within panels, each read twice. Some prompts recur. Authors, clients and judges were AI contexts in the same model family. Paired p-values are descriptive. The evidence archive includes methods, ballots, receipts and source code.</p>
+<div class="actions"><button data-open="bridge-source/t05" data-ranks="cosine_fused">Inspect the full order ↗</button><a class="button" href="#explorer">Browse every case ↗</a></div>
+<footer><span>FunAtlas &nbsp; / &nbsp; Engine review &nbsp; · &nbsp; 16 Dec 2026</span><span>06 &nbsp; / &nbsp; 06</span></footer>
+</article>
+<section class="screen" id="explorer" tabindex="-1">
+<div class="eyebrow">Reading room &nbsp; / &nbsp; Offline</div>
+<h2 class="title">Check the answer yourself.</h2>
+<p class="lead">Read the prompt, compare answers and check the underlying records. Reader notes are independent judgments. Some answers were rejected.</p>
+<noscript>Enable JavaScript to use the case browser. The six findings above work without it.</noscript>
+<div id="controls" class="box">
+<label>Study<select id="study"></select></label>
+<label>Find a prompt<input type="search" id="searchtext" placeholder="Type words or a case ID"></label>
+<label>Filter by outcome<select id="filter"><option value="all">All cases</option><option value="any">Either answer flagged</option><option value="split">Reader disagreement</option><option value="gain">Only right side direct or complete</option><option value="loss">Only left side direct or complete</option><option value="trace">Known target with rank details</option><option value="observed">Direct account in the pool</option></select></label>
+<div class="pager"><button id="prev" aria-label="Previous case">←</button><label>Question <span id="count" aria-live="polite"></span><select id="qid"></select></label><button id="next" aria-label="Next case">→</button></div>
+</div>
+<div class="compare-head"><label>Left method<select id="left"></select></label><label>Right method<select id="right"></select></label></div>
+<div id="prompt" aria-live="polite"></div>
+<div id="answers" class="answers"></div>
+<div id="inspection"></div>
+<div class="actions"><a href="#explorer" class="button">Choose another case ↑</a><a href="#overview" class="button">Back to the decision ↑</a></div>
+</section>
+<section class="screen" id="records" tabindex="-1">
+<div class="eyebrow">Record assessments &nbsp; / &nbsp; 90 questions</div>
+<h2 class="title">Was the answer in the input?</h2>
+<p class="lead">Two readers evaluated individual statements without seeing the system or its position. The first study compared two text indexes. The second pooled seven views of the same questions.</p>
+<div class="box compare-head"><label>Study<select id="pool-study"><option value="local">Text-only comparison · 48</option><option value="exposure">Open questions · 42</option></select></label><label>Order<select id="pool-list"></select></label><label style="grid-column:1/-1">Question<select id="pool-q"></select></label></div>
+<div id="pool-items"></div>
+<div class="actions"><a href="#records" class="button">Change question ↑</a><a href="#explorer" class="button">Back to cases ↑</a></div>
+</section>
+<section class="screen" id="shelf" tabindex="-1">
+<div class="eyebrow">Optional library &nbsp; / &nbsp; 27 topics</div>
+<h2 class="title">Follow an idea back to a game.</h2>
+<p class="lead">The short cues and outcomes are model interpretations. Each links to a full public paraphrase with its own limit. A shared theme cannot establish cause or how often something happens.</p>
+<label>Mechanism page<select id="topic"></select></label><div id="entries"></div>
+<div class="actions"><a href="#shelf" class="button">Choose a page ↑</a><a href="#explorer" class="button">Back to cases ↑</a></div>
+</section>
+</main>
+<div class="bottom wrap" role="contentinfo">FunAtlas &nbsp; / &nbsp; v0.5 &nbsp; · &nbsp; This file runs offline. No account, uploads or analytics.</div>
+<script type="application/json" id="data">%%PAYLOAD%%</script>
+<script>%%SCRIPT%%</script>
+</body></html>

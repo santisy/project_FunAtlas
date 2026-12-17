@@ -1,0 +1,51 @@
+--- a/src/funatlas/studio/advisor.py
++++ b/src/funatlas/studio/advisor.py
+@@ -5,7 +5,7 @@
+ 
+ from pydantic import Field
+ 
+-from . import account_reader, experiment_writer, passage_answer, rule_writer, support_check
++from . import account_reader, experiment_writer, rule_writer, support_check
+ from .channel_search import InspectionRequest
+ from .consultation import respond
+ from .continuity import restore
+@@ -29,7 +29,7 @@
+ from .source_review import AnswerWindow, interpret, reconsider
+ from .sources import Key, Record
+ 
+-Reader = Literal["classic", "staged", "verified", "passages"]
++Reader = Literal["classic", "staged", "verified"]
+ Writer = Literal["classic", "isolated", "contract", "experiment"]
+ 
+ 
+@@ -52,9 +52,7 @@
+ 
+ 
+ class AdviceV5(Advice):
+-    assessment: Assessment | passage_answer.PassageTrace | None = Field(
+-        default=None, exclude_if=lambda v: v is None
+-    )
++    assessment: Assessment | None = Field(default=None, exclude_if=lambda v: v is None)
+     # An optional independent inspection request. These records never authorize the edit.
+     inspect_comparisons: InspectionRequest | None = Field(
+         default=None, exclude_if=lambda v: v is None
+@@ -216,17 +214,13 @@
+ 
+     replay = None
+     source_review = None
+-    assessment: Assessment | passage_answer.PassageTrace | None = None
++    assessment = None
+     comparison = None
+     writer: Writer | None = None
+     fallback = False
+     offered: list[Evidence]
+     result: Decision
+-    if policy.accounts == "passages" and account_reader.supports(context, reviews):
+-        result, offered, assessment = passage_answer.read(
+-            lib, call, receipts, request.question, pool, reviews
+-        )
+-    elif policy.accounts in ("staged", "verified") and account_reader.supports(context, reviews):
++    if policy.accounts != "classic" and account_reader.supports(context, reviews):
+         trial, assessment = assess(
+             lib,
+             call,

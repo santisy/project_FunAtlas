@@ -1,0 +1,5 @@
+# Execution exception in the 72-question confirmation
+
+At 04:51 UTC the original and proposed public retrieval paths encountered the same title/genre collision for E24. The binary intent and question-only planner had run for all 72. No full-set selectors or answers had been requested. The release title matcher resolved the ordinary word "against" as the arcade title AGAINST, app 1584840, for a tabletop request.
+
+The sealed code stays intact. The continuation wrapper confirms the exact exception, keeps E24 as an empty unsuccessful answer for every public method and calls the same functions on the 71 requests with valid scopes. It reuses the unchanged 72 intent and plan receipts. No prompt, score, threshold, game restriction or question is changed. The original 36-task denominators stand. The archive methods never inferred title constraints and retain all 72. The client packets include the empty windows. The application replay checks that the scope error still fails before any additional model dispatch. A repair of the title resolver is a separate engineering check. No repaired result can upgrade the sealed score.

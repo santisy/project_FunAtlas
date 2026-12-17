@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-16T12:53:28.830196+00:00",
+  "method": {
+    "plan.md": "65ca58e88823cc7d8f853d09a33c44d6768898adc83ed81d7f76292de17e8259",
+    "account_rank.py": "04db2f3fdf42f7b4cd65fac4732995e06241745b25983eda851e9a0558f6c231",
+    "replay.py": "39e1c301705cf2ccf2fabf141b98e621c8f38b69785a07f7b774d7c9cf2876a5",
+    "panel.py": "5e5ceb947d3857b41701182279488514997e948187489770dce2a61d3e9a73b9"
+  },
+  "locked_rankings": "4966e26cdf96a4eed984fcfde7c22ed58213f417b844c6852c94ca5840cf0ba4",
+  "reason": "Panel preparation referenced a missing Citation.source. Use the same edition's source channel. No ranks or input changed."
+}

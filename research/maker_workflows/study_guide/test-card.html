@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:;">
+<title>FunAtlas · What the 804 questions measure</title>
+<style>
+*{box-sizing:border-box}body{background:#ebedf6;color:#172344;font:14px/1.42 "DejaVu Sans",Arial,sans-serif;margin:0}main{max-width:810px;margin:20px auto;background:white;padding:27px 42px 19px}header,footer,.title{display:flex;align-items:center;justify-content:space-between;gap:12px}header img{width:144px}header div,footer,.cap{font:bold 10px/1.5 "DejaVu Sans Mono",monospace;letter-spacing:1.1px;text-transform:uppercase;color:#5346a0}h1,h2,p{margin:0}h1{font-size:35px;letter-spacing:-1.65px;line-height:1.14;margin:22px 0 9px}h2{font-size:19px;letter-spacing:-.55px}p{color:#3e4d67}b{color:#162443}.strip{display:flex;gap:3px;height:13px;overflow:hidden;border-radius:5px;margin:16px 0 12px}.strip span{flex:var(--n);background:var(--c)}
+.counts{display:grid;grid-template-columns:1.16fr 1fr .98fr;gap:18px}.counts strong{display:block;color:var(--c);font-size:28px;line-height:1.08;letter-spacing:-.6px}.counts b{display:block;margin:3px 0 1px}.counts p{font-size:12.6px}.overview{background:#f3f4fb;padding:13px 15px;margin:13px 0;border-radius:9px;font-size:13px}.title{align-items:baseline;border-bottom:1.5px solid #223050;padding-bottom:6px}.example{display:grid;grid-template-columns:156px 1fr;gap:18px;padding:9px 0;border-bottom:1px solid #d9deec;line-height:1.35}.example b{font-size:14px}.example small{display:block;margin-top:4px;font:700 11px "DejaVu Sans Mono",monospace;color:#244ed0}.example p{font-size:13.3px}.example em{font-size:12px;display:block;margin-top:3px;color:#494285;font-style:normal}.box{background:#172344;color:white;padding:14px 17px;border-radius:10px;margin:14px 0 11px}.box p{color:#e8edff;font-size:12.7px;margin-top:6px}.box b{color:#ffca77}.limit{font-size:12px}footer{border-top:1px solid #d0d5e5;margin-top:15px;padding-top:8px;font-size:9.5px;color:#52627b;letter-spacing:.3px}
+@media screen and (max-width:680px){main{padding:22px 20px;margin:0}h1{font-size:30px}.counts,.example{grid-template-columns:1fr;gap:6px}.counts strong{font-size:23px}.counts b,.counts strong,.example small{display:inline;margin-right:6px}.example small{margin-left:6px}.title,header,footer{flex-wrap:wrap;gap:6px}.counts p{font-size:14px}}
+@page{size:A4;margin:0}@media print{body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{width:210mm;margin:0}*{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><img src="WORDMARK" alt="FunAtlas"><div>Engine study &nbsp; / &nbsp; 17 December 2026</div></header>
+<h1>What the 804 questions measure</h1>
+<p>Can an AI game maker find a relevant player experience, preserve its limits and suggest a change that works under the game’s own rules? Each question counts once per comparison.</p>
+<div class="strip" aria-hidden="true"><span style="--n:600;--c:#2850ce"></span><span style="--n:144;--c:#8842b0"></span><span style="--n:60;--c:#c05422"></span></div>
+<div class="counts">
+<div style="--c:#284fca"><strong>600</strong><b>Open questions</b><p>25 AI authors each wrote 24 requests without access to the indexed games or reports.</p></div>
+<div style="--c:#8239ae"><strong>144</strong><b>Known pairs</b><p>Six other authors started from two eligible reports per question. Can both be found?</p></div>
+<div style="--c:#ae4317"><strong>60</strong><b>Overreach checks</b><p>Five authors asked for claims that anecdotes alone cannot establish.</p></div>
+</div>
+<p class="overview"><b>Six genres, each with 100 open questions, 24 pairs and 10 overreach checks.</b><br>Roguelike deckbuilding, puzzles and matching, casual management, idle and incremental games, arcade and reaction games, and tabletop games.</p>
+<div class="title"><h2>Inside the 600 open questions</h2><span class="cap">Illustrations only · No test items shown</span></div>
+<div class="example"><div><b>One experience</b><small>150 questions</small></div><p>Did a player describe changing their route after a gate began showing its exact closing time? What did they do?<em>Require the condition and response in a single cited account.</em></p></div>
+<div class="example"><div><b>Two perspectives</b><small>150 questions</small></div><p>Find two different player reactions to a visible closing timer. What might explain the difference?<em>Check both reports. Keep a possible explanation separate from an observed fact.</em></p></div>
+<div class="example"><div><b>Prototype edit</b><small>150 questions</small></div><p>In my courier game, riders can bank a parcel or risk a shortcut. We cannot slow the clock. What would you change and test?<em>Preserve the clock, the voluntary choice and a way to detect a downside.</em></p></div>
+<div class="example"><div><b>Revision</b><small>150 questions</small></div><p>We added a clock above the gate. Riders now wait there. We cannot change the route. How should we revise it?<em>Use the new observation and distinguish hesitation from confusion.</em></p></div>
+<section class="box"><h2>What would count as an improvement?</h2>
+<p><b>Evidence, 300 requests.</b> Two reviewers check the answer against the cited accounts. Both must find complete support. An error flagged by either blocks credit.</p>
+<p><b>Design, 300 requests.</b> Two other review passes see the proposals without citations or system names. Both must prefer the same proposal to record a win. Ties stay in the denominator.</p>
+<p><b>Three primary comparisons.</b> The adaptive search with an annotated handbook must beat fixed hybrid search on both tasks and an unaided maker on design. Each requires at least 30 more wins than losses, statistical support after correction and a positive lower bound under author resampling. Safety checks also apply.</p></section>
+<p class="limit"><b>Limits.</b> These are English requests written and judged by separate contexts from one AI family. They cannot establish real player enjoyment. The 96 older retrieval checks are excluded. Source-aware checks and open questions are reported separately.</p>
+<footer><span>Local protocol SHA-256 · b45799b5ca99924d…</span><span>Test design &nbsp; / &nbsp; 01</span></footer>
+</main></body></html>

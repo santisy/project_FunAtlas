@@ -1,0 +1,132 @@
+--- a/src/funatlas/studio/advisor.py
++++ b/src/funatlas/studio/advisor.py
+@@ -5,7 +5,7 @@
+ 
+ from pydantic import Field
+ 
+-from . import account_reader, experiment_writer, rule_writer, support_check
++from . import account_reader, rule_writer
+ from .channel_search import InspectionRequest
+ from .consultation import respond
+ from .continuity import restore
+@@ -29,8 +29,8 @@
+ from .source_review import AnswerWindow, interpret, reconsider
+ from .sources import Key, Record
+ 
+-Reader = Literal["classic", "staged", "verified"]
+-Writer = Literal["classic", "isolated", "contract", "experiment"]
++Reader = Literal["classic", "staged"]
++Writer = Literal["classic", "isolated", "contract"]
+ 
+ 
+ class Policy(Record):
+@@ -47,7 +47,7 @@
+     candidates: list[Key] = Field(max_length=account_reader.MAX_ACCOUNTS)
+     shortlist: list[Key] = Field(max_length=6)
+     selection: account_reader.Reading
+-    verification: support_check.Verdict
++    verification: Literal["not_required", "accepted", "missing_link", "unverified"]
+     guidance: str
+ 
+ 
+@@ -118,16 +118,13 @@
+     question: str,
+     pool: Pool,
+     reviews: ReviewState,
+-    *,
+-    verify_claims: bool = False,
+ ) -> tuple[account_reader.Result, Assessment]:
+     keys = account_reader.candidates(lib, pool, reviews)
+     candidates, shortlist = account_reader.rerank(
+         lib, call, receipts, question, pool, keys, reviews
+     )
+     first = account_reader.read(lib, call, receipts, question, pool, shortlist, reviews)
+-    verify = support_check.corroborate if verify_claims else _verify
+-    result, verification = verify(call, receipts, question, first)
++    result, verification = _verify(call, receipts, question, first)
+     return result, Assessment(
+         method="statement_hybrid" if lib.encoder else "statement_text",
+         candidates=candidates,
+@@ -147,7 +144,7 @@
+     scope = context["scope"]
+     return bool(
+         context["intent"] == "design"
+-        and context["game"].strip()
++        and context["game"]
+         and not (
+             reviews.notes
+             or context["pins"]
+@@ -220,16 +217,8 @@
+     fallback = False
+     offered: list[Evidence]
+     result: Decision
+-    if policy.accounts != "classic" and account_reader.supports(context, reviews):
+-        trial, assessment = assess(
+-            lib,
+-            call,
+-            receipts,
+-            request.question,
+-            pool,
+-            reviews,
+-            verify_claims=policy.accounts == "verified",
+-        )
++    if policy.accounts == "staged" and account_reader.supports(context, reviews):
++        trial, assessment = assess(lib, call, receipts, request.question, pool, reviews)
+         result, offered = trial.decision, trial.offered
+     elif policy.design != "classic" and separate(context, reviews):
+         # Keep third-party rules out of the writer. Make the independent examples inspectable.
+@@ -239,30 +228,16 @@
+                 edition=lib.edition, keys=[r.key for r in candidates[:3]]
+             )
+         offered = offer(lib.pack, [], context, reviews)
+-        writer = policy.design if turn == 1 or policy.design == "experiment" else "isolated"
+-        if writer in ("contract", "experiment"):
+-            propose = experiment_writer.propose if writer == "experiment" else rule_writer.propose
++        writer = "contract" if turn == 1 and policy.design == "contract" else "isolated"
++        if writer == "contract":
+             try:
+-                draft = propose(call, receipts, context)
++                draft = rule_writer.propose(call, receipts, context)
+             except RuntimeError as error:
+                 if not _format_failure(error):
+                     raise
++                writer = "isolated"
+                 fallback = True
+-                if writer == "experiment":
+-                    draft = Decision(
+-                        status="insufficient",
+-                        answer=(
+-                            "I could not validate a complete comparison under these constraints. "
+-                            "Keep the current rule until both options can be checked at the "
+-                            "same decision point. No proposed change passed validation."
+-                        ),
+-                        revision="The new request still needs a verified comparison."
+-                        if turn > 1
+-                        else None,
+-                    )
+-                else:
+-                    writer = "isolated"
+-                    draft = respond(call, receipts, context)
++                draft = respond(call, receipts, context)
+         else:
+             draft = respond(call, receipts, context)
+         result, replay = check(call, receipts, context, draft, reviews)
+@@ -311,5 +286,5 @@
+         assessment=assessment,
+         inspect_comparisons=comparison,
+         proposal_policy=writer,
+-        format_fallback=fallback or any(r.stage.endswith("-limit") for r in receipts),
+-    )
++        format_fallback=fallback,
++    )
+--- a/src/funatlas/studio/gateway.py
++++ b/src/funatlas/studio/gateway.py
+@@ -114,7 +114,7 @@
+         + design_mcp.EXPANDED_GUIDE
+         + " For a single player experience start a fresh turn with channel players."
+     )
+-    if policy.accounts != "classic":
++    if policy.accounts == "staged":
+         instructions += (
+             " The assessment, when present, separates the candidate pool, shortlist, selected "
+             "note and support check. An optional refine phrase can be passed to find_examples."
