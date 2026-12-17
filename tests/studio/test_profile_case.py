@@ -1,4 +1,4 @@
-"""Exercise mandatory and optional tools together. Loaded only in the candidate workspace."""
+"""Exercise mandatory and optional investigation tools in every local configuration."""
 
 import asyncio
 

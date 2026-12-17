@@ -16,15 +16,20 @@ from mcp.server.mcpserver.exceptions import ToolError
 from ..config import Settings
 from ..flash import Flash
 from . import (
+    case_index,
+    case_mcp,
     choice_mcp,
     design_challenge,
     gateway,
+    probe_mcp,
     project_mcp,
     release,
     statement_index,
     token_vectors,
 )
 from .action_tradeoffs import Tradeoff, TradeoffReport, inspect_tradeoffs
+from .case_search import CaseSearch
+from .compact_search import ScopedFinder
 from .decision_changes import Edit, Impact, compare
 from .design_mcp import LIVE
 from .design_model import DesignModel
@@ -50,6 +55,8 @@ class InvestigationStatus(Record):
     edition: Digest
     dataset: Digest
     retrieval: Literal["vectors_and_text"] = "vectors_and_text"
+    contextual_search: Literal["database", "scoped"]
+    announcement_records: int | None
     player_records: int
     excluded_player_records: int
     available_player_records: int
@@ -72,6 +79,7 @@ def register(
     shelf: Shelf | None = None,
     call: Call | None = None,
     tokens: Path | None = None,
+    announcements: Path | None = None,
 ) -> None:
     if route not in ROUTES or (route != "hybrid" and call is None):
         raise ValueError("Choose a reader for two-pass search")
@@ -79,6 +87,12 @@ def register(
         raise ValueError("Choose a verified handbook only for the pages and views routes")
     if shelf and shelf.finder is not finder:
         raise ValueError("The handbook must use this server's release")
+
+    probe_mcp.register(service)
+    updates = None
+    if announcements is not None:
+        updates = case_index.load(announcements, finder.lib.pack)
+        case_mcp.register(service, CaseSearch(finder, updates))
 
     @service.tool(annotations=READ)
     def dataset_status(ctx: Context[list[Prior]]) -> InvestigationStatus:
@@ -91,6 +105,8 @@ def register(
             return InvestigationStatus(
                 edition=finder.lib.edition,
                 dataset=finder.lib.pack.revision,
+                contextual_search="scoped" if isinstance(finder, ScopedFinder) else "database",
+                announcement_records=len(updates.keys) if updates else None,
                 player_records=count,
                 excluded_player_records=excluded,
                 available_player_records=count - excluded,
@@ -190,13 +206,16 @@ def server(
     index: Path,
     *,
     tokens: Path | None = None,
+    announcements: Path | None = None,
+    scoped: bool = False,
     route: Route = "hybrid",
     book: Path | None = None,
     vectors: Path | None = None,
     revision: str | None = None,
     call: Call | None = None,
 ) -> MCPServer[list[Prior]]:
-    finder = Finder(lib, statement_index.load(index, lib.pack))
+    engine = ScopedFinder if scoped else Finder
+    finder = engine(lib, statement_index.load(index, lib.pack))
     shelf = None
     if book is not None or vectors is not None or revision is not None:
         if not book or not vectors or not revision or not re.fullmatch("[0-9a-f]{64}", revision):
@@ -217,6 +236,15 @@ def server(
         "Use read_design_notes and revise_design_notes to revisit a brief or a disputed proposal "
         "within this session. Always check pending inputs after a correction. "
     )
+    guide += (
+        "Use choose_design_probe to decide which observation could change your edit. "
+        "It plans checks and never runs them. "
+    )
+    if announcements is not None:
+        guide += (
+            "Use find_change_examples for same-game announcements and player accounts. "
+            "Verify the mechanic on both sides. Publication order cannot establish a patch effect. "
+        )
     guide += "Hybrid and token methods are enabled. " if tokens else "Use the hybrid method. "
     if call is not None:
         guide += (
@@ -238,7 +266,15 @@ def server(
     design_challenge.register(service, finder)
     choice_mcp.register(service)
     project_mcp.register(service, finder)
-    register(service, finder, route=route, shelf=shelf, call=call, tokens=tokens)
+    register(
+        service,
+        finder,
+        route=route,
+        shelf=shelf,
+        call=call,
+        tokens=tokens,
+        announcements=announcements,
+    )
     return service
 
 
@@ -253,6 +289,14 @@ def main() -> None:
     parser.add_argument("--vectors", type=Path)
     parser.add_argument("--revision")
     parser.add_argument("--tokens", type=Path, help="Optional index for per-token search")
+    parser.add_argument(
+        "--announcements", type=Path, help="Index for same-game announcement and report search"
+    )
+    parser.add_argument(
+        "--scoped",
+        action="store_true",
+        help="Preselect contextual matches in memory and rescore in PostgreSQL",
+    )
     args = parser.parse_args()
     with ExitStack() as stack:
         lib = stack.enter_context(release.open_snapshot(Settings()))
@@ -262,6 +306,8 @@ def main() -> None:
             active,
             args.index,
             tokens=args.tokens,
+            announcements=args.announcements,
+            scoped=args.scoped,
             route=args.route,
             book=args.book,
             vectors=args.vectors,

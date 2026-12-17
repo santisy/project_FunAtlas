@@ -176,10 +176,14 @@ class TokenSearch:
                 t: group.evaluate(t, features(self.encoder, t, query=True))
                 for t in dict.fromkeys([question, *plan.parts, *plan.search])
             }
+            # Either column can be shared. Expand its sole entry for the other need.
+            clauses, alternates = plan.parts, plan.search
+            if len(clauses) not in (1, 2) or len(alternates) not in (1, 2):
+                raise ValueError("Expected a clause and a search phrase per need")
             needs = [
                 scores[question]
-                + (scores[term] + scores[plan.search[min(j, len(plan.search) - 1)]]) / 2
-                for j, term in enumerate(plan.parts)
+                + (scores[clauses[i % len(clauses)]] + scores[alternates[i % len(alternates)]]) / 2
+                for i in range(max(len(clauses), len(alternates)))
             ]
             positions = assign(needs, limit * 2)
             return inv._distinct([group.keys[i] for i in positions])[:limit]

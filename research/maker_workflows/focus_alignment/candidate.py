@@ -11,7 +11,6 @@ from research.maker_workflows.architecture.common import check, digest, fingerpr
 from research.maker_workflows.architecture.studio_check import tree
 from research.maker_workflows.engine.check_suite import run
 
-HERE = Path("research/maker_workflows/focus_alignment")
 OUT = Path(".cache/work/focus_alignment")
 ENGINE = Path("src/funatlas/studio/token_search.py")
 TEST = Path("tests/studio/test_interaction_aligned.py")
@@ -52,7 +51,7 @@ def working(version):
     with tree() as dest:
         original, changed = changes()
         (dest / ENGINE).write_text(original if version == "before" else changed)
-        copyfile(HERE / "aligned.py", dest / TEST)
+        copyfile(TEST, dest / TEST)
         records = {str(p): fingerprint(dest / p) for p in (TEST, ENGINE)}
         print(version, digest(records), flush=True)
         if version == "after":
