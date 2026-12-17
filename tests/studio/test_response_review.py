@@ -10,10 +10,23 @@ from research.data_recovery import response_review as rr
 def test_response_report_matches_the_installed_edition():
     _, stages = edition.read(snapshot.manifest().reviews)
     waves = [s.removeprefix("personal-") for s in stages if s.startswith("personal-")]
-    text = response_report.render(waves)
+    assert waves == ["coverage"]
+    text = response_report.render([*waves, "depth"])
     assert response_report.REPORT.read_bytes() == text.encode()
     assert "consulted a guide" in text and "friend's help" in text
     assert "exploratory" in text
+    assert "15 of these accounts" in text and "other **12**" in text
+
+
+def test_supplement_is_disjoint_from_the_installed_snapshot():
+    installed = snapshot.load().pack.notes
+    coverage, _, _ = response_report.personal_stage.public("coverage")
+    depth, _, _ = response_report.personal_stage.public("depth")
+    assert len(coverage) == 15 and len(depth) == 12
+    for entry in coverage:
+        note = entry.observation.note
+        assert installed[note.key] == note
+    assert not {e.observation.note.key for e in depth}.intersection(installed)
 
 
 def test_an_all_positive_second_pair_cannot_reverse_a_prior_doubt(monkeypatch):

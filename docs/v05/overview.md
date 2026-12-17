@@ -57,7 +57,7 @@ The [earlier study](data/review-loss.md) used 113,151 sampled passages and two u
 | [remainder](../../eval/v05/reviews/remainder/manifest.json) | 29,436 | 0 | 1,458 | 145 | 1,443 |
 | [personal-coverage](../../eval/v05/reviews/personal-coverage/manifest.json) | 8,358 | 0 | 219 | 15 | 15 |
 
-The [personal action study](data/personal-actions.md) examines previously unused first-person passages. An action requires a specific situation and something the author actually did. Two readers must endorse the whole account and both phrases. Two further readers check whether it describes a [response to gameplay](data/response-review.md). Only the final subset counts toward the review index. Each pair contributes one note.
+The [personal action study](data/personal-actions.md) examines previously unused first-person passages. An action requires a specific situation and something the author actually did. Two readers must endorse the whole account and both phrases. Two further readers check whether it describes a [response to gameplay](data/response-review.md). Only the personal batches listed in the table above count toward the review index. Each pair contributes one note.
 
 [![First-person review passages through extraction and two independent AI checks](data/personal-actions.svg)](data/personal-actions.md)
 

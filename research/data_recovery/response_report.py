@@ -4,9 +4,10 @@ import argparse
 from collections import Counter
 from pathlib import Path
 
+from funatlas.studio import snapshot
 from research.label_recovery.panel import check
 
-from . import audit_table, personal_stage, personal_trial, response_review
+from . import audit_table, edition, personal_stage, personal_trial, response_review
 
 REPORT = Path("docs/v05/data/response-review.md")
 FIXTURES = (
@@ -69,6 +70,11 @@ def render(waves):
     check(
         waves and waves == personal_trial.WAVES[: len(waves)], "Use an ordered prefix of the study"
     )
+    installed = snapshot.manifest().reviews
+    _, stages = edition.read(installed)
+    included = [s.removeprefix("personal-") for s in stages if s.startswith("personal-")]
+    check(tuple(included) == waves[: len(included)], "Report omits an installed review batch")
+    indexed = 0
     tables = []
     n = Counter()
     games = set()
@@ -84,6 +90,8 @@ def render(waves):
             and not seen.intersection(records),
             "Publication differs from paired judgments",
         )
+        if wave in included:
+            indexed += len(batch)
         seen.update(records)
         games.update(e.observation.app for e in batch)
         if wave == waves[0]:
@@ -104,7 +112,12 @@ def render(waves):
 [candidates](personal-actions.md) that two readers previously endorsed.
 A statement about reaching a milestone can be entirely accurate without
 explaining what the player chose to do. Two further AI readers checked
-that distinction before any of these records entered the index.
+that distinction for every candidate.
+
+The [bundled review edition](../../../eval/v05/editions/{installed}.json)
+includes **{indexed:,} of these accounts**. The other **{len(seen) - indexed:,}** are available
+as a research supplement. The candidate rows below link to each batch.
+Only batches in the edition manifest contribute to search or the engine study.
 
 ## A question a game maker might ask
 

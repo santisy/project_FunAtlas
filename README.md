@@ -3,7 +3,7 @@
 
 **FunAtlas gives AI game makers a way to research, challenge and playtest design ideas.** Ask a question over MCP, inspect the player accounts behind an answer, then give FunAtlas a browser build to try. Each playtest comes with a replay.
 
-The [v0.5 dataset](docs/v05/overview.md) contains **20,114 searchable records**. The archive counts distinct reviews within each game. The current index draws on the first 545,678 reviews. [Processing continues on the historical pages.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)
+The [v0.5 dataset](docs/v05/overview.md) contains **20,114 searchable records**. The archive counts distinct reviews within each game. The current index draws on the first 545,678 reviews. [See which historical reviews the index includes.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)
 <!-- /v05-headline -->
 
 [Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)

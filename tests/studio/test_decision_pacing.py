@@ -1,6 +1,7 @@
 """Check timing-only adjustments without live requests or changing the accounting path."""
 
 import sqlite3
+from contextlib import closing
 from types import SimpleNamespace
 from unittest.mock import Mock
 
@@ -13,7 +14,7 @@ from scripts.studio.field import decision_ledger as ledger
 def test_pacing_only_tunes_the_interval_and_length_proxy():
     regular = (ledger.INTERVAL_NS, ledger.PER_BYTE_NS)
     budget = (ledger.MAX_INPUT, ledger.LIMIT, ledger.VERSION, ledger.SLOW_NS, ledger.COOLDOWN_NS)
-    with sqlite3.connect(":memory:") as db:
+    with closing(sqlite3.connect(":memory:")) as db, db:
         now = 100_000_000_000
         assert ledger.next_slot(db, now, 10) == now
         with pytest.raises(InterruptedError), trial.pacing(42):
@@ -54,7 +55,7 @@ def test_operator_refresh_occurs_before_the_next_cohort(monkeypatch):
 
 
 def test_timings_count_all_consumers_and_failures():
-    with sqlite3.connect(":memory:") as db:
+    with closing(sqlite3.connect(":memory:")) as db, db:
         db.execute("create table calls(ts,status,units,elapsed_ms)")
         db.executemany(
             "insert into calls values (?,?,?,?)",
@@ -75,7 +76,7 @@ def test_timings_count_all_consumers_and_failures():
 
 
 def test_cached_reuse_is_explicit_and_cannot_clear_uncertain_reservations():
-    with sqlite3.connect(":memory:") as db:
+    with closing(sqlite3.connect(":memory:")) as db, db:
         db.execute("CREATE TABLE calls(id INTEGER PRIMARY KEY,digest,status)")
         db.executemany(
             "INSERT INTO calls(digest,status) VALUES (?,?)",

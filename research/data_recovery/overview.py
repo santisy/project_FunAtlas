@@ -396,7 +396,7 @@ def render(data):
             "first-person passages. An action requires a specific situation and something the author "
             "actually did. Two readers must endorse the whole account and both phrases. "
             "Two further readers check whether it describes a [response to gameplay](data/response-review.md). "
-            "Only the final subset counts toward the review index. Each pair contributes one note.",
+            "Only the personal batches listed in the table above count toward the review index. Each pair contributes one note.",
             "",
             "[![First-person review passages through extraction and two independent AI checks]"
             "(data/personal-actions.svg)](data/personal-actions.md)",
@@ -519,7 +519,7 @@ def readme(text, data):
         "The archive counts distinct reviews within each game. "
         + (
             f"The current index draws on the first {t['captured']:,} reviews. "
-            "[Processing continues on the historical pages.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)"
+            "[See which historical reviews the index includes.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)"
             if t["captured"] < archive
             else "[See how the review sample was selected.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)"
         )

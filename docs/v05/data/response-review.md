@@ -1,10 +1,15 @@
 # What did a player do in response to a game situation?
 
-**15 accounts across 15 games** passed all checks, from 80
+**27 accounts across 27 games** passed all checks, from 171
 [candidates](personal-actions.md) that two readers previously endorsed.
 A statement about reaching a milestone can be entirely accurate without
 explaining what the player chose to do. Two further AI readers checked
-that distinction before any of these records entered the index.
+that distinction for every candidate.
+
+The [bundled review edition](../../../eval/v05/editions/coverage-responses.json)
+includes **15 of these accounts**. The other **12** are available
+as a research supplement. The candidate rows below link to each batch.
+Only batches in the edition manifest contribute to search or the engine study.
 
 ## A question a game maker might ask
 
@@ -35,6 +40,8 @@ establish that a hint prevents quitting or reveal the best time to show one.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [coverage candidates](../../../eval/v05/reviews/personal-coverage/manifest.json) | 80 | 15 | 30 | 16 | 15 | 2 | 2 | 18.8% (11.7%–28.7%) |
 | [coverage controls](../../../research/data_recovery/audits/response-coverage-votes.tsv) | 20 | 0 | 3 | 2 | 13 | 0 | 2 | 0.0% (0.0%–16.1%) |
+| [depth candidates](../../../eval/v05/reviews/personal-depth/manifest.json) | 91 | 12 | 44 | 17 | 15 | 0 | 3 | 13.2% (7.7%–21.6%) |
+| [depth controls](../../../research/data_recovery/audits/response-depth-votes.tsv) | 22 | 2 | 6 | 5 | 7 | 1 | 1 | 9.1% (2.5%–27.8%) |
 
 The [decision procedure](../../../research/data_recovery/response-plan.md)
 and [rubric](../../../research/data_recovery/rubrics/response.md) distinguish a
@@ -42,7 +49,7 @@ choice, change of strategy or explicit decision to stop under a gameplay
 constraint from a completion milestone, software failure, play habit or
 ambiguous account. A split means the two readers chose different categories.
 Only agreement on **gameplay response** can qualify a candidate. All
-20 controls stayed out, including the 0 that received
+42 controls stayed out, including the 2 that received
 two response votes. Earlier doubts remain binding.
 
 The coverage results are exploratory. We designed this check after
@@ -51,7 +58,7 @@ same rubric without adjustments. Descriptive Wilson intervals refer to
 the selected sample. The readers can make correlated errors. No count
 estimates how common these responses are among players.
 
-Run `python -m research.data_recovery.response_report coverage --check`
+Run `python -m research.data_recovery.response_report coverage depth --check`
 to verify the public votes, approved notes and this report offline. Original
 passages and reader comments remain private. The audit added no provider
 calls to the extraction ledger.
