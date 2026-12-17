@@ -8,6 +8,8 @@ We kept the versioned PostgreSQL store and the existing keyword-constrained vect
 
 [Run the study](../../research/maker_workflows/engine/README.md) · [Machine-readable results](../../research/maker_workflows/engine/results.json) · [Connect to the snapshot](snapshot.md#connect-a-maker-over-mcp)
 
+See the [17 December follow-up](engine-decision.md) for the 804-request comparison and the optional investigation server.
+
 ## What to use
 
 | Maker's task | Selected path | Boundary |

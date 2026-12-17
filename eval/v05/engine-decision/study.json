@@ -1,0 +1,51 @@
+{
+  "allocation": {
+    "adversarial": {
+      "items": 60,
+      "packets": 5
+    },
+    "controls": {
+      "items": 144,
+      "packets": 6
+    },
+    "left-evidence": {
+      "items": 3947,
+      "packets": 66
+    },
+    "left-practical": {
+      "items": 300,
+      "packets": 14
+    },
+    "natural": {
+      "items": 600,
+      "packets": 25
+    },
+    "plans": {
+      "items": 804,
+      "packets": 27
+    },
+    "quality": {
+      "items": 960,
+      "packets": 16
+    },
+    "right-evidence": {
+      "items": 3947,
+      "packets": 66
+    },
+    "right-practical": {
+      "items": 300,
+      "packets": 14
+    },
+    "writers": {
+      "items": 3947,
+      "packets": 151
+    }
+  },
+  "original_score_code": "b152d55fd2699ff5446e21b7467b01f66a1f97a20c6840ae8c9c8526869e8560",
+  "protocol": "b45799b5ca99924d252c36fdbfa8ea9d24f33b6c7abe6adbe0a42e83790541ec",
+  "recorded": "17 December 2026",
+  "release": "FunAtlas frozen player edition",
+  "result": "b29e71476a7bc8c96eab72535541193c9263c4034f5cbf761199aaa34985da60",
+  "roles": "2336b99880c10a2ebced2ac5d5a345cf378de12955a8e5f64dd45e8cef71799a",
+  "source_grades": "dff7895ae0708f84c112f8c88c5119b177f7fe3509dd285e934e3964285526b2"
+}

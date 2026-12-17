@@ -6,7 +6,15 @@
 The [v0.5 dataset](docs/v05/overview.md) contains **20,114 searchable records**. The archive counts distinct reviews within each game. The current index draws on the first 545,678 reviews. [See which historical reviews the index includes.](docs/v05/overview.md#where-did-the-additional-reviews-come-from)
 <!-- /v05-headline -->
 
-[Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Engine evaluation](docs/v05/engine-selection.md) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
+[Play the demo](#play-the-demo) · [Explore the evidence](#whats-in-the-data) · [Connect an agent](#connect-a-local-agent) · [Engine design and evaluation](docs/v05/engine-decision.md) · [Technical report](docs/v04/report.md) · [Independent questions](research/maker_questions/README.md) · [The teapot](brand/README.md)
+
+## What changed in v0.5
+
+An agent can now [search for contrasting player reports, challenge a proposal and plan a test](docs/v05/engine-decision.md#what-an-agent-can-do). The optional MCP profile keeps project corrections separate from the published evidence.
+
+**804 requests across six game groups.** On 300 design tasks, two AI reviewers preferred the evidence-assisted edit over the unaided edit 87 times, preferred the reverse 39 times and left 174 unresolved. The more complex engine did not beat simpler two-pass search. Only 7 of its 300 open answers earned complete support. The default stays unchanged.
+
+[Run the optional MCP profile](docs/v05/engine-decision.md#run-the-optional-investigation-server) · [Read the two-page report](docs/v05/engine-decision.pdf) · [Replay the results offline](eval/v05/engine-decision/)
 
 ## Play the demo
 
@@ -52,6 +60,8 @@ The [installed snapshot](docs/v05/snapshot.md) includes **16,365 Steam review no
 
 [Browse by game](docs/v05/games.csv) · [Export the dataset](docs/v05/tables.md) · [Review pipeline](docs/v05/review-pipeline.svg) · [Audit breakdown](docs/v05/publication.svg) · [Six game groups](docs/v05/overview.md#where-did-the-additional-reviews-come-from) · [Verify the data](docs/v05/overview.md#verify-the-numbers)
 <!-- /v05-data -->
+
+The [player action audit](docs/v05/data/response-review.md) found **27 accounts across 27 games** that describe a specific situation and a player's response. The evaluated index includes 15. The [12 additional accounts](eval/v05/reviews/personal-depth/observations.jsonl) are a separate research supplement.
 
 <details>
 <summary>Original collection and v0.4 study results</summary>

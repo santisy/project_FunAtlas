@@ -64,6 +64,8 @@ announcement windows start from the snapshot cutoff.
 
 ## Connect a maker over MCP
 
+For broader candidate lists, same-game updates and design checks, use the [optional investigation profile](engine-decision.md#run-the-optional-investigation-server). It requires a vector installation. The standard server below also supports lexical search.
+
 After the lexical installation above, launch the bundled server in the
 same environment as the index. Use the process as a stdio server in the
 maker's client. It waits for an MCP handshake on standard input.

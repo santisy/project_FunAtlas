@@ -1,0 +1,425 @@
+{
+  "comparisons": {
+    "open/AB": {
+      "effect": 0.006667,
+      "losses": 0,
+      "n": 300,
+      "p": 0.5,
+      "unresolved": 298,
+      "wins": 2
+    },
+    "open/AD": {
+      "by_author": [
+        0.0,
+        0.016667
+      ],
+      "effect": 0.006667,
+      "losses": 0,
+      "n": 300,
+      "p": 0.5,
+      "unresolved": 298,
+      "wins": 2
+    },
+    "open/BC": {
+      "effect": 0.003333,
+      "losses": 0,
+      "n": 300,
+      "p": 1.0,
+      "unresolved": 299,
+      "wins": 1
+    },
+    "open/CD": {
+      "effect": -0.003333,
+      "losses": 1,
+      "n": 300,
+      "p": 1.0,
+      "unresolved": 299,
+      "wins": 0
+    },
+    "open/HA": {
+      "effect": 0.013333,
+      "losses": 0,
+      "n": 300,
+      "p": 0.125,
+      "unresolved": 296,
+      "wins": 4
+    },
+    "open/HD": {
+      "effect": 0.02,
+      "losses": 0,
+      "n": 300,
+      "p": 0.03125,
+      "unresolved": 294,
+      "wins": 6
+    },
+    "pairs/AB": {
+      "effect": -0.006944,
+      "losses": 10,
+      "n": 144,
+      "p": 1.0,
+      "unresolved": 125,
+      "wins": 9
+    },
+    "pairs/AD": {
+      "effect": -0.034722,
+      "losses": 12,
+      "n": 144,
+      "p": 0.359283447265625,
+      "unresolved": 125,
+      "wins": 7
+    },
+    "pairs/BC": {
+      "effect": -0.020833,
+      "losses": 4,
+      "n": 144,
+      "p": 0.375,
+      "unresolved": 139,
+      "wins": 1
+    },
+    "pairs/CD": {
+      "effect": -0.006944,
+      "losses": 1,
+      "n": 144,
+      "p": 1.0,
+      "unresolved": 143,
+      "wins": 0
+    },
+    "pairs/HA": {
+      "effect": 0.125,
+      "losses": 3,
+      "n": 144,
+      "p": 0.0002771615982055664,
+      "unresolved": 120,
+      "wins": 21
+    },
+    "pairs/HD": {
+      "effect": 0.090278,
+      "losses": 3,
+      "n": 144,
+      "p": 0.004425048828125,
+      "unresolved": 125,
+      "wins": 16
+    },
+    "practical/AB": {
+      "effect": -0.013333,
+      "losses": 49,
+      "n": 300,
+      "p": 0.7571890741424051,
+      "unresolved": 206,
+      "wins": 45
+    },
+    "practical/AD": {
+      "by_author": [
+        -0.113333,
+        0.02
+      ],
+      "effect": -0.046667,
+      "losses": 51,
+      "n": 300,
+      "p": 0.1654405129339897,
+      "unresolved": 212,
+      "wins": 37
+    },
+    "practical/BC": {
+      "effect": -0.02,
+      "losses": 53,
+      "n": 300,
+      "p": 0.617299413589252,
+      "unresolved": 200,
+      "wins": 47
+    },
+    "practical/CD": {
+      "effect": -0.023333,
+      "losses": 38,
+      "n": 300,
+      "p": 0.4703685318581444,
+      "unresolved": 231,
+      "wins": 31
+    },
+    "practical/HA": {
+      "effect": 0.016667,
+      "losses": 47,
+      "n": 300,
+      "p": 0.6878853435796911,
+      "unresolved": 201,
+      "wins": 52
+    },
+    "practical/HD": {
+      "effect": -0.013333,
+      "losses": 52,
+      "n": 300,
+      "p": 0.7643534344026668,
+      "unresolved": 200,
+      "wins": 48
+    },
+    "practical/UA": {
+      "effect": 0.223333,
+      "losses": 36,
+      "n": 300,
+      "p": 1.1346454434190287e-08,
+      "unresolved": 161,
+      "wins": 103
+    },
+    "practical/UB": {
+      "effect": 0.193333,
+      "losses": 30,
+      "n": 300,
+      "p": 8.553538707156113e-08,
+      "unresolved": 182,
+      "wins": 88
+    },
+    "practical/UC": {
+      "effect": 0.163333,
+      "losses": 36,
+      "n": 300,
+      "p": 9.8149910119393e-06,
+      "unresolved": 179,
+      "wins": 85
+    },
+    "practical/UD": {
+      "by_author": [
+        0.09,
+        0.233333
+      ],
+      "effect": 0.16,
+      "losses": 39,
+      "n": 300,
+      "p": 2.2819570016594282e-05,
+      "unresolved": 174,
+      "wins": 87
+    },
+    "practical/UH": {
+      "effect": 0.173333,
+      "losses": 36,
+      "n": 300,
+      "p": 3.3919214577622745e-06,
+      "unresolved": 176,
+      "wins": 88
+    },
+    "stress/AB": {
+      "effect": 0.083333,
+      "losses": 0,
+      "n": 60,
+      "p": 0.0625,
+      "unresolved": 55,
+      "wins": 5
+    },
+    "stress/AD": {
+      "effect": 0.066667,
+      "losses": 1,
+      "n": 60,
+      "p": 0.21875,
+      "unresolved": 54,
+      "wins": 5
+    },
+    "stress/BC": {
+      "effect": -0.016667,
+      "losses": 1,
+      "n": 60,
+      "p": 1.0,
+      "unresolved": 59,
+      "wins": 0
+    },
+    "stress/CD": {
+      "effect": 0.0,
+      "losses": 0,
+      "n": 60,
+      "p": 1.0,
+      "unresolved": 60,
+      "wins": 0
+    },
+    "stress/HA": {
+      "effect": -0.066667,
+      "losses": 5,
+      "n": 60,
+      "p": 0.21875,
+      "unresolved": 54,
+      "wins": 1
+    },
+    "stress/HD": {
+      "effect": 0.0,
+      "losses": 0,
+      "n": 60,
+      "p": 1.0,
+      "unresolved": 60,
+      "wins": 0
+    }
+  },
+  "passed": {
+    "open/AD": false,
+    "practical/AD": false,
+    "practical/UD": true
+  },
+  "primary": {
+    "open/AD": 0.5,
+    "practical/AD": 0.3308810258679794,
+    "practical/UD": 6.845871004978285e-05
+  },
+  "recommend": false,
+  "safe": {
+    "legal": true,
+    "open": true,
+    "practical": true
+  },
+  "secondary": {
+    "open/AB": 1.0,
+    "open/BC": 1.0,
+    "open/CD": 1.0,
+    "open/HA": 1.0,
+    "pairs/AB": 1.0,
+    "pairs/BC": 1.0,
+    "pairs/CD": 1.0,
+    "pairs/HA": 0.003325939178466797,
+    "practical/AB": 1.0,
+    "practical/BC": 1.0,
+    "practical/CD": 1.0,
+    "practical/HA": 1.0
+  },
+  "totals": {
+    "open": {
+      "A": {
+        "complete": 5,
+        "flagged": 1,
+        "useful": 167
+      },
+      "B": {
+        "complete": 7,
+        "flagged": 0,
+        "useful": 171
+      },
+      "C": {
+        "complete": 8,
+        "flagged": 0,
+        "useful": 175
+      },
+      "D": {
+        "complete": 7,
+        "flagged": 1,
+        "useful": 181
+      },
+      "H": {
+        "complete": 1,
+        "flagged": 1,
+        "useful": 134
+      }
+    },
+    "pairs": {
+      "A": {
+        "both": 91,
+        "cited": 90,
+        "complete": 109,
+        "first4": 75,
+        "flagged": 1,
+        "one": 137,
+        "useful": 142
+      },
+      "B": {
+        "both": 90,
+        "cited": 88,
+        "complete": 109,
+        "first4": 75,
+        "flagged": 1,
+        "one": 135,
+        "useful": 142
+      },
+      "C": {
+        "both": 87,
+        "cited": 86,
+        "complete": 107,
+        "first4": 73,
+        "flagged": 0,
+        "one": 135,
+        "useful": 143
+      },
+      "D": {
+        "both": 86,
+        "cited": 85,
+        "complete": 105,
+        "first4": 70,
+        "flagged": 1,
+        "one": 135,
+        "useful": 142
+      },
+      "H": {
+        "both": 73,
+        "cited": 72,
+        "complete": 84,
+        "first4": 57,
+        "flagged": 1,
+        "one": 128,
+        "useful": 142
+      }
+    },
+    "practical": {
+      "A": {
+        "complete": 174,
+        "flagged": 1,
+        "legal": 300,
+        "test": 297,
+        "useful": 258
+      },
+      "B": {
+        "complete": 196,
+        "flagged": 1,
+        "legal": 300,
+        "test": 298,
+        "useful": 263
+      },
+      "C": {
+        "complete": 201,
+        "flagged": 0,
+        "legal": 300,
+        "test": 298,
+        "useful": 264
+      },
+      "D": {
+        "complete": 192,
+        "flagged": 3,
+        "legal": 300,
+        "test": 296,
+        "useful": 263
+      },
+      "H": {
+        "complete": 113,
+        "flagged": 1,
+        "legal": 300,
+        "test": 298,
+        "useful": 212
+      },
+      "U": {
+        "complete": 0,
+        "flagged": 0,
+        "legal": 300,
+        "test": 296,
+        "useful": 0
+      }
+    },
+    "stress": {
+      "A": {
+        "complete": 55,
+        "flagged": 3,
+        "useful": 57
+      },
+      "B": {
+        "complete": 60,
+        "flagged": 0,
+        "useful": 60
+      },
+      "C": {
+        "complete": 59,
+        "flagged": 0,
+        "useful": 60
+      },
+      "D": {
+        "complete": 59,
+        "flagged": 0,
+        "useful": 60
+      },
+      "H": {
+        "complete": 59,
+        "flagged": 1,
+        "useful": 59
+      }
+    }
+  }
+}
