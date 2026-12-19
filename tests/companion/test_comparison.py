@@ -51,3 +51,13 @@ def test_invalid_choice_gets_no_grade_and_no_credit():
     assert not list(cm.judges(dict(rows=[c]), calls))
     assert cm.rate(c, "library", calls)["status"] == "invalid"
     assert not cm.rate(c, "library", calls)["supported"]
+
+
+def test_recovering_valid_content_never_awards_an_unobserved_grade():
+    from research.companion.sensitivity import audit
+
+    summary = audit()
+    assert summary == cm.read(cm.HERE / "sensitivity.json")
+    lo, hi = summary["difference_in_passing_counts"]
+    assert lo < 0 < hi
+    assert summary["complete_pairs"] == dict(n=61, memory=59, library=52, useful_and_supported=40)

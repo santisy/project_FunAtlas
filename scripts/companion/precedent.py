@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from typing import Literal
 
 from funatlas.flash import Completion, payload
@@ -61,11 +62,35 @@ def parse(reply: Completion, n: int) -> Reply | None:
     return obj
 
 
+def transport(reply: Completion) -> Completion:
+    """Ignore only the provider's exact, redundant response-format tag."""
+    try:
+        obj = json.loads(reply.content, object_pairs_hook=no_duplicates)
+    except (ValueError, RecursionError):
+        return reply
+    if isinstance(obj, dict) and set(obj) == {"type", "example"} and obj["type"] == "json_object":
+        return reply.model_copy(
+            update={"content": json.dumps({"example": obj["example"]}, ensure_ascii=False)}
+        )
+    return reply
+
+
+def decode(reply: Completion, n: int) -> Reply | None:
+    """The study used parse directly. Live clients also check labels in the written comparison."""
+    result = parse(transport(reply), n)
+    if result and result.example:
+        obj = result.example
+        prose = " ".join(obj.model_dump(exclude={"id"}).values())
+        if set(re.findall(r"\bR[0-9]+\b", prose)) - {obj.id}:
+            return None
+    return result
+
+
 def consult(client: Call, search: Search, text: str, keys: tuple[str, ...]) -> dict:
     """One explicitly requested paid turn. A refusal and a malformed answer differ."""
     rows = search.model_rows(keys)
     response = client("precedent", request(text, rows))
-    result = parse(response, len(rows))
+    result = decode(response, len(rows))
     usage = dict(
         model=response.model,
         request=response.input_sha256,
@@ -86,6 +111,7 @@ def consult(client: Call, search: Search, text: str, keys: tuple[str, ...]) -> d
         status="comparison for review",
         usage=usage,
         cited_keys=[key],
+        selected_label=choice.id,
         observation=search.card(key),
         comparison=choice.model_dump(exclude={"id"}),
         boundary="The observation is the released statement. The proposed comparison is model output. Check that the analogy follows before relying on it.",

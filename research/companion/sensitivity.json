@@ -1,0 +1,29 @@
+{
+  "assigned": 120,
+  "by_arm": {
+    "memory": {
+      "labels_in_graded_prose": 0,
+      "original": 65,
+      "readable_now": 120,
+      "ungraded": 55
+    },
+    "library": {
+      "labels_in_graded_prose": 66,
+      "original": 109,
+      "readable_now": 119,
+      "ungraded": 10,
+      "still_invalid": 1
+    }
+  },
+  "complete_pairs": {
+    "n": 61,
+    "memory": 59,
+    "library": 52,
+    "useful_and_supported": 40
+  },
+  "difference_in_passing_counts": [
+    -23,
+    42
+  ],
+  "interpretation": "Range if the recoverable answers have unknown outcomes. The original grades are unchanged."
+}

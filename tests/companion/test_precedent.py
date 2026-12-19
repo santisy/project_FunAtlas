@@ -65,3 +65,18 @@ def test_invalid_or_extra_claims_cannot_become_an_example(bad):
     assert precedent.parse(reply({}, json.dumps(dict(example=bad))), 2) is None
     assert precedent.parse(reply({}, '{"example":null}'), 2).example is None
     assert not precedent.parse(reply({}, '{"example":null,"example":null}'), 2)
+
+
+def test_one_known_transport_field_only_and_no_other_source_in_the_prose():
+    def read(value):
+        return precedent.decode(reply({}, json.dumps(value)), 4)
+
+    valid = {"type": "json_object", "example": EXAMPLE}
+    assert read(valid).example.id == "R1"
+    assert read({**valid, "type": "unknown"}) is None
+    assert read({**valid, "other": True}) is None
+    assert read({**valid, "example": {**EXAMPLE, "test": "Compare R1 to R2."}}) is None
+    assert not precedent.decode(
+        reply({}, '{"type":"json_object","type":"json_object","example":null}'), 4
+    )
+    assert not precedent.decode(reply({}, json.dumps(valid), finish="length"), 4)
