@@ -1,5 +1,9 @@
 UV = uv run --frozen
 .DEFAULT_GOAL := help
+# A client can invoke a launcher from a nested build. Keep stdout for JSON-RPC.
+ifneq ($(filter mcp companion studio-mcp,$(MAKECMDGOALS)),)
+MAKEFLAGS += --no-print-directory
+endif
 include scripts/studio/tasks.mk
 ifneq ($(wildcard scripts/companion/tasks.mk),)
 include scripts/companion/tasks.mk
