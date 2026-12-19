@@ -1,0 +1,186 @@
+{
+  "fact": {
+    "all": {
+      "n": 120,
+      "ids_sha256": "b736764e05cc143ac4f541f365e0340fc6d9594b68bd69da213f34b75eeb1ba1",
+      "groups": {
+        "arcade": 20,
+        "deckbuilder": 20,
+        "idle": 20,
+        "management": 20,
+        "puzzle": 20,
+        "tabletop": 20
+      },
+      "hits": {
+        "unaided": 24,
+        "plain": 120,
+        "companion": 120,
+        "withheld": 26
+      }
+    },
+    "empty_after_removal": {
+      "n": 81,
+      "ids_sha256": "c73bbadb898f0ca8493125ab0b21465a643f392469d5a12002a5e5c029026060",
+      "groups": {
+        "arcade": 15,
+        "deckbuilder": 12,
+        "idle": 11,
+        "management": 9,
+        "puzzle": 18,
+        "tabletop": 16
+      },
+      "hits": {
+        "unaided": 18,
+        "plain": 81,
+        "companion": 81,
+        "withheld": 21
+      }
+    },
+    "other_notes_remain": {
+      "n": 39,
+      "ids_sha256": "9ce528e8ad24801b07f882eefea9279a5e97e5c7332323bf728fe195cdc7ed05",
+      "groups": {
+        "arcade": 5,
+        "deckbuilder": 8,
+        "idle": 9,
+        "management": 11,
+        "puzzle": 2,
+        "tabletop": 4
+      },
+      "hits": {
+        "unaided": 6,
+        "plain": 39,
+        "companion": 39,
+        "withheld": 5
+      }
+    },
+    "same_note_count": {
+      "n": 2,
+      "ids_sha256": "378999e9a68802741fae413ec94e67fac768b6bcf3e1b46ffa6308d2581f27ca",
+      "groups": {
+        "arcade": 1,
+        "idle": 1
+      },
+      "hits": {
+        "unaided": 0,
+        "plain": 2,
+        "companion": 2,
+        "withheld": 0
+      }
+    },
+    "four_notes_in_both": {
+      "n": 2,
+      "ids_sha256": "378999e9a68802741fae413ec94e67fac768b6bcf3e1b46ffa6308d2581f27ca",
+      "groups": {
+        "arcade": 1,
+        "idle": 1
+      },
+      "hits": {
+        "unaided": 0,
+        "plain": 2,
+        "companion": 2,
+        "withheld": 0
+      }
+    },
+    "unaided_vs_withheld": {
+      "same_request": 81,
+      "also_same_reply_text": 75
+    },
+    "plain_vs_companion": {
+      "same_request": 119,
+      "also_same_reply_text": 119
+    }
+  },
+  "player": {
+    "all": {
+      "n": 120,
+      "ids_sha256": "b736764e05cc143ac4f541f365e0340fc6d9594b68bd69da213f34b75eeb1ba1",
+      "groups": {
+        "arcade": 20,
+        "deckbuilder": 20,
+        "idle": 20,
+        "management": 20,
+        "puzzle": 20,
+        "tabletop": 20
+      },
+      "hits": {
+        "unaided": 16,
+        "plain": 120,
+        "companion": 120,
+        "withheld": 8
+      }
+    },
+    "empty_after_removal": {
+      "n": 61,
+      "ids_sha256": "ca0f99988d4c48c66c01c6ce14d60881a442df94bcc6948162df876eada14ff1",
+      "groups": {
+        "arcade": 11,
+        "deckbuilder": 3,
+        "idle": 11,
+        "management": 14,
+        "puzzle": 12,
+        "tabletop": 10
+      },
+      "hits": {
+        "unaided": 9,
+        "plain": 61,
+        "companion": 61,
+        "withheld": 6
+      }
+    },
+    "other_notes_remain": {
+      "n": 59,
+      "ids_sha256": "e2d29509dd1968c984daace35bec04a1a6a599cce60e04b382342640a22676bb",
+      "groups": {
+        "arcade": 9,
+        "deckbuilder": 17,
+        "idle": 9,
+        "management": 6,
+        "puzzle": 8,
+        "tabletop": 10
+      },
+      "hits": {
+        "unaided": 7,
+        "plain": 59,
+        "companion": 59,
+        "withheld": 2
+      }
+    },
+    "same_note_count": {
+      "n": 10,
+      "ids_sha256": "9362b5c656a230aa1fb8ff344b50edb289f1339a533294141fcecc1beef01323",
+      "groups": {
+        "deckbuilder": 9,
+        "idle": 1
+      },
+      "hits": {
+        "unaided": 1,
+        "plain": 10,
+        "companion": 10,
+        "withheld": 0
+      }
+    },
+    "four_notes_in_both": {
+      "n": 10,
+      "ids_sha256": "9362b5c656a230aa1fb8ff344b50edb289f1339a533294141fcecc1beef01323",
+      "groups": {
+        "deckbuilder": 9,
+        "idle": 1
+      },
+      "hits": {
+        "unaided": 1,
+        "plain": 10,
+        "companion": 10,
+        "withheld": 0
+      }
+    },
+    "unaided_vs_withheld": {
+      "same_request": 61,
+      "also_same_reply_text": 37
+    },
+    "plain_vs_companion": {
+      "same_request": 120,
+      "also_same_reply_text": 94
+    }
+  }
+}
