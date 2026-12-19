@@ -1,0 +1,5 @@
+# Development check on known pairs
+
+This diagnostic uses already known links. Search once for each distinct source on the first side of the 140 rule and player pairs and the 35 opposed player pairs. The complete first statement is the query. Any of its paired player records counts as a hit. Exclude the query's entire source document before admitting a result or expanding links. Restrict all lanes to players, once across all titles and once with the exact game given. No links are attached to the query. Other links between returned notes remain active.
+
+Compare the first four from plain BM25, the text companion and the optional E5 combination. Count hits, trivial pools of up to four, and the middle request time including filtering but excluding index load. Some player records can be valid analogies despite being unjudged. This measures rediscovery of specific player notes from other notes. It does not simulate a new brief, measure answer quality or select the primary study configuration. Keep the key-free text configuration for the preregistered comparisons.
