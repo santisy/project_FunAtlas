@@ -1,0 +1,36 @@
+# A reference service for a game maker
+
+A maker can ask for a reference, inspect both sides of a conflicting account, dispute the transfer and save a reversible change to a private brief. The same local service can run without a model key. The client then writes the recommendation. The optional external writer requires two choices, the operator's `--hosted` flag and the caller's `send_to_flash=true`. Its output is labeled as a draft. The tool returns the original sources separately, even if the writer uses none.
+
+## Search and reading
+
+[Karpathy's LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) suggests retaining links and checking the knowledge base for gaps and contradictions. FunAtlas keeps the source notes immutable, compiles checked links and editorial design questions, then rebuilds each reading list against the visible edition. No user assertion automatically changes a shared article. The [quality audit](quality.md) spells out missing fields and document checks. The ordering of the reading list is editorial. It prioritizes contrasting accounts and explicit context. It cannot measure how common a reaction is.
+
+The baseline uses SQLite FTS5 BM25 on the English statements. Title, game group, source role and topic constrain admission before filling any result slots. Search words are literal tokens. Title matches, editorial text and private project claims do not supply words in that index. The text companion preserves the top literal match. It also searches up to four clauses, combines candidate ranks by reciprocal rank fusion with constant 60, and can display one checked companion record alongside a selected note. It collapses duplicate documents and repeated statements. A user can see the matched terms, neighboring link and reason for inclusion. A search hit does not assert that a question has been answered. The optional E5 index adds a multilingual retrieval lane, with no generative role.
+
+## How much did that help on known pairs?
+
+[Protocol](recall-plan.md) · [Per-query results](recall.json). There are 115 distinct first notes on 175 checked pairs. Each query uses a first statement with its document blocked. Any paired player record in the first four counts as a hit. All cases are development material. No hidden maker brief was used.
+
+| Player note search | Across all titles | Within the named title | Within the title, more than four eligible | Median time, all titles |
+| --- | ---: | ---: | ---: | ---: |
+| Plain BM25 | 12/115 | 93/115 | 69/89 | 52 ms |
+| Text companion | 13/115 | 92/115 | 68/89 | 54 ms |
+| Companion with E5 | 14/115 | 95/115 | 69/89 | 97 ms |
+
+The title restriction supplies real information. It is useful only when the maker has an example in mind. On the 89 larger pools, adding E5 to the companion recovered as many paired records as plain BM25. These data give little reason to require E5. The optional E5 index took 305 seconds of wall time and about 29 MiB on this host. Across unrelated games, an unjudged result can still be a useful analogy. These counts cannot establish that retrieval improved a design.
+
+## What gets updated?
+
+[STALE](https://arxiv.org/abs/2605.06527) studies how later evidence can invalidate an earlier memory. Here the system tracks explicit dependencies. It makes no claim to understand every implicit contradiction. Changing the brief, build, edition or browser report retires old proposals. A source review retires proposals using that source even after withdrawal. Switching away and back creates a new project epoch. Reviewed source exclusions apply to subsequent calls. A proposal stores its test and the result that would warrant reconsideration.
+
+- During a conversation, a disputed note becomes unavailable in that session and the same search runs again locally. A short follow-up can reuse the last search only in an unchanged context. An empty scope clears inherited filters.
+- With a project, an objection enters an operator queue. Other sessions do not treat an unreviewed report as true. Only the operator may dismiss, exclude, attach or withdraw. Sharing a local annotation with the MCP client takes an explicit choice. Proposals never become corpus facts.
+- A data operator can stage a time-bounded Steam sample against the current parent, replay extraction and screening records, inspect the candidate and approve specific bytes. A child digest selects a branch on restart. Selecting the parent restores the prior edition. The release export only accepts the checked base. Validation used synthetic additions and local archives. There was no new collection.
+- A session can use local records from the separate reading of 405 previously held paraphrases. The optional external writer receives the current public question and up to eight screened statements with titles, dates, roles and temporary labels. Of the base notes 18,422 clear these additional filters. Prior messages, project logs, local additions and browser traces are excluded from the automated request. A maker who copies a private detail into the question is still sending it. A connected client can forward what it reads to its own provider.
+
+## A real two-turn check
+
+[Example](example.json) records two public Flash calls with a local challenge in between. In the first, the writer proposed a standing crop rotation and selected three of four returned references. The maker objected that the planning account did not specify simultaneous completion on a single field. The recheck removed that account. With the one-field constraint restated, the writer proposed choosing the crop for the next cycle and selected none of the four visible examples. That change may reintroduce repetitive work. The log records the writer's actual selection. Neither selection proves the draft's advice is sound. The first and second questions differ, so this is a workflow example, outside the controlled comparisons.
+
+A clean stdio test found that a bare Python dictionary produced readable text without structured MCP content. The tools now declare an object schema. The regression runs the real client with a temporary home, checks typed responses, follows up, records a draft and challenges a source. It also checks that the operator approval tool is absent. The [optional study plan](plan.md) describes the separate controls against the general model.

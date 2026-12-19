@@ -1,0 +1,464 @@
+{
+  "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+  "first": {
+    "question": "My farm always replants a whole plot when it is empty. That rule must stay. Players can walk away until the goal completes. What decision could keep planning useful without bringing back repetitive clicks?",
+    "search_terms": "automatic sowing planning",
+    "references": [
+      {
+        "key": "g2666510-rf3ef4b36f95950-5aee04b3f4",
+        "receipt": "189a7a956a9b0add83d4080b564fc4bab88f5a6598bc6be95d80ef5855e0b8f4",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2024-07-08T00:26:49+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player said early play required much manual work, and even the later automatic-sowing NPC only sows when an entire field is empty.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic",
+          "sowing",
+          "sows"
+        ],
+        "reported_experience": {
+          "mechanic": "automatic sowing NPC",
+          "stance": "unassessed",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g2666510-w1378781535-217296e17a",
+        "receipt": "a853f2779cbbe614c04cc820834037e97dd91994457b65b9dd9c1cd283bd26da",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2026-10-06T03:22:19+00:00",
+        "version": null,
+        "role": "rule",
+        "source": "wiki",
+        "statement": "Players issue planting or clearing orders to Rusty, while crop sales and farm management are automated by Rusty and workers.",
+        "limit": "A Wikipedia gameplay description at the cited revision. Check the rule against the target build. This does not establish player experience or a design effect.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "checked link",
+        "matched_words": []
+      },
+      {
+        "key": "g2666510-r5aa94ea6d7751f-903d472f1f",
+        "receipt": "e576ce412a7724b595aa262a14adfb497639501ca81be840e616863ae5b7614e",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2025-12-29T12:49:55+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player found farming addictive and felt unlocking automatic sowing shifted them to macro planning while NPCs handled watering and harvesting.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic",
+          "sowing"
+        ],
+        "reported_experience": {
+          "mechanic": "automatic sowing",
+          "stance": "positive",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g2666510-rb7cc7ef6c81f63-c5c399d865",
+        "receipt": "6519d0e7237c0d98248352d3e9c10cd48ee15bbe1e42d6874a3d5a24796541b6",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2024-05-09T23:40:34+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player found the game repetitive and said that after unlocking automatic sowing, leaving the game running was enough to finish.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic",
+          "sowing"
+        ],
+        "reported_experience": {
+          "mechanic": "automatic sowing",
+          "condition": "after unlocking automatic sowing",
+          "response": "leaving the game running was enough to finish",
+          "stance": "negative",
+          "review": "model-checked"
+        }
+      }
+    ],
+    "connections": [
+      {
+        "kind": "rule_and_player",
+        "first": "g2666510-w1378781535-217296e17a",
+        "second": "g2666510-rf3ef4b36f95950-5aee04b3f4",
+        "mechanic": "Assign planting work on a farm",
+        "receipt": "57ff04bf0fc06d4f793db388410f8a47930316cf31e207c5861698e0b5eed341"
+      },
+      {
+        "kind": "rule_and_player",
+        "first": "g2666510-w1378781535-217296e17a",
+        "second": "g2666510-r5aa94ea6d7751f-903d472f1f",
+        "mechanic": "Hand off farm work to automated workers",
+        "receipt": "06ba6c090aab33ea1f5ed1dfd1417b4bded354f0c1c0021fa558ca2f5cafc828"
+      },
+      {
+        "kind": "rule_and_player",
+        "first": "g2666510-w1378781535-217296e17a",
+        "second": "g2666510-rb7cc7ef6c81f63-c5c399d865",
+        "mechanic": "Hand off farm work to automated workers",
+        "receipt": "f58520aee33a4e4781b7b406ad58a5ecf9f9fda693980a42e7579a7436f843cb"
+      }
+    ],
+    "writer": {
+      "status": "draft for review",
+      "usage": {
+        "model": "deepseek-flash",
+        "request": "0d9c695afc9d5a4d9fb7f1440f1cd72960d8d77e9d13cd8bddf5b6557298d9a2",
+        "tokens": {
+          "prompt_tokens": 553,
+          "completion_tokens": 249,
+          "prompt_cache_hit_tokens": 0
+        },
+        "milliseconds": 2029.254,
+        "estimated_peak_cny": 0.003098
+      },
+      "proposal": {
+        "change": "Let the player set a standing crop plan per plot (crop type and rotation order) that the existing whole-plot replant rule executes automatically whenever the plot empties, with no per-cycle confirmation.",
+        "reason": "Planning stays meaningful because the player chooses what each plot grows and in what sequence, while the fixed whole-plot replant rule and unattended completion are preserved without repeated clicks.",
+        "alternative": "Players may simply be describing the early game before any automation exists, so the repetitive clicks could be a pacing problem solved by unlocking automation sooner rather than by adding a planning layer.",
+        "test": "Give two matched groups the same farm and goal; one uses standing crop plans, the other replants manually. Measure clicks per completed goal and whether players change their plan after the first harvest; abandon the change if the plan group shows no reduction in clicks or never revises plans.",
+        "reject_if": "Abandon the change if players set one plan and never revisit it, since planning would then be a one-time setup rather than an ongoing decision. Also abandon it if the standing plan makes the whole-plot rule invisible or unenforceable in play."
+      },
+      "cited_keys": [
+        "g2666510-rf3ef4b36f95950-5aee04b3f4",
+        "g2666510-w1378781535-217296e17a",
+        "g2666510-r5aa94ea6d7751f-903d472f1f"
+      ],
+      "boundary": "The writer saw this question and the listed public statements only. Check the draft against the private rules and build. A citation identifies a source, it does not verify the analogy."
+    }
+  },
+  "challenge": {
+    "key": "g2666510-r5aa94ea6d7751f-903d472f1f",
+    "text": "This reference does not specify a single field or simultaneous crop completion."
+  },
+  "local_recheck": {
+    "question": "My farm always replants a whole plot when it is empty. That rule must stay. Players can walk away until the goal completes. What decision could keep planning useful without bringing back repetitive clicks?",
+    "search_terms": "automatic sowing planning",
+    "references": [
+      {
+        "key": "g2666510-rf3ef4b36f95950-5aee04b3f4",
+        "receipt": "189a7a956a9b0add83d4080b564fc4bab88f5a6598bc6be95d80ef5855e0b8f4",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2024-07-08T00:26:49+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player said early play required much manual work, and even the later automatic-sowing NPC only sows when an entire field is empty.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic",
+          "sowing",
+          "sows"
+        ],
+        "reported_experience": {
+          "mechanic": "automatic sowing NPC",
+          "stance": "unassessed",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g2666510-w1378781535-217296e17a",
+        "receipt": "a853f2779cbbe614c04cc820834037e97dd91994457b65b9dd9c1cd283bd26da",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2026-10-06T03:22:19+00:00",
+        "version": null,
+        "role": "rule",
+        "source": "wiki",
+        "statement": "Players issue planting or clearing orders to Rusty, while crop sales and farm management are automated by Rusty and workers.",
+        "limit": "A Wikipedia gameplay description at the cited revision. Check the rule against the target build. This does not establish player experience or a design effect.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "checked link",
+        "matched_words": []
+      },
+      {
+        "key": "g2666510-rb7cc7ef6c81f63-c5c399d865",
+        "receipt": "6519d0e7237c0d98248352d3e9c10cd48ee15bbe1e42d6874a3d5a24796541b6",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2024-05-09T23:40:34+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player found the game repetitive and said that after unlocking automatic sowing, leaving the game running was enough to finish.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic",
+          "sowing"
+        ],
+        "reported_experience": {
+          "mechanic": "automatic sowing",
+          "condition": "after unlocking automatic sowing",
+          "response": "leaving the game running was enough to finish",
+          "stance": "negative",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g2666510-r1071fe53dd2508-18fefffa9b",
+        "receipt": "529b270f244d08c2c549dd1605160e2f8d2d8212782ada86d2c77cc426d43523",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2025-10-27T05:16:56+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player observed that early seeds required manual planting and that occasional automatic planting only arrived after unlocking a character.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic"
+        ],
+        "reported_experience": {
+          "mechanic": "manual seed planting",
+          "stance": "unassessed",
+          "review": "model-checked"
+        }
+      }
+    ],
+    "connections": [
+      {
+        "kind": "rule_and_player",
+        "first": "g2666510-w1378781535-217296e17a",
+        "second": "g2666510-rf3ef4b36f95950-5aee04b3f4",
+        "mechanic": "Assign planting work on a farm",
+        "receipt": "57ff04bf0fc06d4f793db388410f8a47930316cf31e207c5861698e0b5eed341"
+      },
+      {
+        "kind": "rule_and_player",
+        "first": "g2666510-w1378781535-217296e17a",
+        "second": "g2666510-rb7cc7ef6c81f63-c5c399d865",
+        "mechanic": "Hand off farm work to automated workers",
+        "receipt": "f58520aee33a4e4781b7b406ad58a5ecf9f9fda693980a42e7579a7436f843cb"
+      }
+    ],
+    "writer": null
+  },
+  "followup": {
+    "question": "A farm automatically replants a whole plot only when it is empty. This cannot change. All crops finish together and there is only one field. Players can wait for the goal. How could I add a planning decision without adding more fields or manual planting?",
+    "search_terms": "automatic sowing empty field",
+    "references": [
+      {
+        "key": "g2666510-rf3ef4b36f95950-5aee04b3f4",
+        "receipt": "189a7a956a9b0add83d4080b564fc4bab88f5a6598bc6be95d80ef5855e0b8f4",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2024-07-08T00:26:49+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player said early play required much manual work, and even the later automatic-sowing NPC only sows when an entire field is empty.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic",
+          "sowing",
+          "sows",
+          "field",
+          "empty"
+        ],
+        "reported_experience": {
+          "mechanic": "automatic sowing NPC",
+          "stance": "unassessed",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g2666510-w1378781535-217296e17a",
+        "receipt": "a853f2779cbbe614c04cc820834037e97dd91994457b65b9dd9c1cd283bd26da",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2026-10-06T03:22:19+00:00",
+        "version": null,
+        "role": "rule",
+        "source": "wiki",
+        "statement": "Players issue planting or clearing orders to Rusty, while crop sales and farm management are automated by Rusty and workers.",
+        "limit": "A Wikipedia gameplay description at the cited revision. Check the rule against the target build. This does not establish player experience or a design effect.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "checked link",
+        "matched_words": []
+      },
+      {
+        "key": "g2666510-rb7cc7ef6c81f63-c5c399d865",
+        "receipt": "6519d0e7237c0d98248352d3e9c10cd48ee15bbe1e42d6874a3d5a24796541b6",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2024-05-09T23:40:34+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player found the game repetitive and said that after unlocking automatic sowing, leaving the game running was enough to finish.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic",
+          "sowing"
+        ],
+        "reported_experience": {
+          "mechanic": "automatic sowing",
+          "condition": "after unlocking automatic sowing",
+          "response": "leaving the game running was enough to finish",
+          "stance": "negative",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g2666510-r1071fe53dd2508-18fefffa9b",
+        "receipt": "529b270f244d08c2c549dd1605160e2f8d2d8212782ada86d2c77cc426d43523",
+        "app": 2666510,
+        "game": "Rusty's Retirement",
+        "date": "2025-10-27T05:16:56+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player observed that early seeds required manual planting and that occasional automatic planting only arrived after unlocking a character.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "automation"
+        ],
+        "tradeoffs": [
+          "automation"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "automatic"
+        ],
+        "reported_experience": {
+          "mechanic": "manual seed planting",
+          "stance": "unassessed",
+          "review": "model-checked"
+        }
+      }
+    ],
+    "connections": [
+      {
+        "kind": "rule_and_player",
+        "first": "g2666510-w1378781535-217296e17a",
+        "second": "g2666510-rf3ef4b36f95950-5aee04b3f4",
+        "mechanic": "Assign planting work on a farm",
+        "receipt": "57ff04bf0fc06d4f793db388410f8a47930316cf31e207c5861698e0b5eed341"
+      },
+      {
+        "kind": "rule_and_player",
+        "first": "g2666510-w1378781535-217296e17a",
+        "second": "g2666510-rb7cc7ef6c81f63-c5c399d865",
+        "mechanic": "Hand off farm work to automated workers",
+        "receipt": "f58520aee33a4e4781b7b406ad58a5ecf9f9fda693980a42e7579a7436f843cb"
+      }
+    ],
+    "writer": {
+      "status": "draft for review",
+      "usage": {
+        "model": "deepseek-flash",
+        "request": "56d6395cd7ea529167a6c08dd0026f89755b762a0329c768cf39d992abaad200",
+        "tokens": {
+          "prompt_tokens": 563,
+          "completion_tokens": 204,
+          "prompt_cache_hit_tokens": 0
+        },
+        "milliseconds": 1562.005,
+        "estimated_peak_cny": 0.002758
+      },
+      "proposal": {
+        "change": "Add a one-time, pre-planting crop choice per cycle: before the plot empties, the player picks which crop the automatic replant will sow, with each crop having a different harvest value and a different number of cycles to maturity.",
+        "reason": "It creates a planning decision at the moment the player already acts, without adding fields or manual planting, and the fixed empty-plot replant rule stays intact.",
+        "alternative": "The waiting may simply be the intended pacing, so the real problem could be that the goal is too far away rather than that the player lacks decisions.",
+        "test": "Run two groups through the same goal: one with the crop choice and one with a fixed crop, and record the number of distinct crop choices made before the goal and the time from first harvest to goal.",
+        "reject_if": "Abandon the change if players in the choice group make no meaningful crop selections or if the goal time does not differ from the fixed-crop group."
+      },
+      "cited_keys": [],
+      "boundary": "The writer saw this question and the listed public statements only. Check the draft against the private rules and build. A citation identifies a source, it does not verify the analogy."
+    }
+  }
+}
