@@ -191,7 +191,7 @@ def transcripts(slot, enabled):
         all(e.get("tool") == "preview_game" for e in events if e["kind"] == "dynamicToolCall"),
         "Unknown preview.",
     )
-    tests = []
+    tests: list[dict[str, Any]] = []
     for call, reply in zip(tools, slot["responses"], strict=True):
         verify(
             call["server"] == "funatlas"

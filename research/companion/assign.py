@@ -52,7 +52,7 @@ def masked(text):
 
 
 def facts(book):
-    rows = {}
+    rows: dict[str, list[dict[str, object]]] = {}
     titles = set()
     for k in sorted(
         book.allowed, key=lambda k: sha256(("funatlas-19-facts:" + k).encode()).digest()

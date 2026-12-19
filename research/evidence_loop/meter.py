@@ -6,6 +6,7 @@ import re
 import sqlite3
 from datetime import datetime
 from pathlib import Path
+from typing import Any, Protocol
 
 from funatlas.flash import MODEL, Completion, request_digest
 from funatlas.studio.billing import FINGERPRINT, SCALE, charged, reserved
@@ -50,10 +51,14 @@ def read(path: Path):
     return json.loads(path.read_bytes(), object_pairs_hook=no_duplicates)
 
 
+class MeteredClient(Protocol):
+    def measure(self, stage: str, body: dict[str, Any]) -> Completion: ...
+
+
 class Tape:
     """Reuse exact calls. Refuse a changed input, a damaged reply or an uncertain submission."""
 
-    def __init__(self, folder: Path, scope: str, live: StudyMeter | None = None):
+    def __init__(self, folder: Path, scope: str, live: MeteredClient | None = None):
         self.folder = folder
         self.scope = scope
         self.live = live

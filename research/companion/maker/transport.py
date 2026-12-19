@@ -32,13 +32,13 @@ NAMES = {
 
 class Maker(SkyMaker):
     limits = LIMITS
-    toolset = NAMES
+    toolset = frozenset(NAMES)
 
 
 @asynccontextmanager
 async def companion(folder: Path, game: Path):
     """A key-free stdio server with one fixed game grant, outside both maker workspaces."""
-    jobs = set()
+    jobs: set[asyncio.Task[object]] = set()
     failures = []
     args = [
         sys.executable,
@@ -64,6 +64,10 @@ async def companion(folder: Path, game: Path):
 
     async def serve(reader, writer):
         job = asyncio.current_task()
+        if job is None:
+            writer.close()
+            failures.append("The CLI connection did not run in a task.")
+            return
         if len(jobs) >= 3:
             failures.append("Too many CLI clients.")
             writer.close()

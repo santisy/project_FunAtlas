@@ -52,6 +52,7 @@ def assignment(folder=WORK):
 
 def views(engine: Search, q: Query, withdrawn: str | None = None):
     result = {}
+    keys: tuple[str, ...]
     for name in FACTS if withdrawn else DESIGN:
         if name == "unaided":
             keys = ()

@@ -55,7 +55,7 @@ def draw(search):
     used.update([2666510, 2693930, 1135810, 1622400])
     exclude = {r["key"] for r in read(HERE / "audit.json")["ratings"]}
     p = search.k.pack
-    rows = defaultdict(list)
+    rows: dict[str, list[dict[str, object]]] = defaultdict(list)
     for k in sorted(search.public - exclude, key=lambda k: digest(["player19", k])):
         n, app = p.notes[k], p.apps[k]
         exp, g = n.experience, p.genres[app]
