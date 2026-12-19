@@ -1,6 +1,6 @@
 // Read every study slot from the public HTML, including grades and missing replies.
 "use strict";
-const { chromium } = require("playwright");
+const { chromium } = require("../../eval/v02/node_modules/playwright");
 const assert = require("node:assert/strict");
 const { pathToFileURL } = require("node:url");
 (async () => {

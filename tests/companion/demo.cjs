@@ -1,7 +1,7 @@
 // The distribution page adds a practice visit, tabs and a ballot. Exercise the
 // visible controls instead of calling the game or the study's internal functions.
 "use strict";
-const { chromium } = require("playwright");
+const { chromium } = require("../../eval/v02/node_modules/playwright");
 const assert = require("node:assert/strict");
 const fs = require("node:fs/promises");
 const { createHash } = require("node:crypto");

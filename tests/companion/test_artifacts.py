@@ -100,3 +100,15 @@ def test_report_cli_refuses_ambiguous_targets_and_never_overwrites(tmp_path, mon
             playtest.main()
         assert err.value.code == 2
     assert not list(tmp_path.iterdir())
+
+
+def test_recorded_exchange_rejects_unbound_receipts():
+    from research.companion.example import recorded
+
+    receipts = read(HERE / "example-receipts.json")
+    original = read(HERE / "example.json")
+    assert recorded(receipts) == original
+    key = original["first"]["writer"]["usage"]["request"]
+    receipts[key]["input_sha256"] = "f" * 64
+    with pytest.raises(ValueError, match="Invalid receipt"):
+        recorded(receipts)
