@@ -1,0 +1,12 @@
+# Diagnose the failure to find an unnamed precedent
+
+This is development work after opening the [first results](examples-results.json). Both graders marked 36 memory examples direct. No retrieved statement passed both graders. Many statements are brief. The unaided model could tailor the wording of its example. A reported incident can be informative and still fail to describe both a move and its consequence. The two graded objects are different. Preserve that outcome.
+
+The terms experiment asked for two to eight words and rejected 63 responses with nine to fifteen words. The application takes an English query of up to 1,200 characters. Pass the original outputs to the actual search path without cutting, regenerating, correcting or adding words. Preserve all 120 assignments including the five missing questions. Recompute both term lists, then compare two more variants on exactly these questions.
+
+- Run the optional E5 companion on the same action terms within the assigned genre.
+- Search the entire collection using three possible descriptions. Use the original question and terms for lexical retrieval, then use those two and the earlier memory statement, if present, as semantic queries. Fuse their top 80 ranks using the existing reciprocal rank function. Keep eight different screened documents in each result. The predicted statement is a search hint. Only a retrieved source can become a reference. This condition has a larger search space and more information. It cannot isolate the effect of a single component.
+
+Keep the first note and one reader choice per list. Apply the original two grading prompts. Reuse an old call only when the brief identity, list or candidate identity, stage and complete request digest all match. Record new calls, both outcomes and both votes. Keep abstentions as misses. No new success claim, threshold or retrospective replacement of the initial result. No new data. Report the cost separately.
+
+The source check follows the distinction between the existence of a reference and its support for a specific claim in [Bergau, Lange and Sifa](https://arxiv.org/abs/2612.14537). [ProvenanceGuard](https://arxiv.org/abs/2606.18037) motivates binding an attribution to one tool return. [Choi et al.](https://arxiv.org/abs/2608.11238) distinguish coverage of a question from support for the answer. We adopt those distinctions. The text-fit votes here establish none of the underlying games' mechanics.
