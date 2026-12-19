@@ -1,0 +1,69 @@
+{
+  "model": "deepseek-flash",
+  "units_per_cny": 100000000,
+  "groups": {
+    "brief_authors": {
+      "completed": 24,
+      "prompt": 3732,
+      "cached": 0,
+      "generated": 8265,
+      "peak_units": 7358400
+    },
+    "study": {
+      "completed": 1510,
+      "prompt": 780031,
+      "cached": 205025,
+      "generated": 96549,
+      "peak_units": 193060500
+    },
+    "players": {
+      "completed": 1042,
+      "prompt": 221801,
+      "cached": 20987,
+      "generated": 12930,
+      "peak_units": 50590748
+    },
+    "examples": {
+      "completed": 1433,
+      "prompt": 433923,
+      "cached": 7296,
+      "generated": 21965,
+      "peak_units": 102926584
+    },
+    "recheck": {
+      "completed": 947,
+      "prompt": 340817,
+      "cached": 8320,
+      "generated": 5306,
+      "peak_units": 70777480
+    },
+    "comparison": {
+      "completed": 830,
+      "prompt": 349733,
+      "cached": 30336,
+      "generated": 54272,
+      "peak_units": 107418344
+    },
+    "examples_and_stdio": {
+      "completed": 3,
+      "prompt": 1639,
+      "cached": 0,
+      "generated": 670,
+      "peak_units": 863800
+    }
+  },
+  "completed": {
+    "completed": 5789,
+    "prompt": 2131676,
+    "cached": 271964,
+    "generated": 199957,
+    "peak_units": 532995856
+  },
+  "unresolved_slots": 5,
+  "open_reservations": [
+    930600,
+    960800
+  ],
+  "including_reservations_cny": 5.34887256,
+  "scope": "Receipt estimate at the repository's peak rates. Excludes Codex usage, third-party services and historical collection."
+}
