@@ -12,6 +12,7 @@ from pydantic import Field
 from funatlas.studio import revisions
 from funatlas.studio.revision_types import ReviewState
 from funatlas.studio.sources import Digest, Key, Record
+from funatlas.studio.statement_search import expression
 
 from . import advice
 from .journal import Decision, Journal
@@ -133,7 +134,13 @@ class Conversation:
         )
         terms = request.search_terms or request.question
         query = Query(text=terms, scope=scope, limit=request.limit)
-        hit = self.search.run(query, blocked=ctx.blocked, public=request.send_to_flash)
+        hit = self.search.run(
+            query,
+            blocked=ctx.blocked,
+            public=request.send_to_flash,
+            subject=request.question,
+            inherited=prior is not None and request.scope is None,
+        )
         # A short follow-up may have no words shared with any note. Carry the earlier
         # search forward only on a current turn and never across a new scope.
         carried = False
@@ -144,6 +151,8 @@ class Conversation:
             and hit.eligible
             and request.scope is None
             and not request.search_terms
+            and request.question.isascii()
+            and not expression([request.question])
             and hit.scope == prior.hit.scope
         ):
             old = Query(text=prior.query.text, scope=scope, limit=request.limit)

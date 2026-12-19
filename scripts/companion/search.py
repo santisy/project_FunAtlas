@@ -126,18 +126,25 @@ class Search:
             for a in items[:12]
         ]
 
-    def _scope(self, q: Query, auto: bool) -> tuple[Scope, str | None]:
+    def _scope(
+        self, q: Query, auto: bool, subject: str | None, inherited: bool
+    ) -> tuple[Scope, str | None]:
         s, p = q.scope, self.k.pack
         if s.topic and s.topic not in p.topics:
             raise ValueError("Unknown topic. Request the list of design questions.")
         if s.tradeoff and s.tradeoff not in self.k.questions:
             raise ValueError("Unknown tradeoff. Request the list of design questions.")
         if auto:
-            ids = {int(v) for v in APP.findall(q.text)}
-            if s.app:
+            # Search terms may omit the named game. An explicit ID pins the search.
+            # Resolve each field separately so an accidental join cannot create a title.
+            fields = [subject, q.text] if subject and subject != q.text else [q.text]
+            ids = {int(v) for text in fields for v in APP.findall(text)}
+            if s.app and not inherited:
                 ids.add(s.app)
             if not ids:
-                ids.update(p.names.match(q.text))
+                ids.update(p.names.match(fields[0]))
+                if not ids and len(fields) > 1:
+                    ids.update(p.names.match(q.text))
             if len(ids) > 1:
                 return s, "Multiple games match. Choose an app ID for each search."
             if ids:
@@ -199,9 +206,11 @@ class Search:
         public: bool = False,
         plain: bool = False,
         auto: bool = True,
+        subject: str | None = None,
+        inherited: bool = False,
     ) -> Selection:
         """Keep the strongest literal result. Check separate parts of a question and linked accounts."""
-        scope, issue = self._scope(q, auto)
+        scope, issue = self._scope(q, auto, subject, inherited)
         method = "bm25" if plain else "bm25+questions+links"
         if self.vectors is not None and not plain:
             method += "+e5"

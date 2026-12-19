@@ -209,3 +209,26 @@ def test_reverting_the_same_files_does_not_revive_a_turn_without_persistence(sea
                 observation="Changing this farm.",
             )
         )
+
+
+def test_search_terms_do_not_lose_the_subject_and_a_new_title_overrides_an_implicit_one(search):
+    s = Conversation(search)
+    first = s.consult(
+        Ask(
+            question="In Rusty's Retirement, what do players report?",
+            search_terms="automatic sowing",
+        )
+    )
+    assert first["scope"]["app"] == SCOPE.app and first["references"]
+    second = s.consult(
+        Ask(question="What about Dice & Fold?", search_terms="rolling dice", previous=first["turn"])
+    )
+    assert second["scope"]["app"] == 2693930 and second["references"]
+    assert all(r["app"] == 2693930 for r in second["references"])
+    bad = s.consult(
+        Ask(question="What about this?", search_terms="app id 2693930 dice", scope=SCOPE)
+    )
+    assert bad["clarification"] and not bad["references"]
+    unrelated = s.consult(Ask(question="Unmatchedxyz?", previous=first["turn"]))
+    assert not unrelated["carried_search"] and not unrelated["references"]
+    assert not s.consult(Ask(question="zzzyxünoresult", previous=first["turn"]))["carried_search"]
