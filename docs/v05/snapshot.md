@@ -37,7 +37,7 @@ for key, audit in snapshot.grades.items():
 
 ## Install a local index
 
-The [PostgreSQL setup](../../README.md#connect-a-local-agent) uses pgvector
+The [PostgreSQL setup](../../STUDIO.md#connect-a-local-agent) uses pgvector
 for the schema. Lexical installation does not download or run any model.
 Set the edition separately in each terminal or tool environment.
 
@@ -74,7 +74,7 @@ maker's client. It waits for an MCP handshake on standard input.
 FUNATLAS_EDITION=v05 uv run --offline --frozen funatlas-mcp
 ```
 
-For a client using [the repository configuration](../../.mcp.json), pass
+For a client using [the repository configuration](../../.mcp.studio.json), pass
 `FUNATLAS_EDITION=v05` to its child process. Start in the project root.
 The server version describes the design service. Check the data separately.
 

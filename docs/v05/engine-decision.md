@@ -19,7 +19,7 @@ Consider a maker asking when to offer a hint in a puzzle. [Four player accounts]
 
 ## Run the optional investigation server
 
-Use the [local PostgreSQL setup](../../README.md#connect-a-local-agent) and a full checkout. The first install downloads the pinned search encoder. If already cached, omit `--fetch`. Build the two files once at new paths. The announcement index is optional.
+Use the [local PostgreSQL setup](../../STUDIO.md#connect-a-local-agent) and a full checkout. The first install downloads the pinned search encoder. If already cached, omit `--fetch`. Build the two files once at new paths. The announcement index is optional.
 
 ```sh
 export FUNATLAS_EDITION=v05

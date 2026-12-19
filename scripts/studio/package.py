@@ -249,10 +249,10 @@ def selected():
         "tests/conftest.py",
         ".gitattributes",
         ".gitignore",
-        ".mcp.json",
+        ".mcp.studio.json",
         ".python-version",
         "compose.yaml",
-        "README.md",
+        "STUDIO.md",
         "brand/README.md",
         "brand/favicon.ico",
         "brand/favicon.svg",
@@ -650,6 +650,9 @@ def sources():
             for row in data.splitlines() if key.endswith(".jsonl") else (data,):
                 json.loads(row, object_hook=_reject_ballot)
         entries[key] = data
+    # The stand-alone Studio archive contains only the historical gateway.
+    entries[".mcp.json"] = entries[".mcp.studio.json"]
+    entries["README.md"] = entries["STUDIO.md"]
     return entries
 
 

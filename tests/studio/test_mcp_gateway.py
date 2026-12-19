@@ -23,12 +23,12 @@ MODULE = "funatlas.studio.gateway"
 type Installed = tuple[Settings, snapshot.Snapshot, dict[str, Any]]
 
 
-def test_public_launchers_route_through_the_gateway() -> None:
+def test_studio_launchers_route_through_the_gateway() -> None:
     root = Path(__file__).resolve().parents[2]
     scripts = tomllib.loads((root / "pyproject.toml").read_text())["project"]["scripts"]
     assert scripts["funatlas-mcp"] == f"{MODULE}:main"
     assert scripts["funatlas-mcp-pilot"] == "funatlas.studio.mcp:main"
-    config = json.loads((root / ".mcp.json").read_bytes())
+    config = json.loads((root / ".mcp.studio.json").read_bytes())
     assert config["mcpServers"]["funatlas"] == {
         "command": "uv",
         "args": ["run", "--offline", "--frozen", "python", "-m", MODULE],

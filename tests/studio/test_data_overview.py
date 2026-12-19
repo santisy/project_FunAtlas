@@ -17,7 +17,7 @@ def data():
 
 
 def test_public_overview_is_current_and_reproducible(data):
-    home = Path("README.md").read_text()
+    home = Path("STUDIO.md").read_text()
     assert overview.readme(home, data) == home
     assert (overview.ROOT / "overview.md").read_text() == overview.render(data)
     chart = (overview.ROOT / "review-coverage.svg").read_text()
@@ -41,7 +41,7 @@ def test_public_overview_is_current_and_reproducible(data):
 
 
 def test_readme_posters_have_a_common_dataset_and_distinct_units(data):
-    home = Path("README.md").read_text()
+    home = Path("STUDIO.md").read_text()
     values = json.loads((overview.ROOT / "poster-data.json").read_bytes())
     assert values == overview.poster_data(data)
     assert values["archive"] >= values["queue"] >= values["players"]["total"]
@@ -93,8 +93,8 @@ def test_processing_chart_matches_the_release_and_archive(data):
         flow["reread"] - flow["scope"],
     ):
         assert any(f"{n:,}" in label for label in labels)
-    assert "docs/v05/review-pipeline.svg" in Path("README.md").read_text()
-    assert "docs/v05/publication.svg" in Path("README.md").read_text()
+    assert "docs/v05/review-pipeline.svg" in Path("STUDIO.md").read_text()
+    assert "docs/v05/publication.svg" in Path("STUDIO.md").read_text()
 
 
 def test_collection_keeps_the_archive_and_published_input_distinct():

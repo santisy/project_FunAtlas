@@ -19,7 +19,7 @@ startup_timeout_sec = 45
 tool_timeout_sec = 30
 ```
 
-A client on a different machine can run that same command through an existing authorized SSH alias with `ssh -T`, a fixed remote working directory and no shell banners on stdout. Keep the database on the server. No public MCP endpoint, tunnel or firewall change is required. Verify host identity through the normal SSH process. A local workspace client supporting the `mcpServers` JSON convention can also use the checked-in `.mcp.json` with its working directory set to the checkout. Client formats differ. See the [Codex MCP guide](https://learn.chatgpt.com/docs/extend/mcp?surface=cli) and [app-server protocol](https://learn.chatgpt.com/docs/app-server).
+A client on a different machine can run that same command through an existing authorized SSH alias with `ssh -T`, a fixed remote working directory and no shell banners on stdout. Keep the database on the server. No public MCP endpoint, tunnel or firewall change is required. Verify host identity through the normal SSH process. A local workspace client supporting the `mcpServers` JSON convention can also use the checked-in `.mcp.studio.json` with its working directory set to the checkout. Client formats differ. See the [Codex MCP guide](https://learn.chatgpt.com/docs/extend/mcp?surface=cli) and [app-server protocol](https://learn.chatgpt.com/docs/app-server).
 
 This configuration is for ordinary use. A fresh chat in a personal profile can still have different skills, environment and project context. Use the separate isolation protocol for research. No tool needs an API key. The MCP service itself performs no hosted inference. A client may forward tool calls and answers to its own model. Keep private data out of examples.
 

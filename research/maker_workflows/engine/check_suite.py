@@ -51,6 +51,9 @@ def overlay(path):
     """Include the engine changes while keeping other research at the selected commit."""
     sources = [
         Path("README.md"),
+        Path("STUDIO.md"),
+        Path(".mcp.studio.json"),
+        Path("tests/studio/test_data_overview.py"),
         Path("docs/v05/snapshot.md"),
         Path("docs/v05/engine-selection.md"),
         Path("research/data_recovery/overview.py"),

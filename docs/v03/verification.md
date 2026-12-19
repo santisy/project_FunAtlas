@@ -47,7 +47,7 @@ A standalone game directory holds `index.html`, `assets`, `paths.json` and `veri
 
 The JSONL files use SHA-256 over canonical JSON for messages and tool responses. The content digests for files are SHA-256 over their original bytes. The submitted input digest and the CLI-reported input digest describe different serializations. Compare each field across the two authors. The server event includes the tool name, request arguments, success status and result digest. A successful receipt can be checked again without invoking a generative model.
 
-For a direct replay install the [local vector edition](../../README.md#connect-a-local-agent) with PostgreSQL, pgvector and the pinned E5 retrieval encoder. Use the recorded CLI version, a matching Python 3.13 system interpreter, Linux Bubblewrap and socat. Replay uses a clean CLI without a user login. It calls the MCP server directly, sends zero model turns and uses the same frozen research index.
+For a direct replay install the [local vector edition](../../STUDIO.md#connect-a-local-agent) with PostgreSQL, pgvector and the pinned E5 retrieval encoder. Use the recorded CLI version, a matching Python 3.13 system interpreter, Linux Bubblewrap and socat. Replay uses a clean CLI without a user login. It calls the MCP server directly, sends zero model turns and uses the same frozen research index.
 
 ```sh
 uv run --offline --frozen python -m scripts.studio.arena_evidence --pair eval/v03/pilot --out .cache/proof/pilot-replay.json

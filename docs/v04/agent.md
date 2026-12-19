@@ -22,7 +22,7 @@ If a designer asks *when* an interaction caused trouble, try the following `brow
 
 The equivalent CLI option is `--player-detail condition_and_response`. Set it to `condition` or `response` for one field. To compare scope by genre, inspect `accounts_with_condition_and_response` and `games_with_condition_and_response` in `stats --by-genre`.
 
-Start with the [installation instructions](../../README.md#connect-a-local-agent) and the expanded index. Check each component separately.
+Start with the [installation instructions](../../STUDIO.md#connect-a-local-agent) and the expanded index. Check each component separately.
 
 | Command | What it verifies | Provider requests |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ Read both `contrast.prediction` and `contrast.rival_prediction` before accepting
 
 ## Use your own MCP host
 
-Launch `uv run --offline --frozen funatlas-mcp` from the checkout. The [configuration file](../../.mcp.json) contains the equivalent command for clients that accept it. For a host that starts processes elsewhere, use an absolute path to the installed `funatlas-mcp` executable and set `FUNATLAS_CACHE` to the absolute encoder cache directory. Let the trusted launcher supply any necessary database credentials and model key. Never expose those credentials through game code or an untrusted build.
+Launch `uv run --offline --frozen funatlas-mcp` from the checkout. The [configuration file](../../.mcp.studio.json) contains the equivalent command for clients that accept it. For a host that starts processes elsewhere, use an absolute path to the installed `funatlas-mcp` executable and set `FUNATLAS_CACHE` to the absolute encoder cache directory. Let the trusted launcher supply any necessary database credentials and model key. Never expose those credentials through game code or an untrusted build.
 
 Use one stdio session for a conversation. Set `new_project` on a new brief. The [dialogue guide](engine.md) explains filters, retrieved records, competing explanations, missing evidence and which facts can carry across turns. Use `inspect_evidence` with the returned edition and at most eight keys. A key copied from another edition can point to a missing or superseded record.
 

@@ -566,7 +566,7 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     data = overview()
-    home = Path("README.md")
+    home = Path("STUDIO.md")
     for path, result in [
         (ROOT / "poster-data.json", json.dumps(poster_data(data), indent=2) + "\n"),
         (pipeline_figure.CHART, pipeline_figure.svg(pipeline_figure.measures())),

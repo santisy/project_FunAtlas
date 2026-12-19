@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "funatlas": {
+      "command": "uv",
+      "args": ["run", "--offline", "--frozen", "python", "-m", "funatlas.studio.gateway"]
+    }
+  }
+}

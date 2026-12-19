@@ -77,7 +77,7 @@ unzip -q FunAtlas-v0.4-source.zip
 ```
 
 - **Offline reproduction.** After dependency installation, `make test` checks the local data, archived calls, decisions, replay records and tests that need neither a database nor the encoder. The [data guide](data.md) states which checks require private captures.
-- **Integration.** Follow the [installation guide](../../README.md#connect-a-local-agent) and run `make verify` with PostgreSQL, pgvector, the cached encoder and a database account allowed to create disposable schemas. The [browser protocol](trials.md#reproduce-the-checks) covers separate Chromium and WebKit runs.
+- **Integration.** Follow the [installation guide](../../STUDIO.md#connect-a-local-agent) and run `make verify` with PostgreSQL, pgvector, the cached encoder and a database account allowed to create disposable schemas. The [browser protocol](trials.md#reproduce-the-checks) covers separate Chromium and WebKit runs.
 - **Fresh generation.** Hosted answers and agent-created games can vary across runs. The [usage meter](costs.md) reports estimates. A valid replay of a saved answer establishes which request produced it, subject to the integrity of the archive. Human assessment and external replication remain open.
 
 ## Data handling and publication

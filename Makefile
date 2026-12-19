@@ -1,9 +1,23 @@
 UV = uv run --frozen
 .DEFAULT_GOAL := help
 include scripts/studio/tasks.mk
+ifneq ($(wildcard scripts/companion/tasks.mk),)
+include scripts/companion/tasks.mk
+else
+mcp: studio-mcp
+endif
 
 .PHONY: help db setup mcp check test verify benchmark offline example doctor
 help:
+ifneq ($(wildcard scripts/companion/tasks.mk),)
+	@echo "make try             Ask a game design question through a local MCP client"
+	@echo "make demo            Play Honey Hop and compare the two makers on port 8867"
+	@echo "make mcp             Start the reference server on stdio after uv sync --frozen"
+	@echo "make reference-data  Export JSON Lines, relationships and source checksums"
+	@echo "make experiments     Read 480 assigned questions and their results offline"
+	@echo "make companion-test  Run the local reference and conversation tests"
+	@echo "make studio-mcp      Start the earlier PostgreSQL gateway"
+endif
 	@echo "make offline         Build the one-round demo without a database or model key"
 	@echo "make evidence-desk   Build the v0.5 offline explorer and agent brief editor"
 	@echo "make studio-explorer Build the offline data explorer and verify the audit"
@@ -24,7 +38,6 @@ doctor:
 	$(UV) funatlas-studio doctor
 example:
 	$(UV) python -m scripts.studio.agent_example
-mcp: studio-mcp
 check: studio-check
 test: studio-unit
 verify: studio-verify

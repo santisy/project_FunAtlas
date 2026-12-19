@@ -47,7 +47,7 @@ uv run --frozen python -m scripts.studio.diner_check --engine webkit --out dist/
 
 ## Connect a clean agent
 
-Start the standard MCP process from the installed source directory. Use `uv run --offline --frozen funatlas-mcp` over stdio or use the bundled `.mcp.json` in clients which support it. A new server process begins a fresh conversation. An existing process accepts `new_project=true` for a fresh design. Keep the client environment separate from the evidence store and comparison outputs if using this for a controlled study.
+Start the standard MCP process from the installed source directory. Use `uv run --offline --frozen funatlas-mcp` over stdio or use the bundled `.mcp.studio.json` in clients which support it. A new server process begins a fresh conversation. An existing process accepts `new_project=true` for a fresh design. Keep the client environment separate from the evidence store and comparison outputs if using this for a controlled study.
 
 | Tool | When to use it |
 | --- | --- |
