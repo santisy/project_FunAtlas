@@ -6,10 +6,16 @@ from hashlib import sha256
 from pathlib import Path
 
 from funatlas.studio.revisions import code
+from research.decision_evidence.formatting.privacy import hold
 from research.decision_evidence.lab.library import Released
+from research.decision_evidence.transfer.corpus import admissible
 
 REVIEW = Path(__file__).with_name("reviewed.tsv")
 PIN = "daa44ac41f2bac5e65bd6d5e1e8f88a97cb37bc14612c57a65d9b803b116911b"
+
+
+def outside_ok(title: str, text: str) -> bool:
+    return admissible(text) and not hold(text) and admissible(title + " game") and not hold(title)
 
 
 def restored(book: Released) -> frozenset[str]:

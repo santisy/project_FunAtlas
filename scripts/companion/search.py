@@ -19,11 +19,10 @@ from funatlas.studio.genres import Genre
 from funatlas.studio.names import normalize
 from funatlas.studio.sources import Key, Record
 from funatlas.studio.statement_search import expression
-from research.decision_evidence.formatting.privacy import hold
-from research.decision_evidence.transfer.corpus import admissible
 from research.decision_evidence.transfer.search import fuse
 
 from .knowledge import Knowledge, Link, Role
+from .reviewed import outside_ok
 
 Text = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1200)]
 Detail = Literal["condition", "response", "condition_and_response"]
@@ -65,10 +64,6 @@ class Selection:
     issue: str | None = None
 
 
-def outside_ok(title: str, text: str) -> bool:
-    return admissible(text) and not hold(text) and admissible(title + " game") and not hold(title)
-
-
 class Search:
     def __init__(self, knowledge: Knowledge, vectors: VectorIndex | None = None):
         self.k = knowledge
@@ -92,6 +87,8 @@ class Search:
     @cached_property
     def public(self) -> frozenset[str]:
         """Only the original screened subset. Exclude operator material even if it looks safe."""
+        if self.k.hosted is not None:
+            return self.k.hosted.intersection(self.keys)
         p = self.k.pack
         return frozenset(
             key
@@ -356,6 +353,8 @@ class Search:
         rows = []
         for i, k in enumerate(keys, 1):
             row = self.card(k)
+            if row["admission"] != "snapshot" or not outside_ok(row["game"], row["statement"]):
+                raise ValueError("The selected record is no longer eligible for hosted use.")
             rows.append(
                 dict(
                     id=f"R{i}",

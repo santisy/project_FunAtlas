@@ -17,11 +17,13 @@ from funatlas.studio.pack import Pack
 from funatlas.studio.reader import no_duplicates
 from funatlas.studio.revisions import code
 from funatlas.studio.sources import Digest, Key, Record
+from research.decision_evidence import context
 from research.decision_evidence.lab import linked
 from research.decision_evidence.lab.library import Released, Supplement
 from research.decision_evidence.transfer.corpus import admissible
 from research.decision_evidence.transfer.full import ROLES
 
+from . import screen
 from .reviewed import restored
 
 QUESTIONS = Path(__file__).with_name("tradeoffs.json")
@@ -78,9 +80,10 @@ def role(pack: Pack, key: str) -> Role:
     return ROLES[pack.sources[pack.notes[key].source].channel]
 
 
-def connections(book: Released, allowed: frozenset[str]) -> tuple[Link, ...]:
+def connections(
+    p: Pack, allowed: frozenset[str], pairs: tuple[linked.Pair, ...]
+) -> tuple[Link, ...]:
     """Retain only independent documents with known roles on the same title."""
-    p = book.pack
     output: list[Link] = []
     seen = set()
 
@@ -111,9 +114,7 @@ def connections(book: Released, allowed: frozenset[str]) -> tuple[Link, ...]:
             )
         )
 
-    for pair in linked.validate(
-        book, json.loads(linked.DATA.read_bytes(), object_pairs_hook=no_duplicates)
-    ):
+    for pair in pairs:
         add("rule_and_player", pair.rule, pair.player, pair.operation)
     for pair in p.views:
         add("different_reactions", pair.positive, pair.negative, pair.mechanic)
@@ -131,6 +132,7 @@ class Knowledge:
     links: tuple[Link, ...]
     highlights: dict[str, interactions.Hint]
     revision: str
+    hosted: frozenset[str] | None = None
 
     @cached_property
     def neighbors(self) -> dict[str, list[Link]]:
@@ -207,17 +209,33 @@ def assemble(book: Released, update: Path | None = None) -> Knowledge:
     if bundle.manifest.revision != base.revision:
         raise ValueError("The reference snapshot changed.")
     supplemental = restored(book)
-    edges = connections(book, book.allowed | supplemental)
+    pairs = linked.validate(
+        book, json.loads(linked.DATA.read_bytes(), object_pairs_hook=no_duplicates)
+    )
+    return _combine(bundle, book.allowed, supplemental, pairs, book.more, update)
+
+
+def _combine(
+    bundle: snapshot.Snapshot,
+    original: frozenset[str],
+    supplemental: frozenset[str],
+    pairs: tuple[linked.Pair, ...],
+    more: dict,
+    update: Path | None,
+    hosted: frozenset[str] | None = None,
+) -> Knowledge:
+    base = bundle.pack
+    edges = connections(base, original | supplemental, pairs)
     questions = themes(base)
     highlights = interactions.load(base)
     pack = updates.load(base, update).pack if update else base
-    allowed = (book.allowed | supplemental).union(
+    allowed = (original | supplemental).union(
         k for k in pack.notes.keys() - base.notes.keys() if admissible(pack.notes[k].statement)
     )
     rows = {}
     for key in sorted(allowed):
         note = pack.notes[key]
-        extra = book.more.get(key)
+        extra = more.get(key)
         tags = tuple(q for q, t in questions.items() if set(t.topics).intersection(note.topics))
         if note.digest != pack.sources[note.source].sha256:
             raise ValueError("The note changed its source.")
@@ -258,9 +276,29 @@ def assemble(book: Released, update: Path | None = None) -> Knowledge:
             [v.receipt for v in rows.values()],
         ]
     )
-    return Knowledge(bundle, pack, questions, rows, edges, highlights, revision)
+    return Knowledge(bundle, pack, questions, rows, edges, highlights, revision, hosted)
+
+
+def rebuild(update: Path | None = None) -> Knowledge:
+    with closing(Released()) as book:
+        return assemble(book, update)
 
 
 def load(update: Path | None = None) -> Knowledge:
-    with closing(Released()) as book:
-        return assemble(book, update)
+    """The pinned release can reuse its decisions. New branches get the full pipeline."""
+    if update is not None:
+        return rebuild(update)
+    bundle = snapshot.load()
+    data = screen.read(bundle.pack)
+    visible = bundle.pack.notes.keys() - set(data["withheld"])
+    supplemental = frozenset(data["reviewed"])
+    original = frozenset(visible - supplemental)
+    hosted = original.difference(data["additional_local"])
+    packet = json.loads(linked.DATA.read_bytes(), object_pairs_hook=no_duplicates)
+    pairs = tuple(linked.Pair(**r) for r in packet["links"])
+    knowledge = _combine(
+        bundle, original, supplemental, pairs, context.load(bundle.pack), None, hosted
+    )
+    if knowledge.revision != data["edition"]:
+        raise ValueError("The reference edition no longer matches the checked decisions.")
+    return knowledge

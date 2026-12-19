@@ -1,0 +1,183 @@
+{
+  "unit": "milliseconds",
+  "median": {
+    "recheck": {
+      "imports": 1724.76,
+      "load": 7271.01,
+      "search": 73.0,
+      "first": 9068.78,
+      "screen": 4806.18,
+      "warm": 28.41
+    },
+    "pinned": {
+      "imports": 1726.1,
+      "load": 3613.93,
+      "search": 75.29,
+      "first": 5411.84,
+      "screen": 4.35,
+      "warm": 28.06
+    }
+  },
+  "rows": [
+    {
+      "path": "recheck",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1776.04,
+      "load": 7540.28,
+      "search": 72.92,
+      "first": 9389.24,
+      "screen": 4807.49,
+      "warm": 28.62
+    },
+    {
+      "path": "pinned",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1758.43,
+      "load": 3672.64,
+      "search": 72.47,
+      "first": 5503.54,
+      "screen": 4.53,
+      "warm": 26.97
+    },
+    {
+      "path": "pinned",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1821.78,
+      "load": 3814.77,
+      "search": 82.29,
+      "first": 5718.84,
+      "screen": 4.35,
+      "warm": 28.06
+    },
+    {
+      "path": "recheck",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1750.8,
+      "load": 7701.6,
+      "search": 86.99,
+      "first": 9539.39,
+      "screen": 4854.76,
+      "warm": 29.23
+    },
+    {
+      "path": "recheck",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1724.76,
+      "load": 7271.01,
+      "search": 73.0,
+      "first": 9068.78,
+      "screen": 4806.18,
+      "warm": 28.41
+    },
+    {
+      "path": "pinned",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1719.94,
+      "load": 3613.93,
+      "search": 77.97,
+      "first": 5411.84,
+      "screen": 4.23,
+      "warm": 28.3
+    },
+    {
+      "path": "pinned",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1726.1,
+      "load": 3549.66,
+      "search": 75.29,
+      "first": 5351.05,
+      "screen": 4.43,
+      "warm": 29.19
+    },
+    {
+      "path": "recheck",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1673.23,
+      "load": 7223.6,
+      "search": 72.73,
+      "first": 8969.57,
+      "screen": 4751.68,
+      "warm": 28.32
+    },
+    {
+      "path": "recheck",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1673.6,
+      "load": 7204.94,
+      "search": 77.8,
+      "first": 8956.34,
+      "screen": 4763.3,
+      "warm": 26.83
+    },
+    {
+      "path": "pinned",
+      "keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r1a1c8d5a967041-79137dc265",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "g1629520-r94ca4885eb4b82-5f193cf86f"
+      ],
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "imports": 1687.27,
+      "load": 3546.23,
+      "search": 72.2,
+      "first": 5305.7,
+      "screen": 4.25,
+      "warm": 28.0
+    }
+  ]
+}
