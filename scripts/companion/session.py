@@ -14,7 +14,7 @@ from funatlas.studio.revision_types import ReviewState
 from funatlas.studio.sources import Digest, Key, Record
 from funatlas.studio.statement_search import expression
 
-from . import advice
+from . import advice, precedent
 from .journal import Decision, Journal
 from .report import compact
 from .search import Query, Scope, Search, Selection, Text
@@ -27,6 +27,7 @@ class Ask(Record):
     previous: Digest | None = None
     limit: int = Field(default=4, ge=1, le=8, strict=True)
     send_to_flash: bool = Field(default=False, strict=True)
+    purpose: precedent.Purpose = "change"
 
 
 class Challenge(Record):
@@ -171,7 +172,8 @@ class Conversation:
         writing = None
         if request.send_to_flash and self.writer:
             if hit.keys:
-                writing = advice.consult(self.writer, self.search, request.question, hit.keys)
+                draft = precedent.consult if request.purpose == "precedent" else advice.consult
+                writing = draft(self.writer, self.search, request.question, hit.keys)
             else:
                 writing = {"status": "no request sent", "reason": hit.issue}
         proposals = self.journal.history(limit=3)["maker_proposals"] if self.journal else []
@@ -187,6 +189,7 @@ class Conversation:
             "turn": ident,
             "edition": self.search.k.revision,
             "question": request.question,
+            "purpose": request.purpose,
             "previous": request.previous,
             "earlier_context_changed": changed,
             "carried_search": carried,
@@ -201,7 +204,9 @@ class Conversation:
             "writer": writing,
             "search_ms": elapsed,
             "next_step": (
-                "Use these as possible analogies. Keep the fixed rules. Check each limit, give a competing explanation and name the observation that would change your recommendation."
+                precedent.GUIDE
+                if hit.keys and request.purpose == "precedent"
+                else "Use these as possible analogies. Keep the fixed rules. Check each limit, give a competing explanation and name the observation that would change your recommendation."
                 if hit.keys
                 else "Ask for a player action, trigger or constraint. A missing match cannot establish that a mechanic fails."
             ),
@@ -223,6 +228,7 @@ class Conversation:
                 scope=turn.hit.scope,
                 limit=turn.request.limit,
                 previous=item.turn,
+                purpose=turn.request.purpose,
             )
         )
         return {

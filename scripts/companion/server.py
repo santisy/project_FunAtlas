@@ -31,6 +31,7 @@ from .browser import Grant
 from .chapters import chapter
 from .journal import Brief, Decision, Journal
 from .knowledge import load
+from .precedent import Purpose
 from .report import Playtester
 from .routes import Goal
 from .search import Scope, Search, Text
@@ -195,8 +196,9 @@ def server(runtime: Runtime) -> MCPServer:
         previous: Digest | None = None,
         limit: Annotated[int, Field(ge=1, le=8, strict=True)] = 4,
         send_to_flash: StrictBool = False,
+        purpose: Purpose = "change",
     ) -> dict[str, object]:
-        """Ask about a design change. Returns references for your reasoning. Use search_terms for the player action when a brief is broad. Pass previous to follow up in the same scope, or scope={} to reset the filters. Only with operator permission and send_to_flash=true, a paid external draft uses this question and screened statements. Use a public question with no private details. Earlier turns, project notes and playtests stay out of that request."""
+        """Ask about a design change. Set purpose to precedent to study a shared decision, a difference and a test. Otherwise the goal is a proposed change. Returns references for your reasoning. Use search_terms for the player action when a brief is broad. Pass previous to follow up in the same scope, or scope={} to reset the filters. Only with operator permission and send_to_flash=true, a paid external draft uses this question and screened statements. Use a public question with no private details. Earlier turns, project notes and playtests stay out of that request."""
         return invoke(
             ctx,
             set(Ask.model_fields),
@@ -208,6 +210,7 @@ def server(runtime: Runtime) -> MCPServer:
                     previous=previous,
                     limit=limit,
                     send_to_flash=send_to_flash,
+                    purpose=purpose,
                 )
             ),
         )
