@@ -1,0 +1,499 @@
+{
+  "losses": 2566,
+  "budgets": {
+    "2": {
+      "coverage": {
+        "proven": 0,
+        "any_win": 7,
+        "routes": 5132,
+        "starts": 10264,
+        "first_buttons": 5132,
+        "all_openings": 0,
+        "unresolved": 2566
+      },
+      "last_chance": {
+        "proven": 252,
+        "any_win": 252,
+        "routes": 5132,
+        "starts": 10264,
+        "first_buttons": 2566,
+        "all_openings": 0,
+        "unresolved": 2314
+      }
+    },
+    "6": {
+      "coverage": {
+        "proven": 0,
+        "any_win": 505,
+        "routes": 15396,
+        "starts": 30792,
+        "first_buttons": 9686,
+        "all_openings": 2566,
+        "unresolved": 2566
+      },
+      "last_chance": {
+        "proven": 754,
+        "any_win": 754,
+        "routes": 13461,
+        "starts": 26922,
+        "first_buttons": 2566,
+        "all_openings": 0,
+        "unresolved": 1812
+      }
+    },
+    "17": {
+      "coverage": {
+        "proven": 40,
+        "any_win": 1559,
+        "routes": 43622,
+        "starts": 87244,
+        "first_buttons": 9686,
+        "all_openings": 2566,
+        "unresolved": 2526
+      },
+      "last_chance": {
+        "proven": 1171,
+        "any_win": 1171,
+        "routes": 30942,
+        "starts": 61884,
+        "first_buttons": 2566,
+        "all_openings": 0,
+        "unresolved": 1395
+      }
+    }
+  },
+  "games": {
+    "spoon": {
+      "losses": 994,
+      "outcomes": "bbde659a418b6557584cc91e7678b713f7aee51f096bc79b3f95c34e6c17fdcc",
+      "tests": {
+        "2": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 0,
+            "routes": 1988,
+            "starts": 3976,
+            "first_buttons": 1988,
+            "all_openings": 0,
+            "unresolved": 994,
+            "trace": "9096ffd5f556b64a1e05f97b90ed38bb5bd5c26b1db0387c702f8f82f03e76e9"
+          },
+          "last_chance": {
+            "proven": 14,
+            "any_win": 14,
+            "routes": 1988,
+            "starts": 3976,
+            "first_buttons": 994,
+            "all_openings": 0,
+            "unresolved": 980,
+            "trace": "6025f641067b1120863615964df234b45c1f10738cf55063af0f413367b40b50"
+          }
+        },
+        "6": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 0,
+            "routes": 5964,
+            "starts": 11928,
+            "first_buttons": 3976,
+            "all_openings": 994,
+            "unresolved": 994,
+            "trace": "2e2ffbc0e580ed5a486392329b201b58165a291864ef8b384ee316c59de84248"
+          },
+          "last_chance": {
+            "proven": 146,
+            "any_win": 146,
+            "routes": 5690,
+            "starts": 11380,
+            "first_buttons": 994,
+            "all_openings": 0,
+            "unresolved": 848,
+            "trace": "44e940e93d75152ee6ace0aee540b082f9c6354e60688f04c05afccd158ea07e"
+          }
+        },
+        "17": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 0,
+            "routes": 16898,
+            "starts": 33796,
+            "first_buttons": 3976,
+            "all_openings": 994,
+            "unresolved": 994,
+            "trace": "2e023ded46a90312c4fa5a2c27ceb444e21473bee56df86937fd2f88ae361e98"
+          },
+          "last_chance": {
+            "proven": 328,
+            "any_win": 328,
+            "routes": 13936,
+            "starts": 27872,
+            "first_buttons": 994,
+            "all_openings": 0,
+            "unresolved": 666,
+            "trace": "0db718080bf2e9f3c7e890e7b7015aebbc9a7ad17cff2bb72fd383216bd0e178"
+          }
+        }
+      }
+    },
+    "neighbors": {
+      "losses": 994,
+      "outcomes": "eca178e97fc3126295c63897133d8e6bbd031a1e720ebb465a710c1fa1d0460c",
+      "tests": {
+        "2": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 0,
+            "routes": 1988,
+            "starts": 3976,
+            "first_buttons": 1988,
+            "all_openings": 0,
+            "unresolved": 994,
+            "trace": "70fd895ca72742dbf95e4107b7892ae5c35d35e97a8ed7bc2d84eda82e002085"
+          },
+          "last_chance": {
+            "proven": 48,
+            "any_win": 48,
+            "routes": 1988,
+            "starts": 3976,
+            "first_buttons": 994,
+            "all_openings": 0,
+            "unresolved": 946,
+            "trace": "9d683265f719d68803ebec295e4817b09d581fb8d6e7cc57b07623aa528f8c5b"
+          }
+        },
+        "6": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 123,
+            "routes": 5964,
+            "starts": 11928,
+            "first_buttons": 3976,
+            "all_openings": 994,
+            "unresolved": 994,
+            "trace": "068c07d0dcf796ca07cc3405a6dce90245e235ab0a48a6a6626688ea6005ba1b"
+          },
+          "last_chance": {
+            "proven": 123,
+            "any_win": 123,
+            "routes": 5653,
+            "starts": 11306,
+            "first_buttons": 994,
+            "all_openings": 0,
+            "unresolved": 871,
+            "trace": "a87678f21133e37dab2f596433219d17c29811618ab7566d6e14db2b426c30b3"
+          }
+        },
+        "17": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 981,
+            "routes": 16898,
+            "starts": 33796,
+            "first_buttons": 3976,
+            "all_openings": 994,
+            "unresolved": 994,
+            "trace": "8e7bb7624e7add6443bc0b82d0d6ca80694a4ef2309a8f847d3cbcd3e2ba6bd6"
+          },
+          "last_chance": {
+            "proven": 268,
+            "any_win": 268,
+            "routes": 14520,
+            "starts": 29040,
+            "first_buttons": 994,
+            "all_openings": 0,
+            "unresolved": 726,
+            "trace": "11356a14726923698a6d13ffa5cd948962f5e80ddab20f0eb4629591921a6ec8"
+          }
+        }
+      }
+    },
+    "sky-5": {
+      "losses": 288,
+      "outcomes": "14292e6f2bac9ab07d3ff5ef25fc22f1bd92811e9171e37baed0f1d2c9ba26c3",
+      "tests": {
+        "2": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 0,
+            "routes": 576,
+            "starts": 1152,
+            "first_buttons": 576,
+            "all_openings": 0,
+            "unresolved": 288,
+            "trace": "05b34dbb762701cc660fc213900916102cf600286c0121dfd007a5c37da0c694"
+          },
+          "last_chance": {
+            "proven": 93,
+            "any_win": 93,
+            "routes": 576,
+            "starts": 1152,
+            "first_buttons": 288,
+            "all_openings": 0,
+            "unresolved": 195,
+            "trace": "5facd591ede997cb9790b858df1006eed9ca068a26a8b68229643b485b04cc46"
+          }
+        },
+        "6": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 226,
+            "routes": 1728,
+            "starts": 3456,
+            "first_buttons": 864,
+            "all_openings": 288,
+            "unresolved": 288,
+            "trace": "b7765e7de00f7509cec2e176cee58952606a761af58e630afa135d27c0fcc729"
+          },
+          "last_chance": {
+            "proven": 231,
+            "any_win": 231,
+            "routes": 1113,
+            "starts": 2226,
+            "first_buttons": 288,
+            "all_openings": 0,
+            "unresolved": 57,
+            "trace": "a273007e8667bdfb908bf4f2cda4c52971bbd4b07831a72511307cc0392d323e"
+          }
+        },
+        "17": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 288,
+            "routes": 4896,
+            "starts": 9792,
+            "first_buttons": 864,
+            "all_openings": 288,
+            "unresolved": 288,
+            "trace": "8503ed1e93d14f487cd7f8fb178a062247983fc7d33888055d379bea5183df2a"
+          },
+          "last_chance": {
+            "proven": 285,
+            "any_win": 285,
+            "routes": 1408,
+            "starts": 2816,
+            "first_buttons": 288,
+            "all_openings": 0,
+            "unresolved": 3,
+            "trace": "39b7267a154f570f0f1f72f518f39fd247bfb356dc04c3da9205dd6a4b69f1d3"
+          }
+        }
+      }
+    },
+    "sky-6": {
+      "losses": 250,
+      "outcomes": "139ef020eace9cf31c8804188168f4a6bc77b945c555b24b862edca0386e2211",
+      "tests": {
+        "2": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 0,
+            "routes": 500,
+            "starts": 1000,
+            "first_buttons": 500,
+            "all_openings": 0,
+            "unresolved": 250,
+            "trace": "6da9f9c455d3d2b47a675de0db58e2090927fe6a094d841adccdd8906633dba3"
+          },
+          "last_chance": {
+            "proven": 85,
+            "any_win": 85,
+            "routes": 500,
+            "starts": 1000,
+            "first_buttons": 250,
+            "all_openings": 0,
+            "unresolved": 165,
+            "trace": "8f72a0088b19c7cbf4d05d408da4c6ea008e019a704792bb19c44fc714afe2a0"
+          }
+        },
+        "6": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 118,
+            "routes": 1500,
+            "starts": 3000,
+            "first_buttons": 750,
+            "all_openings": 250,
+            "unresolved": 250,
+            "trace": "67139503c6d73d2de45603a19afb5ba610d340882f4877098d54e96066481648"
+          },
+          "last_chance": {
+            "proven": 216,
+            "any_win": 216,
+            "routes": 871,
+            "starts": 1742,
+            "first_buttons": 250,
+            "all_openings": 0,
+            "unresolved": 34,
+            "trace": "bcc288bb05b3064b3a48480646ea80860fb2625f6a80587edfbd40c234eba38e"
+          }
+        },
+        "17": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 250,
+            "routes": 4250,
+            "starts": 8500,
+            "first_buttons": 750,
+            "all_openings": 250,
+            "unresolved": 250,
+            "trace": "1c3d38e2f7c013d08165c3877e0b167608ea07728e50bb9ab4f6a8f693af12fb"
+          },
+          "last_chance": {
+            "proven": 250,
+            "any_win": 250,
+            "routes": 942,
+            "starts": 1884,
+            "first_buttons": 250,
+            "all_openings": 0,
+            "unresolved": 0,
+            "trace": "3add9238d8375a1182a0f3d93e47110d38d2d2d4f4c1c95033cd357a5b1b7df3"
+          }
+        }
+      }
+    },
+    "slot-1": {
+      "losses": 20,
+      "outcomes": "146bfe170308537abee838a40a83a862b6332ac5e78dbf0e9b46afe75a662571",
+      "tests": {
+        "2": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 0,
+            "routes": 40,
+            "starts": 80,
+            "first_buttons": 40,
+            "all_openings": 0,
+            "unresolved": 20,
+            "trace": "234abf19224bec33603bf996d22897f0e3a229183d0e5a2454b0916a6d537315"
+          },
+          "last_chance": {
+            "proven": 6,
+            "any_win": 6,
+            "routes": 40,
+            "starts": 80,
+            "first_buttons": 20,
+            "all_openings": 0,
+            "unresolved": 14,
+            "trace": "ceaf2f875104fcaf08f28f8220e84ac48749e0114c3dba319d6bd187338fce7b"
+          }
+        },
+        "6": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 18,
+            "routes": 120,
+            "starts": 240,
+            "first_buttons": 60,
+            "all_openings": 20,
+            "unresolved": 20,
+            "trace": "4c20215022b3f81dc8f590f5607ce6837909104780118c5288d4f292bc34cc26"
+          },
+          "last_chance": {
+            "proven": 19,
+            "any_win": 19,
+            "routes": 66,
+            "starts": 132,
+            "first_buttons": 20,
+            "all_openings": 0,
+            "unresolved": 1,
+            "trace": "31d8dab4c80212fa61225528f973cd25e60ec536a14f6a348462838f6f8cd287"
+          }
+        },
+        "17": {
+          "coverage": {
+            "proven": 20,
+            "any_win": 20,
+            "routes": 340,
+            "starts": 680,
+            "first_buttons": 60,
+            "all_openings": 20,
+            "unresolved": 0,
+            "trace": "aa7be3a15bbec0d28dbaf73b70b416640d2a32c79c324121a7209547286925ab"
+          },
+          "last_chance": {
+            "proven": 20,
+            "any_win": 20,
+            "routes": 67,
+            "starts": 134,
+            "first_buttons": 20,
+            "all_openings": 0,
+            "unresolved": 0,
+            "trace": "e707ef76406ede7a4f0dab88ae1e4d521db141ede45de33da4bb609e9bfb6633"
+          }
+        }
+      }
+    },
+    "slot-2": {
+      "losses": 20,
+      "outcomes": "d7537d065ff6b30a5721373d0ece79008b068991c83c16e612cc8a104fc271ff",
+      "tests": {
+        "2": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 7,
+            "routes": 40,
+            "starts": 80,
+            "first_buttons": 40,
+            "all_openings": 0,
+            "unresolved": 20,
+            "trace": "d67654dcefc8ad208fb07e3cd87a83f11241a18250e7416ce482f4184c9c3cdb"
+          },
+          "last_chance": {
+            "proven": 6,
+            "any_win": 6,
+            "routes": 40,
+            "starts": 80,
+            "first_buttons": 20,
+            "all_openings": 0,
+            "unresolved": 14,
+            "trace": "2dac7846a9ac0fa664cedc159b1c6cd8c117e49571089db90394dd7d189a6861"
+          }
+        },
+        "6": {
+          "coverage": {
+            "proven": 0,
+            "any_win": 20,
+            "routes": 120,
+            "starts": 240,
+            "first_buttons": 60,
+            "all_openings": 20,
+            "unresolved": 20,
+            "trace": "affd0c895dab29f84c69fa6d57a7b31f5147d8b3effcc86cd2523d40a5d2129d"
+          },
+          "last_chance": {
+            "proven": 19,
+            "any_win": 19,
+            "routes": 68,
+            "starts": 136,
+            "first_buttons": 20,
+            "all_openings": 0,
+            "unresolved": 1,
+            "trace": "102c60db8a29b823761d1968523b7c1ea0dce1b2936363312ee1e3e703b6537f"
+          }
+        },
+        "17": {
+          "coverage": {
+            "proven": 20,
+            "any_win": 20,
+            "routes": 340,
+            "starts": 680,
+            "first_buttons": 60,
+            "all_openings": 20,
+            "unresolved": 0,
+            "trace": "522aa21d7d1e225627f1e32204e120a462c8eee98c6233d287a4d264e928c0cc"
+          },
+          "last_chance": {
+            "proven": 20,
+            "any_win": 20,
+            "routes": 69,
+            "starts": 138,
+            "first_buttons": 20,
+            "all_openings": 0,
+            "unresolved": 0,
+            "trace": "45028c05ac922942f59e28703fd218a7ddea36a9a8a1805ff1782e63c2058d2b"
+          }
+        }
+      }
+    }
+  }
+}

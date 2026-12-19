@@ -185,5 +185,11 @@ def test_browser_mcp_build_binding_and_retest(tmp_path):
             assert final["requested_proposal"]["latest_followup"] == current["id"]
             assert final["maker_proposals"][0]["reflection"] == step
             assert final["invalidated"] == 1
+            result = await use(fresh, "playtest_game", goal="last_chance", start=["red"])
+            replay = result["observed"]
+            assert replay["first_loss"]["move"] == 1 and replay["recovery"]["winning_buttons"] == [
+                "Blue route"
+            ]
+            assert result["interpretation"]["topic"] == "recovery"
 
     asyncio.run(steps())

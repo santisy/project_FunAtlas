@@ -1,0 +1,492 @@
+[
+  {
+    "slot": "slot-1",
+    "goal": "coverage",
+    "report": {
+      "report": "1d9ac8503c931182fb33848fbf08a634a5b7297943edc9018d1fe975e5008000",
+      "runtime": "b343545579bd43a63528d4eb4d4912fca44d0da7d31777f9d5b11bfef14785ca",
+      "protocol": {
+        "settings": {
+          "seed": 733,
+          "width": 1366,
+          "height": 768,
+          "starts": 6,
+          "depth": 3
+        },
+        "chromium": "160.0.8195.19",
+        "driver": "41d82c47dbc045403a6da335655ae693201e09eaf156bf12dde7a1beccf736d1",
+        "protocol": "companion-clicks-1"
+      },
+      "status": "partial",
+      "positions": 16,
+      "verified_routes": 6,
+      "browser_starts": 12,
+      "won": 3,
+      "lost": 3,
+      "open_branches": 15,
+      "example_win": [
+        "poppy",
+        "bell",
+        "poppy"
+      ],
+      "first_loss": {
+        "status": "unresolved",
+        "actions": [
+          "poppy",
+          "poppy",
+          "poppy"
+        ]
+      },
+      "opening": [
+        {
+          "id": "poppy",
+          "label": "1 Poppy Take 2 drops",
+          "result": "win observed"
+        },
+        {
+          "id": "daisy",
+          "label": "2 Daisy Take 3 drops",
+          "result": "win observed"
+        },
+        {
+          "id": "bell",
+          "label": "3 Bluebell Take 4 drops",
+          "result": "win observed"
+        }
+      ],
+      "issue_counts": {},
+      "examples": [],
+      "next_untried": [
+        "daisy",
+        "bell"
+      ],
+      "trace": "29e677c30eb0e0ef427a77386b47e19ee14217919f98439c4ceaa73720a87a34",
+      "limit": "These are button sequences from a fixed seed under the declared action menu. Counts are not player win rates. They cannot measure fun or undisclosed actions.",
+      "routes": [
+        {
+          "actions": [
+            "poppy",
+            "poppy",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "684a4add4540ce121356006d2c18ee9db42fe2e13eae86ddab041056db236e9c"
+        },
+        {
+          "actions": [
+            "daisy",
+            "poppy",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "32f3cf7b9d405106840e2b81857e3e9b531b3fcc0c66b7989ce6e721dc798183"
+        },
+        {
+          "actions": [
+            "bell",
+            "poppy",
+            "poppy"
+          ],
+          "phase": "won",
+          "stopped": null,
+          "trace": "150f39cafe509840d3555590e04b391cb632e42846f6bc06141dc78384de96c3"
+        },
+        {
+          "actions": [
+            "poppy",
+            "daisy",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "0fe9b0995be7470187ff4fcb41b3550d7119a2f07225b0c715f4be45fb15e24e"
+        },
+        {
+          "actions": [
+            "poppy",
+            "bell",
+            "poppy"
+          ],
+          "phase": "won",
+          "stopped": null,
+          "trace": "345fb1f0711a2f8a6c5e40bac01ddcae2589c2925156558e515a81f76b8e5331"
+        },
+        {
+          "actions": [
+            "daisy",
+            "daisy",
+            "poppy"
+          ],
+          "phase": "won",
+          "stopped": null,
+          "trace": "39207ef6f6db2fbbc464a890fdcc5eaad63448bfe8ab375f564db0fdb2daad27"
+        }
+      ]
+    }
+  },
+  {
+    "slot": "slot-1",
+    "goal": "last_chance",
+    "report": {
+      "report": "ffe3920cf0cc2905c88db07eb56392887a02a34e7bdd9bcdb6992afa9e36792c",
+      "runtime": "b343545579bd43a63528d4eb4d4912fca44d0da7d31777f9d5b11bfef14785ca",
+      "protocol": {
+        "settings": {
+          "seed": 733,
+          "width": 1366,
+          "height": 768,
+          "starts": 6,
+          "depth": 3
+        },
+        "chromium": "160.0.8195.19",
+        "driver": "41d82c47dbc045403a6da335655ae693201e09eaf156bf12dde7a1beccf736d1",
+        "protocol": "companion-clicks-1"
+      },
+      "status": "partial",
+      "positions": 5,
+      "verified_routes": 2,
+      "browser_starts": 4,
+      "won": 1,
+      "lost": 1,
+      "open_branches": 5,
+      "example_win": [
+        "poppy",
+        "poppy",
+        "bell"
+      ],
+      "first_loss": {
+        "status": "last recoverable choice on this route",
+        "actions": [
+          "poppy",
+          "poppy",
+          "poppy"
+        ],
+        "move": 3,
+        "before": [
+          "poppy",
+          "poppy"
+        ],
+        "chosen": "poppy",
+        "closed_endings": 1,
+        "observed_alternatives": [
+          "bell"
+        ],
+        "winning_example": [
+          "poppy",
+          "poppy",
+          "bell"
+        ],
+        "same_remaining_ids": [
+          "bell"
+        ],
+        "limit": "A different choice can change later button meanings. Replay the whole winning example."
+      },
+      "opening": [
+        {
+          "id": "poppy",
+          "label": "1 Poppy Take 2 drops",
+          "result": "win observed"
+        },
+        {
+          "id": "daisy",
+          "label": "2 Daisy Take 3 drops",
+          "result": "untried"
+        },
+        {
+          "id": "bell",
+          "label": "3 Bluebell Take 4 drops",
+          "result": "untried"
+        }
+      ],
+      "issue_counts": {},
+      "examples": [],
+      "next_untried": null,
+      "trace": "0dd4b61688f18225721acdc2f14d8e70fe83182159cd1f45ac050372b4fb2f8a",
+      "limit": "These are button sequences from a fixed seed under the declared action menu. Counts are not player win rates. They cannot measure fun or undisclosed actions.",
+      "goal": "last_chance",
+      "recovery": {
+        "losing_buttons": [
+          "1 Poppy Take 2 drops",
+          "1 Poppy 1 drop now, then 0, 5 or 6",
+          "1 Poppy Take 0 drops"
+        ],
+        "winning_buttons": [
+          "1 Poppy Take 2 drops",
+          "1 Poppy 1 drop now, then 0, 5 or 6",
+          "3 Bluebell Take 6 drops"
+        ],
+        "move": 3,
+        "limit": "These labels were visible along the two tested paths. Changing one choice can change which actions become available."
+      },
+      "routes": [
+        {
+          "actions": [
+            "poppy",
+            "poppy",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "684a4add4540ce121356006d2c18ee9db42fe2e13eae86ddab041056db236e9c"
+        },
+        {
+          "actions": [
+            "poppy",
+            "poppy",
+            "bell"
+          ],
+          "phase": "won",
+          "stopped": null,
+          "trace": "f5d03f90fdd859592192d465a1cad20f313970ed75ef1386e4ee41e9b7c1576a"
+        }
+      ]
+    }
+  },
+  {
+    "slot": "slot-2",
+    "goal": "coverage",
+    "report": {
+      "report": "7672a346140d453fa167a0ea7494050c63f074d7009dd3dec0aa40dc5ddee25d",
+      "runtime": "29eadc5bf08d4ea9d2f54f9fa4ecb0c4a6d6cee294d1e40b6c559c4d17ea65f2",
+      "protocol": {
+        "settings": {
+          "seed": 733,
+          "width": 1366,
+          "height": 768,
+          "starts": 6,
+          "depth": 3
+        },
+        "chromium": "160.0.8195.19",
+        "driver": "41d82c47dbc045403a6da335655ae693201e09eaf156bf12dde7a1beccf736d1",
+        "protocol": "companion-clicks-1"
+      },
+      "status": "partial",
+      "positions": 16,
+      "verified_routes": 6,
+      "browser_starts": 12,
+      "won": 2,
+      "lost": 4,
+      "open_branches": 15,
+      "example_win": [
+        "daisy",
+        "poppy",
+        "poppy"
+      ],
+      "first_loss": {
+        "status": "unresolved",
+        "actions": [
+          "poppy",
+          "poppy",
+          "poppy"
+        ]
+      },
+      "opening": [
+        {
+          "id": "poppy",
+          "label": "1 Poppy 1 drop. Swap with Daisy.",
+          "result": "incomplete"
+        },
+        {
+          "id": "daisy",
+          "label": "2 Daisy 2 drops. Swap with Bluebell.",
+          "result": "win observed"
+        },
+        {
+          "id": "bell",
+          "label": "3 Bluebell 3 drops. Swap with Poppy.",
+          "result": "incomplete"
+        }
+      ],
+      "issue_counts": {},
+      "examples": [],
+      "next_untried": [
+        "daisy",
+        "bell"
+      ],
+      "trace": "eeec34d962a77439672695f3b86fb5c42b20113c91e0c0c9b1a303057526d5f0",
+      "limit": "These are button sequences from a fixed seed under the declared action menu. Counts are not player win rates. They cannot measure fun or undisclosed actions.",
+      "routes": [
+        {
+          "actions": [
+            "poppy",
+            "poppy",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "64d2989cb16544e34726db58d58faf84b97213c776d2847f147c2718aafbae8a"
+        },
+        {
+          "actions": [
+            "daisy",
+            "poppy",
+            "poppy"
+          ],
+          "phase": "won",
+          "stopped": null,
+          "trace": "7b12b669f76108d9283a7edcfe6fc26106ad813d8744881e8dcb0e57d40956f0"
+        },
+        {
+          "actions": [
+            "bell",
+            "poppy",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "849035edd970a9e116e6ad91d4dd43464e2db15ba76237f839dfafb4483ceef9"
+        },
+        {
+          "actions": [
+            "poppy",
+            "daisy",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "b52203febcd941348d4795653a7cea21dbb3f03c7d976e67ac19ddbd54ddbba6"
+        },
+        {
+          "actions": [
+            "poppy",
+            "bell",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "1d3fc351a7752f26b35aae62a44e9f3366bbead84a7b97c3177d5a13578fb090"
+        },
+        {
+          "actions": [
+            "daisy",
+            "daisy",
+            "poppy"
+          ],
+          "phase": "won",
+          "stopped": null,
+          "trace": "cac3463aaf9a0733ab6226aa518897821274e3cb5920e1536b832b9794b04a37"
+        }
+      ]
+    }
+  },
+  {
+    "slot": "slot-2",
+    "goal": "last_chance",
+    "report": {
+      "report": "e335a8dbc89bff9590100acfe32d9ab5b9bbd648ac5c6a372a1d24159d5924f8",
+      "runtime": "29eadc5bf08d4ea9d2f54f9fa4ecb0c4a6d6cee294d1e40b6c559c4d17ea65f2",
+      "protocol": {
+        "settings": {
+          "seed": 733,
+          "width": 1366,
+          "height": 768,
+          "starts": 6,
+          "depth": 3
+        },
+        "chromium": "160.0.8195.19",
+        "driver": "41d82c47dbc045403a6da335655ae693201e09eaf156bf12dde7a1beccf736d1",
+        "protocol": "companion-clicks-1"
+      },
+      "status": "partial",
+      "positions": 5,
+      "verified_routes": 2,
+      "browser_starts": 4,
+      "won": 1,
+      "lost": 1,
+      "open_branches": 5,
+      "example_win": [
+        "poppy",
+        "poppy",
+        "bell"
+      ],
+      "first_loss": {
+        "status": "last recoverable choice on this route",
+        "actions": [
+          "poppy",
+          "poppy",
+          "poppy"
+        ],
+        "move": 3,
+        "before": [
+          "poppy",
+          "poppy"
+        ],
+        "chosen": "poppy",
+        "closed_endings": 1,
+        "observed_alternatives": [
+          "bell"
+        ],
+        "winning_example": [
+          "poppy",
+          "poppy",
+          "bell"
+        ],
+        "same_remaining_ids": [
+          "bell"
+        ],
+        "limit": "A different choice can change later button meanings. Replay the whole winning example."
+      },
+      "opening": [
+        {
+          "id": "poppy",
+          "label": "1 Poppy 1 drop. Swap with Daisy.",
+          "result": "win observed"
+        },
+        {
+          "id": "daisy",
+          "label": "2 Daisy 2 drops. Swap with Bluebell.",
+          "result": "untried"
+        },
+        {
+          "id": "bell",
+          "label": "3 Bluebell 3 drops. Swap with Poppy.",
+          "result": "untried"
+        }
+      ],
+      "issue_counts": {},
+      "examples": [],
+      "next_untried": null,
+      "trace": "35a572cbcd7db70888068d3d72b23ee9f699e2725e637f7c4f8b008e3c60635b",
+      "limit": "These are button sequences from a fixed seed under the declared action menu. Counts are not player win rates. They cannot measure fun or undisclosed actions.",
+      "goal": "last_chance",
+      "recovery": {
+        "losing_buttons": [
+          "1 Poppy 1 drop. Swap with Daisy.",
+          "1 Poppy 2 drops. Swap with Daisy.",
+          "1 Poppy Take 1 drop."
+        ],
+        "winning_buttons": [
+          "1 Poppy 1 drop. Swap with Daisy.",
+          "1 Poppy 2 drops. Swap with Daisy.",
+          "3 Bluebell Take 3 drops."
+        ],
+        "move": 3,
+        "limit": "These labels were visible along the two tested paths. Changing one choice can change which actions become available."
+      },
+      "routes": [
+        {
+          "actions": [
+            "poppy",
+            "poppy",
+            "poppy"
+          ],
+          "phase": "lost",
+          "stopped": null,
+          "trace": "64d2989cb16544e34726db58d58faf84b97213c776d2847f147c2718aafbae8a"
+        },
+        {
+          "actions": [
+            "poppy",
+            "poppy",
+            "bell"
+          ],
+          "phase": "won",
+          "stopped": null,
+          "trace": "55fe7c6a4e26c45392617fa6f58edbc92913e0805050fea27b3be0e41e523a66"
+        }
+      ]
+    }
+  }
+]
