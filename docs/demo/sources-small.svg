@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="418" viewBox="0 0 392 418" role="img" aria-labelledby="title desc">
+<title id="title">Source documents and reference notes</title>
+<desc id="desc">Steam reviews contributed 16,355 notes from a pool of 545,678 documents. Steam announcements contributed 2,307 notes from a pool of 100,022 documents. Public discussions contributed 205 notes from a pool of 2,740 documents. Wikipedia contributed 462 notes from a pool of 266 documents.</desc>
+<rect x="1" y="1" width="390" height="416" rx="18" fill="#FFFAF2" stroke="#E9E0D5" stroke-width="2"/>
+<g font-family="Arial, Liberation Sans, sans-serif" font-variant-numeric="tabular-nums">
+<text x="20" y="36" font-size="20" font-weight="700" text-anchor="start" fill="#241F3B">Sources</text>
+<text x="372" y="36" font-size="20" font-weight="700" text-anchor="end" fill="#241F3B">Reference notes</text>
+<path d="M20 53H372" stroke="#DCD2CA"/>
+<g transform="translate(20 57)" fill="none" stroke="#7255CB" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M4 3h20v16H13l-6 5v-5H4z"/><path d="M8 8h12M8 13h7"/></g>
+<text x="62" y="78" font-size="17" font-weight="700" text-anchor="start" fill="#241F3B">Steam reviews</text>
+<text x="62" y="101" font-size="16" font-weight="400" text-anchor="start" fill="#574F69">545,678 documents</text>
+<rect x="62" y="117" width="310" height="10" rx="5" fill="#EDE6E1"/>
+<rect x="62" y="117" width="310.00" height="10" rx="5.00" fill="#7255CB"/>
+<text x="372" y="79" font-size="21" font-weight="700" text-anchor="end" fill="#241F3B">16,355</text>
+<path d="M20 142H372" stroke="#DCD2CA"/>
+<g transform="translate(20 146)" fill="none" stroke="#E26B43" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10h5l12-6v17L9 15H4zM9 10v5l3 8H8l-2-8M24 10q3 2 0 5"/></g>
+<text x="62" y="167" font-size="17" font-weight="700" text-anchor="start" fill="#241F3B">Steam announcements</text>
+<text x="62" y="190" font-size="16" font-weight="400" text-anchor="start" fill="#574F69">100,022 documents</text>
+<rect x="62" y="206" width="310" height="10" rx="5" fill="#EDE6E1"/>
+<rect x="62" y="206" width="43.73" height="10" rx="5.00" fill="#E26B43"/>
+<text x="372" y="168" font-size="21" font-weight="700" text-anchor="end" fill="#241F3B">2,307</text>
+<path d="M20 231H372" stroke="#DCD2CA"/>
+<g transform="translate(20 235)" fill="none" stroke="#4274C2" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 4h17v11h-8l-5 4v-4H3zM12 19h5l5 4v-4h3V8h-2"/></g>
+<text x="62" y="256" font-size="17" font-weight="700" text-anchor="start" fill="#241F3B">Public discussions</text>
+<text x="62" y="279" font-size="16" font-weight="400" text-anchor="start" fill="#574F69">2,740 documents</text>
+<rect x="62" y="295" width="310" height="10" rx="5" fill="#EDE6E1"/>
+<rect x="62" y="295" width="3.89" height="10" rx="1.94" fill="#4274C2"/>
+<text x="372" y="257" font-size="21" font-weight="700" text-anchor="end" fill="#241F3B">205</text>
+<path d="M20 320H372" stroke="#DCD2CA"/>
+<g transform="translate(20 324)" fill="none" stroke="#DB8A27" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M14 7Q9 3 3 5v16q6-2 11 2 5-4 11-2V5Q19 3 14 7v16"/></g>
+<text x="62" y="345" font-size="17" font-weight="700" text-anchor="start" fill="#241F3B">Wikipedia</text>
+<text x="62" y="368" font-size="16" font-weight="400" text-anchor="start" fill="#574F69">266 documents</text>
+<rect x="62" y="384" width="310" height="10" rx="5" fill="#EDE6E1"/>
+<rect x="62" y="384" width="8.76" height="10" rx="4.38" fill="#DB8A27"/>
+<text x="372" y="346" font-size="21" font-weight="700" text-anchor="end" fill="#241F3B">462</text>
+</g></svg>

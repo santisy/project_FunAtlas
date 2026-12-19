@@ -2,6 +2,8 @@
 
 The 15 December snapshot contains 7,300 catalog entries. Its 20,114 records include 717 store leads and 19,397 non-store notes. A record may describe one narrow action. Multiple actions can share a document. The companion can cite 19,329 notes about 4,912 games from 18,989 distinct document digests. It indexes 16,355 review notes, 205 discussion notes, 2,307 change notes and 462 wiki rules. The export preserves the original snapshot separately from this selection. [Counts by group, question and source](census.json) use one primary group per game. Design topics overlap.
 
+Coverage is uneven. The 16,355 review notes cover 4,573 games. The mean is 3.58 and the median is two among these titles. Exactly 1,836 games have one review note and 358 have ten or more. Counting all kinds of references together, 1,752 of the 4,912 games still have just one note. For any mechanic, look at which accounts describe the decision a player actually faced. A game with a single note supports a very narrow comparison.
+
 | Group | Catalog | With references | At least two source roles | With a checked link | References |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Roguelike deckbuilding | 1,244 | 802 | 268 | 41 | 7,955 |

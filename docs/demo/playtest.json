@@ -1,0 +1,176 @@
+{
+  "observed": {
+    "report": "a07576b9a75809072fb6b208523c5ee7418e3fd6df9bdd4a251a5afcd25169ea",
+    "runtime": "29eadc5bf08d4ea9d2f54f9fa4ecb0c4a6d6cee294d1e40b6c559c4d17ea65f2",
+    "protocol": {
+      "settings": {
+        "seed": 733,
+        "width": 1366,
+        "height": 768,
+        "starts": 6,
+        "depth": 8
+      },
+      "chromium": "160.0.8195.19",
+      "driver": "41d82c47dbc045403a6da335655ae693201e09eaf156bf12dde7a1beccf736d1",
+      "protocol": "companion-clicks-1"
+    },
+    "status": "partial",
+    "positions": 5,
+    "verified_routes": 2,
+    "browser_starts": 4,
+    "won": 1,
+    "lost": 1,
+    "open_branches": 5,
+    "example_win": [
+      "poppy",
+      "poppy",
+      "bell"
+    ],
+    "first_loss": {
+      "status": "last recoverable choice on this route",
+      "actions": [
+        "poppy",
+        "poppy",
+        "poppy"
+      ],
+      "move": 3,
+      "before": [
+        "poppy",
+        "poppy"
+      ],
+      "chosen": "poppy",
+      "closed_endings": 1,
+      "observed_alternatives": [
+        "bell"
+      ],
+      "winning_example": [
+        "poppy",
+        "poppy",
+        "bell"
+      ],
+      "same_remaining_ids": [
+        "bell"
+      ],
+      "limit": "A different choice can change later button meanings. Replay the whole winning example."
+    },
+    "opening": [
+      {
+        "id": "poppy",
+        "label": "1 Poppy 1 drop. Swap with Daisy.",
+        "result": "win observed"
+      },
+      {
+        "id": "daisy",
+        "label": "2 Daisy 2 drops. Swap with Bluebell.",
+        "result": "untried"
+      },
+      {
+        "id": "bell",
+        "label": "3 Bluebell 3 drops. Swap with Poppy.",
+        "result": "untried"
+      }
+    ],
+    "issue_counts": {},
+    "examples": [],
+    "next_untried": null,
+    "trace": "35a572cbcd7db70888068d3d72b23ee9f699e2725e637f7c4f8b008e3c60635b",
+    "limit": "These are button sequences from a fixed seed under the declared action menu. Counts are not player win rates. They cannot measure fun or undisclosed actions.",
+    "goal": "last_chance",
+    "recovery": {
+      "losing_buttons": [
+        "1 Poppy 1 drop. Swap with Daisy.",
+        "1 Poppy 2 drops. Swap with Daisy.",
+        "1 Poppy Take 1 drop."
+      ],
+      "winning_buttons": [
+        "1 Poppy 1 drop. Swap with Daisy.",
+        "1 Poppy 2 drops. Swap with Daisy.",
+        "3 Bluebell Take 3 drops."
+      ],
+      "move": 3,
+      "limit": "These labels were visible along the two tested paths. Changing one choice can change which actions become available."
+    },
+    "routes": [
+      {
+        "actions": [
+          "poppy",
+          "poppy",
+          "poppy"
+        ],
+        "phase": "lost",
+        "stopped": null,
+        "trace": "64d2989cb16544e34726db58d58faf84b97213c776d2847f147c2718aafbae8a"
+      },
+      {
+        "actions": [
+          "poppy",
+          "poppy",
+          "bell"
+        ],
+        "phase": "won",
+        "stopped": null,
+        "trace": "55fe7c6a4e26c45392617fa6f58edbc92913e0805050fea27b3be0e41e523a66"
+      }
+    ]
+  },
+  "interpretation": {
+    "interpretation": "The first loss and a win differ at the last choice.",
+    "alternative": "A committed choice may be intentional. The player may already understand the risk.",
+    "next_test": "At the reported move, compare predictions with and without a consequence hint. Keep the rules fixed.",
+    "search": "mistake undo hint solution restart",
+    "topic": "recovery"
+  },
+  "possible_analogies": [
+    {
+      "key": "g2674200-r0a7d945c5dd618-eafebbffab",
+      "receipt": "9c56701a00407bb598d66d04a5646485d0f4dc5440933222d42795f10f66a962",
+      "app": 2674200,
+      "game": "Mills of Morris",
+      "date": "2025-03-01T07:08:59+00:00",
+      "version": null,
+      "role": "player",
+      "source": "review",
+      "statement": "One player noted that undoing all previous moves lets players correct mistakes without restarting the level.",
+      "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+      "topics": [
+        "recovery"
+      ],
+      "tradeoffs": [
+        "retries"
+      ],
+      "admission": "snapshot",
+      "via": "literal",
+      "matched_words": [
+        "undoing",
+        "mistakes",
+        "restarting"
+      ]
+    },
+    {
+      "key": "g111800-rb700dff4803790-ea7086b66e",
+      "receipt": "f90a2eb01b18d476743723ad4de17725451c106580e2dc9d8f2f47524bfdcca3",
+      "app": 111800,
+      "game": "Blocks That Matter",
+      "date": "2020-01-12T16:59:49+00:00",
+      "version": null,
+      "role": "player",
+      "source": "review",
+      "statement": "One player says that making one mistake requires restarting the whole level because there is no undo mechanic.",
+      "limit": "One player's description of play. It may depend on the version or situation and needs confirmation.",
+      "topics": [
+        "recovery"
+      ],
+      "tradeoffs": [
+        "retries"
+      ],
+      "admission": "snapshot",
+      "via": "literal",
+      "matched_words": [
+        "mistake",
+        "restarting",
+        "undo"
+      ]
+    }
+  ],
+  "boundary": "Only observed is a browser measurement. Examples from other games do not identify the cause of this result. No player was surveyed."
+}

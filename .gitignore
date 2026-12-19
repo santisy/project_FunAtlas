@@ -99,3 +99,8 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Only the three verified offline examples belong in the repository.
+!/docs/demo/FunAtlas-Honey-Hop.zip
+!/docs/demo/FunAtlas-Experiments.zip
+!/docs/demo/FunAtlas-Playtest.zip
