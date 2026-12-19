@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b4e4f4">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Honey Hop</title>
+  <link href="assets/style.css" rel="stylesheet">
+  <script defer src="assets/art.js"></script>
+  <script defer src="assets/garden.js"></script>
+  <script defer src="assets/ui.js"></script>
+</head>
+<body>
+  <div class="back" id="sky" aria-hidden="true"></div>
+  <div class="back" id="hills" aria-hidden="true"></div>
+  <main>
+    <header>
+      <h1>Honey <span>Hop</span></h1>
+      <nav aria-label="Game controls">
+        <button id="restart" type="button" title="Restart the round" aria-label="Restart the round">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8.2 8.2 0 1 1 .9 8M3.7 3v6.5h6.5"/></svg>
+          <span>Restart</span>
+        </button>
+        <button id="help" type="button" title="How to play" aria-label="How to play"><b>?</b><span>How to play</span></button>
+      </nav>
+    </header>
+    <section class="task">
+      <div id="bee"></div>
+      <div class="brief">
+        <div id="steps" aria-label="Visit history"></div>
+        <h2 id="goal"></h2>
+        <p id="rule"></p>
+      </div>
+      <div id="meters"></div>
+    </section>
+    <aside id="message" role="status" aria-live="polite"></aside>
+    <section id="choices" aria-label="Choose a flower"></section>
+    <section id="end" hidden>
+      <h2 id="verdict"></h2>
+      <p id="detail"></p>
+      <button id="again" type="button">Play again</button>
+    </section>
+    <footer id="guide"></footer>
+  </main>
+  <dialog id="how" aria-labelledby="lesson">
+    <h2 id="lesson">How to play</h2>
+    <ol id="tips"></ol>
+    <form method="dialog"><button id="close">Back to the garden</button></form>
+  </dialog>
+</body>
+</html>
