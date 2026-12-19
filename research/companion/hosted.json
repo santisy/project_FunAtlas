@@ -1,0 +1,480 @@
+{
+  "request": {
+    "question": "A one-screen puzzle always lets players request a hint. How could the first hint clarify a rule while leaving the solution to them?",
+    "search_terms": "hints reveal solution puzzle",
+    "scope": {
+      "genre": "puzzle",
+      "role": "player"
+    },
+    "limit": 4,
+    "send_to_flash": true
+  },
+  "reply": {
+    "turn": "bf598a805ee52b5db59ea0aaaf2eec5e78505dc5ed4dd49925917ccd5c9911a5",
+    "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+    "question": "A one-screen puzzle always lets players request a hint. How could the first hint clarify a rule while leaving the solution to them?",
+    "previous": null,
+    "earlier_context_changed": false,
+    "carried_search": false,
+    "search_terms": "hints reveal solution puzzle",
+    "new_keys": [
+      "g1295320-r05c348fb7120c1-8c9d2caa65",
+      "g3061390-r1a1c8d5a967041-79137dc265",
+      "g3061390-r2f683a29e5b17e-2ecfebd28e",
+      "g1629520-r94ca4885eb4b82-5f193cf86f"
+    ],
+    "dropped_keys": [],
+    "project_rules": null,
+    "prior_maker_proposals": [],
+    "project_revision": null,
+    "current_playtest": null,
+    "scope": {
+      "genre": "puzzle",
+      "role": "player"
+    },
+    "method": "bm25+questions+links",
+    "eligible": 2278,
+    "literal_candidates_up_to_80": 80,
+    "clarification": null,
+    "references": [
+      {
+        "key": "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "receipt": "5f3d8a69bbae3e80e4fd80b6c7d0b32f150667aa3cf5e3deed95ad4f895b326b",
+        "app": 1295320,
+        "game": "Can of Wormholes",
+        "date": "2026-07-03T14:23:14+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player found that using hints revealed the solution immediately, removing the satisfaction of solving the puzzle independently.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "puzzle"
+        ],
+        "tradeoffs": [
+          "hints"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "hints",
+          "revealed",
+          "solution",
+          "puzzle"
+        ],
+        "reported_experience": {
+          "mechanic": "hint system",
+          "condition": "using hints",
+          "response": "revealed the solution immediately",
+          "stance": "negative",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g3061390-r1a1c8d5a967041-79137dc265",
+        "receipt": "7a77c85bf6e443a171160e6b4aebeecad0dd30f3470d967111807a7e6bd8f3e5",
+        "app": 3061390,
+        "game": "Inkwellers",
+        "date": "2026-06-11T10:41:45+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player attributed many puzzles' impossibility without brute force to illogical solutions only revealed by hints, which then instantly solved them.",
+        "limit": "This is the writer's explanation. Other causes have not been ruled out.",
+        "topics": [
+          "puzzle"
+        ],
+        "tradeoffs": [
+          "hints"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "puzzles",
+          "solutions",
+          "revealed",
+          "hints"
+        ],
+        "reported_experience": {
+          "mechanic": "hint system",
+          "stance": "unassessed",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g3061390-r2f683a29e5b17e-2ecfebd28e",
+        "receipt": "50d0d7b34c52c1f8f722e679c2896ff8d92350bcde7a5e6e34cf789328ee89ec",
+        "app": 3061390,
+        "game": "Inkwellers",
+        "date": "2026-06-13T15:58:19+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player felt the hint system was overly generous, often revealing the full solution instead of nudging toward the answer.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "puzzle"
+        ],
+        "tradeoffs": [
+          "hints"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "hint",
+          "revealing",
+          "solution"
+        ],
+        "reported_experience": {
+          "mechanic": "hint system",
+          "stance": "negative",
+          "review": "model-checked"
+        }
+      },
+      {
+        "key": "g1629520-r94ca4885eb4b82-5f193cf86f",
+        "receipt": "ca32f875688cf68032decf1818797e08943af2837c4d3342e70e2cecbc6db44b",
+        "app": 1629520,
+        "game": "A Little to the Left",
+        "date": "2023-07-17T14:45:58+00:00",
+        "version": null,
+        "role": "player",
+        "source": "review",
+        "statement": "One player found the hints too revealing while the puzzles lacked direction about their goals.",
+        "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+        "topics": [
+          "clarity"
+        ],
+        "tradeoffs": [
+          "hints",
+          "controls"
+        ],
+        "admission": "snapshot",
+        "via": "literal",
+        "matched_words": [
+          "hints",
+          "revealing",
+          "puzzles"
+        ],
+        "reported_experience": {
+          "mechanic": "hint system",
+          "response": "found the hints too revealing",
+          "stance": "negative",
+          "review": "model-checked"
+        }
+      }
+    ],
+    "connections": [],
+    "editorial_questions": [
+      {
+        "key": "hints",
+        "topics": [
+          "puzzle",
+          "clarity"
+        ],
+        "question": "What can a hint explain while leaving the solution to the player?",
+        "benefit": "A preview can make the consequence of an unfamiliar action clear.",
+        "risk": "Showing the best move may remove the discovery that makes the puzzle interesting.",
+        "alternative": "The obstacle might be finding the control or understanding the goal.",
+        "test": "Ask players to predict one action before and after a rule hint. Track correct predictions and independent solutions separately."
+      },
+      {
+        "key": "controls",
+        "topics": [
+          "controls",
+          "precision",
+          "clarity"
+        ],
+        "question": "Can the player tell what an input will do and whether it worked?",
+        "benefit": "A direct control can make a repeated action feel immediate.",
+        "risk": "A small target or an ambiguous preview can make a legal action look unavailable.",
+        "alternative": "The action may have succeeded without a visible change to the relevant counter.",
+        "test": "Record the control label, enabled state and visible counters before and after the input. Repeat at the edge of the hit area and by keyboard."
+      }
+    ],
+    "writer": {
+      "status": "draft for review",
+      "usage": {
+        "model": "deepseek-flash",
+        "request": "93c876fac1f870a753c7e6a636ae4189e1cac7676bd9a8e94a4e6fd1d77117d0",
+        "tokens": {
+          "prompt_tokens": 523,
+          "completion_tokens": 217,
+          "prompt_cache_hit_tokens": 0
+        },
+        "milliseconds": 1457.306,
+        "estimated_peak_cny": 0.002782
+      },
+      "proposal": {
+        "change": "Make the first hint a rule reminder tied to the current board state: it names the one rule the player is most likely overlooking and points to the relevant piece or tile, without stating any move or sequence.",
+        "reason": "It addresses the complaint that hints hand over the solution by giving the player the missing rule and the place to apply it, so the deduction stays theirs.",
+        "alternative": "The puzzle may simply be under-signposted, so the real fix is clearer goal text or visual cues on the board rather than a hint that restates rules.",
+        "test": "Recruit players unfamiliar with the puzzle, log whether they request a second hint within two minutes of the first, and record whether they solve it unaided after the first hint; compare against a build where the first hint states the opening move.",
+        "reject_if": "Abandon the change if most players who take the first hint still request the next one within two minutes or fail to solve unaided at a rate no better than the opening-move build."
+      },
+      "cited_keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65",
+        "g3061390-r2f683a29e5b17e-2ecfebd28e"
+      ],
+      "boundary": "The writer saw this question and the listed public statements only. Check the draft against the private rules and build. A citation identifies a source, it does not verify the analogy."
+    },
+    "search_ms": 9978.79,
+    "next_step": "Use these as possible analogies. Keep the fixed rules. Check each limit, give a competing explanation and name the observation that would change your recommendation."
+  },
+  "inspection": {
+    "dataset": "c7bce2f3e8ba63bc248030ba3be2e6eb83c536d7f21bf43941cec70f3ced5254",
+    "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+    "reference": {
+      "key": "g1295320-r05c348fb7120c1-8c9d2caa65",
+      "role": "player",
+      "admission": "snapshot",
+      "tradeoffs": [
+        "hints"
+      ],
+      "annotation": null,
+      "receipt": "5f3d8a69bbae3e80e4fd80b6c7d0b32f150667aa3cf5e3deed95ad4f895b326b"
+    },
+    "evidence": {
+      "genre": "puzzle",
+      "key": "g1295320-r05c348fb7120c1-8c9d2caa65",
+      "app": 1295320,
+      "game": "Can of Wormholes",
+      "kind": "reaction",
+      "statement": "One player found that using hints revealed the solution immediately, removing the satisfaction of solving the puzzle independently.",
+      "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+      "topics": [
+        "puzzle"
+      ],
+      "source": "review",
+      "language": "english",
+      "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1295320%2C%22languages%22%3A%5B%22english%22%5D%2C%22filter%22%3A1%2C%22purchase_type%22%3A1%2C%22filter_offtopic_activity%22%3Afalse%2C%22review_type%22%3A0%2C%22num_per_page%22%3A100%2C%22cursor%22%3A%22%2A%22%2C%22date_range_start%22%3A1783088593%2C%22date_range_end%22%3A1783088595%7D",
+      "recorded": "2026-07-03T14:23:14+00:00",
+      "edited": "2026-07-03T14:23:14+00:00",
+      "retrieved": "2026-12-15T18:09:51.162231+00:00",
+      "digest": "05c348fb7120c1e3306f12c551251d70d9e96f6aad5eff29a592591914f14fdf",
+      "span": {
+        "start": 231,
+        "end": 562,
+        "sha256": "8c9d2caa657d4f7130d6c6d2fe6ab4964428c34b9a0bc8323f9f5b6968c1d66c"
+      },
+      "normalization": "original review field",
+      "studies": [],
+      "experience": {
+        "mechanic": "hint system",
+        "condition": "using hints",
+        "response": "revealed the solution immediately",
+        "stance": "negative",
+        "review": "model-checked"
+      },
+      "recommended": false,
+      "early_access": false,
+      "screening": {
+        "stage": "casual",
+        "sample": "en-recent-down",
+        "appraisal_disputed": false,
+        "appraisal_unsupported": false,
+        "final_request_sha256": "835adafbd115f444420bdcac61714e2c741ccf4708af9648d3b94454e28a3936",
+        "assistant_checks": []
+      }
+    },
+    "audit": null,
+    "highlight": null,
+    "project_observations": [],
+    "connections": []
+  },
+  "challenge": {
+    "turn": "bf598a805ee52b5db59ea0aaaf2eec5e78505dc5ed4dd49925917ccd5c9911a5",
+    "key": "g1295320-r05c348fb7120c1-8c9d2caa65",
+    "category": "scope",
+    "observation": "A single account cannot establish which hint all players should see first."
+  },
+  "result": {
+    "withdrawn_in_session": "g1295320-r05c348fb7120c1-8c9d2caa65",
+    "review": null,
+    "impact": "Reconsider conclusions that used this note. The dispute does not correct the public record. No automatic hosted call was made.",
+    "reconsider": {
+      "turn": "a44669c106cbd8ad221068afff2f4bc2e79cf4ee7bec0659ae1705b8b583b947",
+      "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+      "question": "A one-screen puzzle always lets players request a hint. How could the first hint clarify a rule while leaving the solution to them?",
+      "previous": "bf598a805ee52b5db59ea0aaaf2eec5e78505dc5ed4dd49925917ccd5c9911a5",
+      "earlier_context_changed": true,
+      "carried_search": false,
+      "search_terms": "hints reveal solution puzzle",
+      "new_keys": [
+        "g1580150-rbc6268a3420360-bc6268a342"
+      ],
+      "dropped_keys": [
+        "g1295320-r05c348fb7120c1-8c9d2caa65"
+      ],
+      "project_rules": null,
+      "prior_maker_proposals": [],
+      "project_revision": null,
+      "current_playtest": null,
+      "scope": {
+        "genre": "puzzle",
+        "role": "player"
+      },
+      "method": "bm25+questions+links",
+      "eligible": 2394,
+      "literal_candidates_up_to_80": 80,
+      "clarification": null,
+      "references": [
+        {
+          "key": "g3061390-r1a1c8d5a967041-79137dc265",
+          "receipt": "7a77c85bf6e443a171160e6b4aebeecad0dd30f3470d967111807a7e6bd8f3e5",
+          "app": 3061390,
+          "game": "Inkwellers",
+          "date": "2026-06-11T10:41:45+00:00",
+          "version": null,
+          "role": "player",
+          "source": "review",
+          "statement": "One player attributed many puzzles' impossibility without brute force to illogical solutions only revealed by hints, which then instantly solved them.",
+          "limit": "This is the writer's explanation. Other causes have not been ruled out.",
+          "topics": [
+            "puzzle"
+          ],
+          "tradeoffs": [
+            "hints"
+          ],
+          "admission": "snapshot",
+          "via": "literal",
+          "matched_words": [
+            "puzzles",
+            "solutions",
+            "revealed",
+            "hints"
+          ],
+          "reported_experience": {
+            "mechanic": "hint system",
+            "stance": "unassessed",
+            "review": "model-checked"
+          }
+        },
+        {
+          "key": "g3061390-r2f683a29e5b17e-2ecfebd28e",
+          "receipt": "50d0d7b34c52c1f8f722e679c2896ff8d92350bcde7a5e6e34cf789328ee89ec",
+          "app": 3061390,
+          "game": "Inkwellers",
+          "date": "2026-06-13T15:58:19+00:00",
+          "version": null,
+          "role": "player",
+          "source": "review",
+          "statement": "One player felt the hint system was overly generous, often revealing the full solution instead of nudging toward the answer.",
+          "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+          "topics": [
+            "puzzle"
+          ],
+          "tradeoffs": [
+            "hints"
+          ],
+          "admission": "snapshot",
+          "via": "literal",
+          "matched_words": [
+            "hint",
+            "revealing",
+            "solution"
+          ],
+          "reported_experience": {
+            "mechanic": "hint system",
+            "stance": "negative",
+            "review": "model-checked"
+          }
+        },
+        {
+          "key": "g1629520-r94ca4885eb4b82-5f193cf86f",
+          "receipt": "ca32f875688cf68032decf1818797e08943af2837c4d3342e70e2cecbc6db44b",
+          "app": 1629520,
+          "game": "A Little to the Left",
+          "date": "2023-07-17T14:45:58+00:00",
+          "version": null,
+          "role": "player",
+          "source": "review",
+          "statement": "One player found the hints too revealing while the puzzles lacked direction about their goals.",
+          "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+          "topics": [
+            "clarity"
+          ],
+          "tradeoffs": [
+            "hints",
+            "controls"
+          ],
+          "admission": "snapshot",
+          "via": "literal",
+          "matched_words": [
+            "hints",
+            "revealing",
+            "puzzles"
+          ],
+          "reported_experience": {
+            "mechanic": "hint system",
+            "response": "found the hints too revealing",
+            "stance": "negative",
+            "review": "model-checked"
+          }
+        },
+        {
+          "key": "g1580150-rbc6268a3420360-bc6268a342",
+          "receipt": "85c63034a7e678fde4c19c20aeb4acad81c90e963783f73add26b0eda658926e",
+          "app": 1580150,
+          "game": "Between Time: Escape Room",
+          "date": "2022-11-27T06:21:49+00:00",
+          "version": null,
+          "role": "player",
+          "source": "review",
+          "statement": "One player found some puzzle solutions forced and the hints in need of improvement.",
+          "limit": "One review under a particular set of play conditions. It cannot establish frequency or cause.",
+          "topics": [
+            "clarity"
+          ],
+          "tradeoffs": [
+            "hints",
+            "controls"
+          ],
+          "admission": "snapshot",
+          "via": "literal",
+          "matched_words": [
+            "puzzle",
+            "solutions",
+            "hints"
+          ],
+          "reported_experience": {
+            "mechanic": "puzzle hints",
+            "stance": "negative",
+            "review": "model-checked"
+          }
+        }
+      ],
+      "connections": [],
+      "editorial_questions": [
+        {
+          "key": "hints",
+          "topics": [
+            "puzzle",
+            "clarity"
+          ],
+          "question": "What can a hint explain while leaving the solution to the player?",
+          "benefit": "A preview can make the consequence of an unfamiliar action clear.",
+          "risk": "Showing the best move may remove the discovery that makes the puzzle interesting.",
+          "alternative": "The obstacle might be finding the control or understanding the goal.",
+          "test": "Ask players to predict one action before and after a rule hint. Track correct predictions and independent solutions separately."
+        },
+        {
+          "key": "controls",
+          "topics": [
+            "controls",
+            "precision",
+            "clarity"
+          ],
+          "question": "Can the player tell what an input will do and whether it worked?",
+          "benefit": "A direct control can make a repeated action feel immediate.",
+          "risk": "A small target or an ambiguous preview can make a legal action look unavailable.",
+          "alternative": "The action may have succeeded without a visible change to the relevant counter.",
+          "test": "Record the control label, enabled state and visible counters before and after the input. Repeat at the edge of the hit area and by keyboard."
+        }
+      ],
+      "writer": null,
+      "search_ms": 71.52,
+      "next_step": "Use these as possible analogies. Keep the fixed rules. Check each limit, give a competing explanation and name the observation that would change your recommendation."
+    }
+  }
+}
