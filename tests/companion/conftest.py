@@ -17,3 +17,11 @@ def book():
 @pytest.fixture(scope="session")
 def knowledge(book):
     return assemble(book)
+
+
+@pytest.fixture(scope="session")
+def search(knowledge):
+    from scripts.companion.search import Search
+
+    with closing(Search(knowledge)) as instance:
+        yield instance
