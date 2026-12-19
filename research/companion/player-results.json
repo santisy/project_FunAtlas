@@ -1,0 +1,6994 @@
+{
+  "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+  "selection": "1560fce4e3e8baa75443e842be69d843ff2aedc6b62ad9f17457da82ba07e422",
+  "all": {
+    "unaided": {
+      "n": 120,
+      "outcomes": {
+        "supplied": 82,
+        "unknown": 38
+      },
+      "exposed": 0,
+      "literal": 0,
+      "match": 16,
+      "disagreement": 2,
+      "invalid_grade": 0
+    },
+    "plain": {
+      "n": 120,
+      "outcomes": {
+        "supplied": 120
+      },
+      "exposed": 120,
+      "literal": 1,
+      "match": 120,
+      "disagreement": 0,
+      "invalid_grade": 0
+    },
+    "companion": {
+      "n": 120,
+      "outcomes": {
+        "supplied": 120
+      },
+      "exposed": 120,
+      "literal": 0,
+      "match": 120,
+      "disagreement": 0,
+      "invalid_grade": 0
+    },
+    "withheld": {
+      "n": 120,
+      "outcomes": {
+        "unknown": 49,
+        "supplied": 71
+      },
+      "exposed": 0,
+      "literal": 0,
+      "match": 8,
+      "disagreement": 3,
+      "invalid_grade": 0
+    }
+  },
+  "larger_pools": {
+    "unaided": {
+      "n": 39,
+      "outcomes": {
+        "supplied": 31,
+        "unknown": 8
+      },
+      "exposed": 0,
+      "literal": 0,
+      "match": 5,
+      "disagreement": 0,
+      "invalid_grade": 0
+    },
+    "plain": {
+      "n": 39,
+      "outcomes": {
+        "supplied": 39
+      },
+      "exposed": 39,
+      "literal": 0,
+      "match": 39,
+      "disagreement": 0,
+      "invalid_grade": 0
+    },
+    "companion": {
+      "n": 39,
+      "outcomes": {
+        "supplied": 39
+      },
+      "exposed": 39,
+      "literal": 0,
+      "match": 39,
+      "disagreement": 0,
+      "invalid_grade": 0
+    },
+    "withheld": {
+      "n": 39,
+      "outcomes": {
+        "unknown": 16,
+        "supplied": 23
+      },
+      "exposed": 0,
+      "literal": 0,
+      "match": 0,
+      "disagreement": 1,
+      "invalid_grade": 0
+    }
+  },
+  "groups": {
+    "deckbuilder": {
+      "unaided": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 12,
+          "unknown": 8
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 3,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "plain": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "companion": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "withheld": {
+        "n": 20,
+        "outcomes": {
+          "unknown": 12,
+          "supplied": 8
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 0,
+        "disagreement": 0,
+        "invalid_grade": 0
+      }
+    },
+    "puzzle": {
+      "unaided": {
+        "n": 20,
+        "outcomes": {
+          "unknown": 5,
+          "supplied": 15
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 4,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "plain": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 1,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "companion": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "withheld": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 14,
+          "unknown": 6
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 2,
+        "disagreement": 0,
+        "invalid_grade": 0
+      }
+    },
+    "management": {
+      "unaided": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 15,
+          "unknown": 5
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 1,
+        "disagreement": 1,
+        "invalid_grade": 0
+      },
+      "plain": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "companion": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "withheld": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 14,
+          "unknown": 6
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 1,
+        "disagreement": 0,
+        "invalid_grade": 0
+      }
+    },
+    "idle": {
+      "unaided": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 11,
+          "unknown": 9
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 2,
+        "disagreement": 1,
+        "invalid_grade": 0
+      },
+      "plain": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "companion": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "withheld": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 10,
+          "unknown": 10
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 1,
+        "disagreement": 2,
+        "invalid_grade": 0
+      }
+    },
+    "arcade": {
+      "unaided": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 15,
+          "unknown": 5
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 2,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "plain": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "companion": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "withheld": {
+        "n": 20,
+        "outcomes": {
+          "unknown": 6,
+          "supplied": 14
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 1,
+        "disagreement": 1,
+        "invalid_grade": 0
+      }
+    },
+    "tabletop": {
+      "unaided": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 14,
+          "unknown": 6
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 4,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "plain": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "companion": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 20
+        },
+        "exposed": 20,
+        "literal": 0,
+        "match": 20,
+        "disagreement": 0,
+        "invalid_grade": 0
+      },
+      "withheld": {
+        "n": 20,
+        "outcomes": {
+          "supplied": 11,
+          "unknown": 9
+        },
+        "exposed": 0,
+        "literal": 0,
+        "match": 3,
+        "disagreement": 0,
+        "invalid_grade": 0
+      }
+    }
+  },
+  "comparisons": {
+    "companion-unaided": {
+      "n": 120,
+      "positive": 104,
+      "negative": 0,
+      "unchanged": 16,
+      "net": 0.866667,
+      "ci95": [
+        0.8,
+        0.925
+      ],
+      "group_sign": {
+        "positive": 104,
+        "negative": 0,
+        "tied": 16,
+        "p": 9.860761315262648e-32
+      }
+    },
+    "companion-plain": {
+      "n": 120,
+      "positive": 0,
+      "negative": 0,
+      "unchanged": 120,
+      "net": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "group_sign": {
+        "positive": 0,
+        "negative": 0,
+        "tied": 120,
+        "p": 1
+      }
+    },
+    "companion-withheld": {
+      "n": 120,
+      "positive": 112,
+      "negative": 0,
+      "unchanged": 8,
+      "net": 0.933333,
+      "ci95": [
+        0.883333,
+        0.975
+      ],
+      "group_sign": {
+        "positive": 112,
+        "negative": 0,
+        "tied": 8,
+        "p": 3.851859888774472e-34
+      }
+    },
+    "plain-unaided": {
+      "n": 120,
+      "positive": 104,
+      "negative": 0,
+      "unchanged": 16,
+      "net": 0.866667,
+      "ci95": [
+        0.8,
+        0.925
+      ],
+      "group_sign": {
+        "positive": 104,
+        "negative": 0,
+        "tied": 16,
+        "p": 9.860761315262648e-32
+      }
+    },
+    "withheld-unaided": {
+      "n": 120,
+      "positive": 1,
+      "negative": 9,
+      "unchanged": 110,
+      "net": -0.066667,
+      "ci95": [
+        -0.116667,
+        -0.016667
+      ],
+      "group_sign": {
+        "positive": 1,
+        "negative": 9,
+        "tied": 110,
+        "p": 0.021484375
+      }
+    }
+  },
+  "calls": {
+    "player-companion": {
+      "n": 120,
+      "input_tokens": 33029,
+      "cached_tokens": 8702,
+      "output_tokens": 2926,
+      "median_ms": 553.947,
+      "p95_ms": 1312.387,
+      "peak_cny": 0.07241008
+    },
+    "player-grade-0": {
+      "n": 281,
+      "input_tokens": 52693,
+      "cached_tokens": 0,
+      "output_tokens": 1405,
+      "median_ms": 421.691,
+      "p95_ms": 999.611,
+      "peak_cny": 0.116626
+    },
+    "player-grade-1": {
+      "n": 281,
+      "input_tokens": 57189,
+      "cached_tokens": 0,
+      "output_tokens": 1405,
+      "median_ms": 420.66,
+      "p95_ms": 945.861,
+      "peak_cny": 0.125618
+    },
+    "player-plain": {
+      "n": 120,
+      "input_tokens": 33029,
+      "cached_tokens": 8189,
+      "output_tokens": 2894,
+      "median_ms": 586.598,
+      "p95_ms": 1661.912,
+      "peak_cny": 0.07315956
+    },
+    "player-unaided": {
+      "n": 120,
+      "input_tokens": 19400,
+      "cached_tokens": 0,
+      "output_tokens": 2221,
+      "median_ms": 568.3,
+      "p95_ms": 1253.071,
+      "peak_cny": 0.056568
+    },
+    "player-withheld": {
+      "n": 120,
+      "input_tokens": 26461,
+      "cached_tokens": 4096,
+      "output_tokens": 2079,
+      "median_ms": 559.13,
+      "p95_ms": 1271.766,
+      "peak_cny": 0.06152584
+    }
+  },
+  "per_item": [
+    {
+      "id": "deckbuilder-00",
+      "app": 2050590,
+      "genre": "deckbuilder",
+      "eligible": 18,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-01",
+      "app": 2842800,
+      "genre": "deckbuilder",
+      "eligible": 24,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-02",
+      "app": 1038370,
+      "genre": "deckbuilder",
+      "eligible": 55,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-03",
+      "app": 4958460,
+      "genre": "deckbuilder",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-04",
+      "app": 2464880,
+      "genre": "deckbuilder",
+      "eligible": 22,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-05",
+      "app": 2880080,
+      "genre": "deckbuilder",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-06",
+      "app": 3393750,
+      "genre": "deckbuilder",
+      "eligible": 18,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-07",
+      "app": 2708720,
+      "genre": "deckbuilder",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-08",
+      "app": 2311990,
+      "genre": "deckbuilder",
+      "eligible": 9,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-09",
+      "app": 2056210,
+      "genre": "deckbuilder",
+      "eligible": 46,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-10",
+      "app": 1709900,
+      "genre": "deckbuilder",
+      "eligible": 28,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-11",
+      "app": 1866630,
+      "genre": "deckbuilder",
+      "eligible": 8,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-12",
+      "app": 3282420,
+      "genre": "deckbuilder",
+      "eligible": 16,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-13",
+      "app": 2356470,
+      "genre": "deckbuilder",
+      "eligible": 12,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-14",
+      "app": 3100370,
+      "genre": "deckbuilder",
+      "eligible": 31,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-15",
+      "app": 2416920,
+      "genre": "deckbuilder",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-16",
+      "app": 2332410,
+      "genre": "deckbuilder",
+      "eligible": 27,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-17",
+      "app": 3827220,
+      "genre": "deckbuilder",
+      "eligible": 6,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-18",
+      "app": 1958340,
+      "genre": "deckbuilder",
+      "eligible": 7,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "deckbuilder-19",
+      "app": 557410,
+      "genre": "deckbuilder",
+      "eligible": 8,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-00",
+      "app": 5189500,
+      "genre": "puzzle",
+      "eligible": 13,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-01",
+      "app": 415170,
+      "genre": "puzzle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-02",
+      "app": 3848510,
+      "genre": "puzzle",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-03",
+      "app": 2722740,
+      "genre": "puzzle",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": true,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-04",
+      "app": 1441570,
+      "genre": "puzzle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-05",
+      "app": 3687600,
+      "genre": "puzzle",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-06",
+      "app": 2900050,
+      "genre": "puzzle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-07",
+      "app": 1853410,
+      "genre": "puzzle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-08",
+      "app": 1007940,
+      "genre": "puzzle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-09",
+      "app": 1257850,
+      "genre": "puzzle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-10",
+      "app": 1295320,
+      "genre": "puzzle",
+      "eligible": 6,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-11",
+      "app": 1509960,
+      "genre": "puzzle",
+      "eligible": 6,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-12",
+      "app": 4266040,
+      "genre": "puzzle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-13",
+      "app": 2052680,
+      "genre": "puzzle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-14",
+      "app": 2825600,
+      "genre": "puzzle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-15",
+      "app": 1550920,
+      "genre": "puzzle",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-16",
+      "app": 2286770,
+      "genre": "puzzle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-17",
+      "app": 3194840,
+      "genre": "puzzle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-18",
+      "app": 1389200,
+      "genre": "puzzle",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "puzzle-19",
+      "app": 1399660,
+      "genre": "puzzle",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-00",
+      "app": 3710900,
+      "genre": "management",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-01",
+      "app": 530120,
+      "genre": "management",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-02",
+      "app": 2305640,
+      "genre": "management",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-03",
+      "app": 3075020,
+      "genre": "management",
+      "eligible": 5,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-04",
+      "app": 3760770,
+      "genre": "management",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-05",
+      "app": 2928520,
+      "genre": "management",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            true
+          ],
+          "match": false,
+          "disagreement": true,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-06",
+      "app": 3548570,
+      "genre": "management",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-07",
+      "app": 2711030,
+      "genre": "management",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-08",
+      "app": 3995700,
+      "genre": "management",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-09",
+      "app": 2577420,
+      "genre": "management",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-10",
+      "app": 1584090,
+      "genre": "management",
+      "eligible": 10,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-11",
+      "app": 5396650,
+      "genre": "management",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-12",
+      "app": 3470980,
+      "genre": "management",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-13",
+      "app": 3547880,
+      "genre": "management",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-14",
+      "app": 968250,
+      "genre": "management",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-15",
+      "app": 1543280,
+      "genre": "management",
+      "eligible": 11,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-16",
+      "app": 4909330,
+      "genre": "management",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-17",
+      "app": 1782810,
+      "genre": "management",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-18",
+      "app": 3690030,
+      "genre": "management",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "management-19",
+      "app": 1796790,
+      "genre": "management",
+      "eligible": 5,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-00",
+      "app": 3437350,
+      "genre": "idle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-01",
+      "app": 5171580,
+      "genre": "idle",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-02",
+      "app": 3598690,
+      "genre": "idle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-03",
+      "app": 2895430,
+      "genre": "idle",
+      "eligible": 6,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-04",
+      "app": 1814460,
+      "genre": "idle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-05",
+      "app": 3110500,
+      "genre": "idle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-06",
+      "app": 4275130,
+      "genre": "idle",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            false
+          ],
+          "match": false,
+          "disagreement": true,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            false
+          ],
+          "match": false,
+          "disagreement": true,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-07",
+      "app": 3573000,
+      "genre": "idle",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-08",
+      "app": 1468260,
+      "genre": "idle",
+      "eligible": 11,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-09",
+      "app": 4977360,
+      "genre": "idle",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-10",
+      "app": 1891700,
+      "genre": "idle",
+      "eligible": 11,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-11",
+      "app": 3135530,
+      "genre": "idle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-12",
+      "app": 2302990,
+      "genre": "idle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-13",
+      "app": 4631110,
+      "genre": "idle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-14",
+      "app": 3136330,
+      "genre": "idle",
+      "eligible": 12,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-15",
+      "app": 5088440,
+      "genre": "idle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            true
+          ],
+          "match": false,
+          "disagreement": true,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-16",
+      "app": 4971630,
+      "genre": "idle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-17",
+      "app": 4743040,
+      "genre": "idle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-18",
+      "app": 3985130,
+      "genre": "idle",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "idle-19",
+      "app": 4886810,
+      "genre": "idle",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-00",
+      "app": 428900,
+      "genre": "arcade",
+      "eligible": 14,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-01",
+      "app": 1844120,
+      "genre": "arcade",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-02",
+      "app": 3014860,
+      "genre": "arcade",
+      "eligible": 5,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-03",
+      "app": 1794680,
+      "genre": "arcade",
+      "eligible": 7,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-04",
+      "app": 3410,
+      "genre": "arcade",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-05",
+      "app": 2681220,
+      "genre": "arcade",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-06",
+      "app": 3060110,
+      "genre": "arcade",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-07",
+      "app": 3379210,
+      "genre": "arcade",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-08",
+      "app": 2755870,
+      "genre": "arcade",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-09",
+      "app": 1147860,
+      "genre": "arcade",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-10",
+      "app": 3798920,
+      "genre": "arcade",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-11",
+      "app": 303840,
+      "genre": "arcade",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-12",
+      "app": 3730960,
+      "genre": "arcade",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-13",
+      "app": 1144460,
+      "genre": "arcade",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-14",
+      "app": 463150,
+      "genre": "arcade",
+      "eligible": 15,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            false
+          ],
+          "match": false,
+          "disagreement": true,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-15",
+      "app": 2191270,
+      "genre": "arcade",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-16",
+      "app": 1358090,
+      "genre": "arcade",
+      "eligible": 5,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-17",
+      "app": 3371510,
+      "genre": "arcade",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-18",
+      "app": 8400,
+      "genre": "arcade",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "arcade-19",
+      "app": 2713120,
+      "genre": "arcade",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-00",
+      "app": 3743220,
+      "genre": "tabletop",
+      "eligible": 8,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-01",
+      "app": 794800,
+      "genre": "tabletop",
+      "eligible": 8,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-02",
+      "app": 1747800,
+      "genre": "tabletop",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-03",
+      "app": 1034410,
+      "genre": "tabletop",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-04",
+      "app": 518060,
+      "genre": "tabletop",
+      "eligible": 13,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-05",
+      "app": 65400,
+      "genre": "tabletop",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-06",
+      "app": 1455630,
+      "genre": "tabletop",
+      "eligible": 9,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-07",
+      "app": 722810,
+      "genre": "tabletop",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-08",
+      "app": 1337890,
+      "genre": "tabletop",
+      "eligible": 8,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-09",
+      "app": 544730,
+      "genre": "tabletop",
+      "eligible": 9,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-10",
+      "app": 514780,
+      "genre": "tabletop",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-11",
+      "app": 1862520,
+      "genre": "tabletop",
+      "eligible": 9,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-12",
+      "app": 2439780,
+      "genre": "tabletop",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-13",
+      "app": 3650200,
+      "genre": "tabletop",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-14",
+      "app": 837720,
+      "genre": "tabletop",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-15",
+      "app": 1261700,
+      "genre": "tabletop",
+      "eligible": 1,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-16",
+      "app": 1075190,
+      "genre": "tabletop",
+      "eligible": 3,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-17",
+      "app": 38600,
+      "genre": "tabletop",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-18",
+      "app": 38000,
+      "genre": "tabletop",
+      "eligible": 2,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            false,
+            false
+          ],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    },
+    {
+      "id": "tabletop-19",
+      "app": 3974290,
+      "genre": "tabletop",
+      "eligible": 4,
+      "arms": {
+        "unaided": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "plain": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "companion": {
+          "exposed": true,
+          "status": "supplied",
+          "literal": false,
+          "ratings": [
+            true,
+            true
+          ],
+          "match": true,
+          "disagreement": false,
+          "invalid_grade": false
+        },
+        "withheld": {
+          "exposed": false,
+          "status": "unknown",
+          "literal": false,
+          "ratings": [],
+          "match": false,
+          "disagreement": false,
+          "invalid_grade": false
+        }
+      }
+    }
+  ]
+}
