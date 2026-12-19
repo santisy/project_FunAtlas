@@ -650,9 +650,11 @@ def sources():
             for row in data.splitlines() if key.endswith(".jsonl") else (data,):
                 json.loads(row, object_hook=_reject_ballot)
         entries[key] = data
-    # The stand-alone Studio archive contains only the historical gateway.
-    entries[".mcp.json"] = entries[".mcp.studio.json"]
-    entries["README.md"] = entries["STUDIO.md"]
+        # Publish only aliases for files admitted by the archive allowlist.
+        if key == ".mcp.studio.json":
+            entries[".mcp.json"] = data
+        elif key == "STUDIO.md":
+            entries["README.md"] = data
     return entries
 
 
