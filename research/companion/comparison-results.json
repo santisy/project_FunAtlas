@@ -1,0 +1,6325 @@
+{
+  "assigned": 120,
+  "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+  "totals": {
+    "memory": {
+      "states": {
+        "answered": 65,
+        "invalid": 55
+      },
+      "useful": 63,
+      "criteria": {
+        "decision": 64,
+        "difference": 65,
+        "rules": 65,
+        "test": 64
+      },
+      "disagreements": 1,
+      "incomplete": 0
+    },
+    "library": {
+      "states": {
+        "answered": 109,
+        "invalid": 11
+      },
+      "useful": 95,
+      "criteria": {
+        "decision": 97,
+        "difference": 109,
+        "rules": 107,
+        "test": 106
+      },
+      "disagreements": 9,
+      "incomplete": 0,
+      "supported": 80,
+      "useful_and_supported": 76,
+      "support_disagreement": 24,
+      "support_incomplete": 0
+    }
+  },
+  "contrast": {
+    "n": 120,
+    "positive": 45,
+    "negative": 13,
+    "unchanged": 62,
+    "net": 0.266667,
+    "ci95": [
+      0.141458,
+      0.4
+    ],
+    "group_sign": {
+      "positive": 16,
+      "negative": 2,
+      "tied": 6,
+      "p": 0.001312255859375
+    },
+    "p_holm": 0.001312255859375,
+    "pass": true
+  },
+  "lost": 0,
+  "calls": {
+    "cm-attribution-0": {
+      "n": 109,
+      "input_tokens": 36913,
+      "cached_tokens": 0,
+      "output_tokens": 545,
+      "median_ms": 409.325,
+      "p95_ms": 924.248,
+      "peak_cny": 0.078186
+    },
+    "cm-attribution-1": {
+      "n": 109,
+      "input_tokens": 37349,
+      "cached_tokens": 0,
+      "output_tokens": 545,
+      "median_ms": 402.536,
+      "p95_ms": 702.11,
+      "peak_cny": 0.079058
+    },
+    "cm-author": {
+      "n": 24,
+      "input_tokens": 3696,
+      "cached_tokens": 0,
+      "output_tokens": 6827,
+      "median_ms": 1799.535,
+      "p95_ms": 2667.145,
+      "peak_cny": 0.062008
+    },
+    "cm-fit-0-library": {
+      "n": 109,
+      "input_tokens": 41382,
+      "cached_tokens": 0,
+      "output_tokens": 1853,
+      "median_ms": 401.231,
+      "p95_ms": 683.542,
+      "peak_cny": 0.097588
+    },
+    "cm-fit-0-memory": {
+      "n": 65,
+      "input_tokens": 25082,
+      "cached_tokens": 0,
+      "output_tokens": 1105,
+      "median_ms": 415.954,
+      "p95_ms": 724.53,
+      "peak_cny": 0.059004
+    },
+    "cm-fit-1-library": {
+      "n": 109,
+      "input_tokens": 41818,
+      "cached_tokens": 0,
+      "output_tokens": 1853,
+      "median_ms": 404.365,
+      "p95_ms": 629.856,
+      "peak_cny": 0.09846
+    },
+    "cm-fit-1-memory": {
+      "n": 65,
+      "input_tokens": 25342,
+      "cached_tokens": 0,
+      "output_tokens": 1105,
+      "median_ms": 409.125,
+      "p95_ms": 694.974,
+      "peak_cny": 0.059524
+    },
+    "cm-library": {
+      "n": 120,
+      "input_tokens": 98180,
+      "cached_tokens": 15232,
+      "output_tokens": 18303,
+      "median_ms": 1210.784,
+      "p95_ms": 1549.075,
+      "peak_cny": 0.31292928
+    },
+    "cm-memory": {
+      "n": 120,
+      "input_tokens": 39971,
+      "cached_tokens": 15104,
+      "output_tokens": 22136,
+      "median_ms": 1430.886,
+      "p95_ms": 2067.692,
+      "peak_cny": 0.22742616
+    }
+  },
+  "items": [
+    {
+      "id": "deckbuilder-0-0",
+      "batch": "deckbuilder-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "deckbuilder-0-1",
+      "batch": "deckbuilder-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "deckbuilder-0-2",
+      "batch": "deckbuilder-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "deckbuilder-0-3",
+      "batch": "deckbuilder-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-0-4",
+      "batch": "deckbuilder-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": false,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": false,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "deckbuilder-1-0",
+      "batch": "deckbuilder-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-1-1",
+      "batch": "deckbuilder-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-1-2",
+      "batch": "deckbuilder-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-1-3",
+      "batch": "deckbuilder-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-1-4",
+      "batch": "deckbuilder-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-2-0",
+      "batch": "deckbuilder-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-2-1",
+      "batch": "deckbuilder-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          false,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "deckbuilder-2-2",
+      "batch": "deckbuilder-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-2-3",
+      "batch": "deckbuilder-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-2-4",
+      "batch": "deckbuilder-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-3-0",
+      "batch": "deckbuilder-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-3-1",
+      "batch": "deckbuilder-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-3-2",
+      "batch": "deckbuilder-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-3-3",
+      "batch": "deckbuilder-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "deckbuilder-3-4",
+      "batch": "deckbuilder-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-0-0",
+      "batch": "puzzle-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-0-1",
+      "batch": "puzzle-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-0-2",
+      "batch": "puzzle-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          false,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "puzzle-0-3",
+      "batch": "puzzle-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          false,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "puzzle-0-4",
+      "batch": "puzzle-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-1-0",
+      "batch": "puzzle-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-1-1",
+      "batch": "puzzle-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-1-2",
+      "batch": "puzzle-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": false,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": false,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-1-3",
+      "batch": "puzzle-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-1-4",
+      "batch": "puzzle-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-2-0",
+      "batch": "puzzle-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-2-1",
+      "batch": "puzzle-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          false,
+          true
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "puzzle-2-2",
+      "batch": "puzzle-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          false,
+          true
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "puzzle-2-3",
+      "batch": "puzzle-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          false,
+          true
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "puzzle-2-4",
+      "batch": "puzzle-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-3-0",
+      "batch": "puzzle-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "puzzle-3-1",
+      "batch": "puzzle-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "puzzle-3-2",
+      "batch": "puzzle-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-3-3",
+      "batch": "puzzle-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "puzzle-3-4",
+      "batch": "puzzle-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-0-0",
+      "batch": "management-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-0-1",
+      "batch": "management-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-0-2",
+      "batch": "management-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-0-3",
+      "batch": "management-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-0-4",
+      "batch": "management-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-1-0",
+      "batch": "management-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-1-1",
+      "batch": "management-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-1-2",
+      "batch": "management-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-1-3",
+      "batch": "management-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-1-4",
+      "batch": "management-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-2-0",
+      "batch": "management-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-2-1",
+      "batch": "management-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "management-2-2",
+      "batch": "management-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "management-2-3",
+      "batch": "management-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-2-4",
+      "batch": "management-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-3-0",
+      "batch": "management-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "management-3-1",
+      "batch": "management-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "management-3-2",
+      "batch": "management-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          false,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "management-3-3",
+      "batch": "management-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "management-3-4",
+      "batch": "management-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-0-0",
+      "batch": "idle-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "idle-0-1",
+      "batch": "idle-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": false
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "idle-0-2",
+      "batch": "idle-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-0-3",
+      "batch": "idle-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-0-4",
+      "batch": "idle-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-1-0",
+      "batch": "idle-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "idle-1-1",
+      "batch": "idle-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-1-2",
+      "batch": "idle-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-1-3",
+      "batch": "idle-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "idle-1-4",
+      "batch": "idle-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-2-0",
+      "batch": "idle-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-2-1",
+      "batch": "idle-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "idle-2-2",
+      "batch": "idle-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-2-3",
+      "batch": "idle-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-2-4",
+      "batch": "idle-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": false
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "idle-3-0",
+      "batch": "idle-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-3-1",
+      "batch": "idle-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-3-2",
+      "batch": "idle-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "idle-3-3",
+      "batch": "idle-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "idle-3-4",
+      "batch": "idle-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "arcade-0-0",
+      "batch": "arcade-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-0-1",
+      "batch": "arcade-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "arcade-0-2",
+      "batch": "arcade-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-0-3",
+      "batch": "arcade-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-0-4",
+      "batch": "arcade-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-1-0",
+      "batch": "arcade-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "arcade-1-1",
+      "batch": "arcade-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-1-2",
+      "batch": "arcade-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-1-3",
+      "batch": "arcade-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-1-4",
+      "batch": "arcade-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-2-0",
+      "batch": "arcade-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": false
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "arcade-2-1",
+      "batch": "arcade-2",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-2-2",
+      "batch": "arcade-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-2-3",
+      "batch": "arcade-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-2-4",
+      "batch": "arcade-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-3-0",
+      "batch": "arcade-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "arcade-3-1",
+      "batch": "arcade-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "arcade-3-2",
+      "batch": "arcade-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "arcade-3-3",
+      "batch": "arcade-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "arcade-3-4",
+      "batch": "arcade-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-0-0",
+      "batch": "tabletop-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-0-1",
+      "batch": "tabletop-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-0-2",
+      "batch": "tabletop-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "tabletop-0-3",
+      "batch": "tabletop-0",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-0-4",
+      "batch": "tabletop-0",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-1-0",
+      "batch": "tabletop-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-1-1",
+      "batch": "tabletop-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": false,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "tabletop-1-2",
+      "batch": "tabletop-1",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "tabletop-1-3",
+      "batch": "tabletop-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-1-4",
+      "batch": "tabletop-1",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-2-0",
+      "batch": "tabletop-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "tabletop-2-1",
+      "batch": "tabletop-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "tabletop-2-2",
+      "batch": "tabletop-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          false,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "tabletop-2-3",
+      "batch": "tabletop-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": false,
+            "difference": true,
+            "rules": true,
+            "test": false
+          }
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": true,
+          "rules": true,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-2-4",
+      "batch": "tabletop-2",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "tabletop-3-0",
+      "batch": "tabletop-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-3-1",
+      "batch": "tabletop-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          false
+        ],
+        "supported": false
+      }
+    },
+    {
+      "id": "tabletop-3-2",
+      "batch": "tabletop-3",
+      "memory": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-3-3",
+      "batch": "tabletop-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "answered",
+        "votes": [
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          },
+          {
+            "decision": true,
+            "difference": true,
+            "rules": true,
+            "test": true
+          }
+        ],
+        "criteria": {
+          "decision": true,
+          "difference": true,
+          "rules": true,
+          "test": true
+        },
+        "useful": true,
+        "support": [
+          true,
+          true
+        ],
+        "supported": true
+      }
+    },
+    {
+      "id": "tabletop-3-4",
+      "batch": "tabletop-3",
+      "memory": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false
+      },
+      "library": {
+        "status": "invalid",
+        "votes": [
+          null,
+          null
+        ],
+        "criteria": {
+          "decision": false,
+          "difference": false,
+          "rules": false,
+          "test": false
+        },
+        "useful": false,
+        "support": [
+          null,
+          null
+        ],
+        "supported": false
+      }
+    }
+  ]
+}
