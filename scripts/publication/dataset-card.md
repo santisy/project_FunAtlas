@@ -37,17 +37,19 @@ This edition includes **19,329 English reference notes about 4,912 games**. The 
 
 ## Try a question
 
-Run this example in a downloaded copy of the dataset. For a hosted copy, replace `"."` with the dataset repository ID. Each configuration has one split named `train` for loading convenience. No evaluation partition or training permission is implied.
+Run this example in a downloaded copy of the dataset. For a hosted copy, set `source` to the dataset repository ID. Each configuration has one split named `train` for loading convenience. No evaluation partition or training permission is implied.
 
 ```python
+from pathlib import Path
 from datasets import load_dataset
 
-notes = load_dataset(".", "references", split="train")
+source = str(Path.cwd())
+notes = load_dataset(source, "references", split="train")
 by_key = {row["key"]: row for row in notes}
 undo = by_key["g2052680-r0c779edc08496d-58ff557d36"]
 print(undo["game"], undo["statement"], undo["limit"])
 
-pairs = load_dataset(".", "links", split="train")
+pairs = load_dataset(source, "links", split="train")
 for pair in pairs:
     if pair["kind"] == "different_reactions":
         print(pair["game"], pair["mechanic"])

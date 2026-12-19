@@ -96,3 +96,11 @@ uv run --frozen python -m research.companion.checks dist/studio.xml
 ```
 
 [Offline pages](../../docs/demo/README.md) include the exact checked game and assignments. The [dataset checks](../../scripts/publication/README.md#verify-the-distribution) cover a separate distribution containing only citable notes. A successful local check does not mean a remote service has received a file.
+
+### Installing in an empty home
+
+A second clone used a fresh home directory, no project environment, no credentials and a populated, offline uv dependency cache. The first run of `make try` built the package, started an MCP client and displayed the two farm accounts. `make dataset` rebuilt the snapshot and loaded all four configurations through Hugging Face Datasets. These tests cover a clean application install on Linux with cached dependencies. They do not exercise the package registry, a Mac or a live upload.
+
+Running the publication checks from a parent Make process revealed a directory banner on nested invocations. It could interfere with the stdio protocol. The launcher now suppresses that banner. [All 15 checks](publication-checks.json) passed at `eda3b40`, including a client querying the undo example through the nested Make entry point. A separate run from the extracted ZIP exposed an example that used a bare dot for the dataset path. Passing the absolute path fixed loading in Datasets 5.2.0. We verified all four Parquet files were unchanged and ran both lookups in the corrected data card.
+
+The three manifests cover **3,283 distinct passing test identities** across the listed revisions. The combined digest over the sorted identities and statuses is `42ff5371996188a59dc42c367ddb57ecbe461a7af9f8f7b95e022b77a35fb505`. This count excludes repeated runs, elapsed-time measurements, individual browser paths and experimental grades.

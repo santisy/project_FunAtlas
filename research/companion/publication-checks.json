@@ -1,0 +1,12 @@
+{
+  "tests": 15,
+  "outcomes": {
+    "passed": 15
+  },
+  "case_digest": "33d99451c61e0b582bf149e2e1827edcc089445ea7042a92c6351b26e8493fba",
+  "modules": {
+    "tests.publication.test_dataset": 8,
+    "tests.publication.test_downloads": 4,
+    "tests.publication.test_entry": 3
+  }
+}

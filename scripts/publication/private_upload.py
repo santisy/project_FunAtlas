@@ -10,7 +10,7 @@ from typing import Any
 from .dataset import pinned
 from .hub import OUTPUT, Files
 
-CHECKSUM = "ce51f693d7812e76845ba9893b607ed5137ebed2c9c6e08f1a5d16e37cbf2b0c"
+CHECKSUM = "c86283a340b8903f660dc5bf14f332d7be31e0de93e66fd61d3d3b4ebbf7cd4a"
 ENDPOINT = "https://huggingface.co"
 
 
