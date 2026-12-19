@@ -13,7 +13,7 @@ from mcp import Client, StdioServerParameters
 from funatlas.flash import MODEL, request_digest
 from scripts.companion import advice
 from scripts.companion.knowledge import load
-from scripts.companion.search import Search
+from scripts.companion.search import Query, Search
 from scripts.companion.session import Ask, Challenge, Conversation
 
 HERE = Path(__file__).parent
@@ -84,11 +84,16 @@ def verify(doc):
     usage = writer["usage"]
     chosen = keys(reply)
     with closing(Search(load())) as search:
+        query = Query(text=ASK.search_terms, scope=ASK.scope, limit=ASK.limit)
+        first = search.run(query, public=True, subject=ASK.question)
+        check = search.run(query, blocked={chosen[0]}, subject=ASK.question)
         inspected = Conversation(search).inspect(chosen[0], reply["references"][0]["receipt"])
         outgoing = advice.request(ASK.question, search.model_rows(chosen))
         challenge = objection(reply["turn"], chosen[0])
         if (
             Ask.model_validate(doc["request"]) != ASK
+            or first.keys != chosen
+            or check.keys != keys(doc["result"]["reconsider"])
             or reply["edition"] != search.k.revision
             or reply["question"] != ASK.question
             or reply["search_terms"] != ASK.search_terms

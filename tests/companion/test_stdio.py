@@ -110,3 +110,17 @@ def test_private_mcp_round_trip(tmp_path):
             assert h["invalidated"] == 1 and h["maker_proposals"] == []
 
     asyncio.run(steps())
+
+
+def test_terminal_example_uses_local_results_and_an_ephemeral_objection(capsys):
+    from scripts.companion.ask import EXAMPLE, display, example
+
+    demo = asyncio.run(example(EXAMPLE, objection=(3, "My prototype has only one field.")))
+    initial = demo["initial"]
+    key = initial["references"][2]["key"]
+    assert not initial["writer"] and initial["project_revision"] is None
+    assert demo["inspection"]["reference"]["key"] == key
+    after = demo["challenge"]["reconsider"]
+    assert key in after["dropped_keys"] and not demo["challenge"]["review"]
+    display(after)
+    assert key not in capsys.readouterr().out
