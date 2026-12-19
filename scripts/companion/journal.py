@@ -82,9 +82,16 @@ class Journal:
     """A build transition is a new epoch, even after restoring old bytes."""
 
     def __init__(
-        self, k: Knowledge, slug: str, root: Path = DEFAULT, *, runtime: str | None = None
+        self,
+        k: Knowledge,
+        slug: str,
+        root: Path = DEFAULT,
+        *,
+        runtime: str | None = None,
+        configuration: str | None = None,
     ):
         self.k = k
+        self.configuration = configuration
         self.project = Project(Binding(k.revision, k.pack), slug, root)
         with self.project.open(write=True) as db:
             for command in SCHEMA.strip().split(";"):
@@ -95,7 +102,12 @@ class Journal:
     def _bind(self, db, runtime):
         if runtime is not None:
             TypeAdapter(Digest).validate_python(runtime)
-        scope = dict(project=self.project.slug, edition=self.k.revision, runtime=runtime)
+        scope = dict(
+            project=self.project.slug,
+            edition=self.k.revision,
+            runtime=runtime,
+            configuration=self.configuration,
+        )
         last = _latest(db, "binding")
         if last and json.loads(last["data"]) == scope:
             return last["id"]
@@ -210,7 +222,7 @@ class Journal:
                 entry = json.loads(r["data"])
                 reasons = [
                     k
-                    for k in ("edition", "runtime", "epoch", "brief", "browser")
+                    for k in ("edition", "runtime", "epoch", "configuration", "brief", "browser")
                     if entry["scope"][k] != state.scope[k]
                 ]
                 if any(

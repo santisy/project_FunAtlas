@@ -7,6 +7,7 @@ from pathlib import Path
 
 from funatlas.studio.revisions import DEFAULT
 
+from .browser import Grant, Options
 from .server import Launch, Runtime, server
 
 
@@ -25,9 +26,21 @@ def main():
         action="store_true",
         help="Permit explicit metered public questions to DeepSeek Flash.",
     )
-    args = p.parse_args()
+    p.add_argument("--game", type=Path, help="Grant one local game folder for offline clicks.")
+    p.add_argument("--assets", type=Path, help="Add a shared assets folder to the granted build.")
+    for name in Options.model_fields:
+        p.add_argument("--" + name, type=int)
+    args = vars(p.parse_args())
+    game = args.pop("game")
+    assets = args.pop("assets")
+    settings = {name: args.pop(name) for name in Options.model_fields}
+    settings = {k: v for k, v in settings.items() if v is not None}
+    if (settings or assets) and not game:
+        p.error("Browser options require an explicit --game folder.")
+    if game:
+        args["game"] = Grant(game, assets, Options.model_validate(settings))
     os.umask(0o077)
-    with closing(Runtime(Launch(**vars(args)))) as runtime:
+    with closing(Runtime(Launch(**args))) as runtime:
         server(runtime).run(transport="stdio")
 
 

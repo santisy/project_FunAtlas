@@ -15,6 +15,7 @@ from funatlas.studio.sources import Digest, Key, Record
 
 from . import advice
 from .journal import Decision, Journal
+from .report import compact
 from .search import Query, Scope, Search, Selection, Text
 
 
@@ -184,7 +185,7 @@ class Conversation:
             "project_rules": ctx.brief,
             "prior_maker_proposals": proposals,
             "project_revision": ctx.cursor,
-            "current_playtest": ctx.trial,
+            "current_playtest": compact(ctx.trial) if ctx.trial else None,
             **data,
             "writer": writing,
             "search_ms": elapsed,

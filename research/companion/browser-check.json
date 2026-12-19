@@ -1,0 +1,920 @@
+{
+  "runtime": "035c39ed4a9b4140ccd390109cffe1696c0b0e3c144ae6fde0756ecc96f8932b",
+  "protocol": {
+    "settings": {
+      "seed": 733,
+      "width": 1366,
+      "height": 768,
+      "starts": 32,
+      "depth": 5
+    },
+    "chromium": "160.0.8195.19",
+    "driver": "41d82c47dbc045403a6da335655ae693201e09eaf156bf12dde7a1beccf736d1",
+    "protocol": "companion-clicks-1"
+  },
+  "prefix": "22",
+  "positions": 85,
+  "winners": [
+    "22441"
+  ],
+  "losses_checked": 63,
+  "browser_starts": 128,
+  "scope": "Every ending after the first two recorded slot choices. Other starts are outside this check.",
+  "routes": [
+    {
+      "slots": "22111",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "fish",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "dedf3340f4986d7c750c31a996dfac7c0e7ad95cc8a0b32988945fb79586fa92",
+      "last_chance": 3
+    },
+    {
+      "slots": "22112",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "fish",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "516bda42c84540e33d7e9fdbd8a029c1e5bee867f13c5c32f0f9db9854dc2ae6",
+      "last_chance": 3
+    },
+    {
+      "slots": "22113",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "fish",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "f4fdc6f9ff31ca89cf29ca679f55aeceec18df72382e996a1e9067ecae6a9c5b",
+      "last_chance": 3
+    },
+    {
+      "slots": "22114",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "fish",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "f430a8f00282c8023f19bef7f92c8816ccd1949852b9e05f0a2257f066c4e970",
+      "last_chance": 3
+    },
+    {
+      "slots": "22121",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "egg",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "a74db8222e93703db884f5b5c3676945826f8341a484127201c3a0c26645ed9e",
+      "last_chance": 3
+    },
+    {
+      "slots": "22122",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "egg",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "8268249a3306d4227eb80be43f311588838d9bffba7f0bf3934edb99de875846",
+      "last_chance": 3
+    },
+    {
+      "slots": "22123",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "egg",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "f697c7eacd8eafb07345c5b55f693d526b13305fa4b2c38ee7209daf5957d324",
+      "last_chance": 3
+    },
+    {
+      "slots": "22124",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "egg",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "509e37a73ee1cfdab5a04f18f9a5ffd727890987c68b931d91c053a74d2beb71",
+      "last_chance": 3
+    },
+    {
+      "slots": "22131",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "greens",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "db634baebd498582b73455cbab89c45aba4f2f62bdf43c1d40cdc13b8c26333d",
+      "last_chance": 3
+    },
+    {
+      "slots": "22132",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "greens",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "201df587f722c212442857440044d480cc3ec7023c63c4489a24acba83d86b65",
+      "last_chance": 3
+    },
+    {
+      "slots": "22133",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "greens",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "95f15be405c198e2ba82b43cc47262d4592663f912fc1d33dbf855614356c0f2",
+      "last_chance": 3
+    },
+    {
+      "slots": "22134",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "greens",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "9e60636eab883265aa620cb85d65412120c9f7b48e6fca2a8885926e192012d3",
+      "last_chance": 3
+    },
+    {
+      "slots": "22141",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "chili",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "658296ac42d825425b777d0ae59380eaeb077b2d444fe9388ac16cca0541983e",
+      "last_chance": 3
+    },
+    {
+      "slots": "22142",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "chili",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "96ac1c0d3b4070bf139cbf00494596a10f5c387f1ec2ddec4600e2612960e273",
+      "last_chance": 3
+    },
+    {
+      "slots": "22143",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "chili",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "b3f510213d14ee78b82c59760e8f8024d33cc8b76a9fc72be473e32f242dd51c",
+      "last_chance": 3
+    },
+    {
+      "slots": "22144",
+      "actions": [
+        "fish",
+        "greens",
+        "egg",
+        "chili",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "f1ab69b6dd141254863977abaa28430fa007e2d0004be458fb5e598ea5c7e57d",
+      "last_chance": 3
+    },
+    {
+      "slots": "22211",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "egg",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "cc01cc549df63a9ce282ffb257b64c27a26904a063ee25520e7f37ea0a3af2f2",
+      "last_chance": 3
+    },
+    {
+      "slots": "22212",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "egg",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "f4adcd5f2af0802981feb18ae1f53095d387ffea061a8e1a129ed9e8a46a543d",
+      "last_chance": 3
+    },
+    {
+      "slots": "22213",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "egg",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "7aab7aee3dc111984d56129dfa5cd01874e7488d6962beaeb5ac9e5de04d1e91",
+      "last_chance": 3
+    },
+    {
+      "slots": "22214",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "egg",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "e9baeb6d69a5b878d1ab6a289c9f91dc76fb6c7216471f1e8955d7ce2617a7b1",
+      "last_chance": 3
+    },
+    {
+      "slots": "22221",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "greens",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "08f96a31f128bb2654e1f7067e676f43514a40e61423dfd57319668e628c3fcc",
+      "last_chance": 3
+    },
+    {
+      "slots": "22222",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "greens",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "4f11648dfcb9a09cc6ff0b94171fb8e6950d57c1885d78ec95b6547ed5ec6d0f",
+      "last_chance": 3
+    },
+    {
+      "slots": "22223",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "greens",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "c85ecea804f565199b406c4dc58e57ecd9d8c1bf2e9860d6ded7d1c9038c0353",
+      "last_chance": 3
+    },
+    {
+      "slots": "22224",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "greens",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "28fe3dc07debf8b3ec2bed08944e0090a9e255b1baf2e6bf6b18459426d72cff",
+      "last_chance": 3
+    },
+    {
+      "slots": "22231",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "fish",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "49e0403fd58e6ef89d59d39e50bf023d82560b0c4efa923e5d1d745810353c4f",
+      "last_chance": 3
+    },
+    {
+      "slots": "22232",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "fish",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "bd85d2c8bbe1e468366ea4255795b236f254f4bea715a1d091339c7f57557e90",
+      "last_chance": 3
+    },
+    {
+      "slots": "22233",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "fish",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "16d8af040ed33cabfe4ae36b9f755a7940671f421fbc52efa8121b7a8dcbb27d",
+      "last_chance": 3
+    },
+    {
+      "slots": "22234",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "fish",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "4f670a358be45ad2a353fdb7897054d7330acaf1b00333bb009fc1fdbe735f0a",
+      "last_chance": 3
+    },
+    {
+      "slots": "22241",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "chili",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "b12addc98a0e19b59001c0b2e06e494e1afe80ebe9f68333dc27635485e405b7",
+      "last_chance": 3
+    },
+    {
+      "slots": "22242",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "chili",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "30df07bb88d6abd5ecf0307f906a6c6a21c56172ac2babd769f806315acea041",
+      "last_chance": 3
+    },
+    {
+      "slots": "22243",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "chili",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "720e5f6f7f82c023dcd335afeebee079ec55514ea9f1e9c915d979368e8efbe9",
+      "last_chance": 3
+    },
+    {
+      "slots": "22244",
+      "actions": [
+        "fish",
+        "greens",
+        "fish",
+        "chili",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "e7b09a42d577a8e92578d0c011149997f3f2f270b0e5f4037b7d252eecd098a8",
+      "last_chance": 3
+    },
+    {
+      "slots": "22311",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "egg",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "2ef6f461e7de2cdbc56de01440b414d80caa19efe6185b9e90189cdc864da611",
+      "last_chance": 3
+    },
+    {
+      "slots": "22312",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "egg",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "538346ec02b5467a73d28bdfc093ec87d4d4a789b7c5e7e3d2be9d6f1d9320c7",
+      "last_chance": 3
+    },
+    {
+      "slots": "22313",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "egg",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "dbf933b835f8b958655db4396f068c4909a61cc99041856ea7b9bbb4a37f6111",
+      "last_chance": 3
+    },
+    {
+      "slots": "22314",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "egg",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "63d748f3a9d01f15d21d2c21a503f6fd032373ab02b468f82744dcfcb696a562",
+      "last_chance": 3
+    },
+    {
+      "slots": "22321",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "fish",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "e7d4c7802c2682195e6b762c4db137a453c8447e6cea37ada62307a8e27a00f2",
+      "last_chance": 3
+    },
+    {
+      "slots": "22322",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "fish",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "8a63aa2df809d238e0d97a18509e7ae9821f6629ef22d4da2e0d29a19602535e",
+      "last_chance": 3
+    },
+    {
+      "slots": "22323",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "fish",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "e66498feb830c9ec72f35780b28bba9fc19606e4355ba876e6c5461d90596a15",
+      "last_chance": 3
+    },
+    {
+      "slots": "22324",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "fish",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "e310caa38522b7983e18488bada11bd4c8144c38482dbfb1eaf75dc48734c9d4",
+      "last_chance": 3
+    },
+    {
+      "slots": "22331",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "chili",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "f78d1fd0123ffb0fd105c62d7b4e9ccc3deaaaecf3cd1d7fa7ffd81fb8551e85",
+      "last_chance": 3
+    },
+    {
+      "slots": "22332",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "chili",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "770496f26e198e7a80bfd53e57c448f75d29ad6b3b2ff0ee11044c2d0c22d5de",
+      "last_chance": 3
+    },
+    {
+      "slots": "22333",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "chili",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "0346e18ebc45f48c5d2c02d85d373ac9cd1668a5d5e9a92b249673ade14f3fdc",
+      "last_chance": 3
+    },
+    {
+      "slots": "22334",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "chili",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "a320ed06d60e716123c3490cc86f38cf79d20aa3154fc922e684cc8d4a26692c",
+      "last_chance": 3
+    },
+    {
+      "slots": "22341",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "greens",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "12d7f2194668d76ed8dbba72ea5ae1af0fcdfd54e6b50aacdcf52e2effadb11b",
+      "last_chance": 3
+    },
+    {
+      "slots": "22342",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "greens",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "808cd6b80e9ed5e93db2b9aef61c7731f4d0c2db2dba3a3135f89a682ca333a0",
+      "last_chance": 3
+    },
+    {
+      "slots": "22343",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "greens",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "ae27a8cb179c85d2f04f5a7042c84de6d27d6d600c773e830b30e600973fe730",
+      "last_chance": 3
+    },
+    {
+      "slots": "22344",
+      "actions": [
+        "fish",
+        "greens",
+        "greens",
+        "greens",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "8c9696466a6ace05e41ca4bc2c88c0cad0ff3884dc355910f2cfb74c0c0f26bc",
+      "last_chance": 3
+    },
+    {
+      "slots": "22411",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "chili",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "aed840daed6c380e1d9ad4ffcb1e9b2f9df71cf8a1d22c05058308a8e28a08ec",
+      "last_chance": 4
+    },
+    {
+      "slots": "22412",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "chili",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "e40cda81359369ff0fb1f7599f35106ed716a822893604a8014ce2efd18e177d",
+      "last_chance": 4
+    },
+    {
+      "slots": "22413",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "chili",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "c81c652d07b0f363a2ab2566bb3b2c3e9faa739557d705e0c90c698072be7f22",
+      "last_chance": 4
+    },
+    {
+      "slots": "22414",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "chili",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "9c93fb2051bce780aeb78677f8e13b5dd8f74169c7b5c22c66223a1c81748eaa",
+      "last_chance": 4
+    },
+    {
+      "slots": "22421",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "fish",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "61166477ff83bd697b0138bec2f2af00ada91a1d7e2a9022badb8e8d004b52c8",
+      "last_chance": 4
+    },
+    {
+      "slots": "22422",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "fish",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "36d5f869e30efc3685fab7e1d62ed38416508e2f0f7db69a5f8dd3d07f7f2c3d",
+      "last_chance": 4
+    },
+    {
+      "slots": "22423",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "fish",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "04b3b6ec9552d8019fba6037d0ae4180e56db292b9cf90d6f7114dc93d0d5756",
+      "last_chance": 4
+    },
+    {
+      "slots": "22424",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "fish",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "626fa0afb2f2d45b7199c396fa69fdd82511dc95bfbb4dd772e9c9354d22ebd6",
+      "last_chance": 4
+    },
+    {
+      "slots": "22431",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "greens",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "1ad716fba3e49c2af2e82129a110e8c3743920a1072c09f93e4017a997d89b19",
+      "last_chance": 4
+    },
+    {
+      "slots": "22432",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "greens",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "1b4bad38fb32a95a01ab95a7af9b9c9a294014e215820021af168eb26de4bdae",
+      "last_chance": 4
+    },
+    {
+      "slots": "22433",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "greens",
+        "egg"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "771b2073bbb8dcaad47bda2a8062a2771482638999e3fcfe0e9c5917cb94acb2",
+      "last_chance": 4
+    },
+    {
+      "slots": "22434",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "greens",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "a2ea1472154a398ebaa54280de4cc03e2036a347d65d89cbcec42ca097705766",
+      "last_chance": 4
+    },
+    {
+      "slots": "22441",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "egg",
+        "egg"
+      ],
+      "phase": "won",
+      "stopped": null,
+      "trace": "d9c141f657a0e08d61b69b93c9540d211260c99eda6155ce88966ad7696e0cb4"
+    },
+    {
+      "slots": "22442",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "egg",
+        "fish"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "885c9d930dc608083557851267062b79e0af431e28b01e8e27d32ea2a9745688",
+      "last_chance": 5
+    },
+    {
+      "slots": "22443",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "egg",
+        "greens"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "3f6354bf263f4c71817a3db074d69bdf685c9ebc2435e1ac66472dd69b0bdccf",
+      "last_chance": 5
+    },
+    {
+      "slots": "22444",
+      "actions": [
+        "fish",
+        "greens",
+        "chili",
+        "egg",
+        "chili"
+      ],
+      "phase": "lost",
+      "stopped": null,
+      "trace": "fc16a5be215bedbb0863edacf63bff32db7787387b8c50059c4e5b0cd356b0a7",
+      "last_chance": 5
+    }
+  ]
+}
