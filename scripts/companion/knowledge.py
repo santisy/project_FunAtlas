@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from collections import Counter, defaultdict
+from collections.abc import Callable
 from contextlib import closing
 from dataclasses import dataclass
 from functools import cached_property
@@ -25,6 +26,7 @@ from research.decision_evidence.transfer.full import ROLES
 from . import screen
 from .reviewed import admissible, restored
 
+read_context: Callable[[Pack], dict[str, dict[str, Any]]] = context.load
 QUESTIONS = Path(__file__).with_name("tradeoffs.json")
 Role = Literal["developer", "rule", "player"]
 Admission = Literal["snapshot", "local_review", "operator_update"]
@@ -304,7 +306,7 @@ def load(update: Path | None = None) -> Knowledge:
     packet = json.loads(linked.DATA.read_bytes(), object_pairs_hook=no_duplicates)
     pairs = tuple(linked.Pair(**r) for r in packet["links"])
     knowledge = _combine(
-        bundle, original, supplemental, pairs, context.load(bundle.pack), None, hosted
+        bundle, original, supplemental, pairs, read_context(bundle.pack), None, hosted
     )
     if knowledge.revision != data["edition"]:
         raise ValueError("The reference edition no longer matches the checked decisions.")

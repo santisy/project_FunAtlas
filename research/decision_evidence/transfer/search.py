@@ -3,15 +3,11 @@
 from __future__ import annotations
 
 import sqlite3
-from collections.abc import Iterable
 from dataclasses import dataclass
 from hashlib import sha256
-from pathlib import Path
 
 import numpy as np
-from numpy.typing import NDArray
 
-from funatlas.embedding import Encoder
 from funatlas.encoder_assets import MODEL_REV
 from funatlas.studio import case_index, statement_index
 from funatlas.studio.statement_search import expression
@@ -23,9 +19,7 @@ MATRIX = ROOT / "interactions.f32"
 WIDTH = statement_index.WIDTH
 
 
-def vectors(
-    encoder: Encoder, translations: dict[str, dict[str, str]], path: Path = MATRIX
-) -> tuple[list[str], NDArray[np.float32]]:
+def vectors(encoder, translations, path=MATRIX):
     keys = sorted(k for k, v in translations.items() if v["state"] == "index")
     check(bool(keys), "Empty index")
     header = digest([MODEL_REV, WIDTH, [[k, translations[k]["text"]] for k in keys]]).encode()
@@ -56,7 +50,7 @@ def vectors(
     return keys, matrix
 
 
-def fuse(*lists: Iterable[str]) -> list[str]:
+def fuse(*lists):
     scores = {}
     for lane in lists:
         for rank, k in enumerate(lane, 1):

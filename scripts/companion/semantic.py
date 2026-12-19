@@ -5,15 +5,21 @@ from __future__ import annotations
 import argparse
 import os
 import tempfile
+from collections.abc import Callable
 from pathlib import Path
 
 import numpy as np
+from numpy.typing import NDArray
 
 from funatlas.config import Settings
 from funatlas.embedding import Encoder
-from research.decision_evidence.transfer.search import vectors
+from research.decision_evidence.transfer import search as historical
 
 from .knowledge import Knowledge, load
+
+vectors: Callable[
+    [Encoder, dict[str, dict[str, str]], Path], tuple[list[str], NDArray[np.float32]]
+] = historical.vectors
 
 
 def _texts(k: Knowledge) -> dict[str, dict[str, str]]:

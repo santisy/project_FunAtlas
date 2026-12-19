@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import sqlite3
 from collections import Counter
+from collections.abc import Iterable
 from dataclasses import dataclass
 from functools import cached_property
 from threading import Lock
@@ -19,11 +20,17 @@ from funatlas.studio.genres import Genre
 from funatlas.studio.names import normalize
 from funatlas.studio.sources import Key, Record
 from funatlas.studio.statement_search import expression
-from research.decision_evidence.transfer.search import fuse
+from research.decision_evidence.transfer import search as historical
 
 from .knowledge import Knowledge, Link, Role
 from .reviewed import outside_ok
 
+
+class Fusion(Protocol):
+    def __call__(self, *lanes: Iterable[str]) -> list[str]: ...
+
+
+fuse: Fusion = historical.fuse
 Text = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1200)]
 Detail = Literal["condition", "response", "condition_and_response"]
 TOKEN = re.compile("\x01([^\x02]+)\x02")
