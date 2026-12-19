@@ -79,3 +79,20 @@ We recorded these failures to distinguish development issues from successful rel
 - A browser runner with missing modules produced a failed run. We tested the standalone runtime described above. The observed controls are bounded by the adapter and selected routes. The playback cannot check an intention hidden from both the interface and adapter.
 - Rebuilding the screen after a missing-source guard changed one implementation digest. We compared the complete old and new decisions. The reference edition, membership, checked links and hosted subset stayed identical. The 14-file dataset verified byte for byte.
 - Running the wider research suite uncovered 27 failures or setup errors. Type annotations changed two pinned historical files and broke 13 checks. We restored the original files byte for byte and annotated their callers. The other 14 controls needed inputs from the earlier engine archive. We copied 19 exact files from the original archive after verifying its SHA-256. [The fixture builder](../maker_workflows/engine/fixtures.py) verifies the unpacked bytes. The tests use the actual local archive when present, even if it is incomplete. We retained the original assertions, including the negative controls on altered judgments, ties and discarded searches.
+
+## Checkout and download checks
+
+At `9bba61b` all **2,690 Studio tests passed** with the full database and encoder settings. This [separate manifest](studio-checks.json) covers all 201 tracked Studio test modules. We used five groups of test files with initial letters a–d, e–k, l–p, q–t and u–z. The check rejects duplicate test identities. These counts include unit tests as well as integration cases. PostgreSQL 17, pgvector and the cached encoder were available locally.
+
+An earlier run at `cfd2a21` had four failures in the Studio source allowlist. An alias for the older MCP configuration assumed the configuration was present even when only a single research file was being checked. The fix emits aliases only for validated entries. The original private ballot controls were retained. One group received a termination signal without an XML result and was rerun in full. The figures above are from the later complete run at one revision. The offline `make check`, the historical data overview check and the six original publication checks also passed there. Tests invoked twice by different commands do not add to the counts.
+
+Use a clean checkout with the [Studio prerequisites](../../STUDIO.md#connect-a-local-agent). The following commands assume the local database is ready.
+
+```sh
+make check
+uv run --frozen python -m research.data_recovery.overview --check
+uv run --frozen python -m pytest -q --full tests/studio --junitxml=dist/studio.xml
+uv run --frozen python -m research.companion.checks dist/studio.xml
+```
+
+[Offline pages](../../docs/demo/README.md) include the exact checked game and assignments. The [dataset checks](../../scripts/publication/README.md#verify-the-distribution) cover a separate distribution containing only citable notes. A successful local check does not mean a remote service has received a file.

@@ -14,6 +14,7 @@ ifneq ($(wildcard scripts/companion/tasks.mk),)
 	@echo "make demo            Play Honey Hop and compare the two makers on port 8867"
 	@echo "make mcp             Start the reference server on stdio after uv sync --frozen"
 	@echo "make reference-data  Export JSON Lines, relationships and source checksums"
+	@echo "make dataset         Build and verify the four Hugging Face tables locally"
 	@echo "make experiments     Read 480 assigned questions and their results offline"
 	@echo "make companion-test  Run the local reference and conversation tests"
 	@echo "make studio-mcp      Start the earlier PostgreSQL gateway"

@@ -27,3 +27,16 @@ companion-test:
 
 test: companion-test
 check: companion-check
+
+# The dataset reader is optional and lives outside the agent environment.
+DATASET_PYTHON = uv run --no-project --no-env-file --python 3.13 --with-requirements scripts/publication/requirements.txt python
+
+.PHONY: dataset publication-check
+dataset: reference-data
+	@$(DATASET_PYTHON) -m scripts.publication.hub
+	@$(DATASET_PYTHON) -m scripts.publication.private_upload
+
+publication-check:
+	$(UV) ruff format --check scripts/publication tests/publication
+	$(UV) ruff check scripts/publication tests/publication
+	$(UV) python -m pytest -q tests/publication

@@ -45,7 +45,7 @@ Run `uv sync --frozen` once. Use [the included MCP configuration](.mcp.json) or 
 
 Coverage varies. The 4,573 games with Steam review notes have a median of two notes each. Of those games, 1,836 have just one.
 
-Run `make reference-data` to export JSON Lines, schemas and checksums. The [data guide](research/companion/quality.md) explains the 10 design questions, 176 links, source filters and missing detail. Raw reviews stay out of the export.
+Run [`make dataset`](scripts/publication/README.md) for four local Parquet tables or `make reference-data` for the full JSON Lines export. The [data guide](research/companion/quality.md) covers 10 design questions, 176 links and the limits of each source.
 
 ## Why keep a library?
 
