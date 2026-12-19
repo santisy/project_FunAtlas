@@ -5,11 +5,11 @@
   </picture>
 </p>
 
-**FunAtlas gives AI game makers a library of real game examples and a browser playtester.** Over MCP, an agent can inspect a player’s account, challenge an assumption and replay the move that lost a round.
+**FunAtlas gives AI game makers a library of real game examples and a browser playtester.** An agent can check a player’s account, challenge a suggestion and replay the move that lost a round.
 
 [Download Honey Hop](docs/demo/FunAtlas-Honey-Hop.zip?raw=1) · [Browse 480 experiment cases](docs/demo/FunAtlas-Experiments.zip?raw=1) · [View a playtest report](docs/demo/FunAtlas-Playtest.zip?raw=1)
 
-Each [download](docs/demo/README.md) opens offline. Unzip it and open the HTML file.
+Unzip any [download](docs/demo/README.md) and open the HTML file offline.
 
 ## Try it
 
@@ -25,11 +25,13 @@ make try
 
 ## Play the demo
 
+[![Honey Hop opening choices. Poppy gives two drops, Daisy gives three and Bluebell gives four.](docs/demo/honey-hop.png)](docs/demo/FunAtlas-Honey-Hop.zip?raw=1)
+
 Run `make demo` and open [127.0.0.1:8867](http://127.0.0.1:8867/). Two agents got the same brief and artwork. One had FunAtlas. Fill the honey jar in three visits, then switch versions. Vote to see their [prompts, decisions, tool calls and replays](scripts/companion/demo/README.md) side by side.
 
 ## Connect a local agent
 
-Run `uv sync --frozen` once. Use [the included MCP configuration](.mcp.json) or launch `make mcp` over stdio from this folder. [Codex and other clients](scripts/companion/README.md#configure-mcp-over-stdio) can use an absolute path.
+FunAtlas uses the Model Context Protocol (MCP). Run `uv sync --frozen` once. Use [the included configuration](.mcp.json) or launch `make mcp` over stdio from this folder. [Codex and other clients](scripts/companion/README.md#configure-mcp-over-stdio) can use an absolute path.
 
 - [Challenge a reference](scripts/companion/README.md#remember-a-private-design-decision) and revisit a decision after a build changes. Project feedback stays private. A shared update needs a source and explicit approval.
 - [Playtest a build](scripts/companion/README.md#playtest-a-build) with a small browser adapter for turn-based games. Replay a loss and check whether another move could still win.
