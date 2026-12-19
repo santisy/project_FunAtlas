@@ -1,0 +1,27 @@
+<dialog id="ballot" aria-labelledby="vote-title">
+  <button class="x" aria-label="Back to the game" type="button">×</button>
+  <h2 id="vote-title">Which would you play again?</h2>
+  <p>Both games used the same art and the same brief. Choose before seeing how they were made.</p>
+  <form id="feedback">
+    <fieldset><legend>Your choice</legend>
+      <label><input type="radio" name="pick" value="A" required><span>Test A</span></label>
+      <label><input type="radio" name="pick" value="B"><span>Test B</span></label>
+      <label><input type="radio" name="pick" value="tie"><span>No favorite</span></label>
+    </fieldset>
+    <label for="notes">What made the difference? <small>Optional</small></label>
+    <textarea id="notes" rows="3" maxlength="1000" placeholder="A choice I liked, a rule I missed…"></textarea>
+    <p id="consent"></p>
+    <button id="submit" type="submit">Save and show the makers</button>
+  </form>
+</dialog>
+<dialog id="results" aria-labelledby="story-title">
+  <div class="result-header">
+    <div><h2 id="story-title">How they were made</h2><p id="receipt" role="status" aria-live="polite"></p></div>
+    <button class="x" aria-label="Back to the game" type="button">×</button>
+  </div>
+  <div id="evidence"></div>
+  <div class="result-footer">
+    <button id="back" type="button">Play again</button>
+    <button id="fresh" type="button">New comparison</button>
+  </div>
+</dialog>
