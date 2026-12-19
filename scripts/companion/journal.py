@@ -1,0 +1,242 @@
+"""Private, append-only project history. Only the launch command selects a project or a build."""
+
+from __future__ import annotations
+
+import json
+import sqlite3
+from dataclasses import dataclass
+from datetime import UTC, datetime
+from pathlib import Path
+from typing import Annotated
+
+from pydantic import Field, StringConstraints, TypeAdapter
+
+from funatlas.studio.revisions import DEFAULT, Project, code
+from funatlas.studio.sources import Digest, Key, Record
+
+from .knowledge import Knowledge
+
+Line = Annotated[str, StringConstraints(strip_whitespace=True, min_length=2, max_length=450)]
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS maker_history(
+    seq INTEGER PRIMARY KEY, id TEXT UNIQUE NOT NULL, kind TEXT NOT NULL,
+    utc TEXT NOT NULL, data TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS maker_kind ON maker_history(kind,seq);
+"""
+
+
+class Brief(Record):
+    goal: Line
+    rules: tuple[Line, ...] = Field(min_length=1, max_length=8)
+    observation: Line | None = None
+
+
+class Decision(Record):
+    change: Line
+    rationale: Line
+    test: Line
+    reconsider_if: Line
+    references: tuple[Key, ...] = Field(default=(), max_length=8)
+
+
+@dataclass(frozen=True)
+class Binding:
+    edition: str
+    pack: object
+
+
+@dataclass(frozen=True)
+class State:
+    cursor: str
+    scope: dict
+    brief: dict | None
+    last_trial: dict | None
+    review_events: dict[str, int]
+
+
+def _latest(db: sqlite3.Connection, kind: str | None = None):
+    if kind is None:
+        return db.execute("SELECT * FROM maker_history ORDER BY seq DESC LIMIT 1").fetchone()
+    return db.execute(
+        "SELECT * FROM maker_history WHERE kind=? ORDER BY seq DESC LIMIT 1", (kind,)
+    ).fetchone()
+
+
+def _append(db, kind, data):
+    last = _latest(db)
+    utc = datetime.now(UTC).isoformat()
+    raw = json.dumps(
+        data, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False
+    )
+    if len(raw.encode()) > 256_000:
+        raise ValueError("This record exceeds the local size limit.")
+    ident = code([last["id"] if last else None, kind, utc, data])
+    db.execute(
+        "INSERT INTO maker_history(id,kind,utc,data) VALUES(?,?,?,?)", (ident, kind, utc, raw)
+    )
+    return ident
+
+
+class Journal:
+    """A build transition is a new epoch, even after restoring old bytes."""
+
+    def __init__(
+        self, k: Knowledge, slug: str, root: Path = DEFAULT, *, runtime: str | None = None
+    ):
+        self.k = k
+        self.project = Project(Binding(k.revision, k.pack), slug, root)
+        with self.project.open(write=True) as db:
+            for command in SCHEMA.strip().split(";"):
+                if command.strip():
+                    db.execute(command)
+            self._epoch = self._bind(db, runtime)
+
+    def _bind(self, db, runtime):
+        if runtime is not None:
+            TypeAdapter(Digest).validate_python(runtime)
+        scope = dict(project=self.project.slug, edition=self.k.revision, runtime=runtime)
+        last = _latest(db, "binding")
+        if last and json.loads(last["data"]) == scope:
+            return last["id"]
+        return _append(db, "binding", scope)
+
+    def bind_build(self, runtime: str | None):
+        with self.project.open(write=True) as db:
+            self._current(db)
+            epoch = self._bind(db, runtime)
+        self._epoch = epoch
+
+    def _current(self, db) -> State:
+        binding = _latest(db, "binding")
+        if not binding or binding["id"] != self._epoch:
+            raise ValueError(
+                "Another session changed the project build or edition. Reopen this session."
+            )
+        last = _latest(db)
+        scope = json.loads(binding["data"])
+        scope["epoch"] = binding["id"]
+        brief = _latest(db, "brief")
+        scope["brief"] = brief["id"] if brief else None
+        trial = _latest(db, "browser")
+        report = json.loads(trial["data"]) if trial else None
+        if report and report["scope"] != scope:
+            report = None
+        scope["browser"] = trial["id"] if report else None
+        changes = dict(
+            db.execute(
+                """SELECT s.evidence,max(e.seq) FROM submissions s JOIN events e ON s.id=e.id
+               WHERE s.edition=? GROUP BY s.evidence""",
+                (self.k.revision,),
+            )
+        )
+        cursor = code([self.project.slug, scope, last["id"], changes])
+        return State(
+            cursor,
+            scope,
+            json.loads(brief["data"]) if brief else None,
+            report["summary"] if report else None,
+            changes,
+        )
+
+    def state(self):
+        with self.project.open() as db:
+            return self._current(db)
+
+    def _expected(self, db, expected):
+        state = self._current(db)
+        if state.cursor != expected:
+            raise ValueError("Project history changed. Read the current revision before writing.")
+        return state
+
+    def set_brief(self, brief: Brief, expected: str):
+        with self.project.open(write=True) as db:
+            state = self._expected(db, expected)
+            data = brief.model_dump(mode="json")
+            if state.brief != data:
+                _append(db, "brief", data)
+            return self._current(db).cursor
+
+    def decide(self, edit: Decision, expected: str, *, question: str, turn: str):
+        with self.project.open(write=True) as db:
+            state = self._expected(db, expected)
+            if not state.brief:
+                raise ValueError("Record the goal and fixed rules before a project decision.")
+            if (
+                len(set(edit.references)) != len(edit.references)
+                or not set(edit.references) <= self.k.index.keys()
+            ):
+                raise ValueError("Record distinct active evidence keys.")
+            dependencies = {k: state.review_events.get(k, 0) for k in edit.references}
+            data = dict(
+                scope=state.scope,
+                dependent_reviews=dependencies,
+                decision=edit.model_dump(mode="json"),
+                question=question,
+                turn=turn,
+            )
+            ident = _append(db, "proposal", data)
+            return {"id": ident, "revision": self._current(db).cursor, "status": "maker proposal"}
+
+    def record_browser(self, summary: dict, expected: str):
+        """Called exclusively after host-side replay. The MCP schema has no report input."""
+        with self.project.open(write=True) as db:
+            state = self._expected(db, expected)
+            if not state.scope["runtime"] or summary["runtime"] != state.scope["runtime"]:
+                raise ValueError("This playtest belongs to a different game build.")
+            scope = {k: v for k, v in state.scope.items() if k != "browser"}
+            if state.last_trial != summary:
+                _append(db, "browser", dict(scope=scope, summary=summary))
+            return self._current(db).cursor
+
+    def previous_browser(self, report: str) -> dict:
+        with self.project.open() as db:
+            self._current(db)
+            for r in db.execute(
+                "SELECT data FROM maker_history WHERE kind='browser' ORDER BY seq DESC"
+            ):
+                saved = json.loads(r["data"])["summary"]
+                if saved["report"] == report:
+                    return saved
+        raise ValueError("No such previous browser report in this project.")
+
+    def history(self, limit=8) -> dict:
+        with self.project.open() as db:
+            state = self._current(db)
+            current, stale = [], []
+            for r in db.execute(
+                "SELECT * FROM maker_history WHERE kind='proposal' ORDER BY seq DESC"
+            ):
+                entry = json.loads(r["data"])
+                reasons = [
+                    k
+                    for k in ("edition", "runtime", "epoch", "brief", "browser")
+                    if entry["scope"][k] != state.scope[k]
+                ]
+                if any(
+                    state.review_events.get(k, 0) != seq
+                    for k, seq in entry["dependent_reviews"].items()
+                ):
+                    reasons.append("reference review")
+                if reasons:
+                    stale.append(dict(id=r["id"], changed=reasons))
+                elif len(current) < limit:
+                    current.append(
+                        dict(
+                            id=r["id"],
+                            utc=r["utc"],
+                            question=entry["question"],
+                            **entry["decision"],
+                        )
+                    )
+            return dict(
+                revision=state.cursor,
+                brief=state.brief,
+                edition=state.scope["edition"],
+                runtime=state.scope["runtime"],
+                browser=state.last_trial,
+                maker_proposals=current,
+                invalidated=len(stale),
+                recent_invalidations=stale[:limit],
+                boundary="Project proposals remain hypotheses. A new build, brief, report or source review can invalidate them.",
+            )
