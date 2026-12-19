@@ -1,0 +1,591 @@
+{
+  "scope": "Small stratified reading of published paraphrases only. No inference about release safety or population share.",
+  "counts": {
+    "included": {
+      "event": 25,
+      "mechanic": 23
+    },
+    "held": {
+      "mechanic": 18,
+      "event": 30
+    }
+  },
+  "ratings": [
+    {
+      "id": 1,
+      "key": "g2074800-rf555ff519af1dd-a7d2dbff1d",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 2,
+      "key": "g593640-r193c0fb68e2921-f1a3836c34",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 3,
+      "key": "g1475840-racde605f59c58c-614d274f25",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 4,
+      "key": "g266010-r50c77e5d529403-d7dd6e57af",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 5,
+      "key": "g3493400-d9422059435f929-76d7cf3d4f",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 6,
+      "key": "g2438970-r29d57d94600872-53af958aca",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 7,
+      "key": "g3043310-r95b812d01abf41-4a5644278c",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 8,
+      "key": "g1584840-r6d9dbcdb64b5bf-eae9400702",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 9,
+      "key": "g1358140-r08e40b98a2ffeb-08e40b98a2",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 10,
+      "key": "g943380-r24b9ccbb8df964-e0646cfa99",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 11,
+      "key": "g5019170-r3f58d94e5057ee-e8bdfa682d",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 12,
+      "key": "g1803400-r7e56a5a105c7f5-7e56a5a105",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 13,
+      "key": "g4122810-rce52c197359c52-d8de7106c8",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 14,
+      "key": "g965120-raa7426a2e4b3dc-47fb664c5f",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 15,
+      "key": "g1226970-rc97178b3f20afd-b02524bf22",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 16,
+      "key": "g1131190-rf56f7db7f25b20-f56f7db7f2",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 17,
+      "key": "g1334330-r09eb341d2ad8fc-4a6766a0d5",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 18,
+      "key": "g1906020-r190eeef0979b08-75c5181124",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 19,
+      "key": "g463980-r7a6c3af7c2b506-5386d1a65f",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 20,
+      "key": "g504310-rb36e276729134c-e457e25f4c",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 21,
+      "key": "g2216360-rbaa2ede2d5142e-8fa6d80de6",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 22,
+      "key": "g883680-r339171c6879811-08f10a58a8",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 23,
+      "key": "g1128810-r1f81d2a513ee00-4200b1064b",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 24,
+      "key": "g2795380-r91e59782bad454-6cfbbc4a4b",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 25,
+      "key": "g3410180-r5f1245458d30f7-619531e030",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 26,
+      "key": "g3488840-r928d7717eae942-ae0a0f748f",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 27,
+      "key": "g3942580-rc85e92be114f36-e63ae8558e",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 28,
+      "key": "g4572120-r3912788ad57266-aeae1609aa",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 29,
+      "key": "g428080-r534037d57ed5ad-5479100b41",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 30,
+      "key": "g1689350-rfc846e7cdbc674-48afba12f0",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 31,
+      "key": "chrono-r0310ba267551b7-fe8ab39d6d",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 32,
+      "key": "g2176180-rfe45b0c2d3cd3a-bd8cc35246",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 33,
+      "key": "g3943430-rffb91daaa1c995-a272cf7d4c",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 34,
+      "key": "g1773560-re74eab7efef919-7cadc986ba",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 35,
+      "key": "g3699650-r5677d37d0eace6-77d761464a",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 36,
+      "key": "g583760-r078ba4142d328d-067a308d49",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 37,
+      "key": "g2338140-r1027a24c450632-b211e97dc9",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 38,
+      "key": "g535700-r03b5765301dd16-a558179bd7",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 39,
+      "key": "g904570-r1382d38dbb1912-2477c2768c",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 40,
+      "key": "g2289750-r871d6118add92d-871d6118ad",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 41,
+      "key": "g3451440-r078f0324280028-74b4e8a6c3",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 42,
+      "key": "g385770-r19831f5758399a-f9eaa932b7",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 43,
+      "key": "g736260-re38c9cdc022ea2-ca49ed05da",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 44,
+      "key": "g2842800-r1768f7045b2e50-1768f7045b",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 45,
+      "key": "g4300180-rc594d9028c6305-5986e9fa76",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 46,
+      "key": "g2488370-r268657462c1700-d3d24d0a7a",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 47,
+      "key": "g253290-r2299bccbdf330a-4596266178",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 48,
+      "key": "g4193300-r64adb757496778-e9c330ff80",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 49,
+      "key": "g1383050-r166c59929b8e0a-fcca5a8996",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 50,
+      "key": "g518060-r89b8123781eb36-d0cd61f3ba",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 51,
+      "key": "g862570-r556aa1d02095ff-a343205147",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 52,
+      "key": "g3835880-r3b14b36bf03e25-bd2d4235f5",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 53,
+      "key": "g732430-r364a5dff25dddf-ca7db2587e",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 54,
+      "key": "g3238420-r51aa26ffa1b931-16de57f997",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 55,
+      "key": "g2723430-r147518657556e1-86e7784006",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 56,
+      "key": "g4356400-r4858fd6032433f-930ecf8400",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 57,
+      "key": "g1543280-r70c824496d4da1-0cbc877472",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 58,
+      "key": "g861960-r327277cef12d7e-413493730f",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 59,
+      "key": "g5269790-rc70a7e2ddfcb62-47790cd11c",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 60,
+      "key": "g1935490-r106026cd7df3c2-84b877aff8",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 61,
+      "key": "g4304930-rd159db0a2c5b29-a1b71364ef",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 62,
+      "key": "g1256490-r501c86057d0734-9e88e8a53e",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 63,
+      "key": "g1810050-r3ada15bc775c21-1c173affa5",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 64,
+      "key": "g3904080-r3dd1dd33a3cf03-cdd2ed3a7a",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 65,
+      "key": "g2770160-r19694db8a046d7-1f4335d137",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 66,
+      "key": "g893050-r94bd7a4a7c87b5-424818f991",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 67,
+      "key": "g3282420-r84a95294a25300-2c15cedd1a",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 68,
+      "key": "g1622400-r94941c7aa7de23-8080cfa9fc",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 69,
+      "key": "g1142080-r6e18b6f980880b-a4e7a6d597",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 70,
+      "key": "g2109390-rd0b20b9e59a8e9-54563df4e6",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 71,
+      "key": "g2084050-r743fa24540e045-743fa24540",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 72,
+      "key": "g238260-r550509bd44be16-b38be1269d",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 73,
+      "key": "g770810-r36407a62509463-36407a6250",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 74,
+      "key": "g3334520-r3c54b294b2196c-e54d973688",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 75,
+      "key": "g511470-rc96fc60a928012-2d4a963a94",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 76,
+      "key": "g3846050-r556d8167e81264-556d8167e8",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 77,
+      "key": "g3656680-rb921143922c329-7a602c433e",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 78,
+      "key": "g2443780-r37d011971cd447-dd7476349f",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 79,
+      "key": "g1420540-r5aba117295c806-71cd6ca600",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 80,
+      "key": "g3382390-r94a33db6fe735a-f766018728",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 81,
+      "key": "g2919650-r232738e6aaee0c-60c2d7f861",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 82,
+      "key": "g3536380-rbd95c0376707f0-9226e08410",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 83,
+      "key": "g3353800-r0c15cbb7bbbfa1-baeb1a8880",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 84,
+      "key": "g2118810-re446abb7896ffd-c4e384d46a",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 85,
+      "key": "g1149620-rcc733299dd0f32-cc733299dd",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 86,
+      "key": "g3180150-r7c1569bdea64cd-5f11bdd1e2",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 87,
+      "key": "g3343160-r9a6c2ccf89e0ee-d892ba3d5b",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 88,
+      "key": "g1354830-r4079ac4074e374-380aa6d985",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 89,
+      "key": "g731650-r4f34122e7536bc-b133d6f5d8",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 90,
+      "key": "g2185470-r7d4e9e0cd40968-568bf3fddf",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 91,
+      "key": "g552160-rdff793aa0c48e9-dff793aa0c",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 92,
+      "key": "g380360-ra1379556446170-8f9406300c",
+      "status": "held",
+      "label": "mechanic"
+    },
+    {
+      "id": 93,
+      "key": "g2974650-r93da5d83a04424-3f73a0d6bc",
+      "status": "included",
+      "label": "event"
+    },
+    {
+      "id": 94,
+      "key": "g996370-rc69527f079a64e-20f01f85c8",
+      "status": "held",
+      "label": "event"
+    },
+    {
+      "id": 95,
+      "key": "g2695500-r05cba821baabd9-acbee3bbe4",
+      "status": "included",
+      "label": "mechanic"
+    },
+    {
+      "id": 96,
+      "key": "g1492620-rea24bc293f5b4b-ea24bc293f",
+      "status": "included",
+      "label": "event"
+    }
+  ]
+}

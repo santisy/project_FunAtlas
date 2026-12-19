@@ -1,0 +1,266 @@
+"""A versioned view of published notes. Editorial questions never become observations."""
+
+from __future__ import annotations
+
+import json
+from collections import Counter, defaultdict
+from contextlib import closing
+from dataclasses import dataclass
+from functools import cached_property
+from pathlib import Path
+from typing import Literal
+
+from pydantic import Field, TypeAdapter
+
+from funatlas.studio import discovery, interactions, snapshot, updates
+from funatlas.studio.pack import Pack
+from funatlas.studio.reader import no_duplicates
+from funatlas.studio.revisions import code
+from funatlas.studio.sources import Digest, Key, Record
+from research.decision_evidence.lab import linked
+from research.decision_evidence.lab.library import Released, Supplement
+from research.decision_evidence.transfer.corpus import admissible
+from research.decision_evidence.transfer.full import ROLES
+
+from .reviewed import restored
+
+QUESTIONS = Path(__file__).with_name("tradeoffs.json")
+Role = Literal["developer", "rule", "player"]
+Kind = Literal["rule_and_player", "different_reactions", "player_and_change"]
+
+
+class Tradeoff(Record):
+    key: Key
+    topics: tuple[Key, ...] = Field(min_length=1)
+    question: str = Field(min_length=12)
+    benefit: str = Field(min_length=12)
+    risk: str = Field(min_length=12)
+    alternative: str = Field(min_length=12)
+    test: str = Field(min_length=12)
+
+
+class Link(Record):
+    kind: Kind
+    first: Key
+    second: Key
+    mechanic: str = Field(min_length=1)
+    receipt: Digest
+
+    def other(self, key: str) -> str:
+        if key not in {self.first, self.second}:
+            raise ValueError("A link must contain the requested note.")
+        return self.second if self.first == key else self.first
+
+
+class IndexRow(Record):
+    key: Key
+    role: Role
+    admission: Literal["snapshot", "local_review", "operator_update"]
+    tradeoffs: tuple[Key, ...]
+    annotation: Supplement | None
+    receipt: Digest
+
+
+def themes(pack: Pack) -> dict[str, Tradeoff]:
+    data = json.loads(QUESTIONS.read_bytes(), object_pairs_hook=no_duplicates)
+    values = TypeAdapter(list[Tradeoff]).validate_python(data)
+    index = {v.key: v for v in values}
+    if (
+        len(index) != len(values)
+        or any(len(set(v.topics)) != len(v.topics) for v in values)
+        or {t for v in values for t in v.topics} != pack.topics.keys()
+    ):
+        raise ValueError("Provide unique questions and cover all known design topics.")
+    return index
+
+
+def role(pack: Pack, key: str) -> Role:
+    return ROLES[pack.sources[pack.notes[key].source].channel]
+
+
+def connections(book: Released, allowed: frozenset[str]) -> tuple[Link, ...]:
+    """Retain only independent documents with known roles on the same title."""
+    p = book.pack
+    output: list[Link] = []
+    seen = set()
+
+    def add(kind: Kind, a: str, b: str, mechanic: str) -> None:
+        if a not in allowed or b not in allowed:
+            return
+        expected = {
+            "rule_and_player": ("rule", "player"),
+            "different_reactions": ("player", "player"),
+            "player_and_change": ("player", "developer"),
+        }
+        identity = frozenset((a, b))
+        if (
+            p.apps[a] != p.apps[b]
+            or p.notes[a].digest == p.notes[b].digest
+            or (role(p, a), role(p, b)) != expected[kind]
+            or identity in seen
+        ):
+            raise ValueError("Invalid knowledge link.")
+        seen.add(identity)
+        output.append(
+            Link(
+                kind=kind,
+                first=a,
+                second=b,
+                mechanic=mechanic,
+                receipt=code([p.revision, kind, a, b, mechanic]),
+            )
+        )
+
+    for pair in linked.validate(
+        book, json.loads(linked.DATA.read_bytes(), object_pairs_hook=no_duplicates)
+    ):
+        add("rule_and_player", pair.rule, pair.player, pair.operation)
+    for pair in p.views:
+        add("different_reactions", pair.positive, pair.negative, pair.mechanic)
+    for pair in p.timeline:
+        add("player_and_change", pair.review, pair.change, pair.mechanic)
+    return tuple(output)
+
+
+@dataclass(frozen=True)
+class Knowledge:
+    base: snapshot.Snapshot
+    pack: Pack
+    questions: dict[str, Tradeoff]
+    index: dict[str, IndexRow]
+    links: tuple[Link, ...]
+    highlights: dict[str, interactions.Hint]
+    revision: str
+
+    @cached_property
+    def neighbors(self) -> dict[str, list[Link]]:
+        result = defaultdict(list)
+        for edge in self.links:
+            result[edge.first].append(edge)
+            result[edge.second].append(edge)
+        return dict(result)
+
+    @cached_property
+    def by_app(self) -> dict[int, frozenset[str]]:
+        keys = self.index.keys()
+        return {
+            app: frozenset(k for k in values if k in keys)
+            for app, values in self.pack.anchors.items()
+        }
+
+    def related(self, keys: list[str], available: set[str]) -> list[Link]:
+        return list(
+            dict.fromkeys(
+                link
+                for k in keys
+                if k in available
+                for link in self.neighbors.get(k, [])
+                if link.other(k) in available
+            )
+        )
+
+    def inspect(self, key: str, receipt: str | None = None) -> dict:
+        item = self.index.get(key)
+        if not item or (receipt is not None and item.receipt != receipt):
+            raise ValueError("The citation is missing or belongs to a different edition.")
+        row = discovery.describe(self.pack, self.pack.revision, [key]).records[0]
+        return {
+            "dataset": self.pack.revision,
+            "edition": self.revision,
+            "reference": item.model_dump(mode="json"),
+            "evidence": row.model_dump(mode="json", exclude_none=True),
+            "audit": self.base.grades.get(key),
+            "highlight": self.highlights[key].model_dump(mode="json")
+            if key in self.highlights
+            else None,
+        }
+
+    def summary(self) -> dict:
+        return {
+            "edition": self.revision,
+            "dataset": self.pack.revision,
+            "base": self.base.pack.revision,
+            "catalog": len(self.pack.catalog),
+            "records": len(self.pack.apps),
+            "store_leads": len(self.pack.proposals),
+            "topics": len(self.pack.topics),
+            "tradeoffs": len(self.questions),
+            "references": len(self.index),
+            "titles": len({self.pack.apps[k] for k in self.index}),
+            "roles": dict(Counter(v.role for v in self.index.values())),
+            "links": dict(Counter(e.kind for e in self.links)),
+            "admission": dict(Counter(v.admission for v in self.index.values())),
+            "linked_titles": len({self.pack.apps[e.first] for e in self.links}),
+            "context": dict(
+                Counter(v.annotation.kind for v in self.index.values() if v.annotation)
+            ),
+            "withheld": len(self.pack.notes) - len(self.index),
+        }
+
+
+def assemble(book: Released, update: Path | None = None) -> Knowledge:
+    """Attach operator-approved child editions after checking all original link identities."""
+    base = book.pack
+    if base is None:
+        raise ValueError("Use the complete bundled edition to build the companion.")
+    bundle = snapshot.Snapshot(base, snapshot.manifest(), book.grades)
+    if bundle.manifest.revision != base.revision:
+        raise ValueError("The reference snapshot changed.")
+    supplemental = restored(book)
+    edges = connections(book, book.allowed | supplemental)
+    questions = themes(base)
+    highlights = interactions.load(base)
+    pack = updates.load(base, update).pack if update else base
+    allowed = (book.allowed | supplemental).union(
+        k for k in pack.notes.keys() - base.notes.keys() if admissible(pack.notes[k].statement)
+    )
+    rows = {}
+    for key in sorted(allowed):
+        note = pack.notes[key]
+        extra = book.more.get(key)
+        tags = tuple(q for q, t in questions.items() if set(t.topics).intersection(note.topics))
+        if note.digest != pack.sources[note.source].sha256:
+            raise ValueError("The note changed its source.")
+        admission = (
+            "local_review"
+            if key in supplemental
+            else "operator_update"
+            if key not in base.notes
+            else "snapshot"
+        )
+        stamp = code(
+            [
+                pack.revision,
+                key,
+                note.digest,
+                note.span.sha256,
+                note.statement,
+                note.limit,
+                tags,
+                extra,
+                admission,
+            ]
+        )
+        rows[key] = IndexRow(
+            key=key,
+            role=role(pack, key),
+            admission=admission,
+            tradeoffs=tags,
+            annotation=extra,
+            receipt=stamp,
+        )
+    revision = code(
+        [
+            "funatlas-companion-1",
+            pack.revision,
+            [q.model_dump(mode="json") for q in questions.values()],
+            [e.receipt for e in edges],
+            [v.receipt for v in rows.values()],
+        ]
+    )
+    return Knowledge(bundle, pack, questions, rows, edges, highlights, revision)
+
+
+def load(update: Path | None = None) -> Knowledge:
+    with closing(Released()) as book:
+        return assemble(book, update)

@@ -1,0 +1,92 @@
+[
+  {
+    "key": "automation",
+    "topics": ["automation", "queue", "return"],
+    "question": "After the game takes over a chore, which decisions still matter?",
+    "benefit": "Delegating repeated work can give the player time to plan.",
+    "risk": "The player may be able to finish by waiting, or a worker may undo a plan.",
+    "alternative": "There may be no useful choice of goals even before automation unlocks.",
+    "test": "Start from the same partially filled queue. Try two production plans and waiting. Compare the reachable goals and any work that was lost."
+  },
+  {
+    "key": "randomness",
+    "topics": ["agency", "draw"],
+    "question": "Can the player make a plan when the next draw or roll is uncertain?",
+    "benefit": "A surprise can reward adapting a plan.",
+    "risk": "A poor roll can leave only one useful action.",
+    "alternative": "The hand may contain the right cards but lack energy, a target or a legal order.",
+    "test": "Repeat the same draw with and without a reroll. Count distinct affordable actions that can still reach the goal."
+  },
+  {
+    "key": "hints",
+    "topics": ["puzzle", "clarity"],
+    "question": "What can a hint explain while leaving the solution to the player?",
+    "benefit": "A preview can make the consequence of an unfamiliar action clear.",
+    "risk": "Showing the best move may remove the discovery that makes the puzzle interesting.",
+    "alternative": "The obstacle might be finding the control or understanding the goal.",
+    "test": "Ask players to predict one action before and after a rule hint. Track correct predictions and independent solutions separately."
+  },
+  {
+    "key": "retries",
+    "topics": ["recovery", "loss"],
+    "question": "How much should a mistake cost?",
+    "benefit": "An undo or checkpoint can make an unfamiliar move worth trying.",
+    "risk": "A free reset can make a commitment feel disposable.",
+    "alternative": "The player may have lost the chance to win long before the game showed the loss.",
+    "test": "Find the last move where a different choice could still win. Compare going back one move with restarting from that decision."
+  },
+  {
+    "key": "variety",
+    "topics": ["variety", "draft", "synergy"],
+    "question": "Do different builds change how the next turn is played?",
+    "benefit": "A new combination can reward trying a different strategy.",
+    "risk": "Extra cards can dilute a deck while leaving the same winning plan.",
+    "alternative": "A winning combination may exist but be hard to recognize in the interface.",
+    "test": "Offer two rewards and the option to skip. Replay the same encounters and compare which actions each build makes possible."
+  },
+  {
+    "key": "progression",
+    "topics": ["scaling", "economy", "return"],
+    "question": "Does an upgrade create a new choice or make one route dominant?",
+    "benefit": "An upgrade can open a route that used to be too expensive.",
+    "risk": "Compounding rewards may make an early lead impossible to catch.",
+    "alternative": "A discount, stored reward or idle payout may be driving the apparent power spike.",
+    "test": "Keep income and encounters fixed. Compare the first turn each route becomes affordable with and without the upgrade."
+  },
+  {
+    "key": "timing",
+    "topics": ["pressure", "tempo", "precision"],
+    "question": "Which parts of a time limit can the player control?",
+    "benefit": "A deadline can make players prioritize under pressure.",
+    "risk": "Animations or input delays can consume the time meant for decisions.",
+    "alternative": "A missed action may come from a narrow timing window or an unclear cue.",
+    "test": "Compare identical actions with and without waiting for an animation. Record time when controls were available and the inputs that were accepted."
+  },
+  {
+    "key": "controls",
+    "topics": ["controls", "precision", "clarity"],
+    "question": "Can the player tell what an input will do and whether it worked?",
+    "benefit": "A direct control can make a repeated action feel immediate.",
+    "risk": "A small target or an ambiguous preview can make a legal action look unavailable.",
+    "alternative": "The action may have succeeded without a visible change to the relevant counter.",
+    "test": "Record the control label, enabled state and visible counters before and after the input. Repeat at the edge of the hit area and by keyboard."
+  },
+  {
+    "key": "space",
+    "topics": ["position", "queue", "synergy"],
+    "question": "When does arranging pieces create a meaningful choice?",
+    "benefit": "Position can turn the same pieces into different plans.",
+    "risk": "A forced arrangement can add repetitive movement without changing a result.",
+    "alternative": "A neighboring effect may be useful but difficult to see before committing.",
+    "test": "Hold the pieces fixed. Change the order or swap two neighbors. Compare which goals and which combinations remain possible."
+  },
+  {
+    "key": "goals",
+    "topics": ["goals", "economy", "loss"],
+    "question": "Does visible progress help the player reach the actual goal?",
+    "benefit": "An immediate reward can make a distant goal easier to follow.",
+    "risk": "The move with the biggest visible gain can rule out a win.",
+    "alternative": "The player may be optimizing for a different objective, such as saving a resource.",
+    "test": "From the same position, compare the best immediate gain with the reachable endings after every legal move. Repeat for the player's alternative goal."
+  }
+]

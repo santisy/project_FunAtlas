@@ -1,0 +1,230 @@
+{
+  "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+  "dataset": "c7bce2f3e8ba63bc248030ba3be2e6eb83c536d7f21bf43941cec70f3ced5254",
+  "base": "c7bce2f3e8ba63bc248030ba3be2e6eb83c536d7f21bf43941cec70f3ced5254",
+  "catalog": 7300,
+  "records": 20114,
+  "store_leads": 717,
+  "topics": 20,
+  "tradeoffs": 10,
+  "references": 19329,
+  "titles": 4912,
+  "roles": {
+    "player": 16560,
+    "developer": 2307,
+    "rule": 462
+  },
+  "links": {
+    "rule_and_player": 140,
+    "different_reactions": 35,
+    "player_and_change": 1
+  },
+  "admission": {
+    "snapshot": 18924,
+    "local_review": 405
+  },
+  "linked_titles": 91,
+  "context": {
+    "motive": 17,
+    "boundary": 4,
+    "prior": 3
+  },
+  "withheld": 68,
+  "cohorts": {
+    "deckbuilder": {
+      "name": "Roguelike deckbuilding",
+      "catalog": 1244,
+      "games": 802,
+      "games_with_multiple_roles": 268,
+      "games_with_links": 41,
+      "references": 7955,
+      "roles": {
+        "player": 7230,
+        "developer": 649,
+        "rule": 76
+      }
+    },
+    "puzzle": {
+      "name": "Puzzles and matching",
+      "catalog": 1244,
+      "games": 1020,
+      "games_with_multiple_roles": 195,
+      "games_with_links": 23,
+      "references": 2820,
+      "roles": {
+        "player": 2395,
+        "developer": 217,
+        "rule": 208
+      }
+    },
+    "management": {
+      "name": "Casual management",
+      "catalog": 1244,
+      "games": 827,
+      "games_with_multiple_roles": 210,
+      "games_with_links": 9,
+      "references": 2518,
+      "roles": {
+        "developer": 502,
+        "player": 1931,
+        "rule": 85
+      }
+    },
+    "idle": {
+      "name": "Idle and incremental",
+      "catalog": 1244,
+      "games": 977,
+      "games_with_multiple_roles": 220,
+      "games_with_links": 5,
+      "references": 2903,
+      "roles": {
+        "player": 2323,
+        "developer": 561,
+        "rule": 19
+      }
+    },
+    "arcade": {
+      "name": "Arcade and reaction",
+      "catalog": 1244,
+      "games": 783,
+      "games_with_multiple_roles": 106,
+      "games_with_links": 9,
+      "references": 1952,
+      "roles": {
+        "player": 1676,
+        "developer": 222,
+        "rule": 54
+      }
+    },
+    "tabletop": {
+      "name": "Cards, dice and board games",
+      "catalog": 1080,
+      "games": 503,
+      "games_with_multiple_roles": 63,
+      "games_with_links": 4,
+      "references": 1181,
+      "roles": {
+        "player": 1005,
+        "developer": 156,
+        "rule": 20
+      }
+    }
+  },
+  "version_label_present": {
+    "developer": 2307
+  },
+  "source_dates_present": {
+    "player": 16560,
+    "developer": 2307,
+    "rule": 462
+  },
+  "channels": {
+    "review": 16355,
+    "announcement": 2307,
+    "wiki": 462,
+    "discussion": 205
+  },
+  "unique_documents": 18989,
+  "repeated_document_rows": 340,
+  "repeated_statement_rows": 2,
+  "repeated_span_rows": 0,
+  "unassigned_topics": 0,
+  "experience_fields": {
+    "both": 608,
+    "condition_only": 58,
+    "response_only": 1908,
+    "neither": 13986
+  },
+  "by_question": {
+    "automation": {
+      "references": 975,
+      "games": 658,
+      "roles": {
+        "player": 876,
+        "rule": 10,
+        "developer": 89
+      }
+    },
+    "randomness": {
+      "references": 1486,
+      "games": 631,
+      "roles": {
+        "player": 1317,
+        "developer": 156,
+        "rule": 13
+      }
+    },
+    "hints": {
+      "references": 3822,
+      "games": 2034,
+      "roles": {
+        "developer": 616,
+        "player": 3164,
+        "rule": 42
+      }
+    },
+    "retries": {
+      "references": 1876,
+      "games": 1130,
+      "roles": {
+        "player": 1734,
+        "rule": 35,
+        "developer": 107
+      }
+    },
+    "variety": {
+      "references": 2444,
+      "games": 932,
+      "roles": {
+        "developer": 169,
+        "player": 2197,
+        "rule": 78
+      }
+    },
+    "progression": {
+      "references": 3965,
+      "games": 1804,
+      "roles": {
+        "player": 3408,
+        "developer": 472,
+        "rule": 85
+      }
+    },
+    "timing": {
+      "references": 1319,
+      "games": 995,
+      "roles": {
+        "rule": 26,
+        "player": 1222,
+        "developer": 71
+      }
+    },
+    "controls": {
+      "references": 5585,
+      "games": 2885,
+      "roles": {
+        "developer": 1100,
+        "player": 4421,
+        "rule": 64
+      }
+    },
+    "space": {
+      "references": 1832,
+      "games": 890,
+      "roles": {
+        "developer": 233,
+        "player": 1539,
+        "rule": 60
+      }
+    },
+    "goals": {
+      "references": 4219,
+      "games": 2062,
+      "roles": {
+        "developer": 537,
+        "player": 3502,
+        "rule": 180
+      }
+    }
+  }
+}
