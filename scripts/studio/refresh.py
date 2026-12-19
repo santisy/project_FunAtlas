@@ -11,7 +11,17 @@ from pathlib import Path
 from funatlas.flash import Flash
 from funatlas.studio.design_model import DesignModel
 from funatlas.studio.fieldwork import Observation, expanded_pack
-from funatlas.studio.updates import Delta, Window, apply, approve, decode, digest, encode, load
+from funatlas.studio.updates import (
+    Delta,
+    State,
+    Window,
+    apply,
+    approve,
+    decode,
+    digest,
+    encode,
+    load,
+)
 
 from .field.admission import PASS, batches, examine
 from .field.admission_study import verify
@@ -32,7 +42,7 @@ def snapshot(base=None):
     return load(base or expanded_pack(), Path(parent) if parent else None)
 
 
-def capture(state, folder, apps, until, pause):
+def capture(state: State, folder: Path, apps: list[int], until: int | None, pause: float) -> None:
     if not apps or len(set(apps)) != len(apps) or not set(apps) <= state.pack.catalog.keys():
         raise ValueError("Choose distinct, known applications")
     marker = folder / "scope.json"
@@ -225,7 +235,13 @@ def store(target: Path, delta: Delta) -> None:
             fp.write(data)
 
 
-def stage(state, folder, meter=None, *, exclude=None):
+def stage(
+    state: State,
+    folder: Path,
+    meter: DesignModel | None = None,
+    *,
+    exclude: list[str] | None = None,
+) -> None:
     delta = draft(state, folder, meter)
     target = folder / "candidate.json"
     if not delta:
@@ -243,7 +259,7 @@ def stage(state, folder, meter=None, *, exclude=None):
     print("Candidate SHA-256", digest(delta))
 
 
-def authorize(state, folder, directory, expected):
+def authorize(state: State, folder: Path, directory: Path, expected: str) -> None:
     candidate = decode((folder / "candidate.json").read_bytes())
     if not re.fullmatch("[0-9a-f]{64}", expected):
         raise ValueError("Review the candidate before approving its exact digest")

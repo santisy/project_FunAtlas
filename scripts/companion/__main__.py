@@ -11,7 +11,7 @@ from .browser import Grant, Options
 from .server import Launch, Runtime, server
 
 
-def main():
+def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--update", type=Path, help="Select an approved release delta.")
     p.add_argument("--vectors", type=Path, help="Enable a prebuilt local E5 index.")

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import tempfile
 from pathlib import Path
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
 
 from funatlas.studio.revisions import code
 
@@ -16,7 +16,7 @@ if TYPE_CHECKING:
     from .session import Conversation
 
 
-def feedback(result: dict) -> dict:
+def feedback(result: dict[str, Any]) -> dict[str, Any]:
     """Only measured symptoms choose the next test. No diagnosis of a player's intentions."""
     kinds = result.get("issue_counts", {})
     if result["status"] == "withdrawn":
@@ -81,7 +81,7 @@ def feedback(result: dict) -> dict:
     )
 
 
-def compare(previous: dict, current: dict) -> dict:
+def compare(previous: dict[str, Any], current: dict[str, Any]) -> dict[str, Any]:
     if previous["protocol"] != current["protocol"]:
         raise ValueError("Retest with the original seed, viewport, browser and exploration limits.")
     if "routes" not in previous or not previous["routes"] or current["status"] == "withdrawn":
@@ -116,9 +116,9 @@ def measure(
     runtime: str,
     *,
     first: tuple[str, ...] = (),
-    previous: dict | None = None,
+    previous: dict[str, Any] | None = None,
     goal: Goal = "coverage",
-) -> dict:
+) -> dict[str, Any]:
     repeat = None
     if previous:
         if first or goal != "coverage":
@@ -153,7 +153,7 @@ def measure(
     return record
 
 
-def compact(report: dict) -> dict:
+def compact(report: dict[str, Any]) -> dict[str, Any]:
     fields = (
         "report",
         "runtime",
@@ -176,9 +176,9 @@ def compact(report: dict) -> dict:
 class Playtester:
     def __init__(self, grant: Grant):
         self.grant = grant
-        self.archive: dict[str, dict] = {}
+        self.archive: dict[str, dict[str, Any]] = {}
 
-    def refresh(self, s: Conversation):
+    def refresh(self, s: Conversation) -> None:
         new = self.grant.current()
         if s.runtime != new:
             if s.journal:
@@ -194,7 +194,7 @@ class Playtester:
         first: tuple[str, ...] = (),
         compare_to: str | None = None,
         goal: Goal = "coverage",
-    ) -> dict:
+    ) -> dict[str, Any]:
         self.refresh(s)
         if not s.runtime:
             raise ValueError("The operator's game needs an index.html.")
@@ -210,6 +210,8 @@ class Playtester:
         state = s.context()
         report = measure(self.grant, s.runtime, first=first, previous=old, goal=goal)
         if s.journal:
+            if state.cursor is None:
+                raise ValueError("Missing project history.")
             s.journal.record_browser(report, state.cursor)
         s.browser = report
         self.archive[report["report"]] = report

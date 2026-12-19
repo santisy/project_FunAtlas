@@ -7,10 +7,13 @@ import json
 import os
 import tempfile
 from collections import Counter
+from collections.abc import Iterable
 from pathlib import Path
+from typing import Any
 
 from funatlas.studio import snapshot
 from funatlas.studio.genres import LABELS
+from funatlas.studio.sources import Record
 from scripts.studio import snapshot_tables as tables
 from scripts.studio.package import manifest
 
@@ -31,13 +34,13 @@ Use version.json for counts, companion revision and topic names. Each schema des
 """
 
 
-def census(k: Knowledge) -> dict:
+def census(k: Knowledge) -> dict[str, Any]:
     p = k.pack
     keys = k.index.keys()
     sources = Counter(p.notes[key].digest for key in keys)
     statements = Counter(" ".join(p.notes[key].statement.casefold().split()) for key in keys)
     spans = Counter(p.notes[key].span.sha256 for key in keys)
-    parts = Counter()
+    parts: Counter[tuple[bool, bool]] = Counter()
     for key, row in k.index.items():
         exp = p.notes[key].experience
         if row.role == "player":
@@ -102,11 +105,12 @@ def files(knowledge: Knowledge) -> dict[str, bytes]:
         )
     blobs = tables.project(knowledge.base)
     blobs.pop("CHECKSUMS.sha256")
-    for name, schema, rows in [
+    tables_to_write: list[tuple[str, type[Record], Iterable[Record]]] = [
         ("references", IndexRow, knowledge.index.values()),
         ("questions", Tradeoff, knowledge.questions.values()),
         ("links", Link, knowledge.links),
-    ]:
+    ]
+    for name, schema, rows in tables_to_write:
         blobs[name + ".jsonl"] = b"".join(snapshot.encode(r) for r in rows)
         blobs[name + ".schema.json"] = tables.pretty(schema.model_json_schema())
     version = json.loads(blobs["version.json"])
@@ -117,7 +121,7 @@ def files(knowledge: Knowledge) -> dict[str, bytes]:
     return blobs
 
 
-def publish(path: Path, blobs: dict[str, bytes], *, check=False):
+def publish(path: Path, blobs: dict[str, bytes], *, check: bool = False) -> None:
     if path.is_symlink() or path.absolute() != path.resolve():
         raise ValueError("Choose a directory without symlinks or relative traversal.")
     if not path.exists() and not check:
@@ -138,7 +142,7 @@ def publish(path: Path, blobs: dict[str, bytes], *, check=False):
         tables.verify(fd, blobs)
 
 
-def main():
+def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, default=Path("dist/FunAtlas-data"))
     p.add_argument("--check", action="store_true")

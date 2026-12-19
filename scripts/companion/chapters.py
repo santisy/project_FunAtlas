@@ -1,12 +1,14 @@
 """Build a short reading list from the visible sources on a design question."""
 
 from collections import Counter
+from typing import Any
 
+from .knowledge import Link
 from .search import Scope
 from .session import Conversation
 
 
-def chapter(s: Conversation, scope: Scope, offset: int = 0) -> dict:
+def chapter(s: Conversation, scope: Scope, offset: int = 0) -> dict[str, Any]:
     """Group checked links separately from unpaired observations. Never infer a relationship."""
     engine = s.search
     k = engine.k
@@ -19,13 +21,13 @@ def chapter(s: Conversation, scope: Scope, offset: int = 0) -> dict:
     connected = {i for e in links for i in (e.first, e.second)}
     singles = available - connected
 
-    def priority(i):
+    def priority(i: str) -> tuple[bool, bool, bool, str]:
         item = k.index[i]
         n = p.notes[i]
         paired = bool(n.experience and n.experience.condition and n.experience.response)
         return (item.annotation is None, i not in k.highlights, not paired, item.receipt)
 
-    chapters = [
+    chapters: list[tuple[Link | None, tuple[str, ...]]] = [
         (e, (e.first, e.second))
         for e in sorted(
             links,

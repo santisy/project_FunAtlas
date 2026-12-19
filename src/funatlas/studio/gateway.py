@@ -41,7 +41,7 @@ TRIAL_NOTICE = (
 )
 
 
-def _check_arguments(ctx: Context[list[Prior]], allowed: set[str]) -> None:
+def _check_arguments[T](ctx: Context[T], allowed: set[str]) -> None:
     """Reject unknown fields before paying. The transport may otherwise discard them."""
     params = ctx.request_context.params or {}
     args = params.get("arguments", {})

@@ -7,10 +7,11 @@ import os
 import re
 import sqlite3
 import stat
+from collections.abc import Iterator
 from contextlib import closing
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import Field, StrictInt
 
@@ -67,11 +68,11 @@ class Box:
         row = vote.model_dump_json()
         with closing(sqlite3.connect(self.path)) as db, db:
             db.execute("INSERT OR IGNORE INTO ballots(id,data) VALUES (?,?)", (vote.id, row))
-            return (
+            return bool(
                 db.execute("SELECT data FROM ballots WHERE id=?", (vote.id,)).fetchone()[0] == row
             )
 
-    def entries(self):
+    def entries(self) -> Iterator[dict[str, Any]]:
         with closing(sqlite3.connect(self.path)) as db:
             for row, utc in db.execute("SELECT data,utc FROM ballots ORDER BY rowid"):
                 vote = json.loads(row)
@@ -89,10 +90,10 @@ class Handler(BaseHTTPRequestHandler):
     server: Local
     timeout = 6
 
-    def log_message(self, *args):
+    def log_message(self, *args: object) -> None:
         pass  # Never store a request, note, address or URL in logs.
 
-    def _reply(self, status: int, data: bytes = b"", kind: str = "text/plain"):
+    def _reply(self, status: int, data: bytes = b"", kind: str = "text/plain") -> None:
         self.send_response_only(status)
         self.send_header("Content-Type", kind + "; charset=utf-8")
         self.send_header("Content-Length", str(len(data)))
@@ -107,7 +108,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.command != "HEAD" and data:
             self.wfile.write(data)
 
-    def _origin(self, *, vote=False):
+    def _origin(self, *, vote: bool = False) -> bool:
         port = self.server.server_port
         host = self.headers.get("Host")
         if host not in (f"{HOST}:{port}", f"localhost:{port}") or self.headers.get_all("Host") != [
@@ -118,7 +119,7 @@ class Handler(BaseHTTPRequestHandler):
         origin = self.headers.get_all("Origin")
         return origin == allowed or (origin is None and not vote)
 
-    def do_GET(self):
+    def do_GET(self) -> None:
         if not self._origin():
             return self._reply(403)
         if self.path != "/":
@@ -127,7 +128,7 @@ class Handler(BaseHTTPRequestHandler):
 
     do_HEAD = do_GET
 
-    def do_POST(self):
+    def do_POST(self) -> None:
         if self.path != "/ballots":
             return self._reply(404)
         if (

@@ -5,7 +5,7 @@ from __future__ import annotations
 import secrets
 from dataclasses import dataclass
 from time import perf_counter
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import Field
 
@@ -52,8 +52,8 @@ class Context:
     cursor: str | None
     reviews: ReviewState
     blocked: frozenset[str]
-    brief: dict | None
-    trial: dict | None
+    brief: dict[str, Any] | None
+    trial: dict[str, Any] | None
 
 
 class Conversation:
@@ -70,7 +70,7 @@ class Conversation:
         self.disputed: set[str] = set()
         self.runtime: str | None = None
         self.build_epoch = 0
-        self.browser: dict | None = None
+        self.browser: dict[str, Any] | None = None
 
     @property
     def project(self) -> Journal:
@@ -109,7 +109,7 @@ class Conversation:
             raise ValueError("Use a recent turn from this client session.")
         return self.turns[ident]
 
-    def inspect(self, key: str, receipt: str | None = None) -> dict:
+    def inspect(self, key: str, receipt: str | None = None) -> dict[str, Any]:
         context = self.context()
         if key in context.blocked:
             raise ValueError("This source is excluded or disputed. Ask again for alternatives.")
@@ -122,7 +122,7 @@ class Conversation:
         ]
         return data
 
-    def consult(self, request: Ask) -> dict:
+    def consult(self, request: Ask) -> dict[str, Any]:
         start = perf_counter()
         if request.send_to_flash and self.writer is None:
             raise ValueError("Hosted writing is disabled at launch. Use local references.")
@@ -212,7 +212,7 @@ class Conversation:
             ),
         }
 
-    def challenge(self, item: Challenge) -> dict:
+    def challenge(self, item: Challenge) -> dict[str, Any]:
         turn = self.turn(item.turn)
         if item.key not in turn.hit.keys or self.context().stamp != turn.context:
             raise ValueError("Challenge a reference in a current turn.")
@@ -238,7 +238,7 @@ class Conversation:
             "reconsider": revised,
         }
 
-    def remember(self, turn_id: str, edit: Decision) -> dict:
+    def remember(self, turn_id: str, edit: Decision) -> dict[str, Any]:
         prior = self.turn(turn_id)
         ctx = self.context()
         if ctx.stamp != prior.context or not set(edit.references) <= set(prior.hit.keys):

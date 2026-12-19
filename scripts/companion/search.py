@@ -8,7 +8,7 @@ from collections import Counter
 from dataclasses import dataclass
 from functools import cached_property
 from threading import Lock
-from typing import Annotated, Literal, Protocol
+from typing import Annotated, Any, Literal, Protocol
 from weakref import finalize
 
 from pydantic import Field, StringConstraints
@@ -81,7 +81,7 @@ class Search:
             db.execute("INSERT INTO notes(notes) VALUES('optimize')")
         db.execute("PRAGMA query_only=ON")
 
-    def close(self):
+    def close(self) -> None:
         self.db.close()
 
     @cached_property
@@ -97,7 +97,9 @@ class Search:
             and outside_ok(p.listing(key).title, p.notes[key].statement)
         )
 
-    def titles(self, text: str, *, blocked: set[str] | frozenset[str] = frozenset()) -> list[dict]:
+    def titles(
+        self, text: str, *, blocked: set[str] | frozenset[str] = frozenset()
+    ) -> list[dict[str, Any]]:
         term = normalize(text)
         if not term:
             return []
@@ -304,7 +306,7 @@ class Search:
             None if keys else "No matching words in scope. Try the player action or a rule.",
         )
 
-    def card(self, key: str) -> dict:
+    def card(self, key: str) -> dict[str, Any]:
         p = self.k.pack
         n = p.notes[key]
         row = self.k.index[key]
@@ -325,7 +327,7 @@ class Search:
             admission=row.admission,
         )
 
-    def render(self, hit: Selection) -> dict:
+    def render(self, hit: Selection) -> dict[str, Any]:
         counts = Counter(q for k in hit.keys for q in self.k.index[k].tradeoffs)
         themes = (
             [hit.scope.tradeoff] if hit.scope.tradeoff else [q for q, _ in counts.most_common(2)]
@@ -346,7 +348,7 @@ class Search:
             else [],
         }
 
-    def model_rows(self, keys: tuple[str, ...]) -> list[dict]:
+    def model_rows(self, keys: tuple[str, ...]) -> list[dict[str, Any]]:
         """A small shared presentation for both search arms and for explicit hosted consultation."""
         if len(keys) > 8 or not set(keys).issubset(self.public):
             raise ValueError("Use only screened public notes in a hosted question.")

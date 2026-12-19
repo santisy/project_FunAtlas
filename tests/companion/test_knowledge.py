@@ -110,3 +110,9 @@ def test_export_does_not_overwrite_unrelated_files(tmp_path):
     with pytest.raises(ValueError):
         export.publish(tmp_path / "outside", {"../bad": b""})
     assert not (tmp_path / "bad").exists()
+
+
+def test_a_summary_cannot_authorize_a_supplemental_source(book, monkeypatch):
+    monkeypatch.setattr(book, "pack", None)
+    with pytest.raises(ValueError, match="full snapshot"):
+        reviewed.restored(book)

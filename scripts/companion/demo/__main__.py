@@ -11,7 +11,7 @@ from .build import render
 from .host import HOST, Box, Local
 
 
-def main():
+def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     mode = p.add_mutually_exclusive_group()
     mode.add_argument(

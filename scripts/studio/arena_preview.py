@@ -31,7 +31,7 @@ TOOL = {
 }
 
 
-def sandbox(game, script, out):
+def sandbox(game: Path, script: Path, out: Path) -> list[str]:
     mounts = [
         (game, "/game"),
         (binary("node"), "/opt/bin/node"),

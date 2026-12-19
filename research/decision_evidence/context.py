@@ -5,7 +5,9 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from hashlib import sha256
+from typing import Any
 
+from funatlas.studio.pack import Pack
 from research.design_knowledge import passages
 from research.design_knowledge.audit import library
 from scripts.studio.field.pagination_frame import archive_path
@@ -172,7 +174,7 @@ def validate(pack, data):
     return accepted
 
 
-def load(pack):
+def load(pack: Pack) -> dict[str, dict[str, Any]]:
     """No archive needed. The pinned file cannot be silently edited in a checkout."""
     check(fingerprint(CONTEXT) == EXPECTED, "Context supplement changed")
     return validate(pack, read(CONTEXT))

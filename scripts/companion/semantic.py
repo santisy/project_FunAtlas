@@ -16,7 +16,7 @@ from research.decision_evidence.transfer.search import vectors
 from .knowledge import Knowledge, load
 
 
-def _texts(k: Knowledge) -> dict:
+def _texts(k: Knowledge) -> dict[str, dict[str, str]]:
     return {i: {"state": "index", "text": k.pack.notes[i].statement} for i in k.index}
 
 
@@ -53,7 +53,7 @@ class Semantic:
         return [self.keys[i] for i in ranked]
 
 
-def main():
+def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--update", type=Path)

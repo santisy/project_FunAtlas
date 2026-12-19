@@ -8,7 +8,7 @@ from contextlib import closing
 from dataclasses import dataclass
 from functools import cached_property
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import Field, TypeAdapter
 
@@ -20,14 +20,14 @@ from funatlas.studio.sources import Digest, Key, Record
 from research.decision_evidence import context
 from research.decision_evidence.lab import linked
 from research.decision_evidence.lab.library import Released, Supplement
-from research.decision_evidence.transfer.corpus import admissible
 from research.decision_evidence.transfer.full import ROLES
 
 from . import screen
-from .reviewed import restored
+from .reviewed import admissible, restored
 
 QUESTIONS = Path(__file__).with_name("tradeoffs.json")
 Role = Literal["developer", "rule", "player"]
+Admission = Literal["snapshot", "local_review", "operator_update"]
 Kind = Literal["rule_and_player", "different_reactions", "player_and_change"]
 
 
@@ -57,7 +57,7 @@ class Link(Record):
 class IndexRow(Record):
     key: Key
     role: Role
-    admission: Literal["snapshot", "local_review", "operator_update"]
+    admission: Admission
     tradeoffs: tuple[Key, ...]
     annotation: Supplement | None
     receipt: Digest
@@ -77,7 +77,14 @@ def themes(pack: Pack) -> dict[str, Tradeoff]:
 
 
 def role(pack: Pack, key: str) -> Role:
-    return ROLES[pack.sources[pack.notes[key].source].channel]
+    value = ROLES[pack.sources[pack.notes[key].source].channel]
+    if value == "rule":
+        return "rule"
+    if value == "developer":
+        return "developer"
+    if value == "player":
+        return "player"
+    raise ValueError("Unknown evidence role.")
 
 
 def connections(
@@ -116,10 +123,10 @@ def connections(
 
     for pair in pairs:
         add("rule_and_player", pair.rule, pair.player, pair.operation)
-    for pair in p.views:
-        add("different_reactions", pair.positive, pair.negative, pair.mechanic)
-    for pair in p.timeline:
-        add("player_and_change", pair.review, pair.change, pair.mechanic)
+    for view in p.views:
+        add("different_reactions", view.positive, view.negative, view.mechanic)
+    for event in p.timeline:
+        add("player_and_change", event.review, event.change, event.mechanic)
     return tuple(output)
 
 
@@ -161,7 +168,7 @@ class Knowledge:
             )
         )
 
-    def inspect(self, key: str, receipt: str | None = None) -> dict:
+    def inspect(self, key: str, receipt: str | None = None) -> dict[str, Any]:
         item = self.index.get(key)
         if not item or (receipt is not None and item.receipt != receipt):
             raise ValueError("The citation is missing or belongs to a different edition.")
@@ -177,7 +184,7 @@ class Knowledge:
             else None,
         }
 
-    def summary(self) -> dict:
+    def summary(self) -> dict[str, Any]:
         return {
             "edition": self.revision,
             "dataset": self.pack.revision,
@@ -220,7 +227,7 @@ def _combine(
     original: frozenset[str],
     supplemental: frozenset[str],
     pairs: tuple[linked.Pair, ...],
-    more: dict,
+    more: dict[str, dict[str, Any]],
     update: Path | None,
     hosted: frozenset[str] | None = None,
 ) -> Knowledge:
@@ -239,7 +246,7 @@ def _combine(
         tags = tuple(q for q, t in questions.items() if set(t.topics).intersection(note.topics))
         if note.digest != pack.sources[note.source].sha256:
             raise ValueError("The note changed its source.")
-        admission = (
+        admission: Admission = (
             "local_review"
             if key in supplemental
             else "operator_update"
@@ -264,7 +271,7 @@ def _combine(
             role=role(pack, key),
             admission=admission,
             tradeoffs=tags,
-            annotation=extra,
+            annotation=Supplement.model_validate(extra) if extra is not None else None,
             receipt=stamp,
         )
     revision = code(

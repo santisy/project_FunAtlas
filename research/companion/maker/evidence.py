@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from itertools import product
 from pathlib import Path
+from typing import Any
 
 from funatlas.studio.reader import no_duplicates
 from funatlas.studio.revisions import code
@@ -54,7 +55,7 @@ def collect(private):
     return packet
 
 
-def build(dest, record):
+def build(dest: Path, record: dict[str, Any]) -> None:
     materialize(HERE / "game", dest)
     (dest / RULES).write_text(record["rules"])
     verify(files(dest) == record["evidence"]["files"], "The saved game cannot be reconstructed.")
@@ -301,7 +302,7 @@ def replay_slot(slot):
             previous = actual
 
 
-def load():
+def load() -> dict[str, Any]:
     packet = unpack(ARCHIVE)
     verify(verify_pair(packet) == read(SUMMARY), "Maker results changed.")
     return packet

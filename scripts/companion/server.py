@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from functools import cached_property
 from pathlib import Path
 from threading import Lock
-from typing import Annotated
+from typing import Annotated, Any
 
 from mcp.server import MCPServer
 from mcp.server.mcpserver import Context
@@ -94,7 +94,7 @@ class Runtime:
         self.resources = ExitStack()
         self.lock = Lock()
 
-    def close(self):
+    def close(self) -> None:
         self.resources.close()
 
     @cached_property
@@ -124,7 +124,7 @@ class Runtime:
             return result
 
     def invoke(
-        self, ctx: Context, allowed: set[str], fn: Callable[[Conversation], dict]
+        self, ctx: Context, allowed: set[str], fn: Callable[[Conversation], dict[str, Any]]
     ) -> dict[str, object]:
         _check_arguments(ctx, allowed)
         try:
@@ -148,7 +148,7 @@ def server(runtime: Runtime) -> MCPServer:
     def reference_guide(ctx: Context) -> dict[str, object]:
         """List catalog groups, question keys, coverage and the active edition. Counts precede private project filters."""
 
-        def guide(s):
+        def guide(s: Conversation) -> dict[str, Any]:
             k = s.search.k
             return {
                 **k.summary(),
@@ -248,7 +248,7 @@ def server(runtime: Runtime) -> MCPServer:
             """Save the maker's change, test and reversal criterion using only keys from this consultation. To revisit an earlier proposal, include reflection with its previous ID, action and reason. An optional report must match the current playtest. A reflection supersedes the older proposal and stays a private hypothesis."""
             return invoke(ctx, {"turn", "decision"}, lambda s: s.remember(turn, decision))
 
-    if runtime.tester:
+    if tester := runtime.tester:
 
         @api.tool(annotations=LOCAL)
         def playtest_game(
@@ -264,7 +264,7 @@ def server(runtime: Runtime) -> MCPServer:
             return invoke(
                 ctx,
                 {"start", "compare_to", "goal"},
-                lambda s: runtime.tester.report(
+                lambda s: tester.report(
                     s, first=tuple(start or []), compare_to=compare_to, goal=goal
                 ),
             )

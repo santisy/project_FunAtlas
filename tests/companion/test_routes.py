@@ -172,3 +172,17 @@ def test_last_chance_requires_a_loss_and_keeps_other_openings_unknown():
     assert feedback(result)["topic"] == "recovery"
     with pytest.raises(ValueError, match="losing sequence"):
         explore(puzzle, opts, goal="last_chance", repeat=[LEAVES[0]])
+
+
+def test_a_win_count_without_the_reported_path_is_not_a_recovery():
+    from dataclasses import replace
+
+    run = explore(Puzzle({LEAVES[0]}), Options(starts=8, depth=3))
+    reach = reachability(run.tree)
+    branch = (ACTIONS[0],)
+    for bad in (None, LEAVES[-1], LEAVES[1], ("left", "gone")):
+        modified = {**reach, branch: replace(reach[branch], witness=bad)}
+        with pytest.raises(ValueError, match="verified witness"):
+            explain_loss(run.tree, modified, LEAVES[-1])
+    with pytest.raises(ValueError, match="winning alternative"):
+        explain_loss(run.tree, {**reach, branch: replace(reach[branch], wins=0)}, LEAVES[-1])

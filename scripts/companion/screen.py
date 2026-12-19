@@ -6,13 +6,17 @@ import argparse
 import json
 from hashlib import sha256
 from pathlib import Path
+from typing import TYPE_CHECKING, Any
 
 from funatlas.studio.pack import Pack
 from funatlas.studio.reader import no_duplicates
 
+if TYPE_CHECKING:
+    from .knowledge import Knowledge
+
 ROOT = Path(__file__).resolve().parents[2]
 FILE = Path(__file__).with_name("screen.json")
-PIN = "67303c1e0ca66751450e3ff42974cad010f0784ba198f14275906f05e5724bfb"
+PIN = "ba370787b6ae40573ae57869d31ae144d5ab04deed4b3c4778f64c9102005975"
 INPUTS = (
     "scripts/companion/reviewed.tsv",
     "scripts/companion/reviewed.py",
@@ -29,7 +33,7 @@ INPUTS = (
 )
 
 
-def identity(pack: Pack) -> dict:
+def identity(pack: Pack) -> dict[str, Any]:
     """Bind every argument to the screen, including the name paired with each statement."""
     rows = [
         [k, pack.apps[k], pack.listing(k).title, n.digest, n.span.sha256, n.statement, n.limit]
@@ -44,7 +48,7 @@ def identity(pack: Pack) -> dict:
     }
 
 
-def encode(knowledge, hosted: frozenset[str]) -> bytes:
+def encode(knowledge: Knowledge, hosted: frozenset[str]) -> bytes:
     if knowledge.pack is not knowledge.base.pack or knowledge.hosted is not None:
         raise ValueError("Rebuild from an independent screening of the original edition.")
     active = knowledge.index.keys()
@@ -61,19 +65,19 @@ def encode(knowledge, hosted: frozenset[str]) -> bytes:
     return (json.dumps(data, indent=2) + "\n").encode()
 
 
-def read(pack: Pack) -> dict:
+def read(pack: Pack) -> dict[str, Any]:
     if FILE.is_symlink() or not FILE.is_file() or FILE.stat().st_size > 128_000:
         raise ValueError("Missing screening decisions.")
     raw = FILE.read_bytes()
     if sha256(raw).hexdigest() != PIN:
         raise ValueError("Screening decisions changed.")
     data = json.loads(raw, object_pairs_hook=no_duplicates)
-    if data["identity"] != identity(pack):
+    if not isinstance(data, dict) or data.get("identity") != identity(pack):
         raise ValueError("Recheck the screening for this edition and policy.")
     return data
 
 
-def main():
+def main() -> None:
     from contextlib import closing
 
     from .knowledge import rebuild

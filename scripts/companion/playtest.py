@@ -7,31 +7,36 @@ import json
 import os
 import tempfile
 from base64 import b64encode
+from collections.abc import Iterable
 from contextlib import closing, nullcontext
 from hashlib import sha256
 from html import escape
 from itertools import zip_longest
 from pathlib import Path
+from typing import Any
 
 from funatlas.studio.revisions import DEFAULT
 from scripts.studio.package import manifest
 
 from .browser import Grant, Options
 from .export import publish
+from .routes import Goal
 from .server import Launch, Runtime
 
 CSS = Path(__file__).with_name("report.css")
 
 
-def text(s):
+def text(s: object) -> str:
     return escape(str(s), quote=True)
 
 
-def steps(seq):
+def steps(seq: Iterable[str]) -> str:
     return " → ".join(map(text, seq)) or "Start"
 
 
-def table(cols, rows, *, focus=None):
+def table(
+    cols: Iterable[str], rows: Iterable[Iterable[object]], *, focus: int | None = None
+) -> str:
     headings = "".join(f'<th scope="col">{text(s)}</th>' for s in cols)
     cells = "".join(
         ('<tr class="focus">' if n == focus else "<tr>")
@@ -42,7 +47,7 @@ def table(cols, rows, *, focus=None):
     return f'<div class="scroll"><table><thead><tr>{headings}</tr></thead><tbody>{cells}</tbody></table></div>'
 
 
-def findings(observed):
+def findings(observed: dict[str, Any]) -> str:
     if observed["status"] == "withdrawn":
         return f"<h2>Report withdrawn</h2><p>The run stopped on <b>{text(observed['error'])}</b>. Check the game and its adapter before drawing conclusions.</p><p>Attempted inputs &nbsp; {steps(observed.get('reproduce', []))}</p>"
     stats = (
@@ -106,7 +111,7 @@ def findings(observed):
     return out
 
 
-def render(report):
+def render(report: dict[str, Any]) -> str:
     """All game labels, diagnostics and possible analogies are untrusted plain text."""
     style = CSS.read_text()
     token = b64encode(sha256(style.encode()).digest()).decode("ascii")
@@ -163,7 +168,7 @@ def render(report):
 <footer>The browser checks inputs and visible state. Only players can describe how the game felt.</footer></main></body></html>"""
 
 
-def files(report):
+def files(report: dict[str, Any]) -> dict[str, bytes]:
     obj = {
         "index.html": render(report).encode(),
         "report.json": (
@@ -174,7 +179,13 @@ def files(report):
     return obj
 
 
-def run(options: Launch, *, first=(), compare_to=None, goal="coverage"):
+def run(
+    options: Launch,
+    *,
+    first: tuple[str, ...] = (),
+    compare_to: str | None = None,
+    goal: Goal = "coverage",
+) -> dict[str, Any]:
     if not options.game or options.hosted:
         raise ValueError("Choose an offline browser grant.")
     with closing(Runtime(options)) as runtime:
@@ -182,7 +193,7 @@ def run(options: Launch, *, first=(), compare_to=None, goal="coverage"):
         return runtime.tester.report(runtime.active, first=first, compare_to=compare_to, goal=goal)
 
 
-def example(folder):
+def example(folder: str | Path) -> Path:
     from research.companion.maker.evidence import build, load
 
     game = Path(folder) / "game"
@@ -190,7 +201,7 @@ def example(folder):
     return game
 
 
-def main():
+def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     target = p.add_mutually_exclusive_group(required=True)
     target.add_argument("--game", type=Path)
@@ -217,7 +228,7 @@ def main():
         {n: getattr(args, n) for n in Options.model_fields if getattr(args, n) is not None}
     )
     with tempfile.TemporaryDirectory() if args.example else nullcontext(None) as root:
-        game = example(root) if args.example else args.game
+        game = example(root) if root is not None else args.game
         grant = Grant(game, args.assets, settings)
         if any(args.out.resolve().is_relative_to(d.resolve()) for d in (game, args.assets) if d):
             p.error("Keep reports outside the game and asset directories.")

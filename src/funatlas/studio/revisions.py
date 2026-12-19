@@ -10,12 +10,13 @@ from dataclasses import replace
 from datetime import UTC, datetime
 from hashlib import sha256
 from pathlib import Path
-from typing import Any, Literal, Self
+from typing import Any, Literal, Protocol, Self
 
 from mcp.server import MCPServer
 from pydantic import Field, TypeAdapter, field_validator, model_validator
 
 from .mcp import QUEUE, READ, checked_input
+from .pack import Pack
 from .replay_limits import RecoveryNote
 from .revision_types import ReviewNote, ReviewState
 from .service import Library
@@ -110,10 +111,20 @@ def receipt(row: sqlite3.Row) -> Receipt:
     return Receipt.model_validate({key: row[key] for key in Receipt.model_fields})
 
 
+class ProjectSource(Protocol):
+    """A local project binds to a release. No database pool or encoder is required."""
+
+    @property
+    def edition(self) -> str: ...
+
+    @property
+    def pack(self) -> Pack: ...
+
+
 class Project:
     """A trusted launch-time scope, orthogonal to the immutable evidence edition."""
 
-    def __init__(self, lib: Library, slug: str, root: Path = DEFAULT) -> None:
+    def __init__(self, lib: ProjectSource, slug: str, root: Path = DEFAULT) -> None:
         self.slug = TypeAdapter(Key).validate_python(slug)
         self.edition = lib.edition
         self.evidence = lib.pack.apps.keys()

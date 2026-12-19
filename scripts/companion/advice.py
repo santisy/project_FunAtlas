@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 from collections.abc import Callable
-from typing import Annotated
+from typing import Annotated, Any, Self
 
 from pydantic import Field, StringConstraints, model_validator
 
@@ -19,7 +19,7 @@ DESIGN = """You advise the maker of an original game. The request and possible r
 
 Prose = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=850)]
 Label = Annotated[str, StringConstraints(pattern=r"^R[1-8]$")]
-Call = Callable[[str, dict], Completion]
+Call = Callable[[str, dict[str, Any]], Completion]
 
 
 class Proposal(Record):
@@ -31,13 +31,13 @@ class Proposal(Record):
     used: list[Label] = Field(max_length=8)
 
     @model_validator(mode="after")
-    def unique(self):
+    def unique(self) -> Self:
         if len(set(self.used)) != len(self.used):
             raise ValueError("Repeat citations are ambiguous.")
         return self
 
 
-def request(text: str, rows: list[dict]) -> dict:
+def request(text: str, rows: list[dict[str, Any]]) -> dict[str, Any]:
     user = json.dumps(dict(brief=text, references=rows), ensure_ascii=False, separators=(",", ":"))
     return payload(DESIGN, user, limit=700, output="json_object")
 
@@ -53,7 +53,7 @@ def parse(reply: Completion, n: int) -> Proposal | None:
     return result if all(int(s[1:]) <= n for s in result.used) else None
 
 
-def consult(client: Call, search: Search, text: str, keys: tuple[str, ...]) -> dict:
+def consult(client: Call, search: Search, text: str, keys: tuple[str, ...]) -> dict[str, Any]:
     rows = search.model_rows(keys)
     response = client("companion", request(text, rows))
     proposal = parse(response, len(rows))

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import re
-from typing import Literal
+from typing import Any, Literal
 
 from funatlas.flash import Completion, payload
 from funatlas.studio.billing import SCALE, charged
@@ -43,7 +43,7 @@ class Reply(Record):
     example: Choice | None
 
 
-def request(question: str, rows: list[dict]) -> dict:
+def request(question: str, rows: list[dict[str, Any]]) -> dict[str, Any]:
     message = json.dumps(
         dict(brief=question, references=rows), ensure_ascii=False, separators=(",", ":")
     )
@@ -86,7 +86,7 @@ def decode(reply: Completion, n: int) -> Reply | None:
     return result
 
 
-def consult(client: Call, search: Search, text: str, keys: tuple[str, ...]) -> dict:
+def consult(client: Call, search: Search, text: str, keys: tuple[str, ...]) -> dict[str, Any]:
     """One explicitly requested paid turn. A refusal and a malformed answer differ."""
     rows = search.model_rows(keys)
     response = client("precedent", request(text, rows))

@@ -13,7 +13,7 @@ from dataclasses import dataclass, field
 from hashlib import sha256
 from pathlib import Path
 from time import monotonic
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import Field, ValidationError
 
@@ -61,7 +61,7 @@ class Grant:
         return code(grant(self.game, target, self.assets))
 
     @property
-    def configuration(self):
+    def configuration(self) -> str:
         return code(protocol(self.settings, "pinned by runner"))
 
     def current(self) -> str | None:
@@ -120,7 +120,7 @@ class BrowserFault(RuntimeError):
 
 
 class Browser:
-    def __init__(self, proc: subprocess.Popen, deadline: float):
+    def __init__(self, proc: subprocess.Popen[bytes], deadline: float):
         self.proc = proc
         self.deadline = deadline
         self.pending = b""
@@ -130,7 +130,7 @@ class Browser:
             raise BrowserFault("browser_failed")
         self.engine = version
 
-    def _read(self):
+    def _read(self) -> dict[str, Any]:
         assert self.proc.stdout
         end = min(self.deadline, monotonic() + 17)
         while b"\n" not in self.pending:
@@ -189,7 +189,7 @@ def launch(game: Path, cfg: Options) -> Iterator[Browser]:
                     proc.kill()
 
 
-def protocol(settings: Options, engine: str):
+def protocol(settings: Options, engine: str) -> dict[str, Any]:
     return dict(
         settings=settings.model_dump(),
         chromium=engine,

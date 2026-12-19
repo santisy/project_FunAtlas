@@ -8,6 +8,7 @@ import json
 import sys
 import tempfile
 from pathlib import Path
+from typing import Any
 
 from mcp import Client, StdioServerParameters
 
@@ -21,7 +22,9 @@ EXAMPLE = dict(
 )
 
 
-async def example(question: dict, *, objection: tuple[int, str] | None = None):
+async def example(
+    question: dict[str, Any], *, objection: tuple[int, str] | None = None
+) -> dict[str, Any]:
     """Even a custom query has no file grant, project, model credential or network transport."""
     with tempfile.TemporaryDirectory() as tmp:
         launch = StdioServerParameters(
@@ -32,7 +35,7 @@ async def example(question: dict, *, objection: tuple[int, str] | None = None):
         )
         async with Client(launch, read_timeout_seconds=90) as api:
 
-            async def call(tool, **params):
+            async def call(tool: str, **params: Any) -> dict[str, Any]:
                 result = await api.call_tool(tool, params)
                 if result.is_error or not isinstance(result.structured_content, dict):
                     raise ValueError(
@@ -60,7 +63,7 @@ async def example(question: dict, *, objection: tuple[int, str] | None = None):
             return packet
 
 
-def display(answer):
+def display(answer: dict[str, Any]) -> None:
     if not answer["references"]:
         print(answer["clarification"] or "No matches in this scope.")
         print(answer["next_step"])
@@ -76,7 +79,7 @@ def display(answer):
         print(idea["test"])
 
 
-def main():
+def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("question", nargs="?", help="Leave blank to try a farm example.")
     p.add_argument("--terms", help="Try words a player might use to describe the action.")

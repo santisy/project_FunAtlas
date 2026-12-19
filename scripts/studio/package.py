@@ -757,7 +757,7 @@ def tables(entries, pack, edition):
     return entries
 
 
-def manifest(entries):
+def manifest(entries: dict[str, bytes]) -> bytes:
     return "".join(f"{sha256(entries[k]).hexdigest()}  {k}\n" for k in sorted(entries)).encode()
 
 

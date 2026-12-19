@@ -5,7 +5,7 @@ from __future__ import annotations
 from collections import Counter
 from collections.abc import Sequence
 from dataclasses import dataclass
-from typing import Literal, Protocol
+from typing import Any, Literal, Protocol
 
 from funatlas.studio.revisions import code
 from research.decision_evidence.probes.explore import compare as difference
@@ -35,7 +35,7 @@ class Route:
     frames: tuple[Frame, ...]
     interruption: str | None = None
 
-    def public(self):
+    def public(self) -> dict[str, Any]:
         return dict(
             actions=list(self.path),
             phase=self.outcome,
@@ -106,7 +106,7 @@ class Reach:
     witness: Path | None
 
     @property
-    def status(self):
+    def status(self) -> str:
         return (
             "win observed"
             if self.wins
@@ -136,7 +136,7 @@ def reachability(tree: Tree) -> dict[Path, Reach]:
     return result
 
 
-def explain_loss(tree: Tree, reach: dict[Path, Reach], path: Path) -> dict:
+def explain_loss(tree: Tree, reach: dict[Path, Reach], path: Path) -> dict[str, Any]:
     """The latest valid rescue requires a verified win and a complete failed continuation."""
     if tree[path].phase != "lost":
         raise ValueError("Choose a terminal loss.")
@@ -155,7 +155,16 @@ def explain_loss(tree: Tree, reach: dict[Path, Reach], path: Path) -> dict:
         alternatives = [
             a for a in tree[parent].ids if (*parent, a) in reach and reach[(*parent, a)].wins
         ]
+        if not alternatives:
+            raise ValueError("No winning alternative was verified.")
         example = reach[(*parent, alternatives[0])].witness
+        if (
+            example is None
+            or example[:i] != (*parent, alternatives[0])
+            or example not in tree
+            or tree[example].phase != "won"
+        ):
+            raise ValueError("A winning alternative requires a verified witness.")
         same_suffix = [
             a
             for a in alternatives
@@ -176,7 +185,7 @@ def explain_loss(tree: Tree, reach: dict[Path, Reach], path: Path) -> dict:
     raise ValueError("A loss cannot retain a winning continuation.")
 
 
-def issues(tree: Tree) -> list[dict]:
+def issues(tree: Tree) -> list[dict[str, Any]]:
     findings = []
     for path, frame in tree.items():
         for item in frame.issues:
@@ -219,11 +228,11 @@ class Run:
             return None
         return min(options, key=lambda p: difference(self.focus, p).rank("latest"))
 
-    def recovery(self, loss: dict) -> dict:
+    def recovery(self, loss: dict[str, Any]) -> dict[str, Any]:
         if "move" not in loss:
             return {"status": loss["status"]}
 
-        def labels(path):
+        def labels(path: list[str]) -> list[str]:
             return [
                 next(m.label for m in self.tree[tuple(path[:i])].moves if m.id == key)
                 for i, key in enumerate(path)
@@ -236,7 +245,7 @@ class Run:
             limit="These labels were visible along the two tested paths. Changing one choice can change which actions become available.",
         )
 
-    def summary(self) -> dict:
+    def summary(self) -> dict[str, Any]:
         if self.fault:
             return {
                 "status": "withdrawn",

@@ -7,14 +7,17 @@ from base64 import b64encode
 from dataclasses import dataclass
 from hashlib import sha256
 from pathlib import Path
+from typing import Any
 
 from research.companion.maker import evidence
-from research.companion.meter import read
+from research.companion.maker.experiment import HERE as MAKER
+from research.companion.maker.experiment import SLOTS
+from research.evidence_loop.meter import read
 from scripts.companion import playtest
 from scripts.companion.report import feedback
 
 HERE = Path(__file__).resolve().parent
-GAME = evidence.HERE / "game"
+GAME = MAKER / "game"
 ASSETS = GAME / "assets"
 ROOT = HERE.parents[2]
 
@@ -27,13 +30,13 @@ def checksum(s: str) -> str:
     return "'sha256-" + encoded(sha256(s.encode("utf8")).digest()) + "'"
 
 
-def embed(data) -> str:
+def embed(data: object) -> str:
     return json.dumps(data, allow_nan=False, ensure_ascii=True, separators=(",", ":")).replace(
         "<", "\\u003c"
     )
 
 
-def project(slot, summary):
+def project(slot: dict[str, Any], summary: dict[str, Any]) -> dict[str, Any]:
     phases = slot["phases"]
     responses = iter(slot["responses"])
     items = []
@@ -75,10 +78,10 @@ class Page:
     pair: str
 
 
-def render(*, online=False) -> Page:
+def render(*, online: bool = False) -> Page:
     packet = evidence.load()
     result = read(evidence.SUMMARY)
-    code = [packet["slots"][name]["phases"]["final"]["rules"] for name in evidence.SLOTS]
+    code = [packet["slots"][name]["phases"]["final"]["rules"] for name in SLOTS]
     frame = (GAME / "index.html").read_text().split("<body>", 1)[1].split("</body>", 1)[0]
     bar = (HERE / "bar.html").read_text()
     frame = frame.replace("<main>", "<main>" + bar).replace(
@@ -102,9 +105,9 @@ def render(*, online=False) -> Page:
         jar=(HERE / "jar.svg").read_text(),
         cli=result["cli"],
         model=result["model"],
-        prompts=[(evidence.HERE / f).read_text() for f in ("draft.txt", "revise.txt")],
+        prompts=[(MAKER / f).read_text() for f in ("draft.txt", "revise.txt")],
         picture=encoded((GAME / "reference.png").read_bytes()),
-        records=[project(packet["slots"][name], result["slots"][name]) for name in evidence.SLOTS],
+        records=[project(packet["slots"][name], result["slots"][name]) for name in SLOTS],
         license=(ASSETS / "OFL.txt").read_text(),
     )
     logic = "\n".join(

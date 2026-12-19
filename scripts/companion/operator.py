@@ -17,21 +17,21 @@ from .journal import Binding
 from .knowledge import Knowledge, load
 
 
-def project(k: Knowledge, name: str, root: Path = revisions.DEFAULT):
+def project(k: Knowledge, name: str, root: Path = revisions.DEFAULT) -> revisions.Project:
     # Reviewing a source must never activate a build or change a project's brief.
     return revisions.Project(Binding(k.revision, k.pack), name, root)
 
 
-def _review(p):
+def _review(p: argparse.ArgumentParser) -> None:
     p.add_argument("--project", required=True)
     p.add_argument("--root", type=Path, default=revisions.DEFAULT)
 
 
-def _stage(p):
+def _stage(p: argparse.ArgumentParser) -> None:
     p.add_argument("--private", required=True, type=Path)
 
 
-def parser():
+def parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--update", type=Path, help="Select a previously approved child edition.")
     actions = p.add_subparsers(dest="action", required=True)
@@ -70,7 +70,7 @@ def parser():
     return p
 
 
-def main():
+def main() -> None:
     p = parser()
     args = p.parse_args()
     os.umask(0o077)
