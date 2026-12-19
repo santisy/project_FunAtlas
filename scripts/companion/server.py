@@ -32,6 +32,7 @@ from .chapters import chapter
 from .journal import Brief, Decision, Journal
 from .knowledge import load
 from .report import Playtester
+from .routes import Goal
 from .search import Scope, Search, Text
 from .semantic import Semantic
 from .session import Ask, Challenge, Conversation
@@ -46,6 +47,7 @@ GUIDE = """Use consult_design for game references. Supply a question in English 
 SAFE_ERRORS = {
     "Retest with the original seed, viewport, browser and exploration limits.",
     "A retest uses the earlier actions.",
+    "For last_chance, supply one complete losing sequence without compare_to.",
     "The requested sequence exceeds this test budget.",
     "Start with a legal sequence of action IDs.",
     "The operator's game needs an index.html.",
@@ -253,12 +255,15 @@ def server(runtime: Runtime) -> MCPServer:
             ]
             | None = None,
             compare_to: Digest | None = None,
+            goal: Goal = "coverage",
         ) -> dict[str, object]:
-            """Click the single game granted at launch in an isolated browser. Optionally give a starting sequence of action IDs. To rerun a previous test exactly, omit start and give its report digest in compare_to. Returns measured routes, coverage limits, a hypothesis and possible analogies. No new game path or site can be supplied."""
+            """Click the granted game in an offline browser. Use coverage for a general check with an optional starting sequence of button IDs. With goal=last_chance, give a complete losing sequence in start to look for the last move that could still win. To repeat an earlier test give only its report digest in compare_to. Measurements are separate from hypotheses."""
             return invoke(
                 ctx,
-                {"start", "compare_to"},
-                lambda s: runtime.tester.report(s, first=tuple(start or []), compare_to=compare_to),
+                {"start", "compare_to", "goal"},
+                lambda s: runtime.tester.report(
+                    s, first=tuple(start or []), compare_to=compare_to, goal=goal
+                ),
             )
 
     return api

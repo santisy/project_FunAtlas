@@ -129,3 +129,46 @@ def test_retest_reports_input_drift_and_changed_outcomes_separately():
     changed = explore(Puzzle([]), Options(starts=2), repeat=[("absent",), paths[1]])
     assert changed.routes[0].interruption == "unavailable action"
     assert compare(data(old), data(changed))["routes"][0]["comparison"] == "unavailable action"
+
+
+def test_last_chance_agrees_with_every_complete_binary_game_and_never_guesses():
+    for bits in range(256):
+        wins = {path for i, path in enumerate(LEAVES) if bits & (1 << i)}
+        for loss in set(LEAVES) - wins:
+            result = explore(
+                Puzzle(wins), Options(starts=8, depth=3), first=loss, goal="last_chance"
+            )
+            report = result.summary()
+            first = report["first_loss"]
+            if not wins:
+                assert first["status"] == "no winning route from this start"
+                assert len(result.routes) == 8
+                continue
+            assert tuple(first["winning_example"]) in wins
+            assert first["move"] == 1 + max(
+                n for n in range(3) if any(x[:n] == loss[:n] for x in wins)
+            )
+            assert report["recovery"]["losing_buttons"] == list(loss)
+            assert report["recovery"]["winning_buttons"] == first["winning_example"]
+            assert report["browser_starts"] == 2 * len(result.routes)
+            partial = explore(
+                Puzzle(wins),
+                Options(starts=len(result.routes) - 1, depth=3),
+                first=loss,
+                goal="last_chance",
+            ).summary()
+            assert partial["first_loss"]["status"] == "unresolved" and partial["next_untried"]
+
+
+def test_last_chance_requires_a_loss_and_keeps_other_openings_unknown():
+    puzzle = Puzzle({LEAVES[1]})
+    opts = Options(starts=6, depth=3)
+    for first in ((), LEAVES[1], LEAVES[0][:2]):
+        with pytest.raises(ValueError, match="losing sequence"):
+            explore(puzzle, opts, first=first, goal="last_chance")
+    result = explore(puzzle, opts, first=LEAVES[0], goal="last_chance").summary()
+    assert result["verified_routes"] == 2 and result["status"] == "partial"
+    assert result["first_loss"]["move"] == 3 and result["opening"][1]["result"] == "untried"
+    assert feedback(result)["topic"] == "recovery"
+    with pytest.raises(ValueError, match="losing sequence"):
+        explore(puzzle, opts, goal="last_chance", repeat=[LEAVES[0]])

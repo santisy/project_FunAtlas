@@ -5,14 +5,16 @@ from __future__ import annotations
 from collections import Counter
 from collections.abc import Sequence
 from dataclasses import dataclass
-from typing import Protocol
+from typing import Literal, Protocol
 
 from funatlas.studio.revisions import code
+from research.decision_evidence.probes.explore import compare as difference
 
 from .browser import BrowserFault, Frame, Options
 
 Path = tuple[str, ...]
 Tree = dict[Path, Frame]
+Goal = Literal["coverage", "last_chance"]
 BROKEN_MENU = {
     "missing_or_duplicate_button",
     "unexpected_button",
@@ -42,7 +44,7 @@ class Route:
         )
 
 
-def walk(driver: Player, target: Path, depth: int, *, extend: bool) -> Route:
+def walk(driver: Player, target: Path, depth: int, *, extend: bool, prefer: Path = ()) -> Route:
     frames = [driver.move(None)]
     path: Path = ()
     while len(path) < depth:
@@ -51,7 +53,13 @@ def walk(driver: Player, target: Path, depth: int, *, extend: bool) -> Route:
             break
         if frame.ended or not frame.moves:
             break
-        action = target[len(path)] if len(path) < len(target) else frame.moves[0].id
+        i = len(path)
+        if i < len(target):
+            action = target[i]
+        elif i < len(prefer) and prefer[i] in frame.ids:
+            action = prefer[i]
+        else:
+            action = frame.moves[0].id
         if action not in frame.ids:
             break
         path = (*path, action)
@@ -196,6 +204,37 @@ class Run:
     attempts: int = 0
     fault: str | None = None
     failure_target: Path = ()
+    depth: int = 24
+    focus: Path = ()
+
+    def next_target(self) -> Path | None:
+        options = frontier(self.tree, self.depth)
+        if not options:
+            return None
+        if not self.focus:
+            return options[0]
+        # Other unexplored subtrees can still matter to general coverage.
+        # Stop only after the failed continuation and a legal rescue have been verified.
+        if "move" in explain_loss(self.tree, reachability(self.tree), self.focus):
+            return None
+        return min(options, key=lambda p: difference(self.focus, p).rank("latest"))
+
+    def recovery(self, loss: dict) -> dict:
+        if "move" not in loss:
+            return {"status": loss["status"]}
+
+        def labels(path):
+            return [
+                next(m.label for m in self.tree[tuple(path[:i])].moves if m.id == key)
+                for i, key in enumerate(path)
+            ]
+
+        return dict(
+            losing_buttons=labels(loss["actions"]),
+            winning_buttons=labels(loss["winning_example"]),
+            move=loss["move"],
+            limit="These labels were visible along the two tested paths. Changing one choice can change which actions become available.",
+        )
 
     def summary(self) -> dict:
         if self.fault:
@@ -211,8 +250,10 @@ class Run:
         reports = issues(self.tree)
         losses = [path for path, f in self.tree.items() if f.phase == "lost"]
         root = self.tree[()]
-        pending = frontier(self.tree, 24)
-        return {
+        first_loss = explain_loss(self.tree, reach, losses[0]) if losses else None
+        pending = self.next_target()
+        deeper = frontier(self.tree, 24) if not pending and self.depth < 24 else []
+        result = {
             "status": "complete" if not start.gaps else "partial",
             "positions": len(self.tree),
             "verified_routes": len(self.routes),
@@ -221,7 +262,7 @@ class Run:
             "lost": start.losses,
             "open_branches": start.gaps,
             "example_win": list(start.witness) if start.witness is not None else None,
-            "first_loss": explain_loss(self.tree, reach, losses[0]) if losses else None,
+            "first_loss": first_loss,
             "opening": [
                 dict(
                     id=m.id,
@@ -232,16 +273,32 @@ class Run:
             ],
             "issue_counts": dict(Counter(row["kind"] for row in reports)),
             "examples": reports[:4],
-            "next_untried": list(pending[0]) if pending else None,
+            "next_untried": list(pending) if pending else None,
             "trace": code([(path, f.model_dump(mode="json")) for path, f in self.tree.items()]),
             "limit": "These are button sequences from a fixed seed under the declared action menu. Counts are not player win rates. They cannot measure fun or undisclosed actions.",
         }
+        if deeper and len(deeper[0]) > self.depth:
+            result["next_untried"] = list(deeper[0])
+            result["minimum_next_depth"] = len(deeper[0])
+        if self.focus and first_loss:
+            result["goal"] = "last_chance"
+            result["recovery"] = self.recovery(first_loss)
+        return result
 
 
 def explore(
-    driver: Player, cfg: Options, *, first: Path = (), repeat: Sequence[Path] | None = None
+    driver: Player,
+    cfg: Options,
+    *,
+    first: Path = (),
+    repeat: Sequence[Path] | None = None,
+    goal: Goal = "coverage",
 ) -> Run:
-    """Explore the shallowest remaining choice or replay only an earlier report's exact inputs."""
+    """Broaden coverage, diagnose a given loss, or repeat just the earlier inputs."""
+    if goal not in ("coverage", "last_chance") or (
+        goal == "last_chance" and (not first or repeat is not None)
+    ):
+        raise ValueError("For last_chance, supply one complete losing sequence without compare_to.")
     if len(first) > cfg.depth or (
         repeat is not None
         and (
@@ -252,25 +309,38 @@ def explore(
         )
     ):
         raise ValueError("The requested sequence exceeds this test budget.")
-    run = Run({}, [])
+    run = Run({}, [], depth=cfg.depth)
     targets = [first] if repeat is None else list(repeat)
     while targets and len(run.routes) < cfg.starts:
         target = targets.pop(0)
         attempted = target
         try:
             run.attempts += 1
-            route = walk(driver, target, cfg.depth, extend=repeat is None)
+            route = walk(
+                driver,
+                target,
+                cfg.depth,
+                extend=repeat is None and (goal == "coverage" or bool(run.routes)),
+                prefer=run.focus,
+            )
             if route.interruption and repeat is None:
                 raise ValueError("Start with a legal sequence of action IDs.")
             run.attempts += 1
             attempted = route.path
             replay = walk(driver, route.path, cfg.depth, extend=False)
             observe(run.tree, route, replay)
+            if goal == "last_chance" and not run.routes:
+                if route.outcome != "lost":
+                    raise ValueError(
+                        "For last_chance, supply one complete losing sequence without compare_to."
+                    )
+                run.focus = route.path
             run.routes.append(route)
         except BrowserFault as exc:
             run.fault = str(exc)
             run.failure_target = exc.attempted if exc.attempted is not None else attempted
             break
         if repeat is None:
-            targets = frontier(run.tree, cfg.depth)
+            next_target = run.next_target()
+            targets = [next_target] if next_target else []
     return run

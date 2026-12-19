@@ -9,7 +9,7 @@ from typing import TYPE_CHECKING
 from funatlas.studio.revisions import code
 
 from .browser import BrowserFault, Grant, launch, protocol
-from .routes import Run, explore
+from .routes import Goal, Run, explore
 from .search import Query, Scope
 
 if TYPE_CHECKING:
@@ -49,7 +49,8 @@ def feedback(result: dict) -> dict:
             search="button click input controls",
             topic="controls",
         )
-    if result["status"] == "partial":
+    resolved = result.get("goal") == "last_chance" and "move" in result["recovery"]
+    if result["status"] == "partial" and not resolved:
         return dict(
             interpretation="Other choices may still change the outcome.",
             alternative="A seemingly poor opening could have an untested continuation.",
@@ -111,11 +112,16 @@ def compare(previous: dict, current: dict) -> dict:
 
 
 def measure(
-    grant: Grant, runtime: str, *, first: tuple[str, ...] = (), previous: dict | None = None
+    grant: Grant,
+    runtime: str,
+    *,
+    first: tuple[str, ...] = (),
+    previous: dict | None = None,
+    goal: Goal = "coverage",
 ) -> dict:
     repeat = None
     if previous:
-        if first:
+        if first or goal != "coverage":
             raise ValueError("A retest uses the earlier actions.")
         if not previous.get("routes") or any(r["stopped"] for r in previous["routes"]):
             raise ValueError("Only repeatable routes can be compared.")
@@ -133,7 +139,7 @@ def measure(
                     raise ValueError(
                         "Retest with the original seed, viewport, browser and exploration limits."
                     )
-                result = explore(browser, cfg, first=first, repeat=repeat)
+                result = explore(browser, cfg, first=first, repeat=repeat, goal=goal)
         except BrowserFault as exc:
             result = Run({}, [], fault=str(exc))
     if grant.identity() != runtime:
@@ -160,6 +166,8 @@ def compact(report: dict) -> dict:
         "first_loss",
         "example_win",
         "next_untried",
+        "goal",
+        "recovery",
         "limit",
     )
     return {k: report[k] for k in fields if k in report}
@@ -180,7 +188,12 @@ class Playtester:
             s.runtime = new
 
     def report(
-        self, s: Conversation, *, first: tuple[str, ...] = (), compare_to: str | None = None
+        self,
+        s: Conversation,
+        *,
+        first: tuple[str, ...] = (),
+        compare_to: str | None = None,
+        goal: Goal = "coverage",
     ) -> dict:
         self.refresh(s)
         if not s.runtime:
@@ -195,7 +208,7 @@ class Playtester:
             if not old:
                 raise ValueError("No such previous browser report in this project.")
         state = s.context()
-        report = measure(self.grant, s.runtime, first=first, previous=old)
+        report = measure(self.grant, s.runtime, first=first, previous=old, goal=goal)
         if s.journal:
             s.journal.record_browser(report, state.cursor)
         s.browser = report
