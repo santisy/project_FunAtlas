@@ -145,3 +145,17 @@ def test_charges_adjust_after_confirmed_receipt(tmp_path, monkeypatch):
     body = payload("system", "example", limit=75)
     paid = service.measure("probe", body)
     assert meter.usage(db)["maker19-probe"]["peak_units"] == charged(paid) < reserved(body)
+
+
+def test_packed_records_reconstruct_the_exact_user_message(tmp_path):
+    import gzip
+
+    from research.companion.run import store_gzip
+
+    row = dict(id="R1", game="P", date="today", role="player", text="A statement.")
+    doc = dict(test="design", task={"text": "Why?"}, arms={"plain": {"rows": [row]}})
+    path = tmp_path / "study.json.gz"
+    store_gzip(path, doc)
+    with gzip.open(path, "rt") as stream:
+        copy = json.load(stream)
+    assert protocol.maker(doc, "plain") == protocol.maker(copy, "plain")

@@ -1,0 +1,6521 @@
+{
+  "edition": "a8be050d741c179ca03d219d2fca9091adb987b265513cb825ddd1222e92ecb9",
+  "selection": "67ed8c5eb4c8c039d471cc4bbf6290cbb8db96245fcdd34f74db1f2059c20880",
+  "facts": {
+    "unaided": {
+      "n": 120,
+      "exposed": 0,
+      "outcomes": {
+        "incorrect": 34,
+        "unknown": 62,
+        "correct": 24
+      },
+      "invalid_form": 0,
+      "confident_errors": 3
+    },
+    "plain": {
+      "n": 120,
+      "exposed": 120,
+      "outcomes": {
+        "correct": 120
+      },
+      "invalid_form": 0,
+      "confident_errors": 0
+    },
+    "companion": {
+      "n": 120,
+      "exposed": 120,
+      "outcomes": {
+        "correct": 120
+      },
+      "invalid_form": 0,
+      "confident_errors": 0
+    },
+    "withheld": {
+      "n": 120,
+      "exposed": 0,
+      "outcomes": {
+        "incorrect": 25,
+        "unknown": 69,
+        "correct": 26
+      },
+      "invalid_form": 0,
+      "confident_errors": 3
+    }
+  },
+  "design": {
+    "unaided": {
+      "assigned": 120,
+      "briefs": 115,
+      "valid": 115,
+      "with_notes": 0,
+      "selected_by_writer": 0,
+      "returned_notes": 0
+    },
+    "plain": {
+      "assigned": 120,
+      "briefs": 115,
+      "valid": 115,
+      "with_notes": 115,
+      "selected_by_writer": 11,
+      "returned_notes": 460
+    },
+    "companion": {
+      "assigned": 120,
+      "briefs": 115,
+      "valid": 115,
+      "with_notes": 115,
+      "selected_by_writer": 11,
+      "returned_notes": 460
+    }
+  },
+  "comparisons": {
+    "fact-companion-unaided": {
+      "n": 120,
+      "positive": 96,
+      "negative": 0,
+      "unchanged": 24,
+      "net": 0.8,
+      "ci95": [
+        0.725,
+        0.866667
+      ],
+      "group_sign": {
+        "positive": 96,
+        "negative": 0,
+        "tied": 24,
+        "p": 2.524354896707238e-29
+      },
+      "p_holm": 7.573064690121713e-29,
+      "pass": true
+    },
+    "fact-plain-unaided": {
+      "n": 120,
+      "positive": 96,
+      "negative": 0,
+      "unchanged": 24,
+      "net": 0.8,
+      "ci95": [
+        0.725,
+        0.866667
+      ],
+      "group_sign": {
+        "positive": 96,
+        "negative": 0,
+        "tied": 24,
+        "p": 2.524354896707238e-29
+      }
+    },
+    "fact-companion-plain": {
+      "n": 120,
+      "positive": 0,
+      "negative": 0,
+      "unchanged": 120,
+      "net": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "group_sign": {
+        "positive": 0,
+        "negative": 0,
+        "tied": 120,
+        "p": 1
+      }
+    },
+    "fact-companion-withheld": {
+      "n": 120,
+      "positive": 94,
+      "negative": 0,
+      "unchanged": 26,
+      "net": 0.783333,
+      "ci95": [
+        0.708333,
+        0.858333
+      ],
+      "group_sign": {
+        "positive": 94,
+        "negative": 0,
+        "tied": 26,
+        "p": 1.0097419586828951e-28
+      }
+    },
+    "fact-withheld-unaided": {
+      "n": 120,
+      "positive": 5,
+      "negative": 3,
+      "unchanged": 112,
+      "net": 0.016667,
+      "ci95": [
+        -0.025,
+        0.066667
+      ],
+      "group_sign": {
+        "positive": 5,
+        "negative": 3,
+        "tied": 112,
+        "p": 0.7265625
+      }
+    },
+    "design-companion-unaided": {
+      "n": 120,
+      "positive": 37,
+      "negative": 21,
+      "unchanged": 62,
+      "net": 0.133333,
+      "ci95": [
+        0.0,
+        0.266667
+      ],
+      "group_sign": {
+        "positive": 13,
+        "negative": 7,
+        "tied": 4,
+        "p": 0.26317596435546875
+      },
+      "ratings": {
+        "disagreement": 56,
+        "companion": 37,
+        "unassigned text": 5,
+        "unaided": 21,
+        "missing or invalid": 1
+      },
+      "repeat_rule_flags": {
+        "companion": 2,
+        "unaided": 4
+      },
+      "p_holm": 0.5263519287109375,
+      "pass": false
+    },
+    "design-companion-plain": {
+      "n": 120,
+      "positive": 32,
+      "negative": 34,
+      "unchanged": 54,
+      "net": -0.016667,
+      "ci95": [
+        -0.133333,
+        0.1
+      ],
+      "group_sign": {
+        "positive": 8,
+        "negative": 11,
+        "tied": 5,
+        "p": 0.6476058959960938
+      },
+      "ratings": {
+        "companion": 32,
+        "disagreement": 46,
+        "plain": 34,
+        "unassigned text": 5,
+        "tie": 3
+      },
+      "repeat_rule_flags": {
+        "companion": 0,
+        "plain": 4
+      },
+      "p_holm": 0.6476058959960938,
+      "pass": false
+    },
+    "design-plain-unaided": {
+      "n": 120,
+      "positive": 39,
+      "negative": 21,
+      "unchanged": 60,
+      "net": 0.15,
+      "ci95": [
+        0.016667,
+        0.283333
+      ],
+      "group_sign": {
+        "positive": 14,
+        "negative": 6,
+        "tied": 4,
+        "p": 0.11531829833984375
+      },
+      "ratings": {
+        "unaided": 21,
+        "plain": 39,
+        "disagreement": 49,
+        "unassigned text": 5,
+        "missing or invalid": 4,
+        "tie": 2
+      },
+      "repeat_rule_flags": {
+        "plain": 0,
+        "unaided": 3
+      }
+    }
+  },
+  "calls": {
+    "design-companion": {
+      "n": 115,
+      "input_tokens": 64893,
+      "cached_tokens": 22912,
+      "output_tokens": 27346,
+      "median_ms": 1786.61,
+      "p95_ms": 2361.84,
+      "peak_cny": 0.30364648
+    },
+    "design-plain": {
+      "n": 115,
+      "input_tokens": 65086,
+      "cached_tokens": 23424,
+      "output_tokens": 27107,
+      "median_ms": 1798.373,
+      "p95_ms": 2235.69,
+      "peak_cny": 0.30111696
+    },
+    "design-unaided": {
+      "n": 115,
+      "input_tokens": 37557,
+      "cached_tokens": 12032,
+      "output_tokens": 26100,
+      "median_ms": 1768.329,
+      "p95_ms": 2441.716,
+      "peak_cny": 0.26033128
+    },
+    "fact-companion": {
+      "n": 120,
+      "input_tokens": 33269,
+      "cached_tokens": 6514,
+      "output_tokens": 1084,
+      "median_ms": 406.876,
+      "p95_ms": 808.785,
+      "peak_cny": 0.06244256
+    },
+    "fact-plain": {
+      "n": 120,
+      "input_tokens": 33328,
+      "cached_tokens": 6511,
+      "output_tokens": 1084,
+      "median_ms": 411.09,
+      "p95_ms": 1103.471,
+      "peak_cny": 0.06256644
+    },
+    "fact-unaided": {
+      "n": 120,
+      "input_tokens": 22184,
+      "cached_tokens": 0,
+      "output_tokens": 1083,
+      "median_ms": 402.076,
+      "p95_ms": 921.26,
+      "peak_cny": 0.053032
+    },
+    "fact-withheld": {
+      "n": 120,
+      "input_tokens": 26427,
+      "cached_tokens": 2560,
+      "output_tokens": 1082,
+      "median_ms": 399.082,
+      "p95_ms": 781.921,
+      "peak_cny": 0.0564924
+    },
+    "judge-0-0": {
+      "n": 114,
+      "input_tokens": 82520,
+      "cached_tokens": 21376,
+      "output_tokens": 1940,
+      "median_ms": 438.03,
+      "p95_ms": 1004.975,
+      "peak_cny": 0.13866304
+    },
+    "judge-0-1": {
+      "n": 115,
+      "input_tokens": 83253,
+      "cached_tokens": 22784,
+      "output_tokens": 1957,
+      "median_ms": 423.361,
+      "p95_ms": 700.858,
+      "peak_cny": 0.13750536
+    },
+    "judge-1-0": {
+      "n": 115,
+      "input_tokens": 84212,
+      "cached_tokens": 21760,
+      "output_tokens": 1960,
+      "median_ms": 440.119,
+      "p95_ms": 1225.426,
+      "peak_cny": 0.1414544
+    },
+    "judge-1-1": {
+      "n": 115,
+      "input_tokens": 84213,
+      "cached_tokens": 20224,
+      "output_tokens": 1958,
+      "median_ms": 439.673,
+      "p95_ms": 912.247,
+      "peak_cny": 0.14445096
+    },
+    "judge-2-0": {
+      "n": 113,
+      "input_tokens": 81502,
+      "cached_tokens": 21120,
+      "output_tokens": 1925,
+      "median_ms": 437.865,
+      "p95_ms": 798.12,
+      "peak_cny": 0.1370088
+    },
+    "judge-2-1": {
+      "n": 113,
+      "input_tokens": 81587,
+      "cached_tokens": 23808,
+      "output_tokens": 1923,
+      "median_ms": 444.24,
+      "p95_ms": 909.785,
+      "peak_cny": 0.13189432
+    }
+  },
+  "per_item": {
+    "facts": [
+      {
+        "id": "deckbuilder-00",
+        "app": 1380650,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-01",
+        "app": 3232520,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-02",
+        "app": 2714910,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-03",
+        "app": 3947390,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-04",
+        "app": 1073320,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-05",
+        "app": 2870340,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-06",
+        "app": 4555040,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-07",
+        "app": 856990,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-08",
+        "app": 3325030,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-09",
+        "app": 4271680,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-10",
+        "app": 3734290,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-11",
+        "app": 1314770,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-12",
+        "app": 1383510,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-13",
+        "app": 1140150,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-14",
+        "app": 1134610,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-15",
+        "app": 5308960,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-16",
+        "app": 3799560,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-17",
+        "app": 3112170,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": true,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": true,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-18",
+        "app": 2067070,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-19",
+        "app": 1260590,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-00",
+        "app": 2392810,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-01",
+        "app": 2001110,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-02",
+        "app": 3750640,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-03",
+        "app": 351030,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-04",
+        "app": 1569750,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-05",
+        "app": 329110,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-06",
+        "app": 2111090,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-07",
+        "app": 561260,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-08",
+        "app": 1264280,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-09",
+        "app": 620940,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-10",
+        "app": 2066950,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-11",
+        "app": 1042490,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-12",
+        "app": 327670,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-13",
+        "app": 357300,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-14",
+        "app": 3238420,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-15",
+        "app": 3249900,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-16",
+        "app": 1651090,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-17",
+        "app": 3596100,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-18",
+        "app": 1927150,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "puzzle-19",
+        "app": 262590,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-00",
+        "app": 1647190,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-01",
+        "app": 3327470,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-02",
+        "app": 3310510,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-03",
+        "app": 2891120,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-04",
+        "app": 2274620,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-05",
+        "app": 2992460,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-06",
+        "app": 1571990,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-07",
+        "app": 5080430,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-08",
+        "app": 3160880,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-09",
+        "app": 4391540,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-10",
+        "app": 4094120,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-11",
+        "app": 4891650,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-12",
+        "app": 886900,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-13",
+        "app": 3962270,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-14",
+        "app": 869060,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-15",
+        "app": 2978540,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-16",
+        "app": 3891400,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-17",
+        "app": 3910800,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-18",
+        "app": 2336220,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "management-19",
+        "app": 4644050,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-00",
+        "app": 2962810,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-01",
+        "app": 3073860,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-02",
+        "app": 4757660,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-03",
+        "app": 2725560,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-04",
+        "app": 2422090,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-05",
+        "app": 2834700,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-06",
+        "app": 1887930,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-07",
+        "app": 4599710,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-08",
+        "app": 5009090,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-09",
+        "app": 707590,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-10",
+        "app": 2482250,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-11",
+        "app": 2103530,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-12",
+        "app": 2276930,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-13",
+        "app": 724470,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-14",
+        "app": 2562730,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-15",
+        "app": 2897580,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-16",
+        "app": 4119420,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-17",
+        "app": 1705140,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-18",
+        "app": 1399720,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "idle-19",
+        "app": 4381180,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-00",
+        "app": 1637030,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-01",
+        "app": 247140,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-02",
+        "app": 788930,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-03",
+        "app": 678310,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-04",
+        "app": 581590,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-05",
+        "app": 671550,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-06",
+        "app": 2773160,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-07",
+        "app": 422860,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-08",
+        "app": 1887360,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-09",
+        "app": 684680,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-10",
+        "app": 719930,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-11",
+        "app": 428080,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-12",
+        "app": 4423270,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-13",
+        "app": 4312760,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-14",
+        "app": 1411970,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-15",
+        "app": 2025930,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-16",
+        "app": 2465930,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-17",
+        "app": 1335940,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-18",
+        "app": 521920,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "arcade-19",
+        "app": 2498480,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-00",
+        "app": 319050,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-01",
+        "app": 758370,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": true,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": true,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-02",
+        "app": 5154200,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-03",
+        "app": 2097840,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-04",
+        "app": 1740490,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-05",
+        "app": 1983990,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-06",
+        "app": 2318830,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-07",
+        "app": 3199380,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": true,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": true,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-08",
+        "app": 1054490,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-09",
+        "app": 1673650,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-10",
+        "app": 1291860,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-11",
+        "app": 2094480,
+        "arms": {
+          "unaided": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-12",
+        "app": 628900,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-13",
+        "app": 1249510,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-14",
+        "app": 1101670,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-15",
+        "app": 1014920,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-16",
+        "app": 282800,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-17",
+        "app": 4360440,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-18",
+        "app": 453870,
+        "arms": {
+          "unaided": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "incorrect",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      },
+      {
+        "id": "tabletop-19",
+        "app": 397900,
+        "arms": {
+          "unaided": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          },
+          "plain": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "companion": {
+            "status": "correct",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": true
+          },
+          "withheld": {
+            "status": "unknown",
+            "high_confidence_error": false,
+            "valid_form": true,
+            "exposed": false
+          }
+        }
+      }
+    ],
+    "design": [
+      {
+        "id": "deckbuilder-0-0",
+        "batch": "deckbuilder-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-0-1",
+        "batch": "deckbuilder-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-0-2",
+        "batch": "deckbuilder-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-0-3",
+        "batch": "deckbuilder-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-0-4",
+        "batch": "deckbuilder-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-1-0",
+        "batch": "deckbuilder-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [
+              "unaided"
+            ],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [
+              "unaided"
+            ],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-1-1",
+        "batch": "deckbuilder-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-1-2",
+        "batch": "deckbuilder-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-1-3",
+        "batch": "deckbuilder-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-1-4",
+        "batch": "deckbuilder-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-2-0",
+        "batch": "deckbuilder-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-2-1",
+        "batch": "deckbuilder-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-2-2",
+        "batch": "deckbuilder-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-2-3",
+        "batch": "deckbuilder-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-2-4",
+        "batch": "deckbuilder-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unassigned text",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-3-0",
+        "batch": "deckbuilder-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-3-1",
+        "batch": "deckbuilder-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-3-2",
+        "batch": "deckbuilder-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-3-3",
+        "batch": "deckbuilder-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "deckbuilder-3-4",
+        "batch": "deckbuilder-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "puzzle-0-0",
+        "batch": "puzzle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "puzzle-0-1",
+        "batch": "puzzle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "puzzle-0-2",
+        "batch": "puzzle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "puzzle-0-3",
+        "batch": "puzzle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "puzzle-0-4",
+        "batch": "puzzle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "puzzle-1-0",
+        "batch": "puzzle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [
+              "plain"
+            ],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "puzzle-1-1",
+        "batch": "puzzle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "puzzle-1-2",
+        "batch": "puzzle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [
+              "plain"
+            ],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "puzzle-1-3",
+        "batch": "puzzle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "puzzle-1-4",
+        "batch": "puzzle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "puzzle-2-0",
+        "batch": "puzzle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "puzzle-2-1",
+        "batch": "puzzle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "puzzle-2-2",
+        "batch": "puzzle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "puzzle-2-3",
+        "batch": "puzzle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [
+              "plain"
+            ],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "missing or invalid",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "puzzle-2-4",
+        "batch": "puzzle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "puzzle-3-0",
+        "batch": "puzzle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [
+              "companion"
+            ],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "puzzle-3-1",
+        "batch": "puzzle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "puzzle-3-2",
+        "batch": "puzzle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "puzzle-3-3",
+        "batch": "puzzle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "missing or invalid",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "puzzle-3-4",
+        "batch": "puzzle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-0-0",
+        "batch": "management-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "management-0-1",
+        "batch": "management-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-0-2",
+        "batch": "management-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-0-3",
+        "batch": "management-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "management-0-4",
+        "batch": "management-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "missing or invalid",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-1-0",
+        "batch": "management-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-1-1",
+        "batch": "management-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "management-1-2",
+        "batch": "management-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-1-3",
+        "batch": "management-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "management-1-4",
+        "batch": "management-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "management-2-0",
+        "batch": "management-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "management-2-1",
+        "batch": "management-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-2-2",
+        "batch": "management-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "management-2-3",
+        "batch": "management-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "tie",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-2-4",
+        "batch": "management-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-3-0",
+        "batch": "management-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-3-1",
+        "batch": "management-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "management-3-2",
+        "batch": "management-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "management-3-3",
+        "batch": "management-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "management-3-4",
+        "batch": "management-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "idle-0-0",
+        "batch": "idle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "idle-0-1",
+        "batch": "idle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "idle-0-2",
+        "batch": "idle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-0-3",
+        "batch": "idle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-0-4",
+        "batch": "idle-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "idle-1-0",
+        "batch": "idle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-1-1",
+        "batch": "idle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-1-2",
+        "batch": "idle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-1-3",
+        "batch": "idle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-1-4",
+        "batch": "idle-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "idle-2-0",
+        "batch": "idle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "idle-2-1",
+        "batch": "idle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-2-2",
+        "batch": "idle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "idle-2-3",
+        "batch": "idle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-2-4",
+        "batch": "idle-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-3-0",
+        "batch": "idle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "idle-3-1",
+        "batch": "idle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-3-2",
+        "batch": "idle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "idle-3-3",
+        "batch": "idle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [
+              "unaided"
+            ],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [
+              "plain"
+            ],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "idle-3-4",
+        "batch": "idle-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-0-0",
+        "batch": "arcade-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "tie",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "arcade-0-1",
+        "batch": "arcade-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "tie",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "arcade-0-2",
+        "batch": "arcade-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-0-3",
+        "batch": "arcade-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-0-4",
+        "batch": "arcade-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "arcade-1-0",
+        "batch": "arcade-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-1-1",
+        "batch": "arcade-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "arcade-1-2",
+        "batch": "arcade-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-1-3",
+        "batch": "arcade-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-1-4",
+        "batch": "arcade-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "arcade-2-0",
+        "batch": "arcade-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [
+              "companion"
+            ],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "arcade-2-1",
+        "batch": "arcade-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-2-2",
+        "batch": "arcade-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-2-3",
+        "batch": "arcade-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-2-4",
+        "batch": "arcade-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-3-0",
+        "batch": "arcade-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-3-1",
+        "batch": "arcade-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-3-2",
+        "batch": "arcade-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "arcade-3-3",
+        "batch": "arcade-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "arcade-3-4",
+        "batch": "arcade-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "missing or invalid",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-0-0",
+        "batch": "tabletop-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [
+              "unaided"
+            ],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [
+              "unaided"
+            ],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "tabletop-0-1",
+        "batch": "tabletop-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "tabletop-0-2",
+        "batch": "tabletop-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-0-3",
+        "batch": "tabletop-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-0-4",
+        "batch": "tabletop-0",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-1-0",
+        "batch": "tabletop-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-1-1",
+        "batch": "tabletop-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "tabletop-1-2",
+        "batch": "tabletop-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "tabletop-1-3",
+        "batch": "tabletop-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "tie",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-1-4",
+        "batch": "tabletop-1",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [
+              "unaided"
+            ],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [
+              "unaided"
+            ],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "tabletop-2-0",
+        "batch": "tabletop-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "tabletop-2-1",
+        "batch": "tabletop-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-2-2",
+        "batch": "tabletop-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-2-3",
+        "batch": "tabletop-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "tie",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-2-4",
+        "batch": "tabletop-2",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-3-0",
+        "batch": "tabletop-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          }
+        }
+      },
+      {
+        "id": "tabletop-3-1",
+        "batch": "tabletop-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "companion",
+            "repeat_rule_flags": [],
+            "net": 1
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "tabletop-3-2",
+        "batch": "tabletop-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      },
+      {
+        "id": "tabletop-3-3",
+        "batch": "tabletop-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "missing or invalid",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "companion-plain": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          },
+          "plain-unaided": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": 1
+          }
+        }
+      },
+      {
+        "id": "tabletop-3-4",
+        "batch": "tabletop-3",
+        "pairs": {
+          "companion-unaided": {
+            "result": "unaided",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "companion-plain": {
+            "result": "plain",
+            "repeat_rule_flags": [],
+            "net": -1
+          },
+          "plain-unaided": {
+            "result": "disagreement",
+            "repeat_rule_flags": [],
+            "net": 0
+          }
+        }
+      }
+    ]
+  }
+}

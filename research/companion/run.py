@@ -120,9 +120,8 @@ def verify(doc):
 
 
 def store_gzip(path, doc):
-    raw = json.dumps(
-        doc, sort_keys=True, ensure_ascii=False, separators=(",", ":"), allow_nan=False
-    ).encode()
+    """Preserve nested key order. Reference fields are serialized into the provider message."""
+    raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":"), allow_nan=False).encode()
     value = gzip.compress(raw, mtime=0)
     if path.exists():
         protocol.require(gzip.decompress(path.read_bytes()) == raw, "Archive differs.")
