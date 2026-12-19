@@ -159,3 +159,41 @@ def test_packed_records_reconstruct_the_exact_user_message(tmp_path):
     with gzip.open(path, "rt") as stream:
         copy = json.load(stream)
     assert protocol.maker(doc, "plain") == protocol.maker(copy, "plain")
+
+
+def test_player_questions_hide_the_expected_reaction_and_grade_once_per_exact_answer():
+    from research.companion import conditional as c
+
+    task = dict(
+        id="xyz",
+        game="game",
+        mechanic="jump",
+        app=2,
+        genre="arcade",
+        eligible=7,
+        condition="on a bridge",
+        source="The bridge is slippery",
+        expected="HIDDEN",
+        key="PRIVATE",
+    )
+    item = dict(task=task, arms={k: dict(rows=[], keys=[]) for k in c.FACTS})
+    data = dict(cases=[item])
+    calls = list(c.writers(data))
+    assert len(calls) == 4 and len({request_digest(body) for _, _, body in calls}) == 1
+    assert "HIDDEN" not in json.dumps(calls) and "PRIVATE" not in json.dumps(calls)
+    answers = {(stage, i): reply(body, '{"outcome":" Slipped "}') for stage, i, body in calls}
+    answers["player-unaided", "xyz"] = reply({}, '{"outcome":null}')
+    answers["player-withheld", "xyz"] = reply({}, '{"outcome":true}')
+    grades = list(c.graders(data, answers))
+    assert (
+        len(grades) == 2 and "HIDDEN" in json.dumps(grades) and "PRIVATE" not in json.dumps(grades)
+    )
+    for stage, i, body in grades:
+        answers[stage, i] = reply(body, '{"match":true}')
+    result = c.evaluate(item, answers)["arms"]
+    assert result["plain"] == result["companion"] and result["plain"]["match"]
+    assert not result["unaided"]["match"] and not result["withheld"]["match"]
+    answers[grades[0][:2]] = reply({}, '{"match":false}')
+    assert c.evaluate(item, answers)["arms"]["plain"]["disagreement"]
+    answers[grades[0][:2]] = reply({}, '{"match":1}')
+    assert c.evaluate(item, answers)["arms"]["plain"]["invalid_grade"]
