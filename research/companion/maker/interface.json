@@ -1,0 +1,253 @@
+{
+  "driver": "9182116ed0dbb4459a47d2d245df4861a3b1fb9bda2a31231c5cc2f0b8e8e6c4",
+  "checks": [
+    {
+      "slot": "slot-1",
+      "phase": "draft",
+      "runtime": "4887bd665c4ce18ae16bb548c4ae648488bc3320db8c1603c19cb3565818dff3",
+      "chromium": "160.0.8195.19",
+      "rows": [
+        {
+          "width": 320,
+          "height": 568,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 79,
+          "tap": true
+        },
+        {
+          "width": 375,
+          "height": 667,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": true
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        },
+        {
+          "width": 1024,
+          "height": 619,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        }
+      ]
+    },
+    {
+      "slot": "slot-1",
+      "phase": "final",
+      "runtime": "b343545579bd43a63528d4eb4d4912fca44d0da7d31777f9d5b11bfef14785ca",
+      "chromium": "160.0.8195.19",
+      "rows": [
+        {
+          "width": 320,
+          "height": 568,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 59,
+          "tap": true
+        },
+        {
+          "width": 375,
+          "height": 667,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": true
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        },
+        {
+          "width": 1024,
+          "height": 619,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        }
+      ]
+    },
+    {
+      "slot": "slot-2",
+      "phase": "draft",
+      "runtime": "df82c15f446a7193366698a89e0dfda42fb0615ca6ff12a4736ef2d6ae63a9df",
+      "chromium": "160.0.8195.19",
+      "rows": [
+        {
+          "width": 320,
+          "height": 568,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 97,
+          "tap": true
+        },
+        {
+          "width": 375,
+          "height": 667,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": true
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        },
+        {
+          "width": 1024,
+          "height": 619,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        }
+      ]
+    },
+    {
+      "slot": "slot-2",
+      "phase": "final",
+      "runtime": "29eadc5bf08d4ea9d2f54f9fa4ecb0c4a6d6cee294d1e40b6c559c4d17ea65f2",
+      "chromium": "160.0.8195.19",
+      "rows": [
+        {
+          "width": 320,
+          "height": 568,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 97,
+          "tap": true
+        },
+        {
+          "width": 375,
+          "height": 667,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": true
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        },
+        {
+          "width": 1024,
+          "height": 619,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "won": 7,
+          "lost": 20,
+          "positions": 40,
+          "vertical_scroll_px": 0,
+          "tap": false
+        }
+      ]
+    }
+  ]
+}

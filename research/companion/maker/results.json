@@ -1,0 +1,167 @@
+{
+  "digest": "7356052d0730b0e83c4c50aff706f9be47f29306bc658c18d7931f1b2e4fd99f",
+  "model": "gpt-6.3-astra",
+  "cli": "0.177.4",
+  "slots": {
+    "slot-1": {
+      "enabled": false,
+      "draft": {
+        "rules": "d5f2fca2d428f81985dfaf31e146a78cde5c1f216310a9ab71404029abc54141",
+        "runtime": "4887bd665c4ce18ae16bb548c4ae648488bc3320db8c1603c19cb3565818dff3",
+        "seconds": 275.19,
+        "cumulative_output_tokens": 9275,
+        "public_tests": {
+          "prefixes": 40,
+          "won": 7,
+          "lost": 20
+        },
+        "report": "6a16ea97af624801136a0806b6e7aece58266df3b147bcf1e3773640af221df4",
+        "browser_starts": 54,
+        "issues": {},
+        "first_visited_wins": {
+          "poppy": 3,
+          "daisy": 2,
+          "bell": 2
+        },
+        "losing_prefixes": [
+          [
+            "daisy",
+            "bell"
+          ],
+          [
+            "bell",
+            "daisy"
+          ]
+        ]
+      },
+      "final": {
+        "rules": "a7db550c02e925cb78163106fe3ce2bd84de4beef2ca55a0a5ac59acb07a40be",
+        "runtime": "b343545579bd43a63528d4eb4d4912fca44d0da7d31777f9d5b11bfef14785ca",
+        "seconds": 100.01,
+        "cumulative_output_tokens": 12236,
+        "public_tests": {
+          "prefixes": 40,
+          "won": 7,
+          "lost": 20
+        },
+        "report": "e97ba7edbee0f80a4b0dd215ec7b9cf878a16ba1e339981a810766512ffbb716",
+        "browser_starts": 54,
+        "issues": {},
+        "first_visited_wins": {
+          "poppy": 3,
+          "daisy": 2,
+          "bell": 2
+        },
+        "losing_prefixes": [
+          [
+            "daisy",
+            "bell"
+          ],
+          [
+            "bell",
+            "daisy"
+          ]
+        ]
+      },
+      "calls": {},
+      "specialist_failures": 0,
+      "command_exits": [
+        1
+      ],
+      "other_failed": [],
+      "previews": 24,
+      "discovery": 4,
+      "trial_reports": [],
+      "comparisons": {
+        "same outcome, different trace": 27
+      }
+    },
+    "slot-2": {
+      "enabled": true,
+      "draft": {
+        "rules": "c2b4d961f6f227f78145b6513949590b75ba3d88c57f63334b7e83598f956a96",
+        "runtime": "df82c15f446a7193366698a89e0dfda42fb0615ca6ff12a4736ef2d6ae63a9df",
+        "seconds": 329.46,
+        "cumulative_output_tokens": 10930,
+        "public_tests": {
+          "prefixes": 40,
+          "won": 7,
+          "lost": 20
+        },
+        "report": "359fc6af77dd040b8eab8fe933ca3779e7132c5374e1f499e553f781cde4fd88",
+        "browser_starts": 54,
+        "issues": {},
+        "first_visited_wins": {
+          "poppy": 2,
+          "daisy": 3,
+          "bell": 2
+        },
+        "losing_prefixes": [
+          [
+            "poppy",
+            "daisy"
+          ],
+          [
+            "bell",
+            "poppy"
+          ]
+        ]
+      },
+      "final": {
+        "rules": "4c9b7869040516bcbc95bed8d26523012b7408a2a0cfc6e6438f3123d9d77260",
+        "runtime": "29eadc5bf08d4ea9d2f54f9fa4ecb0c4a6d6cee294d1e40b6c559c4d17ea65f2",
+        "seconds": 153.59,
+        "cumulative_output_tokens": 15777,
+        "public_tests": {
+          "prefixes": 40,
+          "won": 7,
+          "lost": 20
+        },
+        "report": "96de73791f21ee9411665777cdf32052aa252c4ac01af8c4e778ca033fa10500",
+        "browser_starts": 54,
+        "issues": {},
+        "first_visited_wins": {
+          "poppy": 2,
+          "daisy": 3,
+          "bell": 2
+        },
+        "losing_prefixes": [
+          [
+            "poppy",
+            "daisy"
+          ],
+          [
+            "bell",
+            "poppy"
+          ]
+        ]
+      },
+      "calls": {
+        "project_history": 3,
+        "set_project_brief": 1,
+        "consult_design": 3,
+        "inspect_evidence": 2,
+        "challenge_reference": 1,
+        "record_decision": 3,
+        "playtest_game": 2
+      },
+      "specialist_failures": 0,
+      "command_exits": [
+        128,
+        1,
+        1,
+        1
+      ],
+      "other_failed": [],
+      "previews": 20,
+      "discovery": 0,
+      "trial_reports": [
+        "d86696476673df03fb4d13d5492a31262faf2659aeb7017c6ad0f08e10f195dd",
+        "7672a346140d453fa167a0ea7494050c63f074d7009dd3dec0aa40dc5ddee25d"
+      ],
+      "comparisons": {
+        "same outcome, different trace": 27
+      }
+    }
+  }
+}

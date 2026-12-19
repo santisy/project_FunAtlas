@@ -1,0 +1,40 @@
+{
+  "requests": 1515,
+  "lost": 5,
+  "reserved_units": 1891400,
+  "positions": {
+    "A": 464,
+    "B": 203,
+    "tie": 18
+  },
+  "author": {
+    "n": 24,
+    "input_tokens": 3732,
+    "cached_tokens": 0,
+    "output_tokens": 8265,
+    "median_ms": 2431.712,
+    "p95_ms": 2809.835,
+    "peak_cny": 0.073584
+  },
+  "primary": {
+    "fact_trivial": 101,
+    "fact_one": 56,
+    "fact_same_order": 119,
+    "fact_same_set": 119,
+    "fact_cases": 120,
+    "design_trivial": 0,
+    "design_one": 0,
+    "design_same_order": 3,
+    "design_same_set": 4,
+    "design_cases": 115
+  },
+  "player_requests": 1042,
+  "player_lost": 0,
+  "supplement": {
+    "player_trivial": 81,
+    "player_one": 26,
+    "player_same_order": 120,
+    "player_same_set": 120,
+    "player_cases": 120
+  }
+}

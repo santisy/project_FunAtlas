@@ -1,0 +1,389 @@
+{
+  "comparisons": {
+    "rejected": {
+      "no": 22,
+      "partial": 1
+    },
+    "accepted": {
+      "yes": 23,
+      "partial": 2
+    },
+    "disputed": {
+      "no": 3,
+      "partial": 2
+    }
+  },
+  "items": [
+    {
+      "id": 1,
+      "item": "arcade-11",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 2,
+      "item": "arcade-14",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 3,
+      "item": "idle-18",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 4,
+      "item": "arcade-04",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 5,
+      "item": "deckbuilder-13",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 6,
+      "item": "idle-06",
+      "arm": "unaided",
+      "automated": "disputed",
+      "reading": "no"
+    },
+    {
+      "id": 7,
+      "item": "arcade-06",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 8,
+      "item": "arcade-02",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 9,
+      "item": "puzzle-05",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 10,
+      "item": "management-03",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 11,
+      "item": "deckbuilder-08",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "partial"
+    },
+    {
+      "id": 12,
+      "item": "arcade-19",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 13,
+      "item": "puzzle-05",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 14,
+      "item": "management-05",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 15,
+      "item": "management-15",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 16,
+      "item": "idle-16",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 17,
+      "item": "puzzle-02",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 18,
+      "item": "puzzle-02",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 19,
+      "item": "management-04",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 20,
+      "item": "idle-15",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 21,
+      "item": "deckbuilder-11",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 22,
+      "item": "tabletop-06",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 23,
+      "item": "deckbuilder-09",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 24,
+      "item": "arcade-11",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 25,
+      "item": "deckbuilder-11",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 26,
+      "item": "management-05",
+      "arm": "unaided",
+      "automated": "disputed",
+      "reading": "partial"
+    },
+    {
+      "id": 27,
+      "item": "idle-03",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 28,
+      "item": "management-02",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 29,
+      "item": "deckbuilder-04",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "partial"
+    },
+    {
+      "id": 30,
+      "item": "management-05",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 31,
+      "item": "idle-15",
+      "arm": "withheld",
+      "automated": "disputed",
+      "reading": "no"
+    },
+    {
+      "id": 32,
+      "item": "puzzle-13",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 33,
+      "item": "idle-13",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 34,
+      "item": "deckbuilder-19",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 35,
+      "item": "arcade-17",
+      "arm": "unaided",
+      "automated": "accepted",
+      "reading": "partial"
+    },
+    {
+      "id": 36,
+      "item": "puzzle-10",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 37,
+      "item": "tabletop-08",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 38,
+      "item": "idle-17",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 39,
+      "item": "management-13",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 40,
+      "item": "tabletop-09",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 41,
+      "item": "idle-18",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 42,
+      "item": "puzzle-07",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 43,
+      "item": "tabletop-08",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 44,
+      "item": "idle-16",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 45,
+      "item": "tabletop-02",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 46,
+      "item": "tabletop-17",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 47,
+      "item": "deckbuilder-05",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 48,
+      "item": "arcade-14",
+      "arm": "withheld",
+      "automated": "disputed",
+      "reading": "partial"
+    },
+    {
+      "id": 49,
+      "item": "tabletop-09",
+      "arm": "unaided",
+      "automated": "rejected",
+      "reading": "no"
+    },
+    {
+      "id": 50,
+      "item": "management-13",
+      "arm": "companion",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 51,
+      "item": "tabletop-00",
+      "arm": "plain",
+      "automated": "accepted",
+      "reading": "yes"
+    },
+    {
+      "id": 52,
+      "item": "idle-06",
+      "arm": "withheld",
+      "automated": "disputed",
+      "reading": "no"
+    },
+    {
+      "id": 53,
+      "item": "puzzle-08",
+      "arm": "withheld",
+      "automated": "rejected",
+      "reading": "no"
+    }
+  ]
+}
