@@ -149,3 +149,74 @@ def test_cli_live_and_operator_flags_cannot_be_inferred():
     assert not parser.parse_args(["stage", "--private", "/tmp/root"]).live
     with pytest.raises(SystemExit):
         parser.parse_args(["approve", "--directory", "somewhere", "--private", "/tmp/root"])
+
+
+def test_revisit_keeps_history_separate_and_replacement_supersedes_the_earlier_idea(
+    tmp_path, knowledge
+):
+    from scripts.companion.journal import Reflection
+
+    a = Journal(knowledge, "farm", tmp_path)
+    other = Journal(knowledge, "farm2", tmp_path)
+    saved = remember(a)
+    ident = saved["id"]
+    with pytest.raises(ValueError, match="proposal ID"):
+        other.history(revisit=ident)
+    with pytest.raises(ValueError, match="proposal ID"):
+        a.history(revisit=a.state().scope["brief"])
+    review = Reflection(previous=ident, action="revise", reason="The field can be left idle.")
+    update = PROPOSAL.model_copy(update={"reflection": review, "change": "Choose a field."})
+    follow = a.decide(update, a.state().cursor, question="Keep the old crop?", turn="new")
+    history = a.history()
+    assert "requested_proposal" not in history
+    assert [r["id"] for r in history["maker_proposals"]] == [follow["id"]]
+    old = a.history(revisit=ident)["requested_proposal"]
+    assert old["latest_followup"] == follow["id"] and old["changed"] == ["follow-up"]
+    assert old["maker_proposal"]["reconsider_if"] == PROPOSAL.reconsider_if
+    assert not old["repeated_prior_routes"]
+    other.set_brief(BRIEF, other.state().cursor)
+    with pytest.raises(ValueError, match="proposal ID"):
+        other.decide(update, other.state().cursor, question="Why?", turn="test")
+    a.bind_build("a" * 64)
+    assert a.history()["invalidated"] == 2 and not a.history()["maker_proposals"]
+    assert "runtime" in a.history(revisit=ident)["requested_proposal"]["changed"]
+
+
+def test_assessments_bind_only_to_the_actual_current_report(tmp_path, knowledge):
+    from scripts.companion.journal import Reflection
+
+    a = Journal(knowledge, "test", tmp_path, runtime="a" * 64)
+    a.set_brief(BRIEF, a.state().cursor)
+    a.record_browser(dict(runtime="a" * 64, report="1" * 64, status="partial"), a.state().cursor)
+    prior = remember(a)["id"]
+    a.bind_build("b" * 64)
+    r = Reflection(
+        previous=prior, action="unresolved", reason="Timing still unclear.", report="2" * 64
+    )
+    edit = PROPOSAL.model_copy(update={"reflection": r})
+
+    def record():
+        return a.decide(edit, a.state().cursor, question="What changed?", turn="test")
+
+    with pytest.raises(ValueError, match="verified playtest"):
+        record()
+    after = dict(runtime="b" * 64, report="2" * 64, status="withdrawn")
+    a.record_browser(after, a.state().cursor)
+    with pytest.raises(ValueError, match="verified playtest"):
+        record()
+    a.record_browser(
+        {
+            **after,
+            "status": "partial",
+            "routes": [{"stopped": None}],
+            "retest": {"previous": "1" * 64},
+        },
+        a.state().cursor,
+    )
+    record()
+    reopened = Journal(knowledge, "test", tmp_path, runtime="b" * 64)
+    out = reopened.history(revisit=prior)
+    assert out["requested_proposal"]["repeated_prior_routes"]
+    assert out["maker_proposals"][0]["reflection"]["action"] == "unresolved"
+    assert out["maker_proposals"][0]["reflection"]["report"] == after["report"]
+    assert not reopened.project().notes

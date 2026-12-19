@@ -123,6 +123,16 @@ def test_browser_mcp_build_binding_and_retest(tmp_path):
     async def steps():
         async with client(home, *options) as c:
             assert (await c.call_tool("playtest_game", {"game": "another-path"})).is_error
+            state = await use(c, "project_history")
+            await use(
+                c,
+                "set_project_brief",
+                revision=state["revision"],
+                brief={
+                    "goal": "Explain the next choice.",
+                    "rules": ["Keep both route outcomes fixed."],
+                },
+            )
             report = await use(c, "playtest_game")
             old = report["observed"]
             assert old["status"] == "complete" and old["issue_counts"]["meter_mismatch"] == 2
@@ -130,6 +140,13 @@ def test_browser_mcp_build_binding_and_retest(tmp_path):
             assert report["possible_analogies"]
             query = await use(c, "consult_design", question="How can I show a changing counter?")
             assert query["current_playtest"]["report"] == old["report"]
+            decision = dict(
+                change="Update the preview and counter when the button is clicked.",
+                rationale="The displayed state disagrees with the action.",
+                test="Play each of the two route choices again.",
+                reconsider_if="Either counter or outcome is still wrong.",
+            )
+            saved = await use(c, "record_decision", turn=query["turn"], decision=decision)
             fixture(tmp_path, FIXED)
             assert not (await use(c, "project_history"))["browser"]
             updated = await use(c, "playtest_game", compare_to=old["report"])
@@ -138,5 +155,35 @@ def test_browser_mcp_build_binding_and_retest(tmp_path):
             assert (await use(c, "project_history"))["browser"]["report"] == updated["observed"][
                 "report"
             ]
+            reopened = await use(c, "project_history", revisit=saved["id"])
+            details = reopened["requested_proposal"]
+            assert details["maker_proposal"]["test"] == decision["test"]
+            assert details["repeated_prior_routes"] and details["prior_report"] == old["report"]
+            assert not reopened["maker_proposals"]
+            follow = await use(
+                c,
+                "consult_design",
+                previous=query["turn"],
+                question="Can both routes still show a wrong counter?",
+            )
+            assert follow["earlier_context_changed"] and not follow["prior_maker_proposals"]
+            step = dict(
+                previous=saved["id"],
+                action="keep",
+                reason="No mismatch on either tested input. Comprehension remains unknown.",
+                report=old["report"],
+            )
+            decision.update(change="Keep the immediate counter update.", reflection=step)
+            invalid = await c.call_tool(
+                "record_decision", {"turn": follow["turn"], "decision": decision}
+            )
+            assert invalid.is_error
+            step["report"] = updated["observed"]["report"]
+            current = await use(c, "record_decision", turn=follow["turn"], decision=decision)
+        async with client(home, *options) as fresh:
+            final = await use(fresh, "project_history", revisit=saved["id"])
+            assert final["requested_proposal"]["latest_followup"] == current["id"]
+            assert final["maker_proposals"][0]["reflection"] == step
+            assert final["invalidated"] == 1
 
     asyncio.run(steps())

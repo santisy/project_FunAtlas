@@ -182,3 +182,30 @@ def test_reading_lists_are_live_and_do_not_revive_held_notes(search):
     assert record["key"] not in json.dumps(again)
     empty = chapter(s, Scope(app=2666510, tradeoff="automation", genre="arcade"))
     assert not empty["readings"] and empty["coverage"]["games"] == 0
+
+
+def test_reverting_the_same_files_does_not_revive_a_turn_without_persistence(search, tmp_path):
+    from scripts.companion.browser import Grant
+    from scripts.companion.report import Playtester
+
+    s = Conversation(search)
+    tester = Playtester(Grant(tmp_path))
+    active = tmp_path / "index.html"
+    active.write_text("first")
+    tester.refresh(s)
+    first = s.consult(Ask(question="automatic sowing", scope=SCOPE))
+    active.write_text("second")
+    tester.refresh(s)
+    active.write_text("first")
+    tester.refresh(s)
+    follow = s.consult(Ask(question="And?", previous=first["turn"]))
+    assert follow["earlier_context_changed"] and not follow["carried_search"]
+    with pytest.raises(ValueError, match="current turn"):
+        s.challenge(
+            Challenge(
+                turn=first["turn"],
+                key=first["references"][0]["key"],
+                category="scope",
+                observation="Changing this farm.",
+            )
+        )

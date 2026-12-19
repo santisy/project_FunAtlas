@@ -175,6 +175,7 @@ class Playtester:
         if s.runtime != new:
             if s.journal:
                 s.journal.bind_build(new)
+            s.build_epoch += 1
             s.browser = None
             s.runtime = new
 

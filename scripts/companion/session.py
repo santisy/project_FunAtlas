@@ -67,6 +67,7 @@ class Conversation:
         self.turns: dict[str, Turn] = {}
         self.disputed: set[str] = set()
         self.runtime: str | None = None
+        self.build_epoch = 0
         self.browser: dict | None = None
 
     @property
@@ -88,6 +89,7 @@ class Conversation:
                 reviews.revision,
                 sorted(blocked),
                 self.runtime,
+                self.build_epoch,
                 self.browser.get("report") if self.browser else None,
             ]
         )

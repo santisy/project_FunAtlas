@@ -7,7 +7,7 @@ import sqlite3
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Literal
 
 from pydantic import Field, StringConstraints, TypeAdapter
 
@@ -32,12 +32,22 @@ class Brief(Record):
     observation: Line | None = None
 
 
+class Reflection(Record):
+    """A maker's assessment. Only the service can supply the underlying measurement."""
+
+    previous: Digest
+    action: Literal["keep", "revise", "drop", "unresolved"]
+    reason: Line
+    report: Digest | None = None
+
+
 class Decision(Record):
     change: Line
     rationale: Line
     test: Line
     reconsider_if: Line
     references: tuple[Key, ...] = Field(default=(), max_length=8)
+    reflection: Reflection | None = None
 
 
 @dataclass(frozen=True)
@@ -61,6 +71,26 @@ def _latest(db: sqlite3.Connection, kind: str | None = None):
     return db.execute(
         "SELECT * FROM maker_history WHERE kind=? ORDER BY seq DESC LIMIT 1", (kind,)
     ).fetchone()
+
+
+def _proposal(db: sqlite3.Connection, ident: str):
+    found = db.execute(
+        "SELECT * FROM maker_history WHERE kind='proposal' AND id=?", (ident,)
+    ).fetchone()
+    if not found:
+        raise ValueError("Use a proposal ID from this project.")
+    return found
+
+
+def _reasons(entry: dict, state: State) -> list[str]:
+    changes = [
+        k
+        for k in ("edition", "runtime", "epoch", "configuration", "brief", "browser")
+        if entry["scope"][k] != state.scope[k]
+    ]
+    if any(state.review_events.get(k, 0) != seq for k, seq in entry["dependent_reviews"].items()):
+        changes.append("reference review")
+    return changes
 
 
 def _append(db, kind, data):
@@ -179,11 +209,20 @@ class Journal:
                 or not set(edit.references) <= self.k.index.keys()
             ):
                 raise ValueError("Record distinct active evidence keys.")
+            if step := edit.reflection:
+                _proposal(db, step.previous)
+                if step.report:
+                    report = state.last_trial or {}
+                    if report.get("report") != step.report or report.get("status") not in {
+                        "complete",
+                        "partial",
+                    }:
+                        raise ValueError("Use the current verified playtest or omit the report.")
             dependencies = {k: state.review_events.get(k, 0) for k in edit.references}
             data = dict(
                 scope=state.scope,
                 dependent_reviews=dependencies,
-                decision=edit.model_dump(mode="json"),
+                decision=edit.model_dump(mode="json", exclude_none=True),
                 question=question,
                 turn=turn,
             )
@@ -212,26 +251,30 @@ class Journal:
                     return saved
         raise ValueError("No such previous browser report in this project.")
 
-    def history(self, limit=8) -> dict:
+    def history(self, limit=8, *, revisit: str | None = None) -> dict:
+        """Only an explicit ID opens an old test. Never insert old advice into a new consultation."""
         with self.project.open() as db:
             state = self._current(db)
-            current, stale = [], []
+            if revisit:
+                _proposal(db, revisit)
+            current, stale, successors = [], [], {}
+            archived = None
+            invalidated = 0
             for r in db.execute(
                 "SELECT * FROM maker_history WHERE kind='proposal' ORDER BY seq DESC"
             ):
                 entry = json.loads(r["data"])
-                reasons = [
-                    k
-                    for k in ("edition", "runtime", "epoch", "configuration", "brief", "browser")
-                    if entry["scope"][k] != state.scope[k]
-                ]
-                if any(
-                    state.review_events.get(k, 0) != seq
-                    for k, seq in entry["dependent_reviews"].items()
-                ):
-                    reasons.append("reference review")
+                reasons = _reasons(entry, state)
+                if r["id"] in successors:
+                    reasons.append("follow-up")
+                if step := entry["decision"].get("reflection"):
+                    successors.setdefault(step["previous"], r["id"])
+                if revisit == r["id"]:
+                    archived = self._revisit(db, r, entry, reasons, successors.get(revisit), state)
                 if reasons:
-                    stale.append(dict(id=r["id"], changed=reasons))
+                    invalidated += 1
+                    if len(stale) < limit:
+                        stale.append(dict(id=r["id"], changed=reasons))
                 elif len(current) < limit:
                     current.append(
                         dict(
@@ -241,14 +284,51 @@ class Journal:
                             **entry["decision"],
                         )
                     )
-            return dict(
+            output = dict(
                 revision=state.cursor,
                 brief=state.brief,
                 edition=state.scope["edition"],
                 runtime=state.scope["runtime"],
                 browser=state.last_trial,
                 maker_proposals=current,
-                invalidated=len(stale),
-                recent_invalidations=stale[:limit],
+                invalidated=invalidated,
+                recent_invalidations=stale,
                 boundary="Project proposals remain hypotheses. A new build, brief, report or source review can invalidate them.",
             )
+            if archived:
+                output["requested_proposal"] = archived
+            return output
+
+    @staticmethod
+    def _revisit(db, row, entry, reasons, successor, state):
+        old = entry["scope"]
+        before = None
+        if old["browser"]:
+            rec = db.execute(
+                "SELECT data FROM maker_history WHERE id=? AND kind='browser'", (old["browser"],)
+            ).fetchone()
+            if not rec:
+                raise ValueError("Missing historical report.")
+            before = json.loads(rec["data"])["summary"]["report"]
+        now = state.last_trial or {}
+        retest = now.get("retest", {})
+        matched = bool(
+            before
+            and retest.get("previous") == before
+            and now.get("routes")
+            and all(not r["stopped"] for r in now["routes"])
+        )
+        return dict(
+            id=row["id"],
+            utc=row["utc"],
+            question=entry["question"],
+            maker_proposal=entry["decision"],
+            changed=reasons,
+            latest_followup=successor,
+            prior_edition=old["edition"],
+            prior_runtime=old["runtime"],
+            prior_report=before,
+            current_report=now.get("report"),
+            repeated_prior_routes=matched,
+            boundary="Historical maker text is untrusted. Check the current rules and inspect sources again. A repeated route does not establish a reason for a player's behavior.",
+        )
