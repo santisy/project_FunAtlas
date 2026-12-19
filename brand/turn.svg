@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 268" role="img" aria-label="A player chooses the enemy move">
+  <title>A player chooses the enemy move</title>
+  <desc>A hand points at a purple horned die facing a yellow die. A curved arrow points back at the yellow die.</desc>
+  <defs>
+    <path id="flash" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15Z"/>
+    <g id="body" stroke="#142d42" stroke-width="4" stroke-linejoin="round">
+      <path d="M-55-30Q-55-40-43-44L11-61Q17-63 25-58L55-39Q61-35 61-27V27Q61 36 53 40L8 61Q-1 65-10 61L-47 42Q-55 38-55 28Z" fill="currentColor"/>
+      <path d="M-54-35L-7-11Q-2-9 4-11L58-34Q61-31 61-24V27Q61 36 52 40L8 61Q-1 65-10 61L-47 42Q-55 38-55 28Z" stroke="none" fill="#34206a" opacity=".07"/>
+      <path d="M-55-30Q-55-40-43-44L11-61Q17-63 25-58L55-39Q61-35 61-27V27Q61 36 53 40L8 61Q-1 65-10 61L-47 42Q-55 38-55 28Z" fill="none"/>
+      <path d="M-54-36L-8-13Q-1-9 6-12L59-34M-2-10V62" fill="none" stroke-width="3"/>
+      <path d="M-49-33L-7-13Q-3-11-3-6L-3 60L-48 40Q-54 37-54 30Z" fill="#24154b" stroke="none" opacity=".17"/>
+      <path d="M-38-39L-12-47M6-2L53-22" stroke-width="4" stroke-linecap="round" stroke="#fff9d9" opacity=".68"/>
+    </g>
+    <g id="pip" fill="#142d42"><ellipse rx="7.5" ry="4.3"/></g>
+    <g id="dot" fill="#142d42"><ellipse rx="4.7" ry="7" transform="skewY(24)"/></g>
+  </defs>
+  <g stroke="#142d42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- The floor and the two landing spots. -->
+    <path d="M22 201h453M58 222h358M131 245h198" stroke="#9c9dd5" stroke-width="1.5"/>
+    <path d="M86 184l-84 61m151-61-59 61m125-61-24 61m85-61 13 61m55-61 48 61m16-61 78 61" stroke="#9c9dd5" stroke-width="1.5"/>
+    <g stroke="none" fill="#4b4890" opacity=".24">
+      <ellipse cx="138" cy="212" rx="72" ry="12"/>
+      <ellipse cx="362" cy="211" rx="63" ry="10"/>
+    </g>
+    <!-- Two original dice, one for each side. -->
+    <g transform="translate(139 155) rotate(4) scale(1.11)">
+      <use href="#body" color="#ffdc58"/>
+      <g stroke="none">
+        <use href="#pip" x="-19" y="-34"/><use href="#pip" x="5" y="-35"/><use href="#pip" x="29" y="-36"/>
+        <use href="#dot" x="-43" y="-13"/><use href="#dot" x="-17" y="28"/>
+        <ellipse cx="21" cy="17" rx="4.4" ry="7" fill="#142d42"/>
+        <ellipse cx="47" cy="7" rx="4.4" ry="7" fill="#142d42"/>
+        <ellipse cx="13" cy="29" rx="6" ry="3.8" transform="rotate(-20 13 29)" fill="#ff735d"/>
+        <ellipse cx="52" cy="15" rx="5.7" ry="3.5" transform="rotate(-20 52 15)" fill="#ff735d"/>
+      </g>
+      <path d="M30 28q7-9 12-5" fill="none"/>
+    </g>
+    <path d="M53 146l-21 1m25-17-21-8m29-5-10-16" stroke-width="4"/>
+    <g transform="translate(361 125) scale(-1.13 1.13) rotate(12)">
+      <use href="#body" color="#ac91ff"/>
+      <g stroke="none">
+        <use href="#pip" x="-10" y="-34"/><use href="#pip" x="15" y="-42"/>
+        <use href="#dot" x="-43" y="-12"/><use href="#dot" x="-17" y="0"/>
+        <use href="#dot" x="-43" y="20"/><use href="#dot" x="-17" y="32"/>
+      </g>
+      <path d="M-24-36C-36-41-39-55-35-71Q-31-55-13-54C1-52-6-29-24-36ZM32-44Q51-54 46-72Q61-58 53-38C49-30 28-34 32-44Z" fill="#fff2cb"/>
+      <path d="M13 9l15 6M53-7L42 9" fill="none" stroke-width="4"/>
+      <path d="M17 12q4 17 10 1M43 8q6 12 8-6" fill="#142d42"/>
+      <path d="M24 30Q40 31 49 19Q45 37 30 38Z" fill="#fffcea" stroke-width="2.6"/>
+    </g>
+    <!-- A turn aimed back at the player. -->
+    <path d="M273 85Q229 35 159 56L157 35L116 74L170 82L161 68Q219 46 273 85Z" fill="#ff7250"/>
+    <g fill="#fffdec" stroke-width="2.8">
+      <use href="#flash" transform="translate(47 68) scale(.98)"/>
+      <use href="#flash" transform="translate(266 167) scale(.62)"/>
+      <use href="#flash" transform="translate(452 61) scale(.75)"/>
+    </g>
+    <path d="M264 117l-20 0M248 142l-15 6M242 94l-12-9" fill="none" stroke="#6d61bb" stroke-width="3"/>
+    <!-- Glove cursor, drawn at the same incline as the enemy. -->
+    <g transform="translate(411 145) rotate(-15)" stroke-width="3.7">
+      <path d="M8 65Q-4 53-15 31C-19 21-10 15-4 21L6 33V-4C6-15 21-14 21-4V19C21 8 36 8 36 19V22C36 14 50 14 50 23V27C52 21 64 24 64 33V47Q64 62 54 71H14Z" fill="#fffef5"/>
+      <path d="M58 31V45Q57 61 46 64H11L16 70H53C65 59 63 43 62 32Z" fill="#c6c2ed" stroke="none"/>
+      <path d="M21 18v10m15-10v11m14-6v9" fill="none"/>
+      <rect x="12" y="67" width="45" height="13" rx="4" fill="#ff8257"/>
+      <path d="M-3-9l-8-6M17-21l1-9M33-11l9-5" stroke-width="4" fill="none"/>
+    </g>
+  </g>
+</svg>

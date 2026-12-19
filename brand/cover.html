@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FunAtlas</title>
+<style>
+  @font-face {
+    font-family: Fredoka;
+    src: url(../research/companion/maker/game/assets/fredoka.woff2);
+  }
+
+  body {
+    margin: 0;
+    color: #092f36;
+    font: 500 26px Fredoka, sans-serif;
+  }
+
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    aspect-ratio: 1060/255;
+    background: linear-gradient(107deg, #fff7df 51.9%, #172f40 52% 52.23%, #e1dafe 52.33%);
+    border: 3px solid #172f40;
+    border-radius: 28px;
+    overflow: hidden;
+  }
+
+  header > div {
+    width: 52%;
+    margin-top: -10px;
+    text-align: center;
+  }
+
+  header > div img {
+    display: block;
+    width: 425px;
+    margin: auto;
+  }
+
+  p {
+    margin: 15px 0 0;
+    letter-spacing: -.27px;
+    text-wrap: balance;
+  }
+
+  header > img {
+    width: 46%;
+    margin-right: 4px;
+  }
+
+  @media (max-width: 600px) {
+    header {
+      aspect-ratio: 500/230;
+      background: linear-gradient(107deg, #fff7df 49.8%, #172f40 50% 50.45%, #e1dafe 50.65%);
+      border-radius: 18px;
+    }
+
+    header > div { margin-top: -23px; }
+    header > div img { width: 215px; }
+    header > img { width: 49%; margin-right: 0; }
+    p { width: 206px; margin-left: 14px; font-size: 23px; line-height: 1.1; }
+  }
+</style>
+<header>
+  <div>
+    <img src="funatlas-wordmark.svg" alt="FunAtlas">
+    <p>Game design references for AI agents</p>
+  </div>
+  <img src="turn.svg" alt="A player chooses the enemy’s attack.">
+</header>
+</html>

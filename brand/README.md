@@ -15,3 +15,9 @@ The [concept prompts](illustration-prompt.txt) were used with OpenAI’s built-i
 ## Dataset artwork
 
 The [three illustrations](data-illustrations.png) were generated with OpenAI's image generator using the FunAtlas teapot as a reference. The handheld represents player reviews, the magnifying glass marks screening, and the cards represent searchable evidence. The [poster template](../scripts/studio/posters.html) keeps the artwork separate from the type. Every count comes from the [data overview](../docs/v05/overview.md#verify-the-numbers).
+
+## Project cover
+
+The [two dice](turn.svg) illustrate the choice to give orders to both sides in a battle. The drawing is original. The [cover layout](cover.html) uses the FunAtlas wordmark and the [Fredoka typeface](../research/companion/maker/game/assets/OFL.txt) bundled with Honey Hop.
+
+To refresh the two PNGs, open `cover.html` locally in Chromium. Capture the header with a transparent background at twice the device resolution, using a viewport width of 1,060 CSS pixels for [desktop](cover.png) and 500 for [mobile](cover-small.png).

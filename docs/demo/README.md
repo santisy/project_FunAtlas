@@ -1,6 +1,8 @@
 # Try FunAtlas without installing it
 
-Download a ZIP, extract it and open the HTML file in a current browser. Each page works offline. The first two files include English text and controls. The game includes its own typeface, artwork and font notice. All three pages work without an API key or a model.
+Start with [eight design prompts](decisions.md) you can paste into your coding agent. Each includes player feedback and a test you can try in your game.
+
+To try a demo, download a ZIP, extract it and open the HTML file in a current browser. Each page works offline. The first two files include English text and controls. The game includes its own typeface, artwork and font notice. All three pages work without an API key or a model.
 
 | Download | What to try |
 | --- | --- |
