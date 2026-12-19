@@ -1,0 +1,82 @@
+{
+  "census": {
+    "catalog": 7300,
+    "channels": {
+      "announcement": 2346,
+      "discussion": 205,
+      "listing": 717,
+      "review": 16365,
+      "wiki": 481
+    },
+    "explicit_previous_value": 12,
+    "highlighted": {
+      "behavior": 15,
+      "feeling": 54,
+      "system": 491
+    },
+    "linked_changes": {
+      "same_operation": 1
+    },
+    "opposed_views": 35,
+    "player_and_change": 949,
+    "player_and_rule": 184,
+    "player_change_same_topic": 429,
+    "player_condition_response": {
+      "discussion": 3,
+      "review": 606
+    },
+    "player_titles": 4584,
+    "records": 20114,
+    "rule_change_player": 63,
+    "snapshot": "c7bce2f3e8ba63bc248030ba3be2e6eb83c536d7f21bf43941cec70f3ced5254",
+    "titles": 5155,
+    "titles_by_channel": {
+      "announcement": 1263,
+      "discussion": 85,
+      "listing": 678,
+      "review": 4573,
+      "wiki": 206
+    }
+  },
+  "plan_sha256": "b21a1306014ea5e0e77db7be805a031fb6fff55aaea9c6105ba842fd3a1cf0fc",
+  "population": {
+    "announcement": 2346,
+    "discussion": 205,
+    "paired_fields": 606,
+    "remaining_reviews": 15759,
+    "wiki": 481
+  },
+  "readings_sha256": "f06a9349469603e4efd154c9342a2b3e62f4f4e8952ccf23e39f71866843a198",
+  "sample": {
+    "announcement": {
+      "A": 0,
+      "M": 43,
+      "O": 2,
+      "R": 3
+    },
+    "discussion": {
+      "A": 4,
+      "M": 27,
+      "O": 17,
+      "R": 0
+    },
+    "paired_fields": {
+      "A": 5,
+      "M": 19,
+      "O": 24,
+      "R": 0
+    },
+    "remaining_reviews": {
+      "A": 3,
+      "M": 22,
+      "O": 23,
+      "R": 0
+    },
+    "wiki": {
+      "A": 0,
+      "M": 40,
+      "O": 8,
+      "R": 0
+    }
+  }
+}

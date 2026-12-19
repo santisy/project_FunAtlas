@@ -1,0 +1,7 @@
+# Live controls and changed priorities
+
+The four known 22111 replays in the [main plan](plan.md) remain capped at 32 additional rounds each. The recorded-table comparison now shows all four need more than 32 to settle their assigned question. Keep these negative outcomes visible.
+
+To verify the integration on some successful recoveries too, add a separate **selected** example for each puzzle. Choose the first loss in button order whose latest repair needs two or more changes despite an earlier one-button win. This selects Neighbors 11211 and Spoon 13124 from the already measured tables. Use each priority with the same 32-run limit and the corresponding starting sequence. These four supplemental cases are integration fixtures. Do not pool them into an accuracy estimate or treat them as new evidence of generalization.
+
+Use a separate browser context and fresh server process for each case. Stage only Python runtime code for the child server in a temporary workspace, supply no historical game or report files and pass no secrets. Observe legal controls and a terminal heading through the browser. Ask for one replay at a time through MCP. Repeat original button numbers after the required prefix where legal. Detect menu drift, network requests, script errors and build mismatches. No A/B votes. Compare with the archive only after recording the live exchanges. Keep counts and outcomes for all eight cases including stops at the limit.

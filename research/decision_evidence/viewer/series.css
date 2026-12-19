@@ -1,0 +1,32 @@
+.series-demo .topline{margin-bottom:18px}
+#series-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#series-picker button{display:grid;text-align:left;padding:15px;border:1px solid #dcdfee;background:#f7f8fc;border-radius:15px;gap:6px}
+#series-picker button b{color:inherit;font-size:1.09rem;letter-spacing:.035em}
+#series-picker button span{font-size:.79rem;font-weight:540}
+#series-picker button:hover{border-color:var(--primary)}
+#series-picker button[aria-pressed=true]{background:var(--primary);color:white}
+#series-story .duo{align-items:center;margin-top:4px}
+#series-story p{margin:17px 0 0}
+.series-arms .done{background:#e2f6f6}.series-arms .done .eyebrow{color:#066966}
+.series-arms .pending{background:#fff0e1}.series-arms .pending .eyebrow{color:#903612}
+.series-arms .raw{margin-top:.7rem}
+.series-withdraw .topline{align-items:center}
+.series-study .choice-picks{grid-template-columns:repeat(4,minmax(0,1fr))}
+#series-chart{margin-top:24px}
+#series-chart .topline strong{color:var(--primary);font-weight:730;font-size:1.3rem}
+#series-chart .barrow{grid-template-columns:120px 1fr 60px}
+.series-cost{background:#f1efff;border-radius:15px;margin:22px 0 18px;padding:20px 22px}
+@media(max-width:850px){
+ .series-study .choice-picks{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #series-picker button{padding:11px}
+}
+@media(max-width:610px){
+ #series-story .duo{gap:3px}
+ #series-picker{grid-template-columns:minmax(0,1fr);gap:6px}
+ #series-picker button{display:flex;justify-content:space-between;align-items:center;border-radius:10px}
+ #series-picker button b{font-size:.88rem}
+ #series-picker button span{font-size:.75rem}
+ .series-study .choice-picks{grid-template-columns:minmax(0,1fr)}
+ #series-chart .barrow{grid-template-columns:80px 1fr 44px;gap:8px;font-size:.78rem}
+ .series-cost{padding:15px}
+}

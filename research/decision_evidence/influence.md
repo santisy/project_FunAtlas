@@ -1,0 +1,22 @@
+# Can a reader identify the contribution of a reference?
+
+**Exploratory diagnostic, specified after the main analysis on 17 December 2026.** We know the selection, preference and attribution totals, including the 49 directly relevant picks, 57 proposals judged materially reliant on the first note and four post hoc examples. These are related but different quantities. No more model calls. No edits to the previous protocols, decisions or scores. This follow-up asks whether a reviewer can distinguish a specific contribution from incidental overlap in advice responding to the same problem.
+
+## Comparison
+
+For each eligible brief, take the selected original statement and the highest-ranked *different* eligible statement from the original literal 16, preferring the same role. Require a distinct game, statement and underlying document. Use only the public, audited, screened pool. These are difficult alternative sources already recalled for the same request. They are not random assignment to the advice writer and can be less pertinent than the selection. The unaided writer never sees a statement. The selected writer only sees the selection. Both use the original answers, with each action, rationale and test kept together and source self-attribution hidden.
+
+Measure the marginal appearance of a distinctive *useful operation or test* for each source in the assisted answer minus the unaided answer. Compare the two margins within the same request. Use a 10,000-draw author-batch interval and a two-sided sign check for the direction of the difference. Account for zeros and abstentions separately. These intervals express sampling sensitivity, without a success threshold or a claim of causal improvement. A match does not prove a model used a note, and even a demonstrably new idea can be worse.
+
+## Masked reading
+
+There are 65 intact assignments outside the earlier 36-question preference, 70-question update fit and 60-question second preference readings. We counted 44 selections and 21 abstentions before this protocol. One of the 44, the streak example, was already shown as a rule objection. Disclose it as exposed and exclude the four known examples from this panel. Analyze every remaining complete, selected pair that has a second source. Exclude no row for a grade, outcome, poor relevance or disagreement. Report each omission and a stricter sensitivity subset omitting items in the later 70-question mixed-source fit reading. Source-only or analogy readings may still give clues. This is a single Codex reading, not a new model, a human panel or a fresh test.
+
+Permute brief order, statement order and proposal order independently by salted digest. The reader sees a brief, two role-tagged statements (1 and 2) and two proposals (A and B). Omit route, selection, title, scores, grades, IDs, generation history and author labels. Record the following, in order. Keep all outcomes sealed until the entire panel has been labeled. No retry and no missing labels.
+
+* Classify the change between proposals as S (same intervention, cosmetic differences), P (same intervention with a material difference of timing, cost, eligible actor, scope or test), D (different primary interventions).
+* For 1A, 1B, 2A and 2B separately, record U if a specific constraint, mechanism, observable failure or local test from that statement appears as a material, compatible part of the recommendation and adds something absent from the brief. Require a distinctive correspondence, not merely a familiar solution in the same genre. E means a distinctive echo limited to framing or generic justification. X means a specific correspondence misrepresents the premise or contradicts an explicit local constraint. A dash means there is no identifiable new correspondence, including an answer that simply repeats the brief. Assign neither, both or one independently for each note. Include a short explanation without copying source material.
+
+## Mechanical check on all observed pairs
+
+A separate low-sensitivity measure checks for an exact run of three or more lowercased alphanumeric tokens shared by a proposal and a released statement but absent from its brief. Remove no words and use only action, reason and test. Count hits for each route and each reference. As sensitivity, check two and four tokens separately. Keep the original 216 denominator for reach, the eligible paired denominator for transfer and the stricter masked panel separately. Wording overlap alone is neither correct transfer nor a measure of decision quality.

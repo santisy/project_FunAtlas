@@ -1,0 +1,5 @@
+# Literal formatting check
+
+The three worksheets and scores were sealed. The only S/S/S candidate had a matched document and byte span. The literal review screen rejected it and the study's earlier formatting normalizer also rejected it. A character count found seven bracket pairs in the cited span, all matching bare paragraph or bold tags. The existing normalizer recognizes bold tags but lacks bracketed paragraph markers.
+
+Keep the automatic admission count at **zero** for the original procedure. As a secondary source reading, treat exactly `[p]` and `[/p]` as whitespace before the existing allowlisted formatting pass. No tags with parameters, removal of content, extraction across a rejected passage or change to the global filter. Check the entire span, heading, 280 adjacent characters on each available side and their combination with the existing screen. Stop if any screen still rejects a part. This is a diagnosis of a false rejection conditional on that check, not validation of the whole filter. Keep all span and document digests on the original bytes. Report both outcomes. No raw source or user text may leave local processing.

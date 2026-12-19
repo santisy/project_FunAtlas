@@ -1,0 +1,75 @@
+.ask-link{margin-top:6px}
+.qa-demo{align-items:start}
+.qa-demo .mailer{padding-top:17px}
+.qa-demo h3{margin:14px 0}
+.qa-demo .pills{background:#ecffff94}
+.qa-demo .pills button[aria-pressed=true]{background:var(--ink);color:white}
+.landings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:19px 0 12px}
+.landing{display:flex;flex-direction:column;gap:7px;border-radius:14px;padding:14px;background:#fff2eb;border:1px solid #ffddcb}
+.landing span,.landing small{font-size:.83rem;font-weight:590}
+.landing small{color:#904022}
+.landing b{font-size:clamp(1.1rem,1.65vw,1.45rem);letter-spacing:-.04em}
+.landing.can{background:#e3f8ff;border-color:#c1e0f2}
+.landing.can small{color:#124f80}
+.landing.maybe{background:#f2efff;border-color:#ded9ff}
+.landing.maybe small{color:#4e36ae}
+.qa-select,.field-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:18px}
+.qa-select label{font-size:.79rem;font-weight:650;display:grid;gap:6px;min-width:0;color:var(--muted)}
+.qa-select select{background:#fff;width:100%;min-width:0;min-height:46px;border-radius:12px;border:1px solid #b9c0d1;padding:10px;font-size:.92rem}
+.field-grid{grid-template-columns:repeat(2,1fr);gap:9px}
+.field-grid button{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;border-radius:12px;padding:13px 15px;gap:5px;text-align:left;font-size:.84rem;background:#f6f7fa;border:1px dashed #cacfdd;color:var(--muted)}
+.field-grid button[aria-pressed=true]{border:1px solid #bbb5fb;background:#f2f0ff;color:var(--primary)}
+.field-grid button:hover{border-color:var(--primary)}
+.field-grid button b{font-size:.9rem}
+.observables .row{margin:7px 0 12px}
+.observables .row button{font-size:.85rem}
+.menu-keys{margin:14px 0}
+.menu-keys b{margin-right:10px}
+.observables .note{margin:10px 0}
+.observables .note h3{margin-top:6px}
+#next-field{margin-top:14px}
+.total-count{font-size:1.1rem;font-weight:630;margin:16px 0 0;color:var(--muted)}
+.total-count b{font-size:3.45rem;line-height:1.2;letter-spacing:-.06em}
+.parts{display:flex;height:16px;border-radius:10px;overflow:hidden;margin:23px 0 15px}
+.parts i{background:var(--primary)}
+.parts i:nth-child(2){background:#64c8de}
+.parts i:last-child{background:#d8dbe9}
+#overall .item span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;background:var(--primary)}
+#overall .item+.item span:before{background:#64c8de}
+#overall .item+.item+.item span:before{background:#d8dbe9}
+.match-list{list-style:none;padding:0;margin:10px 0 0;max-height:360px;overflow:auto}
+.match-list li{display:grid;grid-template-columns:65px 1.5fr 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line);font-size:.83rem}
+.match-list span:last-child{font-weight:620;color:#463ac5}
+@media(max-width:1000px){
+ .landing{padding:10px;gap:5px}.landing b{font-size:1.05rem}
+ .qa-select{grid-template-columns:1fr}
+}
+@media(max-width:495px){
+ .qa-demo .pills{display:flex;width:100%;flex-wrap:nowrap}
+ .qa-demo .pills button{min-width:0;flex:1 0 auto;padding-inline:6px;font-size:.78rem}
+ .landings{gap:5px}.landing{padding:10px 7px}.landing span,.landing small{font-size:.74rem}
+ .landing b{font-size:.96rem}.match-list li{grid-template-columns:1fr}
+ .field-grid button{padding:10px;display:grid}.field-grid button b{font-size:.85rem}
+}
+@media(max-width:370px){
+ .qa-demo .pills{display:grid;grid-template-columns:1fr 1fr}
+ .qa-demo .pills button:last-child{grid-column:span 2}
+ .landings{grid-template-columns:1fr}
+ .landing{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}
+}
+.triad-filter{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}
+.triad-filter label:last-child{display:block}
+.triad-filter label:last-child select{display:block;margin-top:6px}
+#three-docs {margin-top:32px}
+#three-docs>.topline+p{margin-top:8px}
+#three-docs .trio{margin:21px 0;align-items:start;gap:14px}
+#three-docs .trio h3{margin-top:8px}
+#three-docs .document-rule{border-top:4px solid #756beb}
+#three-docs .document-player{border-top:4px solid #29b6c3}
+#three-docs .document-developer{border-top:4px solid #fc8654}
+#three-docs #back-pair{margin-top:6px}
+#read-extra{scroll-margin-top:30px}
+#read-extra:focus{outline:none}
+@media(max-width:830px){
+ .triad-filter{grid-template-columns:1fr}
+}

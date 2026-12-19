@@ -1,0 +1,27 @@
+{
+  "cards": "18208cf30bbd048fe054f8c265280779d9577434042aa225142fd9f9e81b97b2",
+  "connections": 140,
+  "context": 24,
+  "empty": 8,
+  "excluded": 473,
+  "groups": "70a0f1991f7aebb45efdb3038e067d946326613d439f4da9f1f58d75b89db3f2",
+  "mcp": {
+    "lexical": {
+      "calls": 21,
+      "refusals": 8,
+      "responses": "23849c87e313297f78ad95b3984b97b36d90b460039c81dfa7d5f95f19978fde"
+    },
+    "linked": {
+      "calls": 20,
+      "refusals": 4,
+      "responses": "3768ca472c457e237d4aecff2f6e98baf69d035c064521cb4a1b362af380ac2a"
+    }
+  },
+  "opened": 18924,
+  "pages": 22,
+  "projection": "e8c952efaf3f84567f10db6a5ea7ad9eebd0be115adfe5334adb7732b9271f9c",
+  "queries": 265,
+  "rankings": "af45f550482a4403ed33687ac86103958c17fc9f822dcec03ac1ec83d0a19715",
+  "returned": 1841,
+  "withdrawals": 48
+}

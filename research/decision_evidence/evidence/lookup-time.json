@@ -1,0 +1,323 @@
+{
+  "nbytes": 20691594,
+  "plan": "593c5af7056174dd75891feaf2c2d99561af4c878e0e7d01da62a05d593f4b82",
+  "prepare_ns": 10407607434,
+  "projection": "e8c952efaf3f84567f10db6a5ea7ad9eebd0be115adfe5334adb7732b9271f9c",
+  "questions": [
+    "Can automatic harvesting leave the player a meaningful choice of what to grow?",
+    "When does a card cost increase actually delay an opening combo by one turn?",
+    "If a worker leaves, can customers still place an order at the last terminal?",
+    "How do players tell whether a route has enough fuel to reach a destination?",
+    "How can I make the effect of a puzzle move clear before the player commits?",
+    "Can automatic harvesting leave the player a meaningful choice of what to grow?"
+  ],
+  "scope": "new-stdio-processes",
+  "summary": {
+    "break_even": 2,
+    "full": {
+      "first_ns": 8404634635,
+      "later_ns": 50596020,
+      "listed_ns": 2353463144,
+      "total_ns": 10758097779
+    },
+    "median_saving_ns": 6509714007,
+    "paired_ns": [
+      6509714007,
+      5904265651,
+      2050809032,
+      15087193278,
+      23575050275
+    ],
+    "prepared": {
+      "first_ns": 1738325806,
+      "later_ns": 42426967,
+      "listed_ns": 3244550318,
+      "total_ns": 4982876124
+    },
+    "relative": 0.6050989813187122,
+    "time_passed": true
+  },
+  "trials": [
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 2278131269,
+      "mode": "full",
+      "query_ns": [
+        7211975835,
+        38090360,
+        31035111,
+        29186376,
+        33146377,
+        30908546
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 2215298125,
+      "mode": "prepared",
+      "query_ns": [
+        765094972,
+        28254842,
+        23946284,
+        20217807,
+        24068827,
+        22113975
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 2155206537,
+      "mode": "prepared",
+      "query_ns": [
+        761488384,
+        26350270,
+        25123842,
+        21934274,
+        23454818,
+        21578532
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 2171854799,
+      "mode": "full",
+      "query_ns": [
+        6649105773,
+        34494838,
+        27184094,
+        25977163,
+        32666086,
+        25088664
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 2353463144,
+      "mode": "full",
+      "query_ns": [
+        8404634635,
+        60961619,
+        65929949,
+        50596020,
+        59505311,
+        59795444
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 6479174615,
+      "mode": "prepared",
+      "query_ns": [
+        2228114132,
+        59421522,
+        51139296,
+        42426967,
+        84028699,
+        45273933
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 5053692100,
+      "mode": "prepared",
+      "query_ns": [
+        2436060756,
+        60149857,
+        60246974,
+        51554378,
+        52978427,
+        42433013
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 4673156342,
+      "mode": "full",
+      "query_ns": [
+        17903789792,
+        56304175,
+        69560057,
+        70862964,
+        74984428,
+        73175344
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 6668310251,
+      "mode": "full",
+      "query_ns": [
+        21889616148,
+        53132006,
+        75592924,
+        42872149,
+        40795454,
+        68845386
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    },
+    {
+      "counts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "list_ns": 3244550318,
+      "mode": "prepared",
+      "query_ns": [
+        1738325806,
+        72530892,
+        53937961,
+        19644327,
+        46813613,
+        29029904
+      ],
+      "responses": [
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e",
+        "8f27b50c68b4b0d05b933b19375239df30fbeb6f1c09577586d9ef9483a57a5c",
+        "4757dc607b8866ca393a2f19cf5e71bd6bb0df22cae90cbe2bddfcb28c3a3fcf",
+        "58e834d0eb1343d6e853ce7c3f77c6048d58d2492dcd58b0d7bf9ce73feef721",
+        "58ddca162ae9d98fd6a64a310e50c5300119d43fa72b25e13f8e18702c21ceea",
+        "b8449444f997b2fcb1d010e19f83854164af0f4abcf17e853e2cda94b751b83e"
+      ]
+    }
+  ],
+  "unit": "ns"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "quests",
+    "title": "Hearthstone",
+    "role": "developer",
+    "scope": "Un’Goro • 2017-03-22",
+    "claim": "Designers rejected free automatic activation as too attractive and random acquisition as too late. They reserved a starting slot for the Quest.",
+    "limit": "One enabling card occupies space. The team did not promise all pieces of a combo.",
+    "url": "https://hearthstone.blizzard.com/en-us/news/20567342",
+    "locator": "Peter Whalen, paragraphs discussing play from the deck and drawing the Quest"
+  },
+  {
+    "id": "redraw",
+    "title": "Magic: The Gathering",
+    "role": "developer",
+    "scope": "London mulligan • 2019-06-03",
+    "claim": "Designers wanted more playable starts and explicitly considered repetition and combo consistency risks. A redraw retained a hand-size penalty.",
+    "limit": "A competitive card game with different card pools and rules. These concerns do not measure harm in a small solo deck.",
+    "url": "https://magic.wizards.com/en/news/announcements/london-mulligan-2019-06-03",
+    "locator": "Ian Duke, mulligan procedure and design risks"
+  },
+  {
+    "id": "help",
+    "title": "PlayStation Game Help",
+    "role": "guidance",
+    "scope": "Platform design guidance • 2021-06-11",
+    "claim": "Sony recommends letting players choose how much to uncover, with stronger hints available in stages.",
+    "limit": "A design recommendation for supported games. No optimum duration follows from it.",
+    "url": "https://blog.playstation.com/2021/06/11/a-closer-look-at-ps5s-game-help-feature/",
+    "locator": "How hints are determined for an activity"
+  },
+  {
+    "id": "frequency",
+    "title": "God of War Ragnarök",
+    "role": "announcement",
+    "scope": "PC launch notice • 2024-09-18",
+    "claim": "A gameplay setting reduces how often companions offer puzzle hints.",
+    "limit": "Frequency is distinct from the content of a hint. This notice does not describe any one person's reaction.",
+    "url": "https://blog.playstation.com/2024/09/18/god-of-war-ragnarok-brings-a-host-of-new-features-to-pc-available-tomorrow/",
+    "locator": "Reduced puzzle hints option"
+  },
+  {
+    "id": "three-body",
+    "title": "Three Body Puzzle",
+    "role": "study",
+    "scope": "Wauck & Fu • IUI 2017 • Experiment 2",
+    "claim": "With 77 observations retained across three hint conditions, the authors report fewer hints used on demand than in the two system-triggered conditions.",
+    "limit": "The study tests help delivery in one game. It cannot supply the right timeout for another puzzle or identify a player's mental state.",
+    "url": "https://www.sift.net/sites/default/files/publications/wauck_iui2017hints.pdf",
+    "locator": "Experiment 2 and discussion, PDF pages 6–8. The earlier 24-person group is separate."
+  },
+  {
+    "id": "binairo",
+    "title": "Binairo",
+    "role": "study",
+    "scope": "Lofaro et al. • 2025 • extended abstract",
+    "claim": "Hint users tended to have higher accuracy and completion rates. They also took longer.",
+    "limit": "This is a reported association. Time spent alone cannot identify being stuck, nor does this comparison isolate a causal effect.",
+    "url": "https://heather.cafe/publications/papers/lofaro2025puzzles.pdf",
+    "locator": "Understanding How Players Solve Puzzles, page 2, points of interest"
+  },
+  {
+    "id": "iroban",
+    "title": "Iroban",
+    "role": "developer",
+    "scope": "Creator listing • accessed 2026-12-17",
+    "claim": "The creator presents unlimited undo as a way to encourage trying ideas.",
+    "limit": "An intended benefit on a creator page cannot stand in for a player's account of trying moves.",
+    "url": "https://nodecrow.itch.io/iroban",
+    "locator": "Feature list, undo entry"
+  },
+  {
+    "id": "rotation",
+    "title": "Factorio",
+    "role": "developer",
+    "scope": "Friday Facts 412 • 2024-05-24",
+    "claim": "The team distinguished blueprint-driven orientation changes from manual rotations. Easy manual corrections could clutter the undo history.",
+    "limit": "A construction tool offers an analogy. A puzzle may need rotations recorded when these moves change the solution.",
+    "url": "https://www.factorio.com/blog/post/fff-412",
+    "locator": "Undo blueprint rotations"
+  }
+]

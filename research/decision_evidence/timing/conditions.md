@@ -1,0 +1,13 @@
+# When can two achievable requirements conflict?
+
+**Supplement after the first census.** At prefix `22` in the neighbor puzzle, the card crediting both cats closes all 16 endings below it. The only recovery begins with a card crediting one. On the bad branch each individual order can still be completed. The two cannot be completed together. The example and the previous measurements are already known. Keep the original statistics.
+
+The original eight WebKit input walks per rule were all losses. We therefore repeated the 30 known wins per rule in a separate WebKit run. These successful endings were selected from the Chromium observations and verify compatibility on those routes only. Their records are retained separately. Keep the original capture and reported versions. No new games or inference.
+
+Before counting more cases, define one elementary predicate per recipient, requiring no outstanding order at the end. Require that their conjunction agrees with the original terminal result on all 1,024 endings for that build. Compute the following for each build separately.
+
+1. For each distinct first closed edge from a live position, can each individual requirement still be met? Report jointly infeasible despite each separately feasible, only the first always missed, only the second always missed and both always missed. Count once by edge and once by lost ending. Show how the patterns change by click.
+2. Provide one concrete demonstration for each member of a minimal conflict. For example, without the Miso condition, show a terminal path satisfying the Nori condition. Such a path shows why both requirements matter to the contradiction. It does not justify changing either order. If several conflicts exist, disclose all in the supported size range. A loss on a particular path alone cannot prove impossibility.
+3. Test the implementation for one through eight requirements, overlapping conflicts, missing data and false decompositions. Cross-check against each nonempty subset of requirements and every relevant terminal example in a separate direct calculation. A disagreement between the submitted decomposition and the original goal must never produce an explanation. If the goal itself still has valid timing evidence, retain it as a separate result. No inference from fewer colors, progress or ordinal scores is sufficient to prove a conflict.
+
+A common edit would be to change the wording of the final hint. Count when that prompt can still affect the outcome using the earlier timing plan. The person choosing the intervention still needs evidence about the player. These observations give candidates for a tutorial test and cannot diagnose what anyone was thinking.

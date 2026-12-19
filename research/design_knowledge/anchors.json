@@ -1,0 +1,144 @@
+[
+  {
+    "key": "g4391540-nd17044f70ef569-16761a0177",
+    "edition": "Day 1 announcement",
+    "role": "rationale",
+    "start": 301,
+    "end": 551,
+    "sha256": "16761a0177bbd4bfedcf709d0e515ae0aa154a7a826de7b59386eb8daebd3d86",
+    "intro_end": 12,
+    "intro_sha256": "c976560ed77b5bfaf33fff1bafeccab8da6b5f3418221c938214e3a7b6eaec8a"
+  },
+  {
+    "key": "g2207490-n335b59bbff1295-0ce5f36cd0",
+    "edition": "1.98 announcement before the listed release",
+    "role": "rationale",
+    "start": 419,
+    "end": 610,
+    "sha256": "0ce5f36cd02876d9c15e2c14393b326595ed6036687422be05a23265fe626dde",
+    "intro_end": 16,
+    "intro_sha256": "7dcab56868771dcc753462b415a5fe874862efc420139602bf22b09e9cc7c8fc"
+  },
+  {
+    "key": "g2981590-naaeb79b0a1bb48-f0eba8b04c",
+    "edition": "0.6.0 before the listed release",
+    "role": "condition",
+    "start": 207,
+    "end": 373,
+    "sha256": "f1d7b229bc757e87826d4903bcb70cf64c853042f425192f483a496d6c10acb0",
+    "intro_end": 39,
+    "intro_sha256": "d2f5bcc0759ef467401f68c66a3b7e77cc6b4b53596e4d37c597c3f69db22c0b",
+    "detail": "The box must be empty or contain the same product. The excerpt stops before this restriction."
+  },
+  {
+    "key": "g1419850-nade3f6f1976e41-f47570fad8",
+    "edition": "0.14.9.5 announcement",
+    "role": "rationale",
+    "start": 8895,
+    "end": 9301,
+    "sha256": "8d8ac5923ed42c28789e2da18962d86b763f2e7c8f5ad346a10dc755bee9fa78",
+    "intro_end": 42,
+    "intro_sha256": "8b49f829ecc83437d51ca1fe80a4fc6b7039907833317f494042d0d0f3205adc"
+  },
+  {
+    "key": "gordian-patch01-c",
+    "edition": "1.1 preview",
+    "role": "rationale",
+    "start": 2233,
+    "end": 2307,
+    "sha256": "65b00a2b27dfff7eccbee8a6df04b21b6c706312b1ba016690a9757351350aa7",
+    "intro_end": 50,
+    "intro_sha256": "f78143e0def58f47f3f5397b8b08ac6d28a9a02a6db5fe88cdcce1f596cf419c"
+  },
+  {
+    "key": "g1291860-nfb80d34c885c06-b8ea3f2a66",
+    "edition": "development update before the listed release",
+    "role": "rationale",
+    "start": 2638,
+    "end": 2827,
+    "sha256": "b8ea3f2a66eba3370cf147487d1f0ace55e9e65d3e3887417e599a596339092d",
+    "intro_end": 438,
+    "intro_sha256": "d3f367fc86298f598e9a14b95d5cc68fc234263a7ed1d9c8be55e41b61e6f10b"
+  },
+  {
+    "key": "g1622400-n4d09dae7cd9205-6ef8fabe31",
+    "edition": "0.13.22 announcement",
+    "role": "rationale",
+    "start": 950,
+    "end": 1396,
+    "sha256": "6ef8fabe312400381661f757eb1b94e178559dccf05128235ee02f52dddb38cc",
+    "intro_end": 211,
+    "intro_sha256": "599279cbe068ad6b7a4f8057da7c4ba96a45ab833c2460309ee18a0ecc1929b0"
+  },
+  {
+    "key": "g2339950-n76a355b5788524-c77321d475",
+    "edition": "1.11.1 Vortex Voyage",
+    "role": "rationale",
+    "start": 1082,
+    "end": 1260,
+    "sha256": "c77321d4750ae5b6bcabd5d1123e7f57ceed2326f0d3128d487fd5818b92024d",
+    "intro_end": 39,
+    "intro_sha256": "ccc5d8394ca591fa9df2e0c1edb7259b6fcc7da5da7351bd608ba5d486c42240"
+  },
+  {
+    "key": "train-patch02-v3-02",
+    "edition": "limited public test that ended on January 10, 2021",
+    "role": "rationale",
+    "start": 4290,
+    "end": 4549,
+    "sha256": "b6d335f19ac7c9020e3d921bb0c367df7de603bea04d894842d4273546458e18",
+    "intro_end": 88,
+    "intro_sha256": "6909b44505ab2c0743f612a09c3fc01ecfb564033711e1a972fe080ab643069e"
+  },
+  {
+    "key": "g370060-n658102a0381a41-635dc9db80",
+    "edition": "1.3.0 announcement",
+    "role": "previous",
+    "start": 1486,
+    "end": 1797,
+    "sha256": "635dc9db80d75e47e897183379f122c957352e12ed29450fc88c2a34f15fe2c3",
+    "intro_end": 77,
+    "intro_sha256": "643548f5d7f7bf251c4d6d64957b41eaee108b10dadc160728d9f2b1468067bb",
+    "detail": "The announcement also specifies the previous cost of 350 RP for the tier now priced at 100 RP."
+  },
+  {
+    "key": "g3098470-ndeb0e701fcba36-ed493b67df",
+    "edition": "1.0.6 announcement",
+    "role": "rationale",
+    "start": 754,
+    "end": 873,
+    "sha256": "ed493b67dfc89200f3315bcb0a7572d5c622727cbaaba19ad51715444b9532aa",
+    "intro_end": 43,
+    "intro_sha256": "05107d331169716f933455d86a892e608ef67452841d663231ce4e47dfd18df4"
+  },
+  {
+    "key": "g1928090-neba8f2c5ad4965-9e300f2084",
+    "edition": "April prototype, subject to change",
+    "role": "rationale",
+    "start": 1615,
+    "end": 2274,
+    "sha256": "9828fa35679304027b44598bfac1407caf5efb8c4bbf1c0b3c214e943675f956",
+    "intro_end": 375,
+    "intro_sha256": "8dfb31caa76bffe324d7f98f826306e57e1ba47f493b44a06d12ef0b200b7a81"
+  },
+  {
+    "key": "g5520870-nf1f667162adabc-24c3ab831a",
+    "edition": "1.2 announcement",
+    "role": "rationale",
+    "start": 3690,
+    "end": 3923,
+    "sha256": "24c3ab831a5593eb2f27219af3d93fc694decbdfbc43f3394000dbd40e45189b",
+    "intro_end": 43,
+    "intro_sha256": "7b5900c5abdc99f236c0c5a6173dc2e553598faf9db429b7f7fdbc33e5c8e37d"
+  },
+  {
+    "key": "g1077340-n782de46245642f-ae49ed5736",
+    "edition": "2.0 announcement",
+    "role": "rationale",
+    "start": 1313,
+    "end": 1868,
+    "sha256": "284e646afc503a2e50801443ba739467774080e973540dd3091c19c7300730f3",
+    "intro_end": 25,
+    "intro_sha256": "d382615ce902fd82a96227c823253bca23196dbff81a75dac7769008862b37b1"
+  }
+]

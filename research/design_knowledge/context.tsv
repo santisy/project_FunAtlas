@@ -1,0 +1,61 @@
+key	group	location	retention	judgment
+g4391540-nd17044f70ef569-16761a0177	cue	span	omitted	The team tied mandatory local promotion to its aim of filling tournaments. This is an in-game rationale, with no turnout measurement.
+g4094120-n3bb7774f8b7e1f-6cf5b8ba26	control	adjacent	na	Lost demand in large cities is attached to a different subtraction rule in the same item.
+g2053580-n4e0ec3774cf028-dc2dec33c0	cue	repair	na	Resolution scaling defect only.
+g3621330-n568f307535583d-8c102198bf	control	repair	na	Restored the specified loss condition.
+g686510-n2d0eaaf09a8ac2-900e75cfe2	cue	unknown	na	No explanation for the wait duration.
+g2207490-n335b59bbff1295-0ce5f36cd0	cue	span	omitted	The developer identified overly fast regeneration growth when revising the land multiplier and base rate.
+g1380650-n708526e7a54c8a-cb91c45e7e	cue	adjacent	na	Explanations for cloning do not establish why Mind Palace got cheaper.
+g3177280-nfd3a04c3759b1d-206e1a2a7e	cue	unknown	na	The former time restriction is given without a design objective.
+g3410180-n8955af4482d0c8-5290904d16	cue	adjacent	na	Compatibility is a consequence. The stated exploit concerns another effect.
+g2981590-naaeb79b0a1bb48-f0eba8b04c	cue	adjacent	na	A popular request does not explain the design. The next sentence restricts valid boxes.
+g4603750-n7382ce8889ffac-e52737cefc	cue	repair	na	Restored expected Thorns behavior after evasion.
+g1571990-n4d28aac17d2247-02a36cdbb6	control	repair	na	Audio artifact removal only.
+g4453300-n1475400014045e-5fc1aa1dc6	cue	unknown	na	The manual alternative is documented. No clear consequence of relying on the automated system is stated.
+g1698850-nf65cfb746c5a7e-e548a37fa5	control	repair	na	Counter display defect.
+g544730-n19f75b97aa0edf-04fe298405	control	unknown	na	The developer announces a wait. No reason for the wait is supplied.
+g1419850-nade3f6f1976e41-f47570fad8	cue	context	omitted	The small return made bargaining feel unrewarding to the team. They wanted taking a risk to be tempting at least sometimes.
+g452570-n26546e523d66e0-425b80c33b	control	repair	na	Control rebinding defect.
+g2181940-nc9929ac175982d-213fc72cf3	control	unknown	na	No stated objective for the batch operation or the relocated control.
+g282800-n2926b63a8d4ca3-fdb9feb272	cue	repair	na	Layout defect.
+cobalt-patch06-v3-16	control	repair	na	Corrected healing value.
+g2299520-nfb3d8c3358df74-41f0643261	cue	unknown	na	The shortcut is described without a motivation.
+g3308550-n9017d8ac171f83-58da1b9406	cue	unknown	na	A percentage change alone does not identify the intended experience.
+g930780-ne9f2d04a363e9a-e0859b374e	cue	adjacent	na	The heading identifies a difficulty tier without explaining this specific price choice.
+gordian-patch01-c	cue	span	kept	Shortening dungeons targeted overall campaign length on a preview branch.
+g2443780-n76d2140710b130-8d2784fdd4	cue	adjacent	na	The explanation for a currency icon does not transfer to the quest highlight.
+g1014810-n559a67cb9a4999-0394c05843	control	repair	na	End condition defect.
+starvaders-patch08-v3-12	cue	repair	na	The explanation identifies an implementation error with negative costs.
+g4213380-n536bd9c59647a8-c8201792a3	cue	adjacent	na	Confusion about presets is unrelated to the achievement bug.
+g1291860-nfb80d34c885c06-b8ea3f2a66	cue	span	partial	The developer described frustration with accessing gear. The note retains the removed interaction but loses the account of frustration.
+g3160880-n1c6010ab222b90-2532721016	cue	unknown	na	New performance and pay figures without their rationale.
+g1622400-n4d09dae7cd9205-6ef8fabe31	cue	span	omitted	With more ways to make extra copies and further options planned, the team wanted the combination to start one turn later.
+g3118040-nb174d61169c734-bca103905d	control	unknown	na	Feature list with no goal for fatigue.
+g2054850-nb55e5ce60fe1f6-af6e89eba8	cue	adjacent	na	Legibility concerns refer to tutorial text and not the music transition.
+g1887360-n9f2a35aa34096c-eb09663f9b	cue	repair	na	Restored achievement timing.
+g2339950-n76a355b5788524-c77321d475	control	span	omitted	The designer presented manual steering as an optional increase in movement challenge.
+g3321330-n1ee8160d6b72d4-19e1764cbf	cue	unknown	na	A general feedback heading does not establish why starting funds rose.
+g2026820-n010e7667548787-59b6d2b110	cue	adjacent	na	Potion diversity refers to a separate mechanic.
+g3540880-n25aea3975af82a-f87534d3c8	control	unknown	na	Batch sizes without a goal.
+g467320-n2b91933335b90b-bfd548dfe6	cue	adjacent	na	Better differentiation concerns timer tiles rather than overkill rewards.
+g3222890-n386a6c02478c3b-1c917ca9f7	control	unknown	na	A joke about wages provides no clear design rationale.
+train2-n1a1bdcdf85e774-eadab0b7a8	control	repair	na	A restriction prevents a broken undo state. Count it as a technical repair in this source audit.
+g2862890-n938afa7eaf6038-753876098f	control	repair	na	Provisional discard fix.
+g3219010-n845907ac694715-ed9c1dbf1b	cue	unknown	na	The economy change and broad promise of interesting decisions lack a specific link.
+g2571670-n46b91e999f8060-351a2ae6cc	control	repair	na	Incorrect income calculation traced to purchase cost.
+g1653970-nbc7990307e2ffe-342364545f	cue	repair	na	Stuck animation state.
+g2559070-n9c02b64a00bf91-cd6ab93a18	control	unknown	na	The playful invitation to show off is ambiguous as design intent.
+train-patch02-v3-02	control	context	omitted	During a public test the developers wanted to weaken a card combining draw and energy savings while retaining its value.
+g2632890-nac8e83b9c49966-da08686f48	cue	unknown	na	A resource prerequisite states the new rule only.
+g556860-nc7f4bd4d8ce302-b814de7d57	cue	unknown	na	No decision goal for the suggested level.
+g370060-n658102a0381a41-635dc9db80	cue	adjacent	na	Feedback identifies a topic. The balance explanation concerns a separate employee cap.
+g2659900-nad338901b2ad3c-f0d1bf6842	cue	adjacent	na	The author describes greater autonomy as an effect. Accessibility is the reason for another change.
+g649790-neacc885e9afbe7-d2744f3ddd	control	repair	na	Incomplete restocking.
+g3098470-ndeb0e701fcba36-ed493b67df	cue	span	kept	The developer wanted players to access early upgrades and start expanding sooner.
+g1928090-neba8f2c5ad4965-9e300f2084	cue	context	omitted	A prototype introduced a way to combine preparation tasks against a backdrop of concern that immediate rewards for button presses would become tedious.
+g5520870-nf1f667162adabc-24c3ab831a	control	span	omitted	Moving the requested upgrade to the top and marking it was intended to make it hard to miss.
+g1077340-n782de46245642f-ae49ed5736	cue	context	omitted	The designer wanted players to be able to drive through more varied districts, but acknowledged only one was then finished.
+g1333090-nb1e09a9efc236d-e531943f0c	cue	repair	na	Wrong leaderboard destination.
+g2666510-n5de94569ec894c-29efc67fe7	cue	repair	na	Collider bug.
+g1611290-nc25ceede0abcb3-bede7c5939	cue	repair	na	Fixed unintended wall traversal.
+dice-patch06-v3-06	cue	repair	na	Fixed an invalid encounter ending.

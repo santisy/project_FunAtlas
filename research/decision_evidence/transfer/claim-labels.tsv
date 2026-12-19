@@ -1,0 +1,144 @@
+1	COS	Asking after the turn reverses the timing. The final decision maker is unspecified.
+2	OSC	The zero-action option ended. No one-action case is given.
+3	SOO	The corrected case is interruption. The note does not address completed animations or other interruptions.
+4	CSO	Proper registration conflicts with intermittent failure. Devices are unspecified.
+5	CSO	The announced ceiling is 120 percent with no source restriction specified.
+6	OSC	Three quarters differs from half. Bonus content is unspecified.
+7	OOS	Offline gains are covered. No source coverage or online fix is specified.
+8	CSO	The clock lasts eight seconds and no warning is specified.
+9	OOS	Round four is the reference. The order in round three could have coincided. Ties are unspecified.
+10	COS	Adding a choice conflicts with removing it. No default is given.
+11	COS	The display changed. Boss status is unspecified.
+12	OSO	The third level introduces an ambiguous wider interval. A change in the full range is unspecified.
+13	CSO	The unlock precedes purchase and the currency is unspecified.
+14	CSO	An earlier error message conflicts with no response. The fade is unspecified.
+15	CSO	The trigger is achievement unlock. A level-based option is unknown.
+16	SOC	The boss penalty is 80 percent. No ceiling is given.
+17	OSO	Neither exclusivity to a turn nor a single-click shortcut follows from double-click support.
+18	OCS	Touchscreens are unspecified. The keyboard lock was removed.
+19	OCS	Earlier uncleared levels count and no maximum is specified.
+20	OOS	Only taking damage is addressed. Dealing damage and damage over time are not separately covered.
+21	COS	The operation unlocks rather than locks. No destination is given.
+22	CSO	The button stops being active. Its disabled appearance or visibility is unspecified.
+23	OSO	Right-click is the reported input. The left button and multiplayer scope are unspecified.
+24	OSO	Loading may overlap fading but no loading rule or dialog is given.
+25	SOO	The shop is identified. The armory and post-purchase case are unaddressed.
+26	OSO	Scroll speed and left-button behavior are unstated.
+27	OCS	Customers pay rent. Frequency is unknown.
+28	COS	The required replay is level 90. No award latency is given.
+29	COS	Prices decrease. Limited offers are not identified as part of the shop.
+30	OCS	Small shields are the announced variant. Colors are unknown.
+31	COS	The cost is five and its visibility is unspecified.
+32	COS	Losing focus was resolved. No display mode is identified.
+33	OSC	The cost was corrected. No single-target mode is mentioned.
+34	COS	The battle no longer blocks progress. The shield is outside the report.
+35	CSO	A path is displayed. Optimality is unspecified.
+36	SCO	Behind is explicit. Duration is unknown.
+37	CSO	Pixelated reverses the indicated state. In-game need not exclude every other display.
+38	SOO	Dismissal input and applicability to existing saves are unreported.
+39	COS	The extra award was two. Stock behavior is unknown.
+40	OSO	A failure after choosing dice was repaired. Earlier failures and exclusive modes are unreported.
+41	SCO	A pressed plate prevents closing for multi-plate gates. Single plates are outside scope.
+42	SOC	Focus works. The note gives no distribution across systems.
+43	OSC	Camera controls are included. Separate binding profiles are unspecified.
+44	CSO	Visibility widens and the side of the dedicated space is unspecified.
+45	OSC	The price fell to two. Universal treatment is unconfirmed.
+46	SOO	Relocation prevents unintended number-key usage. Other old bindings and Shift errors are unspecified.
+47	SOS	Keys one through eight are included without an exclusivity claim. Cursor location is unknown.
+48	CSO	The reset was incorrect. There is no host-only qualifier.
+49	SCO	The update stopped triggering on elimination. The challenge's round structure is not given.
+50	SOC	Enemy-targeted potions are included. Consumption is unaddressed.
+51	COS	The interval is fixed. Vehicles are unreported.
+52	OCS	Display at the start differs from displaying only afterward. Highlighting is not stated.
+53	SOO	Damage cards are named. Neither a separate card class nor discard play is specifically covered.
+54	SOO	The daily timer is covered. No weekly fix or compensation is mentioned.
+55	COS	Both kinds of level received more gold. No distribution across tiers is given.
+56	OSC	The note only identifies the rating case for absence. Shop sales are allowed.
+57	OCS	The default is zero. A configurable maximum is not mentioned.
+58	CSO	The balance increases but no amount is specified.
+59	OSC	Pausing no longer places a station. Its selection after pausing is unknown.
+60	SOO	The home-screen path is stated. Neither duration nor settings-screen behavior follows.
+61	SCO	The new eligibility threshold is eight rounds. All-mode scope is unspecified.
+62	CSO	The keyboard prompt is correct. Gamepads are unaddressed.
+63	OSO	A mouse is sufficient to exit. Keyboard-only operation and button location are unreported.
+64	SCO	Undo is available during play. A use limit is unspecified.
+65	COS	Matching rules out exceeding. The particular displayed price is unspecified.
+66	OSC	Menu lag was targeted for reduction. In-play behavior is unknown.
+67	SOC	The price is 25. No waiver policy appears.
+68	COS	Faster skipping need not accelerate during a hold.
+69	OCS	Navigation was added. No specific stick is identified.
+70	OOS	A dot is named. Shift behavior and square support are unknown.
+71	OSC	The button shrank. Support for triple clicks is unconfirmed.
+72	OSC	The original error was missing application. Duration is unstated.
+73	OCS	The countdown describes remaining time. Viewer restriction is unspecified.
+74	COS	The stated return rule selects the last checkpoint. No healing is mentioned.
+75	OSO	Mistimed loads are the reported case. Other starts and correctly timed loads are unknown.
+76	SOC	The incorrect two is removed. The time of a replacement display is unspecified.
+77	OCS	The next level unlocks. The note does not specify a shared or universal unlock.
+78	OCS	The action costs one point and the usage limit is unknown.
+79	SCO	The cap rose. The crops have no specified audience.
+80	OOS	Mouse targeting is explicit. Neither a keyboard cursor nor touch handling is covered.
+81	SSC	Opening with the updated game grants the achievement. Closing reverses the reported trigger.
+82	SOO	The six-item bonus does not rule out eight items. Stacking is unspecified.
+83	OSC	Battle acceleration ended. No effect on gathering rates is given.
+84	COS	Placement is allowed while paused. Execution timing is unclear.
+85	CSO	The badge shows remaining duration and no fade is described.
+86	CSC	The multiplier is three for both cables and sockets. A cable-only boost contradicts that.
+87	OSC	Direction is an increase. An explicit guarantee for all players is unspecified.
+88	OSC	Play consumes experience. A refund policy is unknown.
+89	SCO	Side quests are included. Placement in a tab is unspecified.
+90	OCS	The grid is shown. No qualifying list of items is stated.
+91	CSO	The button stays hidden. Tutorial behavior is not separately addressed.
+92	OOS	One tap is sufficient. Double taps and paused placement are unaddressed.
+93	OSC	Right-click input was removed. Keyboard coverage is unstated.
+94	SOC	The feedback modality is unknown.
+95	COS	The reported button is at the lower left. Pause-screen access is unknown.
+96	OSC	Skipping was disabled. All-mode coverage is unspecified.
+97	CSO	The display bug was resolved. No specific menu is identified.
+98	CSO	A total for the player's food cannot generally exclude a portion of that food. Refresh timing is unspecified.
+99	OSO	Activation is identified. Card restrictions and a deactivation indicator are unknown.
+100	OSC	The record does not certify the latest version. Both click and hover were repaired.
+101	SOC	The previous range is near level one. No extra tier bonus is mentioned.
+102	SOC	Extra stats appear on the icon. Difficulty-specific scope is unreported.
+103	OCS	No tools are needed. The report only covers signal-bearing columns.
+104	CSO	The item leaves the menu. The number of locations covered is unspecified.
+105	CSO	The black screen was fixed. Loading speed is unstated.
+106	OCS	The destination is the next hand. No special mark is mentioned.
+107	OSO	Gamepad focus is stated. A keyboard change and remembering prior selection are unknown.
+108	CSO	The reset was fixed. Related timing changes are unspecified.
+109	OOS	A grey state does not establish a separate highlight and hover does not decide click behavior.
+110	COS	The stated cost is zero for this combination. Other abilities are unmentioned.
+111	SOO	Correct behavior in the final seven percent does not settle a wider range or difficulty variants.
+112	OCS	The lock was fixed. A specific mode is unreported.
+113	OSO	The display and exact reason for incorrect payment are unknown.
+114	OCS	The announced upper reduction is half. The equipment age distribution is unknown.
+115	COS	Many conflicts with only a few. Named manufacturers are unknown.
+116	SOO	Mixed inputs and plant costs are outside the reported animal case.
+117	SOC	Viewing during purchase is disabled. No button location is given.
+118	OSC	Movement and undo are included. Per-profile storage is unspecified.
+119	SCO	Performance improved. The batch limit is unreported.
+120	SOC	Collection now works. Persistence until another shift is unknown.
+121	OOS	Insufficient cards block play. The converse and logging are unaddressed.
+122	SOC	The new hand size is three for a specified deck. Other decks are unspecified.
+123	OSO	The stated range does not establish all difficulties or a wider interval.
+124	OSO	The fix covers the period following a success. An earlier penalty and warnings are unaddressed.
+125	OOS	The recorded defect concerns excessive traits. Few traits and coverage of every type are unspecified.
+126	OSC	The size is forty. The origin of extra cards is unknown.
+127	OSC	The invisible item is no longer held. Auto-closing is unstated.
+128	SOO	Artist is explicit. Neither a distinct Painter label nor text size is established.
+129	OSC	The achievement unlocks immediately. Repeat eligibility is unreported.
+130	OOS	An empty pile is the documented state. A full pile and presentation changes are unspecified.
+131	OSC	One unit is granted. Bonus stacking is not described.
+132	SOO	The locked case is explicit. Unlocked behavior and separate tabs are unaddressed.
+133	SOC	Clicking no longer resets the price. The refresh behavior is unknown.
+134	CSO	Both actions are possible after a kill. Mode coverage is unknown.
+135	SOC	Waiting is unnecessary. Simultaneous display is not guaranteed.
+136	SCO	A sort was added. No alphabetic ordering is specified.
+137	OOS	The third strike is covered. The earlier display and brightness are unknown.
+138	OCS	The reported defect skipped one turn. Network mode is unspecified.
+139	SCO	The reported direction count is four. A second joystick is unreported.
+140	CSO	Restart no longer immediately triggers ball abilities. Paddles are outside the report.
+141	COS	The quantities are equal. Size-dependent bonuses are unreported.
+142	SOC	Completion follows building every farm. Applicability to older saves is unknown.
+143	OSO	Preventing a start with neither mode does not establish a rule about starting with both.
+144	SOC	Either named button works. No claim covers every layout.

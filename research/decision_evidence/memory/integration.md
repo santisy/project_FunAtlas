@@ -1,0 +1,7 @@
+# Repeat-question integration check
+
+Choose demonstration cases **after** seeing the tables. The [sequential comparison](plan.md) keeps all 3,020 inputs. This exercise has a different purpose. Can an actual client reuse, inspect and withdraw evidence across requests?
+
+Use buttons 11211, 12212, 14212 on Neighbors and 13124, 21114, 23121 on Spoon. Start with the selected examples from [the earlier browser integration](../probes/extension.md). The second examples were selected because an earlier win and some earlier eliminations should settle a new loss that isolated search leaves open. The third examples are one button away from a known solution. Neighbors 14212 has been tried as an additional play in the retained arm. Spoon 23121 has not. Show both.
+
+Use the same browser build, visible actions, source-only MCP stage, fixed goal, fewest button edits and limit of 16 extra starts. Compare both conditions with the same tool. The isolated client replaces the brief before each question to forget previous measurements. The other client keeps a single revision. Supply exactly one complete recording at a time. On completion reread the most recent answer, withdraw the series by explicit request and check that its first answer is no longer accessible. Outside the driver, match the browser results to all routes and reconstruct every search report. The public client must be able to replay the resulting exchange without a browser. These cases cannot estimate general success or player preference.

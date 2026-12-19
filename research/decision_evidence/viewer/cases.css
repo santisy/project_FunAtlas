@@ -1,0 +1,65 @@
+/* Casebook and the three-state farm walkthrough */
+.case-filters .search:first-child{flex:1 1 335px}
+.case-filters .check{min-height:40px;padding:0 12px}
+.case-layout aside{position:sticky;top:14px}
+#case-menu{max-height:min(69vh,750px)}
+#case-menu b{font-size:.92rem}
+#case-menu small{font-size:.71rem;font-weight:590;letter-spacing:.01em;color:#594ec2}
+#case-detail{scroll-margin-top:16px}
+.rule-box{border-radius:14px;background:#f0efff;padding:19px 21px;margin-top:19px}
+.rule-box .body,.account .body{margin-top:9px}
+.inline-evidence{font-size:.84rem;color:#4d47ab;margin-top:12px}
+.inline-evidence[open]>summary{margin-bottom:12px}
+.inline-evidence .provenance{margin-top:9px;margin-bottom:10px}
+.account{margin:21px 0 0;padding:0 1px 17px;border-bottom:1px solid var(--line)}
+.account .eyebrow{color:#166465}
+.case-check .action{margin-top:15px}
+.case-check h4{margin-top:13px}
+.stages{padding:8px;border:1px solid var(--line);background:white;border-radius:18px}
+.stages button{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:45px;padding:10px 13px;border-radius:12px}
+.stages small{display:inline-grid;place-content:center;background:white;color:var(--primary);border-radius:50%;border:1px solid #d7d2fe;width:25px;height:25px;font-size:.82rem;flex:none}
+.stages button[aria-pressed=true],.picks button[aria-pressed=true]{background:var(--primary);color:white;border-color:var(--primary)}
+.stages button[aria-pressed=false]:hover{background:#f2f0ff}
+.terrace{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;background:#fde7bd;padding:18px 16px;border-radius:17px;margin-top:22px}
+.plotbox{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px}
+.plotbox span{display:grid;place-items:center;width:100%;height:112px;background:#d99264;border:2px solid #382e48;border-radius:15px;box-shadow:inset 0 6px 0 #b46649}
+.plotbox span i{border:2px dashed #83412d;width:45%;aspect-ratio:1;border-radius:50%;max-width:44px;background:#d28554}
+.plotbox b{font-size:.8rem;letter-spacing:.02em}
+.crop{height:90%;width:90%;max-height:100px}
+.erased,.fail{color:#a33713}
+.ok{color:#086466}
+.picks{margin:16px 0 24px;gap:8px}
+.picks button{flex:1}
+.constraint{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);padding:13px 0;font-size:.91rem}
+.farm-side h2{font-size:1.7rem}
+@media(max-width:1100px) and (min-width:931px){nav{gap:15px}nav a{font-size:.85rem}}
+@media(max-width:930px){
+ .stages button{font-size:.83rem;padding:9px 4px;gap:6px}
+ nav{gap:6px}nav a{font-size:.83rem}
+ .plotbox span{height:86px}
+}
+@media(max-width:800px){
+ .case-layout aside{position:static}
+ #case-menu{max-height:215px}
+ .case-filters .search:first-child{flex-basis:100%}
+ .case-filters .search:nth-child(2){flex:1 1 205px;min-width:180px}
+ .case-filters .check{padding:0}
+ .stages{gap:5px}.stages button{font-size:.8rem;flex-direction:column}
+}
+@media(max-width:610px){
+ nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+ nav a{white-space:normal;font-size:.795rem;padding:4px 1px}
+ .stages{align-items:stretch;padding:5px}
+ .stages button{font-size:.746rem;padding:8px 4px}
+ .rule-box{padding:14px}
+ .terrace{gap:5px;padding:12px 8px}
+ .plotbox span{height:72px;border-radius:10px}
+ .plotbox b,.constraint{font-size:.79rem}
+ .picks button{padding:8px}
+}
+@media(max-width:355px){
+ nav a{font-size:.712rem}
+ .stages button{font-size:.702rem}
+ .plotbox span{height:59px}
+}
+.head h1{text-wrap:balance}.farm-side h2{text-wrap:balance}

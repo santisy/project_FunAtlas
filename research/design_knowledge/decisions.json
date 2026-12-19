@@ -1,0 +1,93 @@
+[
+  {
+    "id": "opening",
+    "title": "Which card belongs in the first hand?",
+    "question": "A small deck sometimes opens with no useful choice. Should every starting hand contain the whole combo?",
+    "distinction": "A viable first action and a guaranteed payoff are different design goals.",
+    "missing": "The designer still needs to know whether the blocked turn lacked a card, a legal target or sufficient energy.",
+    "sources": [
+      "quests",
+      "redraw",
+      "g1840710-nc4dae1b19df3c1-f43488f5f7",
+      "g3298430-rcc60d16fac5a8d-d3e45274fc",
+      "g3332600-rf60dda9aa9b48a-04ac853b14",
+      "g2118810-rb12f86668b33c8-d4e36d0268"
+    ],
+    "hypothesis": "If access is the constraint, reserve one slot for a low-cost enabler and leave the payoff in the draw pile. Compare this to a paid redraw.",
+    "check": "Count empty first turns and repeated first sequences separately. Stop changing the draw if the needed cards were already present but unaffordable."
+  },
+  {
+    "id": "timing",
+    "title": "How far should a cost change move a combo?",
+    "question": "A new way to create copies has made an engine start earlier. How can a designer slow it without removing the combo?",
+    "distinction": "Rising access can make the same card more powerful even when its text stays fixed.",
+    "missing": "A stated target of one turn does not show that a one-point price increase moved actual play by a turn.",
+    "sources": [
+      "g1622400-n4d09dae7cd9205-6ef8fabe31",
+      "train-patch02-v3-02"
+    ],
+    "hypothesis": "Find the first turn on which the combo can be paid for. Compare charging more for the key card with reducing a discount that also supplies cards.",
+    "check": "Check the first affordable turn with and without discounts. If income can jump by several units, a one-unit price increase might change nothing."
+  },
+  {
+    "id": "hints",
+    "title": "Does a pause mean the player needs help?",
+    "question": "After a pause, should a puzzle reveal a solution automatically?",
+    "distinction": "A prompt becoming available, a cue making itself known and an answer appearing are three separate events.",
+    "missing": "No source in this set establishes that a particular player was still thinking when an inactivity timer revealed an unwanted hint. The factual request in m02 remains open.",
+    "sources": [
+      "g1158290-r07ed938e3af3df-99f95fdb8d",
+      "g288160-r0437948cb686f2-93eac83fca",
+      "g1295320-r05c348fb7120c1-8c9d2caa65",
+      "help",
+      "frequency",
+      "three-body",
+      "binairo"
+    ],
+    "hypothesis": "Offer a quiet, optional clue. Put a complete solution behind a second request. Choose the time for any invitation separately from the detail it reveals.",
+    "check": "Track invitation, voluntary reveal, next move and return after a break separately. Faster completion alone cannot establish satisfaction."
+  },
+  {
+    "id": "undo",
+    "title": "When is unlimited undo still too costly?",
+    "question": "Will removing the undo limit make experimentation feel safe?",
+    "distinction": "Recovering a state may still require a tedious number of actions.",
+    "missing": "The Bonfire Peaks rule and review come from different dates. The reviewer never specifies an undo limit. They cannot be fused into one testimony for m01.",
+    "sources": [
+      "g1147890-w1374720294-15fa3ee597",
+      "g1147890-rfcb75d49b6bd59-fcb75d49b6",
+      "g1655670-r76c342f81ede9a-8309f28275",
+      "g252130-rcdb009dd50b4ac-38d19cc62d",
+      "iroban",
+      "rotation"
+    ],
+    "hypothesis": "If experimentation requires several setup moves, compare stepwise undo with a return to the last stable position. Keep actions that affect a solution in the history.",
+    "check": "Count recovery inputs and distinct approaches attempted. A player who can undo indefinitely may still abandon a long branch."
+  },
+  {
+    "id": "risk",
+    "title": "What makes a risk worth taking?",
+    "question": "Players always bank the current reward. Should we raise the maximum payoff?",
+    "distinction": "A designer can enlarge the upside without establishing how often a player takes the risk.",
+    "missing": "Haggling in a shop is an analogy for the dice dilemma in m19. It supplies no tabletop player's account or observed take-up rate.",
+    "sources": [
+      "g1419850-nade3f6f1976e41-f47570fad8",
+      "g2207490-n335b59bbff1295-0ce5f36cd0"
+    ],
+    "hypothesis": "Vary the visible upside while holding the chance of loss fixed. Check whether players switch from banking to continuing in some states.",
+    "check": "Report behavior by stake and starting wealth. Faster background income can silently change the value of the same loss."
+  },
+  {
+    "id": "visibility",
+    "title": "What needs to be visible before acting?",
+    "question": "A menu hides an option that players can use right now. Should it always be front and center?",
+    "distinction": "Persistent availability and temporary relevance call for different cues.",
+    "missing": "A developer describing frustration is reporting an interpretation. Neither announcement measures whether players later made fewer mistakes.",
+    "sources": [
+      "g1291860-nfb80d34c885c06-b8ea3f2a66",
+      "g5520870-nf1f667162adabc-24c3ab831a"
+    ],
+    "hypothesis": "Compare persistent display of frequently used actions with moving the currently relevant one to the top only during a matching objective.",
+    "check": "Check whether people find the action and whether moving the item makes them select a different item by accident."
+  }
+]
