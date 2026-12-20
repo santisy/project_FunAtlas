@@ -1,6 +1,6 @@
 # Can agreement rescue the advice?
 
-A maker wants to avoid weak recommendations. A plausible filter would ask for the same record twice, using the original brief and a rewritten query. In the saved experiment this **raised the fraction of direct matches among retained selections from 33.8% to 60.7%**. It discarded 32 direct matches and kept all three repeated rule objections. Net preference against unaided answers fell by 4.17 percentage points, with a 95% batch interval from −10.65 to +2.31. We would leave this filter off. The interval also allows a small improvement.
+What happens if we keep a reference only when the model selects it for both the original brief and a rewritten query? In a replay of saved answers, the share of directly relevant records among retained selections rose **from 49/145 (33.8%) to 17/28 (60.7%)**. It discarded 32 direct matches and kept all three repeated rule objections. Net preference against unaided answers fell by 4.17 percentage points, with a 95% batch interval from −10.65 to +2.31. We would leave this filter off. The interval also allows a small improvement.
 
 ## What changes
 
@@ -16,7 +16,7 @@ The first five rows below can be computed from source identities and roles alone
 | Same game after rewrite | 29 | 24 | 17 | 6 | 10 | 200 | 3 | −1.85 | −6.48 to +2.78 |
 | Player account | 117 | 95 | 42 | 26 | 27 | 163 | 1 | −0.46 | −8.80 to +7.41 |
 
-The exact-record filter removed 20 losses and 29 wins. On the 104 intact briefs outside the earlier readings, 26 of 72 selections were direct and the unfiltered comparison yielded 18 wins and 14 losses. Requiring the same record kept nine direct matches among 13 selections, two wins and four losses. These 104 slots overlap the full comparison.
+The exact-record filter removed 20 losses and 29 wins. The **Picks** column counts retained selections, whereas wins, losses and unresolved slots always add up to 216. **Net pp** is 100 × (wins − losses) / 216. On the 104 intact briefs outside the earlier readings, 26 of 72 selections were direct and the unfiltered comparison yielded 18 wins and 14 losses. Requiring the same record kept nine direct matches among 13 selections, two wins and four losses. These 104 slots overlap the full comparison.
 
 ## What a filter cannot fix
 
@@ -43,4 +43,4 @@ The script verifies the plan digest and aligns [source selections](../evidence/f
 
 The analysis reuses the [scoring code](../metrics.py) and 10,000 paired whole-batch draws with seed 1702. The 36 original clusters fall to 35 in the subset. Intervals are descriptive, with no correction across these filters. The selection reader, advice writer and judges used one pinned Flash deployment in separate calls. A flag means two judgments objected to the same proposal. Private prose was withheld, so a reader can check the arithmetic and alignment but cannot independently judge what the writer meant.
 
-The comparison is against the saved unaided answer only. A withdrawn answer has no newly measured comparison against the first search result. Even a positive value here would still leave the original multi-part release rule untested. The current engine stays unchanged.
+The comparison is against the saved unaided answer only. A withdrawn answer has no newly measured comparison against the first search result. Even a positive value here would still leave the original multi-part release rule untested. The experiment left the engine unchanged.

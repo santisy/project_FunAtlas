@@ -1,8 +1,8 @@
 # Eight prompts for your game
 
-Pick a question. Copy the prompt into your coding agent with your game project open. Each includes an example from a real game. You can also try the test by hand.
+Choose a design problem and open your game project. Each quoted question is an example a designer might ask. Copy the text block below it into your coding agent. The prompt includes the player feedback, so you can try it without installing FunAtlas.
 
-- [Should players choose the enemy's attack?](#enemy-turns)
+- [Should I let players control both sides of a fight?](#enemy-turns)
 - [Should one mistake mean starting over?](#undo)
 - [Will a hint give away the puzzle?](#hints)
 - [After farming runs itself, why come back?](#automation)
@@ -11,11 +11,11 @@ Pick a question. Copy the prompt into your coding agent with your game project o
 - [Should attacks have a predictable rhythm?](#attack-timing)
 - [Why did a piece land on the wrong square?](#pointer-accuracy)
 
-Each [player report](../../research/companion/quality.md) is a paraphrase. Builds may differ. The suggested tests are ours. Expand the sources to check the dates and repeat each search from a [checkout](../../README.md#connect-a-local-agent).
+The [source notes](../../research/companion/quality.md) paraphrase reviews and announcements. The players may have used different builds. We wrote the prompts and suggested tests. Expand an example’s sources to see the dates, note IDs and a command for repeating the search from a [checkout](../../README.md#connect-a-local-agent).
 
 ## Enemy turns
 
-**Should the player choose the enemy's attack?**
+> **“Should I let players control both sides of a fight?”**
 
 ```text
 In Dicefolk, one player liked planning both sides of a fight.
@@ -26,7 +26,7 @@ Compare the possible outcomes. If this never happens, say so.
 Leave the code unchanged.
 ```
 
-Try the same two attacks in two versions of the first fight. A bite deals three damage and a sting deals one damage plus poison. In one version the player orders one attack. In the other, both attacks are coming and the player blocks one. The possible hits stay the same.
+Try the same two attacks in two versions of the first fight. A bite deals three damage and a sting deals one damage plus poison. In one version the player chooses which attack the enemy uses. In the other, both attacks are coming and the player blocks one. The possible hits stay the same.
 
 **Can players predict the outcome?** Ask which hit they expect, then whether they want another fight. If they pick the wrong attack to block, check the preview before drawing conclusions about who should control the enemy.
 
@@ -38,7 +38,7 @@ Try the same two attacks in two versions of the first fight. A bite deals three 
 
 ```sh
 uv run --frozen python -m scripts.companion.ask \
-  "Should the player control both sides in battle?" \
+  "Should I let players control both sides of a fight?" \
   --app 1996430 --terms "controlling enemy turns dice"
 ```
 
@@ -46,7 +46,7 @@ uv run --frozen python -m scripts.companion.ask \
 
 ## Undo
 
-**Should one mistake mean starting over?**
+> **“Should one mistake send my players back to the start?”**
 
 ```text
 In Colorful Recolor, a player reported that one wrong input
@@ -57,7 +57,7 @@ undo would help. Point out anything you could not check.
 Leave the code unchanged.
 ```
 
-In our [model comparison](../../research/companion/findings.md), DeepSeek Flash guessed that the player used undo. The source says the opposite.
+In [case `puzzle-13`](../../research/companion/findings.md#when-a-specific-players-experience-matters), DeepSeek Flash said that the player used undo. The review described the frustration of having to start over because undo was unavailable.
 
 Play through your longest puzzle and make one deliberate slip near the end. Count how many correct moves you must repeat to get back. Now try a one-step undo.
 
@@ -78,7 +78,7 @@ uv run --frozen python -m scripts.companion.ask \
 
 ## Hints
 
-**Will a hint give away the puzzle?**
+> **“How can I explain a rule without giving away the solution?”**
 
 ```text
 In Paquerette Down the Bunburrows, one player enjoyed learning
@@ -109,7 +109,7 @@ uv run --frozen python -m scripts.companion.ask \
 
 ## Automation
 
-**After farming runs itself, why come back?**
+> **“Once planting is automatic, what decisions are left for my players?”**
 
 ```text
 In Rusty's Retirement, one player used automatic sowing to plan
@@ -122,7 +122,7 @@ Leave the code unchanged.
 
 Save just before the next harvest. Spend five minutes pursuing a fast crop, a valuable crop or no change at all. Compare which upgrades you can buy after each run.
 
-**Challenge the analogy.** Does the planning account say how many fields the player managed? The player never says. If your farm has only one field and everything ripens together, set that account aside. [See how one maker revised the idea.](../../research/companion/engine.md#a-real-two-turn-check)
+**Challenge the analogy.** The summary of the first player’s review leaves out the number of fields. If your game has only one field and everything ripens together, try the search again without that example. [See the recorded follow-up and the revised suggestion.](../../research/companion/engine.md#a-real-two-turn-check)
 
 <details>
 <summary>Try the objection with two Rusty's Retirement reviews</summary>
@@ -137,13 +137,13 @@ uv run --frozen python -m scripts.companion.ask \
   --challenge 3 "My game has one field. The planning account leaves that detail open."
 ```
 
-This inspects the third match in this edition and searches again without it. The objection lasts for this session. A shared record stays intact.
+The planning example appears first in the list above and third in the full search results. `--challenge 3` inspects that result and repeats the search without it. The objection lasts for this session. The shared record stays intact.
 
 </details>
 
 ## Deck variety
 
-**Would adding more cards make runs feel different?**
+> **“Would adding more cards make each run feel different?”**
 
 ```text
 In Monster Train, one player liked combining spells and summons.
@@ -174,7 +174,7 @@ uv run --frozen python -m scripts.companion.ask \
 
 ## Board space
 
-**Does the player have a real choice of positions?**
+> **“Does my board give players more than one useful place to play a card?”**
 
 ```text
 In Moonsigil Atlas, one player enjoyed planning around shapes.
@@ -205,7 +205,7 @@ uv run --frozen python -m scripts.companion.ask \
 
 ## Attack timing
 
-**Should attacks have a predictable rhythm?**
+> **“Should I give enemy attacks a predictable rhythm?”**
 
 ```text
 In FACTOR D, one player liked surprise attacks and another
@@ -216,7 +216,7 @@ Flag timing assumptions that need a live measurement.
 Leave the code unchanged.
 ```
 
-Keep the cue, reaction window and controls fixed. Run a short sequence on a steady beat, then vary the gaps. Let half the players start with each version. Record early inputs separately from late ones.
+This timing test needs players and a way to record inputs. The automatic browser tool replays discrete moves. Keep the cue, reaction window and controls fixed. Run a short sequence on a steady beat, then vary the gaps. Let half the players start with each version. Record early inputs separately from late ones.
 
 **Watch the first miss.** Ask the player what the cue meant. If they never recognized it, a longer reaction window may leave the original problem in place.
 
@@ -236,7 +236,7 @@ uv run --frozen python -m scripts.companion.ask \
 
 ## Pointer accuracy
 
-**Why did the piece land on the wrong square?**
+> **“Why does a piece land on a different square than the one I clicked?”**
 
 ```text
 A Touhou Gomoku player reported stones missing the pointer.
@@ -249,7 +249,7 @@ Leave the code unchanged.
 
 The announcement came six days after the review. The dates alone cannot tell us what prompted the change.
 
-Try the center and all four corners of your board, then resize the window. At each point, record the cell under the pointer, the cell highlighted on hover and the cell that receives the piece.
+For this manual check, try the center and all four corners of your board, then resize the window. At each point, record the cell under the pointer, the cell highlighted on hover and the cell that receives the piece.
 
 **Find the first mismatch.** If hover and click agree but both miss the pointer after resizing, inspect how the board converts screen coordinates. If only the click differs, compare the two input handlers.
 

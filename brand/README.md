@@ -2,7 +2,7 @@
 
 <img src="funatlas.svg" alt="A laughing wireframe Utah teapot tips forward with water held behind a cork" width="280">
 
-**Watertight.** Tilt the pot and the water stays level. Pull the cork and the mesh has a hole.
+**Watertight.** In the logo, the pot tilts while the water stays level. In the 3D model, the cork seals the spout and forms part of the mesh.
 
 [Rotate the 3D model](funatlas.stl) · [SVG](funatlas.svg) · [Transparent PNG](funatlas.png) · [Light wordmark](funatlas-wordmark.svg) · [Dark wordmark](funatlas-wordmark-dark.svg) · [Tab icon](favicon.svg) · [ICO](favicon.ico)
 
@@ -18,6 +18,6 @@ The [three illustrations](data-illustrations.png) were generated with OpenAI's i
 
 ## Project cover
 
-The [two dice](turn.svg) illustrate the choice to give orders to both sides in a battle. The drawing is original. The [cover layout](cover.html) uses the FunAtlas wordmark and the [Fredoka typeface](../research/companion/maker/game/assets/OFL.txt) bundled with Honey Hop.
+The [two dice](turn.svg) illustrate the [design question about controlling both sides of a fight](../docs/demo/decisions.md#enemy-turns). We drew the scene for FunAtlas. The [cover layout](cover.html) uses the FunAtlas wordmark and the [Fredoka typeface](../research/companion/maker/game/assets/OFL.txt) bundled with Honey Hop.
 
-To refresh the two PNGs, open `cover.html` locally in Chromium. Capture the header with a transparent background at twice the device resolution, using a viewport width of 1,060 CSS pixels for [desktop](cover.png) and 500 for [mobile](cover-small.png).
+To refresh the two PNGs, open `cover.html` locally in Chromium. Capture the header with a transparent background at a device scale factor of 2, using a viewport width of 1,060 CSS pixels for [desktop](cover.png) and 500 for [mobile](cover-small.png).

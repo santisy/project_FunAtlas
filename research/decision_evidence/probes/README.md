@@ -1,6 +1,6 @@
 # What can one more replay establish?
 
-A maker has a losing run and access to the same reset. The maker can replay a proposed sequence in a browser. FunAtlas asks for **one more observation** and explains what is still possible. This is a black-box test of a deterministic decision. No model, complete game tree or access to the game program is required by the server.
+Start with one losing run and a way to reset the game to the same state. The Decision Lab server proposes a sequence. The caller plays it and returns the menus, moves and outcome. The server can then request **one more observation**. It does not need the game source, a model or the full game tree.
 
 ## Try a question
 
@@ -12,7 +12,14 @@ python -m research.decision_evidence.probes.walkthrough --game neighbors --path 
 python -m research.decision_evidence.probes.walkthrough --game spoon --path 22111 --priority latest --budget 32 --json
 ```
 
-For the same Neighbors loss, changing the second button gives **14211** after 12 extra attempts. One change suffices. Keeping as much of the opening as possible gives **11313** after 26. The first change can wait until move three, but the fifth move changes too. Those answers depend on which question the maker asks. Both concern button labels. Replaying the same button on a different turn can cost a different resource or affect a different character.
+The first two commands start with the same loss, `11211`. Each digit names the button pressed on that turn. The two questions have different answers.
+
+| Example question | Winning sequence | What changed | Extra attempts |
+| --- | --- | --- | ---: |
+| “How few presses must I change?” | `14211` | Only the second press | 12 |
+| “How long can I keep the original opening?” | `11313` | The third and fifth presses | 26 |
+
+A button can have different effects on different turns. These counts refer to button positions.
 
 ### Call the tool
 
@@ -54,7 +61,7 @@ The first reply proposes `["a","a"]`. To report the next run, omit `setup`, supp
 
 The [plan](plan.md) preceded the budget computation. It followed inspection of the underlying outcomes. The two small games and their rules were known. All 2,526 losing paths count. Each search starts empty except for the supplied loss and its menus. A simulator reveals only menus reached and a success flag at the end. The independent grading code can inspect the whole recorded table. The [receipts](../evidence/probe-costs.json) contain per-loss budgets, digests of attempted actions and examples, plus all thresholds.
 
-| Order of exploration | Any win at 16 | Latest first change proved | Minimum edits proved |
+| Order of exploration | Win found within 16 extra plays | Latest first change proved | Minimum edits proved |
 |---|---:|---:|---:|
 | Latest first | 1,131 | 1,131 | 933 |
 | Fewest first | 1,211 | 933 | 1,211 |
@@ -73,7 +80,7 @@ For button order, all 994 Neighbors losses and zero Spoon losses reached a win a
 | Spoon | 994 | 328 | 346 | 165 |
 | Total | 2,526 | 1,131 | 1,211 | 480 |
 
-There were 1,170 one-button repairs and 928 that could be made at the latest possible point. Some objectives are incompatible even when one button would never suffice. The count of 480 compares each loss with all wins. The comparison continues past a proof of the primary goal to allow the other measurement. The interactive client stops once its own criterion is established.
+Of the 2,526 losses, 1,170 could be repaired by changing one press. In 928 of those losses a single change also preserved the longest possible opening. Some objectives are incompatible even when one button would never suffice. The count of 480 compares each loss with all wins. The comparison continues past a proof of the primary goal to allow the other measurement. The interactive client stops once its own criterion is established.
 
 ### How proof works
 
@@ -83,7 +90,7 @@ The full timing search used 96,629 extra plays, median 20, p90 102, maximum 226.
 
 ## What actually ran
 
-Four preselected Chromium sessions started at **22111**, one per puzzle and priority. **None found a win** within 32 extra plays. All four closed all 16 endings below 221. The full archive places the boundary one move earlier for Spoon. The partial replay did not know that yet. The [selected supplement](extension.md) added four sessions. Neighbors 11211 took 26 for timing and 12 for edits. Spoon 13124 took 13 to prove a one-button repair and ran out of budget for timing. Three of the four supplemental questions reached proof. Across all eight sessions the [log](../evidence/probe-browser.json) has 219 actual complete browser plays and 227 MCP calls, including the briefs.
+Four preselected Chromium sessions started at `22111`. We tested each of the two puzzle rules under both priorities. **None found a win** within 32 extra plays. All four closed all 16 endings below 221. The full archive places the boundary one move earlier for Spoon. The partial replay did not know that yet. The [selected supplement](extension.md) added four sessions. Neighbors 11211 took 26 for timing and 12 for edits. Spoon 13124 took 13 to prove a one-button repair and ran out of budget for timing. Three of the four supplemental questions reached proof. Across all eight sessions the [log](../evidence/probe-browser.json) has 219 actual complete browser plays and 227 MCP calls, including the briefs.
 
 A driver used ordinary keys and visible controls, with network disabled. The temporary server workspace held only 224 imported Python modules, with no example tables, project data or model credentials supplied. This stages a minimal workspace on the same host. It is not an OS security boundary. A second client replayed the calls. A separate 23-call test contains 13 intentional rejections. [Generated checks](../evidence/probe-stress.json) covered 1,024 small trees, 661 with unequal path lengths, 14,078 reports and 1,024 held incomplete measurements. All 494 original wins also returned the expected status. These exercises involve scripted drivers. They do not measure independent agent adoption, bug freedom, real player behavior or whether a hint improves the game.
 

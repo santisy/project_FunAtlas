@@ -1,6 +1,6 @@
 # Can a maker find a player who actually tried it?
 
-**One of 20 questions received a complete, supported answer in each edition.** Another 12 in each edition received a supported partial answer. All 40 consultations returned inspected citations. Adding 737 Steam reviews increased coverage across games but did not improve the count of complete answers in this exercise.
+We asked the same 20 questions twice, once with the original v0.4 library and once after two updates added 737 Steam reviews. **In each edition, one answer had full support and 12 had partial support.** All 40 answers included citations. A citation could describe a similar mechanic and still miss what the player experienced.
 
 An independent AI wrote [20 requests and acceptance criteria](briefs.tsv) without seeing the library. Each asked for a player account about a design decision, with no game title. The [protocol](protocol.md), question file, collection code, scoring and [input checksums](seal.json) were [committed before the first response](https://github.com/santisy/project_FunAtlas/commit/a85d0d6bb625d98f2f1a97087d383e1b66621bf4). All calls used [FunAtlas v0.4](https://github.com/santisy/project_FunAtlas/commit/272e7cc2fab526059f40e4527e7752f48c3db913) and the same hosted DeepSeek Flash deployment. Each edition ran in its own stdio MCP process. Every request began a new project. The acceptance criteria stayed outside model inputs.
 
@@ -8,7 +8,7 @@ The [earlier targeted exercise](https://github.com/santisy/project_FunAtlas/blob
 
 ## What the writer saw
 
-A blinded AI read [40 answers](answers.tsv) in random left and right order. Another read [220 question and record combinations](sources.tsv), without the answers or rankings. Both used the written criteria. The table counts questions with at least one match. The first two rows use the updated library only. A grounded partial answer can be valuable for generating hypotheses, but it cannot establish the full experience requested.
+A blinded AI read [40 answers](answers.tsv) in random left and right order. Another read [220 question and record combinations](sources.tsv), without the answers or rankings. Both used the written criteria. The 220 combinations pair those same 20 questions with candidate records. Each table row counts how many questions had at least one match. The middle column includes the direct matches. The first five rows use the updated library. The last row gives the original answer score. A grounded partial answer can be valuable for generating hypotheses, but it cannot establish the full experience requested.
 
 | Stage | Direct | Direct or partial | Out of |
 | --- | ---: | ---: | ---: |
@@ -19,7 +19,13 @@ A blinded AI read [40 answers](answers.tsv) in random left and right order. Anot
 | Updated answer supported by visible citation text | 1 | 13 | 20 |
 | Original answer supported by visible citation text | 1 | 13 | 20 |
 
-The writer saw a directly relevant puzzle review about unlimited undo in `m01`. It cited unlimited movement instead. In `m03` the source reviewer credited a description of skipping a level. The answer reviewer required evidence that the puzzle remained unsolved. The writer also flagged this gap. In `m13` both answers cited a *Positron* player who linked fast restarts and responsive controls with repeated attempts. All ten questions with an added situational constraint missed the full criterion.
+For example, the [first request (`m01`)](briefs.tsv) asked about undo.
+
+> “I am deciding whether to allow unlimited undo. Can you find a real account from any puzzle game of how a player felt about experimenting when they could take back as many moves as they liked?”
+
+The writer saw a directly relevant review but cited **unlimited moves**. Having no move limit tells us little about whether a player felt free to experiment because they could **undo** a move.
+
+In `m03` the source reviewer credited a description of skipping a level. The answer reviewer required evidence that the puzzle remained unsolved. The writer also flagged this gap. In `m13` both answers cited a *Positron* player who linked fast restarts and responsive controls with repeated attempts. All ten questions with an added situational constraint missed the full criterion.
 
 Of the 19 updated responses graded partial or none, 14 named a missing detail or indicated that the requested example was absent from the supplied evidence. The original count was 16. Four updated answers and two original answers exceeded what the reviewer could verify from the visible citation text. The writer saw more fields than the reviewer. Two flags in the updated group concern metadata. The management tag in `m06` reflects the catalog assignment, and the positive appraisal in `m09` appears in the structured record. Neither supplies the missing experience. Other flags concern inferred choice in `m02` and whether the active player was also the reviewer in `m20`. The offline page exposes the hidden fields after grading.
 
@@ -70,7 +76,7 @@ The coverage CSV joins the 7,300 titles to the edition used for the 20-question 
 
 ### Try the optional repair
 
-The following command verifies the historical chain in a fresh directory and prints coverage for the child. Approval checks all three updates against the frozen project and requires the expected final SHA-256. It preserves the original cutoffs and leaves the serving database alone. This edition has 14,057 player accounts and 16,228 searchable records.
+The following command verifies the historical chain in a fresh directory and prints coverage for the child. Approval checks all three updates against the frozen project and requires the expected final SHA-256. It preserves the original cutoffs and leaves the serving database alone. The optional four-record edition has 16,228 searchable records, including 14,057 player accounts.
 
 ```sh
 archive=$(mktemp -d)/history

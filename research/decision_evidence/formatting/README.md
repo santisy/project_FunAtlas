@@ -4,7 +4,7 @@ The [three-source audit](../triads/README.md) located a formatting failure on a 
 
 ## Existing sources only
 
-Of 2,346 update records, 2,345 matched archived bytes from 2,259 documents in 1,263 games. A window includes the exact core with up to 280 adjacent Unicode characters on each side. A blocked neighbor disqualifies the window even if the core passes. Byte ranges and source checksums refer to unmodified text.
+Of 2,346 update records, 2,345 matched archived bytes from 2,259 documents in 1,263 games. A **core** is the passage cited by the original note. A **window** adds up to 280 Unicode characters on each side. A pass means the text cleared the screening rules for inspection. A blocked neighbor disqualifies the window even if the core passes. Byte ranges and source checksums refer to unmodified text.
 
 | Presentation and screen | Core passes | Full window passes | Documents with a full window | Games with a full window |
 |---|---:|---:|---:|---:|
@@ -13,11 +13,11 @@ Of 2,346 update records, 2,345 matched archived bytes from 2,259 documents in 1,
 | Also accept bare paragraph tags | 2,225 | 1,274 | 1,245 | 813 |
 | Also test joined text for disguised matches | 2,225 | 1,274 | 1,245 | 813 |
 
-Adding parameter-free paragraph tags recovered 233 cores and 132 full windows. The new windows span 128 source documents in 105 games. Some games already had another passing window, so the net number of games rose by 89. No window was lost in this comparison. The original preselection admitted 1,999 records under a different policy that could shorten an adjacent region. It is a separate baseline. These counts concern access to context around records that already exist in the edition.
+Recognizing bare paragraph tags let us inspect 233 more cited passages and 132 more complete windows. The new windows span 128 source documents in 105 games. Some games already had another passing window, so the net number of games rose by 89. No window was lost in this comparison. The original preselection admitted 1,999 records under a different policy that could shorten an adjacent region. It is a separate baseline. These counts concern access to context around records that already exist in the edition.
 
 ## Did the extra context help?
 
-The reader saw the released summary, the core and up to two adjacent regions, without the markup, rank, game metadata or assigned group. We chose one record per game outside the preceding source samples. The draw exhausted the first pool at 38. A single Codex reading is a diagnostic. End cuts and wording can give clues.
+The reader saw the released summary, the core and up to two adjacent regions, without the markup, rank, game metadata or assigned group. We chose one record per game outside the preceding source samples. There were 38 eligible games in the recovered group. We compared them with 40 games whose passages were already readable. A single Codex reading is a diagnostic. End cuts and wording can give clues.
 
 | Source window | Games | Explicit extra motive | Material scope | Prior value | Uncertain or held | None |
 |---|---:|---:|---:|---:|---:|---:|
@@ -28,7 +28,7 @@ After a developer signature appeared in the first local display, a [conservative
 
 A different [scope check](review.md) withheld seven of the 17 potential positives. It inspected headings and markers for demos, branches or previews. [Ten illustrations](../evidence/format-examples.json) survived, five from each group. Two examples illustrate the distinction.
 
-* [Cropdeck 1.2](https://store.steampowered.com/news/app/3500680/view/1845383656381642) reduced the energy cost of a common card from one to zero. The heading identifies Fig. Extending this price to the whole rarity would change the design.
+* [Cropdeck 1.2](https://store.steampowered.com/news/app/3500680/view/1845383656381642) reduced the energy cost of a common card from one to zero. The section heading names *Fig*. The announced change applies to that card alone.
 * A [demo announcement for Friend and foe](https://store.steampowered.com/news/app/4564930/view/1836506165569277) describes nine action points and one draw becoming ten points with an automatic draw on an empty hand. The draw still costs one point. Reducing manual clicks was a stated intention. Actual input counts remain unknown.
 
 None of these ten examples went into the earlier 24 reviewed additions, the deployed index or the maker comparisons. [All assignments and labels](reading.tsv), the [scope decisions](review.tsv) and [numeric summaries](../evidence/format-counts.json) are retained.

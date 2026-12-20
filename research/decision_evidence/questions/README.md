@@ -1,12 +1,16 @@
 # One more question
 
-The maker can give FunAtlas a finite, complete playtest from one build and starting condition. It can ask which **visible fact** would change a decision. This is useful when a screenshot, a telemetry event or an abbreviated description hides the previous move.
+The developer supplies Decision Lab with a complete tree of moves and outcomes for one build and starting condition. The lab then checks whether a **fact the player can see** would change the recommended move. A screenshot may leave out the last card the player used.
 
 **Try it.** Open the offline reader, choose **Try a follow-up question** and switch between Sprint and Tailwind. Then choose **Load an unresolved pair**. For a client, run the [local MCP profile](../lab/README.md) with `--clarify`. [The recorded exchange](../evidence/mcp-questions.json) replaces the 733 submitted positions with their exact digest and count. [The test](acceptance.py) rebuilds them.
 
 ## A case that changes the reply
 
-In Sky Post revision 1, weather 733, six histories reach the same menu with 16 km traveled, four fuel and one flight left. The goal is at least 22 km. Each row below abbreviates three histories. A final flight costs one turn.
+In *Sky Post* revision 1, weather seed 733, six histories reach the same menu with 16 km traveled, four fuel and one flight left. The goal is at least 22 km. A player might ask the following question.
+
+> “Can I still deliver the parcel? I have one flight left.”
+
+The first two rows each summarize three histories. The last row shows the answer when the previous card is unknown. Distances include the final flight.
 
 | Last card played | Choose Glide | Choose Sprint | Choose Tailwind | Defensible answer |
 |---|---:|---:|---:|---|
@@ -20,7 +24,7 @@ Another example involves two *live* choices. In original 1, weather 733, Balloon
 
 ## Measurement
 
-The [plan](plan.md) fixes the first three fields, cost and transfer definitions. [History](followup.md) is a separate exploratory protocol written after the 119 ambiguous positions were known. Input hashes are in [plan.json](plan.json). The first run covers every declared input across four final charts and two weather settings each. The original 733 charts match the two browser recordings on all 1,466 prefixes including terminals. Six other tables come from archived charts only. Each table has 247 nonterminal prefixes and 486 endings. All histories count once. They overlap and have no player probabilities.
+The [plan](plan.md) fixes the first three fields, cost and transfer definitions. [History](followup.md) is a separate exploratory protocol written after the 119 ambiguous positions were known. Input hashes are in [plan.json](plan.json). The first run covers every declared input across four final charts and two weather settings each. The original 733 charts match the two browser recordings on all 1,466 prefixes including terminals. Six other tables come from archived charts only. Each table has 247 positions where the player must act and 486 endings. The first five result columns count positions we could resolve, out of 247 per table. The two cost columns count individual follow-up questions. These positions share earlier moves, and the counts give no estimate of how often a player reaches them.
 
 | Table | Menu alone | + distance | + fuel as well | All three counters | Also last action | Best fixed cost | Adaptive cost¹ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -42,7 +46,7 @@ With the three counters 1,355 histories share a preserving action with all other
 
 ## Failure on transfer
 
-Each cell gives **wrong / answered**. Unanswered cases stay in the population. For a live answer this diagnostic tries the alphabetically first common action. Another action could still work on the new version. A false statement of closure is also an error. These rules were fixed for the first phase.
+Each result cell gives **wrong answers / answers attempted**. The **Positions** column counts all the cases tested. Unanswered cases stay in the population. For a live answer this diagnostic tries the alphabetically first common action. Another action could still work on the new version. A false statement of closure is also an error. These rules were fixed for the first phase.
 
 | New input | Positions | Menu | Three fields | Adaptive three | Four fields | Adaptive four |
 |---|---:|---:|---:|---:|---:|---:|
@@ -56,7 +60,7 @@ In original 2 after `112`, the same named history and all four fields admit Bolt
 
 ## Scope and verification
 
-The solver intersects the sets of moves that allow **at least one** winning continuation. Its claim concerns existence, never a guarantee about subsequent play. A uniform group of closed states is separately answerable. Otherwise a finite search maximizes the number of resolvable prefixes, minimizes summed question cost, then depth, then field name. A choice of action, a history identifier and a future outcome cannot be observables in this study. For arbitrary maker inputs the caller must enforce this separation, the completeness of the menu, stable card names and the initial condition.
+The solver intersects the sets of moves that allow **at least one** winning continuation. Its claim concerns existence, never a guarantee about subsequent play. A uniform group of closed states is separately answerable. Otherwise a finite search maximizes the number of resolvable prefixes, minimizes summed question cost, then depth, then field name. The solver may ask about a previous action. It may never ask for the right next action, a history identifier or a future outcome. For arbitrary maker inputs the caller must enforce this separation, the completeness of the menu, stable card names and the initial condition.
 
 The bit-mask oracle enumerates terminal histories independently. The interface verifies 10,129 steps across the two strategies with 1,716 distinct requests. A separate 512-tree differential run checks 7,109 steps with zero through six candidate fields. All 512 damaged copies stop with a gap. The two isolated clients run 18 calls with five deliberate rejections. Browser checks reconstruct the 3,110 four-field questions and every stop from the controls.
 

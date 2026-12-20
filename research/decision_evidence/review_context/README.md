@@ -1,10 +1,12 @@
 # Where the player’s observation went
 
-**Keep the original passage locator. Try a second passage when the first one leaves an important condition unresolved. Treat the result as a candidate.** In a diagnostic of 150 games, looking elsewhere in the same games' existing reviews recovered observations missed in a prior reading. The largest count falls from 35 to five when we require both source checks and a match on the central condition. BM25 alone was competitive. Nothing from this study entered the maker's search index, the earlier score tables or a new external model request.
+**Keep the original passage locator. Try a second passage when the first one leaves an important condition unresolved. Treat the result as a candidate.** In a diagnostic of 150 games, looking elsewhere in the same games' existing reviews recovered observations missed in a prior reading. The combined search found a possible match in 35 of 150 games. Source checks supported at least part of the rule in 28. Just five matched the central action and its defining condition. BM25 alone was competitive. Nothing from this study entered the maker's search index, the earlier score tables or a new external model request.
 
 Open **Trace a review** in the [offline reader](../viewer/README.md). Change the evidence standard and switch groups. The six [examples](../evidence/review-examples.json) connect the release, its original span and the follow-up reading without exporting review bodies.
 
 ## What could have been lost?
+
+The title links below lead to the Wikipedia rules used as queries. The descriptions of player experiences come from our [review audit](../evidence/review-examples.json). They paraphrase separate Steam reviews.
 
 * **The choice of passage.** For [Cook, Serve, Delicious!](https://en.wikipedia.org/w/index.php?oldid=1374742388) the published player summary covers long days and idle time. Elsewhere in the same review, the player describes cycling through two or three profitable dishes despite the incentive to vary the menu. A maker could replay the same demand and prices across menu rotations. No recaptured passage supplies sales telemetry. See reading 25, published key `g247020-recc5c0503317b0-4140df256c`, segment 4118.
 * **The summary.** In [The Tiny Bang Story](https://en.wikipedia.org/w/index.php?oldid=1381635723), the summary calls out missed clicks. The same cited passage also mentions the effort required to find small objects in a small display area. A maker could separate time spent looking from aiming errors after locating the object. This account cannot identify the precise item needed to unlock a puzzle. See reading 34, `g96000-r9d09e5a86d730d-0c82e8ed93`.
@@ -44,7 +46,7 @@ Return counts, lengths and language columns apply to the indicated passage alone
 
 The last comparison includes 40 games with just one eligible review and 13 with none. Among the 97 with at least two, the count is 24 vs 16, with 11 gains and three losses, +8.25 points, interval +1.03 to +15.46, unadjusted sign p .0574. Percentile intervals and exact sign tests can disagree with few discordant observations. The other group has the reverse direction, 49 vs 52. No serving policy can select the group from prior answers on fresh questions. Evaluating a routing strategy would require a new test.
 
-One Codex reader saw shuffled passages without ranking metadata or method identity. The 1,046 first choices were A 167, R 89, Q 172, N 617 and H one. All 167 A and 167 shuffled controls were read again in isolation. Prior labels were hidden. Similar wording and prior exposure may influence the same reader. This second selection cannot estimate general agreement or recover false negatives.
+One Codex reader saw shuffled passages without ranking metadata or method identity. The [reading rules](plan.md) distinguish a reported experience (**A**, 167), the same action described without an experience (**R**, 89), a plausible but uncertain link (**Q**, 172), an unrelated passage (**N**, 617) and a withheld passage (**H**, 1). These counts total 1,046 first readings. All 167 A and 167 shuffled controls were read again in isolation. Prior labels were hidden. Similar wording and prior exposure may influence the same reader. This second selection cannot estimate general agreement or recover false negatives.
 
 | First → second | A | R | Q | N | H |
 |---|---:|---:|---:|---:|---:|
@@ -67,7 +69,7 @@ The [additional review](followup.md) followed the comparison. It retained the or
 | E5 across the game | 27 | 4 | 41 | 10 |
 | Fusion across the game | 28 | 5 | 43 | 13 |
 
-Both columns require support from the rule's source passage and resolution of the review detail. A core match can still leave unrelated clauses of a rule unanswered. These are retrospective sensitivity counts.
+All four columns require support from the rule’s source passage and confirmation of the review detail. A core match can still leave unrelated clauses of a rule unanswered. These are retrospective sensitivity counts.
 
 * Of 19 original matches in gap games, 12 had a relevant detail already in the summary, six had one missing from the summary and one was too weak. The changed judgments can reflect context, a more permissive reading of subactions or earlier mistakes.
 * The wider fusion search found 22 matching alternatives in isolation. Six overlapped with the original first hit, leaving 16 additions. Four of the 22 concerned the core condition and ten concerned one part with a resolved detail. The detail in each of those 14 was absent from that review's excerpt and summary. Five were too weak, one had uncertain correspondence, one had a blocked rule and one an unclear rule. The 14 concern observations, including four in games already covered.

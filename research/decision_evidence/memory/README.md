@@ -1,14 +1,14 @@
 # Which evidence can the next question reuse?
 
-One maker, one process, one game build and one deterministic reset. Keep **complete observed action menus and terminal results**. Rebuild the search around each new loss. The earlier player's goal, the current priority and the evidence for an optimal choice have different roles. Only use observations with the same fixed terminal goal. Prior recommendations, reasoning and proof flags never seed the next answer.
+Decision Lab reuses **complete observed action menus and terminal results** within one process, game build and deterministic reset. It rebuilds the search for each new loss. A fresh process starts empty. The earlier player's goal, the current priority and the evidence for an optimal choice have different roles. Only use observations with the same fixed terminal goal. Prior recommendations, reasoning and proof flags never seed the next answer.
 
 ## One example
 
-In the Spoon puzzle, an earlier question revealed that **23124** wins. Later, the maker submits a previously untried loss, **23121**. Changing only button five reaches the known win. The supplied loss rules out zero changes, so one is optimal. The client with history proved this without a new replay. The client that forgot earlier observations took three. Both started each question with the same loss and could play up to 16 more rounds.
+In the Spoon puzzle, an earlier question revealed that `23124` wins. Later, the maker submits a previously untried loss, `23121`. Each digit is a button number. On the **fifth move**, pressing button 4 instead of button 1 reaches the known win. The supplied loss rules out zero changes, so one is optimal. The client with history proved this without a new replay. The client that forgot earlier observations took three. Both started each question with the same loss and could play up to 16 more rounds.
 
 The [browser examples](integration.md) were selected after the outcome tables were available. A separate policy comparison below uses all the paths.
 
-| Rule | Incoming loss | Fresh extra starts | With history | What the earlier evidence did |
+| Rule | Incoming loss | Extra replays starting fresh | Extra replays with history | What the earlier evidence did |
 |---|---|---:|---:|---|
 | Neighbors | 11211 | 12 | 12 | First question. Discovered 14211. |
 | Neighbors | 12212 | 16, open | 13 | Reused an earlier win and exclusions. Two edits are necessary. |
@@ -25,7 +25,9 @@ The [plan](plan.md) fixed the order rule, endpoints, comparison, budgets and exc
 
 The primary analysis excludes incoming losses previously tried as a probe by **either** arm in this block. The evaluator alone tracks this subset. The two priorities explore different paths, so they have different subsets. Costs still count earlier work, including attempts that never established a proof.
 
-| Priority | Incoming group | Losses | Fresh proofs | With history | Net pp |
+The two proof columns count losses for which the method verified the best possible repair under the stated priority. The last column gives the difference in success rates in percentage points.
+
+| Priority | Incoming group | Losses | Proofs starting fresh | Proofs with history | Gain in percentage points |
 |---|---|---:|---:|---:|---:|
 | Fewest edits | New to both | 2,103 | 1,075 | 1,405 | +15.69 |
 | Latest possible change | New to both | 2,112 | 1,033 | 1,223 | +9.00 |
@@ -51,7 +53,7 @@ Retaining a history also costs CPU. Each new loss rebuilds its own rankings. The
 
 ### Changed versions can reverse findings
 
-We deliberately compared identical button labels across incompatible scenarios without using the results as inputs. Of 30 wins in Spoon, **29 lose** under Neighbors. On the 965 paths losing in both, the latest change differs on 828 and the minimum edit count on 518. Between +5 and +6 in Sky Post the goal changes on 220 of 486 paths. Of 198 wins on +5, 91 fail on +6. Rule identity, reset and goal are part of each conclusion. Slots can correspond to different actions across versions.
+We deliberately compared identical button labels across incompatible scenarios without using the results as inputs. Of 30 wins in Spoon, **29 lose** under Neighbors. On the 965 paths losing in both, the latest change differs on 828 and the minimum edit count on 518. Switching between the +5 and +6 openings in *Sky Post* changes whether the player reaches the goal on 220 of 486 paths. Of 198 wins on +5, 91 fail on +6. Rule identity, reset and goal are part of each conclusion. Slots can correspond to different actions across versions.
 
 ## Use the optional MCP profile
 

@@ -1,16 +1,19 @@
-# What the label check leaves out
+# What happens when reviewers disagree about a topic label?
 
 A Steam review can support an English statement while two annotation passes
 disagree about the topic. The field pipeline withholds the entire record at that
 point. This study separates the quality of the statement from the quality of the
 labels. It makes no changes to retrieval, admission or the published edition.
 
-**Both blinded assistant readers judged 42 of 60 withheld statements and 44 of
-60 published controls supported and useful.** The first reader's registered
-result and the second reader's check are reported separately below. This is a
-reason to review the statement and the disputed label separately. Fourteen of
-the withheld statements missed the endpoint for both readers, so simply
-restoring the whole pool would carry clear risks.
+Two AI readers each saw 120 statements with the original passages. They could
+see neither the topic labels nor which statements had been published.
+
+**42 of 60 withheld statements and 44 of 60 published statements passed both
+readers’ checks.** To count, [both readers](agreement.json) had to find the
+statement useful for design and supported by the passage. Their [individual scores](#how-often-did-the-statement-stand-on-its-own)
+differ. Both readers rejected 14 of the withheld statements on at least one
+criterion. This supports reviewing disputed labels separately before deciding
+whether to restore a statement.
 
 ## How many records reach this point?
 
@@ -42,14 +45,12 @@ A single source can occur under more than one title.
 
 ## What could this change for a game?
 
-The [coverage ceilings](depth.tsv) count distinct potential extra Steam review
-documents within each app. In the edition with both historical updates, a
-perfect recovery would have the following limits. Each row counts games.
+The [coverage table](depth.tsv) counts distinct Steam review documents per game in the v0.4 edition with both historical updates. Each row below counts games. The last two columns give upper bounds if every candidate in the indicated group passed review.
 
-| Games by present review count | Current games | Any unresolved candidate | Topic disagreement alone |
+| Reviews already represented | Games in v0.4 after two updates | Could gain a review from any unresolved case | Could gain one from a topic dispute |
 | --- | ---: | ---: | ---: |
-| Zero, potentially gaining a first review | 3,218 | 1,454 | 1,243 |
-| One, potentially gaining a second review | 1,992 | 1,211 | 1,063 |
+| No reviews | 3,218 | 1,454 | 1,243 |
+| One review | 1,992 | 1,211 | 1,063 |
 
 In the light sample 1,314 games could gain a first review and 1,075 could gain
 a second. Even accepting every eligible candidate could bring at most 160

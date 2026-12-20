@@ -1,14 +1,19 @@
-# FunAtlas effect review
+# Did the v0.5 review notes help agents find player experiences?
 
-16 December 2026 · Retrospective offline evaluation · **Collection remains paused**
+16 December 2026 · Retrospective offline evaluation
 
-The released update has no demonstrated advantage on these maker requests.
-Adding 2,517 published reviews changed the number of questions with a
-direct account in the first ten results from 4 to 3. In a list of up to
-24 the count went from 5 to 4. A masked maker selected a direct account on
-4 and 3 requests respectively. Each comparison used the same 30 requests.
-H07 accounts for the one paired loss. The sample is too small to establish
-a general decline.
+We ran the same 30 requests against two editions. The v0.5 update added
+2,517 notes drawn from Steam reviews. The table counts questions for which
+two AI readers agreed that the same player account directly addressed the request.
+
+| Where did the account appear? | v0.4 with both updates | v0.5 |
+| --- | ---: | ---: |
+| First ten search results | 4 of 30 | 3 of 30 |
+| Checked list of up to 24 results | 5 of 30 | 4 of 30 |
+| Sources selected by an agent that could not see the edition label | 4 of 30 | 3 of 30 |
+
+Question `H07` accounted for the loss. This sample showed no gain and was too
+small to establish a general decline.
 
 This work used the existing catalogue, approved paraphrases, historical
 model outputs and previously recorded stage counts. Isolated AI readers
@@ -19,7 +24,7 @@ The experimental modules live outside the serving path.
 
 ## Read the evidence bundle
 
-Open `FunAtlas-Effect-Review.html` in a browser with JavaScript enabled
+The following instructions refer to the full study archive. The source checkout contains the analysis programs and report template. To inspect the completed report, open `FunAtlas-Effect-Review.html` in a browser with JavaScript enabled
 or read `FunAtlas-Effect-Review.pdf`. The page is self-contained. It
 sends nothing and has no server dependency. It includes all 30 requests,
 the exact candidate lists, selected paraphrases, individual ratings, original
@@ -37,9 +42,11 @@ a population fraction or a better game.
 Run the following in the extracted archive. The two verifiers use only the
 Python standard library. The review used Python 3.13.5.
 
-    python -I -B verify.py
-    (cd method-audit && python -I -B verify.py)
-    sha256sum -c SHA256SUMS
+```sh
+python -I -B verify.py
+(cd method-audit && python -I -B verify.py)
+sha256sum -c SHA256SUMS
+```
 
 The first command verifies stored digests, masked votes, exact statement
 identity, release comparisons, maker assignments, previously confirmed
@@ -85,10 +92,12 @@ Use a non-root account. Set `BUNDLE` to the absolute directory containing
 the extracted `verify.py`. Use a Python environment containing the dependencies
 of this checkout. No network access or remote database is required.
 
-    unset FUNATLAS_PROJECT FUNATLAS_UPDATE FUNATLAS_DB FUNATLAS_SCHEMA
-    unset DEEPSEEK_API_KEY GOOGLE_APPLICATION_CREDENTIALS
-    export PYTHONPATH="$PWD:$PWD/src:$BUNDLE/source"
-    python -B -m research.maker_workflows.effects.public_replay "$BUNDLE/inputs"
+```sh
+unset FUNATLAS_PROJECT FUNATLAS_UPDATE FUNATLAS_DB FUNATLAS_SCHEMA
+unset DEEPSEEK_API_KEY GOOGLE_APPLICATION_CREDENTIALS
+export PYTHONPATH="$PWD:$PWD/src:$BUNDLE/source"
+python -B -m research.maker_workflows.effects.public_replay "$BUNDLE/inputs"
+```
 
 The replay opens a disposable local Unix socket and verifies that TCP
 listening is off. It uses the recorded typed query plans and English
@@ -144,9 +153,9 @@ verification paths.
   The lists were unchanged. Method files and ballot hashes are checked
   before scoring.
 
-## Decision
+## Decision on 16 December 2026
 
-Keep bulk work paused. The next evidence needed is a comparison on
+We kept bulk collection paused. We recommended a comparison on
 independently authored requests unused for discovery, with the same
 writer, instructions, cost accounting and evidence budget in both arms.
 Track supported complete answers, unsupported claims, legal coverage and

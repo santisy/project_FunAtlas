@@ -1,18 +1,22 @@
 # From a rule to an account of playing it
 
-**140 reviewed connections across 62 titles.** Try the Casebook and Farm test in the offline reader, or run the [local profile](../lab/README.md) with `--linked`. Both sides of a connection carry their own date, source role, original byte range, digest and limitations. A player can disagree with a rule or have played another version. The descriptive link itself supplies no additional fact.
+**140 reviewed rule–player pairs across 62 games.** Each pair links a rule summary to one player account. A rule or an account can appear in several pairs. Try **Casebook** and **Farm test** in the [offline reader](../viewer/README.md), or run the [lab profile](../lab/README.md) with `--linked`. Both sides of a connection carry their own date, source role, original byte range, digest and limitations. A player can disagree with a rule or have played another version. The descriptive link itself supplies no additional fact.
 
 ## A worked example
 
 The [Rusty's Retirement rule](https://en.wikipedia.org/w/index.php?oldid=1378781535) covers issuing planting and clearing orders while workers manage the farm. The reader includes five reports about that interaction. One player in May 2024 found that leaving the game running after unlocking automatic sowing was enough to finish. Another in December 2025 enjoyed the shift to planning. A July 2024 account offered a testable condition, waiting for the whole field to empty. These three experiences could coexist. They supply no vote on which design will work for another game.
 
-The fictional Terrace Garden exercise uses them to pose a question. After delegating sowing, does choosing a plan still matter? At the sow event, compare fields with zero, one and four crops. Replacing the field immediately loses crops and leaves only one plan. Waiting for an empty field preserves the standing crop and leaves two plans on the declared examples. A [separate hypothetical comparison](../outcomes/README.md) checks whether the plans differ in cost or harvest under declared outcomes. A real project would still need to measure those outcomes. The [20-call record](../evidence/mcp-linked.json) includes four intentional refusals, a replacement, a disputed report, a rule withdrawal and an isolated second client. No person played this example.
+The fictional *Terrace Garden* exercise uses those reports to motivate a design question.
 
-Another connection concerns the [backpack selection rule](https://en.wikipedia.org/w/index.php?oldid=1381495372) in Backpack Battles. The rule mentions four classes. A player mentions six. Both refer to a choice of two starting backpacks per class. Only the latter choice carries over. The material here cannot establish the class count in any target build. Both linked Wikipedia summaries above are adaptations by FunAtlas of English Wikipedia contributors' gameplay descriptions, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the [notice](../../../docs/v04/wiki-notice.md).
+> “After I automate sowing, does the choice of planting plan still matter?”
+
+In this hypothetical test, compare fields with zero, one and four standing crops when the worker arrives. Replacing the field immediately loses crops and leaves only one plan. Waiting for an empty field preserves the standing crop and leaves two plans on the declared examples. A [separate hypothetical comparison](../outcomes/README.md) checks whether the plans differ in cost or harvest under declared outcomes. A real project would still need to measure those outcomes. The [20-call record](../evidence/mcp-linked.json) includes four intentional refusals, a replacement, a disputed report, a rule withdrawal and an isolated second client. No person played this example.
+
+Another connection concerns the [backpack selection rule](https://en.wikipedia.org/w/index.php?oldid=1381495372) in Backpack Battles. The rule summary mentions four classes. A player mentions six. Both describe choosing between two starting backpacks per class. That shared choice is the basis of the link. The material here cannot establish the class count in any target build. Both linked Wikipedia summaries above are adaptations by FunAtlas of English Wikipedia contributors' gameplay descriptions, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the [notice](../../../docs/v04/wiki-notice.md).
 
 ## Where the 140 came from
 
-The [plan](plan.md) and [admission criteria](admission.md) separate search, interpretation of summaries and the subsequent review of original passages. The starting edition has 184 titles with both roles. Three drop out after the research screen. In the remaining 181 games there are 413 rule summaries, 1,678 player statements and 4,091 possible same-title pairs. These are records, not headcounts.
+The [plan](plan.md) and [admission criteria](admission.md) separate search, interpretation of summaries and the subsequent review of original passages. The starting edition has 184 titles with both roles. Three drop out after the research screen. In the remaining 181 games there are 413 rule summaries, 1,678 player statements and 4,091 possible same-title pairs. One person or one document can contribute multiple statements.
 
 | Stage | Result | What was checked |
 |---|---:|---|
@@ -29,9 +33,9 @@ There are 66 connections in deckbuilding, 31 in puzzles, 12 each in management, 
 
 ## Retrieval check before reading the pairs
 
-The query is a whole known rule. Candidates are restricted to the same game. Of the 336 rules with at least two options, only 90 have a strict match in this reading. All 336 count in each row. The last column conditions on those 90, which a live searcher cannot identify in advance. The rule order was recorded before reading the labels.
+For each query the search received the full text of a known rule summary. Candidates are restricted to the same game. Of the 336 rules with at least two options, only 90 have a strict match in this reading. All 336 count in each row. The last column conditions on those 90, which a live searcher cannot identify in advance. The rule order was recorded before reading the labels.
 
-| Method | First / 336 | First three / 336 | First hit among 90 |
+| Method | Match at rank 1 / 336 | Match in first three / 336 | Rank 1 match rate among 90 rules with a known match |
 |---|---:|---:|---:|
 | Fixed random order | 14 | 48 | 15.6% |
 | BM25 | 53 | 75 | 58.9% |

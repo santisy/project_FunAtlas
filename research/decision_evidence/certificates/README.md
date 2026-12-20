@@ -1,12 +1,12 @@
 # What justifies this replay answer?
 
-An AI game maker should be able to inspect the observations that would change a recommendation. This module exports a short proof of a **specific historical claim** on a fixed, deterministic, player-controlled game. The [standalone verifier](verify.py) uses the Python standard library. It reads only the supplied file and optional expected scope, and does not import the planner or a library of game outcomes.
+An AI game maker should be able to inspect the observations that would change a recommendation. This module exports a short proof of a **specific historical claim**, such as the fewest button presses a player had to change to win. A proof applies to one deterministic build, starting state and set of declared controls. The [standalone verifier](verify.py) uses the Python standard library. It reads only the supplied file and optional expected scope, and does not import the planner or a library of game outcomes.
 
 [Try the examples](QUICKSTART.md) · [Study plan](plan.md) · [Browser challenge](switch.md) · [Recorded observations](../evidence/proof-switch.json) · [Per-question results](../evidence/proof-audit.json)
 
 ## An old fix can keep working after the advice expires
 
-The exercise uses the recorded five-move Midnight Noodle Club puzzle. In Neighbors, the selected ingredient and its right neighbor feed the cats, then exchange places. In Spoon, a selected card and the ingredient on the spoon trade places after the two servings. The target orders differ too. Every number below names a button position.
+The exercise uses the recorded five-move Midnight Noodle Club puzzle. In Neighbors, the selected ingredient and its right neighbor feed the cats, then exchange places. In Spoon, Miso gets the selected card’s ingredient and Nori gets the spoon’s ingredient. The two ingredients then exchange places. The target orders differ too. Each digit below identifies one of the four buttons. Read a sequence from left to right.
 
 | Sequence | Neighbors | Spoon |
 |---|---|---|
@@ -14,7 +14,7 @@ The exercise uses the recorded five-move Midnight Noodle Club puzzle. In Neighbo
 | 33124 | Win | Win |
 | 33412 | Loss | Win |
 
-Under Neighbors the first change must come by move three. All 16 endings starting with 334 fail. Independently, all 15 single-button alternatives to 33414 fail. The fix 33124 proves the two claims with different sets of additional observations. Under Spoon the two original checks still pass, but changing just the final button works. The old fix remains feasible. Its claims of optimality no longer hold.
+Under Neighbors the first change must come by move three. All 16 endings starting with 334 fail. Independently, all 15 single-button alternatives to 33414 fail. The winning route `33124` changes two presses, on moves three and four. Those observations show both that the first change can wait until move three and that two edits are necessary. Under Spoon, `33414` still loses and `33124` still wins. But `33412` now wins too. A single change on the final move beats the old repair on both criteria.
 
 The example was **selected after** comparing both rules in both directions. We then played all 26 relevant paths in each rule using ordinary keys on the pinned browser build. This produced 52 additional observations in network-disabled Chromium. The [driver](live.py) reads menus and headings. A [separate check](pivot.py) compared each observation to the earlier archive. These controls cannot estimate how often a real update would break a claim.
 
@@ -56,9 +56,9 @@ The independent verifier rejects an optimistic untried edge or a superior observ
 
 ## Audit of the primary order
 
-Use every answer that the retained policy proved in the primary [history study](../memory/README.md). Build the proof using only observations available when that question stopped. The two objectives share losses. The unit is an answer to a question, with no assertion of independent samples. Available records count the distinct endings visible at that point. Adding those counts across questions repeatedly counts earlier plays. This is a review cost. Actual discovery costs remain in the history study.
+Use every answer that the retained policy proved in the primary [history study](../memory/README.md). Build the proof using only observations available when that question stopped. The two objectives share losses. Each row below counts answers to one kind of question. The same losing run can appear in both rows. Available records count the distinct endings visible at that point. Adding those counts across questions repeatedly counts earlier plays. This is a review cost. Actual discovery costs remain in the history study.
 
-| Claim | Proved | Available records, median | Required, median / p90 / max | Just two enough | All records inspected separately | Required records |
+| Claim | Answers proved | Available records, median | Required, median / p90 / max | Answers needing only two records | Total available records | Total required records |
 |---|---:|---:|---:|---:|---:|---:|
 | Latest | 1,497 | 132 | 5 / 17 / 65 | 466 | 251,786 | 14,309 |
 | Fewest | 1,687 | 158 | 2 / 17 / 17 | 1,170 | 282,039 | 11,081 |

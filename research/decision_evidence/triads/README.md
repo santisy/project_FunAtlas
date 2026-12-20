@@ -1,6 +1,6 @@
 # Can an announcement explain a player's account?
 
-**No three-source case qualified.** Of the [140 links](../links/README.md) between rules and experiences, 71 in 23 titles have any visible developer update in the same title. These links involve 64 operation descriptions, 33 rule statements and 68 player statements. The 86 released update statements represent 58 documents. The other 39 games in the casebook have no eligible update. Publication dates do not establish which version anyone played.
+**No three-source case qualified.** We looked for a rule, a player’s experience and a developer update describing the same action. Of the [140 rule–player pairs](../links/README.md), 71 concerned games with at least one eligible update. Those 71 pairs span 23 games. These links involve 64 operation descriptions, 33 rule statements and 68 player statements. The 86 released update statements represent 58 documents. The other 39 games in the casebook have no eligible update. Publication dates do not establish which version anyone played.
 
 ## The near miss
 
@@ -16,7 +16,7 @@ An initial screen rejected the update passage. The [format check](format.md) let
 | Player account and update | 312 | 1 | 29 | 282 |
 | Existing link and update | 331 | 1 | 24 | 306 |
 
-Of the 331 potential triples, 36 shared at least one normalized content term. One received a same-action mark across all three readings. None cleared the source gate. The [plan](plan.md) requires all combinations, independent orderings and separate grades for shared words, neighboring operations and the specific action. Codex performed all three readings, and may have recognized previous examples. These are related observations. They cannot estimate the true number of relevant patches or how many were missed in the entire library.
+One update could be compared with several pairs. The 331 combinations in the last row are the candidate triples. Of these, 36 shared at least one normalized content term. Only the *Clicker Heroes* example matched on the action in all three readings. It failed the subsequent source check. The [plan](plan.md) requires all combinations, independent orderings and separate grades for shared words, neighboring operations and the specific action. Codex performed all three readings, and may have recognized previous examples. These are related observations. They cannot estimate the true number of relevant patches or how many were missed in the entire library.
 
 For example, the [reasons](reasons.tsv) preserve the other adjacent cases, including those with a related mechanic but a different decision. Keep the individual records available even when the combined interpretation fails. A negative result led to the [formatting audit](../formatting/README.md), which checks how much recoverable context the parser alone may hide.
 

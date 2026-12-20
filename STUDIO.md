@@ -1,6 +1,8 @@
 # FunAtlas Studio and earlier studies
 
-For the current reference tools, see [FunAtlas](README.md). This guide covers the PostgreSQL editions and prior results.
+This guide covers the earlier PostgreSQL editions, their MCP servers and the *Sky Post* demo. For the current reference library and *Honey Hop*, see the [FunAtlas home page](https://github.com/santisy/project_FunAtlas#readme).
+
+Studio v0.5 counts 20,114 records including store listings. The current agent can cite [19,329 notes](https://github.com/santisy/project_FunAtlas/blob/main/research/companion/quality.md) after excluding 717 store listings and 68 other records that did not clear all checks.
 
 <!-- v05-headline -->
 [![FunAtlas v0.5. From player reviews to design evidence. 7,300 games, 981,295 distinct Steam reviews, 485,324 passages selected for screening and 16,365 searchable review notes.](docs/v05/archive.png)](#whats-in-the-data)
@@ -16,7 +18,7 @@ The [v0.5 dataset](docs/v05/overview.md) contains **20,114 searchable records**.
 
 An agent can now [search for contrasting player reports, challenge a proposal and plan a test](docs/v05/engine-decision.md#what-an-agent-can-do). The optional MCP profile keeps project corrections separate from the published evidence.
 
-**804 requests across six game groups.** On 300 design tasks, two AI reviewers preferred the evidence-assisted edit over the unaided edit 87 times, preferred the reverse 39 times and left 174 unresolved. The more complex engine did not beat simpler two-pass search. Only 7 of its 300 open answers earned complete support. The default stays unchanged.
+**804 requests across six game groups.** On 300 design tasks, two AI reviewers preferred the evidence-assisted edit over the unaided edit 87 times, preferred the reverse 39 times and left 174 unresolved. The more complex engine did not beat simpler two-pass search. On a separate set of 300 questions about player experiences, reviewers gave the more complex engine full credit on 7. Studio kept its existing default.
 
 [Run the optional MCP profile](docs/v05/engine-decision.md#run-the-optional-investigation-server) · [Read the two-page report](docs/v05/engine-decision.pdf) · [Replay the results offline](eval/v05/engine-decision/)
 
@@ -87,7 +89,7 @@ Steam returned 597,497 reviews and 104,691 news items. The input column counts d
 
 [View the original v0.4 review flow](docs/v04/review-flow.svg).
 
-**The median game has one indexed Steam review note.** For 5,656 games we limited the first pass to six excerpts per title. Of these games, 4,328 already had at least ten reviews in the capture. The sampling cap alone put ten retained notes out of reach. Further checks screen for a specific interaction, source support and accurate labels.
+**Across all 7,300 games in v0.4 after both updates, the median was one Steam review note per game.** Among the 4,082 games with at least one note from a Steam review, the median was two. For 5,656 games we limited the first pass to six excerpts per title. Of these games, 4,328 already had at least ten reviews in the capture. The sampling cap alone put ten retained notes out of reach. Further checks screen for a specific interaction, source support and accurate labels.
 
 | Game | Distinct review texts | Sampled passages | Indexed review notes |
 | --- | ---: | ---: | ---: |
@@ -104,7 +106,7 @@ The catalog covers deckbuilding, puzzles, management, idle, arcade and tabletop 
 
 The frozen study edition contains **15,487 searchable records**. Its **13,316 player accounts** cover 4,099 games. The table counts retained, attributed observations. The first three numeric columns count games. A listed title can have only metadata.
 
-| Group | Listed games | With players | With 10+ player accounts | Steam reviews | Discussion posts | Changes | Wiki rules |
+| Group | Listed games | Games with player reports | Games with 10+ reports | Steam review notes | Discussion notes | Changes | Wiki rules |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Deckbuilder | 1,244 | 734 | 229 | 6,808 | 74 | 654 | 76 |
 | Puzzle | 1,244 | 844 | 6 | 1,656 | 17 | 72 | 222 |
@@ -133,7 +135,7 @@ We compared the original v0.4 collection with its two review updates over MCP. S
 | [From the added reviews](docs/v04/depth-answers.md), including 15 named games | 0 of 25 | 23 of 25 |
 | [Without seeing the library](research/maker_questions/README.md), asking for specific experiences without game titles | 1 of 20 | 1 of 20 |
 
-In the second exercise each edition also provided 12 supported partial answers. A maker asked whether unlimited undo encouraged experimentation. The writer cited unlimited movement. Going back to the saved reviews uncovered an account from *Qbik* that connected **unlimited undo** to trying other ideas. In a separate four-record experiment the writer picked that account in all three repeats. The [follow-up](research/maker_questions/README.md#following-a-missed-question-back-to-steam) preserves the original score and records which passages survived review.
+In the second exercise each edition also provided 12 supported partial answers. A maker asked whether unlimited undo encouraged experimentation. The writer cited a game that let the player make as many moves as they wanted. This left the cost of reversing a mistake unclear. Going back to the saved reviews uncovered an account from *Qbik* that connected **unlimited undo** to trying other ideas. In a separate four-record experiment the writer picked that account in all three repeats. The [follow-up](research/maker_questions/README.md#following-a-missed-question-back-to-steam) preserves the original score and records which passages survived review.
 
 The targeted [search check](docs/v04/depth-search.md) measures recovery of known material. The independent questions test narrow factual requests. Neither estimates general accuracy or how much players will enjoy a game. [Select the optional edition](docs/v04/updates.md#use-the-two-historical-updates) to try the two original updates.
 
@@ -151,7 +153,7 @@ Run `make studio-data` to export tables, schemas and audit records. From the ext
 
 ## Connect a local agent
 
-The CLI and design MCP server both default to v0.4. Run `uv run --offline --frozen funatlas stats --by-genre` to check the selected dataset. `--v03` selects the earlier CLI snapshot and `--pilot` selects v0.2. For new design questions use `consult_design` or `chat --live`. Only the historical pilot uses fixed research plans.
+The Studio CLI (`funatlas-studio`) and its MCP server (`funatlas-mcp`) both default to v0.4. Run `uv run --offline --frozen funatlas stats --by-genre` to check the selected dataset. `--v03` selects the earlier CLI snapshot and `--pilot` selects v0.2. For new design questions use `consult_design` or `chat --live`. Only the historical pilot uses fixed research plans.
 
 Use PostgreSQL 17 with pgvector in the `public` schema. The default is `postgresql:///funatlas` with peer authentication. Set `FUNATLAS_DB` to override it. The installer needs permission to create a schema.
 
@@ -188,7 +190,7 @@ For v0.5 player research, start with `find_examples` using `channel=players` and
 | Check resource limits | `compare_openings`, `trace_turn`, `analyze_refresh`, `bound_observation` | Explicit assumptions and local calculations |
 | Propose a change and challenge it | `consult_design` | [Hosted dialogue](docs/v04/engine.md), with an optional follow-up in the same session |
 | Remember a correction | `submit_feedback`, `feedback_status` | [Opt-in project memory](docs/v04/feedback.md) with operator review |
-| Play and investigate a build | `start_playtest`, `playtest_report`, `find_recovery` | [Separate server](docs/v04/playtest.md) for one authorized turn-based HTML export |
+| Play and investigate a build | `start_playtest`, `playtest_report`, `find_recovery` | [Separate server](docs/v04/playtest.md) for one approved HTML game that waits for button presses and can replay the same moves |
 
 The maker can ask for a competing explanation, challenge advice and reject a recommendation. Inspect the [source-selection study](docs/v04/source-check.md) and [correction study](docs/v04/followups.md) for examples where the assistant changed its mind or missed a constraint. A correction stays local to a project. A shared [evidence update](docs/v04/updates.md) requires a separate operator decision and can be rolled back.
 

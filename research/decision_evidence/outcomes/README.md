@@ -1,19 +1,23 @@
 # Do the remaining moves change what the player can achieve?
 
-The farm worker can preserve standing crops and leave two seed buttons available. A simple count passes even when pressing either button has exactly the same consequences. The next question for a maker is **what would become impossible if one move disappeared?** Specify the goal, which endings count, and the differences that matter. The lab returns totals and examples that can be replayed.
+A farm worker can preserve standing crops and leave two seed buttons available. Both buttons might produce exactly the same harvest. A designer could ask Decision Lab a more specific question.
+
+> “If I remove one seed option, which harvests would become impossible?”
+
+The designer supplies the possible endings and the outcomes that matter. The lab compares them and returns examples the designer can replay.
 
 ## A change of objective can reverse a conclusion
 
-Imagine radishes give four baskets in two days. The order requires four. These numbers are hypothetical. The source accounts that prompted the [farm test](../links/README.md) do not establish them.
+In this hypothetical example the order requires four baskets. Radishes produce four in two days. Each row gives a different possible harvest for squash. The source accounts that prompted the [farm test](../links/README.md) do not establish them.
 
-| Second plan | Value extra produce and shorter time | Stop valuing produce at four | Produce alone | Time alone |
+| Squash harvest | Maximize produce and minimize time | Cap produce at four and minimize time | Maximize produce only | Minimize time only |
 |---|---|---|---|---|
 | Four in two days | Same | Same | Same | Same |
 | Four in three days | Radish | Radish | Same | Radish |
 | Six in three days | Trade-off | Radish | Squash | Radish |
 | Unmeasured | Withhold | Withhold | Withhold | Withhold |
 
-A crop name here means only that plan can still reach the best measured result. If extra baskets disappear when the order is filled, counting the surplus would create a spurious trade-off. If players collect spare produce for the next order, this is a mechanism worth testing. **A maker has to supply that distinction.** See the [fixture](garden.py) and [two-client transcript](../evidence/mcp-outcomes.json).
+A crop name identifies the only plan with the best measured result. **Same** means the plans tie on the stated objectives. **Trade-off** means that one plan is faster and the other yields more. **Withhold** means the measurements are missing. If extra baskets disappear when the order is filled, counting the surplus would create a spurious trade-off. If players collect spare produce for the next order, this is a mechanism worth testing. **A maker has to supply that distinction.** See the [fixture](garden.py) and [two-client transcript](../evidence/mcp-outcomes.json).
 
 ## Ask the local server
 
@@ -37,7 +41,7 @@ Use the [MCP profile](../lab/README.md) with `--linked --outcomes` or `--linked 
 
 The focus can be any observed action path. The caller explicitly chooses `goal` to keep only endings satisfying the goal or `all` to include misses. Goal counts and paths remain available for both. One or two distinct integer measurements are allowed, each with a unit and a direction. Improvement beyond a target counts as a tie. For a smaller-is-better measure the target acts as a floor. Omit the target to count every improvement. Raw values stay in the witness.
 
-An efficient vector has no reachable rival at least as good on every coordinate and better on at least one. We retain all ties and their owning actions. The [implementation](compare.py) sorts signed, capped values and sweeps a running best second coordinate for two objectives, taking O(k log k) for k unique outcome vectors. One objective requires a single best value. `lost_if_removed` counts efficient vectors supplied only by that move. The test removes **one move at a time**. A zero count can reflect several moves offering the same vector. Removing all such moves together could change the result.
+An outcome is *efficient* if no other reachable outcome is at least as good on every objective and better on one. The *frontier* is the set of these efficient outcomes. Each row of measured values forms an outcome vector. We retain all ties and their owning actions. The [implementation](compare.py) sorts signed, capped values and sweeps a running best second coordinate for two objectives, taking O(k log k) for k unique outcome vectors. One objective requires a single best value. `lost_if_removed` counts efficient vectors supplied only by that move. The test removes **one move at a time**. A zero count can reflect several moves offering the same vector. Removing all such moves together could change the result.
 
 * `no_eligible` and `one_eligible` describe how many moves have an eligible ending. A terminal or single-action menu has a separate status.
 * `same_outcomes` means all qualifying moves have equal sets of measured vectors. `same_frontier` means they have different sets but each can reach every efficient vector. Path length, order, presentation and failure possibilities can still differ.
@@ -48,7 +52,7 @@ These are statements about the supplied terminal measurements. They cannot certi
 
 ## What survived the comparison
 
-The [plan](plan.md) was written after seeing the flight tables and earlier progress and clarification results but before counting these trade-offs. The [eight Sky Post tables](../questions/README.md) share a game, histories and related builds. Two original tables at weather 733 also match independent browser observations. The remaining six have chart data only. These are descriptive counts of 1,976 histories across 5,856 immediate options. Each history counts once.
+The [plan](plan.md) was written after seeing the flight tables and earlier progress and clarification results but before counting these trade-offs. The [eight Sky Post tables](../questions/README.md) share a game, histories and related builds. Two original tables at weather 733 also match independent browser observations. The remaining six have chart data only. The eight tables contain 1,976 decision histories with 5,856 immediate options in total. Each row below classifies the same 1,976 histories using different goals. **No move** means that no move leads to a qualifying ending, even if the controls still work.
 
 | Test on eligible endings | No move | One move | Same outcomes | Same frontier | Partial cover | Split |
 |---|---:|---:|---:|---:|---:|---:|
@@ -76,7 +80,7 @@ Counting every ending yields 1,361 splits. That includes 357 already unwinnable 
 | All earlier inputs | 61 | 116 | 226 | 277 | 143 | 203 | 450 | 312 |
 | Final input | 508 | 434 | 190 | 164 | 0 | 245 | 911 | 773 |
 
-¹ Among 857 decisions with multiple live moves, 143 have both a move that always delivers and a live move that can still fail. The other 714 have the same possible goal outcomes across all live moves. They can still have different counts. All 143 differences occur before the final input.
+¹ A *live* move has at least one continuation that delivers the parcel. Among 857 decisions with multiple live moves, 143 have both a move that always delivers and a live move that can still fail. The other 714 have the same possible goal outcomes across all live moves. They can still have different counts. All 143 differences occur before the final input.
 
 **A null result.** Under the planned distance-plus-fuel comparison, zero of the 11 decisions with identical delivered outcome sets had different failure exposure. A post hoc illustration using distance alone finds three such histories. In the +5 browser table after `1211`, Sun Sail and Balloon can each deliver at 23 km or 24 km. Sun Sail can also miss at 20 km via `121111`. Balloon always delivers. Fuel Stop always misses. Dropping failure evidence would make the first two look interchangeable. This example is separate from the planned pair of objectives.
 

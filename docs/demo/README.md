@@ -1,20 +1,20 @@
 # Try FunAtlas without installing it
 
-Start with [eight design prompts](decisions.md) you can paste into your coding agent. Each includes player feedback and a test you can try in your game.
+Start with [eight example questions](decisions.md). You can paste each suggested prompt into your coding agent. The prompts include paraphrased player feedback. Live searches require a [local installation](../../README.md#connect-a-local-agent).
 
-To try a demo, download a ZIP, extract it and open the HTML file in a current browser. Each page works offline. The first two files include English text and controls. The game includes its own typeface, artwork and font notice. All three pages work without an API key or a model.
+For an offline demo, download one ZIP, extract it and open its HTML file in a browser. Each page uses saved data. Playing the game or reading a report requires no agent or API key.
 
 | Download | What to try |
 | --- | --- |
-| [Honey Hop](FunAtlas-Honey-Hop.zip?raw=1) | Practice one visit. Finish one round of each version. Vote to see the makers’ two conversations. Votes in this file stay on your device. |
-| [Experiments](FunAtlas-Experiments.zip?raw=1) | Inspect 480 assignments in four studies. In **Player accounts**, search for `puzzle-13`. Compare the model alone and the run with the matching document removed. In **Design advice**, look at both judging orders. |
-| [Playtest report](FunAtlas-Playtest.zip?raw=1) | **Spoilers.** Compare one losing route with a winning alternative. This archive also contains the structured [browser report](playtest.json). |
+| [Honey Hop](FunAtlas-Honey-Hop.zip?raw=1) | Collect the exact amount of honey in three visits. Play each version once, then vote to see which agent used FunAtlas and what it asked. Votes in this file stay on your device. |
+| [Experiments](FunAtlas-Experiments.zip?raw=1) | Browse 480 assignments across four tasks. Under **Player accounts**, search for `puzzle-13`. Compare the model’s answer to the question alone with its answer after seeing a summary of the review. Under **Design advice**, see whether the judges changed their votes when the answers switched places. |
+| [Playtest report](FunAtlas-Playtest.zip?raw=1) | **Spoilers.** This saved *Honey Hop* report shows a loss and a win that differ only on the third move. This archive also contains the structured [browser report](playtest.json). |
 
-For server-side voting on a private machine, use [the loopback server](../../scripts/companion/demo/README.md). To playtest a different build, use the [browser adapter](../../scripts/companion/README.md#playtest-a-build). A mechanical replay checks controls and consequences. The player supplies the opinion.
+To save votes on the host, run the [local game server](../../scripts/companion/demo/README.md). For automatic tests of your own browser game, use the [browser adapter](../../scripts/companion/README.md#playtest-a-build). The game must wait for each move and replay the same way from the same seed. The report checks what the buttons do. Players tell you how the game feels.
 
 ## Read the data graphic
 
-The first column counts the original material in scope for the 15 December collection. A source may contribute no notes, one note or several notes. The bars compare the number of usable notes across sources. They do not measure the percentage of records kept.
+In the [data graphic](sources.svg), **Documents in scope** counts inputs to the 15 December 2026 edition. **Reference notes** counts the resulting searchable records. A source may contribute no notes, one note or several notes. The bars compare the number of usable notes across sources. They do not measure the percentage of records kept.
 
 | Source | Documents in scope | Reference notes |
 | --- | ---: | ---: |
@@ -27,7 +27,7 @@ The first column counts the original material in scope for the 15 December colle
 
 ## Verify local copies
 
-The first command rebuilds every page in memory, opens the downloaded archives and verifies all file names and contents. The second checks both widths of the chart against the source counts and release edition. These commands make no model requests.
+From the repository root, the first command rebuilds every page in memory and checks the names and contents of the three ZIPs in `docs/demo/`. The second checks both widths of the chart against the source counts and release edition. These commands make no model requests.
 
 ```sh
 uv run --frozen python -m scripts.publication.downloads

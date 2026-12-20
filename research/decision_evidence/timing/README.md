@@ -1,6 +1,6 @@
 # When could a maker still have helped?
 
-A last-move hint cannot rescue a run that lost every winning continuation two moves ago. The tool finds the **last decision where a different input could still lead to a win**, checks the progress cue and tests a proposed breakdown of the goal. It works with named controls and observed states. It has no game-specific definition of what counts as a good choice.
+A hint on the last move comes too late if the player lost their last chance to win two moves earlier. The tool finds the **last decision where a different input could still lead to a win**, checks the progress cue and tests a proposed breakdown of the goal. It works with named controls and observed states. It has no game-specific definition of what counts as a good choice.
 
 ## Try an observed run
 
@@ -17,7 +17,7 @@ The [client](walkthrough.py) starts a clean local MCP process, pins the question
 
 ## A false lead on move three
 
-In Midnight Noodle Club, Miso takes the chosen ingredient and Nori gets the ingredient immediately to its right, wrapping from card 4 to 1. The two cards then trade places. After `2–2`, Miso still needs two Eggs and Chili. Nori needs Fish cake and Chili. Their combined credit is three.
+In the **Neighbors** version of *Midnight Noodle Club*, Miso takes the chosen ingredient and Nori gets the ingredient immediately to its right, wrapping from card 4 to card 1. Those ingredients swap positions for the next move. For example, if card 2 holds Egg and card 3 holds Chili, picking card 2 leaves Chili on card 2 and Egg on card 3. After `2–2`, Miso still needs two Eggs and Chili. Nori needs Fish cake and Chili. The two cats have received three requested items in total. The table counts one point of credit per requested item served.
 
 | Third button | For Miso | For Nori | Credit after move | Wins out of 16 endings |
 |---|---|---|---:|---:|
@@ -30,11 +30,15 @@ On `2–2–1`, `2–2–1–2–4` can finish Miso's order and `2–2–1–1�
 
 In the spoon variant, button 2 initially serves Egg to Miso and the spoon's Broth to Nori. Egg goes onto the spoon. Broth takes Egg's place on card 2. Now pressing any button gives one match, yet pressing 2 again makes Nori impossible to finish, across all 64 endings. The last chance for the same `2–2–1–1–1` has moved to **move two**.
 
-**A potential maker test.** Ask which cat can get Chili next and where it moves. Compare the same position with and without a preview. The observations establish where such a test could be informative. No human predictions, confusion, preferences or causal effects were measured.
+**Proposed question for a player before the next move**
+
+> “If you pick this card, which cat gets the Chili? Where will the Chili be on the next turn?”
+
+Compare predictions from the same position with and without a preview. The replay identifies a position worth testing. We did not collect predictions or preferences from people.
 
 ## Counts and timing
 
-The [protocol](plan.md) predates the new census. Both puzzles and some earlier observations were already known. Sky Post uses the previous browser captures with weather 733. Each row is a fixed finite scenario. Count once per terminal sequence. Each loss belongs to the first input leaving zero wins. The last column counts losses repairable at that input while keeping every later button number.
+The [protocol](plan.md) predates the new census. Both puzzles and some earlier observations were already known. Sky Post uses the previous browser captures with weather 733. Each row is a fixed finite scenario. Count once per terminal sequence. Each loss belongs to the first input leaving zero wins. For example, **Move 2** counts complete losing sequences for which the second press first made victory impossible. The last column counts losses repairable at the last possible moment while keeping every later button number.
 
 | Scenario | Wins | Losses | Move 1 | 2 | 3 | 4 | 5 | 6 | Single change |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -57,7 +61,7 @@ There is no assumption that players choose uniformly. These counts cannot establ
 
 ## How far ahead does the score look?
 
-Use delivered items or total distance. A live move has at least one winning continuation. A closed move has none. Among positions with both kinds, a leading score can favor only closed moves or tie a live and a closed move. The next table counts positions once per history. The values within a cell correspond in order to horizons 1 through the final possible input. For horizon h the score is the best attainable value **after h inputs**, including the current move, stopping at any earlier terminal. No conclusion relies on every player finding that best continuation.
+The score counts requested items served in *Midnight Noodle Club* and distance traveled in *Sky Post*. A live move has at least one winning continuation. A closed move has none. Among positions with both kinds, a leading score can favor only closed moves or tie a live and a closed move. The next table counts positions once per history. The values within a cell correspond in order to horizons 1 through the final possible input. For horizon h the score is the best attainable value **after h inputs**, including the current move, stopping at any earlier terminal. No conclusion relies on every player finding that best continuation.
 
 | Scenario | Mixed menus | Only closed leaders | Mixed leading tie | Any tie across live and closed | Wins / losses if always maximizing, all ties |
 |---|---:|---|---|---|---|

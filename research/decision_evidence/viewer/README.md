@@ -1,13 +1,15 @@
 # Inspect the Decision Lab
 
-Open `FunAtlas-Decision-Lab.html` in a modern desktop browser with JavaScript enabled. It is a self-contained file. No server, login or model is required. For a static view open the thirteen-page `FunAtlas-Decision-Lab.pdf`. Some file preview services suppress scripts. Saving the HTML and opening it in a browser avoids that restriction.
+If your download includes `FunAtlas-Decision-Lab.html`, open it in a desktop browser with JavaScript enabled. From a source checkout, [build the reader](#build-and-verify) first and open `dist/FunAtlas-Decision-Lab.html`. It is a self-contained file. No server, login or model is required. For a static view open the thirteen-page `FunAtlas-Decision-Lab.pdf`. Some file preview services suppress scripts. Saving the HTML and opening it in a browser avoids that restriction.
 
 ## Short visits
 
-In **Findings**, change which references to keep under **Would a stricter filter help?** The first five choices can be applied using only the record, game and source role. The last four require later review judgments and are labeled as hindsight. See the [fixed-answer replay](../selection/README.md) for the full table.
+The controls explore archived results. Changing a setting updates the displayed comparison without asking a new model question, launching a game or editing the shared library.
+
+In **Findings**, change which references to keep under **Would a stricter filter help?** The first five choices can be applied using only the record, game and source role. The last four use judgments made after the answers were written. The reader labels them as hindsight. See the [fixed-answer replay](../selection/README.md) for the full table.
 
 * In **Findings**, choose **Check the same advice after a rule change**. First read the loss and the old fix. Then select **Try ending with button 2**. Inspect the losing and winning records under both rules and switch the objective. See the [standalone verifier](../certificates/README.md).
-* In **Loss report**, try changing move 3 from button 1 to button 4. The same later buttons still fail. Choose button 4 on move 4. Switch to the spoon rule and inspect the same inputs. This is a replay of observations in two fixed puzzles. [Timing and goals](../timing/README.md) explains the diagnosis.
+* In **Loss report**, start with the Neighbors sequence `22111`. Change the third press to button 4. The resulting sequence `22411` still loses. Change the fourth press to button 4 as well. The sequence `22441` wins. Switch to the spoon rule and inspect the same inputs. This is a replay of observations in two fixed puzzles. [Timing and goals](../timing/README.md) explains the diagnosis.
 * On **Findings**, choose **Follow the next replay**. Move the slider to the final reply, change the starting loss and switch priorities. Compare any witnessed win with the latest possible change or fewest edits. See [budgeted replay](../probes/README.md).
 * Choose **See what a later run can reuse** under **Findings**. Select the second Spoon question, compare the two final replies, then inspect the third. Show the withdrawal and compare the entire stream with inputs new to both methods. See [evidence reuse](../memory/README.md).
 * On **Findings**, choose a flight. The displayed distance is the immediate gain. In **Replay**, inspect how far each continuation can still go. Switch to **Try a follow-up question** to see why two identical menus can require different decisions.

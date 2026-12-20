@@ -1,6 +1,6 @@
 # Reproducing the FunAtlas engine decision
 
-The [decision and limitations](../../../docs/v05/engine-selection.md) describe the current v0.5 research build. The [client guide](../../../docs/v05/snapshot.md#connect-a-maker-over-mcp) shows actual MCP arguments. [results.json](results.json) contains the machine-readable comparisons. The dataset, observation cutoff and prior approvals are unchanged.
+This guide covers the [v0.5 research build](../../../docs/v05/engine-selection.md). See the [v0.5 client guide](../../../docs/v05/snapshot.md#connect-a-maker-over-mcp) for MCP arguments and [results.json](results.json) for the comparisons. The steps below require the archived study files as well as the source code.
 
 ## Start with one failure
 
@@ -15,7 +15,9 @@ Open `FunAtlas-Engine-Review.html` from the evidence archive in a local browser.
 | Did verification help? | Round 2, T06 | Compare the menu and in-level evidence with the verifier's caveat. Try the two development checks on the same ID to see reader variation. |
 | Did a revision follow the new rule? | Round 2, revised design, E02 | Expand each earlier answer. The follow-up locks the text. Check whether the two predictions concern the same choice and still differ. |
 
-The HTML shows 530 question occurrences and 1,354 answer slots. Within each panel identical displayed answers to the same question were graded once, leaving 1,291 distinct responses across panels. The two record studies separately contain 48 and 42 questions. The 42 reuse earlier prompts. No total here represents a number of unique human players.
+The HTML counts a question each time it appears in a panel. Across the panels there are 530 such appearances and 1,354 answer slots. Reviewers graded identical answers to the same question once per panel, leaving 1,291 responses to grade.
+
+**How many questions did we check against individual records?** One study used 48 questions. The [other study](../../../docs/v05/engine-selection.md#where-did-the-evidence-go) reused 42 earlier questions. Pairing these 42 questions with the games and statements returned by several searches produced **1,154 combinations to grade**. The readers agreed on 1,092 combinations and identified direct evidence for 12 of the 42 questions. For the other 30, they found no direct match in the candidates they checked. Those searches covered only part of the library.
 
 ## Verify the exported evidence without installing the project
 
@@ -25,7 +27,7 @@ Unzip the evidence archive and work from its `FunAtlas-engine` directory. Keep t
 python3 -I -B research/maker_workflows/engine/standalone.py
 ```
 
-Python 3.13 was used. The command uses the standard library and reads the local files. It validates the file list and checksums, recreates the masked layouts, recomputes paired votes and the decision rules, and checks the model receipt digests, token counts and peak tariff. It expects 18 panels and 1,709 receipts. `held` is an evaluation outcome. Corrupt or inconsistent input raises an error. To audit just the answer ballots use `python3 -I -B research/maker_workflows/engine/grades.py`. For a separate file integrity check on GNU systems use `sha256sum --check --quiet SHA256SUMS`.
+Python 3.13 was used. The command uses the standard library and reads the local files. It validates the file list and checksums, recreates the masked layouts, recomputes paired votes and the decision rules, and checks the model receipt digests, token counts and peak tariff. It expects 18 panels and 1,709 receipts. A result of `held` means the proposed change did not meet the study’s adoption criteria. Corrupt or inconsistent input raises an error. To audit just the answer ballots use `python3 -I -B research/maker_workflows/engine/grades.py`. For a separate file integrity check on GNU systems use `sha256sum --check --quiet SHA256SUMS`.
 
 The archive checksum is distributed separately. A manifest can reveal accidental changes. Its presence alone cannot authenticate who created an archive. Read code from a trusted copy before executing it.
 
