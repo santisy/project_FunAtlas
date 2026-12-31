@@ -1,0 +1,145 @@
+task,topic,run,option,shown_first_in_vote_1,vote_1,vote_2,result
+A1,Village and dungeon,1,full reviews,baseline,tie,tie,tie
+A1,Village and dungeon,1,notes,option,option,baseline,split
+A1,Village and dungeon,1,titles,option,baseline,tie,split
+A1,Village and dungeon,2,full reviews,baseline,option,option,option
+A1,Village and dungeon,2,notes,baseline,option,option,option
+A1,Village and dungeon,2,titles,baseline,option,option,option
+A2,Two-player film game,1,full reviews,baseline,baseline,baseline,baseline
+A2,Two-player film game,1,notes,baseline,baseline,baseline,baseline
+A2,Two-player film game,1,titles,baseline,baseline,baseline,baseline
+A2,Two-player film game,2,full reviews,option,tie,option,split
+A2,Two-player film game,2,notes,option,tie,option,split
+A2,Two-player film game,2,titles,option,option,option,option
+A3,Online discussion,1,full reviews,option,baseline,baseline,baseline
+A3,Online discussion,1,notes,option,baseline,baseline,baseline
+A3,Online discussion,1,titles,option,baseline,tie,split
+A3,Online discussion,2,full reviews,option,baseline,option,split
+A3,Online discussion,2,notes,baseline,option,baseline,split
+A3,Online discussion,2,titles,baseline,option,baseline,split
+A4,Short bedtime sessions,1,full reviews,baseline,tie,baseline,split
+A4,Short bedtime sessions,1,notes,baseline,option,tie,split
+A4,Short bedtime sessions,1,titles,option,tie,tie,tie
+A4,Short bedtime sessions,2,full reviews,option,option,option,option
+A4,Short bedtime sessions,2,notes,baseline,option,tie,split
+A4,Short bedtime sessions,2,titles,option,tie,tie,tie
+A5,Teaching a first game,1,full reviews,baseline,baseline,option,split
+A5,Teaching a first game,1,notes,option,baseline,option,split
+A5,Teaching a first game,1,titles,baseline,option,option,option
+A5,Teaching a first game,2,full reviews,baseline,option,option,option
+A5,Teaching a first game,2,notes,baseline,baseline,baseline,baseline
+A5,Teaching a first game,2,titles,baseline,option,option,option
+A6,Card game for new players,1,full reviews,option,baseline,baseline,baseline
+A6,Card game for new players,1,notes,option,baseline,baseline,baseline
+A6,Card game for new players,1,titles,baseline,option,option,option
+A6,Card game for new players,2,full reviews,baseline,baseline,baseline,baseline
+A6,Card game for new players,2,notes,option,baseline,option,split
+A6,Card game for new players,2,titles,baseline,baseline,baseline,baseline
+B1,Connecting actions,1,full reviews,option,baseline,baseline,baseline
+B1,Connecting actions,1,notes,option,option,option,option
+B1,Connecting actions,1,titles,baseline,option,baseline,split
+B1,Connecting actions,2,full reviews,option,baseline,baseline,baseline
+B1,Connecting actions,2,notes,baseline,option,tie,split
+B1,Connecting actions,2,titles,baseline,baseline,baseline,baseline
+B2,Skipping a puzzle,1,full reviews,baseline,option,option,option
+B2,Skipping a puzzle,1,notes,option,option,option,option
+B2,Skipping a puzzle,1,titles,option,tie,baseline,split
+B2,Skipping a puzzle,2,full reviews,baseline,option,baseline,split
+B2,Skipping a puzzle,2,notes,option,option,option,option
+B2,Skipping a puzzle,2,titles,option,option,option,option
+B3,Survival shooter,1,full reviews,baseline,option,option,option
+B3,Survival shooter,1,notes,baseline,baseline,baseline,baseline
+B3,Survival shooter,1,titles,option,baseline,option,split
+B3,Survival shooter,2,full reviews,option,option,option,option
+B3,Survival shooter,2,notes,option,option,option,option
+B3,Survival shooter,2,titles,baseline,option,option,option
+B4,Scenic delivery route,1,full reviews,baseline,tie,baseline,split
+B4,Scenic delivery route,1,notes,baseline,option,baseline,split
+B4,Scenic delivery route,1,titles,baseline,option,baseline,split
+B4,Scenic delivery route,2,full reviews,baseline,option,baseline,split
+B4,Scenic delivery route,2,notes,baseline,option,baseline,split
+B4,Scenic delivery route,2,titles,option,baseline,option,split
+B5,Construction business,1,full reviews,baseline,tie,baseline,split
+B5,Construction business,1,notes,baseline,option,tie,split
+B5,Construction business,1,titles,option,baseline,option,split
+B5,Construction business,2,full reviews,option,baseline,tie,split
+B5,Construction business,2,notes,baseline,option,tie,split
+B5,Construction business,2,titles,option,baseline,tie,split
+B6,Win conditions,1,full reviews,baseline,option,tie,split
+B6,Win conditions,1,notes,baseline,option,option,option
+B6,Win conditions,1,titles,option,baseline,tie,split
+B6,Win conditions,2,full reviews,baseline,tie,tie,tie
+B6,Win conditions,2,notes,baseline,tie,baseline,split
+B6,Win conditions,2,titles,option,baseline,option,split
+C1,Testing a survival game alone,1,full reviews,baseline,tie,baseline,split
+C1,Testing a survival game alone,1,notes,option,option,option,option
+C1,Testing a survival game alone,1,titles,option,option,option,option
+C1,Testing a survival game alone,2,full reviews,baseline,option,option,option
+C1,Testing a survival game alone,2,notes,option,option,option,option
+C1,Testing a survival game alone,2,titles,option,baseline,option,split
+C2,Creator boredom,1,full reviews,option,baseline,tie,split
+C2,Creator boredom,1,notes,option,tie,tie,tie
+C2,Creator boredom,1,titles,baseline,tie,tie,tie
+C2,Creator boredom,2,full reviews,option,option,option,option
+C2,Creator boredom,2,notes,option,tie,tie,tie
+C2,Creator boredom,2,titles,baseline,tie,tie,tie
+C3,Early dropoff,1,full reviews,option,baseline,option,split
+C3,Early dropoff,1,notes,option,baseline,baseline,baseline
+C3,Early dropoff,1,titles,baseline,tie,baseline,split
+C3,Early dropoff,2,full reviews,option,baseline,tie,split
+C3,Early dropoff,2,notes,baseline,option,baseline,split
+C3,Early dropoff,2,titles,option,baseline,baseline,baseline
+C4,Combat on a budget,1,full reviews,baseline,option,baseline,split
+C4,Combat on a budget,1,notes,option,baseline,baseline,baseline
+C4,Combat on a budget,1,titles,baseline,option,option,option
+C4,Combat on a budget,2,full reviews,option,option,option,option
+C4,Combat on a budget,2,notes,baseline,option,baseline,split
+C4,Combat on a budget,2,titles,option,baseline,option,split
+C5,Asymmetric characters,1,full reviews,baseline,baseline,baseline,baseline
+C5,Asymmetric characters,1,notes,option,tie,tie,tie
+C5,Asymmetric characters,1,titles,option,option,option,option
+C5,Asymmetric characters,2,full reviews,baseline,option,option,option
+C5,Asymmetric characters,2,notes,baseline,baseline,baseline,baseline
+C5,Asymmetric characters,2,titles,baseline,baseline,baseline,baseline
+C6,Easy mode,1,full reviews,baseline,tie,baseline,split
+C6,Easy mode,1,notes,option,baseline,tie,split
+C6,Easy mode,1,titles,option,baseline,tie,split
+C6,Easy mode,2,full reviews,baseline,tie,tie,tie
+C6,Easy mode,2,notes,option,baseline,tie,split
+C6,Easy mode,2,titles,option,baseline,baseline,baseline
+D1,Traversal and grappling,1,full reviews,option,tie,option,split
+D1,Traversal and grappling,1,notes,baseline,option,tie,split
+D1,Traversal and grappling,1,titles,option,tie,option,split
+D1,Traversal and grappling,2,full reviews,option,baseline,option,split
+D1,Traversal and grappling,2,notes,baseline,option,tie,split
+D1,Traversal and grappling,2,titles,option,tie,option,split
+D2,Garden platforming,1,full reviews,baseline,baseline,baseline,baseline
+D2,Garden platforming,1,notes,baseline,option,option,option
+D2,Garden platforming,1,titles,option,baseline,tie,split
+D2,Garden platforming,2,full reviews,option,option,option,option
+D2,Garden platforming,2,notes,option,baseline,option,split
+D2,Garden platforming,2,titles,baseline,option,option,option
+D3,Eight characters,1,full reviews,option,baseline,tie,split
+D3,Eight characters,1,notes,baseline,tie,tie,tie
+D3,Eight characters,1,titles,baseline,tie,baseline,split
+D3,Eight characters,2,full reviews,option,tie,tie,tie
+D3,Eight characters,2,notes,option,baseline,tie,split
+D3,Eight characters,2,titles,option,tie,tie,tie
+D4,Writing-led design,1,full reviews,option,option,option,option
+D4,Writing-led design,1,notes,option,baseline,baseline,baseline
+D4,Writing-led design,1,titles,option,baseline,option,split
+D4,Writing-led design,2,full reviews,option,tie,tie,tie
+D4,Writing-led design,2,notes,option,option,option,option
+D4,Writing-led design,2,titles,option,baseline,option,split
+D5,Editing future moves,1,full reviews,baseline,option,baseline,split
+D5,Editing future moves,1,notes,option,baseline,option,split
+D5,Editing future moves,1,titles,baseline,option,option,option
+D5,Editing future moves,2,full reviews,baseline,tie,tie,tie
+D5,Editing future moves,2,notes,option,baseline,option,split
+D5,Editing future moves,2,titles,baseline,option,baseline,split
+D6,Card strategy,1,full reviews,option,option,option,option
+D6,Card strategy,1,notes,option,option,option,option
+D6,Card strategy,1,titles,baseline,option,option,option
+D6,Card strategy,2,full reviews,baseline,option,baseline,split
+D6,Card strategy,2,notes,option,option,option,option
+D6,Card strategy,2,titles,baseline,option,baseline,split

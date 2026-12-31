@@ -5,35 +5,67 @@
 </picture>
 </p>
 
-**What happened when another game tried your idea?** FunAtlas lets your coding agent search **19,329 notes from 4,912 games** for player feedback, rules and design changes.
+We built a search engine for **19,329 notes from 4,912 games** and a browser playtester that lets AI agents replay the same moves after a design change.
 
-## What an agent might ask FunAtlas
+**An agent found a shortcut by playing its own game.** In *Night Delivery*, it delivered parcels to six different balconies without changing its aim.
 
-> **“Should I let players control both sides of a fight?”**
+[**Play three one-minute games →**](https://funatlas-night.savoryminnow64.chatgpt.site/play/) · [Explore the research](research/README.md) · [Connect your agent](#connect-a-local-agent)
 
-In *Dicefolk*, players choose how both teams use their dice. [Two Steam reviews](docs/demo/decisions.md#enemy-turns) describe opposite reactions. One player enjoyed planning both turns. Another quit when they realized they had to order attacks against their own team.
+## Play the demo
+
+We asked for a one-handed physics game about night deliveries. A solo agent, a pair and a team of four all chose the same way to play. Drag back and release to throw.
+
+<a href="https://funatlas-night.savoryminnow64.chatgpt.site/play/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="research/night-delivery/throws.png">
+  <img width="900" src="research/night-delivery/throws.gif" alt="Three playable games. A parcel banks off a wall, another springs off an awning, and a third reaches a cat's window on a second attempt.">
+</picture>
+</a>
+
+To close the shortcut in the middle game, the team hung a sign above the fifth balcony. We replayed the six throws. Four parcels arrived and two hit the sign. A lower throw still worked. [See the before and after](research/night-delivery/README.md#six-deliveries-with-the-same-throw).
+
+[**Play Night Delivery →**](https://funatlas-night.savoryminnow64.chatgpt.site/play/) Select **开始盲玩** to start. The games are in Chinese.
 
 <details>
-<summary><strong>A playtest idea for your game</strong></summary>
+<summary><strong>Play Honey Hop in English, offline</strong></summary>
 
-Give an enemy two attacks, a bite and a sting. In one version, the player picks which attack the enemy uses. In the other, the player blocks one attack and takes the other. The possible hits stay the same.
+**Can you tell which agent used FunAtlas?** Two agents built *Honey Hop* from the same brief and art. Fill the jar in three visits, then vote to reveal their prompts, decisions and tool calls.
 
-Ask players to predict which hit they’ll take, then offer another fight. If they understand both versions but prefer one, ask what felt different.
+[![Honey Hop. Poppy offers two drops, Daisy three and Bluebell four.](docs/demo/honey-hop.png)](docs/demo/FunAtlas-Honey-Hop.zip?raw=1)
 
-This is a proposed experiment inspired by the reviews.
+[Download Honey Hop](docs/demo/FunAtlas-Honey-Hop.zip?raw=1) · [Replay a loss and a win](docs/demo/FunAtlas-Playtest.zip?raw=1) · [Connect your own turn-based game](scripts/companion/README.md#playtest-a-build)
 
 </details>
 
-**[Try one of eight prompts →](docs/demo/decisions.md)** Each includes feedback from a real game. Paste it into your coding agent without installing FunAtlas.
+## What we learned
+
+**Feedback got lost between agents.** In the four-agent team, the programmer received 65 screenshots. The team passed only text between roles. The visual designer never opened the game. [Follow the handoffs](research/night-delivery/README.md#the-visual-designer-never-saw-the-game).
+
+**A 90-millisecond bounce was easy to miss.** Every agent in our pilot saw the parcel arrive. Only the agents shown the moment of contact recognized that it bounced off an awning. [Compare the frames](research/night-delivery/vision/README.md).
+
+**Search corrected a mistaken assumption.** A model guessed a player had used undo. [The player actually complained](research/companion/findings.md#which-claim-survives-the-comparisons) that undo was missing. For open-ended design advice, we found [no clear advantage over web search alone](research/agent-search/README.md).
 
 ## Connect a local agent
 
-Connect your agent to the full library through the Model Context Protocol (MCP). Local search needs no API key. Your agent can inspect sources and challenge a comparison. Enable [project history](scripts/companion/README.md#remember-a-private-design-decision) to revisit decisions after a playtest.
+Local search uses SQLite and needs no API key. [Try one of eight design questions](docs/demo/decisions.md) or [connect via MCP](scripts/companion/README.md).
+
+> Use FunAtlas to find two players who disagree about controlling enemy turns in Dicefolk. Explain the trade-off and suggest a playtest for my game.
 
 <details>
-<summary><strong>Set up Codex CLI on Linux</strong></summary>
+<summary><strong>See the two player reports and a possible playtest</strong></summary>
 
-With [uv](https://docs.astral.sh/uv/) and Python 3.13, run these commands once. They register the local FunAtlas server with Codex.
+In *Dicefolk*, players choose how both teams use their dice. [Two Steam reviews](docs/demo/decisions.md#enemy-turns) describe opposite reactions. One player enjoyed planning both turns. Another quit when they realized they had to order attacks against their own team.
+
+Give an enemy two attacks, a bite and a sting. In one version, the player picks which attack the enemy uses. In the other, the player blocks one attack and takes the other. The possible hits stay the same.
+
+Ask players to predict which hit they’ll take, then offer another fight. If they understand both versions but prefer one, ask what felt different. This is our proposed test.
+
+</details>
+
+<details>
+<summary><strong>Install with Codex CLI on Linux</strong></summary>
+
+With [uv](https://docs.astral.sh/uv/) and Python 3.13, run the following commands.
 
 ```sh
 git clone --depth 1 https://github.com/santisy/project_FunAtlas.git
@@ -43,114 +75,32 @@ codex mcp add funatlas -- uv --directory "$PWD" \
   run --offline --frozen python -m scripts.companion
 ```
 
-Keep the checkout in place. Start a new Codex session in your game project. To remove the registration, run `codex mcp remove funatlas`.
+Keep the checkout in place. Start a fresh Codex session in your game project and try the prompt above.
 
-</details>
+[Remember project decisions](scripts/companion/README.md#remember-a-private-design-decision) · [Configure another client](scripts/companion/README.md#configure-mcp-over-stdio) · [Try a terminal search](scripts/companion/README.md#try-a-question-in-a-terminal)
 
-<details>
-<summary><strong>Use another MCP client</strong></summary>
-
-After cloning, run `uv sync --frozen`. Use the [project configuration](.mcp.json) from this checkout or [set an absolute path](scripts/companion/README.md#configure-mcp-over-stdio) to call FunAtlas from a different folder.
-
-</details>
-
-<details>
-<summary><strong>Search from a terminal without an agent</strong></summary>
-
-From the checkout, run `make try` to compare two reactions to automatic planting in *Rusty's Retirement*. To look up the opening example, run this command.
-
-```sh
-uv run --frozen python -m scripts.companion.ask \
-  "Should I let players control both sides of a fight?" \
-  --app 1996430 --terms "controlling enemy turns dice"
-```
-
-The client returns dated notes with their limitations and a suggested test for the broader topic. The bite and sting example above is our own proposal.
-
-</details>
-
-**Try this prompt with your connected agent**
-
-> Use FunAtlas to review the first choice in my game. Find a similar choice in another game and cite a player’s experience. Where does the comparison break down? Suggest one small playtest. Leave the code untouched.
-
-<details>
-<summary><strong>What happens when a source doesn’t fit your game?</strong></summary>
-
-In a [recorded demonstration](research/companion/example.json), DeepSeek Flash suggested a crop rotation. It cited a *Rusty's Retirement* player who used automatic planting to focus on planning. We [scripted this objection](research/companion/example.py) for a farm with just one field.
-
-> “This reference does not specify a single field or simultaneous crop completion.”
-
-FunAtlas set the report aside for that session. We restated both constraints in the next question. Flash then suggested picking the next crop once per harvest. It cited none of the remaining notes, so the new idea still needs testing. [See how the follow-up worked.](research/companion/engine.md#a-real-two-turn-check)
-
-</details>
-
-## Play the demo
-
-**Can you tell which agent used FunAtlas?** Two agents built *Honey Hop* from the same brief and art. Only one had access to FunAtlas. Fill the jar in three visits. Play both versions, then vote to reveal their prompts, decisions and tool calls.
-
-[![In one version of Honey Hop, Poppy offers two drops, Daisy three and Bluebell four.](docs/demo/honey-hop.png)](docs/demo/FunAtlas-Honey-Hop.zip?raw=1)
-
-[Download Honey Hop](docs/demo/FunAtlas-Honey-Hop.zip?raw=1) and open the extracted HTML file, or [run it locally](scripts/companion/demo/README.md) with `make demo`.
-
-**Automatic playtesting** works with browser games that wait for each move and replay consistently from the same starting conditions. [See a losing path and a winning alternative](docs/demo/FunAtlas-Playtest.zip?raw=1) or [connect your own build](scripts/companion/README.md#playtest-a-build).
-
-<details>
-<summary><strong>What did the agent actually ask FunAtlas? (Spoilers)</strong></summary>
-
-After revising *Honey Hop*, the agent asked this [follow-up question](research/companion/maker/README.md#what-did-the-maker-ask).
-
-> “In Honey Hop the same six browser routes had unchanged outcomes after adding a remaining amount and naming missed last flowers. How should I assess the difference between a clear hint and giving away the puzzle, given that the routes cannot measure comprehension?”
-
-The replay verified the outcomes of six sequences. Finding out whether the hints helped would require players.
+To remove the registration, run `codex mcp remove funatlas`.
 
 </details>
 
 ## What's in the data
 
-[Export the dataset](scripts/publication/README.md) with `make dataset` for Parquet or `make reference-data` for JSON Lines. The library distinguishes player reports, developer announcements and rules.
+[Export the dataset](scripts/publication/README.md) · [Check source coverage](research/companion/quality.md) · [Reproduce the earlier studies](research/companion/validation.md)
 
 <details>
-<summary><strong>How many games have Steam review notes?</strong></summary>
+<summary><strong>How many games have player reports?</strong></summary>
 
-The catalog lists 7,300 games across six groups. The library has notes on 4,912 of them. Of 981,295 Steam reviews archived after deduplication within each game, 545,678 were in scope for this edition. A document can contribute zero, one or several notes.
+The catalog covers 7,300 games. The archive contains 981,295 Steam reviews after deduplication within each game. Of these, 545,678 were in scope for this edition. The public library includes 16,355 Steam review notes across 4,573 games, alongside announcements, discussions and rules.
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/demo/sources-small.svg">
-  <img src="docs/demo/sources.svg" alt="The library contains 16,355 Steam review notes, 2,307 announced changes, 205 discussion notes and 462 rules from Wikipedia.">
+  <img src="docs/demo/sources.svg" alt="16,355 player review notes, 2,307 developer announcements, 205 discussion notes and 462 rules.">
 </picture>
 
-The 4,573 games with Steam review notes have a median of two such notes each. Of those games, 1,836 have just one. [Check coverage and source limits.](research/companion/quality.md)
+[Browse 480 earlier assignments](docs/demo/FunAtlas-Experiments.zip?raw=1) · [How the search works](research/companion/engine.md)
 
 </details>
 
-<details>
-<summary><strong>What did the model get wrong without a reference?</strong></summary>
-
-We gave DeepSeek Flash the title, mechanic and situation from a Steam review. We asked it to recover the player’s reaction. In *Colorful Recolor*, Flash got a key detail backwards.
-
-**[Flash’s answer without the review](research/companion/findings.md#when-a-specific-players-experience-matters)**
-
-> “The player used the undo function to step back and correct the wrong input instead of restarting the long puzzle.”
-
-**[FunAtlas’s summary of the review](docs/demo/decisions.md#undo)**
-
-> “One player considered the lack of undo a serious problem when a wrong input required restarting a long puzzle.”
-
-We repeated the comparison across 120 games, one question per game. Two automated grading prompts had to agree that the answer matched the recorded reaction. Flash had no web access.
-
-| What Flash received | Matching answers |
-| --- | ---: |
-| The question alone | 16 / 120 |
-| The question and results from keyword search (BM25) | 120 / 120 |
-| The question and results from FunAtlas | 120 / 120 |
-| The question and FunAtlas results after removing the original review | 8 / 120 |
-
-Both search methods retrieved the matching record on every question. This measured how well Flash recovered a known reaction. A [separate test of design advice](research/companion/findings.md#b-recommend-a-change-to-a-new-design) found no reliable improvement.
-
-[Read the comparison](research/companion/findings.md#when-a-specific-players-experience-matters) · [Check the scores](research/companion/player-results.json) · [Browse 480 cases offline](docs/demo/FunAtlas-Experiments.zip?raw=1) · [Verify the results](research/companion/validation.md)
-
-</details>
-
-[Earlier studies](STUDIO.md) · [Wikipedia credits](docs/v04/wiki-notice.md) · [The teapot](brand/README.md)
+[Studio archive](STUDIO.md) · [Wikipedia credits](docs/v04/wiki-notice.md) · [The teapot](brand/README.md)
 
 No project license has been selected. Third-party materials retain their own terms.

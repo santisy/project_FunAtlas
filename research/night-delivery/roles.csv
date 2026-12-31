@@ -1,0 +1,22 @@
+game,round,role,completed_browser_calls,screenshots_received,source_views
+A,1,programmer,9,19,0
+A,2,programmer,8,20,3
+A,3,programmer,7,19,3
+B,1,producer,5,17,2
+B,1,programmer,7,20,1
+B,2,producer,6,19,0
+B,2,programmer,7,16,3
+B,3,producer,3,8,0
+B,3,programmer,11,21,5
+C,1,game designer,0,0,0
+C,1,visual designer,0,0,0
+C,1,programmer,9,24,3
+C,1,playtester,6,18,0
+C,2,game designer,4,10,0
+C,2,visual designer,0,0,2
+C,2,programmer,5,14,3
+C,2,playtester,3,10,0
+C,3,game designer,3,8,0
+C,3,visual designer,0,0,3
+C,3,programmer,8,27,8
+C,3,playtester,3,6,1

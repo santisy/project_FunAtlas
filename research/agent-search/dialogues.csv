@@ -1,0 +1,289 @@
+task,topic,run,option,baseline_web_calls,option_web_calls,library_calls,shown_first_in_vote_1,vote_1,vote_2,result
+A1,Village and dungeon,1,FunAtlas,0,0,0,option,baseline,baseline,baseline
+A1,Village and dungeon,1,FunAtlas index only,0,0,0,baseline,tie,tie,tie
+A1,Village and dungeon,1,Game Design Index,0,0,0,baseline,baseline,baseline,baseline
+A1,Village and dungeon,1,GameGene,0,0,0,baseline,tie,tie,tie
+A1,Village and dungeon,1,SteamGauge,0,0,0,option,tie,tie,tie
+A1,Village and dungeon,1,no search,0,0,0,option,baseline,option,split
+A1,Village and dungeon,2,FunAtlas,0,0,0,option,tie,tie,tie
+A1,Village and dungeon,2,FunAtlas index only,0,0,0,option,option,option,option
+A1,Village and dungeon,2,Game Design Index,0,0,0,option,baseline,baseline,baseline
+A1,Village and dungeon,2,GameGene,0,0,0,option,tie,option,split
+A1,Village and dungeon,2,SteamGauge,0,0,0,baseline,tie,tie,tie
+A1,Village and dungeon,2,no search,0,0,0,baseline,option,tie,split
+A2,Two-player film game,1,FunAtlas,0,0,0,baseline,option,option,option
+A2,Two-player film game,1,FunAtlas index only,0,0,0,baseline,option,baseline,split
+A2,Two-player film game,1,Game Design Index,0,0,0,baseline,option,option,option
+A2,Two-player film game,1,GameGene,0,0,0,baseline,option,option,option
+A2,Two-player film game,1,SteamGauge,0,0,0,option,option,option,option
+A2,Two-player film game,1,no search,0,0,0,baseline,option,option,option
+A2,Two-player film game,2,FunAtlas,0,0,0,option,baseline,baseline,baseline
+A2,Two-player film game,2,FunAtlas index only,0,0,0,option,baseline,baseline,baseline
+A2,Two-player film game,2,Game Design Index,0,0,0,baseline,option,option,option
+A2,Two-player film game,2,GameGene,0,0,0,option,baseline,baseline,baseline
+A2,Two-player film game,2,SteamGauge,0,0,0,baseline,option,option,option
+A2,Two-player film game,2,no search,0,0,0,option,baseline,option,split
+A3,Online discussion,1,FunAtlas,0,0,0,baseline,tie,baseline,split
+A3,Online discussion,1,FunAtlas index only,0,0,0,option,tie,option,split
+A3,Online discussion,1,Game Design Index,0,0,0,baseline,option,baseline,split
+A3,Online discussion,1,GameGene,0,0,0,option,baseline,option,split
+A3,Online discussion,1,SteamGauge,0,0,0,baseline,option,baseline,split
+A3,Online discussion,1,no search,0,0,0,baseline,option,baseline,split
+A3,Online discussion,2,FunAtlas,0,0,0,option,option,option,option
+A3,Online discussion,2,FunAtlas index only,0,0,0,baseline,option,option,option
+A3,Online discussion,2,Game Design Index,0,0,0,option,option,option,option
+A3,Online discussion,2,GameGene,0,0,0,option,baseline,tie,split
+A3,Online discussion,2,SteamGauge,0,0,0,baseline,baseline,baseline,baseline
+A3,Online discussion,2,no search,0,0,0,baseline,option,baseline,split
+A4,Short bedtime sessions,1,FunAtlas,0,0,0,baseline,option,tie,split
+A4,Short bedtime sessions,1,FunAtlas index only,0,0,0,option,tie,tie,tie
+A4,Short bedtime sessions,1,Game Design Index,0,0,0,baseline,tie,tie,tie
+A4,Short bedtime sessions,1,GameGene,0,0,0,baseline,option,tie,split
+A4,Short bedtime sessions,1,SteamGauge,0,0,0,option,tie,option,split
+A4,Short bedtime sessions,1,no search,0,0,0,baseline,tie,tie,tie
+A4,Short bedtime sessions,2,FunAtlas,0,0,0,baseline,option,tie,split
+A4,Short bedtime sessions,2,FunAtlas index only,0,0,0,option,tie,option,split
+A4,Short bedtime sessions,2,Game Design Index,0,0,0,option,tie,tie,tie
+A4,Short bedtime sessions,2,GameGene,0,0,0,option,tie,tie,tie
+A4,Short bedtime sessions,2,SteamGauge,0,0,0,baseline,tie,tie,tie
+A4,Short bedtime sessions,2,no search,0,0,0,option,baseline,tie,split
+A5,Teaching a first game,1,FunAtlas,0,0,0,option,baseline,baseline,baseline
+A5,Teaching a first game,1,FunAtlas index only,0,0,0,option,baseline,baseline,baseline
+A5,Teaching a first game,1,Game Design Index,0,0,0,option,baseline,baseline,baseline
+A5,Teaching a first game,1,GameGene,0,0,0,baseline,baseline,baseline,baseline
+A5,Teaching a first game,1,SteamGauge,0,0,0,baseline,baseline,baseline,baseline
+A5,Teaching a first game,1,no search,0,0,0,option,baseline,baseline,baseline
+A5,Teaching a first game,2,FunAtlas,0,0,0,baseline,option,option,option
+A5,Teaching a first game,2,FunAtlas index only,0,0,0,option,option,option,option
+A5,Teaching a first game,2,Game Design Index,0,0,0,option,option,option,option
+A5,Teaching a first game,2,GameGene,0,0,0,baseline,option,option,option
+A5,Teaching a first game,2,SteamGauge,0,0,0,option,option,option,option
+A5,Teaching a first game,2,no search,0,0,0,option,option,option,option
+A6,Card game for new players,1,FunAtlas,0,0,0,option,option,option,option
+A6,Card game for new players,1,FunAtlas index only,0,0,0,baseline,baseline,baseline,baseline
+A6,Card game for new players,1,Game Design Index,0,0,0,option,baseline,baseline,baseline
+A6,Card game for new players,1,GameGene,0,0,0,baseline,option,option,option
+A6,Card game for new players,1,SteamGauge,0,0,0,baseline,option,option,option
+A6,Card game for new players,1,no search,0,0,0,baseline,baseline,option,split
+A6,Card game for new players,2,FunAtlas,0,0,0,option,option,option,option
+A6,Card game for new players,2,FunAtlas index only,0,0,0,option,baseline,baseline,baseline
+A6,Card game for new players,2,Game Design Index,0,0,0,option,baseline,tie,split
+A6,Card game for new players,2,GameGene,0,0,0,baseline,baseline,baseline,baseline
+A6,Card game for new players,2,SteamGauge,0,0,0,baseline,baseline,baseline,baseline
+A6,Card game for new players,2,no search,0,0,0,option,baseline,baseline,baseline
+B1,Connecting actions,1,FunAtlas,2,2,1,option,baseline,tie,split
+B1,Connecting actions,1,FunAtlas index only,2,3,1,baseline,baseline,baseline,baseline
+B1,Connecting actions,1,Game Design Index,2,0,4,option,baseline,baseline,baseline
+B1,Connecting actions,1,GameGene,2,0,5,option,baseline,baseline,baseline
+B1,Connecting actions,1,SteamGauge,2,2,0,option,baseline,baseline,baseline
+B1,Connecting actions,1,no search,2,0,0,option,baseline,baseline,baseline
+B1,Connecting actions,2,FunAtlas,3,3,0,option,option,option,option
+B1,Connecting actions,2,FunAtlas index only,3,0,2,option,baseline,option,split
+B1,Connecting actions,2,Game Design Index,3,3,1,baseline,baseline,baseline,baseline
+B1,Connecting actions,2,GameGene,3,0,2,baseline,option,option,option
+B1,Connecting actions,2,SteamGauge,3,3,0,option,tie,option,split
+B1,Connecting actions,2,no search,3,0,0,baseline,baseline,baseline,baseline
+B2,Skipping a puzzle,1,FunAtlas,0,0,0,option,option,baseline,split
+B2,Skipping a puzzle,1,FunAtlas index only,0,0,0,option,baseline,option,split
+B2,Skipping a puzzle,1,Game Design Index,0,0,0,baseline,option,option,option
+B2,Skipping a puzzle,1,GameGene,0,0,0,baseline,baseline,baseline,baseline
+B2,Skipping a puzzle,1,SteamGauge,0,0,0,baseline,option,baseline,split
+B2,Skipping a puzzle,1,no search,0,0,0,baseline,option,option,option
+B2,Skipping a puzzle,2,FunAtlas,0,0,0,option,baseline,baseline,baseline
+B2,Skipping a puzzle,2,FunAtlas index only,0,0,0,baseline,baseline,baseline,baseline
+B2,Skipping a puzzle,2,Game Design Index,0,0,0,baseline,option,option,option
+B2,Skipping a puzzle,2,GameGene,0,0,0,baseline,option,option,option
+B2,Skipping a puzzle,2,SteamGauge,0,0,0,option,baseline,option,split
+B2,Skipping a puzzle,2,no search,0,0,0,option,option,option,option
+B3,Survival shooter,1,FunAtlas,0,0,0,baseline,tie,baseline,split
+B3,Survival shooter,1,FunAtlas index only,0,0,0,baseline,tie,baseline,split
+B3,Survival shooter,1,Game Design Index,0,0,0,option,baseline,option,split
+B3,Survival shooter,1,GameGene,0,0,0,baseline,tie,tie,tie
+B3,Survival shooter,1,SteamGauge,0,0,0,option,option,option,option
+B3,Survival shooter,1,no search,0,0,0,baseline,option,tie,split
+B3,Survival shooter,2,FunAtlas,0,0,0,option,baseline,option,split
+B3,Survival shooter,2,FunAtlas index only,0,0,0,baseline,tie,baseline,split
+B3,Survival shooter,2,Game Design Index,0,0,0,option,baseline,option,split
+B3,Survival shooter,2,GameGene,0,0,0,baseline,tie,baseline,split
+B3,Survival shooter,2,SteamGauge,0,0,0,option,tie,tie,tie
+B3,Survival shooter,2,no search,0,0,0,baseline,option,baseline,split
+B4,Scenic delivery route,1,FunAtlas,0,0,0,baseline,tie,baseline,split
+B4,Scenic delivery route,1,FunAtlas index only,0,0,0,baseline,option,tie,split
+B4,Scenic delivery route,1,Game Design Index,0,0,0,option,baseline,option,split
+B4,Scenic delivery route,1,GameGene,0,0,0,baseline,option,baseline,split
+B4,Scenic delivery route,1,SteamGauge,0,0,0,option,baseline,option,split
+B4,Scenic delivery route,1,no search,0,0,0,option,baseline,option,split
+B4,Scenic delivery route,2,FunAtlas,0,0,0,option,baseline,option,split
+B4,Scenic delivery route,2,FunAtlas index only,0,0,0,option,baseline,option,split
+B4,Scenic delivery route,2,Game Design Index,0,0,0,baseline,option,baseline,split
+B4,Scenic delivery route,2,GameGene,0,0,0,baseline,option,baseline,split
+B4,Scenic delivery route,2,SteamGauge,0,0,0,option,tie,option,split
+B4,Scenic delivery route,2,no search,0,0,0,option,baseline,option,split
+B5,Construction business,1,FunAtlas,0,0,1,option,baseline,option,split
+B5,Construction business,1,FunAtlas index only,0,2,1,option,option,option,option
+B5,Construction business,1,Game Design Index,0,0,0,option,baseline,baseline,baseline
+B5,Construction business,1,GameGene,0,0,0,baseline,option,baseline,split
+B5,Construction business,1,SteamGauge,0,2,1,option,baseline,baseline,baseline
+B5,Construction business,1,no search,0,0,0,option,baseline,option,split
+B5,Construction business,2,FunAtlas,0,2,1,baseline,baseline,baseline,baseline
+B5,Construction business,2,FunAtlas index only,0,0,0,baseline,tie,baseline,split
+B5,Construction business,2,Game Design Index,0,0,0,baseline,option,baseline,split
+B5,Construction business,2,GameGene,0,0,0,option,baseline,option,split
+B5,Construction business,2,SteamGauge,0,0,0,option,baseline,option,split
+B5,Construction business,2,no search,0,0,0,option,baseline,tie,split
+B6,Win conditions,1,FunAtlas,0,0,0,baseline,tie,baseline,split
+B6,Win conditions,1,FunAtlas index only,0,0,0,baseline,baseline,baseline,baseline
+B6,Win conditions,1,Game Design Index,0,0,0,option,baseline,baseline,baseline
+B6,Win conditions,1,GameGene,0,0,0,baseline,baseline,baseline,baseline
+B6,Win conditions,1,SteamGauge,0,0,0,baseline,baseline,baseline,baseline
+B6,Win conditions,1,no search,0,0,0,option,baseline,baseline,baseline
+B6,Win conditions,2,FunAtlas,0,0,0,option,tie,option,split
+B6,Win conditions,2,FunAtlas index only,0,0,0,option,option,option,option
+B6,Win conditions,2,Game Design Index,0,0,0,option,option,option,option
+B6,Win conditions,2,GameGene,0,0,0,option,baseline,option,split
+B6,Win conditions,2,SteamGauge,0,0,0,option,option,option,option
+B6,Win conditions,2,no search,0,0,0,baseline,option,option,option
+C1,Testing a survival game alone,1,FunAtlas,0,0,0,option,option,option,option
+C1,Testing a survival game alone,1,FunAtlas index only,0,0,0,option,tie,option,split
+C1,Testing a survival game alone,1,Game Design Index,0,0,0,option,tie,option,split
+C1,Testing a survival game alone,1,GameGene,0,0,0,option,tie,option,split
+C1,Testing a survival game alone,1,SteamGauge,0,0,0,baseline,option,option,option
+C1,Testing a survival game alone,1,no search,0,0,0,option,baseline,tie,split
+C1,Testing a survival game alone,2,FunAtlas,0,0,0,baseline,baseline,baseline,baseline
+C1,Testing a survival game alone,2,FunAtlas index only,0,0,0,option,tie,option,split
+C1,Testing a survival game alone,2,Game Design Index,0,0,0,baseline,baseline,baseline,baseline
+C1,Testing a survival game alone,2,GameGene,0,0,0,baseline,baseline,baseline,baseline
+C1,Testing a survival game alone,2,SteamGauge,0,0,0,option,baseline,baseline,baseline
+C1,Testing a survival game alone,2,no search,0,0,0,option,baseline,baseline,baseline
+C2,Creator boredom,1,FunAtlas,0,0,0,option,tie,tie,tie
+C2,Creator boredom,1,FunAtlas index only,0,0,0,baseline,tie,tie,tie
+C2,Creator boredom,1,Game Design Index,0,0,0,option,tie,tie,tie
+C2,Creator boredom,1,GameGene,0,0,0,baseline,tie,tie,tie
+C2,Creator boredom,1,SteamGauge,0,0,0,option,tie,tie,tie
+C2,Creator boredom,1,no search,0,0,0,option,baseline,tie,split
+C2,Creator boredom,2,FunAtlas,0,0,0,baseline,option,option,option
+C2,Creator boredom,2,FunAtlas index only,0,0,0,option,tie,tie,tie
+C2,Creator boredom,2,Game Design Index,0,0,0,baseline,tie,baseline,split
+C2,Creator boredom,2,GameGene,0,0,0,baseline,tie,tie,tie
+C2,Creator boredom,2,SteamGauge,0,0,0,option,baseline,option,split
+C2,Creator boredom,2,no search,0,0,0,baseline,tie,baseline,split
+C3,Early dropoff,1,FunAtlas,0,0,3,option,baseline,tie,split
+C3,Early dropoff,1,FunAtlas index only,0,0,2,baseline,tie,tie,tie
+C3,Early dropoff,1,Game Design Index,0,0,0,baseline,tie,baseline,split
+C3,Early dropoff,1,GameGene,0,0,4,baseline,tie,baseline,split
+C3,Early dropoff,1,SteamGauge,0,3,0,option,tie,option,split
+C3,Early dropoff,1,no search,0,0,0,baseline,baseline,baseline,baseline
+C3,Early dropoff,2,FunAtlas,0,0,4,baseline,tie,baseline,split
+C3,Early dropoff,2,FunAtlas index only,0,0,2,baseline,option,tie,split
+C3,Early dropoff,2,Game Design Index,0,0,0,baseline,option,baseline,split
+C3,Early dropoff,2,GameGene,0,0,4,baseline,option,option,option
+C3,Early dropoff,2,SteamGauge,0,2,1,baseline,option,baseline,split
+C3,Early dropoff,2,no search,0,0,0,option,baseline,tie,split
+C4,Combat on a budget,1,FunAtlas,0,0,0,option,tie,option,split
+C4,Combat on a budget,1,FunAtlas index only,0,0,0,baseline,option,option,option
+C4,Combat on a budget,1,Game Design Index,0,0,0,option,baseline,option,split
+C4,Combat on a budget,1,GameGene,0,0,0,baseline,option,baseline,split
+C4,Combat on a budget,1,SteamGauge,0,0,0,option,baseline,option,split
+C4,Combat on a budget,1,no search,0,0,0,baseline,tie,baseline,split
+C4,Combat on a budget,2,FunAtlas,0,0,0,option,baseline,baseline,baseline
+C4,Combat on a budget,2,FunAtlas index only,0,0,0,option,baseline,baseline,baseline
+C4,Combat on a budget,2,Game Design Index,0,0,0,option,tie,option,split
+C4,Combat on a budget,2,GameGene,0,0,0,option,baseline,baseline,baseline
+C4,Combat on a budget,2,SteamGauge,0,0,0,option,baseline,option,split
+C4,Combat on a budget,2,no search,0,0,0,baseline,baseline,baseline,baseline
+C5,Asymmetric characters,1,FunAtlas,0,0,0,option,baseline,baseline,baseline
+C5,Asymmetric characters,1,FunAtlas index only,0,0,0,option,tie,option,split
+C5,Asymmetric characters,1,Game Design Index,0,0,0,baseline,option,baseline,split
+C5,Asymmetric characters,1,GameGene,0,0,1,option,baseline,baseline,baseline
+C5,Asymmetric characters,1,SteamGauge,0,0,0,option,tie,tie,tie
+C5,Asymmetric characters,1,no search,0,0,0,option,baseline,baseline,baseline
+C5,Asymmetric characters,2,FunAtlas,0,0,0,baseline,baseline,baseline,baseline
+C5,Asymmetric characters,2,FunAtlas index only,0,0,0,baseline,baseline,baseline,baseline
+C5,Asymmetric characters,2,Game Design Index,0,0,0,option,baseline,baseline,baseline
+C5,Asymmetric characters,2,GameGene,0,0,0,option,baseline,baseline,baseline
+C5,Asymmetric characters,2,SteamGauge,0,0,0,baseline,baseline,baseline,baseline
+C5,Asymmetric characters,2,no search,0,0,0,baseline,baseline,baseline,baseline
+C6,Easy mode,1,FunAtlas,0,0,0,baseline,option,tie,split
+C6,Easy mode,1,FunAtlas index only,0,0,0,baseline,option,tie,split
+C6,Easy mode,1,Game Design Index,0,0,0,baseline,tie,tie,tie
+C6,Easy mode,1,GameGene,0,0,0,option,option,option,option
+C6,Easy mode,1,SteamGauge,0,0,0,option,baseline,baseline,baseline
+C6,Easy mode,1,no search,0,0,0,baseline,tie,baseline,split
+C6,Easy mode,2,FunAtlas,0,0,0,option,baseline,baseline,baseline
+C6,Easy mode,2,FunAtlas index only,0,0,0,option,baseline,tie,split
+C6,Easy mode,2,Game Design Index,0,0,0,option,tie,tie,tie
+C6,Easy mode,2,GameGene,0,0,0,baseline,baseline,baseline,baseline
+C6,Easy mode,2,SteamGauge,0,0,0,option,baseline,option,split
+C6,Easy mode,2,no search,0,0,0,option,baseline,tie,split
+D1,Traversal and grappling,1,FunAtlas,0,0,0,option,baseline,option,split
+D1,Traversal and grappling,1,FunAtlas index only,0,0,0,baseline,tie,baseline,split
+D1,Traversal and grappling,1,Game Design Index,0,0,0,baseline,tie,baseline,split
+D1,Traversal and grappling,1,GameGene,0,0,0,option,baseline,tie,split
+D1,Traversal and grappling,1,SteamGauge,0,0,0,baseline,option,option,option
+D1,Traversal and grappling,1,no search,0,0,0,baseline,tie,baseline,split
+D1,Traversal and grappling,2,FunAtlas,0,0,0,option,tie,option,split
+D1,Traversal and grappling,2,FunAtlas index only,0,0,0,baseline,option,option,option
+D1,Traversal and grappling,2,Game Design Index,0,0,0,baseline,option,baseline,split
+D1,Traversal and grappling,2,GameGene,0,0,0,baseline,option,option,option
+D1,Traversal and grappling,2,SteamGauge,0,0,0,baseline,option,option,option
+D1,Traversal and grappling,2,no search,0,0,0,baseline,option,tie,split
+D2,Garden platforming,1,FunAtlas,0,0,0,baseline,option,option,option
+D2,Garden platforming,1,FunAtlas index only,0,0,0,baseline,option,option,option
+D2,Garden platforming,1,Game Design Index,0,0,0,option,option,option,option
+D2,Garden platforming,1,GameGene,0,0,0,option,baseline,baseline,baseline
+D2,Garden platforming,1,SteamGauge,0,0,0,option,option,option,option
+D2,Garden platforming,1,no search,0,0,0,option,option,option,option
+D2,Garden platforming,2,FunAtlas,0,0,0,option,option,baseline,split
+D2,Garden platforming,2,FunAtlas index only,0,0,0,baseline,option,baseline,split
+D2,Garden platforming,2,Game Design Index,0,0,0,baseline,option,option,option
+D2,Garden platforming,2,GameGene,0,0,0,option,baseline,option,split
+D2,Garden platforming,2,SteamGauge,0,0,0,baseline,option,option,option
+D2,Garden platforming,2,no search,0,0,0,baseline,option,option,option
+D3,Eight characters,1,FunAtlas,0,0,0,option,option,option,option
+D3,Eight characters,1,FunAtlas index only,0,0,0,option,option,option,option
+D3,Eight characters,1,Game Design Index,0,0,0,baseline,option,option,option
+D3,Eight characters,1,GameGene,0,0,0,baseline,option,option,option
+D3,Eight characters,1,SteamGauge,0,0,0,option,option,option,option
+D3,Eight characters,1,no search,0,0,0,baseline,option,option,option
+D3,Eight characters,2,FunAtlas,0,0,0,option,tie,baseline,split
+D3,Eight characters,2,FunAtlas index only,0,0,0,option,baseline,tie,split
+D3,Eight characters,2,Game Design Index,0,0,0,baseline,baseline,baseline,baseline
+D3,Eight characters,2,GameGene,0,0,0,option,tie,baseline,split
+D3,Eight characters,2,SteamGauge,0,0,0,option,baseline,option,split
+D3,Eight characters,2,no search,0,0,0,option,baseline,baseline,baseline
+D4,Writing-led design,1,FunAtlas,0,0,0,option,baseline,option,split
+D4,Writing-led design,1,FunAtlas index only,0,0,0,option,option,option,option
+D4,Writing-led design,1,Game Design Index,0,0,0,baseline,tie,baseline,split
+D4,Writing-led design,1,GameGene,0,0,0,baseline,option,tie,split
+D4,Writing-led design,1,SteamGauge,0,0,0,option,tie,tie,tie
+D4,Writing-led design,1,no search,0,0,0,baseline,baseline,baseline,baseline
+D4,Writing-led design,2,FunAtlas,0,0,0,baseline,option,tie,split
+D4,Writing-led design,2,FunAtlas index only,0,0,0,baseline,option,tie,split
+D4,Writing-led design,2,Game Design Index,0,0,0,option,tie,option,split
+D4,Writing-led design,2,GameGene,0,0,0,baseline,baseline,baseline,baseline
+D4,Writing-led design,2,SteamGauge,0,0,0,option,tie,tie,tie
+D4,Writing-led design,2,no search,0,0,0,option,tie,tie,tie
+D5,Editing future moves,1,FunAtlas,0,11,0,option,option,option,option
+D5,Editing future moves,1,FunAtlas index only,0,6,0,option,option,option,option
+D5,Editing future moves,1,Game Design Index,0,0,0,baseline,baseline,baseline,baseline
+D5,Editing future moves,1,GameGene,0,8,0,baseline,option,tie,split
+D5,Editing future moves,1,SteamGauge,0,4,0,baseline,option,option,option
+D5,Editing future moves,1,no search,0,0,0,option,tie,option,split
+D5,Editing future moves,2,FunAtlas,0,5,1,option,baseline,option,split
+D5,Editing future moves,2,FunAtlas index only,0,8,0,option,baseline,option,split
+D5,Editing future moves,2,Game Design Index,0,6,0,baseline,option,baseline,split
+D5,Editing future moves,2,GameGene,0,10,1,option,baseline,option,split
+D5,Editing future moves,2,SteamGauge,0,7,0,baseline,option,baseline,split
+D5,Editing future moves,2,no search,0,0,0,option,baseline,option,split
+D6,Card strategy,1,FunAtlas,0,0,0,baseline,option,option,option
+D6,Card strategy,1,FunAtlas index only,0,0,0,option,baseline,baseline,baseline
+D6,Card strategy,1,Game Design Index,0,0,0,baseline,baseline,baseline,baseline
+D6,Card strategy,1,GameGene,0,0,0,baseline,baseline,baseline,baseline
+D6,Card strategy,1,SteamGauge,0,0,0,baseline,baseline,baseline,baseline
+D6,Card strategy,1,no search,0,0,0,option,baseline,option,split
+D6,Card strategy,2,FunAtlas,0,0,0,option,baseline,baseline,baseline
+D6,Card strategy,2,FunAtlas index only,0,0,0,option,baseline,option,split
+D6,Card strategy,2,Game Design Index,0,0,0,option,baseline,option,split
+D6,Card strategy,2,GameGene,0,0,0,baseline,baseline,baseline,baseline
+D6,Card strategy,2,SteamGauge,0,0,0,baseline,baseline,baseline,baseline
+D6,Card strategy,2,no search,0,0,0,option,baseline,option,split

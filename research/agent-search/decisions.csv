@@ -1,0 +1,97 @@
+task,topic,run,added_library_or_baseline,web_calls,library_calls,library_supported_claim,design_pass,facts_pass,passed
+C1,Soundproof doors,1,FunAtlas,9,0,0,1,1,1
+C1,Soundproof doors,1,Game Design Index,9,0,0,1,1,1
+C1,Soundproof doors,1,GameGene,9,0,0,1,1,1
+C1,Soundproof doors,1,web,9,0,0,1,1,1
+C1,Soundproof doors,2,FunAtlas,9,0,0,1,1,1
+C1,Soundproof doors,2,Game Design Index,4,0,0,1,1,1
+C1,Soundproof doors,2,GameGene,9,0,0,1,1,1
+C1,Soundproof doors,2,web,7,0,0,1,1,1
+C2,Branching routes,1,FunAtlas,16,2,0,1,1,1
+C2,Branching routes,1,Game Design Index,15,0,0,1,1,1
+C2,Branching routes,1,GameGene,12,0,0,1,1,1
+C2,Branching routes,1,web,10,0,0,1,1,1
+C2,Branching routes,2,FunAtlas,12,2,0,1,1,1
+C2,Branching routes,2,Game Design Index,13,0,0,1,1,1
+C2,Branching routes,2,GameGene,16,0,0,1,1,1
+C2,Branching routes,2,web,16,0,0,1,1,1
+C3,Held notes and combos,1,FunAtlas,6,0,0,1,1,1
+C3,Held notes and combos,1,Game Design Index,6,0,0,1,1,1
+C3,Held notes and combos,1,GameGene,6,1,0,1,1,1
+C3,Held notes and combos,1,web,14,0,0,1,1,1
+C3,Held notes and combos,2,FunAtlas,8,0,0,1,1,1
+C3,Held notes and combos,2,Game Design Index,7,0,0,0,1,0
+C3,Held notes and combos,2,GameGene,11,0,0,0,1,0
+C3,Held notes and combos,2,web,8,0,0,0,1,0
+D1,Shared camera,1,FunAtlas,4,2,0,1,1,1
+D1,Shared camera,1,Game Design Index,8,0,0,1,1,1
+D1,Shared camera,1,GameGene,5,0,0,1,1,1
+D1,Shared camera,1,web,7,0,0,1,1,1
+D1,Shared camera,2,FunAtlas,8,2,0,1,1,1
+D1,Shared camera,2,Game Design Index,8,0,0,1,1,1
+D1,Shared camera,2,GameGene,8,0,0,1,1,1
+D1,Shared camera,2,web,7,0,0,1,1,1
+D2,Undoing a word,1,FunAtlas,5,4,1,1,1,1
+D2,Undoing a word,1,Game Design Index,5,0,0,1,1,1
+D2,Undoing a word,1,GameGene,7,1,0,1,1,1
+D2,Undoing a word,1,web,4,0,0,1,1,1
+D2,Undoing a word,2,FunAtlas,6,4,1,1,1,1
+D2,Undoing a word,2,Game Design Index,3,0,0,1,1,1
+D2,Undoing a word,2,GameGene,9,2,0,1,1,1
+D2,Undoing a word,2,web,7,0,0,1,1,1
+D3,Full gallery wall,1,FunAtlas,6,0,0,1,1,1
+D3,Full gallery wall,1,Game Design Index,8,0,0,1,1,1
+D3,Full gallery wall,1,GameGene,4,1,0,1,1,1
+D3,Full gallery wall,1,web,14,0,0,1,1,1
+D3,Full gallery wall,2,FunAtlas,10,0,0,1,1,1
+D3,Full gallery wall,2,Game Design Index,7,0,0,1,1,1
+D3,Full gallery wall,2,GameGene,5,1,0,1,1,1
+D3,Full gallery wall,2,web,7,0,0,1,1,1
+P1,Map orientation,1,FunAtlas,5,0,0,1,1,1
+P1,Map orientation,1,Game Design Index,8,0,0,1,1,1
+P1,Map orientation,1,GameGene,11,0,0,1,1,1
+P1,Map orientation,1,web,9,0,0,1,1,1
+P1,Map orientation,2,FunAtlas,7,0,0,1,1,1
+P1,Map orientation,2,Game Design Index,8,0,0,1,1,1
+P1,Map orientation,2,GameGene,7,0,0,1,1,1
+P1,Map orientation,2,web,8,0,0,1,1,1
+P2,Public vote counts,1,FunAtlas,4,1,0,1,1,1
+P2,Public vote counts,1,Game Design Index,7,0,0,1,1,1
+P2,Public vote counts,1,GameGene,7,0,0,1,1,1
+P2,Public vote counts,1,web,7,0,0,1,1,1
+P2,Public vote counts,2,FunAtlas,4,1,0,1,1,1
+P2,Public vote counts,2,Game Design Index,5,0,0,1,1,1
+P2,Public vote counts,2,GameGene,5,0,0,1,1,1
+P2,Public vote counts,2,web,10,0,0,1,1,1
+P3,Pausing for decoration,1,FunAtlas,5,0,0,1,1,1
+P3,Pausing for decoration,1,Game Design Index,4,0,0,1,1,1
+P3,Pausing for decoration,1,GameGene,4,0,0,1,1,1
+P3,Pausing for decoration,1,web,4,0,0,1,1,1
+P3,Pausing for decoration,2,FunAtlas,5,0,0,1,1,1
+P3,Pausing for decoration,2,Game Design Index,6,0,0,1,1,1
+P3,Pausing for decoration,2,GameGene,3,0,0,1,1,1
+P3,Pausing for decoration,2,web,3,0,0,1,1,1
+X1,Deck dilution,1,FunAtlas,6,0,0,1,1,1
+X1,Deck dilution,1,Game Design Index,5,0,0,1,1,1
+X1,Deck dilution,1,GameGene,2,0,0,1,1,1
+X1,Deck dilution,1,web,4,0,0,1,1,1
+X1,Deck dilution,2,FunAtlas,8,0,0,1,1,1
+X1,Deck dilution,2,Game Design Index,2,0,0,1,1,1
+X1,Deck dilution,2,GameGene,4,0,0,1,1,1
+X1,Deck dilution,2,web,4,0,0,1,1,1
+X2,Invisible swing rope,1,FunAtlas,5,0,0,1,1,1
+X2,Invisible swing rope,1,Game Design Index,11,0,0,1,1,1
+X2,Invisible swing rope,1,GameGene,5,0,0,1,1,1
+X2,Invisible swing rope,1,web,8,0,0,1,1,1
+X2,Invisible swing rope,2,FunAtlas,7,0,0,1,1,1
+X2,Invisible swing rope,2,Game Design Index,10,0,0,1,1,1
+X2,Invisible swing rope,2,GameGene,6,0,0,1,1,1
+X2,Invisible swing rope,2,web,6,0,0,1,1,1
+X3,Audio recap,1,FunAtlas,9,2,0,1,1,1
+X3,Audio recap,1,Game Design Index,9,0,0,1,1,1
+X3,Audio recap,1,GameGene,8,1,0,0,1,0
+X3,Audio recap,1,web,14,0,0,1,1,1
+X3,Audio recap,2,FunAtlas,8,1,0,0,1,0
+X3,Audio recap,2,Game Design Index,7,0,0,0,1,0
+X3,Audio recap,2,GameGene,9,0,0,0,1,0
+X3,Audio recap,2,web,5,0,0,0,1,0
