@@ -5,15 +5,23 @@
 </picture>
 </p>
 
-We built a search engine for **19,329 notes from 4,912 games** and a browser playtester that lets AI agents replay the same moves after a design change.
+**Our agents could design and build playable games. The next challenge is judging those games from a player’s perspective.**
 
-**An agent found a shortcut by playing its own game.** In *Night Delivery*, it delivered parcels to six different balconies without changing its aim.
+We built a search engine for **19,329 design notes from 4,912 games** and a browser playtester. Then we tested how AI agents find mechanics, build games and decide what to improve.
 
-[**Play three one-minute games →**](https://funatlas-night.savoryminnow64.chatgpt.site/play/) · [Explore the research](research/README.md) · [Connect your agent](#connect-a-local-agent)
+[**Play three one-minute games**](https://funatlas-night.savoryminnow64.chatgpt.site/play/) · [Explore the studies](research/README.md) · [Connect an agent](#connect-a-local-agent)
+
+## What we learned
+
+**Agents could invent workable mechanics on their own.** With web search available, adding specialized game databases [didn’t consistently improve design advice](research/agent-search/README.md). The clearest benefit of a library was [finding out how individual players reacted to a mechanic](research/companion/findings.md#when-a-specific-players-experience-matters).
+
+**Dividing work among agents can create information bottlenecks.** [Written handoffs](research/night-delivery/README.md#the-visual-designer-never-saw-the-game) can lose the details that made an interaction satisfying. Even a reviewer with a [producer persona](research/night-delivery/README.md#what-a-producer-can-miss) can inherit the programmer’s assumptions about what a new player will understand.
+
+**We’d prioritize better playtesting and evaluation.** Agents who saw [how the game responded to an input over time](research/night-delivery/vision/README.md) could explain an interaction others missed in sparse screenshots. Can that evidence also help agents predict what players will notice and want to try again?
 
 ## Play the demo
 
-We asked for a one-handed physics game about night deliveries. A solo agent, a pair and a team of four all chose the same way to play. Drag back and release to throw.
+One brief, three ways to build a game. A solo agent, a programmer supervised by a producer persona and a four-agent team each made a physics game about night deliveries.
 
 <a href="https://funatlas-night.savoryminnow64.chatgpt.site/play/">
 <picture>
@@ -22,12 +30,10 @@ We asked for a one-handed physics game about night deliveries. A solo agent, a p
 </picture>
 </a>
 
-To close the shortcut in the middle game, the team hung a sign above the fifth balcony. We replayed the six throws. Four parcels arrived and two hit the sign. A lower throw still worked. [See the before and after](research/night-delivery/README.md#six-deliveries-with-the-same-throw).
-
-[**Play Night Delivery →**](https://funatlas-night.savoryminnow64.chatgpt.site/play/) Select **开始盲玩** to start. The games are in Chinese.
+[**Play Night Delivery**](https://funatlas-night.savoryminnow64.chatgpt.site/play/) in random order. Drag back and release to throw. Then [compare the nine builds](https://funatlas-night.savoryminnow64.chatgpt.site/#records) to see what each team changed after playing.
 
 <details>
-<summary><strong>Play Honey Hop in English, offline</strong></summary>
+<summary><strong>Play Honey Hop offline</strong></summary>
 
 **Can you tell which agent used FunAtlas?** Two agents built *Honey Hop* from the same brief and art. Fill the jar in three visits, then vote to reveal their prompts, decisions and tool calls.
 
@@ -36,14 +42,6 @@ To close the shortcut in the middle game, the team hung a sign above the fifth b
 [Download Honey Hop](docs/demo/FunAtlas-Honey-Hop.zip?raw=1) · [Replay a loss and a win](docs/demo/FunAtlas-Playtest.zip?raw=1) · [Connect your own turn-based game](scripts/companion/README.md#playtest-a-build)
 
 </details>
-
-## What we learned
-
-**Feedback got lost between agents.** In the four-agent team, the programmer received 65 screenshots. The team passed only text between roles. The visual designer never opened the game. [Follow the handoffs](research/night-delivery/README.md#the-visual-designer-never-saw-the-game).
-
-**A 90-millisecond bounce was easy to miss.** Every agent in our pilot saw the parcel arrive. Only the agents shown the moment of contact recognized that it bounced off an awning. [Compare the frames](research/night-delivery/vision/README.md).
-
-**Search corrected a mistaken assumption.** A model guessed a player had used undo. [The player actually complained](research/companion/findings.md#which-claim-survives-the-comparisons) that undo was missing. For open-ended design advice, we found [no clear advantage over web search alone](research/agent-search/README.md).
 
 ## Connect a local agent
 

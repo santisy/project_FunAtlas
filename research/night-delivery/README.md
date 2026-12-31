@@ -2,15 +2,17 @@
 
 # Three games from the same brief
 
-**All three teams independently chose to let players pull back and release a parcel.** Where they differed was in what they changed after playing. One rewarded bank shots. Another blocked a shortcut. The third let a last-second throw count after the clock ran out.
+**Giving an agent a role changes what it gets to see.** One producer tested a shot after learning the solution. One visual designer never saw the game. Both cases show how a team can playtest repeatedly and still miss information a designer needs.
 
 [**Play in random order**](https://funatlas-night.savoryminnow64.chatgpt.site/play/) · [See all nine builds and the production logs](https://funatlas-night.savoryminnow64.chatgpt.site/#records)
 
-The games and logs are in Chinese. Select **开始盲玩** to begin. Drag back and release to throw. Choose **下一款** to switch games. If you want to judge the games blind, play before reading on.
+Select **Start playing**. Drag back and release to throw. Use **Next** to switch games. To judge without knowing who made each game, play before reading on.
+
+The playable builds, recordings and production notes are in English. We translated the interface after the experiment and replayed the same gestures. The rules, scores and physics are unchanged.
 
 ## Six deliveries with the same throw
 
-In [game B](https://funatlas-night.savoryminnow64.chatgpt.site/games/b3), a programmer worked with an agent acting as a producer. The producer sent six parcels to six balconies without changing its aim. Why look at the next balcony if the same throw always works?
+In [B · Balcony Toss](https://funatlas-night.savoryminnow64.chatgpt.site/games/b3), a programmer worked with an agent acting as a producer. The producer sent six parcels to six balconies without changing its aim. Why look at the next balcony if the same throw always works?
 
 The producer asked for a shop sign above the fifth balcony. The coding agent added it. We replayed the same six gestures on both builds.
 
@@ -25,13 +27,19 @@ Both misses happened at balcony five. In a separate run, a lower throw reached i
 
 ## What the other teams noticed
 
-**[A · One agent](https://funatlas-night.savoryminnow64.chatgpt.site/games/a3)** — A risky bounce off the wall earned the same 100 points as a direct hit. After the agent changed the scoring, the same bank shot earned 150. A rooftop cat now jumps on delivery. The end screen replays a throw in slow motion. [See the scoring change](https://funatlas-night.savoryminnow64.chatgpt.site/#case-a).
+**[A · Rooftop Rush · One agent](https://funatlas-night.savoryminnow64.chatgpt.site/games/a3)** — A risky bounce off the wall earned the same 100 points as a direct hit. After the agent changed the scoring, the same bank shot earned 150. A rooftop cat now jumps on delivery. The end screen replays a throw in slow motion. [See the scoring change](https://funatlas-night.savoryminnow64.chatgpt.site/#case-a).
 
-**[C · Four roles](https://funatlas-night.savoryminnow64.chatgpt.site/games/c3)** — The playtester released a parcel just before time ran out. The game counted the throw but ended before the parcel landed. The programmer blocked further throws at zero and let the last parcel settle. Replaying the two throws now scored one delivery instead of zero. [See the timing change](https://funatlas-night.savoryminnow64.chatgpt.site/#case-c).
+**[C · Moonlit Mail · Four roles](https://funatlas-night.savoryminnow64.chatgpt.site/games/c3)** — The playtester released a parcel just before time ran out. The game counted the throw but ended before the parcel landed. The programmer blocked further throws at zero and let the last parcel settle. Replaying the two throws now scored one delivery instead of zero. [See the timing change](https://funatlas-night.savoryminnow64.chatgpt.site/#case-c).
+
+## What a producer can miss
+
+In [Balcony Toss](https://funatlas-night.savoryminnow64.chatgpt.site/#case-b), the programmer passed the producer the coordinates for a successful bounce. The producer released one pixel away on each axis, reproduced the shot and judged the visual cue clear. That test established that the bounce worked. A first-time player would have to discover the shot without those instructions.
 
 ## The visual designer never saw the game
 
 Team C ran 41 browser playtests. Across the three rounds, the programmer [received 65 screenshots](roles.csv). The visual designer received **zero**. That agent checked the source five times and never opened the game.
+
+The playtester praised the moment when a parcel nearly missed, clipped the rim and bounced in. The handoff preserved a request to show the path of a failed throw but omitted what the playtester had enjoyed. The designer later chose to reserve the bank shot message for deliberate rebounds. We know the observation was lost. We cannot tell whether including it would have changed that decision.
 
 Our workflow scheduled art direction before coding. Roles passed text summaries between sessions, and no one asked the designer to review the finished build. In A and B the agent making visual decisions had already seen the game in the same session.
 
@@ -48,7 +56,7 @@ A single player and one game per team cannot establish a winner. B also changed 
 <details>
 <summary><strong>The brief, roles and budgets</strong></summary>
 
-We gave each team the same paragraph in Chinese. This is our English translation.
+Each team received the same brief. Here is our English translation.
 
 > I want a physics game about making deliveries at night, something I can play one-handed while waiting for the bus. A round should take about a minute. I want to understand how to play just by watching things move and collide. At the end I want to think, “What if I'd done that one thing differently?” and try again. You decide what I deliver, where it goes and how it gets there.
 
@@ -62,7 +70,7 @@ Every role used GPT-6.3 Astra at medium reasoning effort. The teams started sepa
 
 The [role log](roles.csv) counts completed browser calls, returned screenshots and source views per round. The programmer is the lead agent in all three teams. In A, that agent also handled design and testing.
 
-The producer prompt named a real game producer and one of his games. We supplied no interviews or design examples. The person named in the prompt did not participate.
+The supervisor was prompted to act as Raine Mäki, a producer on *Angry Birds*. We supplied no interviews or design examples. The person named in the prompt did not participate.
 
 Each team made a prototype, a revision and a final build. Each round allowed 30 minutes and 72 tool calls shared across roles, including up to 22 browser calls. Playtesting was required. In round three, one browser call each for B and C was interrupted. Both teams resumed from saved code and handoff notes. The homepage clips are silent highlights with playback speeds adjusted to line up the three games.
 

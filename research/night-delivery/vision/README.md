@@ -8,16 +8,16 @@ In [Night Delivery B](https://funatlas-night.savoryminnow64.chatgpt.site/games/b
 
 ## See the same throw twice
 
-| The full three-frame input | Detail from the 20-frame input |
+| Three frames per throw | Detail from 20 frames per throw |
 | --- | --- |
 | ![At 0.125, 1.250 and 2.500 seconds the parcel is in flight or at the door.](throw-3.jpg) | ![At 0.875, 1.000 and 1.125 seconds the parcel descends, presses on the awning and rises.](contact-frames.png) |
 
-We selected the three frames on the right after the experiment. The agents who spotted the bounce saw **all 20 frames**. We have yet to test the three frames on the right alone. We knew in advance that the left panel skipped contact. The comparison below tests the consequence of missing that moment.
+The illustrations replay the original gestures with English labels at the original sampling times. We selected the three frames on the right after the experiment. The agents who spotted the bounce saw **all 20 frames**. We have yet to test the three frames on the right alone. We knew in advance that the left panel skipped contact. The comparison below tests the consequence of missing that moment.
 
 <details>
-<summary><strong>See the complete 20-frame input</strong></summary>
+<summary><strong>See the full 20-frame replay</strong></summary>
 
-![The 20 timestamped frames sent to the agent. The parcel depresses the striped awning in frame eight.](throw-20.jpg)
+![The 20 timestamped frames in the English replay. The parcel depresses the striped awning in frame eight.](throw-20.jpg)
 
 </details>
 
